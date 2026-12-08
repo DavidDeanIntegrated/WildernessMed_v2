@@ -1,0 +1,199 @@
+# Topic scope plan. GENERATED and PROVISIONAL unless approval.status says physician_approved.
+# Edit freely; the content digest (`wmed plan-topic <id>`) is the scope version a run freezes.
+schema_version: 1
+topic_id: disaster-response
+title: Disaster and Humanitarian Response Fundamentals
+family: operational_rescue
+audience: clinicians working with search, rescue, evacuation and transport systems
+purpose: explain how the operation works, what the clinician's role and decisions are, the safety constraints, and
+  the evidence on outcomes — for Disaster and Humanitarian Response Fundamentals
+in_scope:
+- Disaster and Humanitarian Response Fundamentals as the curriculum entry defines it (domain disaster, category
+  prevention)
+out_of_scope:
+- content that belongs to a related chapter
+required_questions:
+- id: system_and_roles
+  question: How is the operation organised — who does what, under which authority, and where does the clinician
+    fit?
+  facets:
+    condition:
+    - disaster medicine humanitarian
+    - austere medicine deployment
+    relationship:
+    - organised
+    - organized
+    - organisation
+    - organization
+    - role
+    - roles
+    - authority
+    - coordination
+    - coordinate
+    - team
+    - command
+    - agency
+    - agencies
+    - crew
+  required: true
+  safety_critical: false
+  note: ''
+- id: decision_criteria
+  question: What decisions does the clinician make (activation, mode, timing, destination) and on what criteria?
+  facets:
+    condition:
+    - disaster medicine humanitarian
+    - austere medicine deployment
+    relationship:
+    - criteria
+    - criterion
+    - decision
+    - decisions
+    - activation
+    - activate
+    - activated
+    - indication
+    - indications
+    - indicated
+    - trigger
+    - triggers
+    - threshold
+    - selection
+    - select
+  required: true
+  safety_critical: true
+  note: ''
+- id: safety_constraints
+  question: What safety constraints and hazards govern the operation, and how are they managed?
+  facets:
+    condition:
+    - disaster medicine humanitarian
+    - austere medicine deployment
+    relationship:
+    - safety
+    - safe
+    - hazard
+    - hazards
+    - risk
+    - risks
+    - weather
+    - landing
+    - terrain
+    - protect
+    - protection
+    - rotor
+    - avalanche
+  required: true
+  safety_critical: true
+  note: ''
+- id: patient_care_in_operation
+  question: What patient care is possible, altered or precluded during the operation?
+  facets:
+    condition:
+    - disaster medicine humanitarian
+    - austere medicine deployment
+    relationship:
+    - care
+    - monitor
+    - monitoring
+    - packaging
+    - package
+    - immobilization
+    - immobilize
+    - analgesia
+    - oxygen
+    - altitude
+    - vibration
+    - noise
+  required: true
+  safety_critical: false
+  note: ''
+- id: outcomes_evidence
+  question: What does the outcome evidence show, including where it shows no difference or is inconclusive?
+  facets:
+    condition:
+    - disaster medicine humanitarian
+    - austere medicine deployment
+    relationship:
+    - outcome
+    - outcomes
+    - mortality
+    - survival
+    - benefit
+    - no difference
+    - evidence
+  required: true
+  safety_critical: false
+  note: ''
+- id: jurisdiction
+  question: Which elements are jurisdiction-specific, and how should examples be labelled?
+  facets:
+    condition:
+    - disaster medicine humanitarian
+    - austere medicine deployment
+    relationship:
+    - jurisdiction
+    - jurisdictions
+    - regulation
+    - regulations
+    - regulatory
+    - national
+    - state
+    - country
+    - faa
+    - local
+  required: false
+  safety_critical: false
+  note: ''
+clinically_consequential:
+- activation and destination criteria
+- safety constraints that protect crew and patient
+- any drug or device used in transport
+conditional_requirements:
+- condition: aircraft or vehicles are involved
+  requirement: their operational limits are stated only from operator or regulator sources, never generalised across
+    types
+  facets:
+    condition:
+    - disaster medicine humanitarian
+    - austere medicine deployment
+    relationship:
+    - range
+    - ceiling
+    - capacity
+    - limit
+    - limits
+    - regulation
+optional_material:
+- aircraft specifications beyond what a clinician needs
+- history of the service
+- cost data
+accepted_uncertainty:
+- outcome evidence is largely observational; lack of statistical significance is reported as such, not as evidence
+  of no effect
+expected_source_roles:
+- operator or regulator documents for operational limits
+- position statements for roles and criteria
+- outcome studies and reviews
+review_requirements:
+- physician review of decision criteria
+- operational review of jurisdiction-specific content
+- scope approval of this plan before publication
+contract_id: null
+approval:
+  status: provisional
+  by: null
+  'on': null
+  note: ''
+generated_from:
+  template: operational_rescue
+  curriculum:
+    domain: disaster
+    category: prevention
+    priority: low
+    difficulty: advanced
+    search_terms:
+    - disaster medicine humanitarian
+    - austere medicine deployment
+    expected_sources: []
+generated_at: '2026-09-17T04:40:11.041526+00:00'

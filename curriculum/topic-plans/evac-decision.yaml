@@ -1,0 +1,202 @@
+# Topic scope plan. GENERATED and PROVISIONAL unless approval.status says physician_approved.
+# Edit freely; the content digest (`wmed plan-topic <id>`) is the scope version a run freezes.
+schema_version: 1
+topic_id: evac-decision
+title: Evacuation Decision-Making and Criteria
+family: operational_rescue
+audience: clinicians working with search, rescue, evacuation and transport systems
+purpose: explain how the operation works, what the clinician's role and decisions are, the safety constraints, and
+  the evidence on outcomes — for Evacuation Decision-Making and Criteria
+in_scope:
+- Evacuation Decision-Making and Criteria as the curriculum entry defines it (domain sar, category prevention)
+out_of_scope:
+- content that belongs to a related chapter
+required_questions:
+- id: system_and_roles
+  question: How is the operation organised — who does what, under which authority, and where does the clinician
+    fit?
+  facets:
+    condition:
+    - evacuation criteria wilderness
+    - medical evacuation decision
+    relationship:
+    - organised
+    - organized
+    - organisation
+    - organization
+    - role
+    - roles
+    - authority
+    - coordination
+    - coordinate
+    - team
+    - command
+    - agency
+    - agencies
+    - crew
+  required: true
+  safety_critical: false
+  note: ''
+- id: decision_criteria
+  question: What decisions does the clinician make (activation, mode, timing, destination) and on what criteria?
+  facets:
+    condition:
+    - evacuation criteria wilderness
+    - medical evacuation decision
+    relationship:
+    - criteria
+    - criterion
+    - decision
+    - decisions
+    - activation
+    - activate
+    - activated
+    - indication
+    - indications
+    - indicated
+    - trigger
+    - triggers
+    - threshold
+    - selection
+    - select
+  required: true
+  safety_critical: true
+  note: ''
+- id: safety_constraints
+  question: What safety constraints and hazards govern the operation, and how are they managed?
+  facets:
+    condition:
+    - evacuation criteria wilderness
+    - medical evacuation decision
+    relationship:
+    - safety
+    - safe
+    - hazard
+    - hazards
+    - risk
+    - risks
+    - weather
+    - landing
+    - terrain
+    - protect
+    - protection
+    - rotor
+    - avalanche
+  required: true
+  safety_critical: true
+  note: ''
+- id: patient_care_in_operation
+  question: What patient care is possible, altered or precluded during the operation?
+  facets:
+    condition:
+    - evacuation criteria wilderness
+    - medical evacuation decision
+    relationship:
+    - care
+    - monitor
+    - monitoring
+    - packaging
+    - package
+    - immobilization
+    - immobilize
+    - analgesia
+    - oxygen
+    - altitude
+    - vibration
+    - noise
+  required: true
+  safety_critical: false
+  note: ''
+- id: outcomes_evidence
+  question: What does the outcome evidence show, including where it shows no difference or is inconclusive?
+  facets:
+    condition:
+    - evacuation criteria wilderness
+    - medical evacuation decision
+    relationship:
+    - outcome
+    - outcomes
+    - mortality
+    - survival
+    - benefit
+    - no difference
+    - evidence
+  required: true
+  safety_critical: false
+  note: ''
+- id: jurisdiction
+  question: Which elements are jurisdiction-specific, and how should examples be labelled?
+  facets:
+    condition:
+    - evacuation criteria wilderness
+    - medical evacuation decision
+    relationship:
+    - jurisdiction
+    - jurisdictions
+    - regulation
+    - regulations
+    - regulatory
+    - national
+    - state
+    - country
+    - faa
+    - local
+  required: false
+  safety_critical: false
+  note: ''
+clinically_consequential:
+- activation and destination criteria
+- safety constraints that protect crew and patient
+- any drug or device used in transport
+conditional_requirements:
+- condition: aircraft or vehicles are involved
+  requirement: their operational limits are stated only from operator or regulator sources, never generalised across
+    types
+  facets:
+    condition:
+    - evacuation criteria wilderness
+    - medical evacuation decision
+    relationship:
+    - range
+    - ceiling
+    - capacity
+    - limit
+    - limits
+    - regulation
+optional_material:
+- aircraft specifications beyond what a clinician needs
+- history of the service
+- cost data
+accepted_uncertainty:
+- outcome evidence is largely observational; lack of statistical significance is reported as such, not as evidence
+  of no effect
+expected_source_roles:
+- operator or regulator documents for operational limits
+- position statements for roles and criteria
+- outcome studies and reviews
+review_requirements:
+- physician review of decision criteria
+- operational review of jurisdiction-specific content
+- scope approval of this plan before publication
+contract_id: null
+approval:
+  status: physician_approved
+  by: David Dean
+  'on': '2026-09-28'
+  note: 'Scope approved by David Dean on 2026-09-28 (authorization 6, received 2026-09-28T23:04:35Z; recorded in
+    docs/scope-approvals-2026-09-28.md): approved as presented in the article review export
+    (decisions/scope-plans.md). Applies to plan content version 799d1b58e42342af54d64679a676b961b7b0c21ec8a7774e25683ff085d611e9
+    (the digest excludes this approval block). This approves SCOPE only; physician acceptance of the chapter is
+    recorded separately. Previously: provisional (generated).'
+generated_from:
+  template: operational_rescue
+  curriculum:
+    domain: sar
+    category: prevention
+    priority: high
+    difficulty: intermediate
+    search_terms:
+    - evacuation criteria wilderness
+    - medical evacuation decision
+    expected_sources: []
+generated_at: '2026-09-17T04:40:11.078595+00:00'

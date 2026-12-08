@@ -1,0 +1,308 @@
+# Topic scope plan. GENERATED and PROVISIONAL unless approval.status says physician_approved.
+# Edit freely; the content digest (`wmed plan-topic <id>`) is the scope version a run freezes.
+# Revised for campaign 2026-10-04 (foundations); physician-approved 2026-10-04 (see approval). Source: docs/foundations-2026-10-04/INSTRUCTIONS.md section 3B.
+schema_version: 1
+topic_id: thermoregulation
+title: Thermoregulation in Extreme Environments
+family: mechanism
+audience: clinicians who need the physiology behind the heat and cold clinical chapters that build on this one
+purpose: 'explain how environmental heat exchange and physiological regulation interact, why compensation fails,
+  and how that explains the clinical heat and cold chapters: heat balance and the four avenues of exchange, the
+  modifiers (humidity, wind, wetness, immersion, clothing), core versus skin temperature and its measurement limits,
+  sensing, integration and effector responses, cardiovascular and volume interactions with exertion, adaptation and
+  its limits, individual and medication modifiers, and the mechanistic links to heat illness, hypothermia, frostbite
+  and immersion injury'
+in_scope:
+- the physiological foundations listed in the required questions
+- treatment rationale where it explains physiology (why cooling, insulation or rewarming make sense), without protocols
+- brief, supported explanatory links to the published heat-illness, cold-hypothermia and cold-frostbite chapters
+- 'the chapter stands on its own: essential teaching never depends on an unpublished chapter; links go only to
+  published chapters (and to sibling foundations chapters published in the same release), and planned chapters are
+  named as planned content, never presented as an accessible reference'
+- a heat-exchange table and a compact compensation/failure mechanism diagram
+out_of_scope:
+- 'boundaries with other chapters (published: heat-illness, cold-hypothermia, cold-frostbite, altitude-physiology; this campaign:
+  exercise-physiology; planned: heat-acclimatization, heat-dehydration, heat-hyponatremia, cold-nfci, cold-water-immersion)'
+- cooling protocols, rewarming protocols and their target temperatures (their clinical chapters)
+- medication regimens of any kind
+- evacuation thresholds and field triage criteria
+- acclimatization schedules and heat-illness prevention prescriptions (heat-acclimatization)
+- fluid and electrolyte prescriptions (heat-dehydration, heat-hyponatremia, nutrition-energy)
+- clothing or equipment product guidance
+required_questions:
+- id: Q1_heat_balance
+  question: How do metabolic heat production, external work, and environmental heat exchange determine heat storage?
+  facets:
+    condition: &thermo
+    - heat
+    - cold
+    - thermal
+    - thermoregulation
+    - thermoregulatory
+    - body temperature
+    - core temperature
+    - hyperthermia
+    - hypothermia
+    relationship:
+    - heat balance
+    - heat storage
+    - heat production
+    - metabolic heat
+    - metabolic rate
+    - external work
+    - heat gain
+    - heat loss
+  required: true
+  safety_critical: false
+  note: ''
+- id: Q2_exchange_avenues
+  question: How do radiation, convection, conduction, and evaporation differ?
+  facets:
+    condition: *thermo
+    relationship:
+    - radiation
+    - radiant
+    - convection
+    - convective
+    - conduction
+    - conductive
+    - evaporation
+    - evaporative
+  required: true
+  safety_critical: false
+  note: ''
+- id: Q3_environmental_modifiers
+  question: How do humidity, wind, wetness, immersion, clothing, and equipment alter heat exchange?
+  facets:
+    condition: *thermo
+    relationship:
+    - humidity
+    - vapor pressure
+    - vapour pressure
+    - wind
+    - air velocity
+    - wet
+    - wetness
+    - immersion
+    - water
+    - clothing
+    - insulation
+    - equipment
+  required: true
+  safety_critical: false
+  note: ''
+- id: Q4_core_skin_measurement
+  question: How do core and skin temperatures differ, and what are the limitations of available measurements?
+  facets:
+    condition: *thermo
+    relationship:
+    - core temperature
+    - skin temperature
+    - rectal
+    - esophageal
+    - oesophageal
+    - tympanic
+    - oral temperature
+    - gastrointestinal
+    - measurement
+    - thermometer
+    - gradient
+  required: true
+  safety_critical: true
+  note: 'measurement limitations carry weight because the clinical chapters act on measured temperature'
+- id: Q5_sensing_integration_behavior
+  question: How do sensing, central integration, autonomic responses, and behavior contribute to regulation?
+  facets:
+    condition: *thermo
+    relationship:
+    - thermoreceptor
+    - thermoreceptors
+    - hypothalamus
+    - hypothalamic
+    - preoptic
+    - set point
+    - autonomic
+    - behavioral
+    - behavioural
+    - behavior
+    - perception
+    - thermal comfort
+  required: true
+  safety_critical: false
+  note: ''
+- id: Q6_effector_responses
+  question: How do sweating, skin blood flow, shivering, and other heat-production mechanisms respond?
+  facets:
+    condition: *thermo
+    relationship:
+    - sweating
+    - sweat
+    - sudomotor
+    - skin blood flow
+    - cutaneous
+    - vasodilation
+    - vasoconstriction
+    - shivering
+    - nonshivering
+    - non-shivering
+    - thermogenesis
+    - brown adipose
+  required: true
+  safety_critical: false
+  note: ''
+- id: Q7_cardiovascular_volume_exertion
+  question: How do exertion, circulating volume, and cardiovascular demands interact with thermal regulation?
+  facets:
+    condition: *thermo
+    relationship:
+    - cardiac output
+    - stroke volume
+    - heart rate
+    - plasma volume
+    - blood volume
+    - dehydration
+    - hypohydration
+    - cardiovascular strain
+    - exercise
+    - exertion
+    - exertional
+  required: true
+  safety_critical: false
+  note: ''
+- id: Q8_adaptation_limits
+  question: What adaptations occur with repeated exposure, and what are their limits?
+  facets:
+    condition: *thermo
+    relationship:
+    - acclimatization
+    - acclimation
+    - habituation
+    - adaptation
+    - repeated exposure
+    - decay
+    - limit
+    - limits
+  required: true
+  safety_critical: false
+  note: 'mechanism and limits only; acclimatization schedules belong to heat-acclimatization'
+- id: Q9_individual_modifiers
+  question: Which individual characteristics, illnesses, and medications modify thermal responses?
+  facets:
+    condition: *thermo
+    relationship:
+    - age
+    - older
+    - children
+    - sex
+    - body composition
+    - body fat
+    - fitness
+    - obesity
+    - illness
+    - disease
+    - medication
+    - medications
+    - drug
+    - drugs
+    - anticholinergic
+    - diuretic
+    - beta blocker
+    - alcohol
+  required: true
+  safety_critical: true
+  note: 'names mechanisms of modification; no regimen or medication-management advice'
+- id: Q10_clinical_links
+  question: How do these mechanisms connect to heat illness, hypothermia, frostbite, and immersion injury?
+  facets:
+    condition: *thermo
+    relationship:
+    - heat illness
+    - heat stroke
+    - heat exhaustion
+    - hypothermia
+    - frostbite
+    - freezing cold injury
+    - nonfreezing cold injury
+    - immersion
+    - cold shock
+    - cooling
+    - rewarming
+  required: true
+  safety_critical: false
+  note: 'explains why interventions make physiological sense; protocols remain in the clinical chapters'
+- id: Q11_uncertainty
+  question: Which mechanisms or practical inferences remain uncertain?
+  facets:
+    condition: *thermo
+    relationship:
+    - unknown
+    - unresolved
+    - uncertain
+    - uncertainty
+    - controversy
+    - controversial
+    - hypothesis
+    - not established
+    - unclear
+    - debated
+  required: true
+  safety_critical: false
+  note: 'required (listed in INSTRUCTIONS 3B), unlike the optional QU question in the altitude plan'
+clinically_consequential:
+- any temperature value (core, skin, environmental) and the measurement site it refers to (CLAUDE.md numeric-claim list)
+- environmental thresholds such as humidity, wind or water temperature values
+- direction and magnitude of each causal relationship (for example sweat rate, heat loss in water versus air)
+- statements that a medication or condition impairs thermoregulation
+conditional_requirements: []
+optional_material:
+- historical physiology (for example classic heat-balance studies)
+- detailed biophysical equations beyond the conceptual heat-balance equation
+- animal and cellular data, labelled as such
+accepted_uncertainty:
+- individual variability, the human set-point concept and the relative contribution of central versus peripheral
+  sensing are stated with their limits, not resolved
+- laboratory findings are not presented as field thresholds without qualification
+- where the reviewed sources do not settle a required point, the chapter says so plainly and names what differs
+expected_source_roles:
+- authoritative human thermal-physiology reviews
+- primary human physiology studies (laboratory and field)
+- current clinical guidance (for example WMS heat and cold guidelines) where it states physiology
+review_requirements:
+- physician review of causal claims, temperatures and measurement statements
+- 'published heat-illness and cold-hypothermia chapters are comparison points, not authorities: the chapter follows the
+  underlying evidence, and any discrepancy with a published chapter is documented and handled as a separate correction'
+- 'completion standard: a physician can explain why the major heat and cold interventions make physiological sense
+  without relying on a duplicated management chapter'
+- scope approval of this plan before publication
+contract_id: null
+approval:
+  status: physician_approved
+  by: David Dean, DO
+  'on': '2026-10-04'
+  note: |-
+    Physician scope approval, recorded verbatim from runs/2026-10-04-foundations-campaign/APPROVAL.txt
+    (sha256 747458b6a78784c054e95068fdb6443cafc8c28b0bf4629ca9ffb8e837c250d1). Exact wording:
+
+    I, David Dean, DO, approve the scope plans for the Foundations & Environmental Physiology campaign at these scope versions:
+    thermoregulation — 49d51fd43d8a85e59f5a59b9ad3319bc39ea618c92d312f8144ee156f0bca471
+    exercise-physiology — 459defd390f5a7224fbb59cac93c0895300fbf7b0916acb731cbdbceb227ca36
+    nutrition-energy — df956603343541b438260a08192024c7936ed15b99e6c7061ae3944a93434829
+    human-factors — c463352c1c439659c8de0c4bd651a205703006f59401c77ee1008ee957ebd600
+    risk-assessment — bb439fa1a922d2bb39cdee04b2fdc0a27cd04225f447c7850d700577c37f4eca
+    I also approve the within-section overlap ownership decisions A1–A10 in this packet (as corrected 2026-10-04), and a pooled campaign spending ceiling of $30.00 (article-level tracking, routine reallocation allowed, no paid literature access).
+    Publication remains reserved for my final acceptance of exact candidates.
+    This approves scope and spending only. It is not acceptance of any article text.
+
+    This approves SCOPE only; it is not physician acceptance of any chapter text. Recorded by the campaign builder
+    (session flint-c2) on 2026-10-04. Earlier record: proposed revision drafted 2026-10-04 from the campaign brief;
+    provisional until this approval.
+generated_from:
+  template: mechanism
+  curriculum:
+    domain: foundations
+    category: physiology
+    priority: high
+    difficulty: foundational
+    search_terms: []
+    expected_sources: []
+generated_at: '2026-09-17T04:40:11.316931+00:00'

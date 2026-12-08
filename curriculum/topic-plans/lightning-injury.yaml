@@ -1,0 +1,291 @@
+# Topic scope plan. GENERATED and PROVISIONAL unless approval.status says physician_approved.
+# Edit freely; the content digest (`wmed plan-topic <id>`) is the scope version a run freezes.
+schema_version: 1
+topic_id: lightning-injury
+title: Lightning Injury — Recognition, Resuscitation, and Wilderness Disposition
+family: clinical_management
+audience: emergency and wilderness medicine clinicians managing the condition in the field and on arrival
+purpose: recognise the condition, manage it with the resources of the field and decide when and how to evacuate
+  — for Lightning Injury — Recognition, Resuscitation, and Wilderness Disposition
+in_scope:
+- Lightning Injury — Recognition, Resuscitation, and Wilderness Disposition as the curriculum entry defines it (domain
+  lightning, category illness)
+- the physician-authored mechanism contract (13 requirement(s)) is the approved scope; the questions below are provisional
+  additions
+out_of_scope:
+- 'related topics covered elsewhere: burns, trauma-spine, eye-emergencies, mass-casualty-remote, evac-decision'
+required_questions:
+- id: recognition
+  question: How is the condition recognised and staged in the field, including the findings that distinguish it
+    from its mimics?
+  facets:
+    condition:
+    - lightning injury
+    - lightning strike treatment
+    - lightning strike cardiac arrest resuscitation
+    - keraunoparalysis
+    - lightning injury cohort outcomes
+    - lightning safety position crouch
+    - lightning
+    relationship:
+    - diagnosis
+    - diagnose
+    - diagnosed
+    - diagnostic
+    - recognition
+    - recognize
+    - recognized
+    - signs
+    - symptoms
+    - criteria
+    - classification
+    - staging
+    - grade
+    - severity
+  required: true
+  safety_critical: false
+  note: ''
+- id: pathophysiology
+  question: What is the essential pathophysiology a clinician needs to reason about the presentation?
+  facets:
+    condition:
+    - lightning injury
+    - lightning strike treatment
+    - lightning strike cardiac arrest resuscitation
+    - keraunoparalysis
+    - lightning injury cohort outcomes
+    - lightning safety position crouch
+    - lightning
+    relationship:
+    - pathophysiology
+    - pathophysiologic
+    - mechanism
+    - mechanisms
+    - physiology
+    - physiologic
+    - physiological
+    - cause
+    - causes
+    - caused
+  required: true
+  safety_critical: false
+  note: ''
+- id: field_management
+  question: What is the field management, including any medication, its dose, route and timing, and what must be
+    avoided?
+  facets:
+    condition:
+    - lightning injury
+    - lightning strike treatment
+    - lightning strike cardiac arrest resuscitation
+    - keraunoparalysis
+    - lightning injury cohort outcomes
+    - lightning safety position crouch
+    - lightning
+    relationship:
+    - treatment
+    - treat
+    - treated
+    - management
+    - manage
+    - managed
+    - dose
+    - dosing
+    - mg
+    - administer
+    - administered
+    - administration
+    - therapy
+    - rewarming
+    - cooling
+    - fluids
+    - fluid
+    - analgesia
+  required: true
+  safety_critical: true
+  note: ''
+- id: evacuation
+  question: What are the evacuation and escalation criteria, and what care continues during transport?
+  facets:
+    condition:
+    - lightning injury
+    - lightning strike treatment
+    - lightning strike cardiac arrest resuscitation
+    - keraunoparalysis
+    - lightning injury cohort outcomes
+    - lightning safety position crouch
+    - lightning
+    relationship:
+    - evacuation
+    - evacuate
+    - evacuated
+    - transport
+    - transported
+    - hospital
+    - referral
+    - refer
+    - escalation
+    - definitive
+  required: true
+  safety_critical: true
+  note: ''
+- id: prevention
+  question: How is the condition prevented or its risk reduced before and during the activity?
+  facets:
+    condition:
+    - lightning injury
+    - lightning strike treatment
+    - lightning strike cardiac arrest resuscitation
+    - keraunoparalysis
+    - lightning injury cohort outcomes
+    - lightning safety position crouch
+    - lightning
+    relationship:
+    - prevention
+    - prevent
+    - prevented
+    - prophylaxis
+    - prophylactic
+    - risk reduction
+    - acclimatization
+    - acclimatize
+    - avoid
+    - avoidance
+  required: true
+  safety_critical: false
+  note: ''
+- id: pitfalls
+  question: What are the common errors and the situations in which standard advice does not apply?
+  facets:
+    condition:
+    - lightning injury
+    - lightning strike treatment
+    - lightning strike cardiac arrest resuscitation
+    - keraunoparalysis
+    - lightning injury cohort outcomes
+    - lightning safety position crouch
+    - lightning
+    relationship:
+    - pitfall
+    - pitfalls
+    - error
+    - errors
+    - caution
+    - contraindicated
+    - contraindication
+    - contraindications
+    - should not
+    - avoid
+    - harmful
+  required: false
+  safety_critical: false
+  note: ''
+- id: follow_up
+  question: What follow-up does the evidence support after the acute episode — delayed neurologic, cognitive and
+    psychological, cardiac, ocular and otologic complications — and where is that evidence thin?
+  facets:
+    condition:
+    - lightning injury
+    - lightning strike treatment
+    - keraunoparalysis
+    - lightning
+    relationship:
+    - follow-up
+    - follow up
+    - delayed
+    - sequelae
+    - neuropsychiatric
+    - counsel
+    - referral
+    - long-term
+  required: true
+  safety_critical: false
+  note: 'Added 2026-09-30 (proposal): the physician-authored contract requirement lightning-followup-and-delayed-complications
+    had no matching plan question; the revised chapter answers it (E07 Follow-up).'
+clinically_consequential:
+- medication doses and maximums
+- diagnostic thresholds
+- evacuation criteria
+- contraindications and things to avoid
+conditional_requirements:
+- condition: the condition has a drug therapy
+  requirement: 'each drug: indication, dose, route, frequency, maximum, contraindications, and the labeled versus
+    off-label status'
+  facets:
+    condition:
+    - lightning injury
+    - lightning strike treatment
+    - lightning strike cardiac arrest resuscitation
+    - keraunoparalysis
+    - lightning injury cohort outcomes
+    - lightning safety position crouch
+    - lightning
+    relationship:
+    - dose
+    - dosing
+    - contraindicated
+    - contraindication
+    - mg
+    - route
+    - frequency
+- condition: children, pregnancy or older adults are at particular risk
+  requirement: the population-specific modifications
+  facets:
+    condition:
+    - lightning injury
+    - lightning strike treatment
+    - lightning strike cardiac arrest resuscitation
+    - keraunoparalysis
+    - lightning injury cohort outcomes
+    - lightning safety position crouch
+    - lightning
+    population:
+    - children
+    - child
+    - pediatric
+    - pregnancy
+    - pregnant
+    - older
+    - elderly
+optional_material:
+- historical treatments
+- epidemiology beyond incidence and risk factors
+- cohort demographics
+accepted_uncertainty:
+- evidence is often observational or extrapolated from hospital settings; the chapter says so where it applies
+expected_source_roles:
+- current clinical practice guideline (WMS or equivalent) as the primary authority
+- systematic reviews and trials for effectiveness
+- 'regulatory label for any labeled regimen (none expected; the chapter states no drug regimen)'
+review_requirements:
+- physician review of every dose, threshold and evacuation criterion
+- scope approval of this plan before publication
+contract_id: lightning-injury
+approval:
+  status: physician_approved
+  by: David Dean
+  'on': '2026-09-30'
+  note: 'Scope approved by David Dean on 2026-09-30 (instruction received and confirmed in session root-41; recorded
+    in docs/scope-approvals-2026-09-30.md): approves the two proposed changes, the required follow_up question and the
+    clarification that no regulatory label is expected because the chapter states no drug regimen. Applies to plan
+    content version 4536634384699c9f8c05dbbce5afae7d71690f46ad0fe593e66a546a3ccc9bd4 (the digest excludes this approval block). This approves SCOPE only; physician acceptance
+    of the chapter is recorded separately. Previously: provisional (generated), content version
+    fa4d3b9012d3df516dad2212816e08dc73414896ad87e5b413cce7233c011fa7.'
+generated_from:
+  template: clinical_management
+  curriculum:
+    domain: lightning
+    category: illness
+    priority: high
+    difficulty: intermediate
+    search_terms:
+    - lightning injury
+    - lightning strike treatment
+    - lightning strike cardiac arrest resuscitation
+    - keraunoparalysis
+    - lightning injury cohort outcomes
+    - lightning safety position crouch
+    expected_sources:
+    - wms-lightning-2014
+    - doi-10-1016-j-resuscitation-2004-12-014
+generated_at: '2026-09-17T04:40:11.200890+00:00'

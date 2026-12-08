@@ -1,0 +1,148 @@
+import json
+
+import pytest
+
+from wmed.review.local import digest, encode, finish, store, worksheet
+from wmed.safety import EngineeringOfflineViolation, require_external_call_allowed
+from wmed.verification.verifier import verifier_schema
+
+
+@pytest.fixture
+def reading(tmp_path):
+    packet = {"topic_id": "test", "generated_at": "2026-01-01T00:00:00Z",
+              "evidence_through": "2026-01-01", "sources": []}
+    files = {"candidate.md": b"## Scope\nA descriptive observation.\n",
+             "packet.json": encode(packet), "corpus.txt": b'<source id="study">\nOriginal description.\n</source>\n',
+             "instructions.md": b"Review scope.", "input.md": b"Fixture input",
+             "response-schema.json": encode(verifier_schema([])),
+             "review.json": encode({"writer": "author", "topic": "test", "units": [], "contract": None,
+                                    "sections": {"S01": "## Scope"}})}
+    request = store(tmp_path / "requests", files)
+    answer = worksheet(request)
+    answer.update(reviewer="separate reader", fresh_context=True, scope="whole_chapter",
+                  verification=dict(topic_id="test", verdict="human_review_required", issues=[],
+                                    critical_errors=[], major_errors=[], minor_errors=[],
+                                    references_verified=True, numeric_claims_verified=True,
+                                    guideline_currency_verified=False, publication_allowed=False))
+    answer["challenges"][0].update(candidate_quote="A descriptive observation.", challenge="Is this prescriptive?",
+                                    outcome="supported", source_id="study", source_quote="Original description.",
+                                    reason="Both statements describe the observation.")
+    return request, answer, tmp_path / "answer.json"
+
+
+def submit(reading):
+    request, answer, response = reading
+    response.write_bytes(encode(answer))
+    return finish(request, response)
+
+
+def test_complete_reuses_postprocessing_and_binds_exact_inputs(reading):
+    result = submit(reading)
+    assert submit(reading) == result
+    request, _, response = reading
+    binding = json.loads((result / "verification.binding.json").read_bytes())
+    assert binding["candidate_bytes_sha256"] == digest((request / "candidate.md").read_bytes())
+    assert binding["evidence_packet_sha256"] == digest((request / "packet.json").read_bytes())
+    assert digest(response.read_bytes()) in binding["evaluation_run"]
+    assert not json.loads((result / "verification.json").read_bytes())["publication_allowed"]
+
+
+def test_partial_reading_has_no_release_artifacts(reading):
+    reading[1].update(scope="partial", fresh_context=False)
+    result = submit(reading)
+    assert (result / "reading.md").is_file()
+    assert not (result / "verification.json").exists()
+    assert not (result / "verification.binding.json").exists()
+
+
+@pytest.mark.parametrize("change", ["bytes", "source", "quote", "request", "context", "author", "schema", "coverage", "gap"])
+def test_invalid_readings_refuse(reading, change):
+    request, answer, _ = reading
+    row = answer["challenges"][0]
+    if change == "bytes":
+        (request / "corpus.txt").write_bytes(b"changed")
+    elif change == "source":
+        row["source_id"] = "wrong"
+    elif change == "quote":
+        row["candidate_quote"] = "Absent text"
+    elif change == "request":
+        answer["request"] = "old request"
+    elif change == "context":
+        answer["fresh_context"] = False
+    elif change == "author":
+        answer["reviewer"] = "author"
+    elif change == "schema":
+        answer["verification"]["references_verified"] = "true"
+    elif change == "coverage":
+        answer["challenges"] = []
+    else:
+        row["outcome"] = "unresolved"
+        answer["verification"]["publication_allowed"] = True
+    with pytest.raises(ValueError):
+        submit(reading)
+
+
+def test_historical_transport_refuses_even_outside_engineering_mode(monkeypatch):
+    monkeypatch.delenv("WMED_ENGINEERING_OFFLINE", raising=False)
+    with pytest.raises(EngineeringOfflineViolation):
+        require_external_call_allowed("model provider")
+
+
+@pytest.fixture
+def independent_reading(reading):
+    from wmed.review.local import FILES, instruction_request, read_bundle
+
+    original, primary, path = reading
+    files = read_bundle(original, FILES)
+    meta = json.loads(files["review.json"])
+    files["review.json"] = encode({**meta, "instruction_protocol": "Read the exact instructions."})
+    request = store(original.parent, files)
+    primary["request"] = request.name
+    path.write_bytes(encode(primary))
+    handoff = instruction_request(request)
+    assert {f.name for f in handoff.iterdir()} == {
+        "candidate.md", "packet.json", "corpus.txt", "identity.txt", "instructions.md", "hashes.json"}
+    answer = {"request": (handoff / "identity.txt").read_text().strip(), "reviewer": "instruction reader",
+              "fresh_context": True, "coverage": "Read the whole candidate.",
+              "rows": [{"id": "H1", "candidate_quote": "A descriptive observation.", "outcome": "supported",
+                        "sources": [{"source_id": "study", "source_quote": "Original description."}],
+                        "reason": "The statement accurately describes the observation."}]}
+    return request, path, answer
+
+
+def test_both_readings_bound_and_conflicts_held(independent_reading):
+    request, path, answer = independent_reading
+    second = path.with_name("second.json")
+    for outcome in ("supported", "contradicted", "unresolved"):
+        answer["rows"][0]["outcome"] = outcome
+        second.write_bytes(encode(answer))
+        result = finish(request, path, second)
+        summary = json.loads((result / "summary.json").read_bytes())
+        assert summary["instruction_check"] == answer
+        if outcome == "supported":
+            binding = json.loads((result / "verification.binding.json").read_bytes())
+            assert digest(path.read_bytes()) in binding["evaluation_run"]
+            assert digest(second.read_bytes()) in binding["evaluation_run"]
+        else:
+            assert summary["open_instruction_ids"] == ["H1"]
+            assert not (result / "verification.json").exists()
+
+
+@pytest.mark.parametrize("change", ["missing", "reviewer", "writer", "identity", "wording", "attribution"])
+def test_second_reader_must_be_independent_and_source_bound(independent_reading, change):
+    request, path, answer = independent_reading
+    row = answer["rows"][0]
+    if change == "reviewer":
+        answer["reviewer"] = " SEPARATE reader "
+    if change == "writer":
+        answer["reviewer"] = "author"
+    if change == "identity":
+        answer["request"] = "wrong"
+    if change == "wording":
+        row["candidate_quote"] = "Paraphrased wording."
+    if change == "attribution":
+        row["sources"][0]["source_id"] = "different study"
+    second = path.with_name("second.json")
+    second.write_bytes(encode(answer))
+    with pytest.raises(ValueError):
+        finish(request, path, None if change == "missing" else second)

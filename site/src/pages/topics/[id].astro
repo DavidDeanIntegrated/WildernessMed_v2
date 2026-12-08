@@ -1,0 +1,23 @@
+---
+import {getCollection,render} from 'astro:content';
+import Reader from '../../layouts/Reader.astro';
+import FieldSummary from '../../components/FieldSummary.astro';
+import editions from '../../../../audit/editions.json';
+import sources from '../../../../audit/bibliography.json';
+export async function getStaticPaths(){return (await getCollection('chapters')).map(ch=>({params:{id:ch.id},props:{ch}}))}
+const {ch}=Astro.props;
+const fm=ch.data;
+const item=editions[ch.id];
+if(!item)throw new Error('Missing edition record for '+ch.id);
+const {Content,headings}=await render(ch);
+const pending=item.status==='needs_physician_review';
+const links=fm.sources.filter(id=>sources[id]?.url || sources[id]?.doi);
+---
+<Reader title={fm.title}><p class="meta">{fm.domain} · Evidence through {fm.evidence_through.toISOString().slice(0,10)}</p>
+<h1>{fm.title}</h1><p><span class:list={['status',{pending}]}>{pending?'Needs physician review':'Carried forward from original publication'}</span></p>
+{pending&&<aside>Independent Codex checks completed. Physician review of this edition is pending.</aside>}
+<nav aria-label="Chapter sections"><ul class="toc">{headings.filter(h=>h.depth===2).map(h=><li><a href={'#'+h.slug}>{h.text}</a></li>)}</ul></nav>
+{fm.clinical_summary&&<FieldSummary block={fm.clinical_summary} body={ch.body}/>}
+<Content/>
+{links.length>0&&<details><summary>Source publications and identifiers</summary><ul>{links.map(id=><li><a href={sources[id].url||'https://doi.org/'+sources[id].doi}>{sources[id].title||id}</a></li>)}</ul></details>}
+<p><a href="https://github.com/DavidDeanIntegrated/WildernessMed_v2/blob/main/audit/editions.json">Edition and verification record</a></p></Reader>

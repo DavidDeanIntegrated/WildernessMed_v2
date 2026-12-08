@@ -1,0 +1,3 @@
+report: {warning_usd: 0, hard_limit_usd: 0}
+weekly: {warning_usd: 0, hard_limit_usd: 0}
+monthly: {warning_usd: 0, soft_limit_usd: 0, hard_limit_usd: 0}

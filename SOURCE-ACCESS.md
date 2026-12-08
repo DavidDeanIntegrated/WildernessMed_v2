@@ -1,0 +1,30 @@
+# Source access for the second edition
+
+Checked December 7, 2026 against the Wilderness Medical Society's CPG index, the journal or issuing body's article page, and the original project's local evidence inventory. This first pass covers the core WMS collection and selected papers for the chapters in production. The distinction that matters for review is whether a fresh reader receives the pertinent original passages, including table headings and footnotes, in a frozen request. A publisher page can be readable online while the local library holds only its abstract. [WMS index](https://www.wms.org/WMS/Research/WEM/Clinical-Practice-Guidelines.aspx)
+
+## WMS guidelines still needed as complete local copies
+
+Publisher text or paginated publication was visible for the following guidelines. A usable PDF or complete author manuscript, supplied privately, would close these acquisition gaps. Please keep publisher files out of the public repository. The items below are acquisition requests, not a claim that the papers are paywalled.
+
+| Guideline | Original source | What the inherited local library held |
+|---|---|---|
+| Care of Burns in the Wilderness | [2025 guideline](https://doi.org/10.1177/10806032251345768) | Bibliographic record |
+| Spinal Cord Protection | [2024 guideline](https://doi.org/10.1177/10806032241227232) | No matching full guideline identified |
+| Eye Injuries and Illnesses | [2024 guideline](https://doi.org/10.1177/10806032231223008) | Abstract |
+| Nonfreezing Cold Injuries and Warm Water Immersion Injuries | [2023 supplement](https://doi.org/10.1016/j.wem.2023.02.006) | Abstract. The guideline explicitly excludes chilblains, which requires separate evidence. |
+| Anaphylaxis | [2022 guideline](https://doi.org/10.1016/j.wem.2021.11.009) | No matching full guideline identified |
+| Tick-Borne Illness in the United States | [2021 guideline](https://doi.org/10.1016/j.wem.2021.09.001) | Abstract |
+| Exercise-Associated Hyponatremia | [2019 update, published 2020](https://doi.org/10.1016/j.wem.2019.11.003) | Abstract and a separate WMS summary. A third-party PDF link returned 404. The journal copy was readable online. |
+| Basic Wound Management | [2014 guideline](https://doi.org/10.1016/j.wem.2014.08.015) | No matching full guideline identified |
+
+The original library already holds full material for acute altitude illness, frostbite, accidental hypothermia, drowning, heat illness, lightning, avalanche, pit viper envenomation, acute pain, water treatment and search and rescue. The diabetes guideline is also available in an open full-text edition. These sources still need a chapter-specific currency and passage check. [Diabetes guideline](https://pmc.ncbi.nlm.nih.gov/articles/PMC7510348/) · [Water treatment guideline](https://pmc.ncbi.nlm.nih.gov/articles/PMC10961906/)
+
+## Other useful papers without a confirmed complete local copy
+
+| Paper | Where it would change the review |
+|---|---|
+| [ICAR MedCom, Helicopter Rescue at Very High Altitude, 2025](https://doi.org/10.1177/15578682251375408) | The library has the abstract. The full recommendations and their qualifications matter for crew capability, physiological limits and conditional rescue decisions. |
+| [NAEMSP, Traumatic Pneumothorax Care](https://doi.org/10.1080/10903127.2024.2416978) | The original store records metadata for this identifier. Obtain complete source text for comparison of stable and deteriorating patients before air transport. |
+| [Evidence-based guideline for air medical transportation of prehospital trauma patients](https://doi.org/10.3109/10903127.2013.844872) | The original store records metadata for this identifier. Use for its original selection criteria in the context of later regional systems guidance. |
+| [Parallel crossover trials of point-of-use water treatment adherence in Pakistan and Zambia](https://doi.org/10.1021/acs.est.8b00167) | The library holds the abstract. Useful for separating real-world adherence from laboratory disinfection performance. |
+| [Systematic review of chemical and UV microorganism disinfection performance](https://doi.org/10.1016/j.watres.2026.126294) | The library holds the abstract. Full organism-specific tables would support deeper comparison of device or disinfectant claims. |

@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+.env*
+.cache/
+runs/
+knowledge/evidence/
+*.pdf
+.DS_Store
+site/.astro/
+site/node_modules/
+site/dist/

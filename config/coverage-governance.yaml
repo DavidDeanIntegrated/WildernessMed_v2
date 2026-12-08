@@ -1,0 +1,30 @@
+# Coverage-contract governance (research-depth upgrade, Stage 2).
+#
+# The contract decides what a chapter promises to explain. The verifier decides
+# whether the chapter kept that promise. This file holds the policy for the one
+# place those two meet: a verifier CHALLENGE claiming the contract itself
+# missed something important.
+#
+# Every value here is deliberately on the conservative side, because the
+# failure modes are asymmetric. Wrongly accepting a challenge spends a research
+# round and widens a chapter's scope; wrongly rejecting one leaves an advisory
+# on the record for a human to read. The second is recoverable.
+
+enabled: true
+
+# A challenge scoring AT OR ABOVE this against an existing contract concept is
+# ruled ALREADY_COVERED. Set low on purpose: the burden is on the challenge to
+# show it is genuinely new, not on the contract to prove it is comprehensive.
+already_covered_threshold: 0.60
+
+# Below this, no existing concept is considered related at all. Between the two
+# thresholds a challenge is ruled NEEDS_HUMAN_REVIEW rather than guessed at.
+unrelated_threshold: 0.35
+
+# A challenge missing any mandatory justification field is INSUFFICIENT and
+# never starts research, whatever it scores.
+require_justification: true
+
+# Accepting a challenge records a CONTRACT_DEFICIENCY. It does NOT queue a
+# search: the contract is human-authored, so widening it is a human act.
+auto_research_on_deficiency: false

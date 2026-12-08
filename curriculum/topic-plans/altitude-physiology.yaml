@@ -1,0 +1,248 @@
+# Topic scope plan. GENERATED and PROVISIONAL unless approval.status says physician_approved.
+# Edit freely; the content digest (`wmed plan-topic <id>`) is the scope version a run freezes.
+schema_version: 1
+topic_id: altitude-physiology
+title: Hypobaric and Altitude Physiology
+family: mechanism
+audience: clinicians who need the physiology behind the clinical chapters that build on this one
+purpose: 'explain the physiological foundations needed to understand acclimatization and altitude illness: from
+  falling barometric pressure to inspired and alveolar oxygen, the ventilatory, acid-base, oxygen-transport, pulmonary-vascular
+  and cerebral responses, their time course and limits, exercise and sleep, and how these connect to clinical assessment
+  and the clinical altitude chapters'
+in_scope:
+- the physiological foundations listed in the required questions (campaign 2026-09-25 frozen checklist, docs/altitude-physiology-2026-09-25/SCOPE-CHECKLIST.md)
+- brief, supported explanatory links to the clinical altitude chapters
+out_of_scope:
+- 'related topics covered elsewhere: altitude-acclimatization'
+- AMS, HACE and HAPE treatment protocols and drug regimens (their own chapters)
+- ascent prescriptions, oxygen targets and evacuation thresholds
+- management of pre-existing disease at altitude
+- an exhaustive high-altitude medicine textbook
+required_questions:
+- id: Q1_inspired_oxygen
+  question: Why does inspired oxygen partial pressure fall at altitude although the oxygen fraction does not?
+  facets:
+    condition: &id001
+    - altitude
+    - hypobaric
+    - hypoxia
+    - hypoxic
+    - high altitude
+    relationship:
+    - barometric pressure
+    - inspired
+    - partial pressure
+    - fraction
+    - water vapour
+    - water vapor
+  required: true
+  safety_critical: false
+  note: ''
+- id: Q2_alveolar_oxygen
+  question: What sets alveolar oxygen pressure, and what does the alveolar gas equation assume?
+  facets:
+    condition: *id001
+    relationship:
+    - alveolar
+    - alveolar gas equation
+    - PAO2
+    - carbon dioxide
+    - respiratory quotient
+    - hyperventilation
+    - diffusion
+  required: true
+  safety_critical: false
+  note: ''
+- id: Q3_ventilation
+  question: How does ventilation respond to hypoxia, and over what time course?
+  facets:
+    condition: *id001
+    relationship:
+    - ventilation
+    - ventilatory
+    - carotid
+    - chemoreceptor
+    - hypoxic ventilatory response
+    - acclimatization
+  required: true
+  safety_critical: false
+  note: ''
+- id: Q4_acid_base
+  question: What happens to carbon dioxide and acid-base balance, and how do the kidneys compensate?
+  facets:
+    condition: *id001
+    relationship:
+    - carbon dioxide
+    - hypocapnia
+    - alkalosis
+    - bicarbonate
+    - renal
+    - kidney
+  required: true
+  safety_critical: false
+  note: ''
+- id: Q5_oxygen_transport
+  question: How are oxygen saturation, oxygen content and oxygen delivery related and defended at altitude?
+  facets:
+    condition: *id001
+    relationship:
+    - saturation
+    - oxygen content
+    - delivery
+    - hemoglobin
+    - haemoglobin
+    - erythropoietin
+    - plasma volume
+    - red cell
+  required: true
+  safety_critical: false
+  note: ''
+- id: Q6_hemoglobin_affinity
+  question: How does hemoglobin-oxygen affinity change, and over what time course?
+  facets:
+    condition: *id001
+    relationship:
+    - affinity
+    - 2,3-DPG
+    - 2,3-diphosphoglycerate
+    - P50
+    - dissociation curve
+  required: true
+  safety_critical: false
+  note: ''
+- id: Q7_pulmonary_vascular
+  question: How does the pulmonary circulation respond to hypoxia?
+  facets:
+    condition: *id001
+    relationship:
+    - pulmonary vasoconstriction
+    - pulmonary artery pressure
+    - pulmonary hypertension
+    - pulmonary circulation
+  required: true
+  safety_critical: false
+  note: ''
+- id: Q8_cerebral
+  question: How does the cerebral circulation respond, and which cerebral mechanisms of altitude illness are established
+    versus hypothesized?
+  facets:
+    condition: *id001
+    relationship:
+    - cerebral blood flow
+    - cerebral
+    - brain
+    - hypothesis
+    - hypothesized
+    - intracranial
+  required: true
+  safety_critical: false
+  note: ''
+- id: Q9_time_course_limits
+  question: What is the time course of acclimatization, and what are its limits?
+  facets:
+    condition: *id001
+    relationship:
+    - acclimatization
+    - hours
+    - days
+    - weeks
+    - time course
+    - limit
+    - incomplete
+  required: true
+  safety_critical: false
+  note: ''
+- id: Q10_exercise
+  question: What happens to exercise capacity at altitude, and why?
+  facets:
+    condition: *id001
+    relationship:
+    - exercise
+    - maximal oxygen uptake
+    - VO2max
+    - performance
+    - desaturation
+  required: true
+  safety_critical: false
+  note: ''
+- id: Q11_sleep
+  question: What happens to sleep and breathing during sleep at altitude?
+  facets:
+    condition: *id001
+    relationship:
+    - sleep
+    - periodic breathing
+    - apnea
+    - apnoea
+    - nocturnal
+  required: true
+  safety_critical: false
+  note: ''
+- id: Q12_clinical_links
+  question: How do these mechanisms connect to clinical assessment and the clinical altitude chapters?
+  facets:
+    condition: *id001
+    relationship:
+    - clinical
+    - assessment
+    - pulse oximetry
+    - SpO2
+    - acute mountain sickness
+    - high-altitude cerebral edema
+    - high-altitude pulmonary edema
+  required: true
+  safety_critical: false
+  note: ''
+- id: QU_uncertainty
+  question: Which parts of the physiology remain unsettled?
+  facets:
+    condition: *id001
+    relationship:
+    - unknown
+    - unresolved
+    - uncertain
+    - uncertainty
+    - controversy
+    - hypothesis
+    - not established
+    - unclear
+  required: false
+  safety_critical: false
+  note: ''
+clinically_consequential:
+- numeric physiological thresholds the clinical chapters rely on
+- direction of each causal relationship
+conditional_requirements: []
+optional_material:
+- study cohort demographics
+- measurement methodology
+- historical models
+accepted_uncertainty:
+- individual variability and unresolved mechanisms are stated, not resolved
+- where the reviewed sources do not settle a required point, the chapter says so plainly and names what differs
+expected_source_roles:
+- physiology reviews and primary human studies
+- the current clinical guideline where it states physiology
+review_requirements:
+- physician review of causal claims and any thresholds
+- scope approval of this plan before publication
+contract_id: null
+approval:
+  status: physician_approved
+  by: David Dean
+  'on': '2026-09-25'
+  note: 'Scope approved by David Dean on 2026-09-25 (decision D1, docs/altitude-physiology-2026-09-25/AUTHORIZATION-COMPLETION.md):
+    12 required questions plus the optional uncertainty question, including the brief clinical links in REVIEW-DECISIONS.md
+    section 2. This approves SCOPE only; it is not physician acceptance of any chapter text. Earlier record: Scope
+    revised 2026-09-25 on campaign branch campaign/altitude-physiology-2026-09-25 from David Dean''s campaign brief
+    (proposed scope, items 1-11); still provisional: not a physician approval record.'
+generated_from:
+  template: mechanism
+  curriculum:
+    domain: foundations
+    category: physiology
+    priority: high
+    difficulty: foundational
+    search_terms: []
+    expected_sources: []
+generated_at: '2026-09-17T04:40:10.932377+00:00'

@@ -1,0 +1,308 @@
+{
+  "altitude-acclimatization": {
+    "status": "original_publication",
+    "manuscript_sha256": "9a5c6765fef3b098e3052004ac4931c6de5584966e1799f8eb0e1a39e6634345",
+    "original_commit": "473fb675874f6aca82cde882ea0d9939ddc1a75a",
+    "original_path": "knowledge/reports/altitude-acclimatization.md",
+    "original_release_files": {
+      "knowledge/published/altitude-acclimatization/evidence-packet.json": "3e1e2834f9d22a08a04e7d80bf3d3f3fdda288d72d859ad44dc7db127c73dbc2",
+      "knowledge/published/altitude-acclimatization/final-acceptance.json": "cc48e5de606fb878cc630d9265d1a0e178224f961a8c237633d1216ee9814b7a",
+      "knowledge/published/altitude-acclimatization/verification-binding.json": "43a0d3c02dc571f2a41e6db8bbe063e7785ef54244b55f85276685926db126c4",
+      "knowledge/published/altitude-acclimatization/verification.json": "60c139f2adc57057f0307cff2049aaadfda02b5f8c1ba890a6e6139661e11f55"
+    }
+  },
+  "altitude-ams": {
+    "status": "original_publication",
+    "manuscript_sha256": "03c812769e42526c0d77b9dcb9e2493f4a5f8943f76452c68071db1854cbec35",
+    "original_commit": "473fb675874f6aca82cde882ea0d9939ddc1a75a",
+    "original_path": "knowledge/reports/altitude-ams.md",
+    "original_release_files": {
+      "knowledge/published/altitude-ams/evidence-packet.json": "65f0c1f76864baddefa31f427a22cb10874908bd23d8535357f578587c969f73",
+      "knowledge/published/altitude-ams/final-acceptance.json": "8813814c1d0e9a6f7084f0a14dab4470fb101dd0e0a1414530d473fbb6fa60a6",
+      "knowledge/published/altitude-ams/revisions/d196326fc7a5/evidence-packet.json": "d196326fc7a537f9b70c6d32203370b95dad95d162f61a65a0a2b9a6e9916468",
+      "knowledge/published/altitude-ams/revisions/d196326fc7a5/final-acceptance.json": "b2718596999eda5af06e7ea90c18f60069263cd073dcb68eb662611d88a9e6ff",
+      "knowledge/published/altitude-ams/revisions/d196326fc7a5/publication-revision.json": "250fd97d9bb4bfba7c5cdc4d72a0fd0db9f6ca78f5c3b7553ea4dad898e42874",
+      "knowledge/published/altitude-ams/revisions/d196326fc7a5/verification.json": "eb7c2087bb521cb474e3f458a88ded306f6aef0c72aecb0d6500aa4a806a23a9",
+      "knowledge/published/altitude-ams/verification-binding.json": "66891cb197ea4f757252f620a3d4cff1a4c64706db1723f4d206dc26f2a49e62",
+      "knowledge/published/altitude-ams/verification.json": "96060f406038a5454dcfcca0989b73d51592fbfebd8b4291c02fc032ef76d714"
+    }
+  },
+  "altitude-hape": {
+    "status": "original_publication",
+    "manuscript_sha256": "67efbd89a69c2bb8b6aec6fe2ebaadf9a65c888109cc65a36d5381529d656a3f",
+    "original_commit": "473fb675874f6aca82cde882ea0d9939ddc1a75a",
+    "original_path": "knowledge/reports/altitude-hape.md",
+    "original_release_files": {
+      "knowledge/published/altitude-hape/evidence-packet.json": "3190406b3d4ea375dc6800d51a91d780be4e4347fb8e4020303a129b99ca914b",
+      "knowledge/published/altitude-hape/final-acceptance.json": "83b8955f2fe97c2294d38ff89b5ad89977d63da4af2630cbd967a70392a57a9c",
+      "knowledge/published/altitude-hape/verification-binding.json": "dd3f7699b9c6b668639b10a150b0d29b8e04203c6e042226279b730b13caa526",
+      "knowledge/published/altitude-hape/verification.json": "d9815be9fdb4ecb095a30670e7501cd6b6e025faaafe9f131968991ee80a2d29"
+    }
+  },
+  "altitude-physiology": {
+    "status": "original_publication",
+    "manuscript_sha256": "51eb04c1dd49f482b152c9a86c436fe24849dd0ff1c0964ba71e469e6a7938af",
+    "original_commit": "473fb675874f6aca82cde882ea0d9939ddc1a75a",
+    "original_path": "knowledge/reports/altitude-physiology.md",
+    "original_release_files": {
+      "knowledge/published/altitude-physiology/evidence-packet.json": "f8be6af1ce2b0a0b8a41dd973c0cba0df61c6d0f13cc569a58406643e52c3500",
+      "knowledge/published/altitude-physiology/final-acceptance.json": "06c3a58f952bc0a0343e0c8007cc374939f62f28f9f2dd01fabc994d27ef4d89",
+      "knowledge/published/altitude-physiology/verification-binding.json": "71ddcadf9c36644f793379ebd0c88a1fb9e0aa302aa4caa2b4d1f0d310c8f1a6",
+      "knowledge/published/altitude-physiology/verification.json": "5712eea9df70aaed1ffd818bf24951c535b67f8c40fe3c6f6263e1a53992cbab"
+    }
+  },
+  "avalanche-rescue": {
+    "status": "original_publication",
+    "manuscript_sha256": "afeb57d142950ec16b31c6b95adb2f3994906cf5d40e3c0571ad641811137188",
+    "original_commit": "473fb675874f6aca82cde882ea0d9939ddc1a75a",
+    "original_path": "knowledge/reports/avalanche-rescue.md",
+    "original_release_files": {
+      "knowledge/published/avalanche-rescue/evidence-packet.json": "66f00a4e70951905f30bd5dad7c4c471035cae2dc17c0264de52557c48fa7151",
+      "knowledge/published/avalanche-rescue/final-acceptance.json": "775ac557da421f38a6b4da70f4ee0a8d4333dd982f598ecbe80b4b9f37015ea7",
+      "knowledge/published/avalanche-rescue/revisions/f771f9eab533/evidence-packet.json": "f771f9eab533a7d833626eb4446efd33c1ec88afafaeeec1ee66d98a7e56371e",
+      "knowledge/published/avalanche-rescue/revisions/f771f9eab533/publication-revision.json": "76190b31031629b33731a63fc07da9ab5a96e965510e51c631459e3a42dff810",
+      "knowledge/published/avalanche-rescue/revisions/f771f9eab533/verification-binding.json": "01868f85407105f30fb20f173d2f046dbf632f6139497d0346600311e74d7aef",
+      "knowledge/published/avalanche-rescue/revisions/f771f9eab533/verification.json": "a7ce9d317f9cb2f4bb91f630cb2b32b8ccaab3a8714626ce4794f47db1b6fda1",
+      "knowledge/published/avalanche-rescue/verification-binding.json": "b92edd9aa4cae091a6b87618295bcaf5e3df36f37752fdb7f3a8bdc33102d17d",
+      "knowledge/published/avalanche-rescue/verification.json": "8f817f52377d0ad8384fa334da9c5a37274430180b178cab564e52ad17f177fd"
+    }
+  },
+  "cold-frostbite": {
+    "status": "original_publication",
+    "manuscript_sha256": "fb7e9009eddf593556f38334a1db4ab842999afa70f6baaa3d0412fa5c224e14",
+    "original_commit": "473fb675874f6aca82cde882ea0d9939ddc1a75a",
+    "original_path": "knowledge/reports/cold-frostbite.md",
+    "original_release_files": {
+      "knowledge/published/cold-frostbite/evidence-packet.json": "d76cf0c80152b77bfd4679ab65ded04b9a375f311e86867e2b84e42e365835f1",
+      "knowledge/published/cold-frostbite/final-acceptance.json": "54651668d290789531173e037e9d3ad92ba8e320ad95dc01761d52f36c843f40",
+      "knowledge/published/cold-frostbite/verification-binding.json": "c9d8ccf6672d45ee739067d6c604aac4aa49a59e9588c5eec1282d06a619af32",
+      "knowledge/published/cold-frostbite/verification.json": "5ecad9313a05cc9d6d05ba4d59983e56b11ac89da7dbedac23afbe7c6f8b48a7"
+    }
+  },
+  "cold-hypothermia": {
+    "status": "original_publication",
+    "manuscript_sha256": "a5696ff2480a9e8fb1d9ed993bbad77ac22f1ebb5fc43b99d1d8e20da74069c2",
+    "original_commit": "473fb675874f6aca82cde882ea0d9939ddc1a75a",
+    "original_path": "knowledge/reports/cold-hypothermia.md",
+    "original_release_files": {
+      "knowledge/published/cold-hypothermia/evidence-packet.json": "659acf840e0675371cb1ff281321225abddb2211f43a99561c949780a43fbace",
+      "knowledge/published/cold-hypothermia/final-acceptance.json": "fe553fece28acf459e7a68b19a887a7ead1ff7985e2c929e7e7f036ebdedeea1",
+      "knowledge/published/cold-hypothermia/raw-verification.json": "a27a5f0b29ac3796cf9deba2a89ccfe3c63db63566c37e8142f952a4d7d26267",
+      "knowledge/published/cold-hypothermia/revisions/659acf840e06/evidence-packet.json": "659acf840e0675371cb1ff281321225abddb2211f43a99561c949780a43fbace",
+      "knowledge/published/cold-hypothermia/revisions/659acf840e06/final-acceptance.json": "fe553fece28acf459e7a68b19a887a7ead1ff7985e2c929e7e7f036ebdedeea1",
+      "knowledge/published/cold-hypothermia/revisions/659acf840e06/governance.json": "d261a3ce7d91657be4a11088fd350d69866a85ced4e93c5af542a4da080713bf",
+      "knowledge/published/cold-hypothermia/revisions/659acf840e06/manifest.json": "17ff4b9773b1f09fe75c6fe23de18ab58a3911a231a4f0da6a906590b325ed0f",
+      "knowledge/published/cold-hypothermia/revisions/659acf840e06/outcome.json": "60f4ad89110e2a88205695816dbca2e6a0a052d7201a31ccdb8640262e5fcfe4",
+      "knowledge/published/cold-hypothermia/revisions/659acf840e06/packet-reconciliation-audit.json": "0c93a2affeeb94b39a155aa35b52a139f133a1ff92d5e478ab124bc3762edfa3",
+      "knowledge/published/cold-hypothermia/revisions/6baa945e63ae/evidence-packet.json": "6baa945e63ae2ea4624d003630e4e283bb2bb89f794abe45a694e16eaebe3a98",
+      "knowledge/published/cold-hypothermia/revisions/6baa945e63ae/final-acceptance.json": "f2531c23bc88009ba8571ce49d06d39a75a0cc53835bec5c07e9ee48dfc50a38",
+      "knowledge/published/cold-hypothermia/revisions/6baa945e63ae/publication-revision.json": "5cd1536f36cdc6082e24979a6dee4590ad9360f52c2607146fb381864d899dda",
+      "knowledge/published/cold-hypothermia/revisions/6baa945e63ae/raw-verification.json": "a27a5f0b29ac3796cf9deba2a89ccfe3c63db63566c37e8142f952a4d7d26267",
+      "knowledge/published/cold-hypothermia/revisions/6baa945e63ae/verification.json": "e208880a4d76375deb5d2680592d88b93ed0b31687cd640dc489c30721f7ff46",
+      "knowledge/published/cold-hypothermia/verification.json": "e208880a4d76375deb5d2680592d88b93ed0b31687cd640dc489c30721f7ff46"
+    }
+  },
+  "diving-dcs": {
+    "status": "original_publication",
+    "manuscript_sha256": "90cfc09e994a8ce7aba852b8c90a830c558b03edbce0a260d5383619c0095fa7",
+    "original_commit": "473fb675874f6aca82cde882ea0d9939ddc1a75a",
+    "original_path": "knowledge/reports/diving-dcs.md",
+    "original_release_files": {
+      "knowledge/published/diving-dcs/evidence-packet.json": "c535b06d5064b1067e284484408008b2aebf7912aa409a2b6c6200e9e3828867",
+      "knowledge/published/diving-dcs/final-acceptance.json": "d894d045e78b1060f34df7e59fda8f72632d9ee97f0cad2fde40275c6e65a526",
+      "knowledge/published/diving-dcs/revisions/0178e6e31983/evidence-packet.json": "0178e6e319839ed33e549be34ac6e11592ec5da3ea1b0fb0823730db97b60f66",
+      "knowledge/published/diving-dcs/revisions/0178e6e31983/final-acceptance.json": "0e3e6fab55152b692518cc986bf02ba73a42cdca075c5d5a0329050bee679637",
+      "knowledge/published/diving-dcs/revisions/0178e6e31983/publication-revision.json": "5a7117cd25c00a87c619847be7abcaf5bd9350f758f08ac99b94d8cc1e6649ad",
+      "knowledge/published/diving-dcs/revisions/0178e6e31983/verification-binding.json": "1a8af98656ff8a6480d82d66d2d4ed28056ccd1a78301ed5ef94c7f761541b20",
+      "knowledge/published/diving-dcs/revisions/0178e6e31983/verification.json": "ccae506bcc9b12075fbc96946d8ea76f069ac3399976c1e80bd5b89f6892d565",
+      "knowledge/published/diving-dcs/verification-binding.json": "c162d1184397965e28943e92799712fcc6e5f9bfbc8c54bb84aca01b072dc8df",
+      "knowledge/published/diving-dcs/verification.json": "d81b738157c7be5813392a06b5425feed93963ab92722d9665a87bd017bc0bbf"
+    }
+  },
+  "drowning-submersion": {
+    "status": "original_publication",
+    "manuscript_sha256": "f77ab0f897726da4349034a8de4a82ff9fe254afa4963d843ca1e6a31eed8393",
+    "original_commit": "473fb675874f6aca82cde882ea0d9939ddc1a75a",
+    "original_path": "knowledge/reports/drowning-submersion.md",
+    "original_release_files": {
+      "knowledge/published/drowning-submersion/evidence-packet.json": "3002e0e29ae069ce1071fa4281b3fe5d8e83298601807a183313c13eef0db7a5",
+      "knowledge/published/drowning-submersion/final-acceptance.json": "705f1f3c08a728264ff547518b9eb6598e9f8c6c4bc6c5c8b985e44ab8143970",
+      "knowledge/published/drowning-submersion/verification-binding.json": "27dd9ab4e05dfd56810a1ee684263af030d1647408f02892ff111a1336fa6975",
+      "knowledge/published/drowning-submersion/verification.json": "1166d92dab4a02f3134aabd1c8a8d5a9ad7748ce333d9c251791cd41098101d4"
+    }
+  },
+  "evac-decision": {
+    "status": "original_publication",
+    "manuscript_sha256": "f04b2419f58a7bb03e9c758cf8e4ce4e81ee0c8d63b947b7afeba0faa676965f",
+    "original_commit": "473fb675874f6aca82cde882ea0d9939ddc1a75a",
+    "original_path": "knowledge/reports/evac-decision.md",
+    "original_release_files": {
+      "knowledge/published/evac-decision/evidence-packet.json": "926547960ea299f95de80a0c9ebac1641aeeebf8d7de90c8cbbaa07b0b7896eb",
+      "knowledge/published/evac-decision/final-acceptance.json": "5ec3469a96a75971835e2eee0c639ddb4259f16d8857936b859b32f0eed113c4",
+      "knowledge/published/evac-decision/verification-binding.json": "ee011b85b34694d45fc0bd8b5316fa52cd2f84b40087200856d7bc253354b807",
+      "knowledge/published/evac-decision/verification.json": "3b40fddc3630df1130e7b2f0a980e7a715cfdcb70091b0110f0b074dfad718b8"
+    }
+  },
+  "exercise-physiology": {
+    "status": "original_publication",
+    "manuscript_sha256": "6b82a0bd1ef0c5c27b2924d73200b9b1d8f6215bce318ad2e3c41ab4973d9505",
+    "original_commit": "473fb675874f6aca82cde882ea0d9939ddc1a75a",
+    "original_path": "knowledge/reports/exercise-physiology.md",
+    "original_release_files": {
+      "knowledge/published/exercise-physiology/evidence-packet.json": "7a65793797dcc584045b9b220596b34a936a8e2b331721aebed976daec7160a2",
+      "knowledge/published/exercise-physiology/final-acceptance.json": "d7362341075a71cbca177f4048c0c71513b1179cd2e42ff769358c1cc334ae1a",
+      "knowledge/published/exercise-physiology/verification-binding.json": "54bb4f8e4116d3b2f16f4a6351ceaee876746ce949e852f534cd65e9c160e2bb",
+      "knowledge/published/exercise-physiology/verification.json": "7f58b2a8101faec2f65f9f0b237a2b32f803ce6b177afadbaa66bf0970a19a57"
+    }
+  },
+  "gi-travelers-diarrhea": {
+    "status": "original_publication",
+    "manuscript_sha256": "e22f86d685216d81504ea35f2a8f356b7116b740f922aa947c908cb4d52eab5e",
+    "original_commit": "473fb675874f6aca82cde882ea0d9939ddc1a75a",
+    "original_path": "knowledge/reports/gi-travelers-diarrhea.md",
+    "original_release_files": {
+      "knowledge/published/gi-travelers-diarrhea/evidence-packet.json": "6426b9d32ff786a9178b016ed5b16d34b3dacbcc0a0bc84ac31564740acd4a02",
+      "knowledge/published/gi-travelers-diarrhea/final-acceptance.json": "cb72ff6187d8ac40cc26714458566329f305f8190c9e38c6d0fbce537164fb22",
+      "knowledge/published/gi-travelers-diarrhea/verification-binding.json": "c04d62150b29ffdb1c61117804798061dd1e4f83d91e64043ddb7a28cad51122",
+      "knowledge/published/gi-travelers-diarrhea/verification.json": "c823c324e2a781ccc370636b11c4ed8c253da7b9cab0d750764707e478590534"
+    }
+  },
+  "heat-acclimatization": {
+    "status": "original_publication",
+    "manuscript_sha256": "8a13b3cd507cf878d708e76b67f09e85bad003f036450a248ddd08725bc3d412",
+    "original_commit": "473fb675874f6aca82cde882ea0d9939ddc1a75a",
+    "original_path": "knowledge/reports/heat-acclimatization.md",
+    "original_release_files": {
+      "knowledge/published/heat-acclimatization/evidence-packet.json": "cacfd345f5bf0ae2ca58f333a26d136be1fa3417a307426be2dfe860d076a556",
+      "knowledge/published/heat-acclimatization/final-acceptance.json": "7a238bed0f0d554c34dbc01c9d4aa24adf15fd06ec4aca638955a0aac4cc719a",
+      "knowledge/published/heat-acclimatization/verification-binding.json": "95530eb5ab12b50526aad56cdd1e62c7ae3660c0f6376ea07bc1dc9ba62efdce",
+      "knowledge/published/heat-acclimatization/verification.json": "cc052df02db63ebb1f15a0ca52050b7ab59cab48b6737e487d7e4c270806f692"
+    }
+  },
+  "heat-illness": {
+    "status": "original_publication",
+    "manuscript_sha256": "560d327d3569d424bfb1d6eeb8876d5eb1bd5831022e05a61d949a2acd893ff1",
+    "original_commit": "473fb675874f6aca82cde882ea0d9939ddc1a75a",
+    "original_path": "knowledge/reports/heat-illness.md",
+    "original_release_files": {
+      "knowledge/published/heat-illness/evidence-packet.json": "44d090a078ad229d7447a858a7e58163bf34fc3cba8ee1c56d72223133f66418",
+      "knowledge/published/heat-illness/final-acceptance.json": "b59c9642427da8a7e634f35a088b297018db00cc3283ea1ca058489cf16fffef",
+      "knowledge/published/heat-illness/verification-binding.json": "5b8e85e3d20a50748dfc2a11943d2960b8553236bc80793c4e44d7a0b4938af6",
+      "knowledge/published/heat-illness/verification.json": "24c9da1399d010f263f91d04d14eefafd6b06e513d8a1958345e62a299c2a94d"
+    }
+  },
+  "human-factors": {
+    "status": "original_publication",
+    "manuscript_sha256": "e3b073946c79792fde8a5387ab977cdd9b540a232e96f61af28972d22058714b",
+    "original_commit": "473fb675874f6aca82cde882ea0d9939ddc1a75a",
+    "original_path": "knowledge/reports/human-factors.md",
+    "original_release_files": {
+      "knowledge/published/human-factors/evidence-packet.json": "96549906c889038434c26cf248f883d6701f9a025a2b050e1b26edd5ea51e7d9",
+      "knowledge/published/human-factors/final-acceptance.json": "393e9be4b04bd0b53831c8472faa80d4e323c3512ff382a1e8ce9b65d5e871d3",
+      "knowledge/published/human-factors/verification-binding.json": "3830eae2905d2706959125e417d9d8e108eac9300a146ee651e9a3557b7b6ddc",
+      "knowledge/published/human-factors/verification.json": "e240ffeb722c6e73b46b7c227ef38596a5e329d46a05c9b1191506121fda59ab"
+    }
+  },
+  "lightning-injury": {
+    "status": "original_publication",
+    "manuscript_sha256": "6e4b653ba4aa2aafa8b0f37ea394be690961b3550df43c1458e6978d9061d01f",
+    "original_commit": "473fb675874f6aca82cde882ea0d9939ddc1a75a",
+    "original_path": "knowledge/reports/lightning-injury.md",
+    "original_release_files": {
+      "knowledge/published/lightning-injury/evidence-packet.json": "c11d71941b0c56e5922faa6cb2180a9dbc8dd5924090fc2c388b18c492a74f5c",
+      "knowledge/published/lightning-injury/final-acceptance.json": "35bd1f12b65f23f81d841e86c23d917fbd5a8bd70dec551a630d43359a7a35fa",
+      "knowledge/published/lightning-injury/revisions/36bb29959a42/evidence-packet.json": "36bb29959a4243010172a4aae4189bb610f24cf4fcfdffc2636d12126830622f",
+      "knowledge/published/lightning-injury/revisions/36bb29959a42/publication-revision.json": "36754bbd2d8f8cb596d0b7fee23c254dc1a10ded6ef39ee54187481544b3322c",
+      "knowledge/published/lightning-injury/revisions/36bb29959a42/verification-binding.json": "334b55c10a3cdc06c5fd88ed7ace8990a0f465d5db356ff95d04e17dff475c16",
+      "knowledge/published/lightning-injury/revisions/36bb29959a42/verification.json": "5e86a6990767ae4d3c850968591b3b6a93e8a6d097dd2bf954477b663283f164",
+      "knowledge/published/lightning-injury/verification-binding.json": "b0ea8728f35fc3de71d5a8df562fc09ed9da8cad761d5c8a04e05a910afb0179",
+      "knowledge/published/lightning-injury/verification.json": "d050bac943c50469dca8241afcfefd3f335b72d7a5c86216d52fac6933c21853"
+    }
+  },
+  "nutrition-energy": {
+    "status": "original_publication",
+    "manuscript_sha256": "b13b2f2fa2c9d1cf35d21d84900dbd8ac8504f769d753463b72c699da1a043ec",
+    "original_commit": "473fb675874f6aca82cde882ea0d9939ddc1a75a",
+    "original_path": "knowledge/reports/nutrition-energy.md",
+    "original_release_files": {
+      "knowledge/published/nutrition-energy/evidence-packet.json": "36c860f18a2b921edd1ba636022eaacf0a5f206169449cd77e33f59efca67a10",
+      "knowledge/published/nutrition-energy/final-acceptance.json": "fb7a76eda896e9d0609569f0df922d955ed3ff45e24598b646ad89851126e259",
+      "knowledge/published/nutrition-energy/verification-binding.json": "64d7a01a930cb87eb976e3848ed8cb34904bf325d5cdb343c69c1fca382b25a1",
+      "knowledge/published/nutrition-energy/verification.json": "a8a9ca0abff6841f8039570890b54b45f40d958b785f09f2cc6a9b43045bc096"
+    }
+  },
+  "risk-assessment": {
+    "status": "original_publication",
+    "manuscript_sha256": "039a15afb1b509719f14123d08879366df250c041092d36d4981d7538c753d1f",
+    "original_commit": "473fb675874f6aca82cde882ea0d9939ddc1a75a",
+    "original_path": "knowledge/reports/risk-assessment.md",
+    "original_release_files": {
+      "knowledge/published/risk-assessment/evidence-packet.json": "7fd61d44824e4cb8806264154315b262151a2dbdb9ea13ef67920447d17cf444",
+      "knowledge/published/risk-assessment/final-acceptance.json": "f1431911042c5bcd9c02faaa2fd5dc75b63f0f93e332c64e36f634ec6a4a759e",
+      "knowledge/published/risk-assessment/verification-binding.json": "bec3f8ed6752bff4de9f41e5394b2648a231905d3e611a7817d2f0a0e79e0ee6",
+      "knowledge/published/risk-assessment/verification.json": "ec014ef1d81a3af2bcdb4ad03bfe46b7366fe3eb17be7a57c0ca6ce311c28781"
+    }
+  },
+  "thermoregulation": {
+    "status": "original_publication",
+    "manuscript_sha256": "508fe37eeed1b757c38bef44600ff82a313c9b72f75a2b95d11643c6bcc98a4a",
+    "original_commit": "473fb675874f6aca82cde882ea0d9939ddc1a75a",
+    "original_path": "knowledge/reports/thermoregulation.md",
+    "original_release_files": {
+      "knowledge/published/thermoregulation/evidence-packet.json": "a4c6b58e724551c714dd97754912a4ae01d04e7b8264f502f0f9ae245f8e31be",
+      "knowledge/published/thermoregulation/final-acceptance.json": "26e98f6d226794cafa2455864ac429167dcd18afe83df3a5a47a028864231d1a",
+      "knowledge/published/thermoregulation/verification-binding.json": "8a4fe407165c9701dc72571b61add483cb57ea8054816ffb3cd6951594209284",
+      "knowledge/published/thermoregulation/verification.json": "fdd6de1b43305424ebe155b71bf7d0907fd9eff3af3c8cee69a9a3dc01045e87"
+    }
+  },
+  "tox-pit-viper": {
+    "status": "original_publication",
+    "manuscript_sha256": "caf728d704e66cfae12b3952c604b5e156de2f3fcd7d16b349c4159a7c4f5bff",
+    "original_commit": "473fb675874f6aca82cde882ea0d9939ddc1a75a",
+    "original_path": "knowledge/reports/tox-pit-viper.md",
+    "original_release_files": {
+      "knowledge/published/tox-pit-viper/evidence-packet.json": "c48b36146e5f55f9135768aad39052847d2c53babc0f7ec262a0c6768cfadcd7",
+      "knowledge/published/tox-pit-viper/final-acceptance.json": "b0fc54a6b5aab07c06e012535c03d316a863906370f4f4e680ad1811e56946f6",
+      "knowledge/published/tox-pit-viper/verification-binding.json": "23db728d7c0d22024105e752ec761136c90a4b1772b5a69b587c54118a4e2de5",
+      "knowledge/published/tox-pit-viper/verification.json": "4118244867fffe587eeb13e5820ba75a5a00af9a9518cdb6a7518964660539fc"
+    }
+  },
+  "trauma-head": {
+    "status": "original_publication",
+    "manuscript_sha256": "fb3c46c9c0564806a60cf24ecd5f12986c7cbf2be73c4d20893b97fe48f5b9a5",
+    "original_commit": "473fb675874f6aca82cde882ea0d9939ddc1a75a",
+    "original_path": "knowledge/reports/trauma-head.md",
+    "original_release_files": {
+      "knowledge/published/trauma-head/evidence-packet.json": "510a4883e64e4f4df47a6a03d11553f02c3b982d06cd693ea8ea83bd69e07a74",
+      "knowledge/published/trauma-head/final-acceptance.json": "2338c1d12bbe70deb24261f09d57659f0e05bdac546637d11f97ea611860ef33",
+      "knowledge/published/trauma-head/verification-binding.json": "b2e68d9f4dce78358e5858f97e6bda859ca1dd20b11204169935ee242767a193",
+      "knowledge/published/trauma-head/verification.json": "dcd575599261bfefad3e82d8782668222b8019bebe4cbdb66f14fa722683313e"
+    }
+  },
+  "trauma-shock": {
+    "status": "original_publication",
+    "manuscript_sha256": "da9536eef45ad47ff03fcf161f9e570662c2fcafb9ab9af58505a7a9a15c3c83",
+    "original_commit": "473fb675874f6aca82cde882ea0d9939ddc1a75a",
+    "original_path": "knowledge/reports/trauma-shock.md",
+    "original_release_files": {
+      "knowledge/published/trauma-shock/evidence-packet.json": "9bb1eedde891dfe0da053ea16031e29f6be6aebed56be08e99e985a23bac097e",
+      "knowledge/published/trauma-shock/final-acceptance.json": "d848fe331455352babf3b562e5ec3da6a63c46216c1149a575a2c9355d4a7748",
+      "knowledge/published/trauma-shock/revisions/d161946885ea/evidence-packet.json": "d161946885eac9df5baf7dcba9a34ecaf87b03abe455840491960b37b9fef175",
+      "knowledge/published/trauma-shock/revisions/d161946885ea/final-acceptance.json": "1f16447ca98cf069b1c200e24d7c4b6bbe0365c417fa16d263c3119604eb36f4",
+      "knowledge/published/trauma-shock/revisions/d161946885ea/publication-revision.json": "6c8c0b6afa7993483cdb4a2140dee3100a70571edb8c4ba4166dd60088c01dd0",
+      "knowledge/published/trauma-shock/revisions/d161946885ea/verification-binding.json": "b2a1761a8b4316c8fbbf1f1328400d53660a0153d6f7a909ccde716464e78732",
+      "knowledge/published/trauma-shock/revisions/d161946885ea/verification.json": "0ad81c68efad6e09051d488476020574381ce1bd1cab9882d0732732ff32dcd5",
+      "knowledge/published/trauma-shock/verification-binding.json": "4264598d6ebdcc5d90f9f6be3c100af3c100a0585be6eae1b7e2b04a5a8f36ee",
+      "knowledge/published/trauma-shock/verification.json": "789406e0a2e3f7e97cfe96d2ea584adc3d2aaef3c95c792b95c7d321fa54f7fb"
+    }
+  },
+  "altitude-preexisting": {
+    "status": "needs_physician_review",
+    "manuscript_sha256": "12798c54243d71ea897167a199c51bbbe15f242b73e2c3395a005e20e92e81c7",
+    "request": "53c305defb76c9c435c9bff32cd0a2c0c55c4e0d78e9950de25dada1e1735b99",
+    "reading": "a396d1085098e245cb816ade50348fa2143926c883bd705e346e4587ec6cb57d",
+    "packet_sha256": "02767bc00087e544bc34fe5442f82c1c74b8f636528506126285745f16fed57a",
+    "whole_chapter_comparisons": 40,
+    "independent_comparisons": 61
+  }
+}

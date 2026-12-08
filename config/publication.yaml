@@ -1,0 +1,7 @@
+# Publication system knobs (spec §22, §32, §41).
+# Cycle cap raised 2 -> 6 on 2026-08-27 from first live convergence data: the
+# fresh-context verifier surfaces new (real) precision issues each pass with
+# falling severity, so first-chapter convergence takes ~5 cycles. The cap
+# bounds the AUTOMATED loop; it never loosens the gate.
+max_revision_cycles: 6   # Sol revise->reverify attempts before quarantine
+git_commit: true         # commit each successful publication (spec §41)

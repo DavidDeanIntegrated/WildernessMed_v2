@@ -1,0 +1,778 @@
+{
+  "topic_id": "altitude-preexisting",
+  "generated_at": "2026-12-07T10:00:00Z",
+  "evidence_through": "2026-12-07",
+  "sources": [
+    {
+      "source_id": "web-fe0e783292de",
+      "type": "official public health travel handbook",
+      "evidence_tier": 3,
+      "note": "CDC Yellow Book online chapter, Preexisting medical conditions, original three-column Table 3.5.3 and accompanying condition-specific text. Checked against the official page December 7, 2026."
+    },
+    {
+      "source_id": "doi-10-1161-jaha-121-023225",
+      "type": "American Heart Association scientific statement",
+      "evidence_tier": 2,
+      "note": "Cornwell et al., 2021. Original scientific statement checked against the AHA page December 7, 2026. Its scope is exercise with cardiovascular disease; competitive-athlete guidance is a separate population."
+    },
+    {
+      "source_id": "doi-10-1001-jamanetworkopen-2020-7940",
+      "type": "randomized placebo-controlled crossover trial",
+      "evidence_tier": 2,
+      "note": "Tan et al., JAMA Network Open 2020. Complete primary study, design, outcomes and exclusions checked December 7, 2026."
+    },
+    {
+      "source_id": "aha-heart-attack-warning-signs",
+      "type": "issuing organization emergency guidance, excerpt",
+      "evidence_tier": 3,
+      "note": "AHA Quick Facts: emergency contact instruction checked December 7, 2026. Only the verbatim Quick Facts excerpt is in the evidence store."
+    }
+  ],
+  "claims": [
+    {
+      "id": "P01",
+      "claim": "Optimize treatment and establish clinical stability before departure. Make a plan for a flare at altitude.",
+      "source_ids": [
+        "web-fe0e783292de"
+      ],
+      "category": "prevention",
+      "evidence_strength": "CDC, Preexisting medical conditions.",
+      "confidence": "moderate",
+      "wilderness_specific": true,
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "web-fe0e783292de"
+      ]
+    },
+    {
+      "id": "P02",
+      "claim": "Even if controlled, coronary or chronic lung disease, baseline hypoxemia, obstructive sleep apnea and sickle cell trait each warrant consultation with an altitude-experienced physician.",
+      "source_ids": [
+        "web-fe0e783292de"
+      ],
+      "category": "prevention",
+      "evidence_strength": "CDC, Preexisting medical conditions, narrative above Table 3.5.3.",
+      "confidence": "moderate",
+      "wilderness_specific": true,
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "web-fe0e783292de"
+      ]
+    },
+    {
+      "id": "P03",
+      "claim": "Defer high-altitude travel for unstable angina, decompensated heart failure, severe COPD, unstable or poorly controlled asthma, or sickle cell anemia.",
+      "source_ids": [
+        "web-fe0e783292de"
+      ],
+      "category": "prevention",
+      "evidence_strength": "CDC Table 3.5.3, Contraindications column. Selected examples.",
+      "confidence": "moderate",
+      "wilderness_specific": true,
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "web-fe0e783292de"
+      ]
+    },
+    {
+      "id": "P04",
+      "claim": "CDC lists myocardial infarction or stroke less than 90 days before ascent as a contraindication. Reaching that interval does not establish fitness for a particular trek.",
+      "source_ids": [
+        "web-fe0e783292de"
+      ],
+      "category": "prevention",
+      "evidence_strength": "CDC Table 3.5.3. The boundary is strict. Clinical stability and consultation still apply.",
+      "confidence": "moderate",
+      "wilderness_specific": true,
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "web-fe0e783292de"
+      ]
+    },
+    {
+      "id": "P05",
+      "claim": "Stable angina, compensated heart failure and moderate COPD warrant caution and an individualized plan.",
+      "source_ids": [
+        "web-fe0e783292de"
+      ],
+      "category": "prevention",
+      "evidence_strength": "CDC Table 3.5.3, Caution Required, plus pretravel consultation narrative.",
+      "confidence": "moderate",
+      "wilderness_specific": true,
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "web-fe0e783292de"
+      ]
+    },
+    {
+      "id": "P06",
+      "claim": "For severe obstructive sleep apnea, advise against high-altitude travel unless the traveler will receive supplemental oxygen in addition to using CPAP.",
+      "source_ids": [
+        "web-fe0e783292de"
+      ],
+      "category": "prevention",
+      "evidence_strength": "CDC, Obstructive sleep apnea. CPAP is continuous positive airway pressure.",
+      "confidence": "moderate",
+      "wilderness_specific": true,
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "web-fe0e783292de"
+      ]
+    },
+    {
+      "id": "P07",
+      "claim": "With diabetes, monitor blood glucose closely. Before strenuous activity at altitude, confirm the traveler is accustomed to exercise. Check the meter’s operating altitude.",
+      "source_ids": [
+        "web-fe0e783292de"
+      ],
+      "category": "prevention",
+      "evidence_strength": "CDC, Diabetes mellitus. Checking device specifications applies the stated limitation of glucometers.",
+      "confidence": "moderate",
+      "wilderness_specific": true,
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "web-fe0e783292de"
+      ]
+    },
+    {
+      "id": "P08",
+      "claim": "Agree on the workload, sleeping locations, route to medical care and triggers for descent before leaving.",
+      "source_ids": [
+        "doi-10-1161-jaha-121-023225",
+        "web-fe0e783292de"
+      ],
+      "category": "prevention",
+      "evidence_strength": "AHA pretravel assessment and planning; CDC ascent and management planning.",
+      "confidence": "moderate",
+      "wilderness_specific": true,
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "doi-10-1161-jaha-121-023225",
+        "web-fe0e783292de"
+      ]
+    },
+    {
+      "id": "P09",
+      "claim": "With symptoms of altitude illness, do not ascend to sleep higher. Descend if symptoms worsen despite rest or treatment at the same elevation.",
+      "source_ids": [
+        "web-fe0e783292de"
+      ],
+      "category": "evacuation",
+      "evidence_strength": "CDC, Preventing severe altitude illness or death; for mild illness, prevention of deterioration.",
+      "confidence": "moderate",
+      "wilderness_specific": true,
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "web-fe0e783292de"
+      ]
+    },
+    {
+      "id": "P10",
+      "claim": "For suspected heart attack, activate emergency medical services immediately. In remote terrain, use the planned rescue contact.",
+      "source_ids": [
+        "aha-heart-attack-warning-signs",
+        "doi-10-1161-jaha-121-023225"
+      ],
+      "category": "evacuation",
+      "evidence_strength": "AHA Warning Signs, Quick Facts; remote implementation of AHA cardiovascular statement evacuation planning.",
+      "confidence": "moderate",
+      "wilderness_specific": true,
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "aha-heart-attack-warning-signs",
+        "doi-10-1161-jaha-121-023225"
+      ]
+    },
+    {
+      "id": "P11",
+      "claim": "CDC lists mild pulmonary hypertension under caution and pulmonary artery systolic pressure above 60 mm Hg under contraindications. Other values require individualized assessment.",
+      "source_ids": [
+        "web-fe0e783292de"
+      ],
+      "category": "prevention",
+      "evidence_strength": "CDC Table 3.5.3. Systolic pulmonary artery pressure, not mean pressure or systemic blood pressure.",
+      "confidence": "moderate",
+      "wilderness_specific": true,
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "web-fe0e783292de"
+      ]
+    },
+    {
+      "id": "P12",
+      "claim": "Sickle cell trait calls for an altitude-experienced consultation and a management plan. CDC lists sickle cell anemia as a contraindication.",
+      "source_ids": [
+        "web-fe0e783292de"
+      ],
+      "category": "prevention",
+      "evidence_strength": "CDC preexisting conditions and Table 3.5.3. Distinct entries.",
+      "confidence": "moderate",
+      "wilderness_specific": true,
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "web-fe0e783292de"
+      ]
+    },
+    {
+      "id": "P13",
+      "claim": "Well-controlled asthma, mild COPD, controlled hypertension and diabetes are examples in the likely-no-extra-risk column. This designation does not replace pretravel review of the person and itinerary.",
+      "source_ids": [
+        "web-fe0e783292de"
+      ],
+      "category": "prevention",
+      "evidence_strength": "CDC Table 3.5.3 and accompanying narrative.",
+      "confidence": "moderate",
+      "wilderness_specific": true,
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "web-fe0e783292de"
+      ]
+    },
+    {
+      "id": "P14",
+      "claim": "A long climb with a pack may exceed the reserve of someone who manages daily activities at home. Matching exertion to baseline function and planning evacuation are part of shared decision-making.",
+      "source_ids": [
+        "doi-10-1161-jaha-121-023225"
+      ],
+      "category": "prevention",
+      "evidence_strength": "AHA clinical implications, physiologic reserve and pretravel assessment.",
+      "confidence": "moderate",
+      "wilderness_specific": true,
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "doi-10-1161-jaha-121-023225"
+      ]
+    },
+    {
+      "id": "P15",
+      "claim": "Altitude illness may precipitate diabetic ketoacidosis. Acetazolamide can complicate treatment of ketoacidosis.",
+      "source_ids": [
+        "web-fe0e783292de"
+      ],
+      "category": "diagnosis",
+      "evidence_strength": "CDC, Diabetes mellitus. This is a medication safety consideration, not a prescribing regimen.",
+      "confidence": "moderate",
+      "wilderness_specific": true,
+      "recommendation": null,
+      "recommendation_source_ids": []
+    },
+    {
+      "id": "P16",
+      "claim": "With mild to moderate obstructive sleep apnea and no hypoxemia at home, some travelers may do well without CPAP at altitude. Individualize the sleep plan, including equipment power and oxygen supply.",
+      "source_ids": [
+        "web-fe0e783292de"
+      ],
+      "category": "prevention",
+      "evidence_strength": "CDC, Obstructive sleep apnea and preexisting disorders. Power and supply are feasibility checks.",
+      "confidence": "moderate",
+      "wilderness_specific": true,
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "web-fe0e783292de"
+      ]
+    },
+    {
+      "id": "P17",
+      "claim": "Nocturnal oxygen improved overnight oxygenation and sleep-disordered breathing in selected lowland adults with COPD during short mountain-hotel stays.",
+      "source_ids": [
+        "doi-10-1001-jamanetworkopen-2020-7940"
+      ],
+      "category": "other",
+      "evidence_strength": "Tan et al., randomized crossover trial, Results. This is a study outcome.",
+      "confidence": "moderate",
+      "wilderness_specific": true,
+      "recommendation": null,
+      "recommendation_source_ids": []
+    },
+    {
+      "id": "P18",
+      "claim": "CDC distinguishes stable coronary disease after revascularization from unstable angina and a recent infarction. Revascularization alone cannot clear someone with active symptoms.",
+      "source_ids": [
+        "web-fe0e783292de",
+        "doi-10-1161-jaha-121-023225"
+      ],
+      "category": "prevention",
+      "evidence_strength": "CDC Table 3.5.3 and stability requirement; AHA CAD studies of selected stable patients.",
+      "confidence": "moderate",
+      "wilderness_specific": true,
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "web-fe0e783292de",
+        "doi-10-1161-jaha-121-023225"
+      ]
+    },
+    {
+      "id": "P19",
+      "claim": "A new loss of exercise capacity, cough or breathlessness at rest following ascent warrants assessment for high-altitude pulmonary edema as well as cardiac or pulmonary disease.",
+      "source_ids": [
+        "web-fe0e783292de",
+        "doi-10-1161-jaha-121-023225"
+      ],
+      "category": "diagnosis",
+      "evidence_strength": "CDC HAPE presentation and differential; AHA exercise risk.",
+      "confidence": "moderate",
+      "wilderness_specific": true,
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "web-fe0e783292de",
+        "doi-10-1161-jaha-121-023225"
+      ]
+    },
+    {
+      "id": "P20",
+      "claim": "If high-altitude pulmonary edema is suspected on a remote trek, start urgent descent with minimal exertion and give oxygen if available. If immediate descent is impossible, use oxygen or a portable hyperbaric chamber if available while arranging descent.",
+      "source_ids": [
+        "web-fe0e783292de"
+      ],
+      "category": "evacuation",
+      "evidence_strength": "CDC High-altitude pulmonary edema, Treatment; remote setting.",
+      "confidence": "moderate",
+      "wilderness_specific": true,
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "web-fe0e783292de"
+      ]
+    },
+    {
+      "id": "P21",
+      "claim": "On a remote trek, suspect high-altitude cerebral edema with new ataxia or confusion after ascent. Start urgent assisted descent with dexamethasone and supplemental oxygen if available. If descent is infeasible, give dexamethasone with oxygen or a portable hyperbaric chamber if available.",
+      "source_ids": [
+        "web-fe0e783292de"
+      ],
+      "category": "evacuation",
+      "evidence_strength": "CDC HACE recognition and remote-treatment paragraph.",
+      "confidence": "moderate",
+      "wilderness_specific": true,
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "web-fe0e783292de"
+      ]
+    },
+    {
+      "id": "P22",
+      "claim": "A lower first camp or a less demanding route can change the exposure. Neither corrects an unstable underlying condition.",
+      "source_ids": [
+        "web-fe0e783292de",
+        "doi-10-1161-jaha-121-023225"
+      ],
+      "category": "prevention",
+      "evidence_strength": "Practical application of CDC stability and gradual ascent and AHA workload planning.",
+      "confidence": "moderate",
+      "wilderness_specific": true,
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "web-fe0e783292de",
+        "doi-10-1161-jaha-121-023225"
+      ]
+    },
+    {
+      "id": "P23",
+      "claim": "Confirm maternal health and a low-risk pregnancy before altitude travel. CDC lists high-risk pregnancy as a contraindication. Discuss the difficulty of reaching obstetric care from a remote camp.",
+      "source_ids": [
+        "web-fe0e783292de"
+      ],
+      "category": "prevention",
+      "evidence_strength": "CDC Pregnancy text and Table 3.5.3.",
+      "confidence": "moderate",
+      "wilderness_specific": true,
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "web-fe0e783292de"
+      ]
+    },
+    {
+      "id": "P24",
+      "claim": "CDC suggests a prudent upper sleeping elevation of 3,050 m during pregnancy. This is precautionary advice; the source describes limited evidence for brief exposure.",
+      "source_ids": [
+        "web-fe0e783292de"
+      ],
+      "category": "prevention",
+      "evidence_strength": "CDC, Pregnancy paragraph. Applies to sleeping altitude.",
+      "confidence": "moderate",
+      "wilderness_specific": true,
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "web-fe0e783292de"
+      ]
+    },
+    {
+      "id": "P25",
+      "category": "prevention",
+      "claim": "Establish the traveler’s usual symptoms before the trip so the group can recognize a change at altitude.",
+      "source_ids": [
+        "web-fe0e783292de",
+        "doi-10-1161-jaha-121-023225"
+      ],
+      "confidence": "moderate",
+      "evidence_strength": "Practical application of CDC stability and AHA pretravel functional assessment.",
+      "wilderness_specific": true
+    },
+    {
+      "id": "P26",
+      "claim": "After acute coronary syndrome, the AHA advises delaying altitude travel at least 4 weeks after an uncomplicated event and 3 months after a complicated event.",
+      "category": "prevention",
+      "source_ids": [
+        "doi-10-1161-jaha-121-023225"
+      ],
+      "evidence_strength": "AHA Arrhythmias and SCD at Altitude, post-ACS travel delay including ACS without infarction.",
+      "confidence": "moderate",
+      "wilderness_specific": true,
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "doi-10-1161-jaha-121-023225"
+      ]
+    },
+    {
+      "id": "P27",
+      "claim": "For stable coronary disease, use gradual ascent and increase workload gradually as the traveler acclimatizes.",
+      "category": "prevention",
+      "source_ids": [
+        "doi-10-1161-jaha-121-023225"
+      ],
+      "evidence_strength": "AHA clinical implications and pretravel recommendations for coronary artery disease.",
+      "confidence": "moderate",
+      "wilderness_specific": true,
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "doi-10-1161-jaha-121-023225"
+      ]
+    },
+    {
+      "id": "P28",
+      "claim": "CDC advises acetazolamide for travelers with sleep-disordered breathing planning altitude travel. The AHA advises considering acetazolamide for obstructive sleep apnea at altitude.",
+      "category": "prevention",
+      "source_ids": [
+        "web-fe0e783292de",
+        "doi-10-1161-jaha-121-023225"
+      ],
+      "evidence_strength": "CDC Obstructive sleep apnea and AHA sleep apnea discussion. Each issuer’s wording applies to its stated group.",
+      "confidence": "moderate",
+      "wilderness_specific": true,
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "web-fe0e783292de",
+        "doi-10-1161-jaha-121-023225"
+      ]
+    },
+    {
+      "id": "P29",
+      "category": "prevention",
+      "claim": "The prescriber reviews contraindications and selects any regimen before departure.",
+      "source_ids": [
+        "web-fe0e783292de"
+      ],
+      "evidence_strength": "Application of pretravel physician consultation and CDC acetazolamide precautions; no field dosing protocol.",
+      "confidence": "moderate",
+      "wilderness_specific": true
+    },
+    {
+      "id": "P30",
+      "claim": "For uncomplicated myocardial infarction the CDC and AHA intervals overlap and can differ. The two issuers do not set a common minimum interval.",
+      "category": "other",
+      "source_ids": [
+        "web-fe0e783292de",
+        "doi-10-1161-jaha-121-023225"
+      ],
+      "evidence_strength": "Comparison by the chapter author of CDC Table 3.5.3 and AHA Arrhythmias and SCD at Altitude. Neither issuer adjudicates the overlap.",
+      "confidence": "moderate",
+      "wilderness_specific": true,
+      "recommendation": null,
+      "recommendation_source_ids": []
+    },
+    {
+      "id": "P31",
+      "claim": "After recent ascent, new headache with nausea, dizziness or fatigue suggests acute mountain sickness (AMS). Headache is occasionally absent. If symptoms first appear after 3 days at altitude without further ascent, do not attribute them to AMS.",
+      "source_ids": [
+        "web-fe0e783292de"
+      ],
+      "category": "diagnosis",
+      "confidence": "moderate",
+      "evidence_strength": "CDC acute mountain sickness, clinical presentation and variants.",
+      "wilderness_specific": true,
+      "recommendation": null,
+      "recommendation_source_ids": []
+    },
+    {
+      "id": "P32",
+      "claim": "After ascent, disproportionate exertional breathlessness, new cough or reduced exercise performance can signal high-altitude pulmonary edema before breathlessness at rest. Consider cardiac and lung disease as well.",
+      "source_ids": [
+        "web-fe0e783292de",
+        "doi-10-1161-jaha-121-023225"
+      ],
+      "category": "diagnosis",
+      "confidence": "moderate",
+      "evidence_strength": "CDC HAPE signs, progression and differential diagnosis; AHA CAD assessment.",
+      "wilderness_specific": true,
+      "recommendation": null,
+      "recommendation_source_ids": []
+    },
+    {
+      "id": "P33",
+      "claim": "New or worsening anginal symptoms can trigger the agreed descent and evacuation plan. For suspected heart attack, activate emergency medical services immediately.",
+      "source_ids": [
+        "doi-10-1161-jaha-121-023225",
+        "aha-heart-attack-warning-signs"
+      ],
+      "category": "evacuation",
+      "confidence": "moderate",
+      "evidence_strength": "AHA Emergency Preparedness: symptom exacerbation and ACS as possible evacuation triggers; AHA Quick Facts: emergency response to suspected heart attack.",
+      "wilderness_specific": true,
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "doi-10-1161-jaha-121-023225",
+        "aha-heart-attack-warning-signs"
+      ]
+    },
+    {
+      "id": "P34",
+      "claim": "When power is unavailable, CDC describes oral appliances as useful adjuncts. Severe sleep apnea still requires supplemental oxygen with CPAP for high-altitude travel.",
+      "source_ids": [
+        "web-fe0e783292de"
+      ],
+      "category": "prevention",
+      "confidence": "moderate",
+      "evidence_strength": "CDC sleep apnea subsection. An oral appliance is an adjunct, with a separate oxygen-plus-CPAP requirement for travel in severe OSA.",
+      "wilderness_specific": true,
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "web-fe0e783292de"
+      ]
+    },
+    {
+      "id": "P35",
+      "claim": "The CDC advises caution with prior anaphylaxis to any medication or multiple drug allergies. The AHA advises caution when adding acetazolamide for a patient with reduced-ejection-fraction heart failure who already takes diuretics, given the risks of hypokalemia and excessive diuresis.",
+      "source_ids": [
+        "web-fe0e783292de",
+        "doi-10-1161-jaha-121-023225"
+      ],
+      "category": "prevention",
+      "confidence": "moderate",
+      "evidence_strength": "CDC acetazolamide adverse reactions and AHA heart failure at altitude.",
+      "wilderness_specific": true,
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "web-fe0e783292de",
+        "doi-10-1161-jaha-121-023225"
+      ]
+    },
+    {
+      "id": "P36",
+      "category": "other",
+      "claim": "The sleep-apnea passages give no indication-specific dosing schedule, start time or regulatory indication. The CDC acute mountain sickness dosing table addresses a different indication.",
+      "source_ids": [
+        "web-fe0e783292de",
+        "doi-10-1161-jaha-121-023225"
+      ],
+      "evidence_strength": "Boundary of the included OSA passages in CDC and AHA guidance. No authentic regulatory label was used to establish an OSA indication.",
+      "confidence": "high",
+      "wilderness_specific": false
+    },
+    {
+      "id": "P37",
+      "claim": "For patients who do not routinely use CPAP, the AHA reports that acetazolamide alone can improve sleep-related breathing and oxygenation compared with no treatment. CDC still advises oxygen with CPAP for high-altitude travel in severe obstructive sleep apnea.",
+      "category": "other",
+      "source_ids": [
+        "doi-10-1161-jaha-121-023225",
+        "web-fe0e783292de"
+      ],
+      "confidence": "moderate",
+      "evidence_strength": "AHA sleep apnea discussion, nonroutine CPAP population, and CDC separate severe OSA travel condition.",
+      "wilderness_specific": true
+    },
+    {
+      "id": "P38",
+      "claim": "For each overnight stop, confirm the power and oxygen supply that the individual plan requires.",
+      "category": "other",
+      "source_ids": [
+        "web-fe0e783292de"
+      ],
+      "confidence": "moderate",
+      "evidence_strength": "Chapter author’s practical implementation of the CDC sleep equipment guidance; CDC does not specify a site checklist.",
+      "wilderness_specific": true
+    },
+    {
+      "id": "P39",
+      "category": "prevention",
+      "claim": "The AHA advises a few acclimatization days with reduced or no exercise, especially for unfamiliar activities. Increase workload gradually as the traveler acclimatizes.",
+      "source_ids": [
+        "doi-10-1161-jaha-121-023225"
+      ],
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "doi-10-1161-jaha-121-023225"
+      ],
+      "confidence": "moderate",
+      "evidence_strength": "AHA clinical implications and travel planning for the first days of acclimatization, especially when unfamiliar with the planned activities.",
+      "wilderness_specific": true
+    },
+    {
+      "id": "P40",
+      "claim": "The AHA recommends shared decision-making with the traveler during pretravel cardiovascular assessment and planning.",
+      "category": "prevention",
+      "evidence_strength": "AHA scientific statement, Introduction and pretravel assessment. General shared decision-making for cardiovascular travelers. The AHA does not adjudicate overlapping intervals.",
+      "source_ids": [
+        "doi-10-1161-jaha-121-023225"
+      ],
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "doi-10-1161-jaha-121-023225"
+      ],
+      "confidence": "moderate",
+      "wilderness_specific": true
+    }
+  ],
+  "numeric_claims": [
+    {
+      "claim_id": "N01",
+      "type": "timing_criterion",
+      "statement": "CDC lists myocardial infarction or stroke less than 90 days before ascent as a contraindication. Reaching that interval does not establish fitness for a particular trek.",
+      "value": "90",
+      "unit": "days",
+      "population": "Adults after myocardial infarction or stroke",
+      "indication": "Interval before planned ascent, strict less-than in CDC contraindications",
+      "source_ids": [
+        "web-fe0e783292de"
+      ],
+      "source_location": "Table 3.5.3, contraindications, myocardial infarction or stroke (<90 days before ascent).",
+      "verified": false,
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "web-fe0e783292de"
+      ]
+    },
+    {
+      "claim_id": "N02",
+      "type": "pressure",
+      "statement": "CDC lists mild pulmonary hypertension under caution and pulmonary artery systolic pressure above 60 mm Hg under contraindications. Other values require individualized assessment.",
+      "value": "60",
+      "unit": "mm Hg",
+      "population": "Adults with pulmonary hypertension",
+      "indication": "Pulmonary artery systolic pressure strictly greater than the listed value",
+      "source_ids": [
+        "web-fe0e783292de"
+      ],
+      "source_location": "Table 3.5.3, contraindications, pulmonary hypertension (pulmonary artery systolic pressure >60 mm Hg).",
+      "verified": false,
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "web-fe0e783292de"
+      ]
+    },
+    {
+      "claim_id": "N03",
+      "type": "altitude",
+      "statement": "CDC suggests a prudent upper sleeping elevation of 3,050 m during pregnancy. This is precautionary advice; the source describes limited evidence for brief exposure.",
+      "value": "3,050",
+      "unit": "m",
+      "population": "Pregnant travelers",
+      "indication": "Prudent sleeping-altitude ceiling",
+      "source_ids": [
+        "web-fe0e783292de"
+      ],
+      "source_location": "Pregnancy paragraph, sleeping altitudes above 3,050 m.",
+      "verified": false,
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "web-fe0e783292de"
+      ]
+    },
+    {
+      "claim_id": "N04",
+      "type": "altitude",
+      "statement": "The COPD crossover trial studied two short stays at 2048 m in a mountain hotel.",
+      "value": "2048",
+      "unit": "m",
+      "population": "Selected lowlanders with COPD",
+      "indication": "Study exposure, not a clinical clearance threshold",
+      "source_ids": [
+        "doi-10-1001-jamanetworkopen-2020-7940"
+      ],
+      "source_location": "Tan et al., Abstract and Methods, Study Design.",
+      "verified": false
+    },
+    {
+      "claim_id": "N05",
+      "type": "timing_criterion",
+      "statement": "After acute coronary syndrome, the AHA advises delaying altitude travel at least 4 weeks after an uncomplicated event and 3 months after a complicated event.",
+      "value": "4",
+      "unit": "weeks",
+      "population": "Travelers after acute coronary syndrome",
+      "indication": "Minimum delay after uncomplicated acute coronary syndrome",
+      "source_ids": [
+        "doi-10-1161-jaha-121-023225"
+      ],
+      "source_location": "AHA, Arrhythmias and SCD at Altitude, closing post-ACS delay statement.",
+      "verified": false,
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "doi-10-1161-jaha-121-023225"
+      ]
+    },
+    {
+      "claim_id": "N06",
+      "type": "timing_criterion",
+      "statement": "After acute coronary syndrome, the AHA advises delaying altitude travel at least 4 weeks after an uncomplicated event and 3 months after a complicated event.",
+      "value": "3",
+      "unit": "months",
+      "population": "Travelers after acute coronary syndrome",
+      "indication": "Delay after complicated acute coronary syndrome",
+      "source_ids": [
+        "doi-10-1161-jaha-121-023225"
+      ],
+      "source_location": "AHA, Arrhythmias and SCD at Altitude, closing post-ACS delay statement.",
+      "verified": false,
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "doi-10-1161-jaha-121-023225"
+      ]
+    },
+    {
+      "claim_id": "N07",
+      "type": "duration",
+      "statement": "CDC advises only mild exercise during the first 48 hours at altitude.",
+      "value": "48",
+      "unit": "hours",
+      "population": "Travelers in the first days at altitude",
+      "indication": "CDC mild exercise during initial acclimatization",
+      "source_ids": [
+        "web-fe0e783292de"
+      ],
+      "source_location": "CDC Box 3.5.1, acclimatization tips.",
+      "verified": false,
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "web-fe0e783292de"
+      ]
+    },
+    {
+      "claim_id": "N08",
+      "type": "timing_criterion",
+      "statement": "If symptoms first appear after 3 days at altitude without further ascent, do not attribute them to AMS.",
+      "value": "3",
+      "unit": "days",
+      "population": "Travelers remaining at one elevation without further ascent",
+      "indication": "Symptoms first beginning after this interval should not be attributed to AMS",
+      "source_ids": [
+        "web-fe0e783292de"
+      ],
+      "source_location": "CDC, Acute mountain sickness, clinical presentation.",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "web-fe0e783292de"
+      ],
+      "verified": false
+    }
+  ],
+  "controversies": [
+    "CDC lists myocardial infarction or stroke less than 90 days before ascent as a contraindication. AHA advises at least 4 weeks after uncomplicated ACS and 3 months after complicated ACS. Scope overlaps after uncomplicated MI. Neither issuer establishes precedence; a specific itinerary requires clinician judgment."
+  ],
+  "knowledge_gaps": [
+    "The CDC categories do not quantify individual risk or cover every severity.",
+    "The short-term monitored COPD trial does not establish a safe unsupported trekking altitude."
+  ],
+  "urban_vs_wilderness_differences": [
+    "Oxygen, power, medical care and evacuation may be difficult to obtain along a remote route."
+  ],
+  "mechanistic_claims": [],
+  "evidence_gaps": []
+}

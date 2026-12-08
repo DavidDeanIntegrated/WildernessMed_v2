@@ -1,0 +1,267 @@
+# Topic scope plan. GENERATED and PROVISIONAL unless approval.status says physician_approved.
+# Edit freely; the content digest (`wmed plan-topic <id>`) is the scope version a run freezes.
+# Revised for campaign 2026-10-04 (foundations); physician-approved 2026-10-04 (see approval). Source: docs/foundations-2026-10-04/INSTRUCTIONS.md section 3F.
+schema_version: 1
+topic_id: risk-assessment
+title: Wilderness Risk Assessment and Preventive Strategy
+family: prevention_preparation
+audience: clinicians advising, planning for or accompanying groups before and during wilderness activity
+purpose: 'integrate the other foundations into preparation and ongoing risk assessment: distinguishing hazard, exposure,
+  vulnerability, likelihood and consequence; the information needed; how remoteness changes preparation; which
+  preventive measures have empirical support; assessing equipment, communication, medical capability and contingencies;
+  reassessment; turnaround and contingency planning without universal cutoffs; communicating residual risk; the limits
+  of matrices, scores and checklists; and how physiology and human factors change the plan'
+in_scope:
+- the topics of the required questions
+- a pretrip assessment worksheet, labelled as an editorial planning tool, not a validated prediction instrument
+- a worked example showing how the plan changes when assumptions fail
+- brief links to the published altitude-physiology and evac-decision chapters and to the other foundations chapters
+  published in the same release
+- 'the chapter stands on its own: essential teaching never depends on an unpublished chapter; links go only to
+  published chapters (and to sibling foundations chapters published in the same release), and planned chapters are
+  named as planned content, never presented as an accessible reference'
+out_of_scope:
+- 'boundaries with other chapters (published: evac-decision; planned: expedition-planning, medical-kits, comms-telemedicine,
+  sar-operations, avalanche-terrain, id-travel-prep, id-mosquito, altitude-acclimatization, heat-acclimatization)'
+- disease-specific prophylaxis and medication regimens
+- evacuation criteria
+- technical rescue procedures
+- avalanche-terrain decision frameworks (avalanche-terrain)
+required_questions:
+- id: Q1_risk_concepts
+  question: How should hazards, exposure, vulnerability, likelihood, and consequence be distinguished?
+  facets:
+    condition: &risk
+    - risk
+    - risks
+    - hazard
+    - hazards
+    - injury
+    - injuries
+    - illness
+    - incident
+    - accident
+    - safety
+    relationship:
+    - exposure
+    - vulnerability
+    - likelihood
+    - probability
+    - consequence
+    - severity
+    - risk assessment
+    - risk management
+  required: true
+  safety_critical: false
+  note: ''
+- id: Q2_information_needs
+  question: What information is needed about participants, activity, route, weather, resources, and rescue access?
+  facets:
+    condition: *risk
+    relationship:
+    - participants
+    - medical history
+    - screening
+    - activity
+    - route
+    - weather
+    - forecast
+    - resources
+    - rescue
+    - access
+  required: true
+  safety_critical: false
+  note: ''
+- id: Q3_remoteness
+  question: How should preparation change with remoteness and delayed definitive care?
+  facets:
+    condition: *risk
+    relationship:
+    - remote
+    - remoteness
+    - delayed
+    - definitive care
+    - evacuation time
+    - prolonged field care
+    - austere
+    - self-sufficiency
+  required: true
+  safety_critical: false
+  note: ''
+- id: Q4_preventive_evidence
+  question: Which preventive measures have empirical support, and which reflect expert practice?
+  facets:
+    condition: *risk
+    relationship:
+    - prevention
+    - preventive
+    - prevent
+    - intervention
+    - effectiveness
+    - evidence
+    - expert opinion
+    - consensus
+    - trial
+    - cohort
+  required: true
+  safety_critical: true
+  note: 'each preventive measure carries its evidence status; disease-specific prophylaxis is named and deferred'
+- id: Q5_capability_assessment
+  question: How should teams assess equipment, communication, medical capability, and contingency options?
+  facets:
+    condition: *risk
+    relationship:
+    - equipment
+    - communication
+    - satellite
+    - medical kit
+    - training
+    - capability
+    - competence
+    - contingency
+    - backup
+  required: true
+  safety_critical: false
+  note: ''
+- id: Q6_reassessment
+  question: How should reassessment respond to changes in conditions or participant capability?
+  facets:
+    condition: *risk
+    relationship:
+    - reassessment
+    - reassess
+    - changing conditions
+    - change
+    - deterioration
+    - capability
+    - monitoring
+    - dynamic
+  required: true
+  safety_critical: false
+  note: 'owns the reassessment process and planning artifacts; the cognitive failure modes of revising a plan belong
+    to human-factors Q6'
+- id: Q7_turnaround_contingency
+  question: How should turnaround and contingency plans be developed without inventing universal cutoffs?
+  facets:
+    condition: *risk
+    relationship:
+    - turnaround
+    - turn back
+    - turnaround time
+    - contingency
+    - bailout
+    - escape route
+    - trigger
+    - triggers
+    - cutoff
+    - threshold
+  required: true
+  safety_critical: true
+  note: 'no invented universal cutoffs; any sourced threshold keeps its authority, setting and limits'
+- id: Q8_communicating_risk
+  question: How should residual uncertainty and risk be communicated?
+  facets:
+    condition: *risk
+    relationship:
+    - communicate
+    - communication
+    - residual risk
+    - informed consent
+    - shared decision
+    - uncertainty
+    - disclosure
+  required: true
+  safety_critical: false
+  note: ''
+- id: Q9_tool_limitations
+  question: What are the limitations of risk matrices, scores, and checklists?
+  facets:
+    condition: *risk
+    relationship:
+    - risk matrix
+    - risk matrices
+    - score
+    - scores
+    - scoring
+    - checklist
+    - checklists
+    - validation
+    - validated
+    - limitation
+    - limitations
+  required: true
+  safety_critical: false
+  note: ''
+- id: Q10_physiology_human_factors
+  question: How do physiological limitations and human factors change the practical plan?
+  facets:
+    condition: *risk
+    relationship:
+    - physiology
+    - physiological
+    - altitude
+    - heat
+    - cold
+    - fatigue
+    - nutrition
+    - human factors
+    - decision
+    - decision-making
+  required: true
+  safety_critical: false
+  note: 'integrates the other foundations chapters with the concise, cited explanations needed to understand the plan,
+    linking to them for depth'
+clinically_consequential:
+- any injury or incident rate, with its denominator, activity and population
+- any threshold, cutoff or time limit, with its source authority and setting
+- claims that a preventive measure or tool reduces harm
+conditional_requirements: []
+optional_material:
+- history of risk-management frameworks
+- organizational and legal liability considerations
+accepted_uncertainty:
+- much wilderness prevention evidence is observational or expert consensus; the chapter grades it rather than
+  asserting it
+- planning tools and worksheets are editorial aids, not validated prediction instruments
+- where the reviewed sources do not settle a required point, the chapter says so plainly and names what differs
+expected_source_roles:
+- wilderness injury and expedition cohort studies
+- prevention studies and systematic reviews
+- operational guidance with explicit authority and limits
+review_requirements:
+- physician review of evidentiary claims, thresholds and tool labelling
+- 'completion standard: a usable planning process, without presenting an editorial checklist as a validated prediction
+  instrument'
+- scope approval of this plan before publication
+contract_id: null
+approval:
+  status: physician_approved
+  by: David Dean, DO
+  'on': '2026-10-04'
+  note: |-
+    Physician scope approval, recorded verbatim from runs/2026-10-04-foundations-campaign/APPROVAL.txt
+    (sha256 747458b6a78784c054e95068fdb6443cafc8c28b0bf4629ca9ffb8e837c250d1). Exact wording:
+
+    I, David Dean, DO, approve the scope plans for the Foundations & Environmental Physiology campaign at these scope versions:
+    thermoregulation — 49d51fd43d8a85e59f5a59b9ad3319bc39ea618c92d312f8144ee156f0bca471
+    exercise-physiology — 459defd390f5a7224fbb59cac93c0895300fbf7b0916acb731cbdbceb227ca36
+    nutrition-energy — df956603343541b438260a08192024c7936ed15b99e6c7061ae3944a93434829
+    human-factors — c463352c1c439659c8de0c4bd651a205703006f59401c77ee1008ee957ebd600
+    risk-assessment — bb439fa1a922d2bb39cdee04b2fdc0a27cd04225f447c7850d700577c37f4eca
+    I also approve the within-section overlap ownership decisions A1–A10 in this packet (as corrected 2026-10-04), and a pooled campaign spending ceiling of $30.00 (article-level tracking, routine reallocation allowed, no paid literature access).
+    Publication remains reserved for my final acceptance of exact candidates.
+    This approves scope and spending only. It is not acceptance of any article text.
+
+    This approves SCOPE only; it is not physician acceptance of any chapter text. Recorded by the campaign builder
+    (session flint-c2) on 2026-10-04. Earlier record: proposed revision drafted 2026-10-04 from the campaign brief;
+    provisional until this approval.
+generated_from:
+  template: prevention_preparation
+  curriculum:
+    domain: foundations
+    category: prevention
+    priority: medium
+    difficulty: foundational
+    search_terms: []
+    expected_sources: []
+generated_at: '2026-09-17T04:40:11.294395+00:00'

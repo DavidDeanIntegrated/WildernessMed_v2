@@ -1,0 +1,270 @@
+# Issuing organizations and the domains that are authoritative for their own work.
+#
+# WHY THIS FILE EXISTS
+#   Source admission can tell an ISSUER_ORGANIZATION artifact from a PUBLISHER
+#   one, but nothing could establish which hostname belongs to which issuing
+#   body — and inferring it from URL shape ("elso" appears in the domain") is a
+#   trust decision dressed up as string matching. This registry is that
+#   knowledge, written down where a human can review it.
+#
+# WHAT IT IS NOT
+#   Not an authority ranking. A body's guideline carries exactly the authority
+#   the evidence policy gives it, whether the issuer or a publisher served the
+#   bytes. This file answers "whose site is this?", nothing more.
+#
+# HOW DOMAINS ARE MATCHED
+#   Structurally, against the parsed hostname — never by substring. A host
+#   qualifies when it equals a configured domain, or (when allow_subdomains is
+#   true) is a label-boundary subdomain of one. `elso.org.evil.example` and
+#   `fake-elso.org` never qualify.
+#
+# SCOPE
+#   Seeded only with organizations already represented in
+#   curriculum/source-registry.yaml. This is not a catalogue of medical
+#   organizations, and it should grow one reviewed entry at a time.
+
+organizations:
+
+  - id: wms
+    canonical_name: Wilderness Medical Society
+    aliases:
+      - WMS
+      - Wilderness Medical Society
+    official_domains:
+      - wms.org
+    allow_subdomains: true
+    added: '2026-09-01'
+    basis: >
+      Issues the wilderness clinical practice guidelines already in the source
+      registry (17 entries, organization "Wilderness Medical Society"). Domain
+      taken from the society's own published guideline pages.
+
+  - id: erc
+    canonical_name: European Resuscitation Council
+    aliases:
+      - ERC
+      - European Resuscitation Council
+    official_domains:
+      - erc.edu
+    allow_subdomains: true
+    added: '2026-09-01'
+    basis: >
+      Issues the ERC resuscitation guidelines in the source registry. The domain
+      is the one that actually served the ERC 2025 Special Circumstances full
+      text during the accidental-hypothermia run, after the publisher route
+      returned 403 — the retrieval failure this registry exists to prevent
+      repeating.
+
+  - id: elso
+    canonical_name: Extracorporeal Life Support Organization
+    aliases:
+      - ELSO
+      - Extracorporeal Life Support Organization
+    official_domains:
+      - elso.org
+    allow_subdomains: true
+    added: '2026-09-01'
+    basis: >
+      Issues the ELSO extracorporeal-support guidelines in the source registry.
+      The domain served the ELSO 2025 accidental-hypothermia ECMO guideline full
+      text in the same run, and the DOI-form and organization-hosted copies of
+      that one work are the duplicate the admission layer now collapses.
+
+  - id: icar
+    canonical_name: International Commission for Mountain Emergency Medicine
+    aliases:
+      - ICAR
+      - ICAR MEDCOM
+      - International Commission for Mountain Emergency Medicine
+    official_domains:
+      - alpine-rescue.org
+    allow_subdomains: true
+    added: '2026-09-01'
+    basis: >
+      Issues the ICAR MEDCOM avalanche and mountain-emergency recommendations
+      already in the source registry. Domain recorded from the commission's own
+      publication pages; no artifact has yet been retrieved from it, so this
+      entry is knowledge the discovery layer may use, not a retrieval claim.
+
+  - id: acmt
+    canonical_name: American College of Medical Toxicology
+    aliases:
+      - ACMT
+      - American College of Medical Toxicology
+    official_domains:
+      - acmt.net
+    allow_subdomains: true
+    added: '2026-09-03'
+    basis: >
+      Issues the position statement "Pressure Immobilization After North American
+      Crotalinae Snake Envenomation" (J Med Toxicol 2011, doi
+      10.1007/s13181-011-0174-2), retrieved in full for the pit-viper validation
+      run. Identity and domain are taken from the document's own structured
+      corresponding-organization block, which carries the college's name,
+      telephone numbers and the address jmt@acmt.net — not from the hostname
+      that served the copy, which was PubMed Central. The statement is
+      co-authored with the American Academy of Clinical Toxicology and the
+      American Association of Poison Control Centers; those are separate bodies
+      and are deliberately NOT registered here on the strength of a shared
+      byline. No artifact has yet been retrieved from acmt.net, so this entry is
+      knowledge discovery may use, not a retrieval claim.
+
+  - id: aha
+    canonical_name: American Heart Association
+    aliases:
+      - AHA
+      - American Heart Association
+      - American Heart Association, Inc.
+    official_domains:
+      - heart.org
+      - ahajournals.org
+    allow_subdomains: true
+    added: '2026-09-08'
+    basis: >
+      Issues the CPR and ECC guidelines (Circulation; 2024 AHA/AAP drowning
+      focused update 10.1161/CIR.0000000000001274 and 2025 Part 10
+      10.1161/CIR.0000000000001380 in the drowning corpus). ahajournals.org is
+      the association's own journals platform; cpr.heart.org carries the
+      first-party full guideline text. Both answered the pipeline's plain HTTP
+      client with a Cloudflare human-verification layer on 2026-09-08 — the
+      retrieval failure the browser-session work exists to resolve — and both
+      open normally in a browser.
+
+  - id: cdc
+    canonical_name: Centers for Disease Control and Prevention
+    aliases:
+      - CDC
+      - Centers for Disease Control and Prevention
+      - U.S. Centers for Disease Control and Prevention
+    official_domains:
+      - cdc.gov
+    allow_subdomains: true
+    added: '2026-09-11'
+    basis: >
+      Issues the CDC Yellow Book (Health Information for International Travel)
+      and the MMWR. The 2026-edition chapters in the travelers'-diarrhea corpus
+      were served by www.cdc.gov itself over plain HTTP on 2026-09-11 (a
+      curl client is refused with 403; the pipeline's fetcher was answered);
+      stacks.cdc.gov and wwwnc.cdc.gov are label-boundary subdomains. NCBI
+      Bookshelf (nlm.nih.gov) mirrors the same edition and is not CDC's domain.
+
+  - id: who
+    canonical_name: World Health Organization
+    aliases:
+      - WHO
+      - World Health Organization
+    official_domains:
+      - who.int
+    allow_subdomains: true
+    added: '2026-09-11'
+    basis: >
+      Issues "The Treatment of Diarrhoea: a manual for physicians and other
+      senior health workers" (4th revision, 2005), retrieved in full from the
+      organization's own repository iris.who.int on 2026-09-11 for the
+      travelers'-diarrhea corpus (oral rehydration salts composition and
+      dehydration assessment).
+
+  - id: idsa
+    canonical_name: Infectious Diseases Society of America
+    aliases:
+      - IDSA
+      - Infectious Diseases Society of America
+    official_domains:
+      - idsociety.org
+    allow_subdomains: true
+    added: '2026-09-11'
+    basis: >
+      Issues the 2017 Clinical Practice Guidelines for the Diagnosis and
+      Management of Infectious Diarrhea (Clin Infect Dis 2017;65(12):e45-e80,
+      doi 10.1093/cid/cix669). The publisher (academic.oup.com) answered the
+      pipeline with a Cloudflare human-verification layer on 2026-09-11; the
+      society's own page idsociety.org/practice-guideline/infectious-diarrhea/
+      carries the complete guideline text and served it over plain HTTP.
+
+  - id: istm
+    canonical_name: International Society of Travel Medicine
+    aliases:
+      - ISTM
+      - International Society of Travel Medicine
+    official_domains:
+      - istm.org
+    allow_subdomains: true
+    added: '2026-09-11'
+    basis: >
+      Convened the 2017 graded expert panel on travelers' diarrhea (J Travel
+      Med 2017;24(suppl 1):S57-S74, doi 10.1093/jtm/tax026), the origin of the
+      functional-severity classification the CDC Yellow Book adopted. The
+      full text was retrieved from PubMed Central (PMC5731448); no artifact
+      has been retrieved from istm.org, so this entry is knowledge discovery
+      may use, not a retrieval claim.
+
+  - id: nathnac
+    canonical_name: National Travel Health Network and Centre
+    aliases:
+      - NaTHNaC
+      - National Travel Health Network and Centre
+      - TravelHealthPro
+    official_domains:
+      - travelhealthpro.org.uk
+    allow_subdomains: true
+    added: '2026-09-16'
+    basis: >
+      The UK national travel-health advisory service (commissioned by the UK
+      Health Security Agency) publishes its clinician and traveller factsheets
+      on travelhealthpro.org.uk. Its "Travellers' diarrhoea" factsheet was
+      found by the investigation controller's issuer search for the
+      travelers'-diarrhea chapter on 2026-09-16 and served over plain HTTP.
+      Registry membership says whose site this is; it grants no evidence tier.
+
+  - id: naemsp
+    canonical_name: National Association of EMS Physicians
+    aliases:
+      - NAEMSP
+      - National Association of EMS Physicians
+      - National Association of Emergency Medical Services Physicians
+    official_domains:
+      - naemsp.org
+    allow_subdomains: true
+    added: '2026-09-15'
+    basis: >
+      Issues the air medical utilization joint position statement (with ACEP
+      and AMPA, Prehosp Emerg Care 2021, 10.1080/10903127.2021.1967534), the
+      2014 evidence-based guideline on air medical transport of prehospital
+      trauma patients, and the Prehospital Trauma Compendium position
+      statements registered for the helicopter-hems topic. Domain taken from
+      the association's own position-statement pages; no artifact has yet
+      been retrieved from it, so this entry is knowledge discovery may use,
+      not a retrieval claim.
+
+  - id: faa
+    canonical_name: Federal Aviation Administration
+    aliases:
+      - FAA
+      - Federal Aviation Administration
+      - U.S. Department of Transportation, Federal Aviation Administration
+    official_domains:
+      - faa.gov
+    allow_subdomains: true
+    added: '2026-09-15'
+    basis: >
+      The US aviation regulator. Issues Advisory Circular 135-14B (Helicopter
+      Air Ambulance Operations) and the 2014 helicopter air ambulance rule,
+      which the helicopter-hems chapter cites for aviation-safety statements
+      that require aviation, not clinical, authority. faa.gov answered a plain
+      HTTP request for the advisory circular PDF with HTTP 200 on 2026-09-15.
+
+  - id: ntsb
+    canonical_name: National Transportation Safety Board
+    aliases:
+      - NTSB
+      - National Transportation Safety Board
+    official_domains:
+      - ntsb.gov
+    allow_subdomains: true
+    added: '2026-09-15'
+    basis: >
+      The US accident-investigation body. Its special investigation report on
+      emergency medical services helicopter operations (SIR-09/01) is the
+      aviation-safety source the helicopter-hems chapter binds accident-
+      pattern statements to. ntsb.gov answered a plain HTTP request for the
+      report PDF with HTTP 200 on 2026-09-15.

@@ -1,0 +1,1729 @@
+# Curriculum (Phase 10 expansion, 2026-08-28): ~80 topics across the spec-§9
+# seed domains. Human-authored file; lifecycle status lives in
+# state/topics-state.yaml (machine-owned). Prerequisites form the dependency
+# graph (spec §8) — cycle-checked by `wmed validate`.
+#
+# Conventions:
+#   priority high      = guideline-backed core topic or high-acuity condition
+#   review 6 months    = safety-critical or fast-moving evidence
+#   review 12 months   = standard clinical topic (model default)
+#   review 24 months   = foundational physiology (slow-moving)
+#   search_terms       = retrieval vocabulary when the title is a poor query
+
+# ── Foundations & environmental physiology ──────────────────────────────────
+
+- id: altitude-physiology
+  title: Hypobaric and Altitude Physiology
+  domain: foundations
+  category: physiology
+  priority: high
+  difficulty: foundational
+  # Pinned 2026-08-28: next scheduled article (2026-08-29 run); unpin after
+  # it publishes so ranking returns to the normal deterministic order.
+  pinned: true
+  related:
+    - altitude-acclimatization
+  review:
+    interval_months: 24
+
+- id: thermoregulation
+  title: Thermoregulation in Extreme Environments
+  domain: foundations
+  category: physiology
+  priority: high
+  difficulty: foundational
+  related:
+    - cold-hypothermia
+    - heat-illness
+  review:
+    interval_months: 24
+
+- id: exercise-physiology
+  title: Exercise Physiology and Endurance in Austere Environments
+  domain: foundations
+  category: physiology
+  priority: medium
+  difficulty: foundational
+  search_terms:
+    - exercise physiology endurance
+    - prolonged exertion physiology
+  review:
+    interval_months: 24
+
+- id: risk-assessment
+  title: Wilderness Risk Assessment and Preventive Strategy
+  domain: foundations
+  category: prevention
+  priority: medium
+  difficulty: foundational
+  search_terms:
+    - wilderness risk management
+    - backcountry injury prevention
+
+- id: human-factors
+  title: Human Factors and Decision-Making in Wilderness Emergencies
+  domain: foundations
+  category: prevention
+  priority: medium
+  difficulty: foundational
+  search_terms:
+    - decision making heuristics wilderness
+    - human factors accident analysis
+
+- id: nutrition-energy
+  title: Nutrition and Energy Demands in the Backcountry
+  domain: foundations
+  category: prevention
+  priority: low
+  difficulty: foundational
+  search_terms:
+    - expedition nutrition
+    - energy expenditure backcountry
+
+# ── Altitude ────────────────────────────────────────────────────────────────
+
+- id: altitude-acclimatization
+  title: Acclimatization and Ascent Profiles
+  domain: altitude
+  category: prevention
+  priority: high
+  difficulty: foundational
+  prerequisites:
+    - altitude-physiology
+  related:
+    - altitude-ams
+
+- id: altitude-ams
+  title: Acute Mountain Sickness, HACE, and Altitude Illness
+  domain: altitude
+  category: illness
+  priority: high
+  difficulty: intermediate
+  # David's clinical review 2026-08-28.
+  guidance: >
+    Expand the Pathophysiology section into a detailed mechanistic account
+    rather than a concise summary: explain WHY each phenomenon happens and
+    WHY each drug works, to the extent the evidence supports it. Cover, at
+    minimum: the mechanistic chain from hypobaric hypoxia to AMS/HACE
+    (ventilatory response, cerebral blood flow, proposed vasogenic edema /
+    intracranial compliance mechanisms); why acetazolamide facilitates
+    acclimatization (carbonic anhydrase inhibition, bicarbonate diuresis,
+    metabolic acidosis driving ventilation) versus why dexamethasone
+    suppresses symptoms without aiding acclimatization; why exaggerated,
+    uneven hypoxic pulmonary vasoconstriction and elevated pulmonary artery
+    pressure are the central therapeutic targets in HAPE (regional
+    overperfusion, capillary stress failure, non-cardiogenic edema); and why
+    pulmonary vasodilators (nifedipine, selected PDE5 inhibitors) are
+    therefore rational choices. Where mechanism is uncertain or debated in
+    the sources, say so explicitly rather than smoothing it over.
+  search_terms:
+    - acute mountain sickness
+    - high altitude cerebral edema
+    - acute altitude illness
+  prerequisites:
+    - altitude-physiology
+    - altitude-acclimatization
+  related:
+    - altitude-hape
+  expected_sources:
+    - wms-altitude-2024
+  review:
+    interval_months: 6
+
+- id: altitude-hape
+  title: High-Altitude Pulmonary Edema
+  domain: altitude
+  category: illness
+  priority: high
+  difficulty: intermediate
+  search_terms:
+    - high altitude pulmonary edema
+  prerequisites:
+    - altitude-physiology
+    - altitude-acclimatization
+  related:
+    - altitude-ams
+  expected_sources:
+    - wms-altitude-2024
+  review:
+    interval_months: 6
+
+- id: altitude-preexisting
+  title: Preexisting Medical Conditions and High-Altitude Travel
+  domain: altitude
+  category: prevention
+  priority: medium
+  difficulty: advanced
+  search_terms:
+    - preexisting conditions high altitude travel
+    - chronic disease altitude
+  prerequisites:
+    - altitude-physiology
+
+# ── Cold ────────────────────────────────────────────────────────────────────
+
+- id: cold-hypothermia
+  title: Accidental Hypothermia
+  domain: cold
+  category: illness
+  priority: high
+  difficulty: intermediate
+  # Explicit search terms so retrieval keys on METADATA rather than on the
+  # display title (2026-08-30). With this field empty, both the discovery
+  # planner and gap-search anchoring fell back to the title, which coupled the
+  # query plan to a reader-facing string.
+  search_terms:
+    - accidental hypothermia
+    - hypothermic cardiac arrest
+    - rewarming
+  # Physician editorial guidance for the I01 revision (2026-08-31). Style and
+  # emphasis only: it directs how current guidance is PRESENTED and never
+  # licenses a claim the packet does not support.
+  guidance: |
+    This chapter cites three authorities with different remits, and the reader
+    needs to know which is speaking. Attribute clinical recommendations to the
+    body that makes them — WMS 2019 for wilderness and out-of-hospital field
+    management, ERC 2025 for resuscitation, ELSO 2025 for extracorporeal
+    management — and prefer CURRENT guidance where a body has updated its
+    position, rather than surrounding superseded guidance with caveats.
+
+    Where the bodies genuinely differ, say so plainly and give both positions
+    with their sources; do not manufacture consensus and do not merge two
+    similar-but-different numeric criteria into one. Where they agree, say that
+    once. A physician should finish the relevant passage knowing what each body
+    recommends, where they diverge, and what is safest to do.
+
+    Keep this proportionate: the chapter is a clinical reference, not a
+    guideline-comparison paper. Do not add new sections, do not restructure,
+    and change only what the current evidence requires.
+  expected_sources:
+    # Ordered by the authority each carries FOR THIS CHAPTER's questions: WMS
+    # for field management, the resuscitation and ECLS bodies for hypothermic
+    # cardiac arrest, then the prognostic evidence behind ECLS selection.
+    - wms-hypothermia-2019
+    - elso-hypothermia-ecmo-2025
+    - erc-2025-special-circumstances
+    - erc-special-circumstances-2021
+    - icar-avalanche-2013
+    - hope-score-derivation-2018
+    - hope-score-validation-2019
+    - ecls-hypothermic-arrest-review-2021
+  prerequisites:
+    - thermoregulation
+  related:
+    - cold-frostbite
+    - cold-water-immersion
+  review:
+    interval_months: 6
+
+- id: cold-frostbite
+  title: Frostbite
+  domain: cold
+  category: illness
+  priority: high
+  difficulty: intermediate
+  search_terms:
+    - frostbite
+    - frostbite thrombolysis
+    - iloprost frostbite
+    - frostbite rewarming
+  guidance: |
+    The 2024 Wilderness Medical Society frostbite guideline is the current
+    core authority; earlier WMS editions (2019, 2014) are historical. Say
+    plainly which recommendations changed and which were superseded, and do
+    not present older guidance as current. Give iloprost its regulatory
+    context from the labeling and clinical evidence in the packet rather than
+    from press wording, and keep thrombolysis and iloprost as distinct options
+    with their own windows and limits. Keep every regimen exactly as its
+    source states it. Do not pad a section the evidence does not support.
+  expected_sources:
+    - wms-frostbite-2024
+  prerequisites:
+    - thermoregulation
+  related:
+    - cold-hypothermia
+    - cold-nfci
+  review:
+    interval_months: 6
+
+- id: cold-nfci
+  title: Nonfreezing Cold Injury and Chilblains
+  domain: cold
+  category: illness
+  priority: medium
+  difficulty: intermediate
+  expected_sources:
+    - wms-nfci-2023
+  search_terms:
+    - nonfreezing cold injury
+    - trench foot
+    - immersion foot
+  prerequisites:
+    - thermoregulation
+
+- id: cold-water-immersion
+  title: Cold-Water Immersion and Rescue Collapse
+  domain: cold
+  category: illness
+  priority: high
+  difficulty: intermediate
+  expected_sources:
+    - wms-hypothermia-2019
+    - wms-drowning-2024
+  search_terms:
+    - cold water immersion
+    - circum-rescue collapse
+  prerequisites:
+    - thermoregulation
+  related:
+    - drowning-submersion
+    - cold-hypothermia
+
+# ── Heat ────────────────────────────────────────────────────────────────────
+
+- id: heat-illness
+  title: Heat Illness and Exertional Heat Stroke
+  domain: heat
+  category: illness
+  priority: high
+  difficulty: intermediate
+  expected_sources:
+    - wms-heat-2024
+  search_terms:
+    - exertional heat stroke
+    - heat illness
+    - heat exhaustion
+    - cold water immersion heat stroke cooling
+    - exercise-associated hyponatremia heat stroke
+  guidance: |
+    Cover the whole heat-illness spectrum (heat edema, exercise-associated
+    muscle cramps, heat syncope, exercise-associated collapse, heat
+    exhaustion, exertional heat injury where a source distinguishes it,
+    exertional heat stroke, and classic heat stroke as the contrast), but
+    exertional heat stroke is the severe-illness focus: do not let minor heat
+    illness take most of the chapter. Under Management use these `###`
+    subsections in this order: Immediate Cooling; Cold/Ice-Water Immersion;
+    Alternative Cooling Methods; Cooling Endpoint; Fluids and Electrolytes;
+    Exercise-Associated Hyponatremia; Medications. Recognition rests on
+    central nervous system dysfunction with hyperthermia and on rectal
+    temperature as the field core measurement; state each source's own
+    diagnostic wording and its own limits on oral, tympanic, temporal and
+    axillary readings, and say, where a source says it, that cooling begins on
+    clinical suspicion rather than waiting for an ideal measurement or
+    withholding it because a delayed or peripheral reading is below a
+    threshold. Cooling targets, water temperatures, cooling rates, immersion
+    durations, fluid volumes, acclimatization schedules and environmental
+    thresholds must each be attributed to the specific source that states
+    them; where authorities differ (for example on cooling endpoint or
+    transport timing) present each source's position by name and put the
+    disagreement in Controversies rather than merging numbers into one rule.
+    Distinguish empirically measured cooling rates from guideline-recommended
+    ones. Present "cool first, transport second" with its population and
+    setting (an athlete with onsite cooling, a remote wilderness patient, an
+    EMS setting, classic heat stroke, comorbidity, failed cooling, persistent
+    encephalopathy) rather than as a universal evacuation rule, and qualify
+    discharge evidence by the population it came from. Dehydration is not
+    required for exertional heat stroke and fluids must never delay cooling.
+    Exercise-associated hyponatremia is the key mimic: give recognition clues,
+    the overlap, point-of-care sodium where the sources support it, and the
+    treatment implication that large-volume isotonic fluid is not given
+    reflexively when hyponatremia is plausible; refer the full topic to the
+    dedicated chapter. Keep heat-stroke pharmacology (antipyretics, aspirin,
+    dantrolene, benzodiazepines) as the sources state it and do not import
+    fever management. Keep pathophysiology at clinically useful depth and
+    label extrapolated, experimental or animal-derived mechanism as such.
+  prerequisites:
+    - thermoregulation
+  related:
+    - heat-hyponatremia
+    - heat-acclimatization
+  review:
+    interval_months: 6
+
+- id: heat-hyponatremia
+  title: Exercise-Associated Hyponatremia
+  domain: heat
+  category: illness
+  priority: high
+  difficulty: intermediate
+  expected_sources:
+    - wms-eah-2020
+  search_terms:
+    - exercise-associated hyponatremia
+  prerequisites:
+    - thermoregulation
+  review:
+    interval_months: 6
+
+- id: heat-acclimatization
+  title: Heat Acclimatization and Prevention of Heat Illness
+  domain: heat
+  category: prevention
+  priority: medium
+  difficulty: foundational
+  expected_sources:
+    - wms-heat-2024
+  search_terms:
+    - heat acclimatization
+  prerequisites:
+    - thermoregulation
+
+- id: heat-dehydration
+  title: Dehydration and Oral Rehydration in the Field
+  domain: heat
+  category: illness
+  priority: medium
+  difficulty: intermediate
+  search_terms:
+    - dehydration oral rehydration
+    - fluid replacement exercise
+
+# ── Lightning ───────────────────────────────────────────────────────────────
+
+# Title broadened 2026-09-09: the registry title named only prevention and
+# on-site treatment, which is narrower than what the chapter must cover —
+# reverse triage, resuscitation, cardiac and neurologic evaluation, organ-
+# specific injury, and the disposition decision. Same id, same domain.
+- id: lightning-injury
+  title: Lightning Injury — Recognition, Resuscitation, and Wilderness Disposition
+  domain: lightning
+  category: illness
+  priority: high
+  difficulty: intermediate
+  expected_sources:
+    - wms-lightning-2014
+    - doi-10-1016-j-resuscitation-2004-12-014
+  search_terms:
+    - lightning injury
+    - lightning strike treatment
+    - lightning strike cardiac arrest resuscitation
+    - keraunoparalysis
+    - lightning injury cohort outcomes
+    - lightning safety position crouch
+  related:
+    - burns
+    - trauma-spine
+    - eye-emergencies
+    - mass-casualty-remote
+    - evac-decision
+  guidance: |
+    Subtitle sense: what a rescuer or clinician does about a lightning strike
+    — before it, at the scene, and in deciding where the patient goes. The
+    chapter answers the patient in front of you, not the meteorology.
+
+    SCOPE BOUNDARIES. Burn care beyond what lightning burns actually require
+    belongs to `burns`; spinal immobilisation technique to `trauma-spine`;
+    the ocular examination itself to `eye-emergencies`; general triage
+    doctrine to `mass-casualty-remote`; general evacuation logistics to
+    `evac-decision`. Cross-reference rather than re-teach. Lightning physics
+    is taught only as far as it explains why the injury behaves as it does.
+
+    CURRENCY POSTURE — READ THIS BEFORE CITING A RESUSCITATION BODY. The
+    controlling lightning-specific document is the WMS 2014 Update; it is the
+    most recent WMS lightning guideline and it supersedes the 2012 original.
+    The mountain-medicine companion is the ICAR MedCom / UIAA MedCom 2005
+    recommendation. Their age is a property of the evidence base — WMS 2014
+    itself states that prospective study of lightning injury is not possible
+    and that most evidence is case reports and series — and not a retrieval
+    failure. Verified 2026-09-09 against the stored full text and the
+    publishers' own pages: ERC Guidelines 2025 Special Circumstances contains
+    NO lightning or electrocution section; the Resuscitation Council UK 2025
+    special-circumstances guidance likewise has none; and AHA 2025 Part 10's
+    Electrocution section is general electrical-injury guidance, not lightning
+    guidance, and is deliberately NOT in this corpus. So there is no
+    lightning-specific recommendation from a resuscitation body after 2014 to
+    cite, and none may be implied. WMS 2014 itself directs the reader to
+    current advanced life support guidelines (grade 1B); say it that way,
+    naming WMS as the source of the direction.
+
+    REVERSE TRIAGE IS BOUND, NOT REMEMBERED. Every statement of the reverse-
+    triage rule, and the respiratory-arrest physiology that justifies it,
+    must come from the source text. Do not state a version of the rule from
+    clinical memory and do not sharpen the source's wording.
+
+    DO NOT IMPORT HIGH-VOLTAGE ELECTRICAL-INJURY MANAGEMENT. Deep tissue
+    destruction, massive fluid resuscitation, compartment syndrome,
+    routine CK and myoglobinuria protocols are the high-voltage picture.
+    State the difference. Recommend a test, a fluid strategy or a monitoring
+    period for lightning only where a lightning source recommends it.
+
+    KERAUNOPARALYSIS. Teach it as its own entity, and teach that it must not
+    be assumed while spinal or other structural injury is still plausible.
+
+    BURNS. External burns are a poor marker of internal injury severity.
+    Say what a Lichtenberg figure is according to the source, and do not
+    call it a thermal burn if the source does not.
+
+    HIGH-RISK NUMBERS. Monitoring durations, observation periods, follow-up
+    intervals, distances, storm-timing rules, cardiac and laboratory
+    thresholds are packet-numeric material only. Do not introduce a quantity
+    that is not a packet numeric claim, and do not complete a partially
+    stated rule from expectation.
+
+    EPIDEMIOLOGY. Carry burden qualitatively. Annual death and injury
+    counts, monthly distribution and lifetime-risk figures are year-unit and
+    annual-rate material the numeric parser does not carry; they are not
+    required by the contract and are not needed for any recommendation.
+
+    PREVENTION AND THE LIGHTNING POSITION. WMS 2014 recommends the lightning
+    position as a last resort; other lightning-safety authorities have moved
+    away from it. Where current authorities genuinely differ, show the
+    difference with each body named, say what each actually recommends, and
+    do not average them or present either as settled folklore.
+  review:
+    interval_months: 12
+
+# ── Avalanche ───────────────────────────────────────────────────────────────
+
+- id: avalanche-rescue
+  title: Avalanche Burial, Rescue, and Resuscitation
+  domain: avalanche
+  category: illness
+  priority: high
+  difficulty: intermediate
+  expected_sources:
+    - wms-avalanche-2024
+    - icar-avalanche-2023
+    - erc-2025-special-circumstances
+  search_terms:
+    - avalanche burial resuscitation
+    - avalanche victim rescue
+    - avalanche burial duration survival
+    - avalanche cardiac arrest extracorporeal life support
+    - avalanche serum potassium hypothermic arrest
+    - avalanche airway patency air pocket
+  prerequisites:
+    - cold-hypothermia
+  related:
+    - cold-hypothermia
+    - avalanche-terrain
+  guidance: |
+    Subtitle sense: what a rescuer or clinician does for an avalanche-buried
+    patient. The chapter answers one question — the buried patient in front of
+    you — and stops there.
+
+    SCOPE BOUNDARIES. Terrain assessment, forecasting and travel
+    decision-making belong to the separate `avalanche-terrain` topic:
+    say that rescuer safety and secondary-avalanche risk come first, and
+    cross-reference rather than teaching terrain tactics. The complete
+    hypothermia chapter is `cold-hypothermia`: teach staging, temperature
+    measurement, rewarming and hypothermic-arrest management only to the
+    extent they change what is done to an avalanche patient, and
+    cross-reference the rest. Companion rescue is covered at the level of
+    what it does to survival and to the medical decision (immediate search,
+    transceiver, probe, shovel, airway exposure, rapid extrication) and never
+    as a beacon-search tutorial.
+
+    TERMINOLOGY. Use each source's own terms for burial: completely buried,
+    partially buried, critical burial, and the airway/air-pocket definitions
+    exactly as the source states them. Do not invent operational categories
+    and do not convert one body's category into another's.
+
+    MECHANISM. Avalanche death is not simply hypothermia. Asphyxia dominates,
+    trauma is a substantial minority, and hypothermia matters mainly because
+    it can make an arrest survivable. Keep those three separable, and state
+    the combinations the sources describe (asphyxia before significant
+    cooling; cooling before arrest; trauma with hypothermia; prolonged burial
+    with a patent airway).
+
+    CURRENT VERSUS HISTORICAL. The current authorities are WMS 2024, the
+    ICAR MedCom 2023 on-site recommendations, and ERC 2025 (which adopts the
+    ICAR 2023 algorithm as its avalanche figure). ICAR 2013 and ERC 2021 are
+    historical: cite them only to say what changed, always beside the current
+    edition, never as current practice. Where current bodies genuinely differ
+    on a threshold, show the difference with each body named; do not average,
+    harmonize or pick a winner.
+
+    HIGH-RISK NUMBERS. Burial-duration thresholds, core-temperature
+    thresholds, serum-potassium thresholds, survival percentages, cooling
+    rates, CPR and defibrillation values, and ECLS criteria carry the source,
+    the units and the exact clinical context (whether the number decides
+    CPR, triage, transport for ECLS, withholding, termination, or prognosis
+    alone). Never state a threshold without saying which decision it governs.
+    Population survival statistics are epidemiology, not a termination rule.
+
+    Under Management use these `###` subsections in this order: Scene Safety
+    and Companion Rescue; Extrication and Initial Assessment; Airway,
+    Breathing and Air Pocket; Cardiac Arrest and the On-Site Algorithm; CPR,
+    Defibrillation and Medications; Hypothermia and Core Temperature; Trauma;
+    Serum Potassium, HOPE Score and Prognostication; Extracorporeal Rewarming
+    and Destination; Withholding and Terminating Resuscitation; Multiple
+    Burials and Triage; Nonavalanche Snow Burial. Keep Prevention short and
+    practical.
+
+    Do not use "not dead until warm and dead" as a clinical rule; if the
+    aphorism appears at all, say that current algorithms use explicit criteria
+    instead. Keep annual-fatality and study-period epidemiology out of the
+    chapter's numeric claims: burden may be described qualitatively.
+  review:
+    interval_months: 6
+
+- id: avalanche-terrain
+  title: Avalanche Terrain Risk and Travel Decision-Making
+  domain: avalanche
+  category: prevention
+  priority: low
+  difficulty: intermediate
+  search_terms:
+    - avalanche terrain decision making
+  prerequisites:
+    - human-factors
+  related:
+    - avalanche-rescue
+
+# ── Drowning ────────────────────────────────────────────────────────────────
+
+- id: drowning-submersion
+  title: Drowning
+  domain: drowning
+  category: illness
+  priority: high
+  difficulty: intermediate
+  expected_sources:
+    - wms-drowning-2024
+    - erc-2025-special-circumstances
+  search_terms:
+    - drowning
+    - drowning resuscitation
+    - drowning cardiac arrest
+    - nonfatal drowning disposition observation
+    - drowning submersion duration outcome
+  guidance: |
+    Subtitle sense: recognition, rescue, resuscitation, and wilderness
+    disposition. Use the standard definition (the process of experiencing
+    respiratory impairment from submersion or immersion in liquid) with the
+    three outcomes: drowning without morbidity, nonfatal drowning with
+    morbidity, fatal drowning. Use "drowning", "nonfatal drowning" and "fatal
+    drowning"; use "near", "dry", "wet", "secondary", "active", "passive",
+    "saltwater" or "freshwater" drowning only to say the sources reject those
+    modifiers. Distinguish immersion (airway above the surface) from
+    submersion (airway under the surface): cold-water immersion physiology
+    causes hypothermia and is not drowning. Drowning cardiac arrest is
+    hypoxic: keep ventilation central and do not transplant compression-first
+    sudden-cardiac-arrest teaching. Under Management use these `###`
+    subsections in this order: Rescue and Rescuer Safety; In-Water
+    Resuscitation; Rescue Breaths, CPR and Sequence; Oxygen and Airway; AED;
+    Abdominal Thrusts and Water Removal; Cervical Spine; Hypothermia and
+    Cold-Water Drowning; Post-Resuscitation Respiratory Care; Diagnostics;
+    Antibiotics, Corticosteroids and Other Treatments; Targeted Temperature
+    Management. Rescuer safety comes before patient rescue: give each source's
+    own qualifiers (reach, throw, row; training; flotation; hazardous water)
+    and never direct an untrained rescuer into dangerous water. In-water
+    ventilation carries every qualifier the source attaches (trained rescuer,
+    rescuer safety, flotation and equipment, distance to extrication) and is
+    never generalized to untrained rescuers; no chest compressions in the
+    water. Where WMS 2024, the AHA/AAP 2024 focused update, the AHA 2025
+    guidelines and ERC 2025 differ (initial ventilations, CPR sequence, AED
+    timing, compression-only CPR, spinal precautions, rescue termination),
+    present each by name and put the disagreement in Controversies; say when
+    a difference is operational rather than substantive; do not merge them
+    into one universal sequence. Every submersion-time, water-temperature,
+    observation-time, ventilation-interval, tidal-volume, plateau-pressure,
+    oxygenation-target and CPR-duration figure must be attributed to the
+    source that states it. Separate ceasing water-based search and rescue
+    from terminating CPR after extrication. Present exceptional cold-water
+    survivals (young children, water below 6 °C) as exceptions, never as a
+    prognostic rule; do not use folklore such as "not dead until warm and
+    dead". State the population (pediatric, adult, mixed, lifeguard-rescue)
+    behind every disposition and prognostic statement, and do not universalize
+    pediatric discharge cohorts. For targeted temperature management after
+    ROSC, record the chronology: the WMS 2024 background restates an older
+    32 to 34 °C framework, and current post-cardiac-arrest guidance controls
+    where the corpus states it. For hypothermia, integrate with and refer to
+    the dedicated accidental hypothermia chapter rather than restating its
+    algorithm; for spinal precautions refer to the spinal-cord-protection
+    guidance the source names. Do not recommend routine empiric antibiotics,
+    corticosteroids, abdominal thrusts, routine spinal immobilization,
+    routine initial chest radiograph, routine head CT or routine
+    laboratory panels; state each source's position. Keep pathophysiology
+    short and clinically useful (respiratory impairment, aspiration,
+    hypoxemia, loss of consciousness, bradycardia and arrest, surfactant
+    disruption, atelectasis, pulmonary edema); label animal-derived salinity
+    physiology as historical and non-transferable. Keep prevention concise.
+  prerequisites:
+    - thermoregulation
+  related:
+    - cold-water-immersion
+    - cold-hypothermia
+  review:
+    interval_months: 6
+
+- id: swiftwater-rescue
+  title: Swiftwater and Flood Rescue — Medical Considerations
+  domain: drowning
+  category: prevention
+  priority: medium
+  difficulty: intermediate
+  search_terms:
+    - swiftwater rescue
+    - river rescue medicine
+  prerequisites:
+    - drowning-submersion
+
+# ── Diving ──────────────────────────────────────────────────────────────────
+
+- id: diving-physiology
+  title: Diving Physiology and Barotrauma
+  domain: diving
+  category: physiology
+  priority: medium
+  difficulty: foundational
+  search_terms:
+    - diving physiology
+    - pulmonary barotrauma
+  review:
+    interval_months: 24
+
+- id: diving-dcs
+  title: Decompression Sickness and Arterial Gas Embolism
+  domain: diving
+  category: illness
+  priority: high
+  difficulty: intermediate
+  search_terms:
+    - decompression sickness
+    - arterial gas embolism
+  prerequisites:
+    - diving-physiology
+  review:
+    interval_months: 12
+
+- id: diving-fitness
+  title: Fitness to Dive and Preexisting Conditions
+  domain: diving
+  category: prevention
+  priority: low
+  difficulty: advanced
+  search_terms:
+    - fitness to dive
+  prerequisites:
+    - diving-physiology
+
+# ── Marine ──────────────────────────────────────────────────────────────────
+
+- id: marine-envenomation
+  title: Marine Envenomation — Jellyfish, Spined Fish, and Cone Snails
+  domain: marine
+  category: illness
+  priority: high
+  difficulty: intermediate
+  search_terms:
+    - jellyfish envenomation
+    - marine envenomation
+    - stingray injury
+
+- id: marine-trauma
+  title: Shark and Marine Animal Trauma
+  domain: marine
+  category: illness
+  priority: low
+  difficulty: intermediate
+  search_terms:
+    - shark bite
+    - marine animal attack
+
+- id: marine-seafood-tox
+  title: Seafood Toxidromes — Ciguatera, Scombroid, and Shellfish Poisoning
+  domain: marine
+  category: illness
+  priority: medium
+  difficulty: intermediate
+  search_terms:
+    - ciguatera
+    - scombroid
+    - paralytic shellfish poisoning
+
+# ── Envenomation (terrestrial) ──────────────────────────────────────────────
+
+- id: tox-pit-viper
+  title: Pit-Viper Envenomation
+  domain: envenomation
+  category: illness
+  priority: high
+  difficulty: intermediate
+  expected_sources:
+    - wms-pitviper-2026
+  search_terms:
+    - crotaline envenomation
+    - rattlesnake bite
+  review:
+    interval_months: 6
+
+- id: tox-coral-elapid
+  title: Coral Snake and Elapid Envenomation
+  domain: envenomation
+  category: illness
+  priority: medium
+  difficulty: intermediate
+  search_terms:
+    - coral snake envenomation
+    - elapid neurotoxicity
+  related:
+    - tox-pit-viper
+
+- id: tox-arthropods
+  title: Spider, Scorpion, and Hymenoptera Envenomation
+  domain: envenomation
+  category: illness
+  priority: high
+  difficulty: intermediate
+  expected_sources:
+    - wms-anaphylaxis-2022
+  search_terms:
+    - black widow envenomation
+    - scorpion sting
+    - hymenoptera anaphylaxis
+
+- id: tox-global-snakebite
+  title: Global Snakebite in Resource-Limited Settings
+  domain: envenomation
+  category: illness
+  priority: low
+  difficulty: advanced
+  search_terms:
+    - snakebite low resource
+    - antivenom access
+  prerequisites:
+    - tox-pit-viper
+
+# ── Toxic plants & fungi ────────────────────────────────────────────────────
+
+- id: tox-plants
+  title: Toxic Plant Exposures and Ingestions
+  domain: plants
+  category: illness
+  priority: medium
+  difficulty: intermediate
+  search_terms:
+    - toxic plant ingestion
+    - plant dermatitis toxicodendron
+
+- id: tox-mushrooms
+  title: Mushroom Poisoning
+  domain: plants
+  category: illness
+  priority: medium
+  difficulty: intermediate
+  search_terms:
+    - mushroom poisoning
+    - amatoxin
+
+# ── Trauma ──────────────────────────────────────────────────────────────────
+
+- id: trauma-assessment
+  title: Wilderness Trauma Assessment and the Primary Survey
+  domain: trauma
+  category: illness
+  priority: high
+  difficulty: intermediate
+  search_terms:
+    - wilderness trauma assessment
+    - prehospital primary survey remote
+  related:
+    - trauma-shock
+    - evac-decision
+
+- id: trauma-hemorrhage
+  title: Hemorrhage Control — Tourniquets and Hemostatic Dressings
+  domain: trauma
+  category: illness
+  priority: high
+  difficulty: intermediate
+  search_terms:
+    - tourniquet prehospital
+    - hemostatic dressing
+  prerequisites:
+    - trauma-assessment
+  review:
+    interval_months: 6
+
+- id: trauma-shock
+  title: Shock Recognition and Field Management
+  domain: trauma
+  category: illness
+  priority: high
+  difficulty: intermediate
+  search_terms:
+    - hemorrhagic shock prehospital
+    - hypotensive resuscitation austere
+  prerequisites:
+    - trauma-assessment
+
+- id: trauma-head
+  title: Head Injury and Concussion in the Backcountry
+  domain: trauma
+  category: illness
+  priority: high
+  difficulty: intermediate
+  search_terms:
+    - traumatic brain injury remote
+    - concussion wilderness
+  prerequisites:
+    - trauma-assessment
+
+- id: trauma-spine
+  title: Spinal Injury Assessment and Selective Spinal Motion Restriction
+  domain: trauma
+  category: illness
+  priority: high
+  difficulty: intermediate
+  expected_sources:
+    - wms-spine-2024
+  search_terms:
+    - spinal motion restriction
+    - cervical spine clearance prehospital
+  prerequisites:
+    - trauma-assessment
+  review:
+    interval_months: 12
+
+- id: trauma-chest-abd
+  title: Chest and Abdominal Trauma in Austere Settings
+  domain: trauma
+  category: illness
+  priority: medium
+  difficulty: advanced
+  search_terms:
+    - chest trauma prehospital
+    - abdominal trauma remote
+  prerequisites:
+    - trauma-assessment
+
+- id: trauma-analgesia
+  title: Field Analgesia and Pain Management
+  domain: trauma
+  category: illness
+  priority: high
+  difficulty: intermediate
+  expected_sources:
+    - wms-pain-2024
+  search_terms:
+    - wilderness analgesia
+    - prehospital pain management austere
+  review:
+    interval_months: 12
+
+# ── Wounds & burns ──────────────────────────────────────────────────────────
+
+- id: wound-care
+  title: Austere Wound Care, Irrigation, and Closure
+  domain: wounds
+  category: illness
+  priority: high
+  difficulty: intermediate
+  expected_sources:
+    - wms-wound-2014
+  search_terms:
+    - wound management wilderness
+    - wound irrigation closure field
+  review:
+    interval_months: 12
+
+- id: wound-infection
+  title: Wound Infection and Field Antibiotic Strategy
+  domain: wounds
+  category: illness
+  priority: medium
+  difficulty: intermediate
+  expected_sources:
+    - wms-wound-2014
+  search_terms:
+    - wound infection antibiotics
+  prerequisites:
+    - wound-care
+
+- id: burns
+  title: Burn Assessment and Management in Austere Environments
+  domain: wounds
+  category: illness
+  priority: high
+  difficulty: intermediate
+  search_terms:
+    - burn management prehospital
+    - burn fluid resuscitation remote
+
+- id: blisters-foot
+  title: Blister Prevention and Foot Care
+  domain: wounds
+  category: prevention
+  priority: medium
+  difficulty: foundational
+  search_terms:
+    - friction blister prevention
+    - foot care hiking
+
+# ── Orthopedics ─────────────────────────────────────────────────────────────
+
+- id: ortho-fractures
+  title: Fracture Assessment and Improvised Splinting
+  domain: ortho
+  category: illness
+  priority: high
+  difficulty: intermediate
+  search_terms:
+    - fracture splinting field
+    - improvised splint
+  prerequisites:
+    - trauma-assessment
+
+- id: ortho-dislocations
+  title: Field Reduction of Common Dislocations
+  domain: ortho
+  category: illness
+  priority: high
+  difficulty: intermediate
+  search_terms:
+    - shoulder dislocation field reduction
+    - patellar dislocation reduction
+  prerequisites:
+    - ortho-fractures
+
+- id: ortho-pelvis-femur
+  title: Pelvic and Femur Fractures — Field Stabilization
+  domain: ortho
+  category: illness
+  priority: medium
+  difficulty: advanced
+  search_terms:
+    - pelvic binder prehospital
+    - femur traction splint
+  prerequisites:
+    - ortho-fractures
+
+- id: ortho-overuse
+  title: Sprains, Strains, and Overuse Injuries
+  domain: ortho
+  category: illness
+  priority: medium
+  difficulty: foundational
+  search_terms:
+    - ankle sprain management
+    - overuse injury endurance
+
+# ── Eye, dental, ENT ────────────────────────────────────────────────────────
+
+- id: eye-emergencies
+  title: Eye Emergencies in the Wilderness
+  domain: hent
+  category: illness
+  priority: medium
+  difficulty: intermediate
+  expected_sources:
+    - wms-eye-2024
+  search_terms:
+    - ultraviolet keratitis
+    - corneal abrasion field
+    - eye injury wilderness
+  review:
+    interval_months: 12
+
+- id: dental-emergencies
+  title: Dental and Oral Emergencies in Remote Settings
+  domain: hent
+  category: illness
+  priority: medium
+  difficulty: intermediate
+  search_terms:
+    - dental emergency field
+    - avulsed tooth management
+
+- id: ent-epistaxis-facial
+  title: Epistaxis and Facial Injuries
+  domain: hent
+  category: illness
+  priority: low
+  difficulty: intermediate
+  search_terms:
+    - epistaxis management field
+    - facial injury austere
+
+# ── GI, water, sanitation ───────────────────────────────────────────────────
+
+- id: gi-travelers-diarrhea
+  title: Travelers' Diarrhea and Field Gastroenteritis
+  domain: gi
+  category: illness
+  priority: high
+  difficulty: intermediate
+  expected_sources:
+    - web-a273db5064c8
+    - istm-travelers-diarrhea-2017
+    - idsa-infectious-diarrhea-2017
+    - wms-water-2023
+  search_terms:
+    - travelers diarrhea
+    - infectious gastroenteritis backcountry
+    - travelers diarrhea antibiotic self-treatment azithromycin rifaximin
+    - loperamide travelers diarrhea
+    - norovirus outbreak wilderness rafting backpackers
+    - giardiasis backcountry water
+    - oral rehydration solution dehydration adults
+  related:
+    - water-treatment
+    - gi-abdominal-pain
+    - heat-illness
+    - altitude-ams
+    - evac-decision
+  guidance: |
+    TWO SETTINGS, ONE CHAPTER. Classic travelers' diarrhea (TD) is the
+    illness the CDC Yellow Book 2026 and the ISTM 2017 panel define and
+    manage by FUNCTIONAL severity. Field gastroenteritis is the acute
+    diarrheal or vomiting illness of a backpacking group, river trip, hut,
+    camp or expedition, where person-to-person spread, shared food and
+    untreated water dominate and diagnostics do not exist. Teach where the
+    management overlaps (hydration, severity, red flags) and where it
+    diverges (outbreak control, no pathogen certainty, evacuation logistics).
+    Do not call every backcountry diarrheal illness "travelers' diarrhea",
+    and do not assume every case of TD happens in a wilderness setting.
+
+    CURRENCY POSTURE. The controlling TD authority is the CDC Yellow Book
+    2026 edition (chapters: Travelers' Diarrhea; Post-Travel Diarrhea; Water
+    Disinfection for Travelers; Food and Water Precautions; Norovirus;
+    Traveling Safely with Infants and Children) — six chapters of ONE 2026
+    edition, not six guidelines. The ISTM 2017 graded expert panel report is
+    the ORIGIN of the functional-severity classification that CDC adopted
+    and is cited as such and for its evidence detail; where CDC 2026 and
+    ISTM 2017 differ, CDC 2026 is current and the difference is named. The
+    IDSA 2017 infectious-diarrhea guideline is verified (2026-09-11) as
+    still the current IDSA guideline; use it for general questions — ORS as
+    first-line therapy, IV-fluid indications, loperamide in children,
+    antimotility and antibiotics in suspected Shiga-toxin disease, when to
+    test — and never let it override a more current travel-specific
+    recommendation without saying so. The wilderness water authority is the
+    WMS water-treatment guideline, 2024 Update (WEM 2024;35(1 suppl)); the
+    CDC water-disinfection chapter shares an author with it and the two
+    agree. The WHO manual "The Treatment of Diarrhoea" (4th revision, 2005)
+    is cited for oral rehydration salts composition and for dehydration
+    assessment; it is written for children in low-resource settings and is
+    not the source of adult antibiotic guidance.
+
+    FUNCTIONAL SEVERITY IS QUOTED, NOT RESTATED. Mild = tolerable, not
+    distressing, does not interfere with planned activities. Moderate =
+    distressing or interferes with planned activities. Severe =
+    incapacitating or completely prevents planned activities; all dysentery
+    is severe. Translate into wilderness terms (able to continue the
+    itinerary; unable to hike or travel safely; unable to maintain
+    hydration; unable to take part in group travel) WITHOUT altering the
+    source definition, and do not invent stool-frequency thresholds.
+
+    ANTIBIOTICS ARE SEVERITY- AND CONTEXT-DEPENDENT. Say plainly that most
+    TD does not need an antibiotic. Mild: no antibiotic. Moderate: an
+    antibiotic can be used. Severe: an antibiotic is advised, azithromycin
+    preferred, single-dose regimens may be used. Rifaximin and rifamycin SV
+    are for noninvasive (non-dysenteric, afebrile) illness only.
+    Fluoroquinolone resistance (Campylobacter; South and Southeast Asia),
+    ESBL colonization after antibiotic exposure, C. difficile and QT
+    prolongation are part of SELECTION, not an afterthought. Distinguish
+    functional severity from pathogen certainty: a field clinician treats
+    the former.
+
+    ANTIMOTILITY THERAPY CARRIES ITS QUALIFIERS. Loperamide is never taught
+    without the current bloody-diarrhea / fever qualifier (not recommended
+    as monotherapy when there is blood or fever), its adjunctive use with an
+    antibiotic, and the paediatric statements exactly as the sources make
+    them (IDSA: not in children under 18; CDC: can be used in children but
+    rarely given under 6). State contraindications and permissions from the
+    sources, not from memory.
+
+    SHIGA-TOXIN CAUTION. Where STEC / EHEC is plausible (bloody diarrhea
+    without high fever, especially after undercooked beef or a known
+    outbreak) say what IDSA says: antimicrobial therapy and antimotility
+    agents are to be avoided because of HUS risk, and that the field
+    clinician cannot resolve this without testing — which is an argument
+    for evaluation, not for a pathogen-specific field algorithm.
+
+    GIARDIA HAS AN INCUBATION PERIOD. Diarrhea the day after drinking from
+    a stream is not giardiasis; protozoal illness begins days to weeks after
+    exposure and tends to persist. Persistent diarrhea (the source
+    definition, 14 days / 2 weeks or more) lowers the threshold for formal
+    evaluation; it does not license escalating empiric antibiotics. Empiric
+    antigiardial therapy is reasonable only in the setting the sources
+    describe (no diagnostics available, compatible prolonged illness). Name
+    the treatment agents the sources name; state a Giardia dose only if it
+    is a packet numeric claim.
+
+    HYDRATION IS THE CORE TREATMENT. Oral rehydration first; packaged ORS
+    in treated or boiled water; IV or nasogastric fluids only for the
+    indications the sources give (severe dehydration, shock, altered mental
+    status, failure of oral therapy, ileus). Every ORS quantity —
+    packet-to-volume, replacement per stool, litres — is a packet numeric
+    claim. Do NOT write an improvised salt-and-sugar recipe, a dilution
+    volume or a per-stool replacement volume from memory.
+
+    HIGH-RISK NUMBERS. Every dose, frequency, duration, maximum daily dose,
+    paediatric mg/kg, prophylactic regimen, bismuth regimen, water
+    disinfection concentration, contact time, pore size, temperature, UV or
+    solar parameter, persistent-diarrhea duration, and any observation or
+    evacuation time is packet-numeric material only. A structured regimen
+    may assert LESS than its bound evidence, never more: if the source does
+    not state a route, frequency or duration, leave the field unset.
+
+    OUTBREAKS AND HYGIENE. Norovirus spreads through a group by
+    person-to-person, vomit and surface contamination at low inocula. Teach
+    the control measures the sources support (separate the ill where
+    feasible, keep them out of food preparation, hand hygiene, clean
+    contaminated surfaces and gear, watch for new cases, and how several
+    cases change the trip). On hand hygiene state only what the cited
+    evidence shows about soap-and-water versus alcohol-based sanitizer for
+    norovirus and Cryptosporidium — no blanket claim either way. Do not
+    invent field quarantine durations or latrine distances.
+
+    WATER TREATMENT IS A PREVENTION SECTION, NOT THE WMS GUIDELINE. The
+    full method-by-method treatment belongs to `water-treatment`.
+    Cross-reference it; here teach the practical choice (heat, filtration,
+    chemical disinfection and its Cryptosporidium / cold / turbidity limits,
+    UV and solar, combined approaches) with packet numbers only.
+
+    SCOPE BOUNDARIES. Full water treatment to `water-treatment`; the
+    abdominal-pain differential to `gi-abdominal-pain`; heat and altitude
+    illness themselves to `heat-illness` and `altitude-ams` (mention them
+    only as mimics that change disposition); evacuation logistics to
+    `evac-decision`. No pathogen-by-pathogen microbiology, no
+    emergency-department fluid protocol, no immunocompromised-host
+    medicine beyond the sources' own special-population statements, and no
+    pregnancy regimens the sources do not state.
+
+    EPIDEMIOLOGY. Carry burden qualitatively; attack rates per trip or per
+    region are not required and are not needed for any recommendation.
+  review:
+    interval_months: 12
+
+- id: water-treatment
+  title: Water Disinfection and Treatment in the Backcountry
+  domain: gi
+  category: prevention
+  priority: high
+  difficulty: intermediate
+  expected_sources:
+    - wms-water-2023
+  search_terms:
+    - water disinfection
+    - point of use water treatment
+  review:
+    interval_months: 12
+
+- id: gi-abdominal-pain
+  title: Acute Abdominal Pain in Remote Settings
+  domain: gi
+  category: illness
+  priority: medium
+  difficulty: advanced
+  search_terms:
+    - acute abdomen remote
+    - abdominal pain evacuation
+
+- id: sanitation-hygiene
+  title: Camp Sanitation and Expedition Hygiene
+  domain: gi
+  category: prevention
+  priority: low
+  difficulty: foundational
+  search_terms:
+    - expedition hygiene
+    - backcountry sanitation
+
+# ── Infectious disease & travel ─────────────────────────────────────────────
+
+- id: id-tickborne
+  title: Tick-Borne Illnesses
+  domain: infectious
+  category: illness
+  priority: high
+  difficulty: intermediate
+  expected_sources:
+    - wms-tickborne-2021
+  search_terms:
+    - lyme disease
+    - tick-borne illness
+    - tick bite prophylaxis
+  review:
+    interval_months: 12
+
+- id: id-mosquito
+  title: Malaria and Mosquito-Borne Illness — Prevention and Prophylaxis
+  domain: infectious
+  category: prevention
+  priority: medium
+  difficulty: intermediate
+  search_terms:
+    - malaria prophylaxis traveler
+    - mosquito-borne illness prevention
+
+- id: animal-bites-rabies
+  title: Animal Bites and Rabies Post-Exposure Prophylaxis
+  domain: infectious
+  category: illness
+  priority: high
+  difficulty: intermediate
+  search_terms:
+    - rabies post-exposure prophylaxis
+    - animal bite management
+  related:
+    - wound-care
+
+- id: id-lepto-zoonoses
+  title: Leptospirosis and Waterborne Zoonoses
+  domain: infectious
+  category: illness
+  priority: low
+  difficulty: intermediate
+  search_terms:
+    - leptospirosis freshwater exposure
+
+- id: id-skin-soft-tissue
+  title: Skin and Soft-Tissue Infections in the Field
+  domain: infectious
+  category: illness
+  priority: medium
+  difficulty: intermediate
+  search_terms:
+    - cellulitis field management
+    - soft tissue infection austere
+
+- id: id-travel-prep
+  title: Pre-Travel Vaccination and Prophylaxis Planning
+  domain: infectious
+  category: prevention
+  priority: medium
+  difficulty: intermediate
+  search_terms:
+    - pre-travel consultation vaccination
+
+# ── Expedition & event medicine ─────────────────────────────────────────────
+
+- id: expedition-planning
+  title: Expedition Medical Planning and Screening
+  domain: expedition
+  category: prevention
+  priority: high
+  difficulty: intermediate
+  search_terms:
+    - expedition medicine planning
+    - medical screening expedition
+  related:
+    - medical-kits
+
+- id: medical-kits
+  title: Wilderness and Expedition Medical Kits
+  domain: expedition
+  category: prevention
+  priority: high
+  difficulty: foundational
+  search_terms:
+    - wilderness medical kit
+    - expedition first aid kit
+
+- id: expedition-medications
+  title: Expedition Medication Management and Cross-Border Legalities
+  domain: expedition
+  category: prevention
+  priority: low
+  difficulty: advanced
+  search_terms:
+    - expedition medications
+    - controlled medications travel
+  prerequisites:
+    - medical-kits
+
+- id: event-medicine
+  title: Endurance Event and Adventure Race Medicine
+  domain: expedition
+  category: illness
+  priority: medium
+  difficulty: intermediate
+  search_terms:
+    - ultramarathon medical support
+    - endurance event medicine
+  prerequisites:
+    - exercise-physiology
+
+- id: comms-telemedicine
+  title: Communications and Wilderness Telemedicine
+  domain: expedition
+  category: prevention
+  priority: medium
+  difficulty: intermediate
+  search_terms:
+    - wilderness telemedicine
+    - satellite communication rescue
+
+# ── Search, rescue & evacuation ─────────────────────────────────────────────
+
+- id: evac-decision
+  title: Evacuation Decision-Making and Criteria
+  domain: sar
+  category: prevention
+  priority: high
+  difficulty: intermediate
+  search_terms:
+    - evacuation criteria wilderness
+    - medical evacuation decision
+  review:
+    interval_months: 12
+
+- id: sar-operations
+  title: Search and Rescue Operations for Medical Providers
+  domain: sar
+  category: prevention
+  priority: medium
+  difficulty: intermediate
+  search_terms:
+    - search and rescue medical
+    - SAR operations
+
+- id: patient-packaging
+  title: Patient Packaging and Litter Transport
+  domain: sar
+  category: illness
+  priority: medium
+  difficulty: intermediate
+  expected_sources:
+    - wms-spine-2024
+  search_terms:
+    - patient packaging litter
+    - prolonged transport care
+  prerequisites:
+    - trauma-assessment
+  related:
+    - trauma-spine
+
+- id: helicopter-hems
+  title: Helicopter Rescue and Air Medical Transport
+  domain: sar
+  category: prevention
+  priority: high
+  difficulty: intermediate
+  expected_sources:
+    - doi-10-1089-ham-2010-1096
+    - doi-10-1080-10903127-2021-1967534
+    - doi-10-1177-15578682251375408
+    - doi-10-3109-10903127-2013-844872
+    - doi-10-1002-14651858-cd009228-pub3
+    - doi-10-1186-s13049-020-00790-1
+    - doi-10-1089-ham-2017-0143
+    - doi-10-1080-10903127-2024-2416978
+  search_terms:
+    - helicopter emergency medical services
+    - air medical transport
+    - helicopter rescue
+    - hoist rescue
+    - aeromedical evacuation
+    - air ambulance
+    - helicopter landing zone
+    - HEMS
+  related:
+    - evac-decision
+    - sar-operations
+    - patient-packaging
+    - avalanche-rescue
+    - altitude-ams
+    - cold-hypothermia
+    - mass-casualty-remote
+    - trauma-assessment
+  guidance: |
+    Subtitle sense: what a wilderness clinician needs to know to decide
+    whether to ask for an aircraft, which aircraft and crew capability the
+    patient actually needs, what must be done before the aircraft arrives and
+    before the patient is loaded, how to prepare a safe landing zone, what
+    flight does to a patient, and what becomes difficult once airborne. It is
+    an operational and decision-making chapter for the ground clinician, not
+    an aviation textbook and not a history of the air medical industry.
+
+    THE REFERENCE TEXTBOOK CHAPTER IS A SCOPE MAP, NOT A MANUSCRIPT. The
+    corpus holds Auerbach's Wilderness Medicine (7th ed., 2017) Chapter 58,
+    "Helicopter Rescue and Air Medical Transport", as a tier-4 textbook source.
+    It was used to build the question map. Do not paraphrase its prose, do
+    not reproduce its aircraft specification tables, its business-model
+    survey, or its list of aircraft models and counts, and never cite it for
+    a fact that a guideline, systematic review, cohort study, or aviation
+    authority in the corpus states. Where the textbook is the only source
+    for a concept, the concept may be taught with that citation and stated
+    as a general operational principle. Every statistic it carries (aircraft
+    counts, transports per year, program counts, crash figures, accreditation
+    counts, the 2014 ADAMS database, the proportion of physician-staffed
+    crews) is dated to its era and is NOT current: carry such material
+    qualitatively or not at all. An outcome estimate the textbook summarises
+    (for example a percentage mortality reduction with helicopter transport)
+    is that book's 2017 reading of older literature and must never be
+    presented as the current evidence synthesis; current outcome statements
+    come from the systematic reviews and cohorts in the corpus.
+
+    CURRENCY POSTURE — VERIFIED 2026-09-15, NOT REMEMBERED. There is NO
+    Wilderness Medical Society clinical practice guideline on helicopter or
+    air medical transport (PubMed and the WMS guideline list were searched);
+    WMS guidelines on avalanche, hypothermia, spine protection and heat are
+    cross-referenced through their own chapters and are not helicopter
+    authorities. The controlling US utilization authority is the 2021 joint
+    position statement and resource document of NAEMSP, ACEP and AMPA
+    ("Appropriate Air Medical Services Utilization and Recommendations for
+    Integration of Air Medical Services Resources into the EMS System of
+    Care", Prehosp Emerg Care 2021). The 2013 NAEMSP/ACS-COT/ACEP/NASEMSO/
+    AAMS/AMPA joint statement is the earlier lineage and is cited only in a
+    claim that compares it with 2021; the 2014 NAEMSP evidence-based
+    guideline for air medical transport of prehospital trauma patients is a
+    separate, still-current trauma-triage document and is cited as such. The
+    mountain-rescue authority is ICAR MedCom: the 2011 medical standards for
+    mountain rescue operations using helicopters, the 2018 evidence-based
+    guidelines for multi-casualty incidents in mountain rescue, the 2020
+    scoping-review guidelines on multiple trauma in mountain environments,
+    and the 2025 recommendations on helicopter rescue at very high altitude
+    (High Alt Med Biol, online September 2025). The 2025 document governs
+    very-high-altitude operations only and does not retire the 2011
+    standards for ordinary mountain HEMS; where they overlap, say which body
+    and which year states what. Aviation-safety statements (weather minimums,
+    the requirement that a pilot decide on flight safety without knowledge of
+    patient acuity, accident patterns, instrument-flight capability) are
+    bound to aviation authorities in the corpus — FAA advisory material and
+    the Federal Register helicopter air ambulance rule, NTSB analyses, and
+    peer-reviewed accident studies — never to clinical opinion. Survival and
+    outcome statements are bound to the Cochrane 2015 review and the 2023,
+    2024 and 2025 systematic reviews and meta-analyses and the large modern
+    cohorts, with their population, comparator and confounding named.
+
+    KNOWN / OPERATIONAL HEURISTIC / LOCAL POLICY. Keep these three registers
+    apart in every section. KNOWN: supported directly by evidence in the
+    packet (a measured pneumothorax expansion, an accident pattern, a
+    pooled mortality estimate with its population). OPERATIONAL HEURISTIC:
+    commonly useful but system-dependent (a distance band at which fixed-
+    wing usually becomes preferable, a typical landing-zone size, a ground-
+    time threshold that triggers a helicopter request); state such a figure
+    only when a packet numeric claim carries it, name the source that gives
+    it, and say plainly that it is a heuristic, not a rule. LOCAL POLICY:
+    landing-zone dimensions, approach directions, hand signals, hoist and
+    long-line procedures, dispatch criteria, radio frequencies and crew
+    scope of practice belong to the specific aviation, SAR or EMS service and
+    must be confirmed with that service; teach the principle and say that the
+    procedure is agency-specific. Never present a simplistic mileage cutoff
+    as a universal rule; where the literature carries a range such as a few
+    hundred miles as a common helicopter-to-fixed-wing transition, present
+    it as logistics-dependent. Never convert a manufacturer specification or
+    a single helicopter model's performance into a rule about helicopters in
+    general, and never convert a descriptive aircraft capability into a
+    patient-care recommendation.
+
+    FOUR BENEFITS THAT ARE NOT INTERCHANGEABLE. Separate, throughout, the
+    evidence for (1) access — the aircraft can reach a place ground cannot;
+    (2) time — total mission time, not vehicle speed, including dispatch,
+    launch, flight, landing-zone identification, secondary ground legs and
+    airport transfers, and the cases where air adds delay; (3) advanced-care
+    capability — what THIS crew and aircraft can actually do (hoist,
+    technical rescue, advanced airway, blood products, mechanical
+    ventilation, ultrasound, critical-care transport, neonatal and pediatric
+    capability), which can matter more than the crew's professional title;
+    and (4) survival or functional outcome, which must be stated by
+    population (severe trauma, rural trauma, time-critical neurologic and
+    cardiac emergencies, critically ill interfacility transfers, wilderness
+    rescue populations) with confounding by indication, selection bias,
+    transport-system differences, crew capability and trauma-system
+    organisation named. Never write that helicopters improve survival without
+    the population and the limitation.
+
+    FLIGHT PHYSIOLOGY IS TAUGHT FOR THE PATIENT. Barometric pressure falls
+    with altitude; hypobaric hypoxia; Boyle's law; Charles's and Henry's laws
+    where clinically meaningful. Every law is connected to a consequence:
+    pneumothorax and other trapped gas, bowel gas, intracranial and
+    intraocular gas, air-filled devices, endotracheal tube cuffs, air splints
+    and casts, suction and drainage systems, oxygen delivery, mechanically
+    ventilated patients, altitude-sensitive equipment, and the difference
+    between an unpressurised helicopter cabin and a pressurised fixed-wing
+    cabin. Physical laws are never taught as trivia. Pre-flight
+    decompression of a pneumothorax is stated exactly as the sources state
+    it, with the conditions (positive-pressure ventilation, fixed-wing cabin
+    altitude, crew capability, flight altitude) that change the decision.
+
+    THE CABIN IS AN AUSTERE ENVIRONMENT. Space, restraint, vibration,
+    acceleration, noise, impaired auscultation and palpation, lighting,
+    communication and monitoring limits, and restricted procedural access are
+    taught as reasons to perform necessary interventions BEFORE loading or to
+    land or divert before performing one, and as the reason a preflight
+    stabilisation framework exists: airway security, ventilation, oxygen
+    reserve, haemorrhage control, pneumothorax, vascular access, analgesia,
+    sedation, immobilisation when appropriate, temperature control,
+    medication preparation, securing lines, tubes and drains, batteries,
+    anticipated deterioration, and limited access once loaded.
+
+    LANDING-ZONE SAFETY. Wires are treated as a high-priority helicopter
+    hazard. Teach who controls the aircraft, when and from which direction to
+    approach and when not to, main-rotor and tail-rotor danger, why slope
+    and terrain change rotor clearance, securing hats, sheets, blankets,
+    equipment and debris, eye and ear protection where appropriate, never
+    approaching without crew or pilot direction, dust, snow, vegetation,
+    poles, antennas, fences, vehicles, bystanders, fire, animals, rotor wash,
+    night operations, marking the zone and communicating hazards to the
+    pilot. Landing-zone dimensions, slope limits, buffer distances and
+    approach clearances are packet-numeric material stated only with their
+    source and with the caveat that aircraft-specific and agency-specific
+    requirements govern.
+
+    HOIST, WINCH, SHORT-HAUL AND LONG-LINE ARE DIFFERENT TECHNIQUES. Explain
+    them conceptually, with benefits, limitations, risk to patient and
+    rescuer, rotor wash, static electricity where a source states it,
+    communication, packaging and the timing of medical interventions.
+    Sometimes evacuation to a safe environment must precede definitive
+    medical intervention. Do not invent procedural steps for a specific
+    aircraft or agency.
+
+    HIGH-ALTITUDE AND ALPINE OPERATIONS get their own subsection: density
+    altitude, reduced hover performance, payload reduction, thin air,
+    hypoxia affecting pilot, rescuer and patient, wind, cold, rapidly
+    changing weather, limited landing options, long-line operations, limited
+    backup aircraft, rescuer acclimatisation and oxygen, consequences of
+    altitude for the patient — from ICAR MedCom and modern alpine-rescue
+    evidence. Spectacular extreme-altitude aircraft achievements do not
+    represent normal HEMS capability and must not be implied to.
+
+    HIGH-RISK NUMBERS. Every altitude, cabin altitude, pressure, cuff
+    pressure, distance, time interval, landing-zone dimension, slope,
+    clearance, oxygen threshold, expansion percentage, survival effect,
+    accident rate, cost threshold and dispatch criterion is packet-numeric
+    material only; do not introduce a quantity that is not a packet numeric
+    claim and do not complete a partially stated rule from expectation.
+    Distances and speeds in miles, nautical miles, knots or miles per hour
+    are outside the numeric parser's unit vocabulary; they are still bound
+    by the same rule and still verified.
+
+    EPIDEMIOLOGY AND INDUSTRY MATERIAL. Carry burden and scale
+    qualitatively. Aircraft counts, transports per year, numbers of
+    programs, crash counts per year and accreditation counts are year-unit
+    material the numeric parser does not carry; they are not required by the
+    contract and are not needed for any decision. Business models, financing
+    and industry history are compressed to what affects a decision.
+
+    SCOPE BOUNDARIES. Avalanche resuscitation itself belongs to
+    `avalanche-rescue`; accidental hypothermia to `cold-hypothermia`;
+    altitude illness to `altitude-ams`; spinal immobilisation technique and
+    litter packaging to `patient-packaging`; ground search theory and SAR
+    organisation to `sar-operations`; the general question of whether a
+    patient needs evacuation at all to `evac-decision`; triage doctrine to
+    `mass-casualty-remote`. Cross-reference rather than re-teach. Here the
+    helicopter's role in each is what is taught.
+
+    HOW THE FIXED CHAPTER HEADINGS ARE USED FOR THIS OPERATIONAL TOPIC.
+    "Why It Matters" — why helicopters matter in wilderness medicine
+    (access, stabilisation, evacuation, definitive transport, distinguished).
+    "Epidemiology and Risk Factors" — who is flown and why, overtriage and
+    undertriage, the aviation risk borne by patient and crew, carried
+    qualitatively. "Pathophysiology" — flight physiology and the patient.
+    "Clinical Presentation" — the mission types (primary/scene, modified
+    scene, interfacility, search and rescue, hoist and external-load,
+    disaster and mass casualty, fixed-wing repatriation, specialty
+    critical-care transport) and what each changes for the wilderness
+    clinician. "Field Assessment" — assessing whether an aircraft can reach
+    and extract the patient, what capability is needed, aircraft performance
+    principles, crew and medical oversight. "Differential Diagnosis" — the
+    transport-mode decision: helicopter versus ground versus fixed-wing,
+    total mission time, and when air adds delay. "Management" — preparing the
+    patient, the preflight stabilisation framework, care in the cabin,
+    landing-zone operations, air-ground communication and the information
+    the flight crew needs, hoist and long-line concepts, alpine and high-
+    altitude operations, SAR and avalanche roles, disaster roles. "Evacuation
+    Decision" — which patients benefit, by population and by benefit type,
+    and the operational decision framework answering: should I request an
+    aircraft, which type, what capability, can it reach and extract the
+    patient, what must be done before arrival, how to prepare the landing
+    zone, what must be done before loading, what flight can cause, what
+    becomes difficult airborne, treat here or extract first, what the crew
+    needs to know. "Prevention" — aviation safety culture, weather minimums,
+    the pilot's isolation from patient-acuity pressure, helicopter shopping,
+    landing-zone hazard prevention, regional dispatch criteria and
+    utilization review. Concise decision aids and checklists are written
+    where the evidence supports them and never turn context-dependent
+    rescue decisions into false absolutes.
+  review:
+    interval_months: 12
+
+# ── Special populations ─────────────────────────────────────────────────────
+
+- id: peds-wilderness
+  title: Pediatric Wilderness Medicine
+  domain: populations
+  category: illness
+  priority: high
+  difficulty: intermediate
+  search_terms:
+    - pediatric wilderness medicine
+    - children backcountry travel
+
+- id: pregnancy-wilderness
+  title: Pregnancy and Wilderness Travel
+  domain: populations
+  category: prevention
+  priority: medium
+  difficulty: intermediate
+  search_terms:
+    - pregnancy high altitude travel
+    - pregnancy remote travel
+
+- id: older-adults-chronic
+  title: Older Adults and Chronic Disease in the Backcountry
+  domain: populations
+  category: prevention
+  priority: medium
+  difficulty: intermediate
+  search_terms:
+    - elderly wilderness travel
+    - chronic disease remote environment
+
+- id: diabetes-wilderness
+  title: Diabetes Management in Austere Environments
+  domain: populations
+  category: illness
+  priority: medium
+  difficulty: intermediate
+  search_terms:
+    - diabetes wilderness insulin
+    - glycemic management expedition
+
+- id: cardiac-wilderness
+  title: Cardiovascular Disease and Wilderness Activity
+  domain: populations
+  category: prevention
+  priority: high
+  difficulty: intermediate
+  search_terms:
+    - cardiac events wilderness
+    - sudden cardiac death hiking
+  prerequisites:
+    - exercise-physiology
+
+# ── Disaster & austere medicine ─────────────────────────────────────────────
+
+- id: mass-casualty-remote
+  title: Remote Mass-Casualty Incidents and Field Triage
+  domain: disaster
+  category: illness
+  priority: medium
+  difficulty: advanced
+  search_terms:
+    - mass casualty triage remote
+    - wilderness multiple casualty
+
+- id: austere-ultrasound
+  title: Point-of-Care Ultrasound in Austere Settings
+  domain: disaster
+  category: illness
+  priority: medium
+  difficulty: advanced
+  search_terms:
+    - point of care ultrasound austere
+    - portable ultrasound remote
+
+- id: improvised-medicine
+  title: Improvised Equipment and Techniques
+  domain: disaster
+  category: prevention
+  priority: medium
+  difficulty: intermediate
+  search_terms:
+    - improvised medical equipment
+    - improvisation wilderness medicine
+
+- id: disaster-response
+  title: Disaster and Humanitarian Response Fundamentals
+  domain: disaster
+  category: prevention
+  priority: low
+  difficulty: advanced
+  search_terms:
+    - disaster medicine humanitarian
+    - austere medicine deployment

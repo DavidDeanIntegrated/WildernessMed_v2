@@ -1,0 +1,21 @@
+{
+  "cost_usd": 0,
+  "criteria_evaluation": null,
+  "critical_errors": [],
+  "deterministic_overrides": [],
+  "guideline_currency_verified": true,
+  "issues": [],
+  "major_errors": [],
+  "minor_errors": [],
+  "model": "session reviewer",
+  "numeric_claims_verified": true,
+  "provider": "codex-session",
+  "publication_allowed": false,
+  "references_verified": true,
+  "request": "53c305defb76c9c435c9bff32cd0a2c0c55c4e0d78e9950de25dada1e1735b99",
+  "response_sha256": "9f90f722d9acb0acb122d3b959cb1262f678cc13f9d263d41e4289661dd044e2",
+  "reviewer": "codex-verified-draft-primary-altitude-preexisting-20261207",
+  "topic_id": "altitude-preexisting",
+  "verdict": "pass",
+  "verification_matrix": null
+}

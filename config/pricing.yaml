@@ -1,0 +1,134 @@
+# Versioned pricing snapshot (spec §27). Historical run costs are never
+# recomputed when this changes — each run records its pricing_version.
+# NOTE: rates below are from the build spec (2026-08-26); RE-VERIFY against
+# official provider pricing pages before the first metered Phase 2/3 run.
+#
+# 2026-09-15: added the LONG-CONTEXT tier. OpenAI prices one request entirely
+# in one tier: above 272,000 input tokens the WHOLE request is charged at the
+# long-context rates, not just the excess. Verified against
+# developers.openai.com/api/docs/pricing on 2026-09-15. Until this existed,
+# a >272k call was recorded at roughly half what it was billed; the largest
+# real verifier call measured 268,093 input tokens, 1.5% under the boundary.
+# Independent aggregators quote HIGHER long-context figures for Sol ($10 in /
+# $45 out, apparently from a pre-promotional $5/$30 base). The rates below are
+# the authoritative page's, because a LEDGER must record what was billed; the
+# conservative figures are used only to reserve money before a call
+# (`wmed.campaign`), where erring high is the safe direction.
+# 2026-09-22: added gpt-6-sol / gpt-6-luna (roles moved to them). Rates read
+# from developers.openai.com/api/docs/pricing on 2026-09-22; the 272k
+# long-context boundary from the gpt-6-sol model page (raw text re-verified
+# 2026-09-22: "Prompts with more than 272K input tokens are priced at 2x input
+# and cache rates and 1.5x output for the full request").
+# The gpt-5.6 entries stay: historical ledgers reference them.
+pricing_version: "2026-09-22"
+
+models:
+  gpt-6-sol:
+    input_per_million: 2.00
+    cached_input_per_million: 0.20
+    output_per_million: 10.00
+    cache_write_input_per_million: 2.50
+    long_context:
+      boundary_input_tokens: 272000
+      input_per_million: 4.00
+      cached_input_per_million: 0.40
+      output_per_million: 15.00
+      cache_write_input_per_million: 5.00
+  gpt-6-luna:
+    input_per_million: 0.10
+    cached_input_per_million: 0.01
+    output_per_million: 0.50
+    cache_write_input_per_million: 0.125
+    long_context:
+      boundary_input_tokens: 272000
+      input_per_million: 0.20
+      cached_input_per_million: 0.02
+      output_per_million: 0.75
+      cache_write_input_per_million: 0.25
+  gpt-5.6-sol:
+    input_per_million: 4.00
+    cached_input_per_million: 0.40
+    output_per_million: 20.00
+    # 2026-09-07: OpenAI documents GPT-5.6 Sol prompt-cache WRITES at 1.25x the
+    # uncached input rate. The Responses usage object reports them as
+    # input_tokens_details.cache_write_tokens on every call (the 2026-09-07
+    # paired writer benchmark wrote ~110k tokens per call); before this field
+    # they were billed here at the plain input rate, i.e. under-recorded by
+    # 25% of the written share. Historical cost_usd is never recomputed.
+    cache_write_input_per_million: 5.00
+    long_context:
+      boundary_input_tokens: 272000
+      input_per_million: 8.00
+      cached_input_per_million: 0.80
+      output_per_million: 30.00
+      cache_write_input_per_million: 10.00
+  gpt-5.6-luna:
+    input_per_million: 0.20
+    cached_input_per_million: 0.02
+    output_per_million: 1.20
+    # 2026-09-15: Luna's write premium, previously unverified and therefore
+    # billed here at the plain input rate (a declared under-estimate), is
+    # documented on the same page read that supplied the long-context tiers:
+    # $0.25 short / $0.50 long. Recorded from that page, not inferred from
+    # Sol's 1.25x. Historical cost_usd is never recomputed.
+    cache_write_input_per_million: 0.25
+    long_context:
+      boundary_input_tokens: 272000
+      input_per_million: 0.40
+      cached_input_per_million: 0.04
+      output_per_million: 1.80
+      cache_write_input_per_million: 0.50
+  # Ollama Cloud (provider: ollama). Rates copied from https://ollama.com/pricing
+  # on 2026-09-06 — NEEDS VERIFICATION against that page before the first
+  # metered GLM run; they are not from the build spec. Ollama's chat response
+  # reports no cached-token count, so cached input is always recorded as 0
+  # and the cached rate below is never applied (kept for completeness only).
+  glm-5.3:
+    input_per_million: 1.40
+    cached_input_per_million: 0.26
+    output_per_million: 4.40
+  glm-5.3-flash:
+    input_per_million: 0.15
+    cached_input_per_million: 0.03
+    output_per_million: 0.50
+  # Researcher bake-off candidates (2026-09-06). Model ids are exactly what
+  # https://ollama.com/api/tags returns for the direct Cloud API. Rates copied
+  # from https://ollama.com/pricing on 2026-09-06 (standard tier) — NEEDS
+  # VERIFICATION before any production routing. Ollama publishes NO cached
+  # rate for mistral-large-3, so per the convention above the cached rate is
+  # set equal to the input rate (never applied anyway: cached input is
+  # recorded as 0 for this provider), which cannot under-bill.
+  deepseek-v4-pro:0813:
+    input_per_million: 0.66
+    cached_input_per_million: 0.022
+    output_per_million: 1.98
+  mistral-large-3:675b:
+    input_per_million: 0.50
+    cached_input_per_million: 0.50
+    output_per_million: 1.50
+  # Fallback discovery only (never a medical role). The cached rate is set
+  # equal to the input rate rather than guessed: this provider issues
+  # single-shot interactions and never uses context caching, so it reports
+  # zero cached tokens and the rate is a placeholder that cannot under-bill.
+  gemini-3.5-flash-lite:
+    input_per_million: 0.30
+    cached_input_per_million: 0.30
+    output_per_million: 2.50
+
+search:
+  # Perplexity Search API, verified against docs.perplexity.ai/getting-started/pricing
+  # on 2026-09-15: $5.00 per 1000 requests. A multi-query request (up to 5
+  # queries) is ONE billed request; rate limiting counts each query; a 429 is
+  # not billed. search_requests therefore counts successful POSTs, not queries.
+  # The Perplexity Agent API (source rescue, off by default) is NOT priced
+  # here: it bills model tokens plus $2.50 per 1000 web_search invocations and
+  # states the total on each response (usage.cost.total_cost), which the
+  # ledger records as StageUsage.reported_cost_usd rather than re-deriving it.
+  perplexity:
+    per_1000_successful_requests: 5.00
+  # Google bills each search QUERY the model executes, so search_requests
+  # carries the query count for this provider, not the interaction count.
+  # The published free monthly allowance is account state, not a rate, and is
+  # deliberately not modelled here — recorded cost is never an under-estimate.
+  gemini_google:
+    per_1000_successful_requests: 14.00

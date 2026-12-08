@@ -1,0 +1,75 @@
+# Research stage (spec §17, §30). Context caps keep Sol calls far below the
+# 272K-token long-context pricing boundary — never target the max window.
+# Raised 2026-08-27 (20k/300k -> 100k/400k) so the manually ingested WMS 2024
+# full-text guideline (94k chars) is not truncated mid-recommendation-table,
+# and so the total budget can hold all three large full texts (353k chars
+# untruncated) — sources are added alphabetically and the WMS guideline sorts
+# last, so a tight total cap would skip it entirely.
+max_chars_per_source: 100000
+# Raised 2026-09-08 (400k -> 500k) for heat-illness: six full-text
+# authorities/cohorts (WMS 2024, ACSM 2023, NATA 2015, FPHC 2025, a cooling-rate
+# systematic review, a CWI cooling-rate cohort) total ~450k chars and the
+# 400k cap silently skipped the cooling-rate review plus six small cohort
+# abstracts. ~125k tokens, still far below the 272k long-context boundary.
+max_total_chars: 500000       # ~125k tokens of corpus
+# 16000 hit an incomplete/max_output_tokens failure on the first full-text
+# corpus run 2026-08-27 (packet + reasoning tokens both count against this).
+max_output_tokens: 32000
+writer_max_output_tokens: 30000
+# Main's value. The verifier-stability review raised it (12000 -> 32000 ->
+# 40000) ONLY for the per-unit matrix and its verbatim support quotes; that
+# path is experimental and off by default, so the default legacy request keeps
+# the production cap. To run the EXPERIMENTAL matrix path, set BOTH
+# `verifier_matrix: true` and `verifier_max_output_tokens: 40000` (the v1/v2
+# calibration settings; v1 used up to 24.5k output tokens). Frozen calibration
+# bundles carry their own cap and are unaffected by this line.
+verifier_max_output_tokens: 12000
+# verifier_matrix: false            # EXPERIMENTAL when true (v2 failed Stage A)
+# criteria_max_output_tokens: 40000 # output cap for `wmed verify --engine criteria`
+
+# Gap analysis (research-depth upgrade Phase B). The analyzer reads the
+# evidence packet plus a source inventory — not the corpus — so its input is
+# small and its output is a bounded list of structured gaps.
+gap_analyzer_max_output_tokens: 8000
+gap_max_gaps: 12
+
+# Phase 4 (2026-09-06). Corpus for the packet-consuming stages (draft, verify,
+# revise): "legacy" reads ALL topic-tagged sources under the caps above, which
+# measurably drops packet-cited sources while keeping uncited ones;
+# "relevance" (wmed.evidence.corpus_policy) keeps current guidelines in full,
+# guarantees every packet-cited mapped passage, and adds uncited sources last.
+# Compare offline with `wmed corpus-plan <topic>` before switching.
+corpus_policy: relevance
+tier1_cap: 250000
+# Deterministic packet rules (wmed.evidence.packet_rules) enforced in the
+# researcher's validation retry: current status from non-current guidance,
+# same-lineage current+superseded co-citation, numeric quantity absent from
+# every full-text cited source, recommendation source unrelated to the claim.
+hard_packet_rules: true
+
+# Phase 8 (activated 2026-09-07 after the micro-benchmark; David's decision).
+# writer_prompt_cache: "explicit" sends a deterministic prompt_cache_key,
+# prompt_cache_options{mode: explicit, ttl: 30m} and an explicit breakpoint
+# at the end of the writer's stable evidence context (packet + corpus),
+# BEFORE any validation feedback, so a retry reads the prefix back (measured:
+# 114,403 of 114,406 tokens vs 4,239 under managed caching). Sent only to
+# models whose models.yaml catalog entry has explicit_cache: true; any cache
+# failure falls back to the plain request.
+# Caching never changes what the model reads.
+writer_prompt_cache: explicit
+# writer_summary_repair: "deterministic" = when a first draft fails ONLY the
+# clinical-summary contract, code rebinds unambiguous items and re-runs the
+# FULL writer validation on the byte-identical markdown; anything else takes
+# the existing full retry. "model" (ONE compact repair call on the writer
+# model) is implemented but NOT enabled: its calibration deleted relocatable
+# items and duplicated a label. "off" restores the pre-Phase-8 behaviour.
+writer_summary_repair: deterministic
+
+# Backlog item 20 (2026-09-12). The researcher's explicit prompt cache, the
+# same control the writer uses. "off" = requests unchanged; "explicit" sends
+# a deterministic prompt_cache_key and an explicit breakpoint at the end of
+# the corpus, BEFORE any validation feedback, so a retry reads the prefix
+# back. OFF until benchmarked: a cache write is billed at a premium, so
+# whether it pays back depends on how often the retry fires. Per-attempt
+# cache reads and writes are recorded in research-meta.json either way.
+researcher_prompt_cache: "off"

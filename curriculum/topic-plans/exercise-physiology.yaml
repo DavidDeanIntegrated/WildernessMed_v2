@@ -1,0 +1,283 @@
+# Topic scope plan. GENERATED and PROVISIONAL unless approval.status says physician_approved.
+# Edit freely; the content digest (`wmed plan-topic <id>`) is the scope version a run freezes.
+# Revised for campaign 2026-10-04 (foundations); physician-approved 2026-10-04 (see approval). Source: docs/foundations-2026-10-04/INSTRUCTIONS.md section 3C.
+schema_version: 1
+topic_id: exercise-physiology
+title: Exercise Physiology and Endurance in Austere Environments
+family: mechanism
+audience: clinicians who advise, accompany or treat people undertaking sustained wilderness activity
+purpose: 'explain the physiological demands and limits of sustained wilderness activity: oxygen delivery, extraction
+  and energy production, substrate use by intensity and duration, what aerobic capacity, economy and thresholds
+  describe and fail to predict, cardiovascular and ventilatory drift, load carriage and terrain, environmental
+  modifiers, fatigue, pacing and recovery, individual variation, and where expected exertional limitation ends and
+  clinical assessment begins'
+in_scope:
+- the physiological foundations listed in the required questions
+- substrate physiology (practical food planning belongs to nutrition-energy)
+- brief, supported explanatory links to the published altitude-physiology and heat-illness chapters and to thermoregulation
+  and nutrition-energy when published in the same release
+- 'the chapter stands on its own: essential teaching never depends on an unpublished chapter; links go only to
+  published chapters (and to sibling foundations chapters published in the same release), and planned chapters are
+  named as planned content, never presented as an accessible reference'
+- an oxygen-delivery diagram and a table linking environmental stressors to physiological demands
+out_of_scope:
+- 'boundaries with other chapters (published: altitude-physiology, heat-illness; this campaign: thermoregulation, nutrition-energy;
+  planned: heat-hyponatremia, ortho-overuse, event-medicine, cardiac-wilderness)'
+- practical food, fluid or electrolyte planning (nutrition-energy, heat-dehydration, heat-hyponatremia)
+- diagnosis and management of exertional illness (exertional heat stroke, rhabdomyolysis, hyponatremia, cardiac events)
+- training programmes and performance coaching
+- pre-participation cardiac screening (cardiac-wilderness, expedition-planning)
+required_questions:
+- id: Q1_oxygen_energy
+  question: How do oxygen delivery, oxygen extraction, and energy production support exercise?
+  facets:
+    condition: &ex
+    - exercise
+    - exertion
+    - endurance
+    - physical activity
+    - work rate
+    - workload
+    - hiking
+    - walking
+    - marching
+    - trekking
+    - climbing
+    relationship:
+    - oxygen delivery
+    - oxygen uptake
+    - oxygen extraction
+    - cardiac output
+    - arteriovenous
+    - mitochondria
+    - mitochondrial
+    - ATP
+    - aerobic
+    - anaerobic
+    - oxidative
+    - glycolysis
+  required: true
+  safety_critical: false
+  note: ''
+- id: Q2_substrate_use
+  question: How do exercise intensity and duration change substrate use?
+  facets:
+    condition: *ex
+    relationship:
+    - substrate
+    - carbohydrate
+    - glycogen
+    - fat oxidation
+    - lipid
+    - fatty acids
+    - glucose
+    - intensity
+    - duration
+    - crossover
+  required: true
+  safety_critical: false
+  note: ''
+- id: Q3_capacity_thresholds
+  question: What do aerobic capacity, exercise economy, and physiological thresholds describe—and what do they fail
+    to predict?
+  facets:
+    condition: *ex
+    relationship:
+    - VO2max
+    - maximal oxygen uptake
+    - aerobic capacity
+    - economy
+    - lactate threshold
+    - ventilatory threshold
+    - critical power
+    - predict
+    - prediction
+    - predictive
+  required: true
+  safety_critical: false
+  note: 'must state predictive limits; laboratory measures are not field safety thresholds'
+- id: Q4_prolonged_responses
+  question: How do cardiovascular and ventilatory responses change during prolonged exertion?
+  facets:
+    condition: *ex
+    relationship:
+    - cardiovascular drift
+    - heart rate
+    - stroke volume
+    - ventilation
+    - ventilatory
+    - prolonged
+    - ultraendurance
+    - ultramarathon
+    - drift
+  required: true
+  safety_critical: false
+  note: ''
+- id: Q5_load_terrain
+  question: How do load carriage, terrain, ascent, and descent change the demands of movement?
+  facets:
+    condition: *ex
+    relationship:
+    - load carriage
+    - backpack
+    - load
+    - terrain
+    - gradient
+    - incline
+    - uphill
+    - downhill
+    - ascent
+    - descent
+    - eccentric
+    - energy cost
+  required: true
+  safety_critical: false
+  note: ''
+- id: Q6_environmental_modifiers
+  question: How do heat, cold, altitude, and fluid balance modify performance?
+  facets:
+    condition: *ex
+    relationship:
+    - heat
+    - hot
+    - cold
+    - altitude
+    - hypoxia
+    - hypoxic
+    - dehydration
+    - hypohydration
+    - fluid balance
+    - performance
+  required: true
+  safety_critical: false
+  note: 'mechanisms only; detail stays in thermoregulation and altitude-physiology'
+- id: Q7_fatigue
+  question: What mechanisms contribute to fatigue, and where are competing explanations unresolved?
+  facets:
+    condition: *ex
+    relationship:
+    - fatigue
+    - central fatigue
+    - peripheral fatigue
+    - central governor
+    - perceived exertion
+    - glycogen depletion
+    - unresolved
+    - controversy
+    - competing
+  required: true
+  safety_critical: false
+  note: 'carries the topic''s main uncertainty treatment'
+- id: Q8_pacing_recovery_sleep
+  question: How do pacing, rest, recovery, and sleep influence sustained activity?
+  facets:
+    condition: *ex
+    relationship:
+    - pacing
+    - rest
+    - recovery
+    - sleep
+    - sleep deprivation
+    - multiday
+    - multi-day
+    - consecutive days
+  required: true
+  safety_critical: false
+  note: ''
+- id: Q9_individual_variation
+  question: How does individual variation limit generalization from athletic or laboratory cohorts?
+  facets:
+    condition: *ex
+    relationship:
+    - individual variation
+    - interindividual
+    - inter-individual
+    - variability
+    - athletes
+    - trained
+    - untrained
+    - sex
+    - age
+    - generalize
+    - generalizability
+    - laboratory
+  required: true
+  safety_critical: false
+  note: ''
+- id: Q10_expected_vs_assessment
+  question: How should the article distinguish expected exertional limitation from findings requiring assessment under
+    a clinical chapter?
+  facets:
+    condition: *ex
+    relationship:
+    - chest pain
+    - syncope
+    - collapse
+    - confusion
+    - altered mental status
+    - red flags
+    - warning signs
+    - abnormal
+    - assessment
+    - exertional heat stroke
+    - rhabdomyolysis
+    - hyponatremia
+  required: true
+  safety_critical: true
+  note: 'boundary question: names findings that leave this chapter and points to the clinical chapter; no management'
+clinically_consequential:
+- any heart-rate, VO2, threshold, energy-cost or load value, with its population and conditions
+- warning findings that redirect the reader to a clinical chapter
+- direction of each causal relationship
+conditional_requirements: []
+optional_material:
+- measurement methodology (for example indirect calorimetry, field heart-rate monitoring)
+- historical models of fatigue
+- military and occupational load-carriage standards, labelled with their authority and population
+accepted_uncertainty:
+- the mechanisms of fatigue remain contested; competing models are presented with attribution, not resolved
+- laboratory and athletic-cohort findings are qualified before being applied to mixed wilderness groups
+- where the reviewed sources do not settle a required point, the chapter says so plainly and names what differs
+expected_source_roles:
+- human exercise physiology reviews and primary studies
+- endurance and load-carriage research (including military field studies, labelled as such)
+- wilderness and expedition field cohorts
+review_requirements:
+- physician review of causal claims, numbers and the clinical-assessment boundary
+- 'completion standard: the chapter teaches endurance mechanisms and their field implications without turning laboratory
+  measurements into universal safety thresholds'
+- scope approval of this plan before publication
+contract_id: null
+approval:
+  status: physician_approved
+  by: David Dean, DO
+  'on': '2026-10-04'
+  note: |-
+    Physician scope approval, recorded verbatim from runs/2026-10-04-foundations-campaign/APPROVAL.txt
+    (sha256 747458b6a78784c054e95068fdb6443cafc8c28b0bf4629ca9ffb8e837c250d1). Exact wording:
+
+    I, David Dean, DO, approve the scope plans for the Foundations & Environmental Physiology campaign at these scope versions:
+    thermoregulation — 49d51fd43d8a85e59f5a59b9ad3319bc39ea618c92d312f8144ee156f0bca471
+    exercise-physiology — 459defd390f5a7224fbb59cac93c0895300fbf7b0916acb731cbdbceb227ca36
+    nutrition-energy — df956603343541b438260a08192024c7936ed15b99e6c7061ae3944a93434829
+    human-factors — c463352c1c439659c8de0c4bd651a205703006f59401c77ee1008ee957ebd600
+    risk-assessment — bb439fa1a922d2bb39cdee04b2fdc0a27cd04225f447c7850d700577c37f4eca
+    I also approve the within-section overlap ownership decisions A1–A10 in this packet (as corrected 2026-10-04), and a pooled campaign spending ceiling of $30.00 (article-level tracking, routine reallocation allowed, no paid literature access).
+    Publication remains reserved for my final acceptance of exact candidates.
+    This approves scope and spending only. It is not acceptance of any article text.
+
+    This approves SCOPE only; it is not physician acceptance of any chapter text. Recorded by the campaign builder
+    (session flint-c2) on 2026-10-04. Earlier record: proposed revision drafted 2026-10-04 from the campaign brief;
+    provisional until this approval.
+generated_from:
+  template: mechanism
+  curriculum:
+    domain: foundations
+    category: physiology
+    priority: medium
+    difficulty: foundational
+    search_terms:
+    - exercise physiology endurance
+    - prolonged exertion physiology
+    expected_sources: []
+generated_at: '2026-09-17T04:40:11.090818+00:00'

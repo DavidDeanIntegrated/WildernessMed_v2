@@ -1,0 +1,175 @@
+# Topic scope plan. GENERATED and PROVISIONAL unless approval.status says physician_approved.
+# Edit freely; the content digest (`wmed plan-topic <id>`) is the scope version a run freezes.
+schema_version: 1
+topic_id: id-mosquito
+title: Malaria and Mosquito-Borne Illness — Prevention and Prophylaxis
+family: infectious_travel
+audience: clinicians preventing and managing infection in wilderness and travel settings
+purpose: recognise the infections in scope, prevent exposure, treat in the field where appropriate, and escalate
+  — for Malaria and Mosquito-Borne Illness — Prevention and Prophylaxis
+in_scope:
+- Malaria and Mosquito-Borne Illness — Prevention and Prophylaxis as the curriculum entry defines it (domain infectious,
+  category prevention)
+out_of_scope:
+- content that belongs to a related chapter
+required_questions:
+- id: agents_and_epidemiology
+  question: Which agents and exposures are in scope, and what is their epidemiology?
+  facets:
+    condition:
+    - malaria prophylaxis traveler
+    - mosquito-borne illness prevention
+    relationship:
+    - pathogen
+    - pathogens
+    - organism
+    - organisms
+    - vector
+    - incidence
+    - endemic
+    - exposure
+    - transmission
+    - transmitted
+  required: true
+  safety_critical: false
+  note: ''
+- id: prevention
+  question: What prevents infection — vaccines, chemoprophylaxis, behaviour, vector control?
+  facets:
+    condition:
+    - malaria prophylaxis traveler
+    - mosquito-borne illness prevention
+    relationship:
+    - vaccine
+    - vaccination
+    - vaccinated
+    - prophylaxis
+    - prophylactic
+    - prevention
+    - prevent
+    - repellent
+    - nets
+    - avoid
+  required: true
+  safety_critical: true
+  note: ''
+- id: recognition
+  question: How is the infection recognised, and when should it be suspected?
+  facets:
+    condition:
+    - malaria prophylaxis traveler
+    - mosquito-borne illness prevention
+    relationship:
+    - recognition
+    - recognize
+    - signs
+    - symptoms
+    - suspect
+    - suspected
+    - incubation
+    - fever
+    - rash
+  required: true
+  safety_critical: false
+  note: ''
+- id: field_treatment
+  question: What field treatment is appropriate, with which drugs, doses and durations?
+  facets:
+    condition:
+    - malaria prophylaxis traveler
+    - mosquito-borne illness prevention
+    relationship:
+    - treatment
+    - treat
+    - antibiotic
+    - antibiotics
+    - dose
+    - mg
+    - duration
+    - days
+    - therapy
+  required: true
+  safety_critical: true
+  note: ''
+- id: escalation
+  question: When must the patient be evacuated or referred?
+  facets:
+    condition:
+    - malaria prophylaxis traveler
+    - mosquito-borne illness prevention
+    relationship:
+    - evacuation
+    - evacuate
+    - referral
+    - refer
+    - hospital
+    - escalation
+    - red flag
+  required: true
+  safety_critical: true
+  note: ''
+- id: pitfalls
+  question: What are the common errors and resistance or safety caveats?
+  facets:
+    condition:
+    - malaria prophylaxis traveler
+    - mosquito-borne illness prevention
+    relationship:
+    - resistance
+    - resistant
+    - caution
+    - contraindicated
+    - contraindication
+    - pitfall
+    - pitfalls
+    - should not
+  required: false
+  safety_critical: false
+  note: ''
+clinically_consequential:
+- drug doses and durations
+- prophylaxis schedules
+- escalation criteria
+conditional_requirements:
+- condition: a vaccine or chemoprophylaxis is recommended
+  requirement: schedule, timing before travel, contraindications and labeled status
+  facets:
+    condition:
+    - malaria prophylaxis traveler
+    - mosquito-borne illness prevention
+    relationship:
+    - schedule
+    - dose
+    - weeks before
+    - contraindicated
+    - contraindication
+optional_material:
+- microbiology beyond clinical relevance
+- historical outbreaks
+accepted_uncertainty:
+- regional resistance patterns change; the chapter dates its statements
+expected_source_roles:
+- public health guidance (CDC, WHO, national bodies)
+- specialty guideline (IDSA, ISTM)
+- regulatory label for regimens
+review_requirements:
+- physician review of regimens and schedules
+- scope approval of this plan before publication
+contract_id: null
+approval:
+  status: provisional
+  by: null
+  'on': null
+  note: ''
+generated_from:
+  template: infectious_travel
+  curriculum:
+    domain: infectious
+    category: prevention
+    priority: medium
+    difficulty: intermediate
+    search_terms:
+    - malaria prophylaxis traveler
+    - mosquito-borne illness prevention
+    expected_sources: []
+generated_at: '2026-09-17T04:40:11.172169+00:00'

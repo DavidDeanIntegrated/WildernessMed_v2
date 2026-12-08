@@ -1,0 +1,16 @@
+---
+import {getCollection} from 'astro:content';
+import Reader from '../layouts/Reader.astro';
+import {readFileSync} from 'node:fs';
+import yaml from 'js-yaml';
+import editions from '../../../audit/editions.json';
+const all=yaml.load(readFileSync('../curriculum/topics.yaml','utf8'));
+const domains=yaml.load(readFileSync('../curriculum/domains.yaml','utf8'));
+const chapters=await getCollection('chapters');
+const available=new Set(chapters.map(c=>c.id));
+---
+<Reader title="Wilderness Medicine"><h1>Wilderness Medicine</h1>
+<p>Field assessment, treatment and evacuation for clinicians working away from definitive care.</p>
+<p>{chapters.length} chapters available across a curriculum of {all.length}. Each chapter identifies its edition and physician-review status.</p>
+{Object.entries(domains).map(([domain,name])=>{const topics=all.filter(t=>t.domain===domain && available.has(t.id));return topics.length>0&&<section><h2>{name}</h2><ul>{topics.map(t=><li><a href={'./topics/'+t.id+'/'}>{t.title}</a>{editions[t.id].status==='needs_physician_review'&&<small> · Needs physician review</small>}</li>)}</ul></section>})}
+<p><a href="https://github.com/DavidDeanIntegrated/WildernessMed_v2/blob/main/SOURCE-ACCESS.md">Source access and acquisition list</a></p></Reader>

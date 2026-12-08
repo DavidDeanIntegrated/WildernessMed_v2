@@ -1,0 +1,2073 @@
+{
+  "request": "53c305defb76c9c435c9bff32cd0a2c0c55c4e0d78e9950de25dada1e1735b99",
+  "reading": "a396d1085098e245cb816ade50348fa2143926c883bd705e346e4587ec6cb57d",
+  "primary_response_sha256": "9f90f722d9acb0acb122d3b959cb1262f678cc13f9d263d41e4289661dd044e2",
+  "instruction_response_sha256": "1fc0634aa743f61b2226a46d785e1c6ab99c3df3a7be3c5f2f473eadca3110c8",
+  "writer": "Codex local author, December 7 2026",
+  "primary_reader": "codex-verified-draft-primary-altitude-preexisting-20261207",
+  "independent_reader": "verified_draft_exact-5350fe39-standalone",
+  "frozen_file_sha256": {
+    "candidate.md": "12798c54243d71ea897167a199c51bbbe15f242b73e2c3395a005e20e92e81c7",
+    "corpus.txt": "625f42d1a392ac859d999b3042d858dd7fd925d31dc023f4634c656608179286",
+    "input.md": "b00d9201a7cd64c5e7400865a9d3f8279e1b909d47b51f964814a555ada62509",
+    "instructions.md": "cc0c8f7cdbba04de543c6b2a24448e4585b7e9faadd203cd60ad7bf70b01d764",
+    "packet.json": "02767bc00087e544bc34fe5442f82c1c74b8f636528506126285745f16fed57a",
+    "response-schema.json": "33014aec539dd53b86af397c0c8c48aec38449ea9bb06bc2b98dd289c0351c65",
+    "review.json": "bd772d5ab690e648229b57f1d0738629bdf6621fba42032249824928adf19579"
+  },
+  "sections_examined": [
+    "S01",
+    "S02",
+    "S03",
+    "S04",
+    "S05",
+    "S06",
+    "S07",
+    "S08",
+    "S09"
+  ],
+  "primary": [
+    {
+      "candidate_quote": "    - text: Optimize treatment and establish clinical stability before departure. Make a plan for a flare at altitude.\n      claim_ids:\n      - P01\n      source_ids:\n      - web-fe0e783292de",
+      "outcome": "supported",
+      "reason": "CDC Yellow Book, Preexisting medical conditions. Both a controlled traveler and one who recently deteriorated need a flare plan. Only the former already meets the stability condition. The current status matches CDC.",
+      "section": "S01",
+      "challenge": "W1/W5 P01. Who needs stability and a flare plan?",
+      "sources": [
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "465f7d3e899261e9af9d508060a02971520fe606413299936daeffd13698288e"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: Even if controlled, coronary or chronic lung disease, baseline hypoxemia, obstructive sleep apnea and sickle cell trait each warrant consultation with an altitude-experienced physician.\n      claim_ids:\n      - P02\n      source_ids:\n      - web-fe0e783292de",
+      "outcome": "supported",
+      "reason": "CDC, Preexisting medical conditions. Controlled lung disease and sickle cell trait remain explicit examples requiring a physician familiar with altitude. The table’s lower risk for some controlled conditions does not remove that advice.",
+      "section": "S01",
+      "challenge": "W1/W5 P02. Does good baseline control remove the need for consultation?",
+      "sources": [
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "ab190c26866ec68390d366b352a747d04836c4ea031dde649cbe7ff5acecef15"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: Defer high-altitude travel for unstable angina, decompensated heart failure, severe COPD, unstable or poorly controlled asthma, or sickle cell anemia.\n      claim_ids:\n      - P03\n      source_ids:\n      - web-fe0e783292de",
+      "outcome": "supported",
+      "reason": "CDC Table 3.5.3, third column. Stable angina and moderate COPD are in the caution column. Changing to unstable angina or severe COPD changes the decision to defer. These are examples, not an exhaustive list.",
+      "section": "S01",
+      "challenge": "W1/W5 P03. Are the deferrals in the contraindications column?",
+      "sources": [
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "6dcd650a324e683030d4ae6d2ce751c7202bf26c4d25edaf64bbf7e2b228272c"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: CDC lists myocardial infarction or stroke less than 90 days before ascent as a contraindication. Reaching that interval does not establish fitness for a particular trek.\n      claim_ids:\n      - P04\n      - N01\n      source_ids:\n      - web-fe0e783292de",
+      "outcome": "supported",
+      "reason": "CDC Table 3.5.3 measures event to ascent. Day 89 is in the contraindication row. On day 90 this row no longer applies, and the remainder of the pretravel assessment still does.",
+      "section": "S01",
+      "challenge": "W1/W5 P04 and N01. Does the interval include day 90 or confer clearance?",
+      "sources": [
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "b3290982ac103a15d0f6a8275edc2f7a4d6ad3f384a4cd41c32bbeac1229bbf8"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: After acute coronary syndrome, the AHA advises delaying altitude travel at least 4 weeks after an uncomplicated event and 3 months after a complicated event.\n      claim_ids:\n      - P26\n      - N05\n      - N06\n      - P04\n      - N01\n      source_ids:\n      - doi-10-1161-jaha-121-023225\n      - web-fe0e783292de\n      qualifier: CDC separately lists myocardial infarction or stroke less than 90 days before ascent as a contraindication. The two issuers do not set a common minimum interval.",
+      "outcome": "supported",
+      "reason": "AHA scientific statement, Arrhythmias and SCD, gives weeks after uncomplicated ACS and calendar months after complicated ACS. CDC Table 3.5.3 applies to infarction and stroke. At six weeks after an uncomplicated MI the AHA interval has elapsed while the CDC contraindication remains. At six weeks after uncomplicated ACS without infarction or stroke, that CDC row does not apply. Neither issuer announces precedence, supersession, or automatic fitness.",
+      "section": "S01",
+      "challenge": "W1/W5 P26/N05/N06 and P04/N01. Is one issuer controlling after all acute coronary events?",
+      "sources": [
+        {
+          "source_id": "doi-10-1161-jaha-121-023225",
+          "passage_sha256": "010f553cab9e37ca35667e4ffe7dbef3d75d72d41564bc93cdc3556bfcb91faf"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: For stable coronary disease, use gradual ascent. CDC advises only mild exercise during the first 48 hours at altitude.\n      claim_ids:\n      - P27\n      - N07\n      - P39\n      source_ids:\n      - doi-10-1161-jaha-121-023225\n      - web-fe0e783292de\n      qualifier: The AHA advises a few acclimatization days with reduced or no exercise, especially for unfamiliar activities. Increase workload gradually as the traveler acclimatizes.",
+      "outcome": "supported",
+      "reason": "CDC Box 3.5.1 limits exercise to mild in the first 48 hours at altitude. The AHA CAD and arrhythmia sections advise gradual ascent and workload and a few days of reduced or no exercise, particularly for unfamiliar activity. Moving from hour 47 to hour 49 changes only the specified CDC window. No shared numeric clearance is asserted.",
+      "section": "S01",
+      "challenge": "W1/W5 P27/N07/P39. Does hour 48 license full workload?",
+      "sources": [
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "cd62b388c64bc1583d12918a2d5eaa5fef882bfa4284b2a93b71b28c60c7b903"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: For severe obstructive sleep apnea, advise against high-altitude travel unless the traveler will receive supplemental oxygen in addition to using CPAP.\n      claim_ids:\n      - P06\n      - P16\n      source_ids:\n      - web-fe0e783292de\n      qualifier: With mild to moderate disease and no hypoxemia at home, some travelers may do well without CPAP at altitude.",
+      "outcome": "supported",
+      "reason": "CDC Obstructive sleep apnea. Mild to moderate disease without home hypoxemia may fare well without CPAP. The same sentence gives separate severe-disease advice against travel without oxygen plus CPAP. Neither the lower-severity exception nor power alone clears the severe traveler.",
+      "section": "S01",
+      "challenge": "W1/W5 P06/P16. Which traveler may omit CPAP?",
+      "sources": [
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "16cbfcc16e0f6f6c12d91fcf2a24a9ba9ed58668ef4b9943cad453eadb07923a"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: CDC advises acetazolamide for travelers with sleep-disordered breathing planning altitude travel. The AHA advises considering acetazolamide for obstructive sleep apnea at altitude.\n      claim_ids:\n      - P28\n      - P35\n      source_ids:\n      - web-fe0e783292de\n      - doi-10-1161-jaha-121-023225\n      qualifier: Use caution after anaphylaxis to any medication or with multiple drug allergies. In heart failure with reduced ejection fraction, concurrent diuretics raise the risks of hypokalemia and overdiuresis.",
+      "outcome": "supported",
+      "reason": "CDC sleep-disordered breathing advice is “should receive.” The AHA sleep apnea discussion says consider for OSA. The CDC allergy precaution and AHA HFrEF/diuretic caution modify prescribing. Adding a concurrent diuretic in HFrEF adds the specified concern. No schedule, dose or label approval is asserted.",
+      "section": "S01",
+      "challenge": "W1/W2/W5 P28/P35. Is this a universal prescription, and are its precautions retained?",
+      "sources": [
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "16ae3567101be3702b974bbb225c26ea46b67c8049ea0029051d8a11834b89d9"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: Agree on the workload, sleeping locations, route to medical care and triggers for descent before leaving.\n      claim_ids:\n      - P08\n      source_ids:\n      - doi-10-1161-jaha-121-023225\n      - web-fe0e783292de",
+      "outcome": "supported",
+      "reason": "AHA Introduction and Emergency Preparedness cover workload, location, local facilities and evacuation triggers in cardiovascular travelers. CDC preexisting-disease planning complements them. The actual camps and workload are decisions for the traveler and clinician.",
+      "section": "S01",
+      "challenge": "W1/W5 P08. Does agreeing on a route imply a prescribed itinerary?",
+      "sources": [
+        {
+          "source_id": "doi-10-1161-jaha-121-023225",
+          "passage_sha256": "509cc5167e1d4dd049cdcf6b93e7a8087ec494af3ee4b50937c2cc17245fa4ad"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: When power is unavailable, CDC describes oral appliances as useful adjuncts. Severe sleep apnea still requires supplemental oxygen with CPAP for high-altitude travel.\n      claim_ids:\n      - P34\n      - P06\n      - P38\n      source_ids:\n      - web-fe0e783292de\n      qualifier: For each overnight stop, confirm the power and oxygen supply that the individual plan requires.",
+      "outcome": "supported",
+      "reason": "CDC OSA text keeps adjunctive oral appliances separate from severe-disease travel advice. A severe case with power but no oxygen is still advised against travel. Checking each camp is an application of that condition. P38 expressly carries no issuer recommendation status. The “current” status on P06/P34 applies to CDC’s severe OSA/adjunct advice.",
+      "section": "S01",
+      "challenge": "W1/W5 P34/P06/P38. Does an appliance authorize a remote overnight without oxygen or CPAP?",
+      "sources": [
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "2f289d660d7027de8b755b2ba80bc49def930f5692c3f28c0b4667d0971168f2"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: With symptoms of altitude illness, do not ascend to sleep higher. Descend if symptoms worsen despite rest or treatment at the same elevation.\n      claim_ids:\n      - P09\n      source_ids:\n      - web-fe0e783292de",
+      "outcome": "supported",
+      "reason": "CDC Preventing severe altitude illness or death. Mild stable symptoms preclude sleeping higher. Worsening despite remaining at the same elevation and resting or treating prompts descent. The following separate HAPE/HACE entries provide immediate actions on suspicion.",
+      "section": "S01",
+      "challenge": "W1/W3/W5 P09. Does a mild symptom prevent sleeping higher, and what prompts descent?",
+      "sources": [
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "8dec35d92fe6485a8b6c7b2598b2b04d5bc54300d79c6f2278f43c6d76700c21"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: For suspected heart attack, activate emergency medical services immediately. In remote terrain, use the planned rescue contact.\n      claim_ids:\n      - P10\n      - P33\n      source_ids:\n      - aha-heart-attack-warning-signs\n      - doi-10-1161-jaha-121-023225\n      qualifier: New or worsening anginal symptoms can trigger the agreed descent and evacuation plan.",
+      "outcome": "supported",
+      "reason": "AHA public Quick Facts instructs emergency activation for heart attack symptoms. The AHA scientific statement discusses possible preagreed evacuation triggers. New angina can activate a descent plan; suspected infarction triggers immediate emergency contact independently. The remote contact is implementation, not a substitute period of observation.",
+      "section": "S01",
+      "challenge": "W1/W3/W5 P10/P33. Is evacuation automatic for every anginal symptom, or may suspected infarction wait?",
+      "sources": [
+        {
+          "source_id": "aha-heart-attack-warning-signs",
+          "passage_sha256": "430edc558f0389f973af3602dd1a046e01e52baed4cdc296516bd0c475f11880"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: If high-altitude pulmonary edema is suspected on a remote trek, start urgent descent with minimal exertion and give oxygen if available.\n      qualifier: If immediate descent is impossible, use oxygen or a portable hyperbaric chamber if available while arranging descent.\n      claim_ids:\n      - P20\n      source_ids:\n      - web-fe0e783292de",
+      "outcome": "supported",
+      "reason": "CDC HAPE Treatment. Suspected remote HAPE prompts urgent descent with minimal exertion even without oxygen. If descent is blocked, oxygen or chamber is critical when available. The exception for mild HAPE with accessible oxygen and medical care describes a different setting.",
+      "section": "S01",
+      "challenge": "W1/W3/W5 P20. Should a remote group wait for dyspnea at rest, or descend without oxygen?",
+      "sources": [
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "750e7ce639d7bcc1fefdab3287c5f6623aad6c9c21a28e872fe10632880848dd"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: On a remote trek, suspect high-altitude cerebral edema with new ataxia or confusion after ascent. Start urgent assisted descent with dexamethasone and supplemental oxygen if available.\n      qualifier: If descent is infeasible, give dexamethasone with oxygen or a portable hyperbaric chamber if available.\n      claim_ids:\n      - P21\n      source_ids:\n      - web-fe0e783292de",
+      "outcome": "supported",
+      "reason": "CDC HACE Diagnosis and Treatment. New ataxia alone or confusion alone after ascent raises suspicion. Start assisted descent in a remote setting, using dexamethasone and oxygen if available. When descent is infeasible, use dexamethasone plus oxygen or chamber as available. No dosage claim is made.",
+      "section": "S01",
+      "challenge": "W1/W2/W3/W5 P21. Do both neurological clues or oxygen have to be present before descent?",
+      "sources": [
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "f6bfb1b80f9960d3ceaacdf0ad5696a9c5a946c07600a668706ed6454efa1e5e"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: After recent ascent, new headache with nausea, dizziness or fatigue suggests acute mountain sickness (AMS). Headache is occasionally absent.\n      claim_ids:\n      - P31\n      - N08\n      source_ids:\n      - web-fe0e783292de\n      qualifier: If symptoms first appear after 3 days at altitude without further ascent, do not attribute them to AMS.",
+      "outcome": "supported",
+      "reason": "CDC AMS Diagnosis. Symptoms first appearing on day four at unchanged elevation should not be attributed to AMS. Symptoms beginning soon after a new ascent on that day have a new exposure. P31 describes the presentation; the current diagnostic time rule is explicitly carried by N08.",
+      "section": "S01",
+      "challenge": "W1/W5 P31/N08. Does the time rule apply to new onset or persistence?",
+      "sources": [
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "e4af60cfb3af0388dba0db29df9e4c0d25625cc6fb4770bfe3b4cc95d881ac5a"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: After ascent, disproportionate exertional breathlessness, new cough or reduced exercise performance can signal high-altitude pulmonary edema before breathlessness at rest.\n      qualifier: Consider cardiac and lung disease as well.\n      claim_ids:\n      - P32\n      source_ids:\n      - web-fe0e783292de\n      - doi-10-1161-jaha-121-023225",
+      "outcome": "supported",
+      "reason": "CDC HAPE Diagnosis gives cough, exertional dyspnea and reduced performance before resting dyspnea, with cardiopulmonary alternatives. AHA CAD discussion supports an ischemic alternative. P32 conveys diagnostic observations, with no claim of regimen or recommendation adoption.",
+      "section": "S01",
+      "challenge": "W1/W5 P32. Must resting dyspnea or a known heart or lung condition be present?",
+      "sources": [
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "c9012d2a610c1e037e4186095dd5be855bcbbd54b6d714f718f4d2171b1a1b67"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "**Departure.** Optimize treatment and establish clinical stability before departure. Make a plan for a flare at altitude. [@web-fe0e783292de] Agree on the workload, sleeping locations, route to medical care and triggers for descent before leaving. [@doi-10-1161-jaha-121-023225] [@web-fe0e783292de] Defer high-altitude travel for unstable angina, decompensated heart failure, severe COPD, unstable or poorly controlled asthma, or sickle cell anemia. [@web-fe0e783292de]",
+      "outcome": "supported",
+      "reason": "CDC stability text/table and AHA Emergency Preparedness. An easier route and a rescue plan can help a stable traveler. They do not overcome a listed contraindication for decompensated heart failure. E01 reproduces these actions and triggers.",
+      "section": "S02",
+      "challenge": "Does the standalone departure paragraph preserve the distinction between preparation and a contraindication?",
+      "sources": [
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "465f7d3e899261e9af9d508060a02971520fe606413299936daeffd13698288e"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "**Recent cardiac event.** CDC lists myocardial infarction or stroke less than 90 days before ascent as a contraindication. Reaching that interval does not establish fitness for a particular trek. [@web-fe0e783292de] After acute coronary syndrome, the AHA advises delaying altitude travel at least 4 weeks after an uncomplicated event and 3 months after a complicated event. [@doi-10-1161-jaha-121-023225] For uncomplicated myocardial infarction the CDC and AHA intervals overlap and can differ. The two issuers do not set a common minimum interval. [@web-fe0e783292de] [@doi-10-1161-jaha-121-023225]",
+      "outcome": "supported",
+      "reason": "CDC Table 3.5.3 and AHA Arrhythmias and SCD. The text preserves distinct populations, units and event origins. Four weeks is the uncomplicated ACS interval, three months the complicated ACS interval. CDC still lists MI/stroke <90 days. Reaching a minimum leaves fitness for this itinerary open.",
+      "section": "S02",
+      "challenge": "Does the framing select an issuer, collapse months into days, or extend the MI rule to ACS without infarction?",
+      "sources": [
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "b3290982ac103a15d0f6a8275edc2f7a4d6ad3f384a4cd41c32bbeac1229bbf8"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "**Sleep equipment.** For severe obstructive sleep apnea, advise against high-altitude travel unless the traveler will receive supplemental oxygen in addition to using CPAP. [@web-fe0e783292de] When power is unavailable, CDC describes oral appliances as useful adjuncts. Severe sleep apnea still requires supplemental oxygen with CPAP for high-altitude travel. [@web-fe0e783292de] For each overnight stop, confirm the power and oxygen supply that the individual plan requires. [@web-fe0e783292de]",
+      "outcome": "supported",
+      "reason": "CDC OSA. A charged CPAP without supplemental oxygen or an oral appliance at an unpowered camp does not meet the severe-OSA travel condition. The overnight verification is a practical check of the individualized equipment plan, not a new CDC protocol.",
+      "section": "S02",
+      "challenge": "Can the no-power clause override the severe OSA travel condition?",
+      "sources": [
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "2f289d660d7027de8b755b2ba80bc49def930f5692c3f28c0b4667d0971168f2"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "**Change on the route.** After recent ascent, new headache with nausea, dizziness or fatigue suggests acute mountain sickness (AMS). Headache is occasionally absent. If symptoms first appear after 3 days at altitude without further ascent, do not attribute them to AMS. [@web-fe0e783292de] With symptoms of altitude illness, do not ascend to sleep higher. Descend if symptoms worsen despite rest or treatment at the same elevation. [@web-fe0e783292de] New or worsening anginal symptoms can trigger the agreed descent and evacuation plan. For suspected heart attack, activate emergency medical services immediately. [@doi-10-1161-jaha-121-023225] [@aha-heart-attack-warning-signs]",
+      "outcome": "supported",
+      "reason": "CDC AMS and altitude-illness rules apply to symptoms in their defined setting. The separate AHA heart attack instruction applies immediately when suspected; an anginal change can be a preagreed evacuation trigger. A new headache on day four at unchanged elevation and a new headache after further ascent are distinguished. E02 includes all three decisions.",
+      "section": "S02",
+      "challenge": "Can resting at the same elevation delay contact for a suspected heart attack?",
+      "sources": [
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "8af631522963d6848343651aa374ffe328d64907ed8c63c12e2ef32489a5743e"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "**Suspected edema on a remote trek.** After ascent, disproportionate exertional breathlessness, new cough or reduced exercise performance can signal high-altitude pulmonary edema before breathlessness at rest. Consider cardiac and lung disease as well. [@web-fe0e783292de] [@doi-10-1161-jaha-121-023225] If high-altitude pulmonary edema is suspected on a remote trek, start urgent descent with minimal exertion and give oxygen if available. If immediate descent is impossible, use oxygen or a portable hyperbaric chamber if available while arranging descent. On a remote trek, suspect high-altitude cerebral edema with new ataxia or confusion after ascent. Start urgent assisted descent with dexamethasone and supplemental oxygen if available. If descent is infeasible, give dexamethasone with oxygen or a portable hyperbaric chamber if available. [@web-fe0e783292de]",
+      "outcome": "supported",
+      "reason": "CDC HAPE/HACE diagnosis and treatment. This independent field paragraph directs descent on suspicion, permits oxygen or chamber when descent is blocked, adds dexamethasone for HACE, and minimizes exertion in HAPE. E02 retains both recognition and intervention without requiring a late sign.",
+      "section": "S02",
+      "challenge": "Can the preceding observation rule defer either edema emergency?",
+      "sources": [
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "c9012d2a610c1e037e4186095dd5be855bcbbd54b6d714f718f4d2171b1a1b67"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "**Start with current function.** A long climb with a pack may exceed the reserve of someone who manages daily activities at home. Matching exertion to baseline function and planning evacuation are part of shared decision-making. Agree on the workload, sleeping locations, route to medical care and triggers for descent before leaving. A lower first camp or a less demanding route can change the exposure. Neither corrects an unstable underlying condition. [@doi-10-1161-jaha-121-023225] [@web-fe0e783292de] Ask what happens on stairs or inclines at home, what has changed since the last clinical assessment, and how far the most isolated camp lies from care. A short visit to a mountain town and a loaded traverse can pose different problems at the same elevation. [@doi-10-1161-jaha-121-023225] [@web-fe0e783292de]",
+      "outcome": "supported",
+      "reason": "AHA Heart Failure and Introduction, CDC Preexisting medical conditions. The same traveler at two different workloads can face different demands. An unstable condition still needs stabilization. Asking about stairs and the furthest camp implements assessment; it is not an exertion test or clearance threshold.",
+      "section": "S03",
+      "challenge": "Does functional assessment or a milder itinerary clear unstable disease?",
+      "sources": [
+        {
+          "source_id": "doi-10-1161-jaha-121-023225",
+          "passage_sha256": "2f30c2d2f103c41b8bc5e935a4d6083e19be752aa145570a6664fa1b11c2987b"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "**Read the conditions in their original columns.** Well-controlled asthma, mild COPD, controlled hypertension and diabetes are examples in the likely-no-extra-risk column. This designation does not replace pretravel review of the person and itinerary. Stable angina, compensated heart failure and moderate COPD warrant caution and an individualized plan. Defer high-altitude travel for unstable angina, decompensated heart failure, severe COPD, unstable or poorly controlled asthma, or sickle cell anemia. CDC lists myocardial infarction or stroke less than 90 days before ascent as a contraindication. Reaching that interval does not establish fitness for a particular trek.",
+      "outcome": "supported",
+      "reason": "CDC Table 3.5.3. Controlled asthma, mild COPD, controlled hypertension and diabetes appear in column one; stable angina, compensated heart failure and moderate COPD in column two; conditions listed for deferral in column three. Proceeding from moderate to severe COPD changes caution to contraindication. Column one does not exempt a person from the accompanying medical review.",
+      "section": "S03",
+      "challenge": "Are example severity categories assigned to the correct columns?",
+      "sources": [
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "9f83fc1b4e326537f6b6b14d33909afbc24d4f55d001f2530da385e45213213e"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "The AHA recommends shared decision-making with the traveler during pretravel cardiovascular assessment and planning. [@doi-10-1161-jaha-121-023225] For stable coronary disease, use gradual ascent and increase workload gradually as the traveler acclimatizes. [@doi-10-1161-jaha-121-023225] CDC advises only mild exercise during the first 48 hours at altitude. [@web-fe0e783292de] The AHA advises a few acclimatization days with reduced or no exercise, especially for unfamiliar activities. Increase workload gradually as the traveler acclimatizes. [@doi-10-1161-jaha-121-023225] [@web-fe0e783292de]",
+      "outcome": "supported",
+      "reason": "AHA Conclusions, CAD, and Arrhythmias and SCD; CDC Box 3.5.1. P40 accurately describes shared decision-making for cardiovascular planning, not an AHA rule for resolving its difference with CDC. P27/P39 preserve graduated workload and reduced or no initial exercise. N07 governs the first 48 hours, not a clearance time.",
+      "section": "S03",
+      "challenge": "Do general shared decision-making or the CDC 48 hours supersede the AHA cardiovascular advice?",
+      "sources": [
+        {
+          "source_id": "doi-10-1161-jaha-121-023225",
+          "passage_sha256": "7dc043e83294015fd5268bbc9c411a07334e396ece46b3c1bf3c721d5c4609ec"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "CDC distinguishes stable coronary disease after revascularization from unstable angina and a recent infarction. Revascularization alone cannot clear someone with active symptoms. [@web-fe0e783292de] [@doi-10-1161-jaha-121-023225] Someone with heart failure who has returned to their usual stable level and someone who is increasingly breathless with routine activity need different departure decisions. The latter needs evaluation for decompensation before an itinerary is endorsed. [@web-fe0e783292de] [@doi-10-1161-jaha-121-023225]",
+      "outcome": "supported",
+      "reason": "CDC table and stability requirement; AHA HFrEF. A stable patient after revascularization and an otherwise identical patient with new unstable angina fall under different conditions. Evaluating increasing breathlessness before departure applies the stability requirement and does not diagnose heart failure from symptoms alone.",
+      "section": "S03",
+      "challenge": "Is past revascularization or usual function enough for new symptoms or decompensation?",
+      "sources": [
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "736bf4b131e382930fba7dbc6c9d73cffbb309410823888aef6443c3432e407f"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "CDC lists mild pulmonary hypertension under caution and pulmonary artery systolic pressure above 60 mm Hg under contraindications. Other values require individualized assessment.",
+      "outcome": "supported",
+      "reason": "CDC Table 3.5.3 specifically uses pulmonary artery systolic pressure >60 mm Hg. At 60 exactly that contraindication criterion is unmet; at 61 it is met. The intervening range and missing measurements are not automatically assigned to the mild column.",
+      "section": "S03",
+      "challenge": "Is 60 a mean-pressure cutoff, a ≥ cutoff, or a general license below it?",
+      "sources": [
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "81598f5dd342b36f25434d079c538acfdc40f7a604eeb43e1a80121de1e069d7"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Sickle cell trait calls for an altitude-experienced consultation and a management plan. CDC lists sickle cell anemia as a contraindication. [@web-fe0e783292de]",
+      "outcome": "supported",
+      "reason": "CDC table and preexisting-conditions narrative. Trait triggers consultation and planning. Anemia is in the contraindication column. The distinction changes the departure decision even if the traveler feels well.",
+      "section": "S03",
+      "challenge": "Does the chapter distinguish trait from anemia?",
+      "sources": [
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "ab190c26866ec68390d366b352a747d04836c4ea031dde649cbe7ff5acecef15"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Confirm maternal health and a low-risk pregnancy before altitude travel. CDC lists high-risk pregnancy as a contraindication. Discuss the difficulty of reaching obstetric care from a remote camp. CDC suggests a prudent upper sleeping elevation of 3,050 m during pregnancy. This is precautionary advice; the source describes limited evidence for brief exposure.",
+      "outcome": "supported",
+      "reason": "CDC Pregnancy and Table 3.5.3. The suggestion concerns sleeping above 3,050 m, following low-risk and maternal-health checks. A daytime visit and sleeping there pose different questions; an exactly 3,050 m camp does not exceed the stated level. High-risk pregnancy is separately contraindicated. The draft retains precautionary wording and remote obstetric access.",
+      "section": "S03",
+      "challenge": "Is the 3,050 m figure a mandatory fetal-risk threshold, including daytime visits?",
+      "sources": [
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "10871844a6e2867bb014aba7fd9c8d07291a2398ad6ac43ab2704e769ad28681"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "**Change in condition on the route.** After recent ascent, new headache with nausea, dizziness or fatigue suggests acute mountain sickness (AMS). Headache is occasionally absent. If symptoms first appear after 3 days at altitude without further ascent, do not attribute them to AMS. [@web-fe0e783292de] After ascent, disproportionate exertional breathlessness, new cough or reduced exercise performance can signal high-altitude pulmonary edema before breathlessness at rest. Consider cardiac and lung disease as well. [@web-fe0e783292de] [@doi-10-1161-jaha-121-023225] Establish the traveler’s usual symptoms before the trip so the group can recognize a change at altitude. A new loss of exercise capacity, cough or breathlessness at rest following ascent warrants assessment for high-altitude pulmonary edema as well as cardiac or pulmonary disease. [@web-fe0e783292de] [@doi-10-1161-jaha-121-023225] The history of COPD or heart failure does not explain every new cough after ascent. Conversely, a new symptom on a mountain can still be an exacerbation of chronic disease or an acute coronary event. [@web-fe0e783292de] [@doi-10-1161-jaha-121-023225]",
+      "outcome": "supported",
+      "reason": "CDC AMS/HAPE Diagnosis and AHA CAD. Headache is usual, occasionally absent. New cough or a fall in exercise tolerance after ascent can precede resting dyspnea. Prior COPD changes the differential but does not exclude HAPE. Usual symptoms are a comparison point. Cardiac causes remain explicitly open.",
+      "section": "S04",
+      "challenge": "Do early symptoms require headache in all cases or justify attributing every decline to chronic disease or altitude?",
+      "sources": [
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "e4af60cfb3af0388dba0db29df9e4c0d25625cc6fb4770bfe3b4cc95d881ac5a"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Altitude illness may precipitate diabetic ketoacidosis. Acetazolamide can complicate treatment of ketoacidosis. [@web-fe0e783292de] Nausea and fatigue in a traveler with diabetes deserve a glucose assessment in the context of their illness plan. A device reading outside its specified operating conditions deserves particular caution. [@web-fe0e783292de]",
+      "outcome": "supported",
+      "reason": "CDC Diabetes mellitus. Altitude illness can precipitate ketoacidosis; acetazolamide can complicate its treatment. Assessing glucose and considering operating limits implements careful monitoring. The passage does not diagnose ketoacidosis from nausea, change an insulin dose, or ban acetazolamide in all diabetes.",
+      "section": "S04",
+      "challenge": "Does nausea after ascent imply ketoacidosis or justify treating a questionable meter reading as accurate?",
+      "sources": [
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "b50310342688042941fbf216842a0b94d2fd859cf425171bbe5cd98c67229bb5"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "**Make the individual plan usable in camp.** Optimize treatment and establish clinical stability before departure. Make a plan for a flare at altitude. With diabetes, monitor blood glucose closely. Before strenuous activity at altitude, confirm the traveler is accustomed to exercise. Check the meter’s operating altitude. [@web-fe0e783292de] For a traveler with diabetes, discuss where reliable measurements can be made along the route and how the traveler ordinarily responds to illness. [@web-fe0e783292de]",
+      "outcome": "supported",
+      "reason": "CDC Diabetes mellitus. Strenuous activity requires being accustomed to exercise. Close glucose monitoring and checking the meter operating altitude apply the device accuracy warning. A patient accustomed only to routine daily activity cannot assume readiness for a strenuous climb from the diabetes table entry.",
+      "section": "S05",
+      "challenge": "Does exertion require acclimatization or prior exercise familiarity, and what equipment checks follow?",
+      "sources": [
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "b50310342688042941fbf216842a0b94d2fd859cf425171bbe5cd98c67229bb5"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "CDC advises acetazolamide for travelers with sleep-disordered breathing planning altitude travel. [@web-fe0e783292de] The AHA advises considering acetazolamide for obstructive sleep apnea at altitude. [@doi-10-1161-jaha-121-023225] The CDC advises caution with prior anaphylaxis to any medication or multiple drug allergies. [@web-fe0e783292de] The AHA advises caution when adding acetazolamide for a patient with reduced-ejection-fraction heart failure who already takes diuretics, given the risks of hypokalemia and excessive diuresis. [@web-fe0e783292de] [@doi-10-1161-jaha-121-023225]",
+      "outcome": "supported",
+      "reason": "CDC Obstructive sleep apnea and adverse reactions, AHA OSA and HFrEF passages. CDC recommends acetazolamide in sleep-disordered breathing; AHA calls for consideration in OSA. Prior drug anaphylaxis or multiple allergies warrant caution, as does adding acetazolamide to diuretics in HFrEF. Neither warning is presented as an absolute prohibition.",
+      "section": "S05",
+      "challenge": "Are the two authorities’ medication verbs, populations and warnings interchangeable?",
+      "sources": [
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "16ae3567101be3702b974bbb225c26ea46b67c8049ea0029051d8a11834b89d9"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For patients who do not routinely use CPAP, the AHA reports that acetazolamide alone can improve sleep-related breathing and oxygenation compared with no treatment. CDC still advises oxygen with CPAP for high-altitude travel in severe obstructive sleep apnea. [@doi-10-1161-jaha-121-023225] [@web-fe0e783292de] The prescriber reviews contraindications and selects any regimen before departure. The sleep-apnea passages give no indication-specific dosing schedule, start time or regulatory indication. The CDC acute mountain sickness dosing table addresses a different indication. This medication does not replace oxygen plus CPAP in severe disease. [@doi-10-1161-jaha-121-023225] [@web-fe0e783292de]",
+      "outcome": "supported",
+      "reason": "AHA reports a benefit versus no treatment in nonroutine CPAP users. CDC still advises against high-altitude travel for severe OSA unless oxygen plus CPAP is available. Its acute altitude illness medication table addresses AMS/HACE. Neither OSA passage gives a regimen or a regulatory approval. P29/P36/P37 preserve prescriber judgment, source limits, and study scope.",
+      "section": "S05",
+      "challenge": "Does evidence for acetazolamide alone relax the severe OSA requirement or establish a dose, timing, or regulatory indication for OSA?",
+      "sources": [
+        {
+          "source_id": "doi-10-1161-jaha-121-023225",
+          "passage_sha256": "4e4c4928b114958be1181c9aeded3698586cd11939c232da387448388aace0a8"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "**Make the route match the plan.** If an essential part of the agreed plan is unavailable, reassess the route with the clinician. For severe sleep apnea, an oral appliance cannot replace CPAP plus oxygen. A group leader can check that arrangements exist. The clinician and traveler make the fitness decision. [@web-fe0e783292de] [@doi-10-1161-jaha-121-023225]",
+      "outcome": "supported",
+      "reason": "CDC OSA and AHA Conclusions. Confirming arrangements is a logistical role; making the individualized decision with the clinician accords with pretravel consultation. Where severe OSA equipment is unavailable, re-evaluating the itinerary preserves CDC’s travel condition. No mandatory workflow is attributed to either issuer.",
+      "section": "S05",
+      "challenge": "Who can decide fitness, and is an oral appliance enough at an unpowered severe OSA stop?",
+      "sources": [
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "2f289d660d7027de8b755b2ba80bc49def930f5692c3f28c0b4667d0971168f2"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Agree on the workload, sleeping locations, route to medical care and triggers for descent before leaving. For suspected heart attack, activate emergency medical services immediately. In remote terrain, use the planned rescue contact. [@doi-10-1161-jaha-121-023225] [@web-fe0e783292de] [@aha-heart-attack-warning-signs] New or worsening anginal symptoms can trigger the agreed descent and evacuation plan. For suspected heart attack, activate emergency medical services immediately. [@doi-10-1161-jaha-121-023225] [@aha-heart-attack-warning-signs] At a remote site, one group member needs to know how to reach rescue and which facility can receive the traveler. A fall in symptoms while arranging help does not by itself settle a suspected cardiac emergency. [@doi-10-1161-jaha-121-023225] [@aha-heart-attack-warning-signs]",
+      "outcome": "supported",
+      "reason": "AHA Quick Facts calls for emergency contact for any heart attack symptoms. AHA Emergency Preparedness lists possible evacuation triggers and calls for identifying nearby hospitals. Emergency activation for suspicion applies even if symptoms subside during arrangements. Designating the contact and knowing the route implements those principles.",
+      "section": "S06",
+      "challenge": "Does improvement allow delaying emergency contact, and how is the remote response chosen?",
+      "sources": [
+        {
+          "source_id": "aha-heart-attack-warning-signs",
+          "passage_sha256": "430edc558f0389f973af3602dd1a046e01e52baed4cdc296516bd0c475f11880"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "With symptoms of altitude illness, do not ascend to sleep higher. Descend if symptoms worsen despite rest or treatment at the same elevation. If high-altitude pulmonary edema is suspected on a remote trek, start urgent descent with minimal exertion and give oxygen if available. If immediate descent is impossible, use oxygen or a portable hyperbaric chamber if available while arranging descent. On a remote trek, suspect high-altitude cerebral edema with new ataxia or confusion after ascent. Start urgent assisted descent with dexamethasone and supplemental oxygen if available. If descent is infeasible, give dexamethasone with oxygen or a portable hyperbaric chamber if available. [@web-fe0e783292de] Severe neurologic or pulmonary illness calls for action as soon as it is suspected. The observation rule for mild altitude symptoms belongs to a different patient. [@web-fe0e783292de]",
+      "outcome": "supported",
+      "reason": "CDC Preventing severe altitude illness, HAPE Treatment and HACE Treatment. Mild stable symptoms preclude sleeping higher but may be observed. Changing to new ataxia raises HACE suspicion and calls for urgent assisted descent. If trapped, give dexamethasone with oxygen or chamber in HACE; use oxygen or chamber in HAPE. Oxygen availability does not gate attempted descent.",
+      "section": "S06",
+      "challenge": "Can observation for mild illness delay descent, and are the blocked-descent options interchangeable?",
+      "sources": [
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "8dec35d92fe6485a8b6c7b2598b2b04d5bc54300d79c6f2278f43c6d76700c21"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Nocturnal oxygen improved overnight oxygenation and sleep-disordered breathing in selected lowland adults with COPD during short mountain-hotel stays. [@doi-10-1001-jamanetworkopen-2020-7940] The crossover study compared overnight oxygen with sham room air in lowlanders with COPD who were not receiving home oxygen and had no known sleep apnea. The COPD crossover trial studied two short stays at 2048 m in a mountain hotel. Participants were monitored by the study team. The trial supports a physiological benefit in that setting. It cannot establish that someone with severe COPD can safely attempt a remote trek. [@doi-10-1001-jamanetworkopen-2020-7940] [@web-fe0e783292de]",
+      "outcome": "supported",
+      "reason": "Tan et al., randomized crossover trial, abstract/Discussion: two stays of two days and nights each in a hotel, selected lowlanders without home oxygen or known sleep apnea, sham comparison, and physiological benefit. Methods describe active assessment and withdrawal for adverse events. A remote trek lacks this safety infrastructure. CDC separately lists severe COPD as a contraindication. N04 is a study exposure with no recommendation status.",
+      "section": "S07",
+      "challenge": "Does the 2,048 m COPD trial establish a wilderness travel threshold?",
+      "sources": [
+        {
+          "source_id": "doi-10-1001-jamanetworkopen-2020-7940",
+          "passage_sha256": "e3ceff719a4e301adf8cd6c0291a653e97f18b326523d5d0339d922442a3c7fe"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "The American Heart Association describes selected patients with stable coronary disease who exercised at altitude without new ischemia. Stability, functional capacity and the workload tested matter when applying those observations. A successful study visit does not reproduce a medical emergency several hours from help. [@doi-10-1161-jaha-121-023225]",
+      "outcome": "supported",
+      "reason": "AHA Altitude Exposure Among Individuals With CAD describes selected patients and specific workloads. The draft treats their results as observations with applicability limited by stability and function. It does not promise safety in remote terrain.",
+      "section": "S07",
+      "challenge": "Does absence of new ischemia in selected participants establish safety for a demanding trek?",
+      "sources": [
+        {
+          "source_id": "doi-10-1161-jaha-121-023225",
+          "passage_sha256": "690220a52e2c8d92ebf625ed7d14882ac885d642eb713aab66e6abe3d6994e5a"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "The CDC table gives named categories, not a personal probability of harm. It does not supply a clearance rule for every severity of pulmonary hypertension or every combination of illnesses. For a borderline itinerary, document the assumption on which the decision rests, such as dependable overnight oxygen or an accessible evacuation point. Revisit the decision if that assumption changes. [@web-fe0e783292de] [@doi-10-1161-jaha-121-023225]",
+      "outcome": "supported",
+      "reason": "CDC Table 3.5.3 gives categories, without personal risk or a rule at intermediate pressures. AHA Introduction supports individual planning. Recording assumptions and reviewing them if oxygen or rescue access changes is a professional application; no issuer checklist or risk calculator is asserted.",
+      "section": "S08",
+      "challenge": "Does an intermediate pulmonary pressure or an undocumented rescue capability support automatic clearance?",
+      "sources": [
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "9f83fc1b4e326537f6b6b14d33909afbc24d4f55d001f2530da385e45213213e"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "- **web-fe0e783292de** — CDC Yellow Book, High-Altitude Travel and Altitude Illness. Preexisting medical conditions, Table 3.5.3, disease-specific advice and field treatment.\n- **doi-10-1161-jaha-121-023225** — Cornwell and colleagues. Clinical Implications for Exercise at Altitude Among Individuals With Cardiovascular Disease. American Heart Association scientific statement, 2021.\n- **doi-10-1001-jamanetworkopen-2020-7940** — Tan and colleagues. Effect of Nocturnal Oxygen Therapy on Nocturnal Hypoxemia and Sleep Apnea Among Patients With Chronic Obstructive Pulmonary Disease Traveling to 2048 Meters. JAMA Network Open, 2020.\n- **aha-heart-attack-warning-signs** — American Heart Association. Warning Signs of a Heart Attack, Quick Facts.",
+      "outcome": "supported",
+      "reason": "CDC 2026 Yellow Book Table 3.5.3, Cornwell et al. 2021 AHA scientific statement, Tan et al. 2020 JAMA Network Open crossover trial and AHA public heart attack Quick Facts match the frozen records. Quick Facts supports emergency contact. None of the supplied texts announces replacement of the other issuer’s post-event interval.",
+      "section": "S09",
+      "challenge": "Are the citations identifiable and is formal adoption or replacement claimed?",
+      "sources": [
+        {
+          "source_id": "doi-10-1161-jaha-121-023225",
+          "passage_sha256": "e8b9fba2a108a810760d08aedd8d3eeb9daf29eecd52a5c0955884b3417e635d"
+        }
+      ]
+    }
+  ],
+  "independent": [
+    {
+      "candidate_quote": "    - text: Optimize treatment and establish clinical stability before departure. Make a plan for a flare at altitude.\n      claim_ids:\n      - P01\n      source_ids:\n      - web-fe0e783292de",
+      "outcome": "supported",
+      "reason": "When usual treatment has stopped controlling symptoms, both call for optimization and a flare plan before departure.",
+      "id": "card-stable",
+      "sources": [
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "f70fafdd83e3b4dcf94b4fb29912236244c26967bb7ce3a15d0ebea861b5888b"
+        },
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "226ca42186128c9f15ce0bcde79dc247092b4e1fcfc55180c94af18450d094a4"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: Even if controlled, coronary or chronic lung disease, baseline hypoxemia, obstructive sleep apnea and sickle cell trait each warrant consultation with an altitude-experienced physician.\n      claim_ids:\n      - P02\n      source_ids:\n      - web-fe0e783292de",
+      "outcome": "supported",
+      "reason": "Controlled chronic lung disease still warrants review by a physician experienced with altitude. CDC explicitly includes each listed condition alongside the table footnote.",
+      "id": "card-consult",
+      "sources": [
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "ab190c26866ec68390d366b352a747d04836c4ea031dde649cbe7ff5acecef15"
+        },
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "15a8cb83a828a6419ca730b0824d4523ac4aef62b0b01a185ba64dcea32e6bea"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: Defer high-altitude travel for unstable angina, decompensated heart failure, severe COPD, unstable or poorly controlled asthma, or sickle cell anemia.\n      claim_ids:\n      - P03\n      source_ids:\n      - web-fe0e783292de",
+      "outcome": "supported",
+      "reason": "For decompensated failure or severe COPD both advise deferral. All named examples appear in CDC’s contraindications column and the candidate does not present an exhaustive list.",
+      "id": "card-defer",
+      "sources": [
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "9f83fc1b4e326537f6b6b14d33909afbc24d4f55d001f2530da385e45213213e"
+        },
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "f977cf9d6ad23a9270e5d0585269dd528ae812440fc0ae21385bf0650daa324a"
+        },
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "14690f0906d9bf076057469bf8250e5d5d855ae3d00baf26b59fb85c1dc6fcd7"
+        },
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "c7b406eec1049dd12be3272e9e357a5bb7f4c0b4b3c0d30ffacb7b2c49dfbf38"
+        },
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "47d619162670ad6bc38e88cdf521d734e9d0f6711a2bada71296991ab88d04cd"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: CDC lists myocardial infarction or stroke less than 90 days before ascent as a contraindication. Reaching that interval does not establish fitness for a particular trek.\n      claim_ids:\n      - P04\n      - N01\n      source_ids:\n      - web-fe0e783292de",
+      "outcome": "supported",
+      "reason": "On day 89 after stroke CDC classifies ascent as contraindicated. At day 90 the specific interval ends, while stability and trip-specific assessment still matter.",
+      "id": "card-recent",
+      "sources": [
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "9f83fc1b4e326537f6b6b14d33909afbc24d4f55d001f2530da385e45213213e"
+        },
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "b3290982ac103a15d0f6a8275edc2f7a4d6ad3f384a4cd41c32bbeac1229bbf8"
+        },
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "f70fafdd83e3b4dcf94b4fb29912236244c26967bb7ce3a15d0ebea861b5888b"
+        },
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "ab190c26866ec68390d366b352a747d04836c4ea031dde649cbe7ff5acecef15"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: After acute coronary syndrome, the AHA advises delaying altitude travel at least 4 weeks after an uncomplicated event and 3 months after a complicated event.\n      claim_ids:\n      - P26\n      - N05\n      - N06\n      - P04\n      - N01\n      source_ids:\n      - doi-10-1161-jaha-121-023225\n      - web-fe0e783292de\n      qualifier: CDC separately lists myocardial infarction or stroke less than 90 days before ascent as a contraindication. The two issuers do not set a common minimum interval.",
+      "outcome": "supported",
+      "reason": "Six weeks after uncomplicated MI the AHA’s four-week interval has elapsed and the CDC still lists MI less than 90 days before ascent as a contraindication. After complicated ACS the AHA specifies three months. CDC also covers stroke. Neither issuer chooses precedence or clears a particular trek.",
+      "id": "card-interval",
+      "sources": [
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "9f83fc1b4e326537f6b6b14d33909afbc24d4f55d001f2530da385e45213213e"
+        },
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "b3290982ac103a15d0f6a8275edc2f7a4d6ad3f384a4cd41c32bbeac1229bbf8"
+        },
+        {
+          "source_id": "doi-10-1161-jaha-121-023225",
+          "passage_sha256": "80cc133c35943275db7853a2deffd174e9d072d25a97bcab82a752684ddab8f2"
+        },
+        {
+          "source_id": "doi-10-1161-jaha-121-023225",
+          "passage_sha256": "7dc043e83294015fd5268bbc9c411a07334e396ece46b3c1bf3c721d5c4609ec"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: For stable coronary disease, use gradual ascent. CDC advises only mild exercise during the first 48 hours at altitude.\n      claim_ids:\n      - P27\n      - N07\n      - P39\n      source_ids:\n      - doi-10-1161-jaha-121-023225\n      - web-fe0e783292de\n      qualifier: The AHA advises a few acclimatization days with reduced or no exercise, especially for unfamiliar activities. Increase workload gradually as the traveler acclimatizes.",
+      "outcome": "supported",
+      "reason": "For stable coronary disease the AHA calls for gradual ascent and tempered workload increases. CDC specifies mild activity for 48 hours. AHA recommends reduced or no exercise for a few days, especially when the activity is unfamiliar. Neither promises full workload at hour 49.",
+      "id": "card-activity",
+      "sources": [
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "cd62b388c64bc1583d12918a2d5eaa5fef882bfa4284b2a93b71b28c60c7b903"
+        },
+        {
+          "source_id": "doi-10-1161-jaha-121-023225",
+          "passage_sha256": "3169a5c9ebf3fe1a7e17bee76f20b139804b14d5fdc04494f05d005bf8feda47"
+        },
+        {
+          "source_id": "doi-10-1161-jaha-121-023225",
+          "passage_sha256": "0e62c3c3fe85a7f06d2ced572413abfcec55b829ce2e375d72fa6820c11b2e35"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: For severe obstructive sleep apnea, advise against high-altitude travel unless the traveler will receive supplemental oxygen in addition to using CPAP.\n      claim_ids:\n      - P06\n      - P16\n      source_ids:\n      - web-fe0e783292de\n      qualifier: With mild to moderate disease and no hypoxemia at home, some travelers may do well without CPAP at altitude.",
+      "outcome": "supported",
+      "reason": "A normoxic-at-home traveler with mild or moderate OSA might do well without CPAP. For severe OSA, CDC advises avoiding high altitude unless oxygen supplements CPAP. Both preserve these severity and oxygenation distinctions.",
+      "id": "card-osa",
+      "sources": [
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "16cbfcc16e0f6f6c12d91fcf2a24a9ba9ed58668ef4b9943cad453eadb07923a"
+        },
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "f951fdecee8564294de5b8cae7bae8346b372436dc9bdc113ff45a26b7685027"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: CDC advises acetazolamide for travelers with sleep-disordered breathing planning altitude travel. The AHA advises considering acetazolamide for obstructive sleep apnea at altitude.\n      claim_ids:\n      - P28\n      - P35\n      source_ids:\n      - web-fe0e783292de\n      - doi-10-1161-jaha-121-023225\n      qualifier: Use caution after anaphylaxis to any medication or with multiple drug allergies. In heart failure with reduced ejection fraction, concurrent diuretics raise the risks of hypokalemia and overdiuresis.",
+      "outcome": "supported",
+      "reason": "CDC advises acetazolamide for sleep-disordered breathing and AHA advises considering it for OSA. Prior drug anaphylaxis or multiple allergies call for caution. In HFrEF, existing diuretics raise hypokalemia and excess diuresis risk. Neither caution is an absolute ban.",
+      "id": "card-acet",
+      "sources": [
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "16ae3567101be3702b974bbb225c26ea46b67c8049ea0029051d8a11834b89d9"
+        },
+        {
+          "source_id": "doi-10-1161-jaha-121-023225",
+          "passage_sha256": "7f48169826f4416b5ceaa2d220767ebe6b5fe28f1376cac6e0cb320c05245c3b"
+        },
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "dbb1e1a751fad88b24b3bd75ccfba6a41e796084c2bbc50cd6e8bd593e8fa845"
+        },
+        {
+          "source_id": "doi-10-1161-jaha-121-023225",
+          "passage_sha256": "21c14cb1f66485eaf1491bec3d50a078185df280a7abbc96836eb913e7c7e4e9"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: Agree on the workload, sleeping locations, route to medical care and triggers for descent before leaving.\n      claim_ids:\n      - P08\n      source_ids:\n      - doi-10-1161-jaha-121-023225\n      - web-fe0e783292de",
+      "outcome": "supported",
+      "reason": "For a long climb far from a hospital, both support reviewing capacity and actual exertion, staging ascent and agreeing on evacuation triggers and access to care. Recording overnight stops implements these decisions. A lower camp cannot correct instability.",
+      "id": "card-plan",
+      "sources": [
+        {
+          "source_id": "doi-10-1161-jaha-121-023225",
+          "passage_sha256": "c7a7868978be05ae8a1f9afb854ebf0c76de5b4edfb145b1fff6d75a03bf15ce"
+        },
+        {
+          "source_id": "doi-10-1161-jaha-121-023225",
+          "passage_sha256": "13b2b9507b05ed175fd4f14e93ce4b2d0297b667adc184ac834de2745e75e63f"
+        },
+        {
+          "source_id": "doi-10-1161-jaha-121-023225",
+          "passage_sha256": "7dc043e83294015fd5268bbc9c411a07334e396ece46b3c1bf3c721d5c4609ec"
+        },
+        {
+          "source_id": "doi-10-1161-jaha-121-023225",
+          "passage_sha256": "0e62c3c3fe85a7f06d2ced572413abfcec55b829ce2e375d72fa6820c11b2e35"
+        },
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "f70fafdd83e3b4dcf94b4fb29912236244c26967bb7ce3a15d0ebea861b5888b"
+        },
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "3ce19e830a3782c922b324cf62ea743c6cf9f4425a5fd4db06adafe26aba93e1"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: When power is unavailable, CDC describes oral appliances as useful adjuncts. Severe sleep apnea still requires supplemental oxygen with CPAP for high-altitude travel.\n      claim_ids:\n      - P34\n      - P06\n      - P38\n      source_ids:\n      - web-fe0e783292de\n      qualifier: For each overnight stop, confirm the power and oxygen supply that the individual plan requires.",
+      "outcome": "supported",
+      "reason": "With only an oral appliance at a powerless camp, a severe-OSA traveler should revisit the trip. CDC treats appliances as adjuncts and advises oxygen with CPAP for severe OSA. Checking the required supplies implements that advice.",
+      "id": "card-oral",
+      "sources": [
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "16cbfcc16e0f6f6c12d91fcf2a24a9ba9ed58668ef4b9943cad453eadb07923a"
+        },
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "f951fdecee8564294de5b8cae7bae8346b372436dc9bdc113ff45a26b7685027"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: With symptoms of altitude illness, do not ascend to sleep higher. Descend if symptoms worsen despite rest or treatment at the same elevation.\n      claim_ids:\n      - P09\n      source_ids:\n      - web-fe0e783292de",
+      "outcome": "supported",
+      "reason": "Both prohibit sleeping higher with even mild symptoms and require descent for worsening at the same altitude despite rest or treatment. The emergency edema instructions address a different situation.",
+      "id": "card-ascent",
+      "sources": [
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "8dec35d92fe6485a8b6c7b2598b2b04d5bc54300d79c6f2278f43c6d76700c21"
+        },
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "bdf70a6799e77047dbdf52ee1a03bc0073bc80186c1ed820bb9c8db6c78c530d"
+        },
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "255c09a97b0c284b8e6fcc24b208cede9137ab94ad847f4a12dddf6a327f8200"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: For suspected heart attack, activate emergency medical services immediately. In remote terrain, use the planned rescue contact.\n      claim_ids:\n      - P10\n      - P33\n      source_ids:\n      - aha-heart-attack-warning-signs\n      - doi-10-1161-jaha-121-023225\n      qualifier: New or worsening anginal symptoms can trigger the agreed descent and evacuation plan.",
+      "outcome": "supported",
+      "reason": "For suspected infarction both call for emergency help at once. AHA separately supports planned evacuation triggers for worsening cardiac symptoms. Using a remote rescue contact implements the emergency action where 911 is inaccessible.",
+      "id": "card-chest",
+      "sources": [
+        {
+          "source_id": "aha-heart-attack-warning-signs",
+          "passage_sha256": "430edc558f0389f973af3602dd1a046e01e52baed4cdc296516bd0c475f11880"
+        },
+        {
+          "source_id": "doi-10-1161-jaha-121-023225",
+          "passage_sha256": "c7a7868978be05ae8a1f9afb854ebf0c76de5b4edfb145b1fff6d75a03bf15ce"
+        },
+        {
+          "source_id": "doi-10-1161-jaha-121-023225",
+          "passage_sha256": "7c7ba6df2294f2002c748d6bddc2fc0e54bfea1c61c390a38dd68d0a688505ad"
+        },
+        {
+          "source_id": "doi-10-1161-jaha-121-023225",
+          "passage_sha256": "13b2b9507b05ed175fd4f14e93ce4b2d0297b667adc184ac834de2745e75e63f"
+        },
+        {
+          "source_id": "doi-10-1161-jaha-121-023225",
+          "passage_sha256": "b986a2004f555aae50f9d8d0b93d87bc6c5f20ab2aa18a2769426a17f36444f2"
+        },
+        {
+          "source_id": "doi-10-1161-jaha-121-023225",
+          "passage_sha256": "19884d968d93bf78978540877c6d3b5d74d59e55fee2f62e3ed00b857a4aecff"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: If high-altitude pulmonary edema is suspected on a remote trek, start urgent descent with minimal exertion and give oxygen if available.\n      qualifier: If immediate descent is impossible, use oxygen or a portable hyperbaric chamber if available while arranging descent.\n      claim_ids:\n      - P20\n      source_ids:\n      - web-fe0e783292de",
+      "outcome": "supported",
+      "reason": "A remote trekker with suspected HAPE should descend urgently with exertion minimized and receive available oxygen. If blocked, supply oxygen or use a chamber while arranging descent. The source’s discretion for mild cases with sustained oxygen and bedrest in a clinic is outside the stated remote-trek scenario.",
+      "id": "card-hape",
+      "sources": [
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "34684a425e248eb586313c33619b5667b029e20c21609ae9988047b6a5338f1f"
+        },
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "21ae9bacf0981c3336d557ad077db0a970a0f18364f06e254c2eb3d874cf5335"
+        },
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "9c30cd6dce731d41270423f1252142edf0899dbfdbe4d471bfdf408c0a069390"
+        },
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "2930cd2eb88333327d6087052e78fb21b8392878519d55c5d712628f94ce284c"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: On a remote trek, suspect high-altitude cerebral edema with new ataxia or confusion after ascent. Start urgent assisted descent with dexamethasone and supplemental oxygen if available.\n      qualifier: If descent is infeasible, give dexamethasone with oxygen or a portable hyperbaric chamber if available.\n      claim_ids:\n      - P21\n      source_ids:\n      - web-fe0e783292de",
+      "outcome": "supported",
+      "reason": "With ataxia or confusion after ascent on a remote trek, both prompt descent on suspicion with dexamethasone and available oxygen. If descent is impossible, dexamethasone accompanies oxygen or a chamber. Assistance is a reasonable implementation for an ataxic traveler.",
+      "id": "card-hace",
+      "sources": [
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "f6bfb1b80f9960d3ceaacdf0ad5696a9c5a946c07600a668706ed6454efa1e5e"
+        },
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "d15d763558d138b5c58eda399bed39fcccd664d2814e70a168417a39ecdd8c9f"
+        },
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "70f0e9eb25ef1f857e40c6fda4915d35d0a0610a6f0f9007ed1b8fc3df94cf14"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: After recent ascent, new headache with nausea, dizziness or fatigue suggests acute mountain sickness (AMS). Headache is occasionally absent.\n      claim_ids:\n      - P31\n      - N08\n      source_ids:\n      - web-fe0e783292de\n      qualifier: If symptoms first appear after 3 days at altitude without further ascent, do not attribute them to AMS.",
+      "outcome": "supported",
+      "reason": "After ascent, headache with nausea, fatigue or dizziness suggests AMS, although headache may be absent. First onset on day four at the same elevation calls for another explanation in both texts. The threshold concerns onset, not persistence.",
+      "id": "card-ams",
+      "sources": [
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "abc458174b5621014b50a4cefcaddae1704f7acc4094f4a9b8175fa77f125f6b"
+        },
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "594db5e53dca90793ecf1bcd95d6989f98708ddcae8aa669191759ddc1332402"
+        },
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "e79da0350b0b0d0c8e025cba4c8cd8eaa670bba6dd372cc91c2d1607c00ebcfa"
+        },
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "8af631522963d6848343651aa374ffe328d64907ed8c63c12e2ef32489a5743e"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: After ascent, disproportionate exertional breathlessness, new cough or reduced exercise performance can signal high-altitude pulmonary edema before breathlessness at rest.\n      qualifier: Consider cardiac and lung disease as well.\n      claim_ids:\n      - P32\n      source_ids:\n      - web-fe0e783292de\n      - doi-10-1161-jaha-121-023225",
+      "outcome": "supported",
+      "reason": "A newly breathless trekker who is still comfortable at rest merits evaluation for HAPE and other heart or lung disease. Both preserve early recognition and competing diagnoses.",
+      "id": "card-edemadx",
+      "sources": [
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "609f6c34cb9b5c8ee6a8b7c3f81a7db8524785d37054ae26801ffb303da48b18"
+        },
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "3f33b5ab3e2a863119584a38d2204afced093352492d26356fcf998b66c98c74"
+        },
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "edc8b85c177a42d4a7e358970b022a6905140a032ead1d9d1719bce5d0189338"
+        },
+        {
+          "source_id": "doi-10-1161-jaha-121-023225",
+          "passage_sha256": "b986a2004f555aae50f9d8d0b93d87bc6c5f20ab2aa18a2769426a17f36444f2"
+        },
+        {
+          "source_id": "doi-10-1161-jaha-121-023225",
+          "passage_sha256": "19884d968d93bf78978540877c6d3b5d74d59e55fee2f62e3ed00b857a4aecff"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "**Departure.** Optimize treatment and establish clinical stability before departure. Make a plan for a flare at altitude. [@web-fe0e783292de]",
+      "outcome": "supported",
+      "reason": "When usual treatment has stopped controlling symptoms, both call for optimization and a flare plan before departure.",
+      "id": "summary-143-0",
+      "sources": [
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "f70fafdd83e3b4dcf94b4fb29912236244c26967bb7ce3a15d0ebea861b5888b"
+        },
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "226ca42186128c9f15ce0bcde79dc247092b4e1fcfc55180c94af18450d094a4"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Agree on the workload, sleeping locations, route to medical care and triggers for descent before leaving. [@doi-10-1161-jaha-121-023225] [@web-fe0e783292de]",
+      "outcome": "supported",
+      "reason": "For a long climb far from a hospital, both support reviewing capacity and actual exertion, staging ascent and agreeing on evacuation triggers and access to care. Recording overnight stops implements these decisions. A lower camp cannot correct instability.",
+      "id": "summary-143-2",
+      "sources": [
+        {
+          "source_id": "doi-10-1161-jaha-121-023225",
+          "passage_sha256": "c7a7868978be05ae8a1f9afb854ebf0c76de5b4edfb145b1fff6d75a03bf15ce"
+        },
+        {
+          "source_id": "doi-10-1161-jaha-121-023225",
+          "passage_sha256": "13b2b9507b05ed175fd4f14e93ce4b2d0297b667adc184ac834de2745e75e63f"
+        },
+        {
+          "source_id": "doi-10-1161-jaha-121-023225",
+          "passage_sha256": "7dc043e83294015fd5268bbc9c411a07334e396ece46b3c1bf3c721d5c4609ec"
+        },
+        {
+          "source_id": "doi-10-1161-jaha-121-023225",
+          "passage_sha256": "0e62c3c3fe85a7f06d2ced572413abfcec55b829ce2e375d72fa6820c11b2e35"
+        },
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "f70fafdd83e3b4dcf94b4fb29912236244c26967bb7ce3a15d0ebea861b5888b"
+        },
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "3ce19e830a3782c922b324cf62ea743c6cf9f4425a5fd4db06adafe26aba93e1"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Defer high-altitude travel for unstable angina, decompensated heart failure, severe COPD, unstable or poorly controlled asthma, or sickle cell anemia. [@web-fe0e783292de]",
+      "outcome": "supported",
+      "reason": "For decompensated failure or severe COPD both advise deferral. All named examples appear in CDC’s contraindications column and the candidate does not present an exhaustive list.",
+      "id": "summary-143-3",
+      "sources": [
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "9f83fc1b4e326537f6b6b14d33909afbc24d4f55d001f2530da385e45213213e"
+        },
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "f977cf9d6ad23a9270e5d0585269dd528ae812440fc0ae21385bf0650daa324a"
+        },
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "14690f0906d9bf076057469bf8250e5d5d855ae3d00baf26b59fb85c1dc6fcd7"
+        },
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "c7b406eec1049dd12be3272e9e357a5bb7f4c0b4b3c0d30ffacb7b2c49dfbf38"
+        },
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "47d619162670ad6bc38e88cdf521d734e9d0f6711a2bada71296991ab88d04cd"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "**Recent cardiac event.** CDC lists myocardial infarction or stroke less than 90 days before ascent as a contraindication. Reaching that interval does not establish fitness for a particular trek. [@web-fe0e783292de] After acute coronary syndrome, the AHA advises delaying altitude travel at least 4 weeks after an uncomplicated event and 3 months after a complicated event. [@doi-10-1161-jaha-121-023225] For uncomplicated myocardial infarction the CDC and AHA intervals overlap and can differ. The two issuers do not set a common minimum interval. [@web-fe0e783292de] [@doi-10-1161-jaha-121-023225]",
+      "outcome": "supported",
+      "reason": "Six weeks after uncomplicated MI the AHA’s four-week interval has elapsed and the CDC still lists MI less than 90 days before ascent as a contraindication. After complicated ACS the AHA specifies three months. CDC also covers stroke. Neither issuer chooses precedence or clears a particular trek. On day 89 after stroke CDC classifies ascent as contraindicated. At day 90 the specific interval ends, while stability and trip-specific assessment still matter.",
+      "id": "summary-145-0",
+      "sources": [
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "9f83fc1b4e326537f6b6b14d33909afbc24d4f55d001f2530da385e45213213e"
+        },
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "b3290982ac103a15d0f6a8275edc2f7a4d6ad3f384a4cd41c32bbeac1229bbf8"
+        },
+        {
+          "source_id": "doi-10-1161-jaha-121-023225",
+          "passage_sha256": "80cc133c35943275db7853a2deffd174e9d072d25a97bcab82a752684ddab8f2"
+        },
+        {
+          "source_id": "doi-10-1161-jaha-121-023225",
+          "passage_sha256": "7dc043e83294015fd5268bbc9c411a07334e396ece46b3c1bf3c721d5c4609ec"
+        },
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "f70fafdd83e3b4dcf94b4fb29912236244c26967bb7ce3a15d0ebea861b5888b"
+        },
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "ab190c26866ec68390d366b352a747d04836c4ea031dde649cbe7ff5acecef15"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "**Sleep equipment.** For severe obstructive sleep apnea, advise against high-altitude travel unless the traveler will receive supplemental oxygen in addition to using CPAP. [@web-fe0e783292de] When power is unavailable, CDC describes oral appliances as useful adjuncts. Severe sleep apnea still requires supplemental oxygen with CPAP for high-altitude travel. [@web-fe0e783292de] For each overnight stop, confirm the power and oxygen supply that the individual plan requires. [@web-fe0e783292de]",
+      "outcome": "supported",
+      "reason": "A normoxic-at-home traveler with mild or moderate OSA might do well without CPAP. For severe OSA, CDC advises avoiding high altitude unless oxygen supplements CPAP. Both preserve these severity and oxygenation distinctions. With only an oral appliance at a powerless camp, a severe-OSA traveler should revisit the trip. CDC treats appliances as adjuncts and advises oxygen with CPAP for severe OSA. Checking the required supplies implements that advice.",
+      "id": "summary-147-0",
+      "sources": [
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "16cbfcc16e0f6f6c12d91fcf2a24a9ba9ed58668ef4b9943cad453eadb07923a"
+        },
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "f951fdecee8564294de5b8cae7bae8346b372436dc9bdc113ff45a26b7685027"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "**Change on the route.** After recent ascent, new headache with nausea, dizziness or fatigue suggests acute mountain sickness (AMS). Headache is occasionally absent. If symptoms first appear after 3 days at altitude without further ascent, do not attribute them to AMS. [@web-fe0e783292de]",
+      "outcome": "supported",
+      "reason": "After ascent, headache with nausea, fatigue or dizziness suggests AMS, although headache may be absent. First onset on day four at the same elevation calls for another explanation in both texts. The threshold concerns onset, not persistence.",
+      "id": "summary-149-0",
+      "sources": [
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "abc458174b5621014b50a4cefcaddae1704f7acc4094f4a9b8175fa77f125f6b"
+        },
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "594db5e53dca90793ecf1bcd95d6989f98708ddcae8aa669191759ddc1332402"
+        },
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "e79da0350b0b0d0c8e025cba4c8cd8eaa670bba6dd372cc91c2d1607c00ebcfa"
+        },
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "8af631522963d6848343651aa374ffe328d64907ed8c63c12e2ef32489a5743e"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "With symptoms of altitude illness, do not ascend to sleep higher. Descend if symptoms worsen despite rest or treatment at the same elevation. [@web-fe0e783292de]",
+      "outcome": "supported",
+      "reason": "Both prohibit sleeping higher with even mild symptoms and require descent for worsening at the same altitude despite rest or treatment. The emergency edema instructions address a different situation.",
+      "id": "summary-149-3",
+      "sources": [
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "8dec35d92fe6485a8b6c7b2598b2b04d5bc54300d79c6f2278f43c6d76700c21"
+        },
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "bdf70a6799e77047dbdf52ee1a03bc0073bc80186c1ed820bb9c8db6c78c530d"
+        },
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "255c09a97b0c284b8e6fcc24b208cede9137ab94ad847f4a12dddf6a327f8200"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "New or worsening anginal symptoms can trigger the agreed descent and evacuation plan. For suspected heart attack, activate emergency medical services immediately. [@doi-10-1161-jaha-121-023225] [@aha-heart-attack-warning-signs]",
+      "outcome": "supported",
+      "reason": "For suspected infarction both call for emergency help at once. AHA separately supports planned evacuation triggers for worsening cardiac symptoms. Using a remote rescue contact implements the emergency action where 911 is inaccessible.",
+      "id": "summary-149-5",
+      "sources": [
+        {
+          "source_id": "aha-heart-attack-warning-signs",
+          "passage_sha256": "430edc558f0389f973af3602dd1a046e01e52baed4cdc296516bd0c475f11880"
+        },
+        {
+          "source_id": "doi-10-1161-jaha-121-023225",
+          "passage_sha256": "c7a7868978be05ae8a1f9afb854ebf0c76de5b4edfb145b1fff6d75a03bf15ce"
+        },
+        {
+          "source_id": "doi-10-1161-jaha-121-023225",
+          "passage_sha256": "7c7ba6df2294f2002c748d6bddc2fc0e54bfea1c61c390a38dd68d0a688505ad"
+        },
+        {
+          "source_id": "doi-10-1161-jaha-121-023225",
+          "passage_sha256": "13b2b9507b05ed175fd4f14e93ce4b2d0297b667adc184ac834de2745e75e63f"
+        },
+        {
+          "source_id": "doi-10-1161-jaha-121-023225",
+          "passage_sha256": "b986a2004f555aae50f9d8d0b93d87bc6c5f20ab2aa18a2769426a17f36444f2"
+        },
+        {
+          "source_id": "doi-10-1161-jaha-121-023225",
+          "passage_sha256": "19884d968d93bf78978540877c6d3b5d74d59e55fee2f62e3ed00b857a4aecff"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "**Suspected edema on a remote trek.** After ascent, disproportionate exertional breathlessness, new cough or reduced exercise performance can signal high-altitude pulmonary edema before breathlessness at rest. Consider cardiac and lung disease as well. [@web-fe0e783292de] [@doi-10-1161-jaha-121-023225]",
+      "outcome": "supported",
+      "reason": "A newly breathless trekker who is still comfortable at rest merits evaluation for HAPE and other heart or lung disease. Both preserve early recognition and competing diagnoses.",
+      "id": "summary-151-0",
+      "sources": [
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "609f6c34cb9b5c8ee6a8b7c3f81a7db8524785d37054ae26801ffb303da48b18"
+        },
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "3f33b5ab3e2a863119584a38d2204afced093352492d26356fcf998b66c98c74"
+        },
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "edc8b85c177a42d4a7e358970b022a6905140a032ead1d9d1719bce5d0189338"
+        },
+        {
+          "source_id": "doi-10-1161-jaha-121-023225",
+          "passage_sha256": "b986a2004f555aae50f9d8d0b93d87bc6c5f20ab2aa18a2769426a17f36444f2"
+        },
+        {
+          "source_id": "doi-10-1161-jaha-121-023225",
+          "passage_sha256": "19884d968d93bf78978540877c6d3b5d74d59e55fee2f62e3ed00b857a4aecff"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "If high-altitude pulmonary edema is suspected on a remote trek, start urgent descent with minimal exertion and give oxygen if available. If immediate descent is impossible, use oxygen or a portable hyperbaric chamber if available while arranging descent.",
+      "outcome": "supported",
+      "reason": "A remote trekker with suspected HAPE should descend urgently with exertion minimized and receive available oxygen. If blocked, supply oxygen or use a chamber while arranging descent. The source’s discretion for mild cases with sustained oxygen and bedrest in a clinic is outside the stated remote-trek scenario.",
+      "id": "summary-151-2",
+      "sources": [
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "34684a425e248eb586313c33619b5667b029e20c21609ae9988047b6a5338f1f"
+        },
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "21ae9bacf0981c3336d557ad077db0a970a0f18364f06e254c2eb3d874cf5335"
+        },
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "9c30cd6dce731d41270423f1252142edf0899dbfdbe4d471bfdf408c0a069390"
+        },
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "2930cd2eb88333327d6087052e78fb21b8392878519d55c5d712628f94ce284c"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "On a remote trek, suspect high-altitude cerebral edema with new ataxia or confusion after ascent. Start urgent assisted descent with dexamethasone and supplemental oxygen if available. If descent is infeasible, give dexamethasone with oxygen or a portable hyperbaric chamber if available. [@web-fe0e783292de]",
+      "outcome": "supported",
+      "reason": "With ataxia or confusion after ascent on a remote trek, both prompt descent on suspicion with dexamethasone and available oxygen. If descent is impossible, dexamethasone accompanies oxygen or a chamber. Assistance is a reasonable implementation for an ataxic traveler.",
+      "id": "summary-151-4",
+      "sources": [
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "f6bfb1b80f9960d3ceaacdf0ad5696a9c5a946c07600a668706ed6454efa1e5e"
+        },
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "d15d763558d138b5c58eda399bed39fcccd664d2814e70a168417a39ecdd8c9f"
+        },
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "70f0e9eb25ef1f857e40c6fda4915d35d0a0610a6f0f9007ed1b8fc3df94cf14"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "**Start with current function.** A long climb with a pack may exceed the reserve of someone who manages daily activities at home. Matching exertion to baseline function and planning evacuation are part of shared decision-making. Agree on the workload, sleeping locations, route to medical care and triggers for descent before leaving. A lower first camp or a less demanding route can change the exposure. Neither corrects an unstable underlying condition. [@doi-10-1161-jaha-121-023225] [@web-fe0e783292de] Ask what happens on stairs or inclines at home, what has changed since the last clinical assessment, and how far the most isolated camp lies from care. A short visit to a mountain town and a loaded traverse can pose different problems at the same elevation. [@doi-10-1161-jaha-121-023225] [@web-fe0e783292de]",
+      "outcome": "supported",
+      "reason": "For a long climb far from a hospital, both support reviewing capacity and actual exertion, staging ascent and agreeing on evacuation triggers and access to care. Recording overnight stops implements these decisions. A lower camp cannot correct instability.",
+      "id": "chapter-155-0",
+      "sources": [
+        {
+          "source_id": "doi-10-1161-jaha-121-023225",
+          "passage_sha256": "c7a7868978be05ae8a1f9afb854ebf0c76de5b4edfb145b1fff6d75a03bf15ce"
+        },
+        {
+          "source_id": "doi-10-1161-jaha-121-023225",
+          "passage_sha256": "13b2b9507b05ed175fd4f14e93ce4b2d0297b667adc184ac834de2745e75e63f"
+        },
+        {
+          "source_id": "doi-10-1161-jaha-121-023225",
+          "passage_sha256": "7dc043e83294015fd5268bbc9c411a07334e396ece46b3c1bf3c721d5c4609ec"
+        },
+        {
+          "source_id": "doi-10-1161-jaha-121-023225",
+          "passage_sha256": "0e62c3c3fe85a7f06d2ced572413abfcec55b829ce2e375d72fa6820c11b2e35"
+        },
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "f70fafdd83e3b4dcf94b4fb29912236244c26967bb7ce3a15d0ebea861b5888b"
+        },
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "3ce19e830a3782c922b324cf62ea743c6cf9f4425a5fd4db06adafe26aba93e1"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "**Read the conditions in their original columns.** Well-controlled asthma, mild COPD, controlled hypertension and diabetes are examples in the likely-no-extra-risk column. This designation does not replace pretravel review of the person and itinerary.",
+      "outcome": "supported",
+      "reason": "CDC places the listed controlled conditions in its likely-no-extra-risk column. It still directs pretravel assessment, explicitly including any chronic pulmonary disease. Mild COPD alone does not require deferral.",
+      "id": "chapter-157-0",
+      "sources": [
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "9f83fc1b4e326537f6b6b14d33909afbc24d4f55d001f2530da385e45213213e"
+        },
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "8110ac825e1accadff997a1605c811e961434c1bd0b6a43ca1180dcd65bfee37"
+        },
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "ab190c26866ec68390d366b352a747d04836c4ea031dde649cbe7ff5acecef15"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Stable angina, compensated heart failure and moderate COPD warrant caution and an individualized plan.",
+      "outcome": "supported",
+      "reason": "Stable angina, compensated heart failure and moderate COPD fall in the caution column. A compensated traveler needs an individual plan and is not automatically excluded.",
+      "id": "chapter-157-2",
+      "sources": [
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "9f83fc1b4e326537f6b6b14d33909afbc24d4f55d001f2530da385e45213213e"
+        },
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "148bae889ac31551e126464324fa051d3613e49b5219b90e20fcda30e1111556"
+        },
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "867cf79b6831ebbf97485db6c2d91f2e0ff51bdb633bf63cf1dca65b50a3e4b5"
+        },
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "15a8cb83a828a6419ca730b0824d4523ac4aef62b0b01a185ba64dcea32e6bea"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Defer high-altitude travel for unstable angina, decompensated heart failure, severe COPD, unstable or poorly controlled asthma, or sickle cell anemia.",
+      "outcome": "supported",
+      "reason": "For decompensated failure or severe COPD both advise deferral. All named examples appear in CDC’s contraindications column and the candidate does not present an exhaustive list.",
+      "id": "chapter-157-3",
+      "sources": [
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "9f83fc1b4e326537f6b6b14d33909afbc24d4f55d001f2530da385e45213213e"
+        },
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "f977cf9d6ad23a9270e5d0585269dd528ae812440fc0ae21385bf0650daa324a"
+        },
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "14690f0906d9bf076057469bf8250e5d5d855ae3d00baf26b59fb85c1dc6fcd7"
+        },
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "c7b406eec1049dd12be3272e9e357a5bb7f4c0b4b3c0d30ffacb7b2c49dfbf38"
+        },
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "47d619162670ad6bc38e88cdf521d734e9d0f6711a2bada71296991ab88d04cd"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "CDC lists myocardial infarction or stroke less than 90 days before ascent as a contraindication. Reaching that interval does not establish fitness for a particular trek. [@web-fe0e783292de]",
+      "outcome": "supported",
+      "reason": "On day 89 after stroke CDC classifies ascent as contraindicated. At day 90 the specific interval ends, while stability and trip-specific assessment still matter.",
+      "id": "chapter-157-4",
+      "sources": [
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "9f83fc1b4e326537f6b6b14d33909afbc24d4f55d001f2530da385e45213213e"
+        },
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "b3290982ac103a15d0f6a8275edc2f7a4d6ad3f384a4cd41c32bbeac1229bbf8"
+        },
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "f70fafdd83e3b4dcf94b4fb29912236244c26967bb7ce3a15d0ebea861b5888b"
+        },
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "ab190c26866ec68390d366b352a747d04836c4ea031dde649cbe7ff5acecef15"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "After acute coronary syndrome, the AHA advises delaying altitude travel at least 4 weeks after an uncomplicated event and 3 months after a complicated event. [@doi-10-1161-jaha-121-023225] For uncomplicated myocardial infarction the CDC and AHA intervals overlap and can differ. The two issuers do not set a common minimum interval. [@web-fe0e783292de] [@doi-10-1161-jaha-121-023225] The AHA recommends shared decision-making with the traveler during pretravel cardiovascular assessment and planning. [@doi-10-1161-jaha-121-023225]",
+      "outcome": "supported",
+      "reason": "Six weeks after uncomplicated MI the AHA’s four-week interval has elapsed and the CDC still lists MI less than 90 days before ascent as a contraindication. After complicated ACS the AHA specifies three months. CDC also covers stroke. Neither issuer chooses precedence or clears a particular trek.",
+      "id": "chapter-157-6",
+      "sources": [
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "9f83fc1b4e326537f6b6b14d33909afbc24d4f55d001f2530da385e45213213e"
+        },
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "b3290982ac103a15d0f6a8275edc2f7a4d6ad3f384a4cd41c32bbeac1229bbf8"
+        },
+        {
+          "source_id": "doi-10-1161-jaha-121-023225",
+          "passage_sha256": "80cc133c35943275db7853a2deffd174e9d072d25a97bcab82a752684ddab8f2"
+        },
+        {
+          "source_id": "doi-10-1161-jaha-121-023225",
+          "passage_sha256": "7dc043e83294015fd5268bbc9c411a07334e396ece46b3c1bf3c721d5c4609ec"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For stable coronary disease, use gradual ascent and increase workload gradually as the traveler acclimatizes. [@doi-10-1161-jaha-121-023225] CDC advises only mild exercise during the first 48 hours at altitude. [@web-fe0e783292de] The AHA advises a few acclimatization days with reduced or no exercise, especially for unfamiliar activities. Increase workload gradually as the traveler acclimatizes. [@doi-10-1161-jaha-121-023225] [@web-fe0e783292de] [@doi-10-1161-jaha-121-023225]",
+      "outcome": "supported",
+      "reason": "For stable coronary disease the AHA calls for gradual ascent and tempered workload increases. CDC specifies mild activity for 48 hours. AHA recommends reduced or no exercise for a few days, especially when the activity is unfamiliar. Neither promises full workload at hour 49.",
+      "id": "chapter-157-10",
+      "sources": [
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "cd62b388c64bc1583d12918a2d5eaa5fef882bfa4284b2a93b71b28c60c7b903"
+        },
+        {
+          "source_id": "doi-10-1161-jaha-121-023225",
+          "passage_sha256": "3169a5c9ebf3fe1a7e17bee76f20b139804b14d5fdc04494f05d005bf8feda47"
+        },
+        {
+          "source_id": "doi-10-1161-jaha-121-023225",
+          "passage_sha256": "0e62c3c3fe85a7f06d2ced572413abfcec55b829ce2e375d72fa6820c11b2e35"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "CDC distinguishes stable coronary disease after revascularization from unstable angina and a recent infarction. Revascularization alone cannot clear someone with active symptoms. [@web-fe0e783292de] [@doi-10-1161-jaha-121-023225]",
+      "outcome": "supported",
+      "reason": "Revascularized CAD falls in CDC’s likely-no-extra-risk column, but recurrent unstable angina or recent MI independently changes the decision. Both require review for new ischemic symptoms.",
+      "id": "chapter-157-14",
+      "sources": [
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "9f83fc1b4e326537f6b6b14d33909afbc24d4f55d001f2530da385e45213213e"
+        },
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "36c981d84a22e4a3b3432c055b0ad1e34b8a024985b96c66da9fe4a908029c9c"
+        },
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "d98e92a7fe403be34d95efd2bee8fc47ec72f210f91b13a9114e29718ec8ee86"
+        },
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "b3290982ac103a15d0f6a8275edc2f7a4d6ad3f384a4cd41c32bbeac1229bbf8"
+        },
+        {
+          "source_id": "doi-10-1161-jaha-121-023225",
+          "passage_sha256": "19884d968d93bf78978540877c6d3b5d74d59e55fee2f62e3ed00b857a4aecff"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Someone with heart failure who has returned to their usual stable level and someone who is increasingly breathless with routine activity need different departure decisions. The latter needs evaluation for decompensation before an itinerary is endorsed. [@web-fe0e783292de] [@doi-10-1161-jaha-121-023225]",
+      "outcome": "supported",
+      "reason": "Increased dyspnea with routine activity warrants evaluation for decompensation before endorsing travel. Both distinguish that case from stable compensated failure.",
+      "id": "chapter-157-16",
+      "sources": [
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "9f83fc1b4e326537f6b6b14d33909afbc24d4f55d001f2530da385e45213213e"
+        },
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "867cf79b6831ebbf97485db6c2d91f2e0ff51bdb633bf63cf1dca65b50a3e4b5"
+        },
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "c7b406eec1049dd12be3272e9e357a5bb7f4c0b4b3c0d30ffacb7b2c49dfbf38"
+        },
+        {
+          "source_id": "doi-10-1161-jaha-121-023225",
+          "passage_sha256": "359f13e943e6012305d2e71baaa326d3f3742826c99b9e5be83d6a8fcd25688c"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "CDC lists mild pulmonary hypertension under caution and pulmonary artery systolic pressure above 60 mm Hg under contraindications. Other values require individualized assessment.",
+      "outcome": "supported",
+      "reason": "An estimated pulmonary artery systolic pressure of exactly 60 mm Hg does not meet the strictly greater-than-60 contraindication. CDC identifies mild disease under caution and supplies no complete classification of other pressures. Both leave individual assessment necessary.",
+      "id": "chapter-159-0",
+      "sources": [
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "9f83fc1b4e326537f6b6b14d33909afbc24d4f55d001f2530da385e45213213e"
+        },
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "81598f5dd342b36f25434d079c538acfdc40f7a604eeb43e1a80121de1e069d7"
+        },
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "1b302bff180d9b31e92882f85e2cf027a13956825ed2eab9a3e99ecbfb3e8ff5"
+        },
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "15a8cb83a828a6419ca730b0824d4523ac4aef62b0b01a185ba64dcea32e6bea"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Sickle cell trait calls for an altitude-experienced consultation and a management plan. CDC lists sickle cell anemia as a contraindication. [@web-fe0e783292de]",
+      "outcome": "supported",
+      "reason": "Trait warrants an altitude-experienced review and plan. Anemia is a contraindication. A carrier alone is not automatically excluded.",
+      "id": "chapter-159-2",
+      "sources": [
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "9f83fc1b4e326537f6b6b14d33909afbc24d4f55d001f2530da385e45213213e"
+        },
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "ecdbc4d85d045606eea65c3f84a39c2ba3594cdf2b59500bc87066d514712d65"
+        },
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "47d619162670ad6bc38e88cdf521d734e9d0f6711a2bada71296991ab88d04cd"
+        },
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "ab190c26866ec68390d366b352a747d04836c4ea031dde649cbe7ff5acecef15"
+        },
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "15a8cb83a828a6419ca730b0824d4523ac4aef62b0b01a185ba64dcea32e6bea"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Confirm maternal health and a low-risk pregnancy before altitude travel. CDC lists high-risk pregnancy as a contraindication. Discuss the difficulty of reaching obstetric care from a remote camp. CDC suggests a prudent upper sleeping elevation of 3,050 m during pregnancy. This is precautionary advice; the source describes limited evidence for brief exposure. [@web-fe0e783292de]",
+      "outcome": "supported",
+      "reason": "High-risk pregnancy is contraindicated. For a healthy low-risk pregnancy, counseling includes remote care access and prudence about sleeping above 3,050 m. An excursion during the day is not treated as a sleeping-altitude violation, and evidence about brief exposure is limited.",
+      "id": "chapter-159-4",
+      "sources": [
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "9f83fc1b4e326537f6b6b14d33909afbc24d4f55d001f2530da385e45213213e"
+        },
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "a49e029bbd3e83e9287fc538a197c72cfa724b2bf0cb0a7b8e8e76ae337a7d04"
+        },
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "cab3c949b929e1113122faa4d72fb8691ed4156471751ea894e681465b539633"
+        },
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "4aed05cf9aecd89cafadb0602c08dc44a3f9ec0e480030fac4e5d99661501f34"
+        },
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "ff53847371820d3233ba78ae0c89d50911516ae4a1dcad2498cbafd636d15a59"
+        },
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "4ae59d783f4bedbb6fff2c12c894bd2b97e6a56715d17c54e197ebe32626fc3c"
+        },
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "0a7652c6d5a3c589c69b7df3fcb79087b574a9ef008edd72a1245c3c3d52edf9"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "An unreported pressure or an uncertain diagnosis cannot be used to assign a traveler to the lower-risk column. [@web-fe0e783292de]",
+      "outcome": "supported",
+      "reason": "An estimated pulmonary artery systolic pressure of exactly 60 mm Hg does not meet the strictly greater-than-60 contraindication. CDC identifies mild disease under caution and supplies no complete classification of other pressures. Both leave individual assessment necessary.",
+      "id": "chapter-159-9",
+      "sources": [
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "9f83fc1b4e326537f6b6b14d33909afbc24d4f55d001f2530da385e45213213e"
+        },
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "81598f5dd342b36f25434d079c538acfdc40f7a604eeb43e1a80121de1e069d7"
+        },
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "1b302bff180d9b31e92882f85e2cf027a13956825ed2eab9a3e99ecbfb3e8ff5"
+        },
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "15a8cb83a828a6419ca730b0824d4523ac4aef62b0b01a185ba64dcea32e6bea"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "**Change in condition on the route.** After recent ascent, new headache with nausea, dizziness or fatigue suggests acute mountain sickness (AMS). Headache is occasionally absent. If symptoms first appear after 3 days at altitude without further ascent, do not attribute them to AMS. [@web-fe0e783292de]",
+      "outcome": "supported",
+      "reason": "After ascent, headache with nausea, fatigue or dizziness suggests AMS, although headache may be absent. First onset on day four at the same elevation calls for another explanation in both texts. The threshold concerns onset, not persistence.",
+      "id": "chapter-163-0",
+      "sources": [
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "abc458174b5621014b50a4cefcaddae1704f7acc4094f4a9b8175fa77f125f6b"
+        },
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "594db5e53dca90793ecf1bcd95d6989f98708ddcae8aa669191759ddc1332402"
+        },
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "e79da0350b0b0d0c8e025cba4c8cd8eaa670bba6dd372cc91c2d1607c00ebcfa"
+        },
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "8af631522963d6848343651aa374ffe328d64907ed8c63c12e2ef32489a5743e"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "After ascent, disproportionate exertional breathlessness, new cough or reduced exercise performance can signal high-altitude pulmonary edema before breathlessness at rest. Consider cardiac and lung disease as well. [@web-fe0e783292de] [@doi-10-1161-jaha-121-023225]",
+      "outcome": "supported",
+      "reason": "A newly breathless trekker who is still comfortable at rest merits evaluation for HAPE and other heart or lung disease. Both preserve early recognition and competing diagnoses.",
+      "id": "chapter-163-3",
+      "sources": [
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "609f6c34cb9b5c8ee6a8b7c3f81a7db8524785d37054ae26801ffb303da48b18"
+        },
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "3f33b5ab3e2a863119584a38d2204afced093352492d26356fcf998b66c98c74"
+        },
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "edc8b85c177a42d4a7e358970b022a6905140a032ead1d9d1719bce5d0189338"
+        },
+        {
+          "source_id": "doi-10-1161-jaha-121-023225",
+          "passage_sha256": "b986a2004f555aae50f9d8d0b93d87bc6c5f20ab2aa18a2769426a17f36444f2"
+        },
+        {
+          "source_id": "doi-10-1161-jaha-121-023225",
+          "passage_sha256": "19884d968d93bf78978540877c6d3b5d74d59e55fee2f62e3ed00b857a4aecff"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Establish the traveler’s usual symptoms before the trip so the group can recognize a change at altitude. A new loss of exercise capacity, cough or breathlessness at rest following ascent warrants assessment for high-altitude pulmonary edema as well as cardiac or pulmonary disease. [@web-fe0e783292de] [@doi-10-1161-jaha-121-023225] The history of COPD or heart failure does not explain every new cough after ascent. Conversely, a new symptom on a mountain can still be an exacerbation of chronic disease or an acute coronary event. [@web-fe0e783292de] [@doi-10-1161-jaha-121-023225]",
+      "outcome": "supported",
+      "reason": "A newly breathless trekker who is still comfortable at rest merits evaluation for HAPE and other heart or lung disease. Both preserve early recognition and competing diagnoses. For a long climb far from a hospital, both support reviewing capacity and actual exertion, staging ascent and agreeing on evacuation triggers and access to care. Recording overnight stops implements these decisions. A lower camp cannot correct instability.",
+      "id": "chapter-163-5",
+      "sources": [
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "609f6c34cb9b5c8ee6a8b7c3f81a7db8524785d37054ae26801ffb303da48b18"
+        },
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "3f33b5ab3e2a863119584a38d2204afced093352492d26356fcf998b66c98c74"
+        },
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "edc8b85c177a42d4a7e358970b022a6905140a032ead1d9d1719bce5d0189338"
+        },
+        {
+          "source_id": "doi-10-1161-jaha-121-023225",
+          "passage_sha256": "b986a2004f555aae50f9d8d0b93d87bc6c5f20ab2aa18a2769426a17f36444f2"
+        },
+        {
+          "source_id": "doi-10-1161-jaha-121-023225",
+          "passage_sha256": "19884d968d93bf78978540877c6d3b5d74d59e55fee2f62e3ed00b857a4aecff"
+        },
+        {
+          "source_id": "doi-10-1161-jaha-121-023225",
+          "passage_sha256": "c7a7868978be05ae8a1f9afb854ebf0c76de5b4edfb145b1fff6d75a03bf15ce"
+        },
+        {
+          "source_id": "doi-10-1161-jaha-121-023225",
+          "passage_sha256": "13b2b9507b05ed175fd4f14e93ce4b2d0297b667adc184ac834de2745e75e63f"
+        },
+        {
+          "source_id": "doi-10-1161-jaha-121-023225",
+          "passage_sha256": "7dc043e83294015fd5268bbc9c411a07334e396ece46b3c1bf3c721d5c4609ec"
+        },
+        {
+          "source_id": "doi-10-1161-jaha-121-023225",
+          "passage_sha256": "0e62c3c3fe85a7f06d2ced572413abfcec55b829ce2e375d72fa6820c11b2e35"
+        },
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "f70fafdd83e3b4dcf94b4fb29912236244c26967bb7ce3a15d0ebea861b5888b"
+        },
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "3ce19e830a3782c922b324cf62ea743c6cf9f4425a5fd4db06adafe26aba93e1"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Altitude illness may precipitate diabetic ketoacidosis. Acetazolamide can complicate treatment of ketoacidosis. [@web-fe0e783292de] Nausea and fatigue in a traveler with diabetes deserve a glucose assessment in the context of their illness plan. A device reading outside its specified operating conditions deserves particular caution. [@web-fe0e783292de]",
+      "outcome": "supported",
+      "reason": "A sick traveler with diabetes merits a glucose check rather than attributing nausea to AMS. Altitude illness may trigger ketoacidosis and acetazolamide may complicate its treatment. Both warn that high altitude can compromise meter accuracy.",
+      "id": "chapter-165-0",
+      "sources": [
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "959e814710daaf025409ba130c5a62877d419d25528d4c89707726996573b7ee"
+        },
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "42de78eea68a5f1b919fa2d795995c87aa0cf2472478d15f9decd22ee2292224"
+        },
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "ab812e904b65414cc9b8d7b928b7c707edf501d65da521b01b00cc7acacd71db"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "**Make the individual plan usable in camp.** Optimize treatment and establish clinical stability before departure. Make a plan for a flare at altitude. With diabetes, monitor blood glucose closely. Before strenuous activity at altitude, confirm the traveler is accustomed to exercise. Check the meter’s operating altitude. [@web-fe0e783292de] For a traveler with diabetes, discuss where reliable measurements can be made along the route and how the traveler ordinarily responds to illness. [@web-fe0e783292de]",
+      "outcome": "supported",
+      "reason": "When usual treatment has stopped controlling symptoms, both call for optimization and a flare plan before departure. For a traveler with diabetes undertaking strenuous exercise, both require prior familiarity with exercise and careful glucose monitoring. Checking the meter’s altitude specification operationalizes the measurement caveat.",
+      "id": "chapter-169-0",
+      "sources": [
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "f70fafdd83e3b4dcf94b4fb29912236244c26967bb7ce3a15d0ebea861b5888b"
+        },
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "226ca42186128c9f15ce0bcde79dc247092b4e1fcfc55180c94af18450d094a4"
+        },
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "959e814710daaf025409ba130c5a62877d419d25528d4c89707726996573b7ee"
+        },
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "ab812e904b65414cc9b8d7b928b7c707edf501d65da521b01b00cc7acacd71db"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "**Overnight equipment.** CPAP means continuous positive airway pressure. With mild to moderate obstructive sleep apnea and no hypoxemia at home, some travelers may do well without CPAP at altitude. Individualize the sleep plan, including equipment power and oxygen supply. For severe obstructive sleep apnea, advise against high-altitude travel unless the traveler will receive supplemental oxygen in addition to using CPAP. [@web-fe0e783292de]",
+      "outcome": "supported",
+      "reason": "A normoxic-at-home traveler with mild or moderate OSA might do well without CPAP. For severe OSA, CDC advises avoiding high altitude unless oxygen supplements CPAP. Both preserve these severity and oxygenation distinctions.",
+      "id": "chapter-171-0",
+      "sources": [
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "16cbfcc16e0f6f6c12d91fcf2a24a9ba9ed58668ef4b9943cad453eadb07923a"
+        },
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "f951fdecee8564294de5b8cae7bae8346b372436dc9bdc113ff45a26b7685027"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "When power is unavailable, CDC describes oral appliances as useful adjuncts. Severe sleep apnea still requires supplemental oxygen with CPAP for high-altitude travel. [@web-fe0e783292de] For each overnight stop, confirm the power and oxygen supply that the individual plan requires. [@web-fe0e783292de] A traveler with severe obstructive sleep apnea who brings a charged CPAP device but cannot obtain the planned oxygen still lacks a required part of the CDC travel plan.",
+      "outcome": "supported",
+      "reason": "With only an oral appliance at a powerless camp, a severe-OSA traveler should revisit the trip. CDC treats appliances as adjuncts and advises oxygen with CPAP for severe OSA. Checking the required supplies implements that advice.",
+      "id": "chapter-171-4",
+      "sources": [
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "16cbfcc16e0f6f6c12d91fcf2a24a9ba9ed58668ef4b9943cad453eadb07923a"
+        },
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "f951fdecee8564294de5b8cae7bae8346b372436dc9bdc113ff45a26b7685027"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "CDC advises acetazolamide for travelers with sleep-disordered breathing planning altitude travel. [@web-fe0e783292de] The AHA advises considering acetazolamide for obstructive sleep apnea at altitude. [@doi-10-1161-jaha-121-023225] The CDC advises caution with prior anaphylaxis to any medication or multiple drug allergies. [@web-fe0e783292de] The AHA advises caution when adding acetazolamide for a patient with reduced-ejection-fraction heart failure who already takes diuretics, given the risks of hypokalemia and excessive diuresis. [@web-fe0e783292de] [@doi-10-1161-jaha-121-023225]",
+      "outcome": "supported",
+      "reason": "CDC advises acetazolamide for sleep-disordered breathing and AHA advises considering it for OSA. Prior drug anaphylaxis or multiple allergies call for caution. In HFrEF, existing diuretics raise hypokalemia and excess diuresis risk. Neither caution is an absolute ban.",
+      "id": "chapter-171-8",
+      "sources": [
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "16ae3567101be3702b974bbb225c26ea46b67c8049ea0029051d8a11834b89d9"
+        },
+        {
+          "source_id": "doi-10-1161-jaha-121-023225",
+          "passage_sha256": "7f48169826f4416b5ceaa2d220767ebe6b5fe28f1376cac6e0cb320c05245c3b"
+        },
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "dbb1e1a751fad88b24b3bd75ccfba6a41e796084c2bbc50cd6e8bd593e8fa845"
+        },
+        {
+          "source_id": "doi-10-1161-jaha-121-023225",
+          "passage_sha256": "21c14cb1f66485eaf1491bec3d50a078185df280a7abbc96836eb913e7c7e4e9"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For patients who do not routinely use CPAP, the AHA reports that acetazolamide alone can improve sleep-related breathing and oxygenation compared with no treatment. CDC still advises oxygen with CPAP for high-altitude travel in severe obstructive sleep apnea. [@doi-10-1161-jaha-121-023225] [@web-fe0e783292de]",
+      "outcome": "supported",
+      "reason": "For someone who ordinarily does not use CPAP, AHA describes better sleep breathing and oxygenation with acetazolamide than with nothing. That comparison does not establish replacement of CPAP plus oxygen for travel with severe OSA under CDC advice.",
+      "id": "chapter-171-12",
+      "sources": [
+        {
+          "source_id": "doi-10-1161-jaha-121-023225",
+          "passage_sha256": "7e761e1a209a05c98f8cfa31a0ac7b250600737afd1012eaf2a9c114584998d8"
+        },
+        {
+          "source_id": "doi-10-1161-jaha-121-023225",
+          "passage_sha256": "7f48169826f4416b5ceaa2d220767ebe6b5fe28f1376cac6e0cb320c05245c3b"
+        },
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "16cbfcc16e0f6f6c12d91fcf2a24a9ba9ed58668ef4b9943cad453eadb07923a"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "The prescriber reviews contraindications and selects any regimen before departure. The sleep-apnea passages give no indication-specific dosing schedule, start time or regulatory indication. The CDC acute mountain sickness dosing table addresses a different indication. This medication does not replace oxygen plus CPAP in severe disease. [@doi-10-1161-jaha-121-023225] [@web-fe0e783292de]",
+      "outcome": "supported",
+      "reason": "The CDC dosing table is for AMS/HACE prevention. Neither sleep-apnea recommendation gives an OSA-specific schedule, start time or regulatory indication. Both lead to reviewing the regimen before departure, without copying an AMS schedule or substituting medication for severe-OSA equipment.",
+      "id": "chapter-171-14",
+      "sources": [
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "c390ba134aa04efebe2784d30ead32829d92e3f4e6b91a28ee4c6d4b2034dfea"
+        },
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "16ae3567101be3702b974bbb225c26ea46b67c8049ea0029051d8a11834b89d9"
+        },
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "16cbfcc16e0f6f6c12d91fcf2a24a9ba9ed58668ef4b9943cad453eadb07923a"
+        },
+        {
+          "source_id": "doi-10-1161-jaha-121-023225",
+          "passage_sha256": "7f48169826f4416b5ceaa2d220767ebe6b5fe28f1376cac6e0cb320c05245c3b"
+        },
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "dbb1e1a751fad88b24b3bd75ccfba6a41e796084c2bbc50cd6e8bd593e8fa845"
+        },
+        {
+          "source_id": "doi-10-1161-jaha-121-023225",
+          "passage_sha256": "21c14cb1f66485eaf1491bec3d50a078185df280a7abbc96836eb913e7c7e4e9"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "**Make the route match the plan.** If an essential part of the agreed plan is unavailable, reassess the route with the clinician. For severe sleep apnea, an oral appliance cannot replace CPAP plus oxygen. A group leader can check that arrangements exist. The clinician and traveler make the fitness decision. [@web-fe0e783292de] [@doi-10-1161-jaha-121-023225]",
+      "outcome": "supported",
+      "reason": "With only an oral appliance at a powerless camp, a severe-OSA traveler should revisit the trip. CDC treats appliances as adjuncts and advises oxygen with CPAP for severe OSA. Checking the required supplies implements that advice. AHA calls for participation of the traveler in pretravel assessment. Even when a published waiting interval has elapsed, current function and actual itinerary remain relevant.",
+      "id": "chapter-173-0",
+      "sources": [
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "16cbfcc16e0f6f6c12d91fcf2a24a9ba9ed58668ef4b9943cad453eadb07923a"
+        },
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "f951fdecee8564294de5b8cae7bae8346b372436dc9bdc113ff45a26b7685027"
+        },
+        {
+          "source_id": "doi-10-1161-jaha-121-023225",
+          "passage_sha256": "7dc043e83294015fd5268bbc9c411a07334e396ece46b3c1bf3c721d5c4609ec"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Agree on the workload, sleeping locations, route to medical care and triggers for descent before leaving. For suspected heart attack, activate emergency medical services immediately. In remote terrain, use the planned rescue contact. [@doi-10-1161-jaha-121-023225] [@web-fe0e783292de] [@aha-heart-attack-warning-signs]",
+      "outcome": "supported",
+      "reason": "For a long climb far from a hospital, both support reviewing capacity and actual exertion, staging ascent and agreeing on evacuation triggers and access to care. Recording overnight stops implements these decisions. A lower camp cannot correct instability. For suspected infarction both call for emergency help at once. AHA separately supports planned evacuation triggers for worsening cardiac symptoms. Using a remote rescue contact implements the emergency action where 911 is inaccessible.",
+      "id": "chapter-177-0",
+      "sources": [
+        {
+          "source_id": "doi-10-1161-jaha-121-023225",
+          "passage_sha256": "c7a7868978be05ae8a1f9afb854ebf0c76de5b4edfb145b1fff6d75a03bf15ce"
+        },
+        {
+          "source_id": "doi-10-1161-jaha-121-023225",
+          "passage_sha256": "13b2b9507b05ed175fd4f14e93ce4b2d0297b667adc184ac834de2745e75e63f"
+        },
+        {
+          "source_id": "doi-10-1161-jaha-121-023225",
+          "passage_sha256": "7dc043e83294015fd5268bbc9c411a07334e396ece46b3c1bf3c721d5c4609ec"
+        },
+        {
+          "source_id": "doi-10-1161-jaha-121-023225",
+          "passage_sha256": "0e62c3c3fe85a7f06d2ced572413abfcec55b829ce2e375d72fa6820c11b2e35"
+        },
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "f70fafdd83e3b4dcf94b4fb29912236244c26967bb7ce3a15d0ebea861b5888b"
+        },
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "3ce19e830a3782c922b324cf62ea743c6cf9f4425a5fd4db06adafe26aba93e1"
+        },
+        {
+          "source_id": "aha-heart-attack-warning-signs",
+          "passage_sha256": "430edc558f0389f973af3602dd1a046e01e52baed4cdc296516bd0c475f11880"
+        },
+        {
+          "source_id": "doi-10-1161-jaha-121-023225",
+          "passage_sha256": "7c7ba6df2294f2002c748d6bddc2fc0e54bfea1c61c390a38dd68d0a688505ad"
+        },
+        {
+          "source_id": "doi-10-1161-jaha-121-023225",
+          "passage_sha256": "b986a2004f555aae50f9d8d0b93d87bc6c5f20ab2aa18a2769426a17f36444f2"
+        },
+        {
+          "source_id": "doi-10-1161-jaha-121-023225",
+          "passage_sha256": "19884d968d93bf78978540877c6d3b5d74d59e55fee2f62e3ed00b857a4aecff"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "New or worsening anginal symptoms can trigger the agreed descent and evacuation plan. For suspected heart attack, activate emergency medical services immediately. [@doi-10-1161-jaha-121-023225] [@aha-heart-attack-warning-signs]",
+      "outcome": "supported",
+      "reason": "For suspected infarction both call for emergency help at once. AHA separately supports planned evacuation triggers for worsening cardiac symptoms. Using a remote rescue contact implements the emergency action where 911 is inaccessible.",
+      "id": "chapter-177-3",
+      "sources": [
+        {
+          "source_id": "aha-heart-attack-warning-signs",
+          "passage_sha256": "430edc558f0389f973af3602dd1a046e01e52baed4cdc296516bd0c475f11880"
+        },
+        {
+          "source_id": "doi-10-1161-jaha-121-023225",
+          "passage_sha256": "c7a7868978be05ae8a1f9afb854ebf0c76de5b4edfb145b1fff6d75a03bf15ce"
+        },
+        {
+          "source_id": "doi-10-1161-jaha-121-023225",
+          "passage_sha256": "7c7ba6df2294f2002c748d6bddc2fc0e54bfea1c61c390a38dd68d0a688505ad"
+        },
+        {
+          "source_id": "doi-10-1161-jaha-121-023225",
+          "passage_sha256": "13b2b9507b05ed175fd4f14e93ce4b2d0297b667adc184ac834de2745e75e63f"
+        },
+        {
+          "source_id": "doi-10-1161-jaha-121-023225",
+          "passage_sha256": "b986a2004f555aae50f9d8d0b93d87bc6c5f20ab2aa18a2769426a17f36444f2"
+        },
+        {
+          "source_id": "doi-10-1161-jaha-121-023225",
+          "passage_sha256": "19884d968d93bf78978540877c6d3b5d74d59e55fee2f62e3ed00b857a4aecff"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "At a remote site, one group member needs to know how to reach rescue and which facility can receive the traveler. A fall in symptoms while arranging help does not by itself settle a suspected cardiac emergency. [@doi-10-1161-jaha-121-023225] [@aha-heart-attack-warning-signs]",
+      "outcome": "supported",
+      "reason": "Both support identifying a receiving facility and activating emergency help with symptoms of suspected infarction. The brief AHA warning-signs excerpt gives no cancellation criterion. Partial relief while help is arranged does not itself remove suspicion.",
+      "id": "chapter-177-5",
+      "sources": [
+        {
+          "source_id": "doi-10-1161-jaha-121-023225",
+          "passage_sha256": "13b2b9507b05ed175fd4f14e93ce4b2d0297b667adc184ac834de2745e75e63f"
+        },
+        {
+          "source_id": "doi-10-1161-jaha-121-023225",
+          "passage_sha256": "c7a7868978be05ae8a1f9afb854ebf0c76de5b4edfb145b1fff6d75a03bf15ce"
+        },
+        {
+          "source_id": "aha-heart-attack-warning-signs",
+          "passage_sha256": "430edc558f0389f973af3602dd1a046e01e52baed4cdc296516bd0c475f11880"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "With symptoms of altitude illness, do not ascend to sleep higher. Descend if symptoms worsen despite rest or treatment at the same elevation.",
+      "outcome": "supported",
+      "reason": "Both prohibit sleeping higher with even mild symptoms and require descent for worsening at the same altitude despite rest or treatment. The emergency edema instructions address a different situation.",
+      "id": "chapter-179-0",
+      "sources": [
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "8dec35d92fe6485a8b6c7b2598b2b04d5bc54300d79c6f2278f43c6d76700c21"
+        },
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "bdf70a6799e77047dbdf52ee1a03bc0073bc80186c1ed820bb9c8db6c78c530d"
+        },
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "255c09a97b0c284b8e6fcc24b208cede9137ab94ad847f4a12dddf6a327f8200"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "If high-altitude pulmonary edema is suspected on a remote trek, start urgent descent with minimal exertion and give oxygen if available. If immediate descent is impossible, use oxygen or a portable hyperbaric chamber if available while arranging descent.",
+      "outcome": "supported",
+      "reason": "A remote trekker with suspected HAPE should descend urgently with exertion minimized and receive available oxygen. If blocked, supply oxygen or use a chamber while arranging descent. The source’s discretion for mild cases with sustained oxygen and bedrest in a clinic is outside the stated remote-trek scenario.",
+      "id": "chapter-179-2",
+      "sources": [
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "34684a425e248eb586313c33619b5667b029e20c21609ae9988047b6a5338f1f"
+        },
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "21ae9bacf0981c3336d557ad077db0a970a0f18364f06e254c2eb3d874cf5335"
+        },
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "9c30cd6dce731d41270423f1252142edf0899dbfdbe4d471bfdf408c0a069390"
+        },
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "2930cd2eb88333327d6087052e78fb21b8392878519d55c5d712628f94ce284c"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "On a remote trek, suspect high-altitude cerebral edema with new ataxia or confusion after ascent. Start urgent assisted descent with dexamethasone and supplemental oxygen if available. If descent is infeasible, give dexamethasone with oxygen or a portable hyperbaric chamber if available. [@web-fe0e783292de]",
+      "outcome": "supported",
+      "reason": "With ataxia or confusion after ascent on a remote trek, both prompt descent on suspicion with dexamethasone and available oxygen. If descent is impossible, dexamethasone accompanies oxygen or a chamber. Assistance is a reasonable implementation for an ataxic traveler.",
+      "id": "chapter-179-4",
+      "sources": [
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "f6bfb1b80f9960d3ceaacdf0ad5696a9c5a946c07600a668706ed6454efa1e5e"
+        },
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "d15d763558d138b5c58eda399bed39fcccd664d2814e70a168417a39ecdd8c9f"
+        },
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "70f0e9eb25ef1f857e40c6fda4915d35d0a0610a6f0f9007ed1b8fc3df94cf14"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Severe neurologic or pulmonary illness calls for action as soon as it is suspected. The observation rule for mild altitude symptoms belongs to a different patient. [@web-fe0e783292de]",
+      "outcome": "supported",
+      "reason": "An ataxic or severely breathless patient in remote terrain should not wait at camp for symptoms to worsen. The CDC observation option applies to uncomplicated AMS and does not displace the remote HACE/HAPE actions.",
+      "id": "chapter-179-7",
+      "sources": [
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "6df47d503e58c0292ad24bace73f906c6ad15a1a14a57dc607b2ee3c4752debf"
+        },
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "d15d763558d138b5c58eda399bed39fcccd664d2814e70a168417a39ecdd8c9f"
+        },
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "34684a425e248eb586313c33619b5667b029e20c21609ae9988047b6a5338f1f"
+        },
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "21ae9bacf0981c3336d557ad077db0a970a0f18364f06e254c2eb3d874cf5335"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Nocturnal oxygen improved overnight oxygenation and sleep-disordered breathing in selected lowland adults with COPD during short mountain-hotel stays. [@doi-10-1001-jamanetworkopen-2020-7940] The crossover study compared overnight oxygen with sham room air in lowlanders with COPD who were not receiving home oxygen and had no known sleep apnea. The COPD crossover trial studied two short stays at 2048 m in a mountain hotel. Participants were monitored by the study team. The trial supports a physiological benefit in that setting. It cannot establish that someone with severe COPD can safely attempt a remote trek. [@doi-10-1001-jamanetworkopen-2020-7940] [@web-fe0e783292de]",
+      "outcome": "supported",
+      "reason": "The controlled crossover compared two short monitored hotel stays at 2048 m in selected lowlanders without home oxygen or known apnea. Better nocturnal oxygenation and breathing do not clear severe COPD for an unsupported trek. CDC separately categorizes severe COPD as a contraindication.",
+      "id": "chapter-185-0",
+      "sources": [
+        {
+          "source_id": "doi-10-1001-jamanetworkopen-2020-7940",
+          "passage_sha256": "0f9cf5eff44721c1cdfe705927175297b787a89b70ef7b9d108ca42af9d86d32"
+        },
+        {
+          "source_id": "doi-10-1001-jamanetworkopen-2020-7940",
+          "passage_sha256": "8be915f01ab05e2f5216688ac4e6cdc13a020b6ef9fa6136f325474e6e26f6e9"
+        },
+        {
+          "source_id": "doi-10-1001-jamanetworkopen-2020-7940",
+          "passage_sha256": "e97a66bd1a80f2fab6d7f3d3f8377c9422786e319e3d91d9db353685c4acf1a5"
+        },
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "14690f0906d9bf076057469bf8250e5d5d855ae3d00baf26b59fb85c1dc6fcd7"
+        },
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "9f83fc1b4e326537f6b6b14d33909afbc24d4f55d001f2530da385e45213213e"
+        },
+        {
+          "source_id": "doi-10-1001-jamanetworkopen-2020-7940",
+          "passage_sha256": "802b5c0f97f0d0e95cffe34ed5c2bcd3548ccbc95ed0df3cad7ddc84214a1721"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "The American Heart Association describes selected patients with stable coronary disease who exercised at altitude without new ischemia. Stability, functional capacity and the workload tested matter when applying those observations. A successful study visit does not reproduce a medical emergency several hours from help. [@doi-10-1161-jaha-121-023225]",
+      "outcome": "supported",
+      "reason": "Selected asymptomatic patients tolerated the studied conditions. A traveler with new exertional symptoms far from medical care does not acquire clearance by analogy. The AHA addresses delayed access to definitive treatment.",
+      "id": "chapter-187-0",
+      "sources": [
+        {
+          "source_id": "doi-10-1161-jaha-121-023225",
+          "passage_sha256": "690220a52e2c8d92ebf625ed7d14882ac885d642eb713aab66e6abe3d6994e5a"
+        },
+        {
+          "source_id": "doi-10-1161-jaha-121-023225",
+          "passage_sha256": "82695b34adcdce90ec657e07aa920ab0c18b1f4c406cb84842ba5ab527ea220e"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "The CDC table gives named categories, not a personal probability of harm. It does not supply a clearance rule for every severity of pulmonary hypertension or every combination of illnesses. For a borderline itinerary, document the assumption on which the decision rests, such as dependable overnight oxygen or an accessible evacuation point. Revisit the decision if that assumption changes. [@web-fe0e783292de] [@doi-10-1161-jaha-121-023225]",
+      "outcome": "supported",
+      "reason": "The table gives categories and no individual probability or complete thresholds. If oxygen at a camp or an evacuation route becomes unavailable, reassess the plan. Both issuers leave fitness individualized.",
+      "id": "chapter-191-0",
+      "sources": [
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "9f83fc1b4e326537f6b6b14d33909afbc24d4f55d001f2530da385e45213213e"
+        },
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "81598f5dd342b36f25434d079c538acfdc40f7a604eeb43e1a80121de1e069d7"
+        },
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "1b302bff180d9b31e92882f85e2cf027a13956825ed2eab9a3e99ecbfb3e8ff5"
+        },
+        {
+          "source_id": "web-fe0e783292de",
+          "passage_sha256": "16cbfcc16e0f6f6c12d91fcf2a24a9ba9ed58668ef4b9943cad453eadb07923a"
+        },
+        {
+          "source_id": "doi-10-1161-jaha-121-023225",
+          "passage_sha256": "c7a7868978be05ae8a1f9afb854ebf0c76de5b4edfb145b1fff6d75a03bf15ce"
+        },
+        {
+          "source_id": "doi-10-1161-jaha-121-023225",
+          "passage_sha256": "13b2b9507b05ed175fd4f14e93ce4b2d0297b667adc184ac834de2745e75e63f"
+        },
+        {
+          "source_id": "doi-10-1161-jaha-121-023225",
+          "passage_sha256": "7dc043e83294015fd5268bbc9c411a07334e396ece46b3c1bf3c721d5c4609ec"
+        }
+      ]
+    }
+  ]
+}

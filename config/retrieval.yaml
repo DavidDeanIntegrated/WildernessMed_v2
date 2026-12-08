@@ -1,0 +1,164 @@
+# Retrieval / discovery settings (spec §12).
+max_results_per_query: 8
+
+# Shared bibliographic enrichment (wmed.retrieval.metadata; docs/engineering/
+# search-selection-2026-10-01.md). Free services only: PubMed E-utilities,
+# OpenAlex (free daily usage; OPENALEX_API_KEY), Crossref. `enabled` governs
+# INVESTIGATIONS: ENABLED 2026-10-02 together with ranking v2 (the evaluated
+# combination; experiments/search-eval-2026-10-02). Discovery uses the same
+# limits through `corpus.enrich`.
+metadata_enrichment:
+  enabled: true
+  max_candidates: 40
+  max_requests: 6
+  crossref: true
+  openalex: true
+  positive_ttl_days: 30
+  negative_ttl_days: 7
+
+# Optional source-relevance assessor (Jev, wmed.retrieval.relevance_assessor). DISABLED.
+# Evaluated 2026-10-02 (experiments/search-eval-2026-10-02/RESULTS.md): advisory review of the
+# corpus selector's UNCERTAIN candidates passed one fresh check (useful 11 vs 9 of 20; not-useful
+# equal); investigation reranking and requirement checks did not beat the deterministic selector.
+# CLAUDE.md: a Jev advisory suggests and never decides, so `mode: select` takes effect only with
+# `select_approved_by` naming the recorded human approval; otherwise it runs as shadow.
+relevance_assessor:
+  enabled: false
+  model: jev-1.13.0
+  mode: shadow
+  trigger: uncertain
+  max_calls_per_run: 40
+  max_usd_per_run: 0.25
+  max_usd_project: 2.0
+  relevant_threshold: 0.5
+  select_approved_by: ""
+
+# Corpus discovery plan and retrieval-slot selection (wmed.retrieval.corpus).
+# ENABLED 2026-10-02 after the held-out check (corpus useful 10/10 vs 6/10;
+# experiments/search-eval-2026-10-01/RESULTS.md). Revert: query_version v1,
+# selection identifier_rank, enrich false.
+corpus:
+  query_version: v2
+  selection: coverage
+  enrich: true
+  max_objective_queries: 4
+  # Empty slots that "uncertain_terminology" candidates may fill (0 = eligible only);
+  # unrelated and bare-title candidates never fill (wmed.retrieval.corpus).
+  max_uncertain_fill: 3
+  # Topics in these domains get wilderness / WMS / prehospital framing; any
+  # other domain (e.g. a future emergency-medicine or aerospace domain) none.
+  wilderness_framed_domains: [altitude, cold, heat, lightning, avalanche, drowning, diving, marine, envenomation, plants, trauma, wounds, ortho, hent, gi, infectious, expedition, sar, populations, disaster]
+fetcher:
+  max_bytes: 10485760      # 10 MB cap per fetched source
+perplexity:
+  # Search API (docs/perplexity-search.md). Billed $5 per 1000 SUCCESSFUL
+  # requests; a request may carry up to 5 queries, but max_results caps the
+  # WHOLE request (live test 2026-09-15), so a batch asks for
+  # max_results x queries (API maximum 20) and its results carry batch-level
+  # provenance only.
+  enabled: true
+  max_results: 10          # results wanted per query (API 1-20); WMOS still ranks and caps retrieval
+  search_context_size: medium  # medium = same URLs and ranks as high in the live paired test, 1/4 the snippet text
+  batch_size: 5            # queries with IDENTICAL options per request (API max 5)
+  filter_relaxation: true  # one unfiltered repeat of a filtered request that found nothing (never for strict objectives)
+  deny_domains: []         # explicit only; no permanent web blacklist
+  currency_window_months: 24
+  rescue:
+    # Perplexity Agent API source rescue: second tier for an unmet RETRIEVAL
+    # objective only; structured search-result locators, never agent prose.
+    # Disabled: the Agent API documents no cap on web_search invocations per
+    # step, so no worst-case cost can be computed before a request is sent.
+    enabled: false
+    # No model until enabled: name an Agent API model then (its list is
+    # Perplexity's; on 2026-09-22 it had gpt-6-astra but not gpt-6-sol/luna).
+    model: null
+    max_steps: 1
+    max_output_tokens: 1024
+    max_results_per_search: 8
+    max_candidates: 8
+openai_search_fallback:
+  enabled: false           # spec §12.3: configurable fallback, off by default
+gemini_google:
+  # Google web search through the stable Gemini Interactions API
+  # (/v1/interactions), used ONLY when primary discovery leaves a retrieval
+  # objective unmet (spec §12.3). ~$14 per 1000 executed Google queries vs
+  # Perplexity Search's $5 per 1000 requests ($1-$5 per 1000 queries depending
+  # on batching) — hence off by default.
+  enabled: false
+  model: gemini-3.5-flash-lite
+  # HARD bound, not configurable: one interaction per retrieval objective.
+  # max_search_queries is the maximum accepted Google queries observed in one
+  # completed interaction. The API may execute more within a single
+  # interaction (a live run executed 6 against 5); excess is detected after
+  # the response, recorded as search_budget_exceeded, and prevents further
+  # escalation. It is NOT a pre-spend cap. Google bills per executed query.
+  max_search_queries: 5
+  max_urls: 8
+
+# Evidence discovery-and-retrieval workflow (issue #51; docs/engineering/
+# retrieval-discovery-workflow.md). OFF: retrieval is exactly as before and
+# `wmed find-evidence` refuses. ON: `find-evidence` runs, and `retrieve-source`
+# enriches identifiers ($0 E-utilities) and uses the STRICT cascade. Free
+# services only (PubMed/PMC E-utilities, Unpaywall); no web search, no model.
+# Revert: set enabled: false.
+discovery_workflow:
+  # ENABLED 2026-09-27 (#62-#65 rollout; the 2026-09-26 year-binding regression is fixed and the
+  # deployed smoke passed: docs/closure-coverage-2026-09-27/ROLLOUT-2026-09-27.md). Revert: false.
+  enabled: true
+  max_query_formulations: 3   # PubMed queries per question (hard max 3)
+  max_locations_per_work: 4   # distinct retrieval locations per work
+  max_related_works: 2        # other publications of the same study, as leads only
+  failure_cache_ttl_s: 21600  # a challenged URL is not re-asked for 6 h
+  assessor: support           # support = one bounded model call per question (paid; campaign scope required); none = $0
+  max_assessments_per_run: 10 # hard cap on support-assessor calls per find-evidence run
+
+# Persistent human-verified browser sessions (2026-09-08). A headed Chromium
+# with an ordinary persistent profile per publisher family; a human completes
+# the publisher's own "verify you are human" step once through an SSH-tunnelled
+# VNC view, and ordinary navigation reuses the profile until the publisher's
+# cookie expires. No CAPTCHA solving, no fingerprint evasion, no proxies.
+browser:
+  enabled: true
+  profiles_dir: .cache/browser-profiles   # gitignored (.cache/), mode 0700
+  login_timeout_s: 900
+  page_timeout_s: 45
+  vnc_port: 5901                          # loopback only; reach it via ssh -L
+  display_size: 1280x900
+
+# Publisher families: one persistent browser profile per family, and the
+# official representations of a DOI'd work each family serves. Determined from
+# real behaviour: Cloudflare's clearance cookie is scoped to the registrable
+# domain, so ahajournals.org and the AHA's own cpr.heart.org need separate
+# profiles even though both are first-party AHA sites. Unlisted hosts key on
+# their registrable domain and use generic routes (DOI resolution + landing
+# page links).
+publisher_families:
+  - key: ahajournals.org
+    organization: aha
+    hosts: [ahajournals.org]
+    doi_prefixes: ["10.1161/"]
+    representations:
+      - "https://www.ahajournals.org/doi/full/{doi}"
+      - "https://www.ahajournals.org/doi/pdf/{doi}"
+    probe_url: https://www.ahajournals.org/journal/circ
+    alternates: [heart.org]
+    work_alternates:
+      "10.1161/cir.0000000000001380":
+        - https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-and-pediatric-special-circumstances-of-resuscitation
+    basis: >
+      AHA journals platform (Circulation). Answered the pipeline's plain HTTP
+      client with a Cloudflare managed challenge (HTTP 403, "Just a moment...",
+      cf-mitigated: challenge) on /doi/, /doi/full/, /doi/pdf/ and /doi/epdf/
+      for 10.1161/CIR.0000000000001274 and 10.1161/CIR.0000000000001380 on
+      2026-09-08. The same URLs open in a headed browser after the human
+      verification click.
+  - key: heart.org
+    organization: aha
+    hosts: [cpr.heart.org, professional.heart.org, heart.org]
+    probe_url: https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines
+    basis: >
+      The American Heart Association's own sites; cpr.heart.org carries the
+      first-party full guideline text of the CPR & ECC guidelines. Answered the
+      plain client with a Cloudflare block page (HTTP 403, "Sorry, you have
+      been blocked") on 2026-09-08. Separate profile from ahajournals.org
+      because the clearance cookie is scoped to heart.org.

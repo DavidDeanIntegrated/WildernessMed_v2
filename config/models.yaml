@@ -1,0 +1,125 @@
+# Model role assignments (spec §16).
+# Rule: Luna organizes information. Sol decides medicine.
+#
+# PRODUCTION (decided 2026-09-06 after the open-model bake-off): every role is
+# served by OpenAI. Luna handles query planning and clerical work; Sol does
+# research, writing and verification. GLM-5.3-Flash worked for the Luna roles
+# but Luna is already cheap and has known-reliable schema behaviour, so a
+# second provider is not worth it in production paths. GLM-5.3, DeepSeek V4
+# Pro and Mistral Large 3 were all less reliable than Sol as researcher.
+# The current cost priority is reducing the INPUT tokens Sol reads, not
+# replacing Sol.
+#
+# Each role is EITHER a bare model name (served by the default `provider`)
+# OR a mapping with its own provider plus per-model request options, e.g. for
+# an experiment:
+#
+#   researcher:
+#     provider: ollama
+#     model: glm-5.3
+#     think: low                   # -> providers.ollama.models.glm-5.3.think
+#
+# Providers: openai (OPENAI_API_KEY / OPENAIAPIKEY), ollama (OLLAMA_API_KEY,
+# Ollama Cloud at https://ollama.com/api/chat). Every model a role names must
+# have a pricing entry in config/pricing.yaml AND a `catalog:` entry below;
+# `wmed validate` checks both and the pipeline refuses a role without them.
+#
+# 2026-09-22: every role moved from gpt-5.6-sol/luna to gpt-6-sol/luna.
+# Runs record the provider and model of every call, so older records still
+# say 5.6. To adopt a future model see docs/operations.md, "Adopt a new model".
+provider: openai
+roles:
+  query_planner: gpt-6-luna
+  researcher: gpt-6-sol
+  writer: gpt-6-sol
+  verifier: gpt-6-sol
+  clerical: gpt-6-luna
+# Per-provider settings, kept for experiments; inactive while no role uses
+# the model. glm-5.3 MUST run with think: low on Ollama Cloud (default
+# thinking spent the whole 32k output budget on hidden reasoning; think:
+# false leaked the trace into the content).
+providers:
+  ollama:
+    models:
+      glm-5.3: {think: low}
+# What the code knows about each model (wmed.model_catalog). Stages never name
+# a model; they ask for a role, and these facts travel with the role's model:
+#   provider          must match the role's provider
+#   family            trial-metrics tier ("sol" decides, "luna" organizes)
+#   explicit_cache    send prompt_cache_key / prompt_cache_options / breakpoint
+#   context_window_tokens  documented context window (input + output); used as
+#                     a CONSERVATIVE upper bound on billable input, never as a
+#                     documented maximum-input limit (none is published)
+#   max_output_tokens documented maximum output
+#   reservation_rates reservation-only $/M above pricing.yaml, where an
+#                     independent source quotes higher (recording never uses it)
+#   source            where the numbers come from
+# Keep entries for retired models: historical bundles and ledgers name them.
+catalog:
+  gpt-6-sol:
+    provider: openai
+    family: sol
+    explicit_cache: true
+    context_window_tokens: 1050000
+    max_output_tokens: 128000
+    source: >-
+      developers.openai.com/api/docs/models/gpt-6-sol, raw page re-read
+      2026-09-22: "1,050,000 context window", "128,000 max output tokens"; no
+      maximum-input limit is published (an earlier 922,000 was window minus
+      max output, removed). Explicit cache fields returned 200 on 2026-09-22
+  gpt-6-luna:
+    provider: openai
+    family: luna
+    explicit_cache: true
+    context_window_tokens: 1050000
+    max_output_tokens: 128000
+    source: >-
+      developers.openai.com/api/docs/models/gpt-6-luna, raw page re-read
+      2026-09-22: "1,050,000 context window", "128,000 max output tokens"; no
+      maximum-input limit is published (an earlier 922,000 was window minus
+      max output, removed). Explicit cache fields returned 200 on 2026-09-22
+  gpt-5.6-sol:
+    provider: openai
+    family: sol
+    explicit_cache: true
+    context_window_tokens: 1050000
+    max_output_tokens: 128000
+    reservation_rates:
+      input_per_million: 10.0
+      output_per_million: 45.0
+      source: >-
+        independent aggregators' long-context figures, higher than
+        developers.openai.com/api/docs/pricing read 2026-09-15
+    source: >-
+      retired 2026-09-22; developers.openai.com/api/docs/models/gpt-5.6-sol
+      raw page re-read 2026-09-22: "1,050,000 context window", "128,000 max
+      output tokens". The 922,000 "max input" the 2026-09-15 criteria policy v1
+      froze was window minus max output, not a published limit (v1 plans keep
+      their own recorded numbers). GPT-5.6 introduced the explicit cache fields
+  gpt-5.6-luna:
+    provider: openai
+    family: luna
+    explicit_cache: true
+    context_window_tokens: 1050000
+    max_output_tokens: 128000
+    source: >-
+      retired 2026-09-22; developers.openai.com/api/docs/models/gpt-5.6-luna
+      raw page re-read 2026-09-22: "1,050,000 context window", "128,000 max
+      output tokens". GPT-5.6 introduced the explicit cache fields
+  # Ollama Cloud models kept for experiments (2026-09-06 open-model bake-off;
+  # see `providers:` above). family "open" keeps them out of the sol/luna
+  # trial metrics. No documented input limit is recorded for them.
+  glm-5.3:
+    provider: ollama
+    family: open
+    explicit_cache: false
+    source: >-
+      2026-09-06 open-model bake-off (researcher on a frozen tox-pit-viper
+      corpus); rates in pricing.yaml from ollama.com/pricing 2026-09-06
+  glm-5.3-flash:
+    provider: ollama
+    family: open
+    explicit_cache: false
+    source: >-
+      2026-09-06 open-model bake-off (Luna roles); rates in pricing.yaml from
+      ollama.com/pricing 2026-09-06

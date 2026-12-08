@@ -1,0 +1,10 @@
+---
+const {title} = Astro.props;
+const home = import.meta.env.BASE_URL.replace(/\/$/, '') + '/';
+---
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{title} · Wilderness Medicine</title></head>
+<body><header><a href={home}>Wilderness Medicine</a><span>Clinical reference · Second edition</span></header><main><slot/></main></body></html>
+<style is:global>
+:root{font:17px/1.63 system-ui,sans-serif;color:#1b302e;background:#faf9f5}
+body{margin:0}header,main{max-width:52rem;margin:auto;padding:1rem 1.4rem}header{border-bottom:1px solid #abc3b7;display:flex;align-items:center;justify-content:space-between;gap:1rem}header a{font-weight:700}header span,small,.meta{font-size:.86rem;color:#495d57}a{color:#15574d;text-underline-offset:.18em;overflow-wrap:anywhere}h1,h2,h3{line-height:1.2;text-wrap:balance}h1,h2{font-family:Georgia,serif}h1{font-size:clamp(2rem,5.5vw,3.5rem);margin:.8em 0 .4em}h2{margin-top:1.6em}h3{font-size:1.15rem}main{padding-bottom:5rem}li{margin:.45em 0}table{width:100%;display:block;overflow-x:auto;border-collapse:collapse}th,td{padding:.45em .65em;border:1px solid #b8c9be;vertical-align:top;text-align:left}.field-summary,aside{background:#eef4ef;border-left:4px solid #397663;padding:.6rem 1.2rem;margin:1.5em 0}.field-summary h2{margin-top:.5em}.fs-rows dt{font-weight:650}dd{margin-left:0}.cite{font-size:.8em}.status{background:#e1eadf;padding:.25em .55em;border-radius:.25em}.pending{background:#ffedc7}code{overflow-wrap:anywhere}.toc{columns:2}.toc li{break-inside:avoid}@media(max-width:640px){header{align-items:start;flex-direction:column;gap:0}.toc{columns:1}}@media print{header,.toc{display:none}body{background:white}main{max-width:none}}
+</style>

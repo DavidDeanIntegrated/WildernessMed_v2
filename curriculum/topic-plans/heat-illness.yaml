@@ -1,0 +1,253 @@
+# Topic scope plan. GENERATED and PROVISIONAL unless approval.status says physician_approved.
+# Edit freely; the content digest (`wmed plan-topic <id>`) is the scope version a run freezes.
+schema_version: 1
+topic_id: heat-illness
+title: Heat Illness and Exertional Heat Stroke
+family: clinical_management
+audience: emergency and wilderness medicine clinicians managing the condition in the field and on arrival
+purpose: recognise the condition, manage it with the resources of the field and decide when and how to evacuate
+  — for Heat Illness and Exertional Heat Stroke
+in_scope:
+- Heat Illness and Exertional Heat Stroke as the curriculum entry defines it (domain heat, category illness)
+- the physician-authored mechanism contract (7 requirement(s)) is the approved scope; the questions below are provisional
+  additions
+out_of_scope:
+- 'related topics covered elsewhere: heat-hyponatremia, heat-acclimatization'
+required_questions:
+- id: recognition
+  question: How is the condition recognised and staged in the field, including the findings that distinguish it
+    from its mimics?
+  facets:
+    condition:
+    - exertional heat stroke
+    - heat illness
+    - heat exhaustion
+    - cold water immersion heat stroke cooling
+    - exercise-associated hyponatremia heat stroke
+    - heat
+    relationship:
+    - diagnosis
+    - diagnose
+    - diagnosed
+    - diagnostic
+    - recognition
+    - recognize
+    - recognized
+    - signs
+    - symptoms
+    - criteria
+    - classification
+    - staging
+    - grade
+    - severity
+  required: true
+  safety_critical: false
+  note: ''
+- id: pathophysiology
+  question: What is the essential pathophysiology a clinician needs to reason about the presentation?
+  facets:
+    condition:
+    - exertional heat stroke
+    - heat illness
+    - heat exhaustion
+    - cold water immersion heat stroke cooling
+    - exercise-associated hyponatremia heat stroke
+    - heat
+    relationship:
+    - pathophysiology
+    - pathophysiologic
+    - mechanism
+    - mechanisms
+    - physiology
+    - physiologic
+    - physiological
+    - cause
+    - causes
+    - caused
+  required: true
+  safety_critical: false
+  note: ''
+- id: field_management
+  question: What is the field management, including any medication, its dose, route and timing, and what must be
+    avoided?
+  facets:
+    condition:
+    - exertional heat stroke
+    - heat illness
+    - heat exhaustion
+    - cold water immersion heat stroke cooling
+    - exercise-associated hyponatremia heat stroke
+    - heat
+    relationship:
+    - treatment
+    - treat
+    - treated
+    - management
+    - manage
+    - managed
+    - dose
+    - dosing
+    - mg
+    - administer
+    - administered
+    - administration
+    - therapy
+    - rewarming
+    - cooling
+    - fluids
+    - fluid
+    - analgesia
+  required: true
+  safety_critical: true
+  note: ''
+- id: evacuation
+  question: What are the evacuation and escalation criteria, and what care continues during transport?
+  facets:
+    condition:
+    - exertional heat stroke
+    - heat illness
+    - heat exhaustion
+    - cold water immersion heat stroke cooling
+    - exercise-associated hyponatremia heat stroke
+    - heat
+    relationship:
+    - evacuation
+    - evacuate
+    - evacuated
+    - transport
+    - transported
+    - hospital
+    - referral
+    - refer
+    - escalation
+    - definitive
+  required: true
+  safety_critical: true
+  note: ''
+- id: prevention
+  question: How is the condition prevented or its risk reduced before and during the activity?
+  facets:
+    condition:
+    - exertional heat stroke
+    - heat illness
+    - heat exhaustion
+    - cold water immersion heat stroke cooling
+    - exercise-associated hyponatremia heat stroke
+    - heat
+    relationship:
+    - prevention
+    - prevent
+    - prevented
+    - prophylaxis
+    - prophylactic
+    - risk reduction
+    - acclimatization
+    - acclimatize
+    - avoid
+    - avoidance
+  required: true
+  safety_critical: false
+  note: ''
+- id: pitfalls
+  question: What are the common errors and the situations in which standard advice does not apply?
+  facets:
+    condition:
+    - exertional heat stroke
+    - heat illness
+    - heat exhaustion
+    - cold water immersion heat stroke cooling
+    - exercise-associated hyponatremia heat stroke
+    - heat
+    relationship:
+    - pitfall
+    - pitfalls
+    - error
+    - errors
+    - caution
+    - contraindicated
+    - contraindication
+    - contraindications
+    - should not
+    - avoid
+    - harmful
+  required: false
+  safety_critical: false
+  note: ''
+clinically_consequential:
+- medication doses and maximums
+- diagnostic thresholds
+- evacuation criteria
+- contraindications and things to avoid
+conditional_requirements:
+- condition: the condition has a drug therapy
+  requirement: 'each drug: indication, dose, route, frequency, maximum, contraindications, and the labeled versus
+    off-label status'
+  facets:
+    condition:
+    - exertional heat stroke
+    - heat illness
+    - heat exhaustion
+    - cold water immersion heat stroke cooling
+    - exercise-associated hyponatremia heat stroke
+    - heat
+    relationship:
+    - dose
+    - dosing
+    - contraindicated
+    - contraindication
+    - mg
+    - route
+    - frequency
+- condition: children, pregnancy or older adults are at particular risk
+  requirement: the population-specific modifications
+  facets:
+    condition:
+    - exertional heat stroke
+    - heat illness
+    - heat exhaustion
+    - cold water immersion heat stroke cooling
+    - exercise-associated hyponatremia heat stroke
+    - heat
+    population:
+    - children
+    - child
+    - pediatric
+    - pregnancy
+    - pregnant
+    - older
+    - elderly
+optional_material:
+- historical treatments
+- epidemiology beyond incidence and risk factors
+- cohort demographics
+accepted_uncertainty:
+- evidence is often observational or extrapolated from hospital settings; the chapter says so where it applies
+expected_source_roles:
+- current clinical practice guideline (WMS or equivalent) as the primary authority
+- systematic reviews and trials for effectiveness
+- regulatory label for any labeled regimen
+review_requirements:
+- physician review of every dose, threshold and evacuation criterion
+- scope approval of this plan before publication
+contract_id: heat-illness
+approval:
+  status: provisional
+  by: null
+  'on': null
+  note: ''
+generated_from:
+  template: clinical_management
+  curriculum:
+    domain: heat
+    category: illness
+    priority: high
+    difficulty: intermediate
+    search_terms:
+    - exertional heat stroke
+    - heat illness
+    - heat exhaustion
+    - cold water immersion heat stroke cooling
+    - exercise-associated hyponatremia heat stroke
+    expected_sources:
+    - wms-heat-2024
+generated_at: '2026-09-17T04:40:11.146318+00:00'

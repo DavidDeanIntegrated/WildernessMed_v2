@@ -1,0 +1,92 @@
+---
+/**
+ * The structured 30-Second Field Summary, rendered from the chapter's
+ * `clinical_summary` frontmatter. Every line shown here was bound to evidence
+ * packet claims by the pipeline and verified before publication; the page adds
+ * only citation numbers. Chapters without the block never reach this
+ * component — their markdown summary renders through remark-structure.
+ */
+import { summaryView } from "../lib/clinical-summary.mjs";
+import Cite from "./Cite.astro";
+
+interface Props {
+  block: any;
+  body: string;
+}
+const { block, body } = Astro.props;
+const entries = summaryView(block, body);
+---
+
+<section class="field-summary field-summary--structured" aria-labelledby="30-second-field-summary" data-structured>
+  <h2 id="30-second-field-summary">30-Second Field Summary</h2>
+  <ol class="fs-entries">
+    {
+      entries.map((e) => (
+        <li class:list={["fs-entry", e.urgency && `fs-item--${e.urgency}`]} id={`fs-${e.id}`} data-kind={e.kind}>
+          <header class="fs-entry-head">
+            <h3 class="fs-label">{e.label}</h3>
+            {e.urgency && e.urgency !== "routine" && <span class="fs-tag">{e.urgency}</span>}
+          </header>
+          <dl class="fs-rows">
+            {e.rows.map((row) => (
+              <div class:list={["fs-row", `fs-row--${row.field}`]}>
+                <dt>{row.heading}</dt>
+                <dd>
+                  <ul>
+                    {row.items.map((it) => (
+                      <li data-claims={it.claimIds.join(" ")}>
+                        {it.text}
+                        {it.qualifier && <span class="fs-qualifier"> — {it.qualifier}</span>}
+                        {it.cites.map((c) => (
+                          <>
+                            {" "}
+                            <Cite c={c} />
+                          </>
+                        ))}
+                      </li>
+                    ))}
+                  </ul>
+                </dd>
+              </div>
+            ))}
+            {e.medications.length > 0 && (
+              <div class="fs-row fs-row--medications">
+                <dt>Medication</dt>
+                <dd>
+                  <ul class="dose-list">
+                    {e.medications.map((m) => (
+                      <li class="dose-drug">
+                        <span class="dose-drug-name">{m.drug}</span>
+                        {m.role && <span class="dose-role">{m.role}</span>}
+                        <ul class="dose-rows">
+                          {m.regimens.map((r) => (
+                            <li class="dose-row" data-claim={r.claimId}>
+                              <span class="dose-value">{r.dose}</span>
+                              {r.route && <span class="dose-part">{r.route}</span>}
+                              {r.frequency && <span class="dose-part">{r.frequency}</span>}
+                              <span class="dose-context">
+                                {r.indication}
+                                {r.population && ` · ${r.population}`}
+                                {r.qualifier && ` · ${r.qualifier}`}
+                              </span>
+                              {r.cites.map((c) => (
+                                <>
+                                  {" "}
+                                  <Cite c={c} />
+                                </>
+                              ))}
+                            </li>
+                          ))}
+                        </ul>
+                      </li>
+                    ))}
+                  </ul>
+                </dd>
+              </div>
+            )}
+          </dl>
+        </li>
+      ))
+    }
+  </ol>
+</section>

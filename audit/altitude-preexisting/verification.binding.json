@@ -1,0 +1,15 @@
+{
+  "binding_kind": "direct_evaluation",
+  "candidate_bytes_sha256": "12798c54243d71ea897167a199c51bbbe15f242b73e2c3395a005e20e92e81c7",
+  "candidate_identity_sha256": "c35a66d76fe156204eb8f138ba9c379a23e594ab268fced1264a00efe64b2d36",
+  "evaluation_input_sha256": "b00d9201a7cd64c5e7400865a9d3f8279e1b909d47b51f964814a555ada62509",
+  "evaluation_run": "codex-local/53c305defb76c9c435c9bff32cd0a2c0c55c4e0d78e9950de25dada1e1735b99/9f90f722d9acb0acb122d3b959cb1262f678cc13f9d263d41e4289661dd044e2/1fc0634aa743f61b2226a46d785e1c6ab99c3df3a7be3c5f2f473eadca3110c8",
+  "evidence_packet_sha256": "02767bc00087e544bc34fe5442f82c1c74b8f636528506126285745f16fed57a",
+  "record": "verification pair binding",
+  "schema_version": 2,
+  "source_binding_sha256": null,
+  "source_verification_sha256": null,
+  "topic_id": "altitude-preexisting",
+  "verification_context_id": null,
+  "verification_sha256": "c03b6fdba0411f286bfabdb33c34aa5beb84defa24f58d6e41557a3895add4fc"
+}

@@ -1,0 +1,141 @@
+# Topic scope plan. GENERATED and PROVISIONAL unless approval.status says physician_approved.
+# Edit freely; the content digest (`wmed plan-topic <id>`) is the scope version a run freezes.
+schema_version: 1
+topic_id: cardiac-wilderness
+title: Cardiovascular Disease and Wilderness Activity
+family: special_populations
+audience: clinicians counselling or accompanying the population in wilderness settings
+purpose: state how the population's physiology or condition changes risk, preparation, management and evacuation
+  decisions — for Cardiovascular Disease and Wilderness Activity
+in_scope:
+- Cardiovascular Disease and Wilderness Activity as the curriculum entry defines it (domain populations, category
+  prevention)
+out_of_scope:
+- content that belongs to a related chapter
+required_questions:
+- id: population_physiology
+  question: How does the population's physiology or condition alter the response to the environment?
+  facets:
+    condition:
+    - cardiac events wilderness
+    - sudden cardiac death hiking
+    relationship:
+    - physiology
+    - physiologic
+    - physiological
+    - condition
+    - risk
+    - response
+    - differ
+    - differs
+    - different
+  required: true
+  safety_critical: false
+  note: ''
+- id: risk_and_screening
+  question: What are the specific risks and how is fitness or readiness assessed?
+  facets:
+    condition:
+    - cardiac events wilderness
+    - sudden cardiac death hiking
+    relationship:
+    - screening
+    - screen
+    - assess
+    - assessment
+    - risk
+    - fitness
+    - contraindicated
+    - contraindication
+    - clearance
+  required: true
+  safety_critical: true
+  note: ''
+- id: management_modifications
+  question: Which management or medication modifications apply?
+  facets:
+    condition:
+    - cardiac events wilderness
+    - sudden cardiac death hiking
+    relationship:
+    - modification
+    - modifications
+    - modify
+    - adjust
+    - adjustment
+    - dose
+    - medication
+    - medications
+    - management
+    - insulin
+    - glucose
+  required: true
+  safety_critical: true
+  note: ''
+- id: evacuation_thresholds
+  question: What are the population-specific evacuation thresholds?
+  facets:
+    condition:
+    - cardiac events wilderness
+    - sudden cardiac death hiking
+    relationship:
+    - evacuation
+    - evacuate
+    - threshold
+    - lower threshold
+    - earlier
+  required: true
+  safety_critical: true
+  note: ''
+- id: counselling
+  question: What counselling and preparation are recommended?
+  facets:
+    condition:
+    - cardiac events wilderness
+    - sudden cardiac death hiking
+    relationship:
+    - counseling
+    - counselling
+    - counsel
+    - advice
+    - preparation
+    - prepare
+    - plan
+    - planning
+    - supplies
+  required: false
+  safety_critical: false
+  note: ''
+clinically_consequential:
+- medication adjustments
+- screening contraindications
+- evacuation thresholds
+conditional_requirements: []
+optional_material:
+- general travel advice not specific to the population
+accepted_uncertainty:
+- evidence in these populations is often extrapolated; the chapter says so
+expected_source_roles:
+- guideline or consensus for the population
+- primary studies in the population where they exist
+review_requirements:
+- physician review of modifications and thresholds
+- scope approval of this plan before publication
+contract_id: null
+approval:
+  status: provisional
+  by: null
+  'on': null
+  note: ''
+generated_from:
+  template: special_populations
+  curriculum:
+    domain: populations
+    category: prevention
+    priority: high
+    difficulty: intermediate
+    search_terms:
+    - cardiac events wilderness
+    - sudden cardiac death hiking
+    expected_sources: []
+generated_at: '2026-09-17T04:40:10.991189+00:00'

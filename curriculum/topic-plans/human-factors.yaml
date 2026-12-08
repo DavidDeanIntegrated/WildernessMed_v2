@@ -1,0 +1,271 @@
+# Topic scope plan. GENERATED and PROVISIONAL unless approval.status says physician_approved.
+# Edit freely; the content digest (`wmed plan-topic <id>`) is the scope version a run freezes.
+# Revised for campaign 2026-10-04 (foundations); physician-approved 2026-10-04 (see approval). Source: docs/foundations-2026-10-04/INSTRUCTIONS.md section 3E.
+schema_version: 1
+topic_id: human-factors
+title: Human Factors and Decision-Making in Wilderness Emergencies
+family: prevention_preparation
+audience: clinicians leading, advising or accompanying groups who make consequential decisions in wilderness settings
+purpose: 'explain how individuals and teams make consequential decisions under wilderness constraints: uncertainty,
+  time pressure and workload; fatigue, sleep loss, stress and exposure; heuristics, fixation, commitment and social
+  influence; authority gradients and speaking up; briefings, roles, communication and reassessment; revising a plan;
+  what accident investigations can and cannot establish; where the evidence comes from; and learning from near misses
+  without hindsight bias'
+in_scope:
+- the topics of the required questions
+- two short fictional scenarios, clearly labelled as teaching examples
+- a practical team briefing and reassessment checklist, labelled as an editorial tool, not a validated intervention
+- brief links to the published evac-decision chapter and to risk-assessment when published in the same release
+- 'the chapter stands on its own: essential teaching never depends on an unpublished chapter; links go only to
+  published chapters (and to sibling foundations chapters published in the same release), and planned chapters are
+  named as planned content, never presented as an accessible reference'
+out_of_scope:
+- 'boundaries with other chapters (published: evac-decision; this campaign: risk-assessment; planned: avalanche-terrain,
+  sar-operations, comms-telemedicine, mass-casualty-remote; quarantined, not linked: helicopter-hems)'
+- comprehensive psychiatric or psychological care (including acute stress reactions and their treatment)
+- incident-command doctrine
+- detailed evacuation protocols and criteria
+- any medication or medication regimen
+required_questions:
+- id: Q1_uncertainty_pressure
+  question: How do uncertainty, time pressure, workload, and incomplete information shape decisions?
+  facets:
+    condition: &hf
+    - decision
+    - decisions
+    - decision-making
+    - judgment
+    - judgement
+    - human factors
+    - team
+    - teams
+    - group
+    - leader
+    - cognitive
+    - heuristic
+    - heuristics
+    - bias
+    - human error
+    - behavior
+    - behaviour
+    relationship:
+    - uncertainty
+    - time pressure
+    - workload
+    - incomplete information
+    - ambiguity
+    - situational awareness
+    - situation awareness
+    - naturalistic
+  required: true
+  safety_critical: false
+  note: ''
+- id: Q2_fatigue_stress_exposure
+  question: How do fatigue, sleep loss, stress, and environmental exposure affect performance?
+  facets:
+    condition: *hf
+    relationship:
+    - fatigue
+    - sleep loss
+    - sleep deprivation
+    - stress
+    - cold
+    - heat
+    - hypoxia
+    - altitude
+    - dehydration
+    - performance
+    - impair
+    - impairment
+  required: true
+  safety_critical: false
+  note: ''
+- id: Q3_heuristics_social
+  question: What can the evidence support about heuristics, fixation, commitment, and social influence?
+  facets:
+    condition: *hf
+    relationship:
+    - heuristic
+    - heuristics
+    - bias
+    - biases
+    - fixation
+    - plan continuation
+    - commitment
+    - escalation
+    - social influence
+    - social proof
+    - familiarity
+    - expert halo
+    - groupthink
+  required: true
+  safety_critical: false
+  note: 'evidentiary status of each named heuristic must be explicit'
+- id: Q4_authority_speaking_up
+  question: How do authority gradients, leadership, and speaking-up behavior affect teams?
+  facets:
+    condition: *hf
+    relationship:
+    - authority gradient
+    - hierarchy
+    - leadership
+    - leader
+    - speaking up
+    - speak up
+    - voice
+    - assertiveness
+    - psychological safety
+  required: true
+  safety_critical: false
+  note: ''
+- id: Q5_briefings_roles_communication
+  question: What roles can briefings, explicit roles, communication practices, and reassessment play?
+  facets:
+    condition: *hf
+    relationship:
+    - briefing
+    - briefings
+    - debrief
+    - roles
+    - role
+    - communication
+    - closed-loop
+    - checklist
+    - checklists
+    - reassessment
+    - crew resource management
+  required: true
+  safety_critical: false
+  note: ''
+- id: Q6_revising_plans
+  question: How should teams reconsider an initial plan when conditions change?
+  facets:
+    condition: *hf
+    relationship:
+    - change
+    - changing conditions
+    - reconsider
+    - revise
+    - reassess
+    - turnaround
+    - turn back
+    - trigger
+    - triggers
+    - contingency
+    - plan continuation
+  required: true
+  safety_critical: false
+  note: 'owns the cognitive act of reconsidering and its failure modes (plan continuation, commitment); the planning
+    process and turnaround/contingency plans belong to risk-assessment Q6-Q7'
+- id: Q7_accident_investigations
+  question: What can accident investigations establish, and what can they only suggest?
+  facets:
+    condition: *hf
+    relationship:
+    - accident
+    - accidents
+    - incident
+    - incidents
+    - investigation
+    - fatality
+    - fatalities
+    - retrospective
+    - case series
+    - causation
+    - contributing factors
+  required: true
+  safety_critical: false
+  note: 'distinguish association, contributing-factor attribution and causal claims'
+- id: Q8_evidence_provenance
+  question: Which findings come directly from wilderness settings versus healthcare, aviation, military, or laboratory
+    settings?
+  facets:
+    condition: *hf
+    relationship:
+    - wilderness
+    - mountaineering
+    - backcountry
+    - avalanche
+    - healthcare
+    - aviation
+    - military
+    - laboratory
+    - simulation
+    - transfer
+    - generalize
+  required: true
+  safety_critical: false
+  note: 'every transferred finding carries its source setting'
+- id: Q9_near_miss_learning
+  question: How can teams learn from near misses without hindsight bias?
+  facets:
+    condition: *hf
+    relationship:
+    - near miss
+    - near misses
+    - close call
+    - hindsight bias
+    - outcome bias
+    - learning
+    - debrief
+    - reporting
+  required: true
+  safety_critical: false
+  note: ''
+clinically_consequential:
+- any claim that a practice (checklist, briefing, mnemonic, training) improves outcomes, with its evidence setting and
+  strength
+- any quantitative accident or incident statistic, with its denominator and population
+conditional_requirements: []
+optional_material:
+- history of crew resource management
+- named accident narratives beyond what illustrates a required question
+accepted_uncertainty:
+- most human-factors evidence is transferred from aviation, healthcare, military or laboratory settings, or is
+  retrospective accident analysis; the chapter labels its setting and strength rather than asserting it
+- mnemonics and retrospective accident explanations are not presented as validated outcome-improving interventions
+  unless the evidence supports that
+- where the reviewed sources do not settle a required point, the chapter says so plainly and names what differs
+expected_source_roles:
+- wilderness and avalanche decision-making studies and accident research
+- transferred evidence from aviation, healthcare, military and laboratory settings, clearly qualified
+- systematic reviews of team-training and checklist interventions
+review_requirements:
+- physician review of evidentiary claims and the labelling of transferred evidence
+- 'completion standard: practical advice has transparent evidentiary status; mnemonics and retrospective accident
+  explanations are not presented as validated outcome-improving interventions unless supported'
+- scope approval of this plan before publication
+contract_id: null
+approval:
+  status: physician_approved
+  by: David Dean, DO
+  'on': '2026-10-04'
+  note: |-
+    Physician scope approval, recorded verbatim from runs/2026-10-04-foundations-campaign/APPROVAL.txt
+    (sha256 747458b6a78784c054e95068fdb6443cafc8c28b0bf4629ca9ffb8e837c250d1). Exact wording:
+
+    I, David Dean, DO, approve the scope plans for the Foundations & Environmental Physiology campaign at these scope versions:
+    thermoregulation — 49d51fd43d8a85e59f5a59b9ad3319bc39ea618c92d312f8144ee156f0bca471
+    exercise-physiology — 459defd390f5a7224fbb59cac93c0895300fbf7b0916acb731cbdbceb227ca36
+    nutrition-energy — df956603343541b438260a08192024c7936ed15b99e6c7061ae3944a93434829
+    human-factors — c463352c1c439659c8de0c4bd651a205703006f59401c77ee1008ee957ebd600
+    risk-assessment — bb439fa1a922d2bb39cdee04b2fdc0a27cd04225f447c7850d700577c37f4eca
+    I also approve the within-section overlap ownership decisions A1–A10 in this packet (as corrected 2026-10-04), and a pooled campaign spending ceiling of $30.00 (article-level tracking, routine reallocation allowed, no paid literature access).
+    Publication remains reserved for my final acceptance of exact candidates.
+    This approves scope and spending only. It is not acceptance of any article text.
+
+    This approves SCOPE only; it is not physician acceptance of any chapter text. Recorded by the campaign builder
+    (session flint-c2) on 2026-10-04. Earlier record: proposed revision drafted 2026-10-04 from the campaign brief;
+    provisional until this approval.
+generated_from:
+  template: prevention_preparation
+  curriculum:
+    domain: foundations
+    category: prevention
+    priority: medium
+    difficulty: foundational
+    search_terms:
+    - decision making heuristics wilderness
+    - human factors accident analysis
+    expected_sources: []
+generated_at: '2026-09-17T04:40:11.161389+00:00'

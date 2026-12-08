@@ -1,0 +1,22 @@
+# Domain id -> display name. Full seed-domain set (spec §9), Phase 10.
+foundations: Foundations & Environmental Physiology
+altitude: Altitude Medicine
+cold: Cold Injury & Hypothermia
+heat: Heat Illness
+lightning: Lightning
+avalanche: Avalanche & Snow Burial
+drowning: Drowning & Submersion
+diving: Diving & Hyperbaric Medicine
+marine: Marine Medicine
+envenomation: Envenomation & Toxinology
+plants: Toxic Plants & Fungi
+trauma: Wilderness Trauma
+wounds: Austere Wound Care & Burns
+ortho: Orthopedics & Musculoskeletal
+hent: Eye, Dental & ENT Emergencies
+gi: GI Illness, Water & Sanitation
+infectious: Infectious Disease & Travel Medicine
+expedition: Expedition & Event Medicine
+sar: Search, Rescue & Evacuation
+populations: Special Populations
+disaster: Disaster & Austere Medicine

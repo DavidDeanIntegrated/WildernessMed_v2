@@ -1,0 +1,137 @@
+# Topic scope plan. GENERATED and PROVISIONAL unless approval.status says physician_approved.
+# Edit freely; the content digest (`wmed plan-topic <id>`) is the scope version a run freezes.
+schema_version: 1
+topic_id: avalanche-terrain
+title: Avalanche Terrain Risk and Travel Decision-Making
+family: environmental_hazard
+audience: clinicians advising groups exposed to the hazard and responding to its consequences
+purpose: explain the hazard, how exposure is assessed and avoided, and the immediate response when avoidance fails
+  — for Avalanche Terrain Risk and Travel Decision-Making
+in_scope:
+- Avalanche Terrain Risk and Travel Decision-Making as the curriculum entry defines it (domain avalanche, category
+  prevention)
+out_of_scope:
+- 'related topics covered elsewhere: avalanche-rescue'
+required_questions:
+- id: hazard_mechanism
+  question: What is the hazard and by what mechanism does it injure?
+  facets:
+    condition:
+    - avalanche terrain decision making
+    - avalanche
+    relationship:
+    - mechanism
+    - mechanisms
+    - injury
+    - injuries
+    - hazard
+    - energy
+    - force
+    - burial
+    - strike
+  required: true
+  safety_critical: false
+  note: ''
+- id: assessment
+  question: How is the hazard assessed or forecast, and by whom?
+  facets:
+    condition:
+    - avalanche terrain decision making
+    - avalanche
+    relationship:
+    - assess
+    - assessment
+    - forecast
+    - forecasting
+    - warning
+    - danger
+    - scale
+    - rating
+    - predict
+    - prediction
+  required: true
+  safety_critical: false
+  note: ''
+- id: avoidance
+  question: What avoidance and protective behaviours are recommended, and with what evidence?
+  facets:
+    condition:
+    - avalanche terrain decision making
+    - avalanche
+    relationship:
+    - avoid
+    - avoidance
+    - protect
+    - protection
+    - safe
+    - safety
+    - shelter
+    - position
+    - timing
+    - route
+  required: true
+  safety_critical: true
+  note: ''
+- id: immediate_response
+  question: What is the immediate response when exposure occurs, including rescue priorities?
+  facets:
+    condition:
+    - avalanche terrain decision making
+    - avalanche
+    relationship:
+    - rescue
+    - response
+    - immediate
+    - first aid
+    - triage
+    - priority
+    - priorities
+  required: true
+  safety_critical: true
+  note: ''
+- id: limits
+  question: What remains uncertain about assessment or avoidance?
+  facets:
+    condition:
+    - avalanche terrain decision making
+    - avalanche
+    relationship:
+    - uncertain
+    - uncertainty
+    - limited
+    - judgment
+  required: false
+  safety_critical: false
+  note: ''
+clinically_consequential:
+- avoidance thresholds and timing rules
+- rescue priorities
+conditional_requirements: []
+optional_material:
+- hazard climatology
+- equipment product detail
+accepted_uncertainty:
+- hazard forecasting carries inherent uncertainty; the chapter states it
+expected_source_roles:
+- hazard authority guidance (forecast centres, national bodies)
+- current medical guideline for the response
+review_requirements:
+- physician and operational review
+- scope approval of this plan before publication
+contract_id: null
+approval:
+  status: provisional
+  by: null
+  'on': null
+  note: ''
+generated_from:
+  template: environmental_hazard
+  curriculum:
+    domain: avalanche
+    category: prevention
+    priority: low
+    difficulty: intermediate
+    search_terms:
+    - avalanche terrain decision making
+    expected_sources: []
+generated_at: '2026-09-17T04:40:10.974039+00:00'

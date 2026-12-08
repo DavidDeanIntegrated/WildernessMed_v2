@@ -1,0 +1,196 @@
+# Topic scope plan. GENERATED and PROVISIONAL unless approval.status says physician_approved.
+# Edit freely; the content digest (`wmed plan-topic <id>`) is the scope version a run freezes.
+schema_version: 1
+topic_id: tox-arthropods
+title: Spider, Scorpion, and Hymenoptera Envenomation
+family: toxicology
+audience: clinicians managing envenomation or poisoning in the field and in transit
+purpose: recognise the exposure, manage it with field resources, know the antidote or antivenom decisions, and evacuate
+  appropriately — for Spider, Scorpion, and Hymenoptera Envenomation
+in_scope:
+- Spider, Scorpion, and Hymenoptera Envenomation as the curriculum entry defines it (domain envenomation, category
+  illness)
+out_of_scope:
+- content that belongs to a related chapter
+required_questions:
+- id: agents_and_recognition
+  question: Which agents or organisms are involved and how is the exposure recognised and graded?
+  facets:
+    condition:
+    - black widow envenomation
+    - scorpion sting
+    - hymenoptera anaphylaxis
+    relationship:
+    - species
+    - agent
+    - agents
+    - toxin
+    - toxins
+    - venom
+    - recognition
+    - recognize
+    - signs
+    - grade
+    - grading
+    - severity
+  required: true
+  safety_critical: false
+  note: ''
+- id: toxin_effects
+  question: What are the toxin's effects and their time course?
+  facets:
+    condition:
+    - black widow envenomation
+    - scorpion sting
+    - hymenoptera anaphylaxis
+    relationship:
+    - effect
+    - effects
+    - toxicity
+    - coagulopathy
+    - coagulation
+    - neurotoxic
+    - neurotoxicity
+    - local
+    - systemic
+    - onset
+    - hours
+  required: true
+  safety_critical: false
+  note: ''
+- id: field_management
+  question: What is the field management — what to do and what NOT to do?
+  facets:
+    condition:
+    - black widow envenomation
+    - scorpion sting
+    - hymenoptera anaphylaxis
+    relationship:
+    - management
+    - manage
+    - treatment
+    - treat
+    - immobilization
+    - immobilize
+    - pressure
+    - should not
+    - avoid
+    - analgesia
+    - first aid
+  required: true
+  safety_critical: true
+  note: ''
+- id: antidote_antivenom
+  question: When is antivenom or an antidote indicated, in what dose, and with what precautions?
+  facets:
+    condition:
+    - black widow envenomation
+    - scorpion sting
+    - hymenoptera anaphylaxis
+    relationship:
+    - antivenom
+    - antivenin
+    - antidote
+    - vial
+    - vials
+    - dose
+    - indicated
+    - indication
+    - anaphylaxis
+    - precaution
+    - precautions
+  required: true
+  safety_critical: true
+  note: ''
+- id: evacuation_observation
+  question: What are the evacuation and observation criteria?
+  facets:
+    condition:
+    - black widow envenomation
+    - scorpion sting
+    - hymenoptera anaphylaxis
+    relationship:
+    - evacuation
+    - evacuate
+    - observation
+    - observed
+    - hours
+    - monitor
+    - monitoring
+    - hospital
+    - discharge
+  required: true
+  safety_critical: true
+  note: ''
+- id: pitfalls
+  question: What are the common errors and discredited interventions?
+  facets:
+    condition:
+    - black widow envenomation
+    - scorpion sting
+    - hymenoptera anaphylaxis
+    relationship:
+    - tourniquet
+    - suction
+    - incision
+    - ice
+    - electric
+    - not recommended
+    - harm
+    - harmful
+  required: false
+  safety_critical: false
+  note: ''
+clinically_consequential:
+- antivenom/antidote indications and doses
+- observation periods
+- interventions that cause harm
+conditional_requirements:
+- condition: an antivenom is used
+  requirement: product, initial dose, repeat dosing, maximum, and adverse reaction management from the label or
+    guideline
+  facets:
+    condition:
+    - black widow envenomation
+    - scorpion sting
+    - hymenoptera anaphylaxis
+    relationship:
+    - vial
+    - vials
+    - dose
+    - repeat
+    - maximum
+    - reaction
+    - reactions
+optional_material:
+- natural history of the organism
+- taxonomy beyond clinical relevance
+accepted_uncertainty:
+- regional variation in species and products is stated; the chapter does not generalise a product across regions
+expected_source_roles:
+- current clinical practice guideline
+- product label for any antivenom regimen
+- poison-centre guidance
+review_requirements:
+- physician review of every dose and observation period
+- scope approval of this plan before publication
+contract_id: null
+approval:
+  status: provisional
+  by: null
+  'on': null
+  note: ''
+generated_from:
+  template: toxicology
+  curriculum:
+    domain: envenomation
+    category: illness
+    priority: high
+    difficulty: intermediate
+    search_terms:
+    - black widow envenomation
+    - scorpion sting
+    - hymenoptera anaphylaxis
+    expected_sources:
+    - wms-anaphylaxis-2022
+generated_at: '2026-09-17T04:40:11.322042+00:00'

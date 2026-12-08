@@ -1,0 +1,23 @@
+# Dictionary names that are NOT treated as a competing drug next to a dose (readiness phase 2026-10-08).
+# Each is an RxNorm ingredient that, in the 20 published chapters, appears overwhelmingly as a physiological
+# substance, laboratory analyte, environment or ordinary word (counts from the published-corpus scan):
+# oxygen 311, water 142, air 108, potassium 35, carbon dioxide 28, sodium 23, glucose 16, fibrinogen 15,
+# calcium 12, iron 8, lactate 6, chlorine 5, iodine 4, creatinine 2, thrombin 2, creatine 2, apple juice 1.
+# Excluding a name only stops it being read as "another drug owns this dose"; it never makes a dose pass.
+oxygen
+water
+air
+potassium
+carbon dioxide
+sodium
+glucose
+fibrinogen
+calcium
+iron
+lactate
+chlorine
+iodine
+creatinine
+thrombin
+creatine
+apple juice

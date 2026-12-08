@@ -1,0 +1,292 @@
+# Topic scope plan. GENERATED and PROVISIONAL unless approval.status says physician_approved.
+# Edit freely; the content digest (`wmed plan-topic <id>`) is the scope version a run freezes.
+# Revised for campaign 2026-10-04 (foundations); physician-approved 2026-10-04 (see approval). Source: docs/foundations-2026-10-04/INSTRUCTIONS.md section 3D.
+schema_version: 1
+topic_id: nutrition-energy
+title: Nutrition and Energy Demands in the Backcountry
+family: prevention_preparation
+audience: clinicians advising or accompanying groups planning and undertaking multiday backcountry activity
+purpose: 'translate energy and substrate physiology into practical expedition nutrition: what drives energy expenditure
+  and how uncertain its estimates are, macronutrient roles by workload and duration, energy deficit versus low energy
+  availability, intake and tolerance, fueling and recovery, planning constraints, hydration and electrolytes within
+  the boundaries of the hyponatremia and dehydration chapters, populations needing individualized advice, and the
+  evidence on supplements and micronutrients'
+in_scope:
+- the topics of the required questions
+- a planning worksheet and one clearly labelled illustrative expedition example
+- qualified preventive hydration and electrolyte planning, including evidence-supported quantities when appropriate
+- brief, supported links to the published gi-travelers-diarrhea chapter and to exercise-physiology (substrate physiology)
+  when published in the same release
+- 'the chapter stands on its own: essential teaching never depends on an unpublished chapter; links go only to
+  published chapters (and to sibling foundations chapters published in the same release), and planned chapters are
+  named as planned content, never presented as an accessible reference'
+out_of_scope:
+- 'boundaries with other chapters (published: gi-travelers-diarrhea; this campaign: exercise-physiology; planned: heat-dehydration,
+  heat-hyponatremia, diabetes-wilderness, expedition-planning, peds-wilderness, pregnancy-wilderness; quarantined, not
+  linked: water-treatment)'
+- comprehensive diabetes management
+- gastrointestinal treatment
+- eating-disorder diagnosis or treatment
+- a commercial supplement or product guide
+- diagnosis, therapeutic fluid regimens, and treatment of dehydration or hyponatremia
+required_questions:
+- id: Q1_expenditure_determinants
+  question: What determines energy expenditure during backcountry activity?
+  facets:
+    condition: &nut
+    - energy
+    - nutrition
+    - nutritional
+    - diet
+    - dietary
+    - food
+    - intake
+    - calorie
+    - calories
+    - kcal
+    - kilojoules
+    - expedition
+    relationship:
+    - energy expenditure
+    - total energy expenditure
+    - metabolic rate
+    - basal
+    - resting
+    - activity
+    - load
+    - terrain
+    - cold
+    - altitude
+    - doubly labeled water
+    - doubly labelled water
+  required: true
+  safety_critical: false
+  note: ''
+- id: Q2_estimation_uncertainty
+  question: How should energy needs be estimated, and how uncertain are those estimates?
+  facets:
+    condition: *nut
+    relationship:
+    - estimate
+    - estimated
+    - estimation
+    - prediction equation
+    - predictive equation
+    - accuracy
+    - error
+    - underestimate
+    - overestimate
+    - variability
+    - uncertain
+  required: true
+  safety_critical: true
+  note: 'any quantitative estimate keeps its population, activity, duration, units and source'
+- id: Q3_macronutrients
+  question: How do carbohydrate, fat, and protein contribute across different workloads and durations?
+  facets:
+    condition: *nut
+    relationship:
+    - carbohydrate
+    - carbohydrates
+    - fat
+    - protein
+    - macronutrient
+    - glycogen
+    - workload
+    - intensity
+    - duration
+  required: true
+  safety_critical: false
+  note: ''
+- id: Q4_deficit_vs_lea
+  question: How do prolonged energy deficit and low energy availability differ?
+  facets:
+    condition: *nut
+    relationship:
+    - energy deficit
+    - negative energy balance
+    - energy balance
+    - low energy availability
+    - energy availability
+    - RED-S
+    - relative energy deficiency
+    - weight loss
+    - body mass loss
+  required: true
+  safety_critical: false
+  note: ''
+- id: Q5_intake_appetite_tolerance
+  question: What influences intake, appetite, gastrointestinal tolerance, and food acceptability?
+  facets:
+    condition: *nut
+    relationship:
+    - appetite
+    - anorexia
+    - satiety
+    - gastrointestinal
+    - tolerance
+    - palatability
+    - acceptability
+    - food fatigue
+    - menu fatigue
+    - monotony
+  required: true
+  safety_critical: false
+  note: ''
+- id: Q6_fueling_recovery
+  question: What evidence supports fueling during activity and recovery afterward?
+  facets:
+    condition: *nut
+    relationship:
+    - fueling
+    - fuelling
+    - during exercise
+    - during activity
+    - recovery
+    - post-exercise
+    - feeding
+    - supplementation
+    - performance
+  required: true
+  safety_critical: false
+  note: ''
+- id: Q7_planning_constraints
+  question: How do environment, trip duration, food weight, preparation requirements, and access constrain planning?
+  facets:
+    condition: *nut
+    relationship:
+    - planning
+    - trip duration
+    - weight
+    - energy density
+    - preparation
+    - cooking
+    - fuel
+    - resupply
+    - access
+    - storage
+    - packaging
+  required: true
+  safety_critical: false
+  note: ''
+- id: Q8_hydration_electrolytes_boundary
+  question: How should hydration and electrolytes be addressed while preserving the boundaries of the hyponatremia
+    and heat chapters?
+  facets:
+    condition: *nut
+    relationship:
+    - hydration
+    - fluid
+    - fluids
+    - water
+    - electrolyte
+    - electrolytes
+    - sodium
+    - thirst
+    - drinking
+    - hyponatremia
+  required: true
+  safety_critical: true
+  note: 'qualified preventive hydration and electrolyte planning is in scope, including evidence-supported quantities
+    when appropriate, each kept with its population, activity, conditions, units and source as a bound numeric claim;
+    diagnosis, therapeutic fluid regimens, and treatment of dehydration or hyponatremia remain outside scope'
+- id: Q9_individualized_populations
+  question: Which populations require qualified or individualized advice?
+  facets:
+    condition: *nut
+    relationship:
+    - children
+    - pregnancy
+    - pregnant
+    - older
+    - diabetes
+    - diabetic
+    - eating disorder
+    - disordered eating
+    - vegetarian
+    - vegan
+    - allergy
+    - female
+    - women
+    - individualized
+    - individualised
+  required: true
+  safety_critical: true
+  note: 'identifies who needs individualized advice and points to the relevant chapter; no disease management'
+- id: Q10_supplements_micronutrients
+  question: What evidence supports supplements or micronutrient interventions, and what remains uncertain?
+  facets:
+    condition: *nut
+    relationship:
+    - supplement
+    - supplements
+    - micronutrient
+    - micronutrients
+    - vitamin
+    - vitamins
+    - iron
+    - antioxidant
+    - caffeine
+    - evidence
+    - uncertain
+  required: true
+  safety_critical: false
+  note: 'evidence status only; no product guide'
+clinically_consequential:
+- every energy, macronutrient, fluid or electrolyte quantity, with population, activity, duration, units and source
+  (CLAUDE.md numeric-claim list covers fluid amounts)
+- any statement that a population requires modified or individualized intake
+- supplement or micronutrient statements implying benefit or harm
+conditional_requirements: []
+optional_material:
+- history of expedition rations
+- cost comparisons
+- detailed measurement methodology (for example doubly labelled water)
+accepted_uncertainty:
+- energy-expenditure estimates carry wide individual error; the chapter shows ranges with their populations rather
+  than a universal prescription
+- expedition nutrition evidence is largely small field studies and consensus; the chapter grades it rather than
+  asserting it
+- where the reviewed sources do not settle a required point, the chapter says so plainly and names what differs
+expected_source_roles:
+- sports-nutrition consensus and position statements
+- expedition, military field and feeding studies
+- relevant clinical guidance where it bounds hydration and electrolyte advice
+review_requirements:
+- physician review of every quantitative recommendation and its qualifications
+- 'completion standard: readers can construct a defensible nutrition plan and understand why a single universal calorie,
+  fluid or electrolyte prescription would be inadequate'
+- scope approval of this plan before publication
+contract_id: null
+approval:
+  status: physician_approved
+  by: David Dean, DO
+  'on': '2026-10-04'
+  note: |-
+    Physician scope approval, recorded verbatim from runs/2026-10-04-foundations-campaign/APPROVAL.txt
+    (sha256 747458b6a78784c054e95068fdb6443cafc8c28b0bf4629ca9ffb8e837c250d1). Exact wording:
+
+    I, David Dean, DO, approve the scope plans for the Foundations & Environmental Physiology campaign at these scope versions:
+    thermoregulation — 49d51fd43d8a85e59f5a59b9ad3319bc39ea618c92d312f8144ee156f0bca471
+    exercise-physiology — 459defd390f5a7224fbb59cac93c0895300fbf7b0916acb731cbdbceb227ca36
+    nutrition-energy — df956603343541b438260a08192024c7936ed15b99e6c7061ae3944a93434829
+    human-factors — c463352c1c439659c8de0c4bd651a205703006f59401c77ee1008ee957ebd600
+    risk-assessment — bb439fa1a922d2bb39cdee04b2fdc0a27cd04225f447c7850d700577c37f4eca
+    I also approve the within-section overlap ownership decisions A1–A10 in this packet (as corrected 2026-10-04), and a pooled campaign spending ceiling of $30.00 (article-level tracking, routine reallocation allowed, no paid literature access).
+    Publication remains reserved for my final acceptance of exact candidates.
+    This approves scope and spending only. It is not acceptance of any article text.
+
+    This approves SCOPE only; it is not physician acceptance of any chapter text. Recorded by the campaign builder
+    (session flint-c2) on 2026-10-04. Earlier record: proposed revision drafted 2026-10-04 from the campaign brief;
+    provisional until this approval.
+generated_from:
+  template: prevention_preparation
+  curriculum:
+    domain: foundations
+    category: prevention
+    priority: medium
+    difficulty: foundational
+    search_terms:
+    - expedition nutrition
+    expected_sources: []
+generated_at: '2026-09-17T04:40:11.239140+00:00'

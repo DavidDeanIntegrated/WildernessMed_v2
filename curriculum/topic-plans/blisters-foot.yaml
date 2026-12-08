@@ -1,0 +1,156 @@
+# Topic scope plan. GENERATED and PROVISIONAL unless approval.status says physician_approved.
+# Edit freely; the content digest (`wmed plan-topic <id>`) is the scope version a run freezes.
+schema_version: 1
+topic_id: blisters-foot
+title: Blister Prevention and Foot Care
+family: prevention_preparation
+audience: clinicians advising or accompanying groups before and during the activity
+purpose: state what reduces risk before and during exposure, what to prepare, and how to recognise early failure
+  of prevention — for Blister Prevention and Foot Care
+in_scope:
+- Blister Prevention and Foot Care as the curriculum entry defines it (domain wounds, category prevention)
+out_of_scope:
+- content that belongs to a related chapter
+required_questions:
+- id: risk_factors
+  question: What are the risk factors and exposures the preparation addresses?
+  facets:
+    condition:
+    - friction blister prevention
+    - foot care hiking
+    relationship:
+    - risk
+    - risks
+    - factor
+    - factors
+    - exposure
+    - incidence
+  required: true
+  safety_critical: false
+  note: ''
+- id: preventive_measures
+  question: Which preventive measures work, with what evidence, and how are they applied?
+  facets:
+    condition:
+    - friction blister prevention
+    - foot care hiking
+    relationship:
+    - prevention
+    - prevent
+    - prevents
+    - prophylaxis
+    - reduce
+    - reduces
+    - measure
+    - measures
+    - protect
+    - protection
+    - protective
+    - acclimatization
+    - hydration
+    - clothing
+    - equipment
+  required: true
+  safety_critical: true
+  note: ''
+- id: preparation
+  question: What preparation, equipment or planning is required, and what are its limits?
+  facets:
+    condition:
+    - friction blister prevention
+    - foot care hiking
+    relationship:
+    - preparation
+    - prepare
+    - prepared
+    - plan
+    - planning
+    - equipment
+    - kit
+    - kits
+    - training
+    - checklist
+  required: true
+  safety_critical: false
+  note: ''
+- id: early_recognition
+  question: How is early failure of prevention recognised and acted on?
+  facets:
+    condition:
+    - friction blister prevention
+    - foot care hiking
+    relationship:
+    - early
+    - recognition
+    - recognize
+    - warning
+    - signs
+    - symptoms
+    - monitor
+    - monitoring
+  required: true
+  safety_critical: false
+  note: ''
+- id: limits
+  question: Where does the evidence for prevention stop, and what remains judgment?
+  facets:
+    condition:
+    - friction blister prevention
+    - foot care hiking
+    relationship:
+    - uncertain
+    - uncertainty
+    - limited evidence
+    - judgment
+    - expert opinion
+    - unknown
+  required: false
+  safety_critical: false
+  note: ''
+clinically_consequential:
+- any preventive medication regimen
+- quantitative exposure thresholds
+- equipment specifications that carry safety weight
+conditional_requirements:
+- condition: a preventive medication is used
+  requirement: its dose, timing, contraindications and labeled status
+  facets:
+    condition:
+    - friction blister prevention
+    - foot care hiking
+    relationship:
+    - dose
+    - dosing
+    - mg
+    - contraindicated
+    - contraindication
+    - timing
+optional_material:
+- history of the practice
+- cost comparisons
+accepted_uncertainty:
+- much prevention evidence is observational; the chapter grades it rather than asserting it
+expected_source_roles:
+- current guideline or consensus statement
+- cohort and trial evidence for effectiveness
+review_requirements:
+- physician review of regimens and thresholds
+- scope approval of this plan before publication
+contract_id: null
+approval:
+  status: provisional
+  by: null
+  'on': null
+  note: ''
+generated_from:
+  template: prevention_preparation
+  curriculum:
+    domain: wounds
+    category: prevention
+    priority: medium
+    difficulty: foundational
+    search_terms:
+    - friction blister prevention
+    - foot care hiking
+    expected_sources: []
+generated_at: '2026-09-17T04:40:10.979283+00:00'

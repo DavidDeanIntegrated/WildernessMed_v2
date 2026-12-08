@@ -1,0 +1,51 @@
+# Evidence hierarchy policy (spec §11). Deterministic tier justification:
+# a packet source's free-text `type` is matched against these keywords, and
+# the STRONGEST (lowest-numbered) tier any matched keyword justifies is the
+# strongest tier the source may claim. Code may DOWNGRADE an over-claimed
+# tier to the justified floor; it never upgrades. Unmatched descriptions may
+# not claim better than `default_min_tier` — evidence strength is never
+# granted on plausibility alone.
+#
+# Tier meanings (spec §11): 1 guidelines/consensus, 2 systematic reviews/
+# meta-analyses/RCTs, 3 observational studies/major reviews, 4 textbooks/
+# expert narrative, 5 educational/expert opinion.
+keyword_min_tier:
+  guideline: 1
+  "practice guidelines": 1
+  consensus: 1
+  "position statement": 1
+  "systematic review": 2
+  meta-analysis: 2
+  "meta analysis": 2
+  randomized: 2
+  randomised: 2
+  "controlled trial": 2
+  "evidence synthesis": 2
+  "grade evidence": 2
+  "evidence review": 2
+  observational: 3
+  cohort: 3
+  prospective: 3
+  retrospective: 3
+  cross-sectional: 3
+  "case series": 3
+  registry: 3
+  textbook: 4
+  "narrative review": 4
+  "expert review": 4
+  commentary: 4
+  editorial: 4
+  synopsis: 4
+  # A regulatory label is not a rung on the clinical-trial ladder at all. It
+  # is given tier 2 as a STRUCTURAL compatibility value only — code elsewhere
+  # requires an integer — and publication policy must NOT read that number as
+  # the authority for a label-backed prescribing-safety assertion. Authority
+  # for those comes from `role_may_support(roles, assertion_kind)`; see
+  # `publication/authority.py`.
+  regulatory_label: 2
+  "landing page": 5
+  educational: 5
+  "expert opinion": 5
+  webpage: 5
+
+default_min_tier: 3

@@ -1,0 +1,11 @@
+---
+/** One inline citation for a structured-summary item. Numbered from the
+ *  body's citation order so `[1]` here is `[1]` in References; a source the
+ *  body never cites keeps its anchor, unnumbered — provenance is never dropped. */
+interface Props {
+  c: { id: string; n: number | null };
+}
+const { c } = Astro.props;
+---
+
+{c.n ? <a class="cite" href={`#ref-${c.id}`}>[{c.n}]</a> : <a class="cite cite--unnumbered" href={`#ref-${c.id}`} title={c.id}>[ref]</a>}

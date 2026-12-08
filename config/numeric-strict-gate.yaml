@@ -1,0 +1,38 @@
+# Numeric-claim gate PR 2: strict medication-dose binding as a publication
+# condition (wmed.publication.strict_gate). Read from the behaviour root's
+# config/, like publication-holds.yaml.
+#
+# OFF. `enabled: false` keeps publication behaviour exactly as before this
+# gate existed; `wmed audit-numeric-strict` shows what enabling would block.
+#
+# ENABLING is David's decision, recorded here with the policies he chose:
+#   enabled: true
+#   decided_by: "David Dean"
+#   decided_on: "YYYY-MM-DD"
+#   decision: "<what was decided, on what replay>"
+# With `enabled: true`, every policy below must be set. An undecided (null)
+# or unknown value makes the gate refuse EVERY publication with a
+# configuration reason: enabling can never silently adopt a default policy.
+# While `enabled: false`, a mistake in the policies below changes nothing (it
+# is kept as a warning, listed by the replay tool in the decision directory);
+# an unreadable file or a non-boolean `enabled` refuses every publication.
+#
+# Decision sheet: docs/engineering/numeric-strict-enforcement-2026-10-08/DECISIONS.md
+enabled: false
+policies:
+  # An INDETERMINATE binding (the check could not establish drug, step,
+  # frequency or pairing). Never a pass. block | report
+  indeterminate: null
+  # A PASS whose population was not verified although the drug's evidence has
+  # separate adult and pediatric doses. block | report
+  population_unverified: null
+  # Whether "twice daily" may match "every 12 hours" (and "daily" "every 24
+  # hours"). same_form | normalized
+  frequency_equivalence: null
+  # Offline drug-name list for the "another drug owns this dose" rule
+  # (identity only; never dosing support). none | rxnorm-prescribable-2026-10-05
+  drug_dictionary: null
+  # Structural checks (W3 regimen order, W4 continuations across blocks): extra
+  # items for doses the other checks pass; they never remove one.
+  # none | regimen-order+continuation-2026-10-10
+  structural_checks: null

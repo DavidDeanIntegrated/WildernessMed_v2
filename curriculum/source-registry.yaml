@@ -1,0 +1,1868 @@
+# Source registry (spec §10). Only identifiers verified against the actual
+# publication may be recorded — never invent DOI/PMID values.
+# Phase 10 expansion 2026-08-28: every DOI below was returned by a live
+# Crossref API query (container: Wilderness & Environmental Medicine) on that
+# date; where multiple editions exist, the newest was chosen. Surveillance
+# (spec §34) watches these for superseding editions.
+sources:
+
+  - id: wms-altitude-2024
+    title: >
+      Wilderness Medical Society Clinical Practice Guidelines for the
+      Prevention, Diagnosis, and Treatment of Acute Altitude Illness: 2024 Update
+    organization: Wilderness Medical Society
+    type: clinical_practice_guideline
+    year: 2024
+    authority_tier: 1
+    identifiers:
+      # DOI confirmed via live Perplexity/PubMed result on 2026-08-26.
+      doi: 10.1016/j.wem.2023.05.013
+      pmid: null
+    url: https://doi.org/10.1016/j.wem.2023.05.013
+    topics:
+      - altitude-ams
+      - altitude-acclimatization
+      - altitude-hape
+    retrieved_at: null
+    content_hash: null
+
+  - id: wms-frostbite-2024
+    title: >
+      Wilderness Medical Society Clinical Practice Guidelines for the
+      Prevention and Treatment of Frostbite: 2024 Update
+    organization: Wilderness Medical Society
+    type: clinical_practice_guideline
+    year: 2024
+    authority_tier: 1
+    identifiers:
+      doi: 10.1177/10806032231222359
+    url: https://doi.org/10.1177/10806032231222359
+    topics:
+      - cold-frostbite
+
+  - id: wms-hypothermia-2019
+    title: >
+      Wilderness Medical Society Clinical Practice Guidelines for the
+      Out-of-Hospital Evaluation and Treatment of Accidental Hypothermia: 2019 Update
+    organization: Wilderness Medical Society
+    type: clinical_practice_guideline
+    year: 2019
+    authority_tier: 1
+    identifiers:
+      doi: 10.1016/j.wem.2019.10.002
+    url: https://doi.org/10.1016/j.wem.2019.10.002
+    topics:
+      - cold-hypothermia
+      - cold-water-immersion
+      - avalanche-rescue
+
+  # ── Resuscitation and extracorporeal authority for hypothermic arrest ──────
+  # Added 2026-08-30 during the hypothermia run. Question-specific authority:
+  # WMS owns FIELD management of accidental hypothermia, but for cardiac arrest
+  # and extracorporeal rewarming the specialty resuscitation and ECLS bodies
+  # are the more authoritative source, and the chapter must be able to say so.
+  # Declaring them here is also what puts them ahead of the alphabetical tail
+  # when the retrieved corpus exceeds the context budget.
+  - id: elso-hypothermia-ecmo-2025
+    title: >
+      ELSO 2025 Narrative Guideline on the Use of ECMO for Accidental
+      Hypothermia
+    organization: Extracorporeal Life Support Organization
+    type: consensus_statement
+    year: 2025
+    authority_tier: 1
+    identifiers:
+      doi: 10.1097/mat.0000000000002557
+    url: https://doi.org/10.1097/mat.0000000000002557
+    topics:
+      - cold-hypothermia
+      - avalanche-rescue
+  - id: erc-2025-special-circumstances
+    title: >
+      European Resuscitation Council Guidelines 2025: Special Circumstances in
+      Resuscitation
+    organization: European Resuscitation Council
+    type: clinical_practice_guideline
+    year: 2025
+    authority_tier: 1
+    identifiers:
+      doi: 10.1016/j.resuscitation.2025.110753
+      pmid: "41117569"
+    url: https://doi.org/10.1016/j.resuscitation.2025.110753
+    topics:
+      - cold-hypothermia
+      - cold-water-immersion
+      - drowning-submersion
+      - avalanche-rescue
+
+  # SUPERSEDED for current ERC policy by erc-2025-special-circumstances.
+  # Retained: still valid provenance for recommendations as they stood in 2021,
+  # and for explaining how guidance evolved.
+  - id: erc-special-circumstances-2021
+    title: >
+      European Resuscitation Council Guidelines 2021: Cardiac arrest in special
+      circumstances
+    organization: European Resuscitation Council
+    type: clinical_practice_guideline
+    year: 2021
+    authority_tier: 1
+    identifiers:
+      doi: 10.1016/j.resuscitation.2021.02.011
+    url: https://doi.org/10.1016/j.resuscitation.2021.02.011
+    topics:
+      - cold-hypothermia
+      - cold-water-immersion
+      - drowning-submersion
+
+  # SUPERSEDED for current ICAR policy by icar-avalanche-2023. Retained as the
+  # provenance of the on-site avalanche algorithm as it stood in 2013, so the
+  # chapter can say what changed rather than presenting old thresholds as
+  # current.
+  - id: icar-avalanche-2013
+    title: >
+      Resuscitation of avalanche victims: evidence-based guidelines of the
+      International Commission for Mountain Emergency Medicine (ICAR MEDCOM)
+    organization: International Commission for Mountain Emergency Medicine
+    type: clinical_practice_guideline
+    year: 2013
+    authority_tier: 1
+    identifiers:
+      doi: 10.1016/j.resuscitation.2012.10.020
+    url: https://doi.org/10.1016/j.resuscitation.2012.10.020
+    topics:
+      - cold-hypothermia
+      - avalanche-rescue
+
+  # Current ICAR MedCom avalanche recommendations. ERC 2025 (Fig. 14, ref 188)
+  # reproduces this algorithm as its own avalanche guidance, which is what
+  # makes it the current international consensus rather than the 2013 edition.
+  - id: icar-avalanche-2023
+    title: >
+      On-site treatment of avalanche victims: scoping review and 2023
+      recommendations of the International Commission for Mountain Emergency
+      Medicine (ICAR MedCom)
+    organization: International Commission for Mountain Emergency Medicine
+    type: clinical_practice_guideline
+    year: 2023
+    authority_tier: 1
+    identifiers:
+      doi: 10.1016/j.resuscitation.2023.109708
+    url: https://doi.org/10.1016/j.resuscitation.2023.109708
+    topics:
+      - avalanche-rescue
+      - cold-hypothermia
+
+  - id: hope-score-derivation-2018
+    title: >
+      Hypothermia outcome prediction after extracorporeal life support for
+      hypothermic cardiac arrest patients: the HOPE score
+    organization: Multicentre collaboration
+    type: observational_study
+    year: 2018
+    authority_tier: 3
+    identifiers:
+      doi: 10.1016/j.resuscitation.2018.02.026
+    url: https://doi.org/10.1016/j.resuscitation.2018.02.026
+    topics:
+      - cold-hypothermia
+      - avalanche-rescue
+  - id: hope-score-validation-2019
+    title: >
+      Hypothermia outcome prediction after extracorporeal life support for
+      hypothermic cardiac arrest patients: an external validation of the HOPE
+      score
+    organization: Multicentre collaboration
+    type: observational_study
+    year: 2019
+    authority_tier: 3
+    identifiers:
+      doi: 10.1016/j.resuscitation.2019.03.017
+    url: https://doi.org/10.1016/j.resuscitation.2019.03.017
+    topics:
+      - cold-hypothermia
+      - avalanche-rescue
+  - id: ecls-hypothermic-arrest-review-2021
+    title: >
+      Rewarming from Hypothermic Cardiac Arrest Applying Extracorporeal Life
+      Support: A Systematic Review and Meta-Analysis
+    organization: Peer-reviewed systematic review
+    type: systematic_review
+    year: 2021
+    authority_tier: 2
+    identifiers:
+      doi: 10.3389/fmed.2021.641633
+    url: https://doi.org/10.3389/fmed.2021.641633
+    topics:
+      - cold-hypothermia
+      - avalanche-rescue
+  - id: wms-nfci-2023
+    title: >
+      Prevention and Treatment of Nonfreezing Cold Injuries and Warm Water
+      Immersion Tissue Injuries: A Supplement to the Wilderness Medical
+      Society Clinical Practice Guidelines
+    organization: Wilderness Medical Society
+    type: clinical_practice_guideline
+    year: 2023
+    authority_tier: 1
+    identifiers:
+      doi: 10.1016/j.wem.2023.02.006
+    url: https://doi.org/10.1016/j.wem.2023.02.006
+    topics:
+      - cold-nfci
+
+  - id: wms-drowning-2024
+    title: >
+      Wilderness Medical Society Clinical Practice Guidelines for the
+      Treatment and Prevention of Drowning: 2024 Update
+    organization: Wilderness Medical Society
+    type: clinical_practice_guideline
+    year: 2024
+    authority_tier: 1
+    identifiers:
+      doi: 10.1177/10806032241227460
+    url: https://doi.org/10.1177/10806032241227460
+    topics:
+      - drowning-submersion
+      - cold-water-immersion
+
+  - id: wms-heat-2024
+    title: >
+      Wilderness Medical Society Clinical Practice Guidelines for the
+      Prevention and Treatment of Heat Illness: 2024 Update
+    organization: Wilderness Medical Society
+    type: clinical_practice_guideline
+    year: 2024
+    authority_tier: 1
+    identifiers:
+      doi: 10.1177/10806032241227924
+    url: https://doi.org/10.1177/10806032241227924
+    topics:
+      - heat-illness
+      - heat-acclimatization
+
+  - id: wms-eah-2020
+    title: >
+      Wilderness Medical Society Clinical Practice Guidelines for the
+      Management of Exercise-Associated Hyponatremia: 2019 Update
+    organization: Wilderness Medical Society
+    type: clinical_practice_guideline
+    year: 2020
+    authority_tier: 1
+    identifiers:
+      doi: 10.1016/j.wem.2019.11.003
+    url: https://doi.org/10.1016/j.wem.2019.11.003
+    topics:
+      - heat-hyponatremia
+
+  # Registered 2026-09-09 during the lightning run. The mountain-medicine
+  # lightning recommendation, issued jointly by ICAR MedCom and UIAA MedCom as
+  # ICAR REC M 0018 and printed in Resuscitation. Stored full text is the
+  # issuing organisation's own PDF from alpine-rescue.org, which states on its
+  # cover that it is reprinted from the journal; Elsevier's copy is
+  # Cloudflare-challenged. Held under its DOI-derived store id so that one
+  # work keeps one identity.
+  #
+  # WHAT IS NOT AN AUTHORITY HERE, verified 2026-09-09 rather than remembered:
+  # ERC Guidelines 2025 Special Circumstances (erc-2025-special-circumstances,
+  # stored full text) contains NO lightning or electrocution section;
+  # Resuscitation Council UK's 2025 special-circumstances guidance has none
+  # either; and AHA 2025 Part 10's Electrocution section is general
+  # electrical-injury guidance whose single recommendation never names
+  # lightning. None of the three is a lightning authority, and the AHA section
+  # is deliberately not in this topic's corpus.
+  - id: doi-10-1016-j-resuscitation-2004-12-014
+    title: >
+      Lightning injuries: prevention and on-site treatment in mountains and
+      remote areas. Official guidelines of the International Commission for
+      Mountain Emergency Medicine and the Medical Commission of the
+      International Mountaineering and Climbing Federation (ICAR and UIAA
+      MEDCOM)
+    organization: International Commission for Mountain Emergency Medicine
+    type: clinical_practice_guideline
+    year: 2005
+    authority_tier: 1
+    identifiers:
+      doi: 10.1016/j.resuscitation.2004.12.014
+      pmid: "15919576"
+    url: https://doi.org/10.1016/j.resuscitation.2004.12.014
+    topics:
+      - lightning-injury
+
+  # The current WMS lightning guideline. Confirmed 2026-09-09 (PubMed and
+  # publisher search): the 2014 Update is the most recent WMS lightning
+  # document; it supersedes the 2012 original and a 2006 statement. Its age is
+  # a property of the evidence base, not of our retrieval — the guideline
+  # itself states that prospective study of lightning injury is not possible
+  # and that most evidence is case reports and series.
+  - id: wms-lightning-2014
+    title: >
+      Wilderness Medical Society Practice Guidelines for the Prevention and
+      Treatment of Lightning Injuries: 2014 Update
+    organization: Wilderness Medical Society
+    type: clinical_practice_guideline
+    year: 2014
+    authority_tier: 1
+    identifiers:
+      doi: 10.1016/j.wem.2014.08.011
+    url: https://doi.org/10.1016/j.wem.2014.08.011
+    topics:
+      - lightning-injury
+
+  # One work, one id: accepted May 2023, printed in Wilderness & Environmental
+  # Medicine 2024;35(1S):20S-44S as the "2024 Update", corrected March 2024
+  # (the page-34S HOPE-score scoring statement). The DOI is unchanged; the id
+  # was renamed from wms-avalanche-2023 on 2026-09-09 to match the printed
+  # edition. Supersedes the 2017 WMS avalanche guideline (not registered).
+  - id: wms-avalanche-2024
+    title: >
+      Wilderness Medical Society Clinical Practice Guidelines for Prevention
+      and Management of Avalanche and Nonavalanche Snow Burial Accidents:
+      2024 Update
+    organization: Wilderness Medical Society
+    type: clinical_practice_guideline
+    year: 2024
+    authority_tier: 1
+    identifiers:
+      doi: 10.1016/j.wem.2023.05.014
+    url: https://doi.org/10.1016/j.wem.2023.05.014
+    topics:
+      - avalanche-rescue
+
+  - id: wms-pitviper-2026
+    title: >
+      Wilderness Medical Society Clinical Practice Guidelines for the
+      Treatment of Pit Viper Envenomations in the United States and Canada
+    organization: Wilderness Medical Society
+    type: clinical_practice_guideline
+    year: 2026
+    authority_tier: 1
+    identifiers:
+      doi: 10.1177/10806032261451823
+    url: https://doi.org/10.1177/10806032261451823
+    topics:
+      - tox-pit-viper
+
+  - id: wms-anaphylaxis-2022
+    title: >
+      Wilderness Medical Society Clinical Practice Guidelines on Anaphylaxis
+    organization: Wilderness Medical Society
+    type: clinical_practice_guideline
+    year: 2022
+    authority_tier: 1
+    identifiers:
+      doi: 10.1016/j.wem.2021.11.009
+    url: https://doi.org/10.1016/j.wem.2021.11.009
+    topics:
+      - tox-arthropods
+
+  - id: wms-spine-2024
+    title: >
+      Wilderness Medical Society Clinical Practice Guidelines for Spinal Cord
+      Protection: 2024 Update
+    organization: Wilderness Medical Society
+    type: clinical_practice_guideline
+    year: 2024
+    authority_tier: 1
+    identifiers:
+      doi: 10.1177/10806032241227232
+    url: https://doi.org/10.1177/10806032241227232
+    topics:
+      - trauma-spine
+      - patient-packaging
+
+  - id: wms-pain-2024
+    title: >
+      Wilderness Medical Society Clinical Practice Guidelines for the
+      Treatment of Acute Pain in Austere Environments: 2024 Update
+    organization: Wilderness Medical Society
+    type: clinical_practice_guideline
+    year: 2024
+    authority_tier: 1
+    identifiers:
+      doi: 10.1177/10806032241248422
+    url: https://doi.org/10.1177/10806032241248422
+    topics:
+      - trauma-analgesia
+
+  - id: wms-wound-2014
+    title: >
+      Wilderness Medical Society Practice Guidelines for Basic Wound
+      Management in the Austere Environment: 2014 Update
+    organization: Wilderness Medical Society
+    type: clinical_practice_guideline
+    year: 2014
+    authority_tier: 1
+    identifiers:
+      doi: 10.1016/j.wem.2014.08.015
+    url: https://doi.org/10.1016/j.wem.2014.08.015
+    topics:
+      - wound-care
+      - wound-infection
+
+  # Registered 2026-08-28 as "2023" from the epub date; the published edition
+  # is WEM 2024;35(1 suppl):45S-66S and titles itself the 2024 Update. Year
+  # and title corrected 2026-09-11 (article #6 orientation); id kept.
+  - id: wms-water-2023
+    title: >
+      Wilderness Medical Society Clinical Practice Guidelines on Water
+      Treatment for Wilderness, International Travel, and Austere Situations:
+      2024 Update
+    organization: Wilderness Medical Society
+    type: clinical_practice_guideline
+    year: 2024
+    authority_tier: 1
+    identifiers:
+      doi: 10.1177/10806032231218722
+    url: https://doi.org/10.1177/10806032231218722
+    topics:
+      - water-treatment
+      - gi-travelers-diarrhea
+
+  # ── Travelers' diarrhea completion sources (added 2026-09-16, readiness-audit
+  # handoff). Yellow Book chapters are titled with the shared 2026 edition title,
+  # as the 2026-09-11 chapters are; the two JAMA reviews are stored as abstracts.
+  - id: web-513f1f1d4941
+    title: >
+      CDC Yellow Book 2026 edition: Health Information for International Travel
+      — chapter: Pregnant Travelers (Galang RR, Roy SC)
+    organization: Centers for Disease Control and Prevention
+    type: clinical_practice_guideline
+    year: 2026
+    authority_tier: 1
+    url: https://www.cdc.gov/yellow-book/hcp/family-travel/pregnant-travelers.html
+    topics:
+      - gi-travelers-diarrhea
+
+  - id: web-13366ddf9b6d
+    title: >
+      CDC Yellow Book 2026 edition: Health Information for International Travel
+      — chapter: Malaria (Ridpath AD, Wallender E)
+    organization: Centers for Disease Control and Prevention
+    type: clinical_practice_guideline
+    year: 2026
+    authority_tier: 1
+    url: https://www.cdc.gov/yellow-book/hcp/travel-associated-infections-diseases/malaria.html
+    topics:
+      - gi-travelers-diarrhea
+
+  - id: web-24dbeeab3681
+    title: >
+      CDC Yellow Book 2026 edition: Health Information for International Travel
+      — chapter: Hepatitis A (Hofmeister MG, Weng MK)
+    organization: Centers for Disease Control and Prevention
+    type: clinical_practice_guideline
+    year: 2026
+    authority_tier: 1
+    url: https://www.cdc.gov/yellow-book/hcp/travel-associated-infections-diseases/hepatitis-a.html
+    topics:
+      - gi-travelers-diarrhea
+
+  - id: web-5992310c325a
+    title: >
+      CDC: E. coli infection — Information for Clinicians (NCEZID; page dated
+      2024-05-14)
+    organization: Centers for Disease Control and Prevention
+    type: clinical_practice_guideline
+    year: 2024
+    authority_tier: 1
+    url: https://www.cdc.gov/ecoli/hcp/guidance/index.html
+    topics:
+      - gi-travelers-diarrhea
+
+  - id: pmid-10086438
+    title: >
+      The rational clinical examination. Is this patient hypovolemic?
+      (McGee S, Abernethy WB 3rd, Simel DL. JAMA 1999;281(11):1022-9)
+    organization: JAMA
+    type: systematic_review
+    year: 1999
+    authority_tier: 2
+    identifiers:
+      pmid: "10086438"
+      doi: 10.1001/jama.281.11.1022
+    topics:
+      - gi-travelers-diarrhea
+
+  - id: pmid-15187057
+    title: >
+      Is this child dehydrated? (Steiner MJ, DeWalt DA, Byerley JS. JAMA
+      2004;291(22):2746-54)
+    organization: JAMA
+    type: systematic_review
+    year: 2004
+    authority_tier: 2
+    identifiers:
+      pmid: "15187057"
+      doi: 10.1001/jama.291.22.2746
+    topics:
+      - gi-travelers-diarrhea
+
+  # ── Travelers' diarrhea verifier #8 correction sources (added 2026-09-16,
+  # retrieved with `wmed retrieve-source --url`). The Tennessee page is a state
+  # public-health restatement of CDC advice, kept at tier 2 and cited as such.
+  - id: web-65f58660ffe8
+    title: >
+      Tennessee Department of Health: Shiga Toxin-Producing Escherichia coli
+      (STEC) — reportable disease page with healthcare-provider guidance (page
+      last updated 2026-08-24)
+    organization: Tennessee Department of Health
+    type: educational_resource
+    year: 2026
+    authority_tier: 2
+    url: https://www.tn.gov/health/rpd/ecoli.html
+    topics:
+      - gi-travelers-diarrhea
+
+  - id: web-a78216a111f2
+    title: >
+      CDC Norovirus: Preventing Norovirus When Camping, Hiking, or Outdoors
+      (page last reviewed 2024-05-08)
+    organization: Centers for Disease Control and Prevention
+    type: educational_resource
+    year: 2024
+    authority_tier: 2
+    url: https://www.cdc.gov/norovirus/prevention/outdoor-camping.html
+    topics:
+      - gi-travelers-diarrhea
+
+  # D-3(b) proposal 2026-09-16 (NOT approved): disposition statements for
+  # abdominal pain, retrieved with `wmed retrieve-source --url`. Both are
+  # review-level teaching sources, not graded guidelines, and are kept at tier 3.
+  - id: web-f24953d48cab
+    title: >
+      StatPearls (NCBI Bookshelf): Acute Abdomen (Kopitnik, Kashyap,
+      Dominique; last update 2025-02-15)
+    organization: StatPearls Publishing / National Library of Medicine Bookshelf
+    type: educational_resource
+    year: 2025
+    authority_tier: 3
+    url: https://www.ncbi.nlm.nih.gov/books/NBK459328/
+    topics:
+      - gi-travelers-diarrhea
+
+  - id: web-e71fd13530f7
+    title: >
+      American Family Physician: Acute Abdominal Pain in Children — Evaluation
+      and Management (Buel, Wilcox, Mingo; 2024;110(6):621-631; public summary
+      and key points only)
+    organization: American Academy of Family Physicians
+    type: educational_resource
+    year: 2024
+    authority_tier: 3
+    url: https://www.aafp.org/pubs/afp/issues/2024/1200/acute-abdominal-pain-children.html
+    topics:
+      - gi-travelers-diarrhea
+
+  # I03 evidence 2026-09-16 (verification #10, higher-risk travelers and care-seeking),
+  # found by the shared investigation controller (runs 2026-09-16T220728/T221403).
+  # Neither is a graded guideline: a national travel-health factsheet and NIH
+  # patient information. Tier 2, cited with their scope (NIDDK is not travel-specific
+  # and was last reviewed in 2018). Operator-prepared; NOT physician approval.
+  - id: web-12b76edb329e
+    title: >
+      NaTHNaC TravelHealthPro factsheet: Travellers' diarrhoea (first published
+      2024-01-30, last updated 2024-02-27)
+    organization: National Travel Health Network and Centre (UK)
+    type: educational_resource
+    year: 2024
+    authority_tier: 2
+    url: https://travelhealthpro.org.uk/factsheets/travellers-diarrhoea
+    topics:
+      - gi-travelers-diarrhea
+
+  - id: web-48fb7f963529
+    title: >
+      NIDDK (NIH) Health Information: Symptoms & Causes of Viral Gastroenteritis
+      ("Stomach Flu") (last reviewed May 2018)
+    organization: National Institute of Diabetes and Digestive and Kidney Diseases (NIH)
+    type: educational_resource
+    year: 2018
+    authority_tier: 2
+    url: https://www.niddk.nih.gov/health-information/digestive-diseases/viral-gastroenteritis/symptoms-causes
+    topics:
+      - gi-travelers-diarrhea
+
+  # ── Travelers' diarrhea / field gastroenteritis authorities (added 2026-09-11,
+  # article #6 orientation). The CDC Yellow Book chapters carry no DOI, so their
+  # registry ids are the stored source ids the retrieval cascade assigned
+  # (registry matching for DOI-less works is by id equality); each is one
+  # chapter of the single 2026 edition and is titled as such on the source.
+  - id: web-a273db5064c8
+    title: >
+      CDC Yellow Book 2026 edition: Health Information for International Travel
+      — chapter: Travelers' Diarrhea (Connor BA, Leung DT; page revised
+      2026-03-24, NCBI Bookshelf NBK620898 revision 2025-04-23)
+    organization: Centers for Disease Control and Prevention
+    type: clinical_practice_guideline
+    year: 2026
+    authority_tier: 1
+    url: https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/travelers-diarrhea.html
+    topics:
+      - gi-travelers-diarrhea
+
+  - id: web-d074dedf67c6
+    title: >
+      CDC Yellow Book 2026 edition: Health Information for International Travel
+      — chapter: Post-Travel Diarrhea (Connor BA, Leung DT; NCBI Bookshelf
+      NBK620948)
+    organization: Centers for Disease Control and Prevention
+    type: clinical_practice_guideline
+    year: 2026
+    authority_tier: 1
+    url: https://www.cdc.gov/yellow-book/hcp/post-travel-evaluation/post-travel-diarrhea.html
+    topics:
+      - gi-travelers-diarrhea
+
+  - id: web-abfbbcc5a51a
+    title: >
+      CDC Yellow Book 2026 edition: Health Information for International Travel
+      — chapter: Water Disinfection for Travelers (Backer HD, Hill V; NCBI
+      Bookshelf NBK620923)
+    organization: Centers for Disease Control and Prevention
+    type: clinical_practice_guideline
+    year: 2026
+    authority_tier: 1
+    url: https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/water-disinfection-for-travelers.html
+    topics:
+      - gi-travelers-diarrhea
+      - water-treatment
+
+  - id: web-b0a60fd07ad4
+    title: >
+      CDC Yellow Book 2026 edition: Health Information for International Travel
+      — chapter: Food and Water Precautions for Travelers
+    organization: Centers for Disease Control and Prevention
+    type: clinical_practice_guideline
+    year: 2026
+    authority_tier: 1
+    url: https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/food-and-water-precautions-for-travelers.html
+    topics:
+      - gi-travelers-diarrhea
+
+  - id: web-00e3cae4df6a
+    title: >
+      CDC Yellow Book 2026 edition: Health Information for International Travel
+      — chapter: Norovirus (Mirza SA, Vinjé J)
+    organization: Centers for Disease Control and Prevention
+    type: clinical_practice_guideline
+    year: 2026
+    authority_tier: 1
+    url: https://www.cdc.gov/yellow-book/hcp/travel-associated-infections-diseases/norovirus.html
+    topics:
+      - gi-travelers-diarrhea
+
+  - id: web-fe31ba174a61
+    title: >
+      CDC Yellow Book 2026 edition: Health Information for International Travel
+      — chapter: Traveling Safely with Infants and Children (travelers'
+      diarrhea in children section; page revised 2025-12-08)
+    organization: Centers for Disease Control and Prevention
+    type: clinical_practice_guideline
+    year: 2026
+    authority_tier: 1
+    url: https://www.cdc.gov/yellow-book/hcp/family-travel/traveling-safely-with-infants-and-children.html
+    topics:
+      - gi-travelers-diarrhea
+
+  - id: istm-travelers-diarrhea-2017
+    title: >
+      Guidelines for the prevention and treatment of travelers' diarrhea: a
+      graded expert panel report (International Society of Travel Medicine)
+    organization: International Society of Travel Medicine
+    type: consensus_statement
+    year: 2017
+    authority_tier: 1
+    identifiers:
+      doi: 10.1093/jtm/tax026
+      pmid: "28521004"
+    url: https://doi.org/10.1093/jtm/tax026
+    topics:
+      - gi-travelers-diarrhea
+
+  - id: idsa-infectious-diarrhea-2017
+    title: >
+      2017 Infectious Diseases Society of America Clinical Practice Guidelines
+      for the Diagnosis and Management of Infectious Diarrhea
+    organization: Infectious Diseases Society of America
+    type: clinical_practice_guideline
+    year: 2017
+    authority_tier: 1
+    identifiers:
+      doi: 10.1093/cid/cix669
+      pmid: "29053792"
+    url: https://doi.org/10.1093/cid/cix669
+    topics:
+      - gi-travelers-diarrhea
+
+  # WHO manual: no DOI; registry id is the stored SECTION artifact id (url-identified
+  # work; parent web-fff310804c68 holds the full PDF).
+  - id: who-treatment-of-diarrhoea-manual-sections
+    title: >
+      The Treatment of Diarrhoea: A manual for physicians and other senior
+      health workers (World Health Organization, 4th revision, 2005)
+    organization: World Health Organization
+    type: clinical_practice_guideline
+    year: 2005
+    authority_tier: 1
+    url: https://iris.who.int/server/api/core/bitstreams/df59ceab-2498-4a64-bd93-ad7566addb4e/content
+    topics:
+      - gi-travelers-diarrhea
+
+  - id: wms-eye-2024
+    title: >
+      Wilderness Medical Society Clinical Practice Guidelines for Treatment
+      of Eye Injuries and Illnesses in the Wilderness: 2024 Update
+    organization: Wilderness Medical Society
+    type: clinical_practice_guideline
+    year: 2024
+    authority_tier: 1
+    identifiers:
+      doi: 10.1177/10806032231223008
+    url: https://doi.org/10.1177/10806032231223008
+    topics:
+      - eye-emergencies
+
+  - id: wms-tickborne-2021
+    title: >
+      Wilderness Medical Society Clinical Practice Guidelines for the
+      Prevention and Management of Tick-Borne Illness in the United States
+    organization: Wilderness Medical Society
+    type: clinical_practice_guideline
+    year: 2021
+    authority_tier: 1
+    identifiers:
+      doi: 10.1016/j.wem.2021.09.001
+    url: https://doi.org/10.1016/j.wem.2021.09.001
+    topics:
+      - id-tickborne
+
+  # ── Helicopter rescue and air medical transport (helicopter-hems) ────────
+  # Registered 2026-09-15 before research. Ids are the DOI-derived STORE ids
+  # (as the lightning run did for ICAR/UIAA 2005) so that one work keeps one
+  # identity and `expected_sources` priority reaches the stored artifact.
+  # Every DOI below was resolved live
+  # against the Crossref API on that date and the title copied from the
+  # record; PMIDs from a live PubMed E-utilities query. There is NO WMS
+  # clinical practice guideline on helicopter or air medical transport
+  # (PubMed and the WMS guideline list searched 2026-09-15); the controlling
+  # US utilization authority is the 2021 NAEMSP/ACEP/AMPA joint statement,
+  # the mountain-rescue authority is ICAR MedCom, and aviation-safety claims
+  # bind to FAA/NTSB material held in the evidence store rather than to
+  # registry entries.
+  - id: doi-10-1080-10903127-2021-1967534
+    title: >
+      Appropriate Air Medical Services Utilization and Recommendations for
+      Integration of Air Medical Services Resources into the EMS System of
+      Care: A Joint Position Statement and Resource Document of NAEMSP, ACEP,
+      and AMPA
+    organization: National Association of EMS Physicians
+    type: consensus_statement
+    year: 2021
+    authority_tier: 1
+    identifiers:
+      doi: 10.1080/10903127.2021.1967534
+      pmid: "34388053"
+    url: https://doi.org/10.1080/10903127.2021.1967534
+    topics:
+      - helicopter-hems
+      - evac-decision
+
+  # The NAEMSP evidence-based guideline on which prehospital trauma patients
+  # should be flown. A separate, still-current trauma-triage document, not
+  # the same lineage as the utilization position statement.
+  - id: doi-10-3109-10903127-2013-844872
+    title: >
+      An Evidence-based Guideline for the Air Medical Transportation of
+      Prehospital Trauma Patients
+    organization: National Association of EMS Physicians
+    type: clinical_practice_guideline
+    year: 2014
+    authority_tier: 1
+    identifiers:
+      doi: 10.3109/10903127.2013.844872
+      pmid: "24279767"
+    url: https://doi.org/10.3109/10903127.2013.844872
+    topics:
+      - helicopter-hems
+
+  # NAEMSP Prehospital Trauma Compendium position on traumatic pneumothorax,
+  # registered because pre-flight chest decompression is one of the
+  # chapter's decision points and the compendium is the current NAEMSP
+  # statement on when a pneumothorax is decompressed prehospital.
+  - id: doi-10-1080-10903127-2024-2416978
+    title: >
+      Prehospital Trauma Compendium: Traumatic Pneumothorax Care: Position
+      Statement and Resource Document of NAEMSP
+    organization: National Association of EMS Physicians
+    type: consensus_statement
+    year: 2024
+    authority_tier: 1
+    identifiers:
+      doi: 10.1080/10903127.2024.2416978
+      pmid: "39499620"
+    url: https://doi.org/10.1080/10903127.2024.2416978
+    topics:
+      - helicopter-hems
+
+  # Typed clinical_practice_guideline (as the lightning run typed ICAR/UIAA
+  # 2005): ICAR's "medical standards ... official consensus recommendations"
+  # are the commission's practice guideline for helicopter mountain rescue,
+  # and this is the chapter's PRIMARY declared guideline — first in
+  # expected_sources so the ageing rule (item 14) protects it. The 2025
+  # very-high-altitude recommendation governs a narrower question and does
+  # not retire it; without protection the 2011 standards were classified
+  # DATED against the 2025 lineage and every `current` claim they carry was
+  # refused (research invocation 1, 2026-09-15).
+  - id: doi-10-1089-ham-2010-1096
+    title: >
+      Medical standards for mountain rescue operations using helicopters:
+      official consensus recommendations of the International Commission for
+      Mountain Emergency Medicine (ICAR MEDCOM)
+    organization: International Commission for Mountain Emergency Medicine
+    type: clinical_practice_guideline
+    year: 2011
+    authority_tier: 1
+    identifiers:
+      doi: 10.1089/ham.2010.1096
+      pmid: "22206559"
+    url: https://doi.org/10.1089/ham.2010.1096
+    topics:
+      - helicopter-hems
+
+  # Governs VERY-HIGH-ALTITUDE helicopter rescue only; it does not retire the
+  # 2011 standards for ordinary mountain HEMS. Online 2025-09-10.
+  - id: doi-10-1177-15578682251375408
+    title: >
+      Helicopter Rescue at Very High Altitude: Recommendations of the
+      International Commission for Mountain Emergency Medicine (ICAR MedCom)
+      2025
+    organization: International Commission for Mountain Emergency Medicine
+    type: consensus_statement
+    year: 2025
+    authority_tier: 1
+    identifiers:
+      doi: 10.1177/15578682251375408
+      pmid: "40931781"
+    url: https://doi.org/10.1177/15578682251375408
+    topics:
+      - helicopter-hems
+
+  - id: doi-10-1089-ham-2017-0143
+    title: >
+      Management of Multi-Casualty Incidents in Mountain Rescue:
+      Evidence-Based Guidelines of the International Commission for Mountain
+      Emergency Medicine (ICAR MEDCOM)
+    organization: International Commission for Mountain Emergency Medicine
+    type: clinical_practice_guideline
+    year: 2018
+    authority_tier: 1
+    identifiers:
+      doi: 10.1089/ham.2017.0143
+      pmid: "29446647"
+    url: https://doi.org/10.1089/ham.2017.0143
+    topics:
+      - helicopter-hems
+      - mass-casualty-remote
+
+  - id: doi-10-1186-s13049-020-00790-1
+    title: >
+      Multiple trauma management in mountain environments - a scoping review:
+      Evidence based guidelines of the International Commission for Mountain
+      Emergency Medicine (ICAR MedCom)
+    organization: International Commission for Mountain Emergency Medicine
+    type: clinical_practice_guideline
+    year: 2020
+    authority_tier: 1
+    identifiers:
+      doi: 10.1186/s13049-020-00790-1
+      pmid: "33317595"
+    url: https://doi.org/10.1186/s13049-020-00790-1
+    topics:
+      - helicopter-hems
+      - evac-decision
+
+  - id: doi-10-1002-14651858-cd009228-pub3
+    title: >
+      Helicopter emergency medical services for adults with major trauma
+      (Cochrane Database of Systematic Reviews 2015, CD009228.pub3)
+    organization: Cochrane
+    type: systematic_review
+    year: 2015
+    authority_tier: 2
+    identifiers:
+      doi: 10.1002/14651858.CD009228.pub3
+      pmid: "26671262"
+    url: https://doi.org/10.1002/14651858.CD009228.pub3
+    topics:
+      - helicopter-hems
+      - evac-decision
+
+  # The reference textbook chapter the physician supplied. A SCOPE MAP for
+  # the chapter (tier 4): concept-level teaching may cite it where nothing
+  # stronger in the corpus states the concept; its statistics, aircraft
+  # tables and outcome summaries are dated to 2017 and are never carried as
+  # current. Ingested from the supplied PDF on 2026-09-15.
+  - id: auerbach-2017-ch58-helicopter-rescue-air-medical-transport
+    title: >
+      Helicopter Rescue and Air Medical Transport (Chapter 58). In:
+      Auerbach's Wilderness Medicine, 7th edition, 2017, pp. 1294-1326.e4
+    organization: Elsevier (Auerbach's Wilderness Medicine)
+    type: textbook
+    year: 2017
+    authority_tier: 4
+    identifiers:
+      doi: 10.1016/B978-0-323-35942-9.00058-9
+    url: https://doi.org/10.1016/B978-0-323-35942-9.00058-9
+    topics:
+      - helicopter-hems
+
+  # Official FAA publications on disaster-relief airspace coordination (14 CFR
+  # 91.137 temporary flight restrictions), found by the shared investigation
+  # controller on 2026-09-17 for helicopter-hems verifier #5 finding I03.
+  # U.S.-specific government guidance/procedures, not clinical evidence; the
+  # registry has no "regulation" source type, so they are typed as
+  # educational resources with the government authority stated here.
+  - id: faa-aim-chapter-3-section-5-other-airspace-areas
+    title: >
+      FAA Aeronautical Information Manual, Chapter 3 Section 5: Other Airspace
+      Areas (temporary flight restrictions, 14 CFR 91.137)
+    organization: Federal Aviation Administration
+    type: educational_resource
+    year: 2026
+    authority_tier: 2
+    identifiers: {}
+    url: https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap3_section_5.html
+    topics:
+      - helicopter-hems
+
+  - id: faa-jo-7210-3-chapter-20-section-3-disaster-hazard-tfrs
+    title: >
+      FAA Order JO 7210.3 (Facility Operation and Administration), Chapter 20
+      Section 3: Temporary Flight Restrictions in the Vicinity of
+      Disaster/Hazard Areas (14 CFR 91.137)
+    organization: Federal Aviation Administration
+    type: educational_resource
+    year: 2026
+    authority_tier: 2
+    identifiers: {}
+    url: https://www.faa.gov/air_traffic/publications/atpubs/foa_html/chap20_section_3.html
+    topics:
+      - helicopter-hems
+
+  # 2026-09-22 (evac-decision delivery): section extracts already in the
+  # evidence store since 2026-09-15 (manual ingest, verbatim from the parent
+  # web-905700d2debf = the FAA PDF; verified 2026-09-22). Registered so that
+  # amend-packet may quote them; registration validates nothing clinically.
+  - id: faa-2015-ac-135-14b-chapters-6-and-8-occ-and-safety
+    title: >
+      FAA Advisory Circular AC 135-14B: Helicopter Air Ambulance Operations
+      (2015) — Chapter 6 Operations Control Center and Chapter 8 Safety
+      (verbatim section extract)
+    organization: Federal Aviation Administration
+    type: educational_resource
+    year: 2015
+    authority_tier: 2
+    identifiers: {}
+    url: https://www.faa.gov/documentLibrary/media/Advisory_Circular/AC_135-14B.pdf
+    topics:
+      - helicopter-hems
+      - evac-decision
+
+  - id: faa-2015-ac-135-14b-flat-light-whiteout-brownout
+    title: >
+      FAA Advisory Circular AC 135-14B: Helicopter Air Ambulance Operations
+      (2015) — paragraph 3-9d Flat Light, Whiteout and Brownout (verbatim
+      section extract)
+    organization: Federal Aviation Administration
+    type: educational_resource
+    year: 2015
+    authority_tier: 2
+    identifiers: {}
+    url: https://www.faa.gov/documentLibrary/media/Advisory_Circular/AC_135-14B.pdf
+    topics:
+      - helicopter-hems
+      - evac-decision
+
+  # Open-access repository copy (LSHTM Research Online, Green VoR) of the
+  # Cochrane review's abstract, plain-language summary and discussion —
+  # manual ingest 2026-09-15; the Cochrane-XML abstract of the same work is
+  # doi-10-1002-14651858-cd009228-pub3. No DOI identifier here on purpose:
+  # the two representations stay distinct store ids.
+  - id: cochrane-2015-hems-major-trauma-fulltext-abstract-and-discussion
+    title: >
+      Helicopter emergency medical services for adults with major trauma
+      (Cochrane Review 2015, CD009228.pub3) — abstract, plain-language
+      summary and discussion (open-access repository copy, section extract)
+    organization: Cochrane
+    type: systematic_review
+    year: 2015
+    authority_tier: 1
+    identifiers: {}
+    url: https://researchonline.lshtm.ac.uk/id/eprint/2530996/1/Helicopter%20emergency%20medical%20services_GREEN%20VoR.pdf
+    topics:
+      - helicopter-hems
+      - evac-decision
+
+  # 2026-09-22 (evac-decision delivery): the SAR medical-direction guideline
+  # the writer named as abstract-only. Full text supplied by David Dean and
+  # ingested 2026-09-22 (content sha256 836ab49c…); the file itself is kept
+  # out of the repository (.gitignore) and the site reads metadata only.
+  - id: doi-10-1177-10806032241249126
+    title: >
+      Wilderness Medical Society Clinical Practice Guidelines for Medical
+      Direction of Search and Rescue Teams
+    organization: Wilderness Medical Society
+    type: clinical_practice_guideline
+    year: 2024
+    authority_tier: 1
+    identifiers:
+      doi: 10.1177/10806032241249126
+      pmid: "38710506"
+    url: https://doi.org/10.1177/10806032241249126
+    topics:
+      - evac-decision
+
+  # 2026-09-22 (evac-decision repair cycle 2, decisions D1/D2): the two
+  # Part 135 regulations behind the FAA AC 135-14B paraphrases the verifier
+  # faulted. Captured from the eCFR versioner API (Title 14 up to date as of
+  # 2026-09-18) and ingested verbatim as plain text; public-domain federal
+  # regulation text, so the store copies are committed like any other source.
+  - id: ecfr-14-cfr-135-619-operations-control-centers
+    title: >
+      14 CFR 135.619 Operations control centers (Electronic Code of Federal
+      Regulations, Title 14 Part 135 Subpart L, current as of 2026-09-18)
+    organization: Federal Aviation Administration
+    type: educational_resource
+    year: 2026
+    authority_tier: 2
+    identifiers: {}
+    url: https://www.ecfr.gov/current/title-14/chapter-I/subchapter-G/part-135/section-135.619
+    topics:
+      - evac-decision
+      - helicopter-hems
+
+  - id: ecfr-14-cfr-135-293-pilot-testing
+    title: >
+      14 CFR 135.293 Initial and recurrent pilot testing requirements
+      (Electronic Code of Federal Regulations, Title 14 Part 135 Subpart G,
+      current as of 2026-09-18)
+    organization: Federal Aviation Administration
+    type: educational_resource
+    year: 2026
+    authority_tier: 2
+    identifiers: {}
+    url: https://www.ecfr.gov/current/title-14/chapter-I/subchapter-G/part-135/section-135.293
+    topics:
+      - evac-decision
+      - helicopter-hems
+
+  # ── altitude-physiology campaign 2026-09-25 (branch campaign/altitude-physiology-2026-09-25) ──
+  # Registry ids equal the evidence-store ids. Every DOI/PMID below was confirmed on
+  # 2026-09-25 against Europe PMC (DOI query) and, for the first eight, Crossref;
+  # titles/authors as returned. Primary human studies
+  # are typed observational_study (the enum has no experimental-physiology type). Full text retrieved through `wmed retrieve-source`.
+  - id: doi-10-1002-cphy-c150026
+    title: >
+      Time Domains of the Hypoxic Ventilatory Response and Their Molecular Basis
+    organization: "Pamenter ME, Powell FL (Comprehensive Physiology)"
+    type: narrative_review
+    year: 2016
+    authority_tier: 2
+    identifiers:
+      doi: 10.1002/cphy.c150026
+      pmid: "27347896"
+    url: https://doi.org/10.1002/cphy.c150026
+    topics:
+      - altitude-physiology
+
+  - id: doi-10-1038-s41569-023-00924-9
+    title: >
+      Cardiovascular physiology and pathophysiology at high altitude
+    organization: "Richalet JP, Hermand E, Lhuissier FJ (Nature Reviews Cardiology; HAL author manuscript hal-04243067)"
+    type: narrative_review
+    year: 2024
+    authority_tier: 2
+    identifiers:
+      doi: 10.1038/s41569-023-00924-9
+      pmid: "37783743"
+    url: https://doi.org/10.1038/s41569-023-00924-9
+    topics:
+      - altitude-physiology
+
+  - id: doi-10-3389-fphys-2013-00332
+    title: >
+      Red blood cells in sports: effects of exercise and training on oxygen supply by red blood cells
+    organization: "Mairbäurl H (Frontiers in Physiology)"
+    type: narrative_review
+    year: 2013
+    authority_tier: 2
+    identifiers:
+      doi: 10.3389/fphys.2013.00332
+      pmid: "24273518"
+    url: https://doi.org/10.3389/fphys.2013.00332
+    topics:
+      - altitude-physiology
+
+  - id: doi-10-1183-16000617-0096-2016
+    title: >
+      Acute high-altitude sickness
+    organization: "Luks AM, Swenson ER, Bärtsch P (European Respiratory Review)"
+    type: narrative_review
+    year: 2017
+    authority_tier: 2
+    identifiers:
+      doi: 10.1183/16000617.0096-2016
+      pmid: "28143879"
+    url: https://doi.org/10.1183/16000617.0096-2016
+    topics:
+      - altitude-physiology
+
+  - id: doi-10-3390-jcm11226699
+    title: >
+      Effects of Acute Exposure and Acclimatization to High-Altitude on Oxygen Saturation and Related Cardiorespiratory Fitness in Health and Disease
+    organization: "Furian M, Tannheimer M, Burtscher M (Journal of Clinical Medicine)"
+    type: narrative_review
+    year: 2022
+    authority_tier: 2
+    identifiers:
+      doi: 10.3390/jcm11226699
+      pmid: "36431176"
+    url: https://doi.org/10.3390/jcm11226699
+    topics:
+      - altitude-physiology
+
+  - id: doi-10-3389-fphys-2020-00756
+    title: >
+      Renal Physiological Adaptation to High Altitude: A Systematic Review
+    organization: "Palubiski LM, O'Halloran KD, O'Neill J (Frontiers in Physiology)"
+    type: systematic_review
+    year: 2020
+    authority_tier: 2
+    identifiers:
+      doi: 10.3389/fphys.2020.00756
+      pmid: "32765289"
+    url: https://doi.org/10.3389/fphys.2020.00756
+    topics:
+      - altitude-physiology
+
+  - id: web-ab3bc2ca55af
+    title: >
+      High-altitude illnesses: physiology, risk factors, prevention, and treatment
+    organization: "Taylor AT (Rambam Maimonides Medical Journal)"
+    type: narrative_review
+    year: 2011
+    authority_tier: 3
+    identifiers:
+      doi: 10.5041/RMMJ.10022
+      pmid: "23908794"
+    url: https://doi.org/10.5041/RMMJ.10022
+    topics:
+      - altitude-physiology
+
+  - id: doi-10-5665-sleep-1708
+    title: >
+      Effect of short-term acclimatization to high altitude on sleep and nocturnal breathing
+    organization: "Nussbaumer-Ochsner Y, Ursprung J, Siebenmann C, Maggiorini M, Bloch KE (Sleep)"
+    type: observational_study
+    year: 2012
+    authority_tier: 3
+    identifiers:
+      doi: 10.5665/sleep.1708
+      pmid: "22379248"
+    url: https://doi.org/10.5665/sleep.1708
+    topics:
+      - altitude-physiology
+
+  - id: web-eefe83a84445
+    title: >
+      On the mechanisms of brain blood flow regulation during hypoxia
+    organization: "Mascarenhas A, Braga A, Majernikova SM, et al. (The Journal of Physiology)"
+    type: narrative_review
+    year: 2025
+    authority_tier: 2
+    identifiers:
+      doi: 10.1113/JP285060
+      pmid: "38843467"
+    url: https://doi.org/10.1113/JP285060
+    topics:
+      - altitude-physiology
+
+  - id: web-0d625e83d502
+    title: >
+      Cerebral blood flow response to acute hypoxic hypoxia
+    organization: "Harris AD, Murphy K, Diaz CM, et al. (NMR in Biomedicine)"
+    type: observational_study
+    year: 2013
+    authority_tier: 3
+    identifiers:
+      doi: 10.1002/nbm.3026
+      pmid: "24123253"
+    url: https://doi.org/10.1002/nbm.3026
+    topics:
+      - altitude-physiology
+
+  - id: web-c052a10e9611
+    title: >
+      Hypoxic pulmonary vasoconstriction
+    organization: "Sylvester JT, Shimoda LA, Aaronson PI, Ward JP (Physiological Reviews)"
+    type: narrative_review
+    year: 2012
+    authority_tier: 2
+    identifiers:
+      doi: 10.1152/physrev.00041.2010
+      pmid: "22298659"
+    url: https://doi.org/10.1152/physrev.00041.2010
+    topics:
+      - altitude-physiology
+
+  - id: doi-10-1007-s00421-025-05806-1
+    title: >
+      A new approach to haemoglobin oxygen affinity research at high altitude: determination of haemoglobin oxygen dissociation curves and 2,3-bisphosphoglycerate in an experimental human crossover hypoxic chamber study
+    organization: "Woyke S, Oberacher H, Plunser D, Siebenmann C, et al. (European Journal of Applied Physiology)"
+    type: observational_study
+    year: 2025
+    authority_tier: 3
+    identifiers:
+      doi: 10.1007/s00421-025-05806-1
+      pmid: "40314729"
+    url: https://doi.org/10.1007/s00421-025-05806-1
+    topics:
+      - altitude-physiology
+
+  - id: doi-10-3389-fphys-2021-763933
+    title: >
+      Influence of High Hemoglobin-Oxygen Affinity on Humans During Hypoxia
+    organization: "Webb KL, Dominelli PB, Baker SE, et al. (Frontiers in Physiology)"
+    type: narrative_review
+    year: 2021
+    authority_tier: 2
+    identifiers:
+      doi: 10.3389/fphys.2021.763933
+      pmid: "35095551"
+    url: https://doi.org/10.3389/fphys.2021.763933
+    topics:
+      - altitude-physiology
+  - id: doi-10-4067-s0716-97602013000100009
+    title: >
+      Acclimatization to chronic intermittent hypoxia in mine workers: a challenge to mountain medicine in Chile
+    organization: "Farías JG, Jimenez D, Osorio J, et al. (Biological Research)"
+    type: narrative_review
+    year: 2013
+    authority_tier: 3
+    identifiers:
+      doi: 10.4067/S0716-97602013000100009
+      pmid: "23760416"
+    url: https://doi.org/10.4067/S0716-97602013000100009
+    topics:
+      - altitude-physiology
+
+  - id: web-84edede531e0
+    title: >
+      High-Altitude Pulmonary Edema (chapter, Textbook of Pulmonary Vascular Disease)
+    organization: "Swenson ER (Springer, Textbook of Pulmonary Vascular Disease; PMC7122766)"
+    type: textbook
+    year: 2011
+    authority_tier: 3
+    identifiers:
+      doi: 10.1007/978-0-387-87429-6_61
+      pmid: null
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC7122766
+    topics:
+      - altitude-physiology
+
+  - id: web-c370ae288aea
+    title: >
+      Pathophysiology and Therapy of High-Altitude Sickness: Practical Approach in Emergency and Critical Care
+    organization: "Savioli G, Ceresa IF, Gori G, et al. (Journal of Clinical Medicine)"
+    type: narrative_review
+    year: 2022
+    authority_tier: 3
+    identifiers:
+      doi: 10.3390/jcm11143937
+      pmid: "35887706"
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC9325098
+    topics:
+      - altitude-physiology
+
+  - id: web-8f55fb536714
+    title: >
+      Acute Mountain Sickness, High Altitude Cerebral Oedema, High Altitude Pulmonary Oedema: The Current Concepts
+    organization: "Mehta SR, Chawla A, Kashyap AS (Medical Journal Armed Forces India)"
+    type: narrative_review
+    year: 2008
+    authority_tier: 3
+    identifiers:
+      doi: 10.1016/S0377-1237(08)80062-7
+      pmid: "27408119"
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC4921562
+    topics:
+      - altitude-physiology
+
+  # 2026-09-25 completion pass (David's edit 3): primary study behind the
+  # ventilatory-review day-14 statement. PubMed ABSTRACT only (full text
+  # Cloudflare-blocked at physiology.org); identity confirmed via Europe PMC.
+  - id: pmid-7961252
+    title: >
+      Time course of augmentation and depression of hypoxic ventilatory responses at altitude
+    organization: "Sato M, Severinghaus JW, Bickler P (Journal of Applied Physiology)"
+    type: observational_study
+    year: 1994
+    authority_tier: 3
+    identifiers:
+      doi: 10.1152/jappl.1994.77.1.313
+      pmid: "7961252"
+    url: https://pubmed.ncbi.nlm.nih.gov/7961252/
+    topics:
+      - altitude-physiology
+
+  # 2026-10-01 trauma-head campaign (root-ac): ACEP 2023 + PECARN entries ported verbatim from the
+  # 2026-09-28 campaign behavior root (reviewed there); CDC 2018 pediatric mTBI guideline added (identity from
+  # the PubMed record PMID 30193284 and the stored PMC7006878 full text, retrieved 2026-10-01).
+  - id: doi-10-1016-j-annemergmed-2023-01-014
+    title: >
+      Clinical Policy: Critical Issues in the Management of Adult Patients Presenting to the Emergency Department
+      With Mild Traumatic Brain Injury (ACEP, 2023)
+    organization: American College of Emergency Physicians
+    type: clinical_practice_guideline
+    year: 2023
+    authority_tier: 1
+    identifiers:
+      # Verified 2026-09-28 via PubMed esummary (PMID 37085214) and the stored PMC full text (PMC10617828).
+      doi: 10.1016/j.annemergmed.2023.01.014
+      pmid: "37085214"
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC10617828/
+    notes: >
+      Current ED guidance for adults with minor head injury (CCHR Level A; decision tools not to exclude CT on
+      anticoagulants/non-aspirin antiplatelets, Level C). Written for ED physicians; does not address evacuation.
+    topics:
+      - trauma-head
+  - id: doi-10-1016-s0140-6736-09-61558-0
+    title: >
+      Identification of children at very low risk of clinically-important brain injuries after head trauma:
+      a prospective cohort study (PECARN, Lancet 2009)
+    organization: Pediatric Emergency Care Applied Research Network (PECARN)
+    type: observational_study
+    year: 2009
+    authority_tier: 2
+    identifiers:
+      # Verified 2026-09-28 via PubMed esummary (PMID 19758692); only the PubMed abstract is stored.
+      doi: 10.1016/S0140-6736(09)61558-0
+      pmid: "19758692"
+    url: https://pubmed.ncbi.nlm.nih.gov/19758692/
+    notes: >
+      Abstract only (Lancet full text not retrieved). Qualitative use only; no numbers from the abstract.
+    topics:
+      - trauma-head
+  - id: doi-10-1001-jamapediatrics-2018-2853
+    title: >
+      Centers for Disease Control and Prevention Guideline on the Diagnosis and Management of Mild Traumatic Brain
+      Injury Among Children (JAMA Pediatrics, 2018)
+    organization: Centers for Disease Control and Prevention (CDC) Pediatric mTBI Guideline Workgroup
+    type: clinical_practice_guideline
+    year: 2018
+    authority_tier: 1
+    identifiers:
+      # Verified 2026-10-01 via the PubMed record (PMID 30193284) and the stored PMC full text (PMC7006878).
+      doi: 10.1001/jamapediatrics.2018.2853
+      pmid: "30193284"
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC7006878/
+    notes: >
+      Children 18 years and younger; primary care, outpatient specialty, inpatient and emergency settings in the
+      United States. Rest/activity (13A-13D), imaging risk factors (1B) and education (12). Not wilderness-specific.
+    topics:
+      - trauma-head
+  # 2026-10-01 trauma-head campaign (root-ac): current adult and pediatric concussion guidance with open full text,
+  # retrieved after the 2022 Amsterdam consensus proved inaccessible. URL from the publisher's own page; no DOI/PMID.
+  - id: web-eeb44ee314be
+    title: >
+      UK Concussion Guidelines for Non-Elite (Grassroots) Sport, November 2024 update
+    organization: Sport and Recreation Alliance with the UK Government (DCMS)
+    type: clinical_practice_guideline
+    year: 2024
+    authority_tier: 2
+    identifiers:
+      doi: null
+      pmid: null
+    url: https://sportandrecreation.org.uk/files/uk-concussion-guidelines-for-non-elite-grassroots-sport---november-2024-update-accessible-version-061124084259.pdf
+    notes: >
+      Public guidance for grassroots sport, primary-school age upwards, where healthcare professionals are typically
+      not onsite; states it is general medical information, not medical advice. Relative rest 24-48 h, graduated
+      return, red flags for urgent assessment. Sport setting; not wilderness-validated.
+    topics:
+      - trauma-head
+  # 2026-10-03 trauma-head (root-d1): TXA prescribing information, routed from verification head-verify-c17 I01
+  # (contraindications and label status). Same store record as trauma-shock's packet; re-registered here because the
+  # 2026-09-28 entry was never committed. The registry has no label type; `textbook` follows the 2026-09-28 precedent.
+  - id: spl-9d97790f-048b-494d-aa22-5689643a724b
+    title: >
+      Tranexamic acid injection: US prescribing information (DailyMed SPL, set id 9d97790f-048b-494d-aa22-5689643a724b)
+    organization: "FDA-approved labeling (repackager listing)"
+    type: textbook
+    year: 2026
+    authority_tier: 2
+    url: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9d97790f-048b-494d-aa22-5689643a724b
+    notes: >
+      FDA regulatory label. Held version: SPL version 3, effective 2026-08-27, retrieved 2026-09-28 (store content
+      sha256 cb6086d9...); Tranexamic Acid Injection USP 100 mg/mL, 1000 mg/10 mL single-dose vial, intravenous only,
+      RemedyRepack repackaging of a Caplin Steriles product. The set-id URL shows the current version, which may
+      differ from the held one. Labeled indication: hemophilia, short-term use around tooth extraction; trauma and TBI
+      use is off-label. Used for contraindications and label status only.
+    topics:
+      - trauma-shock
+      - trauma-head
+  # 2026-10-04 trauma-head: physician-supplied full text (David, commit 60bb6b18 incoming/), 33 PDF pages = publisher
+  # cover page + journal pp. 507-538, references 1-152; online supplementary material not included. Title, DOI and
+  # pages from the PDF; PMID from the stored PubMed record. CC BY-NC-ND 4.0 per the article's own licence statement.
+  # Store record pmid-37079803 upgraded in place (abstract -> full_text); doi-10-1080-10903127-2023-2187905 is the
+  # older metadata-only record of the same work.
+  - id: pmid-37079803
+    title: >
+      Prehospital Guidelines for the Management of Traumatic Brain Injury - 3rd Edition (Prehosp Emerg Care
+      2023;27(5):507-538)
+    organization: Brain Trauma Foundation (Lulla A, Lumba-Brown A, et al.)
+    type: clinical_practice_guideline
+    year: 2023
+    authority_tier: 1
+    identifiers:
+      doi: 10.1080/10903127.2023.2187905
+      pmid: "37079803"
+    url: https://doi.org/10.1080/10903127.2023.2187905
+    notes: >
+      Evidence-based guideline (systematic review, GRADE-style strong/weak recommendations) for EMS assessment,
+      treatment and destination decisions in suspected TBI, adults and children; many recommendations are limited to
+      moderate-severe or severe TBI. EMS and organized-trauma-system setting; not wilderness-validated.
+    topics:
+      - trauma-head
+  # 2026-10-03 trauma-head handoff (root-d1): physician-supplied PDF (David, /root/Incoming, 2026-10-03T01:51Z),
+  # final issue-paginated version, 17/17 pages. DOI from the PDF page header; PMID from the stored 2026-09-28 PubMed
+  # efetch record of the same DOI. Copyright notice on every page reserves text and data mining; held privately.
+  - id: doi-10-1136-bjsports-2023-106898
+    title: >
+      Consensus statement on concussion in sport: the 6th International Conference on Concussion in Sport-Amsterdam,
+      October 2022 (Br J Sports Med 2023;57:695-711)
+    organization: Concussion in Sport Group (Patricios JS, Schneider KJ, et al.)
+    type: consensus_statement
+    year: 2023
+    authority_tier: 2
+    identifiers:
+      doi: 10.1136/bjsports-2023-106898
+      pmid: "37316210"
+    url: https://doi.org/10.1136/bjsports-2023-106898
+    notes: >
+      Sport-related concussion; expert-panel consensus (80% agreement threshold) informed by systematic reviews.
+      Rest and exercise, return-to-learn and return-to-sport sections used for context only. Sport setting; not
+      wilderness-validated. Physician-supplied full text; short quotations only.
+    topics:
+      - trauma-head
+  # 2026-10-01 avalanche replacement (root-ac): HOPE derivation study, cited for the score's input variables only.
+  # Identity from the stored PubMed record (PMID 29481910); only the PubMed abstract is stored.
+  - id: doi-10-1016-j-resuscitation-2018-02-026
+    title: >
+      Hypothermia outcome prediction after extracorporeal life support for hypothermic cardiac arrest patients:
+      The HOPE score
+    organization: "Pasquier M et al. (Resuscitation)"
+    type: observational_study
+    year: 2018
+    authority_tier: 2
+    identifiers:
+      doi: 10.1016/j.resuscitation.2018.02.026
+      pmid: "29481910"
+    url: https://pubmed.ncbi.nlm.nih.gov/29481910/
+    notes: >
+      Abstract only. Used for the HOPE score's input variables (age, sex, core temperature at admission, serum
+      potassium, mechanism of cooling, CPR duration); no numbers taken.
+    topics:
+      - avalanche-rescue
+      - cold-hypothermia
+
+  # Foundations campaign 2026-10-04 (thermoregulation, Batch 1): priority sources for the research corpus.
+  # Identifiers copied from the stored evidence metadata (PubMed/PMC-resolved), not typed from memory.
+  - id: doi-10-1016-j-eclinm-2024-102886
+    title: >
+      The effect of prescription and over-the-counter medications on core temperature in adults during heat
+      stress: a systematic review and meta-analysis
+    organization: "eClinicalMedicine"
+    type: meta_analysis
+    year: 2024
+    authority_tier: 2
+    identifiers:
+      doi: 10.1016/j.eclinm.2024.102886
+      pmid: "39513185"
+    url: https://pubmed.ncbi.nlm.nih.gov/39513185/
+    topics:
+      - thermoregulation
+
+  - id: doi-10-1152-physrev-00047-2021
+    title: >
+      Human temperature regulation under heat stress in health, disease, and injury
+    organization: "Cramer MN, Gagnon D, Laitano O, Crandall CG (Physiological Reviews)"
+    type: narrative_review
+    year: 2022
+    authority_tier: 2
+    identifiers:
+      doi: 10.1152/physrev.00047.2021
+      pmid: "35679471"
+    url: https://doi.org/10.1152/physrev.00047.2021
+    topics:
+      - thermoregulation
+
+  - id: doi-10-3390-ijerph17217795
+    title: >
+      Fundamental Concepts of Human Thermoregulation and Adaptation to Heat: A Review in the Context of Global
+      Warming
+    organization: "International Journal of Environmental Research and Public Health"
+    type: narrative_review
+    year: 2020
+    authority_tier: 2
+    identifiers:
+      doi: 10.3390/ijerph17217795
+      pmid: "33114437"
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC7662600/
+    topics:
+      - thermoregulation
+
+  - id: doi-10-3390-ijerph182010606
+    title: >
+      Core Temperature Measurement—Principles of Correct Measurement, Problems, and Complications
+    organization: "International Journal of Environmental Research and Public Health"
+    type: narrative_review
+    year: 2021
+    authority_tier: 2
+    identifiers:
+      doi: 10.3390/ijerph182010606
+      pmid: "34682351"
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC8535559/
+    topics:
+      - thermoregulation
+
+  - id: web-1a1f33aef9d5
+    title: >
+      Physiology of Cold Exposure (in: Nutritional Needs in Cold and in High-Altitude Environments: Applications
+      for Military Personnel in Field Operations)
+    organization: "Institute of Medicine (US) Committee on Military Nutrition Research (National Academies Press; NCBI Bookshelf NBK232852)"
+    type: textbook
+    year: 1996
+    authority_tier: 2
+    identifiers:
+      doi: null
+      pmid: null
+    url: https://www.ncbi.nlm.nih.gov/books/NBK232852/
+    topics:
+      - thermoregulation
+
+  # Foundations campaign 2026-10-05 (thermoregulation pre-acceptance review): primary source for heat-acclimation decay,
+  # cited by both Physiol Rev 2021 (ref 814) and IJERPH 2020 (ref 18). Identifiers from stored metadata (PMC5775394).
+  - id: doi-10-1007-s40279-017-0808-x
+    title: >
+      Heat Acclimation Decay and Re-Induction: A Systematic Review and Meta-Analysis
+    organization: "Daanen HAM, Racinais S, Périard JD (Sports Medicine)"
+    type: systematic_review
+    year: 2018
+    authority_tier: 2
+    identifiers:
+      doi: 10.1007/s40279-017-0808-x
+      pmid: "29129022"
+    url: https://doi.org/10.1007/s40279-017-0808-x
+    topics:
+      - thermoregulation
+
+  # Foundations campaign 2026-10-04 (exercise-physiology, Batch 2, 2026-10-06): priority sources for the research corpus.
+  # Identifiers copied from the stored evidence (JATS/PubMed/Bookshelf text), not typed from memory.
+  - id: doi-10-1113-jphysiol-2007-147629
+    title: >
+      V̇O2,max: what do we know, and what do we still need to know?
+    organization: "The Journal of Physiology"
+    type: narrative_review
+    year: 2008
+    authority_tier: 2
+    identifiers:
+      doi: 10.1113/jphysiol.2007.147629
+      pmid: "18006574"
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC2375567/
+    topics:
+      - exercise-physiology
+
+  - id: doi-10-1113-jphysiol-2007-143834
+    title: >
+      Endurance exercise performance: the physiology of champions
+    organization: "Joyner MJ, Coyle EF (The Journal of Physiology)"
+    type: narrative_review
+    year: 2008
+    authority_tier: 2
+    identifiers:
+      doi: 10.1113/jphysiol.2007.143834
+      pmid: "17901124"
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC2375555/
+    topics:
+      - exercise-physiology
+
+  - id: web-139d78f50d87
+    title: >
+      Regulation of Energy Substrate Metabolism in Endurance Exercise
+    organization: "International Journal of Environmental Research and Public Health"
+    type: narrative_review
+    year: 2021
+    authority_tier: 2
+    identifiers:
+      doi: 10.3390/ijerph18094963
+      pmid: "34066984"
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC8124511/
+    topics:
+      - exercise-physiology
+
+  - id: doi-10-1136-bjsports-2012-091296
+    title: >
+      International Olympic Committee consensus statement on thermoregulatory and altitude challenges for high-level
+      athletes
+    organization: "International Olympic Committee (British Journal of Sports Medicine)"
+    type: consensus_statement
+    year: 2012
+    authority_tier: 2
+    identifiers:
+      doi: 10.1136/bjsports-2012-091296
+      pmid: "22685119"
+    url: https://bjsm.bmj.com/content/46/11/770
+    topics:
+      - exercise-physiology
+
+  - id: web-0579bfdfdd1d
+    title: >
+      Soldier Load Carriage, Injuries, Rehabilitation and Physical Conditioning: An International Approach
+    organization: "International Journal of Environmental Research and Public Health"
+    type: narrative_review
+    year: 2021
+    authority_tier: 2
+    identifiers:
+      doi: 10.3390/ijerph18084010
+      pmid: "33920426"
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC8069713/
+    topics:
+      - exercise-physiology
+
+  - id: web-7cbf78b143b0
+    title: >
+      Central and Peripheral Fatigue in Physical Exercise Explained: A Narrative Review
+    organization: "International Journal of Environmental Research and Public Health"
+    type: narrative_review
+    year: 2022
+    authority_tier: 2
+    identifiers:
+      doi: 10.3390/ijerph19073909
+      pmid: "35409591"
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC8997532/
+    topics:
+      - exercise-physiology
+
+  - id: doi-10-2478-hukin-2019-0102
+    title: >
+      What are the Limiting Factors During an Ultra-Marathon? A Systematic Review of the Scientific Literature
+    organization: "Journal of Human Kinetics"
+    type: systematic_review
+    year: 2020
+    authority_tier: 2
+    identifiers:
+      doi: 10.2478/hukin-2019-0102
+      pmid: "32269654"
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC7126261/
+    topics:
+      - exercise-physiology
+
+
+  # Foundations campaign 2026-10-04 (nutrition-energy, Batch 2, 2026-10-06): priority sources for the research corpus.
+  # Identifiers copied from the stored evidence (JATS/PubMed/publisher text), not typed from memory.
+  - id: doi-10-1136-bjsports-2018-099027
+    title: >
+      IOC consensus statement: dietary supplements and the high-performance athlete
+    organization: "International Olympic Committee (British Journal of Sports Medicine)"
+    type: consensus_statement
+    year: 2018
+    authority_tier: 2
+    identifiers:
+      doi: 10.1136/bjsports-2018-099027
+      pmid: "29540367"
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC5867441/
+    topics:
+      - nutrition-energy
+
+  # Foundations prepublication correction 2026-10-06 (dispatch foundations-prepub-correct-1, operator flint-68).
+  # REDs 2023: stored corrected online version (its correction notice: Figure 6 updated online only; corr1 page appended);
+  # identifiers from the stored PubMed/publisher record. WMS EAH summary: a WMS magazine summary of the 2019-update
+  # guideline, registered as a summary, not as the guideline; the page shows no date or author, so the year is taken
+  # from the URL slug (2020EAH) and the summarized guideline's publication year.
+  - id: doi-10-1136-bjsports-2023-106994
+    title: >
+      2023 International Olympic Committee's (IOC) consensus statement on Relative Energy Deficiency in Sport (REDs)
+    organization: "International Olympic Committee (British Journal of Sports Medicine)"
+    type: consensus_statement
+    year: 2023
+    authority_tier: 2
+    identifiers:
+      doi: 10.1136/bjsports-2023-106994
+      pmid: "37752011"
+    url: https://bjsm.bmj.com/content/57/17/1073
+    topics:
+      - nutrition-energy
+
+  - id: web-c7da989554fc
+    title: >
+      Summary of the Wilderness Medical Society clinical practice guidelines for the management of exercise-associated
+      hyponatremia (WMS magazine summary of the 2019 update; not the guideline full text)
+    organization: "Wilderness Medical Society (WMS magazine)"
+    type: educational_resource
+    year: 2020
+    authority_tier: 2
+    identifiers:
+      doi: null
+      pmid: null
+    url: https://wms.org/magazine/1261/2020EAH-CPG/default.aspx
+    topics:
+      - nutrition-energy
+
+  - id: doi-10-1186-s12970-017-0189-4
+    title: >
+      International society of sports nutrition position stand: nutrient timing
+    organization: "International Society of Sports Nutrition (Journal of the ISSN)"
+    type: consensus_statement
+    year: 2017
+    authority_tier: 2
+    identifiers:
+      doi: 10.1186/s12970-017-0189-4
+      pmid: "28919842"
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC5596471/
+    topics:
+      - nutrition-energy
+
+  - id: doi-10-3389-fphys-2023-1202737
+    title: >
+      Comparison of different prediction models for estimation of walking and running energy expenditure
+    organization: "Frontiers in Physiology"
+    type: observational_study
+    year: 2023
+    authority_tier: 2
+    identifiers:
+      doi: 10.3389/fphys.2023.1202737
+      pmid: "38028785"
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC10643196/
+    topics:
+      - nutrition-energy
+
+  - id: doi-10-1038-s41598-020-70296-4
+    title: >
+      A comparison of the metabolic effects of sustained strenuous activity in polar environments on men and women
+    organization: "Scientific Reports"
+    type: observational_study
+    year: 2020
+    authority_tier: 2
+    identifiers:
+      doi: 10.1038/s41598-020-70296-4
+      pmid: "32807833"
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC7431584/
+    topics:
+      - nutrition-energy
+
+  - id: web-0a9fa676a1ce
+    title: >
+      Cold Exposure, Appetite, and Energy Balance (Chapter 12, Nutritional Needs in Cold and High-Altitude Environments)
+    organization: "Institute of Medicine Committee on Military Nutrition Research (National Academies Press, 1996)"
+    type: textbook
+    year: 1996
+    authority_tier: 2
+    identifiers: {}
+    url: https://www.nationalacademies.org/read/5197/chapter/17
+    topics:
+      - nutrition-energy
+
+  - id: web-8f15fba171fb
+    title: >
+      UIAA MedCom Consensus Statement No. 4: Nutritional Considerations in Mountaineering
+    organization: "UIAA Medical Commission (Morrison A, Schöffl V, Küpper T)"
+    type: consensus_statement
+    year: 2008
+    authority_tier: 2
+    identifiers: {}
+    url: https://www.theuiaa.org/documents/mountainmedicine/UIAA_MedCom_Rec_No_4_Nutrition_2008_V1-2.pdf
+    topics:
+      - nutrition-energy
+
+  # Foundations campaign 2026-10-04 (human-factors, Batch 3, 2026-10-06): priority sources for the research corpus.
+  # Identifiers copied from the stored evidence (JATS/PubMed/document text), not typed from memory.
+  - id: web-7f68ee0cda0b
+    title: >
+      Evidence of heuristic traps in recreational avalanche accidents
+    organization: "McCammon I (presented at the International Snow Science Workshop, Penticton BC, 2002)"
+    type: observational_study
+    year: 2002
+    authority_tier: 3
+    identifiers: {}
+    url: https://www.fai.org/sites/default/files/documents/heuristic_traps.pdf
+    topics:
+      - human-factors
+
+  - id: web-f34a62d08b88
+    title: >
+      Errors in Aviation Decision Making: Bad Decisions or Bad Luck?
+    organization: "Orasanu J, Martin L, Davison J (NASA-Ames; Fourth Conference on Naturalistic Decision Making, 1998)"
+    type: narrative_review
+    year: 1998
+    authority_tier: 3
+    identifiers: {}
+    url: https://ntrs.nasa.gov/api/citations/20020063485/downloads/20020063485.pdf
+    topics:
+      - human-factors
+
+  - id: doi-10-1037-a0018883
+    title: >
+      A Meta-Analysis of the Impact of Short-Term Sleep Deprivation on Cognitive Variables
+    organization: "Lim J, Dinges DF (Psychological Bulletin)"
+    type: meta_analysis
+    year: 2010
+    authority_tier: 2
+    identifiers:
+      doi: 10.1037/a0018883
+      pmid: "20438143"
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC3290659/
+    topics:
+      - human-factors
+
+  - id: doi-10-1097-pts-0000000000000816
+    title: >
+      What Do We Really Know About Crew Resource Management in Healthcare?: An Umbrella Review on Crew Resource
+      Management and Its Effectiveness
+    organization: "Journal of Patient Safety"
+    type: systematic_review
+    year: 2021
+    authority_tier: 2
+    identifiers:
+      doi: 10.1097/PTS.0000000000000816
+      pmid: "34852415"
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC8612906/
+    topics:
+      - human-factors
+
+  - id: doi-10-1136-bmjqs-2012-001797
+    title: >
+      Surgical checklists: a systematic review of impacts and implementation
+    organization: "Treadwell JR, et al. (BMJ Quality & Safety)"
+    type: systematic_review
+    year: 2014
+    authority_tier: 2
+    identifiers:
+      doi: 10.1136/bmjqs-2012-001797
+      pmid: "23922403"
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC3963558/
+    topics:
+      - human-factors
+
+  - id: doi-10-1177-15553434221147415
+    title: >
+      Decision-Making During High-Risk Events: A Systematic Literature Review
+    organization: "Journal of Cognitive Engineering and Decision Making"
+    type: systematic_review
+    year: 2023
+    authority_tier: 2
+    identifiers:
+      doi: 10.1177/15553434221147415
+      pmid: "37823061"
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC10564111/
+    topics:
+      - human-factors

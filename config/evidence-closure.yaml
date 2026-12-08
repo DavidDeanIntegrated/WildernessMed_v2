@@ -1,0 +1,38 @@
+# Evidence-closure budget (research-depth upgrade §11, §25).
+#
+# These are the REAL limiter. The AMS Phase B runs graded every gap `critical`
+# or `high` (0 moderate, 0 low across two runs), so filtering by importance
+# alone would authorize a closure attempt on every gap found. Importance now
+# decides ORDER; these caps decide how much gets done.
+#
+# SAFETY EXCEPTION (§25): a critical CLINICAL gap may exceed the soft budget,
+# but nothing may publish with it silently unresolved — that is enforced by the
+# gate and the verifier, never by relaxing a number here.
+
+enabled: true
+
+# One round is all Phase C does. The bounded loop is Phase D.
+max_rounds: 3
+max_gaps_per_round: 5
+
+# Gaps at these importance levels are eligible for automatic search.
+automatic_search_for:
+  - critical
+  - high
+moderate_if_budget_allows: true
+
+# Per-round retrieval caps.
+max_queries_per_gap: 6
+max_candidates_per_gap: 8
+max_new_sources: 20
+
+# Spend caps for the whole closure phase of one topic.
+max_search_requests: 10
+max_sol_calls: 3
+max_cost_usd: 1.50
+
+# Early-stop signals (§11). Phase C records these; Phase D acts on them.
+stop_if:
+  repeated_queries_no_new_sources: true
+  no_high_quality_sources_found: true
+  gap_classified_scientific_uncertainty: true

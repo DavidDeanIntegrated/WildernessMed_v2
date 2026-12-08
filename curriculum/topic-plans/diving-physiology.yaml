@@ -1,0 +1,164 @@
+# Topic scope plan. GENERATED and PROVISIONAL unless approval.status says physician_approved.
+# Edit freely; the content digest (`wmed plan-topic <id>`) is the scope version a run freezes.
+schema_version: 1
+topic_id: diving-physiology
+title: Diving Physiology and Barotrauma
+family: mechanism
+audience: clinicians who need the physiology behind the clinical chapters that build on this one
+purpose: explain the physiology causally, from the environmental stressor to the compensations, the failure modes
+  and the clinically important consequences — for Diving Physiology and Barotrauma
+in_scope:
+- Diving Physiology and Barotrauma as the curriculum entry defines it (domain diving, category physiology)
+out_of_scope:
+- content that belongs to a related chapter
+required_questions:
+- id: stressor_to_response
+  question: How does the environmental stressor produce the primary physiological change, and by what mechanism?
+  facets:
+    condition:
+    - diving physiology
+    - pulmonary barotrauma
+    - diving
+    relationship:
+    - mechanism
+    - mechanisms
+    - physiology
+    - physiologic
+    - physiological
+    - response
+    - responses
+    - pressure
+    - temperature
+    - hypoxia
+    - hypoxemia
+    - hypoxic
+    - oxygen
+  required: true
+  safety_critical: false
+  note: ''
+- id: compensation
+  question: What acute and longer-term compensations occur, over what time course?
+  facets:
+    condition:
+    - diving physiology
+    - pulmonary barotrauma
+    - diving
+    relationship:
+    - acclimatization
+    - acclimatize
+    - acclimatized
+    - compensation
+    - compensatory
+    - compensate
+    - adaptation
+    - adapt
+    - adaptive
+    - ventilation
+    - ventilatory
+    - cardiovascular
+    - renal
+    - hematologic
+    - time course
+    - days
+    - weeks
+  required: true
+  safety_critical: false
+  note: ''
+- id: failure_modes
+  question: How and why do the compensations fail, and what clinical syndromes result?
+  facets:
+    condition:
+    - diving physiology
+    - pulmonary barotrauma
+    - diving
+    relationship:
+    - failure
+    - fail
+    - fails
+    - syndrome
+    - illness
+    - edema
+    - injury
+    - injuries
+    - decompensation
+    - decompensate
+    - sickness
+  required: true
+  safety_critical: false
+  note: ''
+- id: clinical_consequences
+  question: Which clinically important consequences follow, and what do they imply for management taught elsewhere?
+  facets:
+    condition:
+    - diving physiology
+    - pulmonary barotrauma
+    - diving
+    relationship:
+    - clinical
+    - clinically
+    - implication
+    - implications
+    - management
+    - performance
+    - exercise
+    - sleep
+    - cognitive
+    - cognition
+  required: true
+  safety_critical: false
+  note: ''
+- id: uncertainty
+  question: Which parts of the model remain unsettled?
+  facets:
+    condition:
+    - diving physiology
+    - pulmonary barotrauma
+    - diving
+    relationship:
+    - unknown
+    - unresolved
+    - uncertain
+    - uncertainty
+    - controversy
+    - controversial
+    - further study
+    - not established
+    - unclear
+    - inconsistent
+  required: false
+  safety_critical: false
+  note: ''
+clinically_consequential:
+- numeric physiological thresholds the clinical chapters rely on
+- direction of each causal relationship
+conditional_requirements: []
+optional_material:
+- study cohort demographics
+- measurement methodology
+- historical models
+accepted_uncertainty:
+- individual variability and unresolved mechanisms are stated, not resolved
+expected_source_roles:
+- physiology reviews and primary human studies
+- the current clinical guideline where it states physiology
+review_requirements:
+- physician review of causal claims and any thresholds
+- scope approval of this plan before publication
+contract_id: null
+approval:
+  status: provisional
+  by: null
+  'on': null
+  note: ''
+generated_from:
+  template: mechanism
+  curriculum:
+    domain: diving
+    category: physiology
+    priority: medium
+    difficulty: foundational
+    search_terms:
+    - diving physiology
+    - pulmonary barotrauma
+    expected_sources: []
+generated_at: '2026-09-17T04:40:11.059355+00:00'
