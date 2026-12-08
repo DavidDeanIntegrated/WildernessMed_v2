@@ -10,8 +10,8 @@ Publisher text or paginated publication was visible for the following guidelines
 |---|---|---|
 | Care of Burns in the Wilderness | [2025 guideline](https://doi.org/10.1177/10806032251345768) | Bibliographic record |
 | Eye Injuries and Illnesses | [2024 guideline](https://doi.org/10.1177/10806032231223008) | Abstract |
-| Nonfreezing Cold Injuries and Warm Water Immersion Injuries | [2023 supplement](https://doi.org/10.1016/j.wem.2023.02.006) | Abstract. The guideline explicitly excludes chilblains, which requires separate evidence. |
-| Tick-Borne Illness in the United States | [2021 guideline](https://doi.org/10.1016/j.wem.2021.09.001) | Abstract |
+
+The private library now has the complete original WMS guideline on [tick-borne illness](https://doi.org/10.1016/j.wem.2021.09.001) (21 pages) and the [nonfreezing cold and warm water immersion supplement](https://doi.org/10.1016/j.wem.2023.02.006) (10 pages). The latter excludes chilblains. Use separate evidence for that condition.
 
 I recovered and checked the complete 13-page WMS exercise-associated hyponatremia guideline, including its tables, from another copy after the first PDF link failed. It is now held privately for review. [Journal record](https://doi.org/10.1016/j.wem.2019.11.003)
 
