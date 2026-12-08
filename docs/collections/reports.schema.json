@@ -1,0 +1,375 @@
+{
+  "$ref": "#/definitions/reports",
+  "definitions": {
+    "reports": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "title": {
+          "type": "string"
+        },
+        "domain": {
+          "type": "string"
+        },
+        "created": {
+          "type": "string"
+        },
+        "last_updated": {
+          "type": "string"
+        },
+        "evidence_through": {
+          "type": "string"
+        },
+        "status": {
+          "type": "string",
+          "enum": [
+            "published",
+            "draft"
+          ]
+        },
+        "published": {
+          "type": "string"
+        },
+        "sources": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "related": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "default": []
+        },
+        "verification": {
+          "type": "object",
+          "properties": {
+            "automated": {
+              "type": "boolean"
+            },
+            "verdict": {
+              "type": "string"
+            },
+            "sha256": {
+              "type": "string"
+            },
+            "raw_verdict": {
+              "type": "string"
+            },
+            "raw_sha256": {
+              "type": "string"
+            },
+            "verified_on": {
+              "type": "string"
+            },
+            "human_reviewed": {
+              "type": "boolean"
+            }
+          },
+          "required": [
+            "automated",
+            "verdict",
+            "verified_on",
+            "human_reviewed"
+          ],
+          "additionalProperties": false
+        },
+        "acceptance": {
+          "type": "object",
+          "properties": {
+            "status": {
+              "type": "string"
+            },
+            "physician_reviewed": {
+              "type": "boolean"
+            },
+            "publication_basis": {
+              "type": "string"
+            },
+            "candidate_sha256": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "status",
+            "physician_reviewed",
+            "publication_basis",
+            "candidate_sha256"
+          ],
+          "additionalProperties": false
+        },
+        "clinical_summary": {
+          "type": "object",
+          "properties": {
+            "schema_version": {
+              "type": "number",
+              "const": 1
+            },
+            "entries": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "id": {
+                    "type": "string"
+                  },
+                  "label": {
+                    "type": "string"
+                  },
+                  "kind": {
+                    "type": "string",
+                    "enum": [
+                      "syndrome",
+                      "situation",
+                      "principle"
+                    ]
+                  },
+                  "urgency": {
+                    "anyOf": [
+                      {
+                        "type": "string",
+                        "enum": [
+                          "emergency",
+                          "urgent",
+                          "routine"
+                        ]
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  },
+                  "urgency_claim_ids": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    },
+                    "default": []
+                  },
+                  "diagnostic_clues": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "text": {
+                          "type": "string"
+                        },
+                        "claim_ids": {
+                          "type": "array",
+                          "items": {
+                            "type": "string"
+                          },
+                          "minItems": 1
+                        },
+                        "source_ids": {
+                          "type": "array",
+                          "items": {
+                            "type": "string"
+                          },
+                          "minItems": 1
+                        },
+                        "display_source_ids": {
+                          "type": "array",
+                          "items": {
+                            "type": "string"
+                          },
+                          "default": []
+                        },
+                        "qualifier": {
+                          "type": [
+                            "string",
+                            "null"
+                          ]
+                        }
+                      },
+                      "required": [
+                        "text",
+                        "claim_ids",
+                        "source_ids"
+                      ],
+                      "additionalProperties": false
+                    },
+                    "default": []
+                  },
+                  "immediate_actions": {
+                    "type": "array",
+                    "items": {
+                      "$ref": "#/definitions/reports/properties/clinical_summary/properties/entries/items/properties/diagnostic_clues/items"
+                    },
+                    "default": []
+                  },
+                  "medications": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "drug": {
+                          "type": "string"
+                        },
+                        "role": {
+                          "anyOf": [
+                            {
+                              "type": "string",
+                              "enum": [
+                                "first_line",
+                                "alternative",
+                                "adjunct",
+                                "prophylaxis"
+                              ]
+                            },
+                            {
+                              "type": "null"
+                            }
+                          ]
+                        },
+                        "role_claim_ids": {
+                          "type": "array",
+                          "items": {
+                            "type": "string"
+                          },
+                          "default": []
+                        },
+                        "regimens": {
+                          "type": "array",
+                          "items": {
+                            "type": "object",
+                            "properties": {
+                              "numeric_claim_id": {
+                                "type": "string"
+                              },
+                              "supporting_claim_ids": {
+                                "type": "array",
+                                "items": {
+                                  "type": "string"
+                                },
+                                "default": []
+                              },
+                              "indication": {
+                                "type": "string"
+                              },
+                              "population": {
+                                "type": [
+                                  "string",
+                                  "null"
+                                ]
+                              },
+                              "dose": {
+                                "type": "string"
+                              },
+                              "route": {
+                                "type": [
+                                  "string",
+                                  "null"
+                                ]
+                              },
+                              "frequency": {
+                                "type": [
+                                  "string",
+                                  "null"
+                                ]
+                              },
+                              "qualifier": {
+                                "type": [
+                                  "string",
+                                  "null"
+                                ]
+                              },
+                              "source_ids": {
+                                "type": "array",
+                                "items": {
+                                  "type": "string"
+                                },
+                                "minItems": 1
+                              },
+                              "display_source_ids": {
+                                "type": "array",
+                                "items": {
+                                  "type": "string"
+                                },
+                                "default": []
+                              }
+                            },
+                            "required": [
+                              "numeric_claim_id",
+                              "indication",
+                              "dose",
+                              "source_ids"
+                            ],
+                            "additionalProperties": false
+                          },
+                          "minItems": 1
+                        }
+                      },
+                      "required": [
+                        "drug",
+                        "regimens"
+                      ],
+                      "additionalProperties": false
+                    },
+                    "default": []
+                  },
+                  "evacuation_criteria": {
+                    "type": "array",
+                    "items": {
+                      "$ref": "#/definitions/reports/properties/clinical_summary/properties/entries/items/properties/diagnostic_clues/items"
+                    },
+                    "default": []
+                  },
+                  "treatment_targets": {
+                    "type": "array",
+                    "items": {
+                      "$ref": "#/definitions/reports/properties/clinical_summary/properties/entries/items/properties/diagnostic_clues/items"
+                    },
+                    "default": []
+                  },
+                  "contraindications": {
+                    "type": "array",
+                    "items": {
+                      "$ref": "#/definitions/reports/properties/clinical_summary/properties/entries/items/properties/diagnostic_clues/items"
+                    },
+                    "default": []
+                  },
+                  "warnings": {
+                    "type": "array",
+                    "items": {
+                      "$ref": "#/definitions/reports/properties/clinical_summary/properties/entries/items/properties/diagnostic_clues/items"
+                    },
+                    "default": []
+                  }
+                },
+                "required": [
+                  "id",
+                  "label",
+                  "kind"
+                ],
+                "additionalProperties": false
+              },
+              "minItems": 1
+            }
+          },
+          "required": [
+            "schema_version",
+            "entries"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "id",
+        "title",
+        "domain",
+        "created",
+        "last_updated",
+        "evidence_through",
+        "status",
+        "sources"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "$schema": "http://json-schema.org/draft-07/schema#"
+}

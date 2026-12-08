@@ -1,0 +1,31 @@
+---
+import { keyDoses } from "../lib/clinical-summary.mjs";
+interface Props {
+  block: any;
+}
+const rows = keyDoses(Astro.props.block);
+---
+
+{
+  rows.length > 0 && (
+    <section class="rail-block" aria-labelledby="rail-doses">
+      <p class="rail-title" id="rail-doses">Key doses</p>
+      <ul class="rail-doses">
+        {rows.map((r) => (
+          <li>
+            <a href="#30-second-field-summary">
+              <span class="rd-drug">{r.drug}</span>
+              <span class="rd-dose">
+                {r.dose}
+                {r.frequency && ` ${r.frequency}`}
+              </span>
+              <span class="rd-ctx">
+                {r.entry} · {r.indication}
+              </span>
+            </a>
+          </li>
+        ))}
+      </ul>
+    </section>
+  )
+}

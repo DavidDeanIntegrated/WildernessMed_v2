@@ -1,0 +1,49 @@
+---
+import { sitePath } from "../lib/site-path";
+import type { CollectionEntry } from "astro:content";
+import TopicStatus from "./TopicStatus.astro";
+
+interface Props {
+  id: string;
+  title: string;
+  report?: CollectionEntry<"reports">;
+  status: string;
+  hasAlgorithm?: boolean;
+  hasCase?: boolean;
+}
+const { id, title, report, status, hasAlgorithm = false, hasCase = false } = Astro.props;
+const fm = report?.data;
+---
+
+{
+  fm ? (
+    <a
+      class="topic-card"
+      href={sitePath(`/topics/${id}/`)}
+      data-topic
+      data-published="1"
+      data-reviewed={fm.verification?.human_reviewed ? "1" : "0"}
+      data-algorithm={hasAlgorithm ? "1" : "0"}
+      data-updated={fm.last_updated}
+    >
+      <span class="tc-mark ok" aria-hidden="true">✓</span>
+      <span class="tc-body">
+        <span class="t">{fm.title}</span>
+        <span class="sub">
+          <TopicStatus status={fm.status === "draft" ? "needs_physician_review" : "published"} humanReviewed={fm.verification?.human_reviewed} />
+          {fm.sources.length} sources · evidence through {fm.evidence_through}
+          {hasAlgorithm && " · algorithm"}
+          {hasCase && " · teaching case"}
+        </span>
+      </span>
+    </a>
+  ) : (
+    <div class="topic-planned" data-topic data-published="0" data-reviewed="0" data-algorithm="0">
+      <span class="tc-mark" aria-hidden="true">{status === "pending" ? "○" : "◐"}</span>
+      <span class="tc-body">
+        <span class="t">{title}</span>
+        <TopicStatus status={status} />
+      </span>
+    </div>
+  )
+}

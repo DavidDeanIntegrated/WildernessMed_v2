@@ -17,8 +17,8 @@ const { block, body } = Astro.props;
 const entries = summaryView(block, body);
 ---
 
-<section class="field-summary field-summary--structured" aria-labelledby="clinical-field-card" data-structured>
-  <h2 id="clinical-field-card">Clinical field card</h2>
+<section id="clinical-field-card" class="field-summary field-summary--structured" aria-labelledby="30-second-field-summary" data-structured>
+  <h2 id="30-second-field-summary">30-Second Field Summary</h2>
   <ol class="fs-entries">
     {
       entries.map((e) => (

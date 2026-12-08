@@ -1,0 +1,149 @@
+---
+/**
+ * "On this page" navigation. Anchors come from the rendered chapter's own
+ * headings, so only sections that exist are listed. `variant="rail"` is the
+ * sticky desktop list; `variant="mobile"` is a collapsed disclosure shown
+ * beneath the desktop breakpoint; `variant="float"` is the sticky jump bar
+ * for long pages beneath that breakpoint (Back to field summary · Sections).
+ */
+import type { MarkdownHeading } from "astro";
+
+interface Props {
+  headings: MarkdownHeading[];
+  /** Extra anchors rendered outside the markdown body (e.g. References). */
+  extra?: { slug: string; text: string }[];
+  variant: "rail" | "mobile" | "float";
+}
+const { headings, extra = [], variant } = Astro.props;
+
+type Node = { slug: string; text: string; children: Node[] };
+const tree: Node[] = [];
+for (const h of headings) {
+  if (h.depth === 2) tree.push({ slug: h.slug, text: h.text, children: [] });
+  else if (h.depth === 3 && tree.length) tree[tree.length - 1].children.push({ slug: h.slug, text: h.text, children: [] });
+}
+for (const e of extra) tree.push({ ...e, children: [] });
+const id = `toc-${variant}`;
+---
+
+{
+  variant === "rail" ? (
+    <nav class="toc toc-rail" aria-labelledby={`${id}-title`} data-toc>
+      <p class="rail-title" id={`${id}-title`}>On this page</p>
+      <ol>
+        {tree.map((n) => (
+          <li>
+            <a href={`#${n.slug}`}>{n.text}</a>
+            {n.children.length > 0 && (
+              <ol>
+                {n.children.map((c) => (
+                  <li><a href={`#${c.slug}`}>{c.text}</a></li>
+                ))}
+              </ol>
+            )}
+          </li>
+        ))}
+      </ol>
+    </nav>
+  ) : variant === "mobile" ? (
+    <details class="toc toc-mobile no-print" data-pagefind-ignore="index">
+      <summary>On this page</summary>
+      <nav aria-label="On this page">
+        <ol>
+          {tree.map((n) => (
+            <li><a href={`#${n.slug}`}>{n.text}</a></li>
+          ))}
+        </ol>
+      </nav>
+    </details>
+  ) : (
+    /* Sticky jump bar for narrow screens. Major sections only, so the sheet
+       stays short. The in-page disclosure and the back-to-top link still work
+       if this bar is unavailable. Desktop keeps the rail. */
+    <div class="chapter-nav no-print" data-chapter-nav>
+      {tree.some((n) => n.slug === "30-second-field-summary") && (
+        <a class="chapter-nav-back" href="#30-second-field-summary">Back to field summary</a>
+      )}
+      <button
+        type="button"
+        class="chapter-nav-toggle"
+        aria-expanded="false"
+        aria-controls={`${id}-menu`}
+        data-chapter-nav-toggle
+      >
+        <svg aria-hidden="true" viewBox="0 0 16 16" width="14" height="14" focusable="false">
+          <path d="M2 4h12M2 8h12M2 12h8" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" />
+        </svg>
+        <span class="visually-hidden">Jump to a section: </span>Sections
+      </button>
+      <nav id={`${id}-menu`} class="chapter-nav-menu" aria-label="Chapter sections" hidden>
+        <ol>
+          {tree.map((n) => (
+            <li><a href={`#${n.slug}`}>{n.text}</a></li>
+          ))}
+        </ol>
+      </nav>
+    </div>
+  )
+}
+
+<script>
+  // Sticky chapter navigator (narrow screens). The sheet is a plain list of
+  // same-page links so native anchor behaviour is preserved. The bar itself
+  // stays on screen; desktop uses the rail instead.
+  const root = document.querySelector<HTMLElement>("[data-chapter-nav]");
+  const toggle = root?.querySelector<HTMLButtonElement>("[data-chapter-nav-toggle]");
+  const menu = root?.querySelector<HTMLElement>(".chapter-nav-menu");
+  if (root && toggle && menu) {
+    const links = [...menu.querySelectorAll<HTMLAnchorElement>("a")];
+
+    const setOpen = (open: boolean, focus = true) => {
+      menu.hidden = !open;
+      toggle.setAttribute("aria-expanded", String(open));
+      root.classList.toggle("is-open", open);
+      if (!focus) return;
+      if (open) links[0]?.focus();
+      else toggle.focus();
+    };
+    const isOpen = () => !menu.hidden;
+
+    toggle.addEventListener("click", () => setOpen(!isOpen()));
+
+    // Choosing a section: let the anchor navigate, then close.
+    links.forEach((a) => a.addEventListener("click", () => setOpen(false, false)));
+
+    root.addEventListener("keydown", (e) => {
+      if (e.key === "Escape" && isOpen()) {
+        e.preventDefault();
+        setOpen(false);
+        return;
+      }
+      if (!isOpen() || !(e.target instanceof HTMLAnchorElement)) return;
+      const i = links.indexOf(e.target);
+      if (e.key === "ArrowDown" || e.key === "ArrowUp") {
+        e.preventDefault();
+        const step = e.key === "ArrowDown" ? 1 : -1;
+        links[(i + step + links.length) % links.length]?.focus();
+      } else if (e.key === "Home") {
+        e.preventDefault();
+        links[0]?.focus();
+      } else if (e.key === "End") {
+        e.preventDefault();
+        links[links.length - 1]?.focus();
+      }
+    });
+
+    // Close when interaction moves elsewhere (tap outside, Tab out).
+    document.addEventListener("pointerdown", (e) => {
+      if (isOpen() && !root.contains(e.target as Node)) setOpen(false, false);
+    });
+    root.addEventListener("focusout", (e) => {
+      // Only when focus lands somewhere else. A null relatedTarget is a blur
+      // from a tap (Safari does not focus links on touch) and must not hide
+      // the sheet before that tap's click reaches its link.
+      const next = e.relatedTarget as Node | null;
+      if (isOpen() && next && !root.contains(next)) setOpen(false, false);
+    });
+
+  }
+</script>

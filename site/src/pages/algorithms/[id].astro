@@ -1,0 +1,195 @@
+---
+import { sitePath } from "../../lib/site-path";
+import { getCollection } from "astro:content";
+import Base from "../../layouts/Base.astro";
+import { curriculumTopics, evidenceMeta } from "../../lib/pipeline";
+
+export async function getStaticPaths() {
+  const algorithms = await getCollection("algorithms");
+  return algorithms.map((a) => ({ params: { id: a.data.id }, props: { entry: a } }));
+}
+
+const { entry } = Astro.props;
+const a = entry.data;
+const nodes = new Map(a.nodes.map((n) => [n.id, n]));
+const topics = new Map(curriculumTopics().map((t) => [t.id, t]));
+const topicTitle = topics.get(a.topic)?.title ?? a.topic;
+const publishedIds = new Set((await getCollection("reports")).map((r) => r.data.id));
+const meta = evidenceMeta();
+const sources = a.source_ids.map((id) => meta.get(id) ?? { source_id: id, title: id, url: null });
+const cases = (await getCollection("cases")).filter((c) => c.data.topic === a.topic);
+
+/** Static outline of the whole tree — this is what prints, what search indexes,
+ *  and what a reader sees with JavaScript disabled. */
+interface Row {
+  depth: number;
+  branch: string | null;
+  node: (typeof a.nodes)[number];
+  repeat: boolean;
+}
+const rows: Row[] = [];
+const emitted = new Set<string>();
+(function walk(id: string, depth: number, branch: string | null) {
+  const node = nodes.get(id);
+  if (!node) return;
+  const repeat = emitted.has(id);
+  rows.push({ depth, branch, node, repeat });
+  if (repeat) return;
+  emitted.add(id);
+  if (node.yes) walk(node.yes, depth + 1, "Yes");
+  if (node.no) walk(node.no, depth + 1, "No");
+})(a.start, 0, null);
+---
+
+<Base title={a.title} description={`${a.title} — field decision algorithm.`}>
+  <article class="chapter" data-pagefind-body>
+    <h1>{a.title}</h1>
+    <p class="topic-meta">
+      {topicTitle}
+      {a.derived_from && <> · derived from the {topicTitle} chapter</>}
+    </p>
+
+    <div class="status-banner no-search" data-pagefind-ignore>
+      <div>
+        <span class="k">Human physician review:</span>
+        {
+          a.human_reviewed ? (
+            <span class="ok">Completed</span>
+          ) : (
+            <span class="pending">Not yet completed</span>
+          )
+        }
+      </div>
+      <div>
+        <span class="k">Evidence base:</span>
+        <strong>{a.source_ids.length} preserved source{a.source_ids.length === 1 ? "" : "s"}</strong>
+      </div>
+    </div>
+
+    <section class="no-print" data-pagefind-ignore>
+      <h2>Walk through it</h2>
+      <div id="walk" class="walk" data-start={a.start} hidden>
+        <div id="walk-body"></div>
+        <div class="walk-actions">
+          <button type="button" id="walk-back">Back</button>
+          <button type="button" id="walk-restart">Start over</button>
+        </div>
+      </div>
+      <noscript>
+        <p class="topic-meta">
+          The interactive walkthrough needs JavaScript; the full decision tree below covers the same
+          content.
+        </p>
+      </noscript>
+      <script is:inline define:vars={{ nodes: Object.fromEntries(nodes), start: a.start }}>
+        (() => {
+          const root = document.getElementById("walk");
+          const body = document.getElementById("walk-body");
+          if (!root || !body) return;
+          root.hidden = false;
+          const history = [];
+          let current = start;
+
+          const render = () => {
+            const node = nodes[current];
+            if (!node) return;
+            body.innerHTML = "";
+            const box = document.createElement("div");
+            box.className = node.question ? "walk-question" : "walk-outcome" + (node.urgent ? " urgent" : "");
+            const head = document.createElement("p");
+            head.className = "walk-head";
+            head.textContent = node.question ?? node.outcome ?? "";
+            box.appendChild(head);
+            if (node.detail) {
+              const detail = document.createElement("p");
+              detail.className = "walk-detail";
+              detail.textContent = node.detail;
+              box.appendChild(detail);
+            }
+            if (node.question) {
+              const choices = document.createElement("div");
+              choices.className = "walk-choices";
+              for (const [label, target] of [["Yes", node.yes], ["No", node.no]]) {
+                if (!target) continue;
+                const b = document.createElement("button");
+                b.type = "button";
+                b.textContent = label;
+                b.addEventListener("click", () => {
+                  history.push(current);
+                  current = target;
+                  render();
+                });
+                choices.appendChild(b);
+              }
+              box.appendChild(choices);
+            }
+            body.appendChild(box);
+            document.getElementById("walk-back").disabled = history.length === 0;
+          };
+
+          document.getElementById("walk-back").addEventListener("click", () => {
+            if (history.length) {
+              current = history.pop();
+              render();
+            }
+          });
+          document.getElementById("walk-restart").addEventListener("click", () => {
+            history.length = 0;
+            current = start;
+            render();
+          });
+          render();
+        })();
+      </script>
+    </section>
+
+    <section>
+      <h2>Full decision tree</h2>
+      <ol class="tree">
+        {
+          rows.map((r) => (
+            <li
+              class:list={[
+                `depth-${Math.min(r.depth, 6)}`,
+                r.node.urgent && "urgent",
+                !r.node.question && "outcome",
+              ]}
+            >
+              {r.branch && <span class="branch">{r.branch} →</span>}
+              <span class="node-text">{r.node.question ?? r.node.outcome}</span>
+              {r.repeat && <span class="badge">see above</span>}
+              {!r.repeat && r.node.detail && <p class="node-detail">{r.node.detail}</p>}
+            </li>
+          ))
+        }
+      </ol>
+    </section>
+
+    <section data-pagefind-ignore>
+      <h2>Evidence sources</h2>
+      <ul>
+        {
+          sources.map((s) => (
+            <li>{s.url ? <a href={s.url} rel="noopener">{s.title}</a> : s.title}</li>
+          ))
+        }
+      </ul>
+    </section>
+
+    <section data-pagefind-ignore class="no-print">
+      <h2>See also</h2>
+      <ul>
+        {publishedIds.has(a.topic) && (
+          <li>
+            <a href={sitePath(`/topics/${a.topic}/`)}>{topicTitle} — full chapter</a>
+          </li>
+        )}
+        {cases.map((c) => (
+          <li>
+            <a href={sitePath(`/cases/${c.data.id}/`)}>Case — {topicTitle}</a>
+          </li>
+        ))}
+      </ul>
+    </section>
+  </article>
+</Base>

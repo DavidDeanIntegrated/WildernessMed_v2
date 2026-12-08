@@ -1,0 +1,66 @@
+altitude-acclimatization:
+  next_review: '2027-12-02'
+  status: published
+altitude-ams:
+  next_review: '2027-03-04'
+  status: published
+altitude-hape:
+  next_review: '2027-03-27'
+  status: published
+altitude-physiology:
+  next_review: '2028-09-14'
+  status: published
+avalanche-rescue:
+  next_review: '2027-04-01'
+  status: published
+cold-frostbite:
+  next_review: '2027-03-07'
+  status: published
+cold-hypothermia:
+  next_review: '2027-03-02'
+  status: published
+diving-dcs:
+  next_review: '2027-09-25'
+  status: published
+drowning-submersion:
+  next_review: '2027-03-07'
+  status: published
+evac-decision:
+  next_review: '2027-09-24'
+  status: published
+exercise-physiology:
+  next_review: '2028-09-25'
+  status: published
+gi-travelers-diarrhea:
+  next_review: '2027-09-12'
+  status: published
+heat-acclimatization:
+  next_review: '2027-12-02'
+  status: published
+heat-illness:
+  next_review: '2027-03-07'
+  status: published
+human-factors:
+  next_review: '2027-10-01'
+  status: published
+lightning-injury:
+  next_review: '2027-09-25'
+  status: published
+nutrition-energy:
+  next_review: '2027-10-01'
+  status: published
+risk-assessment:
+  next_review: '2027-10-01'
+  status: published
+thermoregulation:
+  next_review: '2028-09-24'
+  status: published
+tox-pit-viper:
+  next_review: '2027-03-02'
+  status: published
+trauma-head:
+  next_review: '2027-09-29'
+  status: published
+trauma-shock:
+  next_review: '2027-09-26'
+  status: published

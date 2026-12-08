@@ -1,16 +1,162 @@
 ---
-import {getCollection} from 'astro:content';
-import Reader from '../layouts/Reader.astro';
-import {readFileSync} from 'node:fs';
-import yaml from 'js-yaml';
-import editions from '../../../audit/editions.json';
-const all=yaml.load(readFileSync('../curriculum/topics.yaml','utf8'));
-const domains=yaml.load(readFileSync('../curriculum/domains.yaml','utf8'));
-const chapters=await getCollection('chapters');
-const available=new Set(chapters.map(c=>c.id));
+import { getCollection } from "astro:content";
+import Base from "../layouts/Base.astro";
+import SearchPanel from "../components/SearchPanel.astro";
+import TopicCard from "../components/TopicCard.astro";
+import { curriculumTopics, domainNames, topicStates } from "../lib/pipeline";
+
+const reports = await getCollection("reports");
+const published = new Map(reports.map((r) => [r.data.id, r]));
+const topics = curriculumTopics();
+const domains = domainNames();
+const states = topicStates();
+const withAlgorithm = new Set((await getCollection("algorithms")).map((a) => a.data.topic));
+const withCase = new Set((await getCollection("cases")).map((c) => c.data.topic));
+
+const byDomain = new Map<string, typeof topics>();
+for (const t of topics) {
+  if (!byDomain.has(t.domain)) byDomain.set(t.domain, []);
+  byDomain.get(t.domain)!.push(t);
+}
+// Domains with published chapters first, then curriculum order.
+const domainOrder = [...byDomain.keys()].sort((a, b) => {
+  const pa = byDomain.get(a)!.some((t) => published.has(t.id)) ? 0 : 1;
+  const pb = byDomain.get(b)!.some((t) => published.has(t.id)) ? 0 : 1;
+  return pa - pb;
+});
+
+const statusOf = (id: string) => (published.has(id) ? "published" : (states[id]?.status ?? "pending"));
+const inPipeline = topics.filter((t) => !["published", "pending"].includes(statusOf(t.id))).length;
+const reviewed = reports.filter((r) => r.data.verification?.human_reviewed).length;
+
+// Filters are offered only where the data can answer them.
+const filters = [
+  ["all", "All"],
+  ["published", "Published"],
+  ...(reviewed > 0 ? [["reviewed", "Physician reviewed"]] : []),
+  ...(withAlgorithm.size > 0 ? [["algorithm", "Algorithms"]] : []),
+  ["recent", "Recently updated"],
+];
 ---
-<Reader title="Wilderness Medicine"><h1>Wilderness Medicine</h1>
-<p>Field assessment, treatment and evacuation for clinicians working away from definitive care.</p>
-<p>{chapters.length} chapters available across a curriculum of {all.length}. Each chapter identifies its edition and physician-review status.</p>
-{Object.entries(domains).map(([domain,name])=>{const topics=all.filter(t=>t.domain===domain && available.has(t.id));return topics.length>0&&<section><h2>{name}</h2><ul>{topics.map(t=><li><a href={'./topics/'+t.id+'/'}>{t.title}</a>{editions[t.id].status==='needs_physician_review'&&<small> · Needs physician review</small>}</li>)}</ul></section>})}
-<p><a href="https://github.com/DavidDeanIntegrated/WildernessMed_v2/blob/main/SOURCE-ACCESS.md">Source access and acquisition list</a></p></Reader>
+
+<Base width="medium">
+  <section class="hero">
+    <h1>Wilderness Medicine OS</h1>
+    <SearchPanel id="search" variant="home" />
+    <p class="lede">
+      A physician-facing wilderness medicine reference in which every chapter is written from a
+      frozen, citable evidence corpus and independently verified — claim by claim, dose by dose —
+      before it can be published.
+    </p>
+    <p class="coverage">
+      {published.size} of {topics.length} curriculum topics published{
+        inPipeline > 0 ? ` · ${inPipeline} in the pipeline` : ""
+      }
+    </p>
+  </section>
+
+  <div class="filters no-print" role="group" aria-label="Filter topics" data-filters>
+    {filters.map(([key, label], i) => (
+      <button type="button" data-filter={key} aria-pressed={i === 0 ? "true" : "false"}>{label}</button>
+    ))}
+    <span class="filters-note" data-filter-note aria-live="polite"></span>
+  </div>
+
+  {
+    domainOrder.map((d) => {
+      const list = byDomain.get(d)!;
+      const done = list.filter((t) => published.has(t.id));
+      const unpublished = list.filter((t) => !published.has(t.id));
+      return (
+        <section class="domain-block" data-domain>
+          <h2>
+            <span>{domains[d] ?? d}</span>
+            <span class="domain-progress">
+              {done.length} / {list.length} published
+            </span>
+          </h2>
+          {done.map((t) => (
+            <TopicCard
+              id={t.id}
+              title={t.title}
+              report={published.get(t.id)}
+              status="published"
+              hasAlgorithm={withAlgorithm.has(t.id)}
+              hasCase={withCase.has(t.id)}
+            />
+          ))}
+          {unpublished.length > 0 && (
+            <details class="planned-more" data-planned>
+              <summary>
+                {unpublished.length} unpublished {unpublished.length === 1 ? "topic" : "topics"}
+              </summary>
+              <div class="planned-list">
+                {unpublished.map((t) => (
+                  <TopicCard id={t.id} title={t.title} status={statusOf(t.id)} />
+                ))}
+              </div>
+            </details>
+          )}
+        </section>
+      );
+    })
+  }
+
+  <div class="disclaimer">
+    Chapters are machine-generated from published evidence and pass automated adversarial
+    verification before release. Chapters not yet marked “physician reviewed” have not undergone
+    human expert review.
+  </div>
+</Base>
+
+<script>
+  // Client-side topic filters. Without JS the page shows everything.
+  const group = document.querySelector<HTMLElement>("[data-filters]");
+  if (group) {
+    const buttons = [...group.querySelectorAll<HTMLButtonElement>("button[data-filter]")];
+    const rows = [...document.querySelectorAll<HTMLElement>("[data-topic]")];
+    const sections = [...document.querySelectorAll<HTMLElement>("[data-domain]")];
+    const note = group.querySelector<HTMLElement>("[data-filter-note]");
+    const RECENT_DAYS = 60;
+    const isRecent = (d?: string) =>
+      !!d && Date.now() - new Date(d).getTime() < RECENT_DAYS * 86400000;
+    const matches = (el: HTMLElement, f: string) => {
+      const ds = el.dataset;
+      if (f === "all") return true;
+      if (f === "published") return ds.published === "1";
+      if (f === "reviewed") return ds.reviewed === "1";
+      if (f === "algorithm") return ds.algorithm === "1";
+      if (f === "recent") return ds.published === "1" && isRecent(ds.updated);
+      return true;
+    };
+    const apply = (f: string) => {
+      buttons.forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.filter === f)));
+      let shown = 0;
+      rows.forEach((r) => {
+        const on = matches(r, f);
+        r.hidden = !on;
+        if (on) shown++;
+      });
+      sections.forEach((s) => {
+        const visible = [...s.querySelectorAll<HTMLElement>("[data-topic]")].some((r) => !r.hidden);
+        s.hidden = !visible;
+        // A filter that reaches into a collapsed domain opens it.
+        const det = s.querySelector<HTMLDetailsElement>("[data-planned]");
+        if (det) {
+          const inside = [...det.querySelectorAll<HTMLElement>("[data-topic]")].some((r) => !r.hidden);
+          det.hidden = !inside;
+          // A filter that matches an unpublished topic opens the disclosure.
+          det.open = f !== "all" && inside;
+        }
+      });
+      if (note)
+        note.textContent =
+          f === "all" ? "" : `${shown} ${shown === 1 ? "topic" : "topics"}${f === "recent" ? ` updated in the last ${RECENT_DAYS} days` : ""}`;
+    };
+    buttons.forEach((b) => b.addEventListener("click", () => apply(b.dataset.filter!)));
+  }
+</script>
+
+<style>
+  [data-domain] :global([data-topic][hidden]) { display: none; }
+</style>

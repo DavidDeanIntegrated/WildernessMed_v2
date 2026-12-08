@@ -1,28 +1,256 @@
 ---
-import {getCollection,render} from 'astro:content';
-import Reader from '../../layouts/Reader.astro';
-import FieldSummary from '../../components/FieldSummary.astro';
-import editions from '../../../../audit/editions.json';
-import sources from '../../../../audit/bibliography.json';
-export async function getStaticPaths(){return (await getCollection('chapters')).map(ch=>({params:{id:ch.id},props:{ch}}))}
-const {ch}=Astro.props;
-const fm=ch.data;
-const item=editions[ch.id];
-if(!item)throw new Error('Missing edition record for '+ch.id);
-const {Content,headings}=await render(ch);
-const pending=item.status==='needs_physician_review';
-const links=fm.sources.filter(id=>sources[id]?.url || sources[id]?.doi);
+import { sitePath } from "../../lib/site-path";
+import { getCollection, render } from "astro:content";
+import Base from "../../layouts/Base.astro";
+import ArticleShell from "../../components/ArticleShell.astro";
+import ArticleHeader from "../../components/ArticleHeader.astro";
+import EvidenceStatus from "../../components/EvidenceStatus.astro";
+import TableOfContents from "../../components/TableOfContents.astro";
+import TopicStatus from "../../components/TopicStatus.astro";
+import FieldSummary from "../../components/FieldSummary.astro";
+import KeyDoses from "../../components/KeyDoses.astro";
+import { curriculumTopics, domainNames, evidenceMeta, topicStateOf } from "../../lib/pipeline";
+import { publicationSummary } from "../../lib/provenance.mjs";
+
+export async function getStaticPaths() {
+  const reports = await getCollection("reports");
+  return reports.map((report) => ({ params: { id: report.data.id }, props: { report } }));
+}
+
+const { report } = Astro.props;
+const { Content, headings } = await render(report);
+const fm = report.data;
+const summary = fm.status === "draft" ? { physicianReviewed: false, review: "Needs physician review" } : publicationSummary(fm);
+const domains = domainNames();
+const topics = new Map(curriculumTopics().map((t) => [t.id, t]));
+const publishedIds = new Set((await getCollection("reports")).map((r) => r.data.id));
+const meta = evidenceMeta();
+const state = topicStateOf(fm.id);
+
+const relatedTopics = fm.related.map((id) => ({
+  id,
+  title: topics.get(id)?.title ?? id,
+  published: publishedIds.has(id),
+}));
+
+// Tools built from this chapter's evidence (data-driven: only what exists).
+const algorithms = (await getCollection("algorithms")).filter((a) => a.data.topic === fm.id);
+const cases = (await getCollection("cases")).filter((c) => c.data.topic === fm.id);
+
+// Sources preserved for this chapter but not cited inline. The chapter's own
+// References list (in the markdown, numbered in citation order) is the primary
+// bibliography; this list keeps the full evidence base visible.
+const cited = new Set([...report.body!.matchAll(/\[@([a-z0-9][a-z0-9-]*)\]/g)].map((m) => m[1]));
+const uncited = fm.sources
+  .filter((id) => !cited.has(id))
+  .map((id) => meta.get(id) ?? { source_id: id, title: id, url: null, journal: null, year: null, completeness: null, pmid: null });
+
+// Structured summary: rendered from data when the pipeline published one; the
+// remark plugin drops the markdown section in that case, so its heading is
+// re-added to the outline here.
+const structured = fm.clinical_summary ?? null;
+const outline = structured
+  ? [{ depth: 2, slug: "30-second-field-summary", text: "30-Second Field Summary" }, ...headings]
+  : headings;
+
+const tocExtra = [
+  ...(uncited.length ? [{ slug: "evidence-base", text: "Additional preserved sources" }] : []),
+  ...(relatedTopics.length ? [{ slug: "related", text: "Related topics" }] : []),
+];
 ---
-<Reader title={fm.title}><p class="meta">{fm.domain} · Evidence through {fm.evidence_through.toISOString().slice(0,10)}</p>
-<h1>{fm.title}</h1><p><span class:list={['status',{pending}]}>{pending?'Needs physician review':'Carried forward from original publication'}</span></p>
-{pending&&<aside>Independent Codex checks completed. Physician review of this edition is pending.</aside>}
-<nav aria-label="Chapter sections"><ul class="toc">{fm.clinical_summary&&<li><a href="#clinical-field-card">Clinical field card</a></li>}{headings.filter(h=>h.depth===2).map(h=><li><a href={'#'+h.slug}>{h.text}</a></li>)}</ul></nav>
-{fm.clinical_summary&&<FieldSummary block={fm.clinical_summary} body={ch.body}/>}
-<Content/>
-{links.length>0&&<details><summary>Source publications and identifiers</summary><ul>{links.map(id=><li><a href={sources[id].url||'https://doi.org/'+sources[id].doi}>{sources[id].title||id}</a></li>)}</ul></details>}
-{pending && <p>
-  <a href={`https://github.com/DavidDeanIntegrated/WildernessMed_v2/blob/main/audit/${ch.id}/comparisons.json`}>Clinical comparisons for this chapter</a>
-  {' · '}
-  <a href={`https://github.com/DavidDeanIntegrated/WildernessMed_v2/blob/main/audit/${ch.id}/eligibility.json`}>Release checks</a>
-</p>}
-<p><a href="https://github.com/DavidDeanIntegrated/WildernessMed_v2/blob/main/audit/editions.json">Edition register</a></p></Reader>
+
+<Base width="wide" headerSearch title={fm.title} description={`${fm.title} — evidence-verified wilderness medicine chapter.`}>
+  <ArticleShell>
+    <article class="chapter" data-pagefind-body>
+      <ArticleHeader
+        title={fm.title}
+        domain={domains[fm.domain] ?? fm.domain}
+        published={fm.published}
+        lastUpdated={fm.last_updated}
+      />
+
+      <EvidenceStatus fm={fm} nextReview={state?.next_review} referencesHref="#references" />
+
+      <TableOfContents headings={outline} extra={tocExtra} variant="mobile" />
+
+      {structured && <FieldSummary block={structured} body={report.body!} />}
+
+      <Content />
+
+      <p class="back-to-top no-print"><a href="#main">Back to top</a></p>
+
+      {
+        uncited.length > 0 && (
+          <section id="evidence-base" data-pagefind-ignore>
+            <h2>Additional preserved sources</h2>
+            <p class="topic-meta">
+              {uncited.length} further sources were retrieved into this chapter's frozen evidence
+              store and informed research and verification, but are not cited inline above. Every
+              source is preserved verbatim with retrieval provenance.
+            </p>
+            <ul class="ref-list ref-list--compact">
+              {uncited.map((s) => (
+                <li class="ref-item">
+                  <p class="ref-body">
+                    <span class="ref-title">
+                      {s.url ? <a href={s.url} rel="noopener">{s.title}</a> : s.title}
+                    </span>
+                    <span class="ref-meta">
+                      {[s.journal, s.year, s.completeness].filter(Boolean).join(" · ")}
+                      {(s.journal || s.year || s.completeness) && " · "}
+                      <code class="ref-id">{s.source_id}</code>
+                    </span>
+                  </p>
+                </li>
+              ))}
+            </ul>
+          </section>
+        )
+      }
+
+      {
+        relatedTopics.length > 0 && (
+          <section id="related" data-pagefind-ignore>
+            <h2>Related topics</h2>
+            <ul>
+              {relatedTopics.map((t) =>
+                t.published ? (
+                  <li><a href={sitePath(`/topics/${t.id}/`)}>{t.title}</a></li>
+                ) : (
+                  <li>{t.title} <TopicStatus status="pending" /></li>
+                ),
+              )}
+            </ul>
+          </section>
+        )
+      }
+    </article>
+
+    <Fragment slot="rail">
+      <TableOfContents headings={outline} extra={tocExtra} variant="rail" />
+
+      <section class="rail-block" aria-labelledby="rail-chapter">
+        <p class="rail-title" id="rail-chapter">Chapter</p>
+        <dl class="rail-facts">
+          <div><dt>Review</dt><dd class:list={{ ok: summary.physicianReviewed, pending: !summary.physicianReviewed }}>{summary.review}</dd></div>
+          <div><dt>Evidence through</dt><dd>{fm.evidence_through}</dd></div>
+          <div><dt>Sources</dt><dd><a href="#references">{fm.sources.length} preserved</a></dd></div>
+          {state?.next_review && <div><dt>Next review</dt><dd>{state.next_review}</dd></div>}
+        </dl>
+      </section>
+
+      {structured && <KeyDoses block={structured} />}
+
+      {
+        (algorithms.length > 0 || cases.length > 0) && (
+          <section class="rail-block" aria-labelledby="rail-tools">
+            <p class="rail-title" id="rail-tools">Tools</p>
+            <ul class="rail-links">
+              {algorithms.map((a) => (
+                <li><a href={sitePath(`/algorithms/${a.data.id}/`)}>{a.data.title}</a></li>
+              ))}
+              {cases.map((c) => (
+                <li><a href={sitePath(`/cases/${c.data.id}/`)}>Teaching case: {c.data.difficulty}</a></li>
+              ))}
+            </ul>
+          </section>
+        )
+      }
+
+      <section class="rail-block">
+        <button type="button" class="rail-button" data-print>Print / save as PDF</button>
+      </section>
+    </Fragment>
+  </ArticleShell>
+
+  <TableOfContents headings={outline} extra={tocExtra} variant="float" />
+</Base>
+
+<script>
+  // Print control (the rail is hidden on paper, so this is safe to expose).
+  document.querySelector<HTMLButtonElement>("[data-print]")?.addEventListener("click", () => window.print());
+
+  // Scroll spy for the sticky "On this page" list. Marks the section whose
+  // heading was most recently scrolled past; nested (h3) lists open only for
+  // the active section so the rail stays short.
+  const toc = document.querySelector<HTMLElement>("[data-toc]");
+  const main = document.querySelector<HTMLElement>(".article-main");
+  if (toc && main) {
+    const links = [...toc.querySelectorAll<HTMLAnchorElement>("a[href^='#']")];
+    const byId = new Map(links.map((a) => [decodeURIComponent(a.hash.slice(1)), a]));
+    const targets = [...main.querySelectorAll<HTMLElement>("h2[id], h3[id], section[id]")].filter((el) =>
+      byId.has(el.id),
+    );
+    let ticking = false;
+    const update = () => {
+      ticking = false;
+      const line = 96; // px from the top of the viewport that counts as "current"
+      let current: HTMLElement | null = null;
+      for (const t of targets) {
+        if (t.getBoundingClientRect().top - line <= 0) current = t;
+        else break;
+      }
+      toc.querySelectorAll("li.active").forEach((li) => li.classList.remove("active"));
+      links.forEach((a) => a.removeAttribute("aria-current"));
+      if (!current) return;
+      const a = byId.get(current.id)!;
+      a.setAttribute("aria-current", "location");
+      let li: HTMLElement | null = a.closest("li");
+      while (li && toc.contains(li)) {
+        li.classList.add("active");
+        li = li.parentElement?.closest("li") ?? null;
+      }
+    };
+    const onScroll = () => {
+      if (!ticking) {
+        ticking = true;
+        requestAnimationFrame(update);
+      }
+    };
+    addEventListener("scroll", onScroll, { passive: true });
+    addEventListener("resize", onScroll);
+    update();
+  }
+
+  // Citation preview: hovering or focusing a superscript shows the reference
+  // (title, journal, year) without leaving the sentence. The native `title`
+  // tooltip is kept for no-JS visitors and removed here to avoid a double.
+  const pop = document.createElement("div");
+  pop.className = "cite-pop";
+  pop.setAttribute("role", "tooltip");
+  pop.hidden = true;
+  document.body.append(pop);
+  let hideTimer: number | undefined;
+  const show = (a: HTMLAnchorElement) => {
+    const ref = document.getElementById(decodeURIComponent(a.hash.slice(1)));
+    const body = ref?.querySelector(".ref-body");
+    const text = body ? body.innerHTML : a.dataset.title ?? "";
+    if (!text) return;
+    window.clearTimeout(hideTimer);
+    pop.innerHTML = text;
+    pop.hidden = false;
+    const r = a.getBoundingClientRect();
+    const w = Math.min(360, innerWidth - 24);
+    pop.style.width = `${w}px`;
+    pop.style.left = `${Math.max(12, Math.min(r.left, innerWidth - w - 12)) + scrollX}px`;
+    pop.style.top = `${r.bottom + 6 + scrollY}px`;
+  };
+  const hide = () => {
+    hideTimer = window.setTimeout(() => (pop.hidden = true), 120);
+  };
+  document.querySelectorAll<HTMLAnchorElement>("a.cite").forEach((a) => {
+    if (a.title) {
+      a.dataset.title = a.title;
+      a.removeAttribute("title");
+    }
+    a.addEventListener("mouseenter", () => show(a));
+    a.addEventListener("focus", () => show(a));
+    a.addEventListener("mouseleave", hide);
+    a.addEventListener("blur", hide);
+  });
+  pop.addEventListener("mouseenter", () => window.clearTimeout(hideTimer));
+  pop.addEventListener("mouseleave", hide);
+  addEventListener("keydown", (e) => {
+    if (e.key === "Escape") pop.hidden = true;
+  });
+</script>

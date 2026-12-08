@@ -1,0 +1,84 @@
+{
+  "$ref": "#/definitions/algorithms",
+  "definitions": {
+    "algorithms": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "title": {
+          "type": "string"
+        },
+        "topic": {
+          "type": "string"
+        },
+        "start": {
+          "type": "string"
+        },
+        "nodes": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string"
+              },
+              "question": {
+                "type": "string"
+              },
+              "yes": {
+                "type": "string"
+              },
+              "no": {
+                "type": "string"
+              },
+              "outcome": {
+                "type": "string"
+              },
+              "detail": {
+                "type": "string"
+              },
+              "urgent": {
+                "type": "boolean",
+                "default": false
+              }
+            },
+            "required": [
+              "id"
+            ],
+            "additionalProperties": true
+          },
+          "minItems": 1
+        },
+        "source_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "minItems": 1
+        },
+        "derived_from": {
+          "type": "string"
+        },
+        "human_reviewed": {
+          "type": "boolean",
+          "default": false
+        },
+        "$schema": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "title",
+        "topic",
+        "start",
+        "nodes",
+        "source_ids"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "$schema": "http://json-schema.org/draft-07/schema#"
+}

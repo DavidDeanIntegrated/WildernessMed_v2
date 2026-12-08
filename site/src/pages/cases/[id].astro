@@ -1,0 +1,116 @@
+---
+import { sitePath } from "../../lib/site-path";
+import { getCollection } from "astro:content";
+import Base from "../../layouts/Base.astro";
+import { curriculumTopics, evidenceMeta } from "../../lib/pipeline";
+
+export async function getStaticPaths() {
+  const cases = await getCollection("cases");
+  return cases.map((c) => ({ params: { id: c.data.id }, props: { entry: c } }));
+}
+
+const { entry } = Astro.props;
+const c = entry.data;
+const topics = new Map(curriculumTopics().map((t) => [t.id, t]));
+const topicTitle = topics.get(c.topic)?.title ?? c.topic;
+const publishedIds = new Set((await getCollection("reports")).map((r) => r.data.id));
+const meta = evidenceMeta();
+const sources = c.source_ids.map((id) => meta.get(id) ?? { source_id: id, title: id, url: null });
+const algorithms = (await getCollection("algorithms")).filter((a) => a.data.topic === c.topic);
+---
+
+<Base title={`Case — ${topicTitle}`} description={`Teaching case for ${topicTitle}.`}>
+  <article class="chapter" data-pagefind-body>
+    <h1>Case — {topicTitle}</h1>
+    <p class="topic-meta">
+      {c.difficulty}
+      {c.derived_from && <> · derived from the {topicTitle} chapter</>}
+    </p>
+
+    <div class="status-banner no-search" data-pagefind-ignore>
+      <div>
+        <span class="k">Human physician review:</span>
+        {
+          c.human_reviewed ? (
+            <span class="ok">Completed</span>
+          ) : (
+            <span class="pending">Not yet completed</span>
+          )
+        }
+      </div>
+      <div>
+        <span class="k">Evidence base:</span>
+        <strong>{c.source_ids.length} preserved source{c.source_ids.length === 1 ? "" : "s"}</strong>
+      </div>
+    </div>
+
+    <section>
+      <h2>Scenario</h2>
+      <p>{c.scenario}</p>
+    </section>
+
+    <section>
+      <h2>Questions</h2>
+      <p class="topic-meta no-search" data-pagefind-ignore>
+        Answers are hidden until you open them — they print expanded.
+      </p>
+      {
+        c.questions.map((q, i) => (
+          <details class="qa">
+            <summary>
+              <span class="qnum">{i + 1}.</span> {q.question}
+            </summary>
+            <div class="qa-body">
+              <p>{q.answer}</p>
+              {q.teaching_point && (
+                <p class="teaching">
+                  <strong>Teaching point:</strong> {q.teaching_point}
+                </p>
+              )}
+            </div>
+          </details>
+        ))
+      }
+    </section>
+
+    {
+      c.teaching_points.length > 0 && (
+        <section>
+          <h2>Teaching points</h2>
+          <ul>
+            {c.teaching_points.map((t) => (
+              <li>{t}</li>
+            ))}
+          </ul>
+        </section>
+      )
+    }
+
+    <section data-pagefind-ignore>
+      <h2>Evidence sources</h2>
+      <ul>
+        {
+          sources.map((s) => (
+            <li>{s.url ? <a href={s.url} rel="noopener">{s.title}</a> : s.title}</li>
+          ))
+        }
+      </ul>
+    </section>
+
+    <section data-pagefind-ignore>
+      <h2>See also</h2>
+      <ul>
+        {publishedIds.has(c.topic) && (
+          <li>
+            <a href={sitePath(`/topics/${c.topic}/`)}>{topicTitle} — full chapter</a>
+          </li>
+        )}
+        {algorithms.map((a) => (
+          <li>
+            <a href={sitePath(`/algorithms/${a.data.id}/`)}>{a.data.title}</a>
+          </li>
+        ))}
+      </ul>
+    </section>
+  </article>
+</Base>

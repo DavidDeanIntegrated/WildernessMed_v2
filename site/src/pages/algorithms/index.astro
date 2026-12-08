@@ -1,0 +1,35 @@
+---
+import { sitePath } from "../../lib/site-path";
+import { getCollection } from "astro:content";
+import Base from "../../layouts/Base.astro";
+import { curriculumTopics, domainNames } from "../../lib/pipeline";
+
+const algorithms = (await getCollection("algorithms")).sort((a, b) =>
+  a.data.title.localeCompare(b.data.title),
+);
+const topics = new Map(curriculumTopics().map((t) => [t.id, t]));
+const domains = domainNames();
+---
+
+<Base title="Algorithms" description="Field decision algorithms stored as data.">
+  <h1>Algorithms</h1>
+  <p class="lede">
+    Field decision algorithms, stored as structured data rather than images — so the same definition
+    renders as an interactive walkthrough, a full decision tree, and a printable field card.
+  </p>
+
+  {algorithms.length === 0 && <p class="topic-meta">No algorithms published yet.</p>}
+
+  <ul class="card-list">
+    {
+      algorithms.map((a) => (
+        <li>
+          <a href={sitePath(`/algorithms/${a.data.id}/`)}>{a.data.title}</a>
+          <p class="topic-meta">
+            {domains[topics.get(a.data.topic)?.domain ?? ""] ?? ""} · {a.data.nodes.length} nodes
+          </p>
+        </li>
+      ))
+    }
+  </ul>
+</Base>

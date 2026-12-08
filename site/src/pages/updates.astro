@@ -1,0 +1,22 @@
+---
+import { getCollection, render } from "astro:content";
+import { sitePath } from "../lib/site-path";
+import Base from "../layouts/Base.astro";
+
+const newEditions = (await getCollection("reports")).filter(r => r.data.status === "draft")
+  .sort((a,b) => b.data.last_updated.localeCompare(a.data.last_updated) || a.data.title.localeCompare(b.data.title));
+const [changelog] = await getCollection("updates");
+const Content = changelog ? (await render(changelog)).Content : null;
+---
+
+<Base title="Updates">
+  <h1>Updates</h1>
+  <p class="topic-meta">
+    Second-edition chapters and the original project’s publication history.
+  </p>
+  <div class="updates chapter">
+    <h2>Second edition</h2>
+    <ul>{newEditions.map(({data}) => <li><time datetime={data.last_updated}>{data.last_updated}</time> — <a href={sitePath(`/topics/${data.id}/`)}>{data.title}</a> · Needs physician review</li>)}</ul>
+    {Content ? <Content /> : <p>No publications yet.</p>}
+  </div>
+</Base>

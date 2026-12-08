@@ -1,0 +1,13 @@
+---
+import { sitePath } from "../lib/site-path";
+import Base from "../layouts/Base.astro";
+---
+
+<Base title="Offline">
+  <h1>You're offline</h1>
+  <p class="lede">
+    This device has no network connection. Chapters, search, and other pages already saved on
+    this device still open.
+  </p>
+  <p><a href={sitePath("/")}>Back to topics</a></p>
+</Base>

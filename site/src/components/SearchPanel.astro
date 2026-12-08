@@ -1,0 +1,50 @@
+---
+import { sitePath } from "../lib/site-path";
+/** Pagefind search field. The label sits outside the mount point because
+ *  PagefindUI replaces that element's contents. */
+interface Props {
+  id: string;
+  variant?: "home" | "header";
+  label?: string;
+}
+const { id, variant = "home", label = "Search chapters" } = Astro.props;
+const inputId = `${id}-input`;
+---
+
+<div class:list={["search-box", variant === "header" ? "search-box--header" : "search-box--home"]}>
+  <label class="visually-hidden" for={inputId}>{label}</label>
+  <div id={id} data-search-mount data-base={sitePath("/")} data-input-id={inputId}></div>
+</div>
+
+<link rel="stylesheet" href={sitePath("/pagefind/pagefind-ui.css")} />
+<script is:inline src={sitePath("/pagefind/pagefind-ui.js")}></script>
+<script is:inline>
+  (function () {
+    if (window.__wmosSearchBoot) return;
+    window.__wmosSearchBoot = true;
+    const boot = () => {
+      if (!window.PagefindUI) return;
+      document.querySelectorAll("[data-search-mount]").forEach((root) => {
+        if (root.dataset.searchReady) return;
+        root.dataset.searchReady = "1";
+        const inputId = root.dataset.inputId;
+        new window.PagefindUI({
+          element: "#" + root.id,
+          baseUrl: root.dataset.base,
+          bundlePath: root.dataset.base + "pagefind/",
+          showSubResults: true,
+          showImages: false,
+          translations: { placeholder: "Search chapters" },
+        });
+        const bind = () => {
+          const input = root.querySelector("input.pagefind-ui__search-input");
+          if (input && inputId && input.id !== inputId) input.id = inputId;
+        };
+        bind();
+        new MutationObserver(bind).observe(root, { childList: true, subtree: true });
+      });
+    };
+    if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", boot);
+    else boot();
+  })();
+</script>

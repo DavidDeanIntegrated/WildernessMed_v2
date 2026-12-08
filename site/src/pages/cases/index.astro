@@ -1,0 +1,35 @@
+---
+import { sitePath } from "../../lib/site-path";
+import { getCollection } from "astro:content";
+import Base from "../../layouts/Base.astro";
+import { curriculumTopics, domainNames } from "../../lib/pipeline";
+
+const cases = (await getCollection("cases")).sort((a, b) => a.data.id.localeCompare(b.data.id));
+const topics = new Map(curriculumTopics().map((t) => [t.id, t]));
+const domains = domainNames();
+---
+
+<Base title="Cases" description="Structured teaching cases linked to verified chapters.">
+  <h1>Cases</h1>
+  <p class="lede">
+    Structured teaching cases. Each question reveals its answer on demand, and every case cites the
+    same preserved evidence as the chapter it belongs to.
+  </p>
+
+  {cases.length === 0 && <p class="topic-meta">No cases published yet.</p>}
+
+  <ul class="card-list">
+    {
+      cases.map((c) => (
+        <li>
+          <a href={sitePath(`/cases/${c.data.id}/`)}>{topics.get(c.data.topic)?.title ?? c.data.topic}</a>
+          <span class="badge">{c.data.difficulty}</span>
+          <p class="topic-meta">
+            {domains[topics.get(c.data.topic)?.domain ?? ""] ?? ""} · {c.data.questions.length}{" "}
+            question{c.data.questions.length === 1 ? "" : "s"}
+          </p>
+        </li>
+      ))
+    }
+  </ul>
+</Base>

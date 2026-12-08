@@ -1,0 +1,16 @@
+---
+/** Two-column chapter shell: prose column + subordinate utility rail. The
+ *  rail collapses beneath the prose below the desktop breakpoint (see
+ *  `.article-shell` in global.css); mobile navigation is the page's job. */
+---
+
+<div class="article-shell">
+  <div class="article-main">
+    <slot />
+  </div>
+  <aside class="article-rail no-print" aria-label="Chapter tools">
+    <div class="rail-sticky">
+      <slot name="rail" />
+    </div>
+  </aside>
+</div>

@@ -1,0 +1,117 @@
+---
+import { sitePath } from "../lib/site-path";
+/**
+ * Publication status with progressive disclosure. The visible line answers
+ * "is this current, and did a physician review it?"; the expandable block
+ * carries the full verifier / adjudication provenance, verbatim.
+ */
+import type { CollectionEntry } from "astro:content";
+import editions from "../../../audit/editions.json";
+import { publicationSummary } from "../lib/provenance.mjs";
+
+interface Props {
+  fm: CollectionEntry<"reports">["data"];
+  nextReview?: string;
+  /** Anchor of the References section, for the source count. */
+  referencesHref?: string;
+}
+const { fm, nextReview, referencesHref = "#references" } = Astro.props;
+const pending = fm.status === "draft";
+const entry = editions[fm.id as keyof typeof editions];
+const auditUrl = "https://github.com/DavidDeanIntegrated/WildernessMed_v2/blob/main/audit/";
+const s = pending ? { physicianReviewed: false, review: "Needs physician review", basis: "Published for physician review" } : publicationSummary(fm);
+const short = (sha?: string) => (sha ? `${sha.slice(0, 12)}…` : null);
+---
+
+<section class="evidence-status" aria-label="Publication status" data-pagefind-ignore>
+  <div class="es-primary">
+    <span class:list={["es-review", { pending: !s.physicianReviewed }]}>
+      <span class="es-mark" aria-hidden="true">{s.physicianReviewed ? "✓" : "○"}</span>
+      {s.review}
+    </span>
+    <span class="es-basis">{s.basis}</span>
+  </div>
+  <dl class="es-facts">
+    <div><dt>Evidence current through</dt><dd><time datetime={fm.evidence_through}>{fm.evidence_through}</time></dd></div>
+    <div><dt>Evidence base</dt><dd><a href={referencesHref}>{fm.sources.length} preserved sources</a></dd></div>
+    {nextReview && <div><dt>Next scheduled review</dt><dd><time datetime={nextReview}>{nextReview}</time></dd></div>}
+  </dl>
+  <details class="verification-details">
+    <summary>How this chapter was verified</summary>
+    <dl class="vd-grid">
+      {pending && "independent_comparisons" in entry ? <>
+        <dt>Whole-chapter review</dt><dd>{entry.whole_chapter_comparisons} comparisons</dd>
+        <dt>Independent source check</dt><dd>{entry.independent_comparisons} comparisons</dd>
+        <dt>Review record</dt><dd><a href={auditUrl + fm.id + "/comparisons.json"}>Clinical comparisons</a> · <a href={auditUrl + fm.id + "/eligibility.json"}>Release checks</a></dd>
+      </> : <>
+      <dt>Automated verifier</dt>
+      <dd>
+        {
+          /* Never claim the verifier passed a chapter it did not pass, and never
+             put a ROUTED verdict in the verifier's mouth: `verifier.verdict` is
+             the verifier's own output; the routed state is on its own row. */
+          s.verifier.publishable ? (
+            <span class="ok">Passed</span>
+          ) : (
+            <span class="pending">Did not reach a publishable verdict</span>
+          )
+        }
+        <span class="k">verdict <code>{s.verifier.verdict}</code>, {s.verifier.verifiedOn}</span>
+      </dd>
+      {
+        s.verifier.routed && (
+          <>
+            <dt>Post-verification routing</dt>
+            <dd>
+              <span class="pending"><code>{s.verifier.routedVerdict}</code></span>
+              <span class="k">derived state the publication was bound to, not a verifier verdict</span>
+            </dd>
+          </>
+        )
+      }
+      <dt>Physician review</dt>
+      <dd>
+        {s.physicianReviewed ? <span class="ok">Completed</span> : <span class="pending">Not yet completed</span>}
+      </dd>
+      <dt>Publication basis</dt>
+      <dd>
+        <code>{s.publicationBasis}</code>
+        <span class="k">{s.basisDetail}</span>
+      </dd>
+      {
+        s.acceptanceStatus && (
+          <>
+            <dt>Final acceptance</dt>
+            <dd><code>{s.acceptanceStatus}</code></dd>
+          </>
+        )
+      }
+      <dt>Evidence cutoff</dt>
+      <dd>{fm.evidence_through}</dd>
+      <dt>Preserved sources</dt>
+      <dd>{fm.sources.length}</dd>
+      {
+        fm.verification.sha256 && (
+          <>
+            <dt>Verification digest</dt>
+            <dd><code title={fm.verification.sha256}>{short(fm.verification.sha256)}</code></dd>
+          </>
+        )
+      }
+      {
+        fm.acceptance?.candidate_sha256 && (
+          <>
+            <dt>Accepted candidate</dt>
+            <dd><code title={fm.acceptance.candidate_sha256}>{short(fm.acceptance.candidate_sha256)}</code></dd>
+          </>
+        )
+      }
+      </>}
+      <dt>Edition</dt><dd><a href={auditUrl + "editions.json"}>{pending ? "Codex review edition" : "Carried forward from original publication"}</a></dd>
+    </dl>
+    <p class="k vd-note">
+      Automated verification and physician review are separate steps; both are shown honestly. See
+      <a href={sitePath("/about/")}>how it's built</a>.
+    </p>
+  </details>
+</section>

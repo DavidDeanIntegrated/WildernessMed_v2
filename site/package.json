@@ -5,8 +5,9 @@
   "type": "module",
   "scripts": {
     "dev": "astro dev",
-    "build": "../.venv/bin/python ../scripts/check_editions.py && astro build",
-    "preview": "astro preview"
+    "build": "PYTHONPATH=../pipeline/src ../.venv/bin/python ../scripts/check_editions.py && astro build && pagefind --site ../docs && node scripts/write-sw.mjs",
+    "preview": "astro preview",
+    "test": "node --test \"test/*.test.mjs\""
   },
   "dependencies": {
     "astro": "^5.13.0",

@@ -1,0 +1,101 @@
+---
+import { sitePath } from "../lib/site-path";
+import "../styles/global.css";
+import SearchPanel from "../components/SearchPanel.astro";
+
+interface Props {
+  title?: string;
+  description?: string;
+  /** Shell width: "narrow" (default reading column), "medium" (topics index),
+   *  "wide" (chapter + utility rail). */
+  width?: "narrow" | "medium" | "wide";
+  /** Compact search field in the header. Topic pages pass this so a chapter
+   *  can be searched without returning to the index. */
+  headerSearch?: boolean;
+}
+const { title, description, width = "narrow", headerSearch = false } = Astro.props;
+const pageTitle = title ? `${title} — Wilderness Medicine OS` : "Wilderness Medicine OS";
+const wrap = width === "narrow" ? "wrap" : `wrap ${width}`;
+const path = Astro.url.pathname.slice(sitePath("").length) || "/";
+const nav = [
+  ["/", "Topics"],
+  ["/cases/", "Cases"],
+  ["/algorithms/", "Algorithms"],
+  ["/updates/", "Updates"],
+  ["/about/", "How it's built"],
+];
+const current = (href: string) =>
+  href === "/" ? path === "/" || path.startsWith("/topics/") : path.startsWith(href);
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{pageTitle}</title>
+    <meta
+      name="description"
+      content={description ??
+        "An evidence-first wilderness medicine reference: every chapter is built from a frozen evidence corpus and adversarially verified before publication."}
+    />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="icon" href={sitePath("/favicon.svg")} type="image/svg+xml" />
+    <link rel="manifest" href={sitePath("/manifest.webmanifest")} />
+    <meta name="theme-color" content="#faf9f6" />
+    <link rel="apple-touch-icon" href={sitePath("/icons/icon-192.png")} />
+    <link rel="preload" href={sitePath("/fonts/source-serif-4-700.woff2")} as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href={sitePath("/fonts/atkinson-hyperlegible-400.woff2")} as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href={sitePath("/fonts/atkinson-hyperlegible-700.woff2")} as="font" type="font/woff2" crossorigin />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class={wrap}>
+        <a class="site-title" href={sitePath("/")}><span class="peak" aria-hidden="true">▲</span> Wilderness Medicine OS</a>
+        <details class="nav-menu">
+          <summary>
+            <span class="nav-menu-open">Menu</span>
+            <span class="nav-menu-close">Close</span>
+          </summary>
+          <nav class="site-nav" aria-label="Site">
+            {nav.map(([href, label]) => (
+              <a href={sitePath(href)} aria-current={current(href) ? "page" : undefined}>{label}</a>
+            ))}
+          </nav>
+        </details>
+        {headerSearch && <SearchPanel id="header-search" variant="header" />}
+      </div>
+    </header>
+    <main id="main">
+      <div class={wrap}>
+        <slot />
+      </div>
+    </main>
+    <footer class="site-footer">
+      <div class={wrap}>
+        <div>
+          Educational reference for clinicians. Not medical advice; not a substitute for clinical
+          judgment, local protocols, or medical direction.
+        </div>
+        <div>
+          Every chapter is generated from a frozen, cited evidence corpus and passes independent
+          automated verification before publication. Human physician review status is shown on each
+          chapter.
+        </div>
+      </div>
+    </footer>
+    <script define:vars={{ workerPath: sitePath("/sw.js") }}>
+      document.querySelectorAll(".nav-menu").forEach((menu) => {
+        menu.addEventListener("keydown", (event) => {
+          if (event.key === "Escape") menu.open = false;
+        });
+      });
+      if ("serviceWorker" in navigator) {
+        window.addEventListener("load", () => {
+          navigator.serviceWorker.register(workerPath).catch(() => {});
+        });
+      }
+    </script>
+  </body>
+</html>

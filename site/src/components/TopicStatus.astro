@@ -1,0 +1,25 @@
+---
+/**
+ * One vocabulary for topic state across the site.
+ *   green   published / verified / physician reviewed
+ *   amber   in the pipeline, or a review still owed
+ *   neutral planned (not started) — amber is reserved for "needs attention"
+ */
+interface Props {
+  status: string; // curriculum-state status, or "published"
+  humanReviewed?: boolean;
+}
+const { status, humanReviewed } = Astro.props;
+const planned = status === "pending";
+const published = status === "published";
+const label = published
+  ? humanReviewed
+    ? "physician reviewed"
+    : "physician review pending"
+  : status === "needs_physician_review" ? "Needs physician review" : planned
+    ? "planned"
+    : status.replace(/_/g, " ");
+const tone = published ? (humanReviewed ? "ok" : "pending") : planned ? "planned" : "pending";
+---
+
+<span class:list={["badge", tone]}>{label}</span>

@@ -1,0 +1,45 @@
+<!DOCTYPE html><html lang="en"> <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>How it&#39;s built — Wilderness Medicine OS</title><meta name="description" content="An evidence-first wilderness medicine reference: every chapter is built from a frozen evidence corpus and adversarially verified before publication."><meta name="color-scheme" content="light dark"><link rel="icon" href="/WildernessMed_v2/favicon.svg" type="image/svg+xml"><link rel="manifest" href="/WildernessMed_v2/manifest.webmanifest"><meta name="theme-color" content="#faf9f6"><link rel="apple-touch-icon" href="/WildernessMed_v2/icons/icon-192.png"><link rel="preload" href="/WildernessMed_v2/fonts/source-serif-4-700.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/WildernessMed_v2/fonts/atkinson-hyperlegible-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/WildernessMed_v2/fonts/atkinson-hyperlegible-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="/WildernessMed_v2/assets/about.h7aUwxXc.css"></head> <body> <a class="skip-link" href="#main">Skip to content</a> <header class="site-header"> <div class="wrap"> <a class="site-title" href="/WildernessMed_v2/"><span class="peak" aria-hidden="true">▲</span> Wilderness Medicine OS</a> <details class="nav-menu"> <summary> <span class="nav-menu-open">Menu</span> <span class="nav-menu-close">Close</span> </summary> <nav class="site-nav" aria-label="Site"> <a href="/WildernessMed_v2/">Topics</a><a href="/WildernessMed_v2/cases/">Cases</a><a href="/WildernessMed_v2/algorithms/">Algorithms</a><a href="/WildernessMed_v2/updates/">Updates</a><a href="/WildernessMed_v2/about/" aria-current="page">How it&#39;s built</a> </nav> </details>  </div> </header> <main id="main"> <div class="wrap">  <div class="chapter about"> <h1>How this reference is built</h1> <p class="lede">
+The second edition preserves the original publications and their review histories. New chapters use the Codex workflow below.
+</p> <h2>Who does what</h2> <dl class="actor-key"> <div> <dt><span class="actor actor-model">Model-generated</span></dt> <dd>Codex prepares new chapters and supplies two fresh readings against the frozen evidence.</dd> </div> <div> <dt><span class="actor actor-code">Deterministic code</span></dt> <dd>Plain, tested code owns the state machine and the publication gate. Only it can move a chapter into the published state.</dd> </div> <div> <dt><span class="actor actor-physician">Physician</span></dt> <dd>The physician resolves disputed clinical decisions and may accept a specific edition. Each chapter shows its review status.</dd> </div> </dl> <h2>The pipeline</h2> <ol class="process"> <li class="stage"> <span class="stage-num" aria-hidden="true">1</span> <div class="stage-body"> <h3> Discovery &amp; retrieval <span class="actor actor-model">Model-generated</span> </h3> <p>The author gathers guidelines and primary studies and preserves the source passages used for the chapter. The public bibliography links to source publications. Licensed texts are held privately.</p> </div> </li><li class="stage"> <span class="stage-num" aria-hidden="true">2</span> <div class="stage-body"> <h3> Structured research <span class="actor actor-model">Model-generated</span> </h3> <p>Codex records each consequential claim in an evidence packet, including the population, setting, exceptions and source. Doses and thresholds have their own records.</p> </div> </li><li class="stage"> <span class="stage-num" aria-hidden="true">3</span> <div class="stage-body"> <h3> Writing <span class="actor actor-model">Model-generated</span> </h3> <p>Codex writes the chapter and field card from the packet and supporting evidence. The exact version is frozen for review.</p> </div> </li><li class="stage"> <span class="stage-num" aria-hidden="true">4</span> <div class="stage-body"> <h3> Adversarial verification <span class="actor actor-model">Model-generated</span> </h3> <p>One fresh Codex reader reviews the entire chapter against its sources. A second independently compares high-risk instructions with the original passages. A clinical correction creates a new version for both readers.</p> </div> </li><li class="stage"> <span class="stage-num" aria-hidden="true">5</span> <div class="stage-body"> <h3> Deterministic publication gate <span class="actor actor-code">Deterministic code</span> </h3> <p>Local code checks the manuscript, evidence packet, reader responses and acceptance criteria. Their hashes bind the release to the reviewed version. These checks run without paid model APIs.</p> </div> </li> <li class="stage stage-auth"> <span class="stage-num" aria-hidden="true">→</span> <div class="stage-body"> <h3>
+Publication authorization
+<span class="actor actor-code">Deterministic code</span> <span class="actor actor-physician">Physician</span> </h3> <p>
+Original publications retain their recorded publication basis. New editions that pass both independent readings and the release checks carry the label <strong>Needs physician review</strong> until the physician accepts that version.
+</p> </div> </li> </ol> <h2>What the labels mean</h2> <dl class="label-key"> <dt>Needs physician review</dt> <dd>The second-edition manuscript passed the independent Codex readings and release checks. Physician review is pending for this version.</dd> <dt>Physician reviewed</dt> <dd>
+A physician has reviewed the chapter. This is separate from automated verification and is
+        shown honestly on every chapter; “physician review pending” means no physician has reviewed
+        it yet.
+</dd> <dt>Published on a passing automated verification</dt> <dd>
+The chapter survived independent adversarial review with no outstanding critical or major
+        findings, and the verifier's own verdict authorized publication.
+</dd> <dt>Published after physician adjudication</dt> <dd>
+The automated verifier did not reach a publishable verdict on its own — typically because
+        it asked for more research — and every finding it raised was adjudicated by a physician
+        before the deterministic gate published the chapter. Expand “How this chapter was
+        verified” on any chapter to see the verifier's verbatim verdict and dates.
+</dd> <dt>Evidence current through</dt> <dd>The cutoff date of the frozen evidence corpus the chapter was written from.</dd> <dt>Preserved sources</dt> <dd>
+Every source is stored verbatim with a content hash and retrieval provenance. Each chapter's
+        References list is numbered in citation order; sources retrieved for the chapter but not
+        cited inline are listed separately.
+</dd> </dl> <p><a href="https://github.com/DavidDeanIntegrated/WildernessMed_v2/blob/main/SOURCE-ACCESS.md">Source access and acquisition list</a> · <a href="https://github.com/DavidDeanIntegrated/WildernessMed_v2/blob/main/audit/editions.json">Edition register</a></p> <p>
+This is an educational reference. It is not medical advice and does not replace clinical
+      judgment, local protocols, or medical direction.
+</p> </div>  </div> </main> <footer class="site-footer"> <div class="wrap"> <div>
+Educational reference for clinicians. Not medical advice; not a substitute for clinical
+          judgment, local protocols, or medical direction.
+</div> <div>
+Every chapter is generated from a frozen, cited evidence corpus and passes independent
+          automated verification before publication. Human physician review status is shown on each
+          chapter.
+</div> </div> </footer> <script>(function(){const workerPath = "/WildernessMed_v2/sw.js";
+
+      document.querySelectorAll(".nav-menu").forEach((menu) => {
+        menu.addEventListener("keydown", (event) => {
+          if (event.key === "Escape") menu.open = false;
+        });
+      });
+      if ("serviceWorker" in navigator) {
+        window.addEventListener("load", () => {
+          navigator.serviceWorker.register(workerPath).catch(() => {});
+        });
+      }
+    })();</script> </body> </html>

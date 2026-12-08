@@ -113,7 +113,15 @@ def private_to_public(request, primary_path, independent_path, root, write):
         for s in json.loads(files['packet.json'])['sources']:
             sid=s['source_id']; f=paths.evidence/sid/'metadata.json'
             if f.exists():
-                m=json.loads(f.read_bytes());bib[sid]={k:m[k] for k in ('title','url','doi','pmid','published') if m.get(k)}
+                m=json.loads(f.read_bytes())
+                source = {k:m[k] for k in ('title','url','doi','pmid','published') if m.get(k)}
+                publication = {k:m['crossref'][k] for k in ('container','year') if (m.get('crossref') or {}).get(k)}
+                if publication:
+                    source['crossref'] = publication
+                completeness = (m.get('artifact') or {}).get('completeness')
+                if completeness:
+                    source['artifact'] = {'completeness':completeness}
+                bib[sid] = source
         atomic_write_text(bib_path,encoded(dict(sorted(bib.items()))))
         atomic_write_text(root/'knowledge/reports'/f'{topic}.md',draft)
         editions[topic]=entry

@@ -1,0 +1,22 @@
+---
+interface Props {
+  title: string;
+  domain: string;
+  published?: string;
+  lastUpdated: string;
+}
+const { title, domain, published, lastUpdated } = Astro.props;
+---
+
+<header class="article-header" data-pagefind-ignore="index">
+  <p class="eyebrow">{domain}</p>
+  <h1 data-pagefind-meta="title">{title}</h1>
+  <p class="topic-meta">
+    {published ? "Published" : "Updated"} <time datetime={published ?? lastUpdated}>{published ?? lastUpdated}</time>
+    {published && lastUpdated !== published && (
+      <>
+        {" · "}updated <time datetime={lastUpdated}>{lastUpdated}</time>
+      </>
+    )}
+  </p>
+</header>

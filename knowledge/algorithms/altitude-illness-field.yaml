@@ -1,0 +1,102 @@
+# Field decision algorithm (spec §25) — stored as DATA so one definition
+# renders as an interactive tree, a text algorithm, and a print card.
+#
+# DERIVED from the published, verified altitude-ams chapter: every branch
+# restates guidance already carried in that chapter's cited text. It adds no
+# new clinical claim, and it deliberately carries no drug doses — dosing lives
+# in the chapter, where the numeric-claim verifier checks it.
+id: altitude-illness-field
+title: Altitude Illness — Field Decision Algorithm
+topic: altitude-ams
+derived_from: altitude-ams
+human_reviewed: false
+source_ids:
+  - wms-altitude-2024-fulltext
+
+start: recent_ascent
+
+nodes:
+  - id: recent_ascent
+    question: New symptoms after ascent to a higher elevation?
+    yes: neuro_dysfunction
+    no: not_altitude_illness
+
+  - id: not_altitude_illness
+    outcome: Altitude illness is unlikely — look for another cause
+    detail: >
+      Consider carbon monoxide poisoning, hypoglycemia, hyponatremia,
+      dehydration, exhaustion, hypothermia, infection, traumatic brain injury,
+      and cerebrovascular disease. Focal neurologic deficits particularly
+      argue for an alternative diagnosis.
+
+  - id: neuro_dysfunction
+    question: Ataxia or altered mental status?
+    yes: suspected_hace
+    no: respiratory_symptoms
+
+  - id: suspected_hace
+    outcome: Treat as HACE — emergency
+    urgent: true
+    detail: >
+      Give dexamethasone and oxygen if available, and descend. The patient
+      must never descend alone. Where descent is infeasible or delayed and
+      supplemental oxygen is unavailable, a portable hyperbaric chamber may
+      bridge the gap, but it requires constant tending, can be difficult in
+      patients who are vomiting or claustrophobic, may be followed by symptom
+      recurrence after removal, and must not delay a feasible evacuation.
+      Reascent during the same trip should prudently be avoided.
+
+  - id: respiratory_symptoms
+    question: >
+      Dyspnea at rest, marked weakness, cough, cyanosis, or other evidence of
+      pulmonary edema?
+    yes: suspected_hape
+    no: assess_ams
+
+  - id: suspected_hape
+    outcome: Treat as HAPE — emergency
+    urgent: true
+    detail: >
+      Give oxygen and descend with minimal exertion, ideally at least 1000 m
+      or until symptoms resolve. In a monitored clinic or hospital, selected
+      patients may remain at elevation on oxygen if oxygenation and clinical
+      status improve; descent is required if oxygenation fails to improve
+      with oxygen or CPAP, the patient deteriorates despite SpO2 above 90%,
+      or there is no improvement with appropriate treatment. Ascent only
+      after complete symptom resolution and stable oxygenation at rest and
+      with mild exercise, without oxygen or vasodilators.
+
+  - id: assess_ams
+    question: Headache plus nausea/anorexia, fatigue, or dizziness after ascent?
+    yes: ams_severity
+    no: observe_reassess
+
+  - id: observe_reassess
+    outcome: No clear altitude illness — reassess rather than ascend
+    detail: >
+      A traveler who feels ill or must reduce normal activity after ascent may
+      still have AMS even without objective abnormalities. Re-evaluate gait,
+      mental status, and breathing, and consider the alternative diagnoses
+      above.
+
+  - id: ams_severity
+    question: Severe symptoms, or unable to care for self / perform normal activity?
+    yes: severe_ams
+    no: mild_moderate_ams
+
+  - id: severe_ams
+    outcome: Severe AMS — descend
+    urgent: true
+    detail: >
+      Descent is the single best treatment. Sustained oxygen can bridge a
+      delayed or infeasible descent; a portable hyperbaric chamber is reserved
+      for when descent is infeasible or delayed and supplemental oxygen is
+      unavailable.
+
+  - id: mild_moderate_ams
+    outcome: Mild-to-moderate AMS — stop ascending and observe at this elevation
+    detail: >
+      Further ascent is contraindicated while symptoms persist. Begin descent
+      if symptoms worsen or fail to improve after 1–3 days of appropriate
+      care. Symptoms often resolve after descending 300–1000 m, although the
+      required descent varies.
