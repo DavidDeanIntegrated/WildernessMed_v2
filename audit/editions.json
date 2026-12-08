@@ -51,6 +51,17 @@
       "knowledge/published/altitude-physiology/verification.json": "5712eea9df70aaed1ffd818bf24951c535b67f8c40fe3c6f6263e1a53992cbab"
     }
   },
+  "altitude-preexisting": {
+    "status": "needs_physician_review",
+    "manuscript_sha256": "12798c54243d71ea897167a199c51bbbe15f242b73e2c3395a005e20e92e81c7",
+    "request": "53c305defb76c9c435c9bff32cd0a2c0c55c4e0d78e9950de25dada1e1735b99",
+    "reading": "a396d1085098e245cb816ade50348fa2143926c883bd705e346e4587ec6cb57d",
+    "packet_sha256": "02767bc00087e544bc34fe5442f82c1c74b8f636528506126285745f16fed57a",
+    "whole_chapter_comparisons": 40,
+    "independent_comparisons": 61,
+    "comparisons_sha256": "536c9e7931c7e4600062aec5d2bdad1f35c089d280a52e97efbe86cedccca6bd",
+    "eligibility_sha256": "1002d3ca70a50810d3f2bd074751ae2f4d9ae018e5736ef83c3bf9cccef0bf54"
+  },
   "avalanche-rescue": {
     "status": "original_publication",
     "manuscript_sha256": "afeb57d142950ec16b31c6b95adb2f3994906cf5d40e3c0571ad641811137188",
@@ -295,14 +306,5 @@
       "knowledge/published/trauma-shock/verification-binding.json": "4264598d6ebdcc5d90f9f6be3c100af3c100a0585be6eae1b7e2b04a5a8f36ee",
       "knowledge/published/trauma-shock/verification.json": "789406e0a2e3f7e97cfe96d2ea584adc3d2aaef3c95c792b95c7d321fa54f7fb"
     }
-  },
-  "altitude-preexisting": {
-    "status": "needs_physician_review",
-    "manuscript_sha256": "12798c54243d71ea897167a199c51bbbe15f242b73e2c3395a005e20e92e81c7",
-    "request": "53c305defb76c9c435c9bff32cd0a2c0c55c4e0d78e9950de25dada1e1735b99",
-    "reading": "a396d1085098e245cb816ade50348fa2143926c883bd705e346e4587ec6cb57d",
-    "packet_sha256": "02767bc00087e544bc34fe5442f82c1c74b8f636528506126285745f16fed57a",
-    "whole_chapter_comparisons": 40,
-    "independent_comparisons": 61
   }
 }

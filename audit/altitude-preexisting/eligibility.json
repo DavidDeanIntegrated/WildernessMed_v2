@@ -1,0 +1,13 @@
+{
+  "topic_id": "altitude-preexisting",
+  "accepted": true,
+  "blockers": [],
+  "advisories": [
+    "[semantic:modality_escalated] P28",
+    "[coverage_contract:not_applicable] the curriculum declares no mechanism contract for this topic, so no mechanistic coverage was promised",
+    "[numeric:manual_review] 2048 m",
+    "[numeric:manual_review] 2048 Meters"
+  ],
+  "not_evaluated": [],
+  "derived_dimension_resolutions": []
+}

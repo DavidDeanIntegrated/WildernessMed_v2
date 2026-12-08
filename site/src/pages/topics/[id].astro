@@ -16,7 +16,7 @@ const links=fm.sources.filter(id=>sources[id]?.url || sources[id]?.doi);
 <Reader title={fm.title}><p class="meta">{fm.domain} · Evidence through {fm.evidence_through.toISOString().slice(0,10)}</p>
 <h1>{fm.title}</h1><p><span class:list={['status',{pending}]}>{pending?'Needs physician review':'Carried forward from original publication'}</span></p>
 {pending&&<aside>Independent Codex checks completed. Physician review of this edition is pending.</aside>}
-<nav aria-label="Chapter sections"><ul class="toc">{headings.filter(h=>h.depth===2).map(h=><li><a href={'#'+h.slug}>{h.text}</a></li>)}</ul></nav>
+<nav aria-label="Chapter sections"><ul class="toc">{fm.clinical_summary&&<li><a href="#clinical-field-card">Clinical field card</a></li>}{headings.filter(h=>h.depth===2).map(h=><li><a href={'#'+h.slug}>{h.text}</a></li>)}</ul></nav>
 {fm.clinical_summary&&<FieldSummary block={fm.clinical_summary} body={ch.body}/>}
 <Content/>
 {links.length>0&&<details><summary>Source publications and identifiers</summary><ul>{links.map(id=><li><a href={sources[id].url||'https://doi.org/'+sources[id].doi}>{sources[id].title||id}</a></li>)}</ul></details>}

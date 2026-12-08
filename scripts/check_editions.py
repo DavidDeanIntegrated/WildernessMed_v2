@@ -37,12 +37,18 @@ def check(root=ROOT):
         packet = (audit/'packet.json').read_bytes()
         verdict = json.loads((audit/'verification.json').read_bytes())
         binding = json.loads((audit/'verification.binding.json').read_bytes())
-        ledger = json.loads((audit/'comparisons.json').read_bytes())
+        ledger_bytes = (audit/'comparisons.json').read_bytes()
+        ledger = json.loads(ledger_bytes)
+        eligibility_bytes = (audit/'eligibility.json').read_bytes()
+        eligibility = json.loads(eligibility_bytes)
         # The original verifier binds the canonical model record separately from the
         # enriched verification.json that includes Codex-specific transport metadata.
         from wmed.models.run import VerificationRecord
         from wmed.publication.identity import verification_digest
         checks = [
+            sha(ledger_bytes) == entry['comparisons_sha256'],
+            sha(eligibility_bytes) == entry['eligibility_sha256'],
+            eligibility['topic_id'] == topic and eligibility['accepted'] and not eligibility['blockers'] and not eligibility['not_evaluated'],
             verdict['topic_id'] == topic == binding['topic_id'] == json.loads(packet)['topic_id'],
             verdict['provider'] == 'codex-session', verdict['verdict'] == 'pass',
             not verdict['critical_errors'], not verdict['major_errors'],

@@ -28,7 +28,7 @@ def validate(inputs, answer, other_readers):
     reviewer = answer["reviewer"].strip().casefold()
     if not reviewer or reviewer in {r.strip().casefold() for r in other_readers} or answer["fresh_context"] is not True:
         raise ValueError("Independent check requires a distinct fresh reader")
-    if not isinstance(answer["coverage"], str) or not answer["coverage"].strip() or not isinstance(answer["rows"], list):
+    if not isinstance(answer["coverage"], str) or not answer["coverage"].strip() or not isinstance(answer["rows"], list) or not answer["rows"]:
         raise ValueError("Independent check needs an inventory and coverage statement")
     candidate = inputs["candidate.md"].decode()
     sources = {sid: source_text(text) for sid, text in re.findall(

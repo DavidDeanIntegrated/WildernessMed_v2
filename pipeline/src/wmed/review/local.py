@@ -86,6 +86,11 @@ def prepare(paths, args):
     packet = EvidencePacket.model_validate_json(packet_bytes)
     if not fm or fm.get("id") != args.topic or packet.topic_id != args.topic:
         raise ValueError("Candidate frontmatter and packet must identify the requested topic")
+    from wmed.writing.writer import accept_clinical_summary
+    _, body = split_frontmatter(draft)
+    _, card_problems = accept_clinical_summary(fm.get("clinical_summary"), packet, body)
+    if card_problems:
+        raise ValueError("Clinical field card: " + " | ".join(card_problems))
     cfg = load_config(paths.config)
     contract = load_contracts(paths.curriculum).get(args.topic)
     preflight = run_preflight(args.topic, draft, packet, load_source_metadata(

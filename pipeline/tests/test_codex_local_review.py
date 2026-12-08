@@ -128,10 +128,12 @@ def test_both_readings_bound_and_conflicts_held(independent_reading):
             assert not (result / "verification.json").exists()
 
 
-@pytest.mark.parametrize("change", ["missing", "reviewer", "writer", "identity", "wording", "attribution"])
+@pytest.mark.parametrize("change", ["missing", "reviewer", "writer", "identity", "wording", "attribution", "empty"])
 def test_second_reader_must_be_independent_and_source_bound(independent_reading, change):
     request, path, answer = independent_reading
     row = answer["rows"][0]
+    if change == "empty":
+        answer["rows"] = []
     if change == "reviewer":
         answer["reviewer"] = " SEPARATE reader "
     if change == "writer":
