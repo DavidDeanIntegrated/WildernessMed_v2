@@ -1,0 +1,1557 @@
+{
+  "request": "3ea58a6fe91654a77bcb9884da66f4dcfeb5f6b503269e5d12c3c4ba90a7c52d",
+  "reading": "433d0e8ffee566a67aa3a2c7de51ad65d73f9e830dfa02c5216c4a61758144bf",
+  "primary_response_sha256": "43aac056e7c018bfb29dee4fb661b9e10a89228f3dc19d4a72ff39662735c201",
+  "instruction_response_sha256": "ccaf688de6dee4d293505ab0b0b6ad19793676af3eb4c1d8ad720fdaa661079f",
+  "writer": "Codex author for second edition water-treatment",
+  "primary_reader": "codex-water-seven-primary-whole-chapter",
+  "independent_reader": "/root/water_seven_exact",
+  "frozen_file_sha256": {
+    "candidate.md": "8f4ef535b278828cc923bc0c9209348802234d2fe8825bc6bb6ca1b83c1c6bdc",
+    "corpus.txt": "1467c5b0133166a51d4b8764a103c00db8fa312369799c5b3dae5b8517f80ec7",
+    "input.md": "3f7263842fdecd14fbfd18f75425e5eb2287e0998da4103d5c1e2cdcd942d716",
+    "instructions.md": "566fccbb783d093dc69b78cf9d1096800d25091b5d4480db0bad6a5bb5567737",
+    "packet.json": "f85555fbd5c146aed43a60c94ff2887d80695d4d6f8f6184e48c954749c5aead",
+    "response-schema.json": "33014aec539dd53b86af397c0c8c48aec38449ea9bb06bc2b98dd289c0351c65",
+    "review.json": "bbb5eac4f9f516008e1f9f95bf8bb744cee7ed7fd3c0381d88848836c03efd6d"
+  },
+  "sections_examined": [
+    "S01",
+    "S02",
+    "S03",
+    "S04",
+    "S05",
+    "S06",
+    "S07",
+    "S08",
+    "S09"
+  ],
+  "primary": [
+    {
+      "candidate_quote": "If harmful chemicals, cyanobacterial toxins or radioactive contamination\n        are suspected, change the source or use safe bottled water.",
+      "outcome": "supported",
+      "reason": "W01. CDC hiking guidance, Treat your water. Microbial treatment is unsuitable for these hazards. Suspected fuel prompts another source even when the group has ample fuel to boil.",
+      "section": "S01",
+      "challenge": "Does the field-card action distinguish chemical, toxin and radiological exposure from infectious exposure?",
+      "sources": [
+        {
+          "source_id": "cdc-backcountry-treatment",
+          "passage_sha256": "d1a7127102a617b220228ef15c2579697267d2a4f485b936d6b2f25589a44bce"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "**Select a source and a treatment.** First decide whether the hazard is fecal contamination or a substance such as fuel or an algal toxin. If harmful chemicals, cyanobacterial toxins or radioactive contamination are suspected, change the source or use safe bottled water.",
+      "outcome": "supported",
+      "reason": "WMS, Introduction, establishes the cyanobacterial hazard. CDC supplies the action, including for radioactive materials. A water source with suspected toxins and fecal exposure still triggers substitution.",
+      "section": "S02",
+      "challenge": "Does the term algal toxin fall within the nonmicrobial branch?",
+      "sources": [
+        {
+          "source_id": "wms-water-2023-fulltext",
+          "passage_sha256": "eaa8bf8636d4dd816e1f946d64f49b6a5681f03659018a0e47aca1b87eb6d52e"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For potentially infectious water, bring clear water to a rolling boil for 1 minute. Above 6,500 feet, maintain the boil for 3 minutes. Let it cool before use.",
+      "outcome": "supported",
+      "reason": "W02/N01–N03, CDC Boil. At exactly 6,500 feet count one minute from rolling boil. Above it count three. Cooling follows in both cases. S01 preserves each limit.",
+      "section": "S02",
+      "challenge": "What happens at the elevation boundary and when does the clock start?",
+      "sources": [
+        {
+          "source_id": "cdc-backcountry-treatment",
+          "passage_sha256": "ceb227f2b747935673b37db6d75320642f8cd4afef3b74b37f85ffc631d3387a"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "When boiling is impracticable, CDC hiking guidance favors filtering followed by disinfection according to the product directions. The Yellow Book also describes alternatives. Match the method to the organisms and water conditions; check product ratings where applicable.",
+      "outcome": "supported",
+      "reason": "W03, CDC Treat your water. Its preference is filtration then disinfection. The chapter names the issuer and tells the reader to follow product directions. S01 gives the same fallback.",
+      "section": "S02",
+      "challenge": "Which fallback and order does the hiking page favor?",
+      "sources": [
+        {
+          "source_id": "cdc-backcountry-treatment",
+          "passage_sha256": "1fe861be7c269f49e627724fe39c384a1b3d8fbf53081381b1e1bd9a4ed7ceb4"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "When boiling is impracticable, CDC hiking guidance favors filtering followed by disinfection according to the product directions. The Yellow Book also describes alternatives. Match the method to the organisms and water conditions; check product ratings where applicable.",
+      "outcome": "supported",
+      "reason": "W03, Yellow Book Table 1.8.3, clear surface water near human/animal activity. UV and ultrafiltration are options, and microfiltration plus halogen need not follow a fixed order under this handbook. The summary claims only the hiking preference.",
+      "section": "S02",
+      "challenge": "Does that preference displace the handbook’s alternatives?",
+      "sources": [
+        {
+          "source_id": "web-abfbbcc5a51a",
+          "passage_sha256": "76dbad8f5d3ba422bbbbe72bb2674e8bffa6570f2ec3b5fe1a48da52761fe85e"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Use a clean vessel for the finished water.",
+      "outcome": "supported",
+      "reason": "W11, WMS Heat and Sanitation. A dirty vessel can reintroduce pathogens after disinfection. The clean, covered container in S01 implements the same principle.",
+      "section": "S02",
+      "challenge": "Would a completed boil justify use of a dirty receiving vessel?",
+      "sources": [
+        {
+          "source_id": "wms-water-2023-fulltext",
+          "passage_sha256": "880e8d26c48e47a4528fd1906a3c82f3c1067a1b8ecf9ecd5d0519dad8817e6f"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "The apparent remoteness of a spring tells the traveler little about who or what was upstream. Human and animal waste can reach clear water. A silty stream may look worse than a clear one, but visibility mostly tells the operator whether clarification is needed. A decision about viral exposure also requires thinking about upstream sewage and sanitation.",
+      "outcome": "supported",
+      "reason": "CDC Exposure, and Yellow Book Filter pore size. Clear and turbid streams may both contain organisms. Clarity is relevant to treatment performance, while upstream sanitation helps estimate viral exposure.",
+      "section": "S03",
+      "challenge": "Can clarity establish microbiological safety?",
+      "sources": [
+        {
+          "source_id": "cdc-backcountry-treatment",
+          "passage_sha256": "1704fcbe6ceb730e3cea578fbac6232d1a8039dee62f084f0251585732b252b8"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For a campsite below cattle runoff or downstream of village sewage effluent, the Yellow Book includes all enteric pathogens. In either setting the method must address protozoa, bacteria and viruses. A group with only a cyst-rated filter has no demonstrated viral barrier.",
+      "outcome": "supported",
+      "reason": "W16, Yellow Book Table 1.8.3. Footnote c expressly includes both agricultural runoff with cattle grazing and upstream village sewage effluent. Neither setting supports choosing a cyst-only filter as the sole barrier. Cloudy surface water has an additional clarification issue, addressed in the next section.",
+      "section": "S03",
+      "challenge": "Does pathogen coverage vary between agricultural runoff and village effluent?",
+      "sources": [
+        {
+          "source_id": "web-abfbbcc5a51a",
+          "passage_sha256": "7c0b7b74c8900795304e61f7dd8a05287e8a3a30dc72ebe6d46fbab3214e0aa4"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "If the only nearby water may contain fuel, switching from a filter to a stove does not solve the problem. Find another supply.",
+      "outcome": "supported",
+      "reason": "W01, CDC Treat your water. Switching vessels or heating cannot establish chemical safety. The action matches the source even with no nearby alternative.",
+      "section": "S03",
+      "challenge": "Would switching to the stove make suspected fuel contamination acceptable?",
+      "sources": [
+        {
+          "source_id": "cdc-backcountry-treatment",
+          "passage_sha256": "4d7f71e955d8ac285b73c56606e1f7e96e329f07606e4d159e6138bc1f946271"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "If clarifying by sedimentation, let solids settle. Decant the clearer top layer or pass that layer through a coffee filter or finely woven cloth. Continue with treatment that addresses the organisms of concern.",
+      "outcome": "supported",
+      "reason": "W04, WMS Sedimentation. Visible settlement permits decanting or straining the clear top layer. Either path still requires pathogen treatment. The wording in S01 preserves that sequence.",
+      "section": "S04",
+      "challenge": "Is cloth mandatory after settling, or sufficient to finish treatment?",
+      "sources": [
+        {
+          "source_id": "wms-water-2023-fulltext",
+          "passage_sha256": "c60f8ac017c59b65b3c518ab01cdadec6acefbc338fd9953c87e875a7e2d165e"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "The point of clarification is to keep sediment from clogging the filter, shielding organisms from light or consuming disinfectant. A cloth strainer and a microbial filter do different jobs.",
+      "outcome": "supported",
+      "reason": "WMS Clarification, supporting evidence. Removing solids helps a downstream barrier function. The text supplies no permission to drink cloth-strained water alone.",
+      "section": "S04",
+      "challenge": "Does the explanation overstate the efficacy of sediment removal?",
+      "sources": [
+        {
+          "source_id": "wms-water-2023-fulltext",
+          "passage_sha256": "fb7d9ffed11d2c1b116b7475610a77967f85833adeff128e5528a669f45c0317"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "The WMS guideline explains that organisms are already being inactivated as water heats and considers a rapid boil adequate. CDC's hiking advice gives a timed boil with an added margin at elevation. The field card uses the CDC hiking schedule where fuel is available.",
+      "outcome": "supported",
+      "reason": "W18, WMS Heat. WMS accepts a rapid boil and discusses the CDC margin. The chapter identifies adoption of the timed hiking schedule as a field-card choice. Its account leaves the WMS endpoint intact.",
+      "section": "S04",
+      "challenge": "Is the timed schedule attributed to both issuers?",
+      "sources": [
+        {
+          "source_id": "wms-water-2023-fulltext",
+          "passage_sha256": "62903fde0c77fc5dc7a004ce632f41b8f9b60dcc3f4788c2cc8af96ca2a88d2a"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "In a fuel shortage the Yellow Book describes heating to the first sign of simmering, removing or reducing the heat, and leaving the container covered for 30 minutes.",
+      "outcome": "supported",
+      "reason": "N05, Yellow Book Heat. Fuel limitation triggers the alternative. The half hour starts after reaching simmer and reducing or removing heat, with the container covered. Neither authority requires a rolling boil first under this alternative.",
+      "section": "S04",
+      "challenge": "Could an early simmer be followed by immediate consumption?",
+      "sources": [
+        {
+          "source_id": "web-abfbbcc5a51a",
+          "passage_sha256": "30a76a3da47fe16561281acd853201c1cfdce7129c954a59e69a86589df746ec"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Check the rated organisms on the filter. A filter rated for cyst removal alone does not establish protection against bacteria or viruses.",
+      "outcome": "supported",
+      "reason": "W05. CDC Filter. Removal of parasites alone is insufficient evidence of protection against bacterial or viral exposure. The summary in S01 retains the same claim.",
+      "section": "S05",
+      "challenge": "What can a cyst-only rating establish?",
+      "sources": [
+        {
+          "source_id": "cdc-backcountry-treatment",
+          "passage_sha256": "3c990eb06aaf4f9fa46965e3fcff6636567aa95def258a6668900ad6f56f8b3c"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "A filter with an absolute pore size of 0.3 microns or smaller removes bacteria and parasites. That specification alone does not establish virus removal.",
+      "outcome": "supported",
+      "reason": "W06/N04, CDC Filter. Exactly 0.3 micron absolute qualifies. A nominal 0.3 claim alone does not meet the specification. Virus removal requires additional evidence about the product.",
+      "section": "S05",
+      "challenge": "Is the bacterial threshold absolute, inclusive and a guarantee against viruses?",
+      "sources": [
+        {
+          "source_id": "cdc-backcountry-treatment",
+          "passage_sha256": "3ceb457c1c9b3c825fe86e4e00bc4f380c1a396d2e4a43a125591bc95ca82650"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "“Absolute” describes the stated maximum pore size. A nominal rating cannot be substituted for it. Protozoal cysts are relatively large, bacteria smaller, and enteric viruses smaller still. A microfilter that handles a parasite may let a virus through. An appropriately rated purifier or a combination of barriers can cover a wider range of pathogens.",
+      "outcome": "supported",
+      "reason": "Yellow Book Filter pore size, Tables 1.8.2–3, CDC Filter. Matching a filter or purifier to the organisms follows the measured size relationships. Neither the word purifier nor the nominal size alone supplies a virus-performance claim.",
+      "section": "S05",
+      "challenge": "Do size and ratings justify adding a virus barrier?",
+      "sources": [
+        {
+          "source_id": "web-abfbbcc5a51a",
+          "passage_sha256": "ee31aa435d1a4dddb89a0859e00bb4f87d4e3f643a707b820a0e7b23241a232f"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Use the contact time specified for the disinfectant, volume, water temperature and organism. Cold or turbid water can reduce the effectiveness of chemical treatment.",
+      "outcome": "supported",
+      "reason": "W08, WMS contact-time table and Yellow Book Halogens. At a fixed dose, cooling slows inactivation and organics consume active disinfectant. The chapter directs a product- and condition-specific interval, with no universal wait.",
+      "section": "S05",
+      "challenge": "Would an interval valid for warm clear water always work for cold or turbid water?",
+      "sources": [
+        {
+          "source_id": "wms-water-2023-fulltext",
+          "passage_sha256": "d1851841681b77dcc3f42de75a3306ff0e9ed52533b2f534d45c21f845cbd5ed"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Standard chlorination can cover susceptible bacteria and viruses after filtration. Ordinary field concentrations of chlorine or iodine are unreliable against Cryptosporidium.",
+      "outcome": "supported",
+      "reason": "W09. Yellow Book, Halogens and Filter pore size. A microfilter with a suitable cyst rating complements chlorine covering susceptible bacteria and viruses. Longer ordinary chlorination alone does not establish Cryptosporidium coverage.",
+      "section": "S05",
+      "challenge": "Would chlorination alone control the same parasites as a cyst filter?",
+      "sources": [
+        {
+          "source_id": "web-abfbbcc5a51a",
+          "passage_sha256": "fc19d5974fe09497fb45fade0f54bdf3c2135f991ffea64db9e5f322852d86ae"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "When using filtration for Cryptosporidium, choose a filter rated to remove it. CDC lists a pore size of 1 micron or less (absolute), or certification under NSF 53 or 58 for cyst reduction or removal.",
+      "outcome": "supported",
+      "reason": "W09/N06, CDC Filter. The alternatives are either at most one micron absolute or NSF 53 or 58 certified specifically for cyst reduction/removal. A generic NSF claim does not establish either. The S01 warnings retain the alternatives.",
+      "section": "S05",
+      "challenge": "Does the product need both a numeric rating and a certification?",
+      "sources": [
+        {
+          "source_id": "cdc-backcountry-treatment",
+          "passage_sha256": "ce463272f380eab303c00f49a935cdd19f5e302a25ad30fe2ee87b4b7b40cb9c"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Check the chlorine dioxide product label for Cryptosporidium performance and contact time. Protect the water from sunlight during chlorine dioxide treatment.",
+      "outcome": "supported",
+      "reason": "W13. WMS Chlorine dioxide, including the assessment of portable product data, and CDC product instructions. Protect an actively treating bottle even if carried away from camp. Efficacy at a specified concentration does not establish a particular product’s performance.",
+      "section": "S05",
+      "challenge": "Does protection from sunlight refer to the treatment interval?",
+      "sources": [
+        {
+          "source_id": "wms-water-2023-fulltext",
+          "passage_sha256": "a153a4ed1945b0173c81a8e4be8b01a25d3039245032d8f45dd3ea6608e24004"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "A label that lists Giardia does not answer the question about Cryptosporidium. A treated bottle carried out of camp still needs the full contact interval before anyone drinks from it.",
+      "outcome": "supported",
+      "reason": "W13/W19. CDC Disinfect and WMS Chlorine dioxide distinguish the organism-specific problem and limited testing of field products. A Giardia claim alone cannot justify relying on tablets for Cryptosporidium. Product-specific performance and contact time govern. CDC favors prior filtration, as taught in S01/S02.",
+      "section": "S05",
+      "challenge": "Can a Giardia label or partial wait stand in for Cryptosporidium performance?",
+      "sources": [
+        {
+          "source_id": "cdc-backcountry-treatment",
+          "passage_sha256": "126f126f5120592c6175c6c2b0bdf9cb45347a6625a70ba5150f174fbd15c9a0"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "CDC advises against iodine-treated water during pregnancy or with thyroid problems or iodine hypersensitivity. WMS advises avoidance with past thyroid disease, even when controlled with medication. WMS also lists a strong family history of thyroiditis and origin in a country with chronic iodine deficiency. For other travelers CDC limits use to a few weeks.",
+      "outcome": "supported",
+      "reason": "W07, I1 and I4. CDC Disinfect. Pregnancy, thyroid problems and iodine hypersensitivity trigger avoidance even for a single short trip. The few-week ceiling is directed to other travelers and cannot override these restrictions. S01 preserves both.",
+      "section": "S05",
+      "challenge": "Could a brief course override the CDC iodine exclusions?",
+      "sources": [
+        {
+          "source_id": "cdc-backcountry-treatment",
+          "passage_sha256": "357b07fc7aada5f07dd29a3eba0336807671314fc41a536d4c85150fdd02ddf3"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "WMS advises avoidance with past thyroid disease, even when controlled with medication. WMS also lists a strong family history of thyroiditis and origin in a country with chronic iodine deficiency.",
+      "outcome": "supported",
+      "reason": "W07, I2 and I3. WMS Halogen toxicity enumerates three additional conditions independently. A traveler with a strong family history alone should avoid iodine, just as a traveler with controlled prior thyroid disease should. No simultaneous country-of-origin criterion is imposed.",
+      "section": "S05",
+      "challenge": "Do controlled thyroid disease, family history and country of origin matter independently?",
+      "sources": [
+        {
+          "source_id": "wms-water-2023-fulltext",
+          "passage_sha256": "730c0ba5821638e97fe013be19f984f09fa5d0128050630c0a817cd5711890c0"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "CDC hiking guidance advises filtering before using a portable UV device. The Yellow Book describes UV as a stand-alone option for clear water. Suspended particles can shield pathogens. Treat only the water volume specified for the device and complete its prescribed cycle.",
+      "outcome": "supported",
+      "reason": "W10, CDC Using UV light. CDC directs filtration before UV even when a small sample appears clear. The text preserves that specific issuer and does not transfer its rule to the Yellow Book.",
+      "section": "S05",
+      "challenge": "Does CDC hiking guidance qualify its prefiltration instruction by visible turbidity?",
+      "sources": [
+        {
+          "source_id": "cdc-backcountry-treatment",
+          "passage_sha256": "74ef192bf16c05d0bf2f98c4857b39f835bbc796f741dabe75d998b70438ef36"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "The Yellow Book describes UV as a stand-alone option for clear water. Suspended particles can shield pathogens. Treat only the water volume specified for the device and complete its prescribed cycle.",
+      "outcome": "supported",
+      "reason": "W10, Yellow Book Ultraviolet irradiation and Table 1.8.3. Clear water can be treated with standalone UV in a suitable volume and cycle. Suspended solids can shield organisms and a cycle for one batch size cannot be confidently scaled to a larger batch. S01 also retains both authorities.",
+      "section": "S05",
+      "challenge": "Does the handbook accept stand-alone UV with the stated limitations?",
+      "sources": [
+        {
+          "source_id": "web-abfbbcc5a51a",
+          "passage_sha256": "4d0ce9763530cbfaa29fcb12c8a38f798e723823bdecd435f8f13b49b28c815f"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Check how much water actually goes into the vessel. A timed cycle for a small batch cannot be assumed effective for a larger volume. UV leaves no residual protection during subsequent handling.",
+      "outcome": "supported",
+      "reason": "W10/W11. WMS UV and Yellow Book Table 1.8.1. A correct dose protects only the treated volume at the time of exposure. The chapter does not promise residual protection for a batch exposed later.",
+      "section": "S05",
+      "challenge": "Does an adequate cycle protect against downstream recontamination?",
+      "sources": [
+        {
+          "source_id": "wms-water-2023-fulltext",
+          "passage_sha256": "d661404c4c185fcb852adb43078d0e468bf36632f262a4b83e5ed247c9028075"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Activated carbon improves taste and odor. Carbon alone does not provide reliable microbial protection.",
+      "outcome": "supported",
+      "reason": "W14, WMS Clarification, assessment of supporting evidence. Carbon used alone provides taste and odor improvement. Unknown microbial hazards still require an effective method.",
+      "section": "S05",
+      "challenge": "Does better-tasting carbon-filtered water imply microbial safety?",
+      "sources": [
+        {
+          "source_id": "wms-water-2023-fulltext",
+          "passage_sha256": "e17b7467d5d478e3b82001ea981dd6a113a6182e0a21fae6e59c69a05a957ef3"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "If using carbon to improve the taste of chlorinated or iodinated water, complete the disinfectant contact time first and remove the taste only at consumption. Removing the residual disinfectant before storage loses its ongoing protection.",
+      "outcome": "supported",
+      "reason": "W17, WMS Improving halogen taste. Water consumed at once may be polished after contact time. Water held overnight retains the residual until consumption. Yellow Book describes the taste treatment without establishing the storage timing.",
+      "section": "S05",
+      "challenge": "When may carbon remove residual halogen after the holding period?",
+      "sources": [
+        {
+          "source_id": "wms-water-2023-fulltext",
+          "passage_sha256": "bce56d516a98ee99cb86f881087604d66bfed11bde388187eca7c7a2c57b3f10"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "**Check the treatment chain.** At the collection stop, keep raw water and the intake equipment on one side and the clean cap, outlet and drinking container on the other. This arrangement is a practical way to apply the guidance on recontamination. If a raw-water scoop is dipped into the clean container, treat the exposed batch again or replace it. A good filter cannot protect water after it leaves the outlet.",
+      "outcome": "supported",
+      "reason": "W11, WMS Choosing methods and Sanitation. The chapter explicitly calls the layout a practical application. Dipping a raw scoop into the clean vessel compromises that batch, while an uncontaminated closed vessel can remain in service.",
+      "section": "S06",
+      "challenge": "Is the intake/outlet arrangement a new agency-prescribed camp design?",
+      "sources": [
+        {
+          "source_id": "wms-water-2023-fulltext",
+          "passage_sha256": "cc4ce97d21b530939d31ca239e9faa4b4af3fed533f152531721a4730fa65dd0"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "The Yellow Book advises practicing the treatment method before departure.",
+      "outcome": "supported",
+      "reason": "W12. Yellow Book Choosing a treatment or disinfection technique explicitly recommends practice. It does not establish a mandatory number of devices for each expedition.",
+      "section": "S06",
+      "challenge": "Is predeparture practice actually advised by the named issuer?",
+      "sources": [
+        {
+          "source_id": "web-abfbbcc5a51a",
+          "passage_sha256": "ca02cb13599dd17648f46b43ab4dfb9c848decd91ffbf3c97a283e6e0dfcfb4a"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "As a planning exercise, ask how the team would get safe water if its UV device failed. In one camp a stove and adequate fuel might provide an alternative. In another the practical choice might be to carry treated water. A backup chemical that requires clear water and long contact may be unusable during a short stop at a silty stream. Evaluate the time, fuel, water volume and carrying capacity for the whole group.",
+      "outcome": "supported",
+      "reason": "WMS Combined methods. The examples test feasibility given fuel, batch size, time and water quality. Either boiling or bringing treated water can fit different trips. No backup is made a universal condition for use of UV.",
+      "section": "S06",
+      "challenge": "Do the backup examples impose a backup mandate or a product-specific performance claim?",
+      "sources": [
+        {
+          "source_id": "wms-water-2023-fulltext",
+          "passage_sha256": "4cb43ed1085eb904724ac8e723564c7b5d5ae8997addbb32c15af6a819230d06"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "A leak around the filter, a skipped disinfection step or raw water on the outlet is reason to question that batch even when it tastes normal. Identify which containers were exposed and whether an effective barrier still addressed every suspected organism. If protection is uncertain, retreat the batch with a functioning method or replace it before drinking. These are operational inferences from the mechanisms above. Clear appearance does not verify microbial safety.",
+      "outcome": "supported",
+      "reason": "WMS Filtration and Sanitation, CDC Treat your water. The operator checks exposure and surviving effective barriers by container. An exposed batch with uncertain protection is treated or replaced. An unexposed batch with intact barriers may still be used. The chapter labels the field procedure an inference.",
+      "section": "S07",
+      "challenge": "Does a suspected fault automatically invalidate every stored batch?",
+      "sources": [
+        {
+          "source_id": "wms-water-2023-fulltext",
+          "passage_sha256": "352c372d58b34517f4b13d3f4079561e68370fa319f1cb7fc3c00545bf635723"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Water treatment addresses only one route of enteric exposure. Handwashing before preparing or eating food and after toileting addresses transmission outside the drinking-water supply.",
+      "outcome": "supported",
+      "reason": "W15, CDC Wash your hands. Meal preparation/eating and toileting are specified. The linked clinical chapter is an editorial cross-reference with no treatment or dosing instruction to verify here.",
+      "section": "S07",
+      "challenge": "Does a working water point remove the need for hand hygiene?",
+      "sources": [
+        {
+          "source_id": "cdc-backcountry-treatment",
+          "passage_sha256": "10d39b7cd244894f14fd1374235c8e63627c5cd8219d5160c74f5a1496bc2f6c"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Laboratory removal and inactivation data concern particular organisms, devices, doses and water conditions. The clinically relevant question is whether every step can be repeated reliably by a tired group for the duration of the trip. A performance claim about an intact device cannot quantify the risk from a damaged seal, contaminated cap or missed contact interval. No sight, taste or smell test supplies that missing information.",
+      "outcome": "supported",
+      "reason": "WMS Choosing methods, including filter integrity limitations. The chapter limits extrapolation. An unrecognized seal failure can invalidate assurance from laboratory testing, even when the water tastes normal.",
+      "section": "S08",
+      "challenge": "Does the chapter translate device performance into a field-illness reduction estimate?",
+      "sources": [
+        {
+          "source_id": "wms-water-2023-fulltext",
+          "passage_sha256": "8d6c27a0980ebb45d3c4edbd56548131eb2c1475704882a1b04ba90f160b40c5"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "- **wms-water-2023-fulltext** — Wilderness Medical Society. Water Treatment for Wilderness, International Travel, and Austere Situations, 2024 update.",
+      "outcome": "supported",
+      "reason": "WMS Introduction identifies this update to the 2019 guideline. The source header names the 2024 update despite the archival ID. The CDC handbook is the 2026 edition and the hiking page was reviewed November 2026. The corpus gives no indication that either CDC document formally supplanted the other.",
+      "section": "S09",
+      "challenge": "Does the source identifier refer to the active guideline cited under its publication title?",
+      "sources": [
+        {
+          "source_id": "wms-water-2023-fulltext",
+          "passage_sha256": "cbc8b38390b0cb1014c8a794bb0217e19f8270c5a44dc03d41187ea9b442d853"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Keep drinking water in a clean covered container and avoid recontaminating\n        it during handling.",
+      "outcome": "supported",
+      "reason": "WMS Sanitation and daily-use containers. Clean covered storage and careful handling implement prevention of recontamination. Sealing a dirty container would not make the water safe.",
+      "section": "S01",
+      "challenge": "Does W11 support the receiving-container and handling item on the standalone card?",
+      "sources": [
+        {
+          "source_id": "wms-water-2023-fulltext",
+          "passage_sha256": "9cd0f5d3338d54f14b3b087648c04204e43e89950281473a915670fc93d3c31c"
+        }
+      ]
+    }
+  ],
+  "independent": [
+    {
+      "candidate_quote": "**Select a source and a treatment.** First decide whether the hazard is fecal contamination or a substance such as fuel or an algal toxin. If harmful chemicals, cyanobacterial toxins or radioactive contamination are suspected, change the source or use safe bottled water.",
+      "outcome": "supported",
+      "reason": "A stream may carry both sewage and a bloom. The direction to switch on suspicion still applies to mixed hazards. CDC directs travelers to another supply for chemicals, toxins or radioactive material. WMS explains cyanotoxin risk and incomplete removal by charcoal.",
+      "id": "source-hazard",
+      "sources": [
+        {
+          "source_id": "cdc-backcountry-treatment",
+          "passage_sha256": "be94347c4123038093b6e5a8e36429e71788108c21b54974ee9ec2d0ce8010f0"
+        },
+        {
+          "source_id": "wms-water-2023-fulltext",
+          "passage_sha256": "d36bc04419c669d2ad1e71734bbea045587cade63eff3208ffa86ef312ec2b85"
+        },
+        {
+          "source_id": "wms-water-2023-fulltext",
+          "passage_sha256": "bc7a6eb58718d626cb5d25170f64fdf5a2c3306d4be1245b5fe9e9ef63ebc349"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For potentially infectious water, bring clear water to a rolling boil for 1 minute. Above 6,500 feet, maintain the boil for 3 minutes. Let it cool before use.",
+      "outcome": "supported",
+      "reason": "At exactly 6,500 feet the hiking schedule for clear water is one minute, and above that elevation it is three minutes. Waiting for cooling also preserves CDC’s burn precaution.",
+      "id": "field-boil",
+      "sources": [
+        {
+          "source_id": "cdc-backcountry-treatment",
+          "passage_sha256": "ceb227f2b747935673b37db6d75320642f8cd4afef3b74b37f85ffc631d3387a"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For potentially infectious water, bring clear water to a rolling boil for 1 minute. Above 6,500 feet, maintain the boil for 3 minutes. Let it cool before use. [@cdc-backcountry-treatment] When boiling is impracticable, CDC hiking guidance favors filtering followed by disinfection according to the product directions. The Yellow Book also describes alternatives. Match the method to the organisms and water conditions; check product ratings where applicable.",
+      "outcome": "supported",
+      "reason": "For a camper unable to boil, CDC hiking guidance ranks filtration followed by disinfection next. It also permits other methods. The Yellow Book offers several effective choices by source, including UV for clear water and ultrafiltration. The field summary expresses a preference, acknowledges alternatives and directs matching rather than prohibiting a suitable single-step method.",
+      "id": "field-method-choice",
+      "sources": [
+        {
+          "source_id": "cdc-backcountry-treatment",
+          "passage_sha256": "0742c8bdfcf6f32536be70c8dd782858ea17d84b01e534292631e7ce9c2f648d"
+        },
+        {
+          "source_id": "cdc-backcountry-treatment",
+          "passage_sha256": "1fe861be7c269f49e627724fe39c384a1b3d8fbf53081381b1e1bd9a4ed7ceb4"
+        },
+        {
+          "source_id": "cdc-backcountry-treatment",
+          "passage_sha256": "af77e9285f36c5c714fa5775a35a47ac45a241e6c3a0d3870c061aacc6bbf760"
+        },
+        {
+          "source_id": "cdc-backcountry-treatment",
+          "passage_sha256": "6aca9fe57a3cb91b1291a8e65092a23bf057ec5d743337fe39a28de73affe424"
+        },
+        {
+          "source_id": "web-abfbbcc5a51a",
+          "passage_sha256": "7c0b7b74c8900795304e61f7dd8a05287e8a3a30dc72ebe6d46fbab3214e0aa4"
+        },
+        {
+          "source_id": "web-abfbbcc5a51a",
+          "passage_sha256": "5f119e26c2bd096ff3bc0c53db40c7a315163b6ae04e892557cfb4f8563ded8c"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Use a clean vessel for the finished water.",
+      "outcome": "supported",
+      "reason": "For previously filtered water a dirty bottle can contaminate the finished batch. The clean-vessel instruction applies the storage principle recognized by both sources.",
+      "id": "finished-vessel",
+      "sources": [
+        {
+          "source_id": "wms-water-2023-fulltext",
+          "passage_sha256": "cc4ce97d21b530939d31ca239e9faa4b4af3fed533f152531721a4730fa65dd0"
+        },
+        {
+          "source_id": "web-abfbbcc5a51a",
+          "passage_sha256": "c7c9218031f4f0fa0e5721e8c193ceccb3438e1d223a73e152e0450c14d777b0"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "The apparent remoteness of a spring tells the traveler little about who or what was upstream. Human and animal waste can reach clear water. A silty stream may look worse than a clear one, but visibility mostly tells the operator whether clarification is needed. A decision about viral exposure also requires thinking about upstream sewage and sanitation.",
+      "outcome": "supported",
+      "reason": "A clear spring below human activity can carry viruses. Upstream exposure and sanitation matter even where appearance suggests little need for clarification.",
+      "id": "upstream-risk",
+      "sources": [
+        {
+          "source_id": "wms-water-2023-fulltext",
+          "passage_sha256": "46fa4e55ef7a580d8de5bf65227448ab3fe00acf262e2d482abcbe2526ad4826"
+        },
+        {
+          "source_id": "cdc-backcountry-treatment",
+          "passage_sha256": "fece818fd87bda47cd253a1b26757ded9a59ae3283678de82401c813504ed7cd"
+        },
+        {
+          "source_id": "web-abfbbcc5a51a",
+          "passage_sha256": "3f5d7cfb681cebccb83326d863dbd4fd5e244d54ffea726283e10d0c1313d659"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For a campsite below cattle runoff or downstream of village sewage effluent, the Yellow Book includes all enteric pathogens. In either setting the method must address protozoa, bacteria and viruses. A group with only a cyst-rated filter has no demonstrated viral barrier.",
+      "outcome": "supported",
+      "reason": "The Yellow Book footnote expressly includes either cattle runoff or upstream village sewage in its clear-surface-water row. The cloudy-water row also targets all enteric pathogens but uses different processes. A cyst-only filter is incomplete for either exposure. WMS recommends treatment near grazing or human activity without distinguishing these two upstream hazards.",
+      "id": "runoff-and-sewage",
+      "sources": [
+        {
+          "source_id": "web-abfbbcc5a51a",
+          "passage_sha256": "7c0b7b74c8900795304e61f7dd8a05287e8a3a30dc72ebe6d46fbab3214e0aa4"
+        },
+        {
+          "source_id": "web-abfbbcc5a51a",
+          "passage_sha256": "ba6a69e7bb6be40858a9603ce560927e31be067064a69e892e2d516fe555adfb"
+        },
+        {
+          "source_id": "web-abfbbcc5a51a",
+          "passage_sha256": "893fe40a10d38d141865cbd5141955f0bd3abc0e99eb580b00ddeb292cac7d21"
+        },
+        {
+          "source_id": "cdc-backcountry-treatment",
+          "passage_sha256": "3c990eb06aaf4f9fa46965e3fcff6636567aa95def258a6668900ad6f56f8b3c"
+        },
+        {
+          "source_id": "wms-water-2023-fulltext",
+          "passage_sha256": "167cb3ad65b241758a18ff52288b2bb4b36c48c99e5c601bf94b1e9ad1aed515"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "If the only nearby water may contain fuel, switching from a filter to a stove does not solve the problem. Find another supply.",
+      "outcome": "supported",
+      "reason": "At a spill site neither an ordinary microbial filter nor the stove establishes safety. The separate-source decision matches CDC.",
+      "id": "fuel-contamination",
+      "sources": [
+        {
+          "source_id": "cdc-backcountry-treatment",
+          "passage_sha256": "be94347c4123038093b6e5a8e36429e71788108c21b54974ee9ec2d0ce8010f0"
+        },
+        {
+          "source_id": "wms-water-2023-fulltext",
+          "passage_sha256": "a59561e785f7f704df50e4b15ecd2f42aec88012a88448bff491e875dc4b238e"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "If clarifying by sedimentation, let solids settle. Decant the clearer top layer or pass that layer through a coffee filter or finely woven cloth. Continue with treatment that addresses the organisms of concern.",
+      "outcome": "supported",
+      "reason": "Once silt has settled, WMS permits decanting alone or straining the clearer layer before microbial treatment. A hiker without a cloth can decant and proceed. The Yellow Book similarly distinguishes clarification from making water potable.",
+      "id": "sedimentation",
+      "sources": [
+        {
+          "source_id": "wms-water-2023-fulltext",
+          "passage_sha256": "ad657f6019229480435c33602698e9538e3e9311aeaaf5f657ec3a7a0c8dda93"
+        },
+        {
+          "source_id": "web-abfbbcc5a51a",
+          "passage_sha256": "8be02935936a4565592b808078d6ee286f03482ec62ea5a7d7c99e36a5061950"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "The point of clarification is to keep sediment from clogging the filter, shielding organisms from light or consuming disinfectant. A cloth strainer and a microbial filter do different jobs.",
+      "outcome": "supported",
+      "reason": "Silt can clog a microbial filter, consume disinfectant or shield organisms from UV. Passing it through cloth helps subsequent treatment without assuring safe water.",
+      "id": "strainer-limits",
+      "sources": [
+        {
+          "source_id": "wms-water-2023-fulltext",
+          "passage_sha256": "ba5d4acd7903fca000e549c107a624527917156709df33dc85046de21883a0b0"
+        },
+        {
+          "source_id": "wms-water-2023-fulltext",
+          "passage_sha256": "fb7d9ffed11d2c1b116b7475610a77967f85833adeff128e5528a669f45c0317"
+        },
+        {
+          "source_id": "web-abfbbcc5a51a",
+          "passage_sha256": "005c7e989c60fa4eb648f5d45cdde2a18a29796fb13471cdb1d58efe07327f21"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "When microbial contamination is possible, bring clear water to a rolling boil for 1 minute. Above 6,500 feet, maintain the boil for 3 minutes. Let it cool before use.",
+      "outcome": "supported",
+      "reason": "With a stove at 7,000 feet the specified CDC hiking procedure is a three-minute rolling boil of clear water followed by cooling. At or below the threshold it is one minute.",
+      "id": "chapter-boil",
+      "sources": [
+        {
+          "source_id": "cdc-backcountry-treatment",
+          "passage_sha256": "ceb227f2b747935673b37db6d75320642f8cd4afef3b74b37f85ffc631d3387a"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "The WMS guideline explains that organisms are already being inactivated as water heats and considers a rapid boil adequate. CDC's hiking advice gives a timed boil with an added margin at elevation. The field card uses the CDC hiking schedule where fuel is available.",
+      "outcome": "supported",
+      "reason": "For clear water at altitude, WMS accepts reaching a rapid boil. CDC hiking advice adds a timed margin. Choosing that schedule for this card when fuel permits is expressly the card’s choice. Neither issuer says that fuel availability makes one authority supersede the other.",
+      "id": "boil-authorities",
+      "sources": [
+        {
+          "source_id": "wms-water-2023-fulltext",
+          "passage_sha256": "62903fde0c77fc5dc7a004ce632f41b8f9b60dcc3f4788c2cc8af96ca2a88d2a"
+        },
+        {
+          "source_id": "wms-water-2023-fulltext",
+          "passage_sha256": "ac60a50e1d01cde719d21a1ab8ee60c8eff9525a5bbedc6acce0c8aa335d41b1"
+        },
+        {
+          "source_id": "cdc-backcountry-treatment",
+          "passage_sha256": "ceb227f2b747935673b37db6d75320642f8cd4afef3b74b37f85ffc631d3387a"
+        },
+        {
+          "source_id": "web-abfbbcc5a51a",
+          "passage_sha256": "5343abfd9e467d6da51b62c64e488a497a8d9582b672ebdd94945b42e98ba9b1"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "In a fuel shortage the Yellow Book describes heating to the first sign of simmering, removing or reducing the heat, and leaving the container covered for 30 minutes.",
+      "outcome": "supported",
+      "reason": "With limited fuel, the traveler can reduce or remove heat at the first simmer and leave the container covered for 30 minutes. The hold and cover are integral to this alternative in both originals.",
+      "id": "low-fuel",
+      "sources": [
+        {
+          "source_id": "web-abfbbcc5a51a",
+          "passage_sha256": "30a76a3da47fe16561281acd853201c1cfdce7129c954a59e69a86589df746ec"
+        },
+        {
+          "source_id": "wms-water-2023-fulltext",
+          "passage_sha256": "cb883db9f5ca49e6959b8eb4767e3d95e21b641de5dc262e16b2a0ed1e4aa1dc"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Check the rated organisms on the filter. A filter rated for cyst removal alone does not establish protection against bacteria or viruses.",
+      "outcome": "supported",
+      "reason": "A cyst rating alone gives no general assurance against bacteria or viruses. An operator confronting both groups must verify another rating or add effective treatment.",
+      "id": "cyst-label",
+      "sources": [
+        {
+          "source_id": "cdc-backcountry-treatment",
+          "passage_sha256": "3c990eb06aaf4f9fa46965e3fcff6636567aa95def258a6668900ad6f56f8b3c"
+        },
+        {
+          "source_id": "cdc-backcountry-treatment",
+          "passage_sha256": "84db2a1b8846eeaf3f2730ed3799c47e5935691d4ffaf94e6797e15ff46c1a0b"
+        },
+        {
+          "source_id": "cdc-backcountry-treatment",
+          "passage_sha256": "216ea2a40d0a1951ef8ff5b2636d9f6d9295edf80e2f184364bab95b46cc3fd3"
+        },
+        {
+          "source_id": "web-abfbbcc5a51a",
+          "passage_sha256": "ee31aa435d1a4dddb89a0859e00bb4f87d4e3f643a707b820a0e7b23241a232f"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "A filter with an absolute pore size of 0.3 microns or smaller removes bacteria and parasites. That specification alone does not establish virus removal.",
+      "outcome": "supported",
+      "reason": "A 0.3-micron absolute filter provides the bacterial and parasite barrier described by CDC. Virus removal requires a separate basis, such as a suitably finer membrane or reverse osmosis.",
+      "id": "bacterial-pore-size",
+      "sources": [
+        {
+          "source_id": "cdc-backcountry-treatment",
+          "passage_sha256": "3ceb457c1c9b3c825fe86e4e00bc4f380c1a396d2e4a43a125591bc95ca82650"
+        },
+        {
+          "source_id": "cdc-backcountry-treatment",
+          "passage_sha256": "b7b93004fea387767f7de7da70fcd7f312cefccb98ec6fc09d7dc926a8bccecc"
+        },
+        {
+          "source_id": "web-abfbbcc5a51a",
+          "passage_sha256": "462a5f731e6365f397d93593964f0fa287af70e149eee99087d17d570adffa9f"
+        },
+        {
+          "source_id": "web-abfbbcc5a51a",
+          "passage_sha256": "d773a35ea6b55b3411612cb337fcac8bf0b6987df94b6b13cba3068cbc419ad0"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "“Absolute” describes the stated maximum pore size. A nominal rating cannot be substituted for it.",
+      "outcome": "supported",
+      "reason": "For numeric thresholds CDC specifies absolute pore size. A label giving only a nominal value does not establish that maximum. The originals specify the operational label requirement but give no formal test standard defining the two terms.",
+      "id": "nominal-rating",
+      "sources": [
+        {
+          "source_id": "cdc-backcountry-treatment",
+          "passage_sha256": "3c990eb06aaf4f9fa46965e3fcff6636567aa95def258a6668900ad6f56f8b3c"
+        },
+        {
+          "source_id": "cdc-backcountry-treatment",
+          "passage_sha256": "84db2a1b8846eeaf3f2730ed3799c47e5935691d4ffaf94e6797e15ff46c1a0b"
+        },
+        {
+          "source_id": "cdc-backcountry-treatment",
+          "passage_sha256": "3ceb457c1c9b3c825fe86e4e00bc4f380c1a396d2e4a43a125591bc95ca82650"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Protozoal cysts are relatively large, bacteria smaller, and enteric viruses smaller still. A microfilter that handles a parasite may let a virus through. An appropriately rated purifier or a combination of barriers can cover a wider range of pathogens.",
+      "outcome": "supported",
+      "reason": "A cyst-effective microfilter can pass viruses. The Yellow Book illustrates a broader tested purifier claim or microfiltration plus chlorination. Larger cysts relative to bacteria and viruses explain the distinction in the WMS table.",
+      "id": "purifier-spectrum",
+      "sources": [
+        {
+          "source_id": "wms-water-2023-fulltext",
+          "passage_sha256": "b6e1f9e511e30a065a94579c36c8b439fec6f22acff6d4221e3cc817440b9df6"
+        },
+        {
+          "source_id": "wms-water-2023-fulltext",
+          "passage_sha256": "55154bf0ce0b12ffffea95186ee7213d85d6c1bf7abd9c629ee2cbe37f8fe10b"
+        },
+        {
+          "source_id": "wms-water-2023-fulltext",
+          "passage_sha256": "b1b92fa59a4ae83dfa69ac7ec998a682c69805380f6ab2c63796375b2fed52f8"
+        },
+        {
+          "source_id": "web-abfbbcc5a51a",
+          "passage_sha256": "0ef38177b1e67dcb7f3fe8846454d7d5adf50cc470edbec2fe39a86839a188ea"
+        },
+        {
+          "source_id": "web-abfbbcc5a51a",
+          "passage_sha256": "e46684105fff6a452d1dcf7e274de5e0919ca66afeef35d040d8d013d5a1026c"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Use the contact time specified for the disinfectant, volume, water temperature and organism. Cold or turbid water can reduce the effectiveness of chemical treatment.",
+      "outcome": "supported",
+      "reason": "For cold, cloudy water a warm-clear-water wait cannot be assumed adequate. WMS identifies temperature, disinfectant concentration and demand, and the Yellow Book identifies volume, organism and exposure time. Correct product-specific dosing remains necessary.",
+      "id": "contact-conditions",
+      "sources": [
+        {
+          "source_id": "wms-water-2023-fulltext",
+          "passage_sha256": "b267a83c6ac21893914440f99d1479af51d5cc88ebcdbe01ff4a35c3f76040ae"
+        },
+        {
+          "source_id": "wms-water-2023-fulltext",
+          "passage_sha256": "a1427ed22a484b6cea6b4d7862dfd3cab1dc443465417a24974016d852c0e73d"
+        },
+        {
+          "source_id": "web-abfbbcc5a51a",
+          "passage_sha256": "69d394d4bfe9df924944b657764a24e7d642968ff3d0098cab7cc19b8370c56f"
+        },
+        {
+          "source_id": "web-abfbbcc5a51a",
+          "passage_sha256": "cd836fe84b7f93364d4091c53d12a4788425b5cd02b08680e75636d637fac776"
+        },
+        {
+          "source_id": "cdc-backcountry-treatment",
+          "passage_sha256": "6aca9fe57a3cb91b1291a8e65092a23bf057ec5d743337fe39a28de73affe424"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Standard chlorination can cover susceptible bacteria and viruses after filtration.",
+      "outcome": "supported",
+      "reason": "For suspected sewage exposure, after appropriate filtration chlorination can address susceptible viruses and bacteria given adequate concentration and time. The statement describes one sequence. The Yellow Book table permits either order for the combined method in clear water.",
+      "id": "after-filtration",
+      "sources": [
+        {
+          "source_id": "web-abfbbcc5a51a",
+          "passage_sha256": "e46684105fff6a452d1dcf7e274de5e0919ca66afeef35d040d8d013d5a1026c"
+        },
+        {
+          "source_id": "web-abfbbcc5a51a",
+          "passage_sha256": "69d394d4bfe9df924944b657764a24e7d642968ff3d0098cab7cc19b8370c56f"
+        },
+        {
+          "source_id": "wms-water-2023-fulltext",
+          "passage_sha256": "265b8df65c16ce2514ab6154246cb281f2f7a406b15d5f0c52e1a45636567d25"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Ordinary field concentrations of chlorine or iodine are unreliable against Cryptosporidium.",
+      "outcome": "supported",
+      "reason": "For water with possible Cryptosporidium, additional wait with ordinary chlorine or iodine does not establish dependable protection. The Yellow Book, WMS and CDC hiking text agree on this practical limitation.",
+      "id": "crypto-halogens",
+      "sources": [
+        {
+          "source_id": "wms-water-2023-fulltext",
+          "passage_sha256": "685f17fe503d7f4d87705815cd5977d55e1f14b3115baf2ea5393bda3238eb48"
+        },
+        {
+          "source_id": "web-abfbbcc5a51a",
+          "passage_sha256": "e8d921b638dc1335f291bcd31176cfb9437d8c48e5a073b20639d568d7e4c59b"
+        },
+        {
+          "source_id": "cdc-backcountry-treatment",
+          "passage_sha256": "b99f6be8c64c232cd48e1fb9fafec71e353bfb3df43bf492cbe41430a329c36b"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "When using filtration for Cryptosporidium, choose a filter rated to remove it. CDC lists a pore size of 1 micron or less (absolute), or certification under NSF 53 or 58 for cyst reduction or removal.",
+      "outcome": "supported",
+      "reason": "For Cryptosporidium a 1-micron absolute filter or an NSF 53/58 filter specifically certified for cyst reduction/removal fits CDC’s alternatives. A generic standard number without the cyst claim is insufficient. Filtration is conditional here; appropriate heat or UV remains an option.",
+      "id": "crypto-filter",
+      "sources": [
+        {
+          "source_id": "cdc-backcountry-treatment",
+          "passage_sha256": "3c990eb06aaf4f9fa46965e3fcff6636567aa95def258a6668900ad6f56f8b3c"
+        },
+        {
+          "source_id": "cdc-backcountry-treatment",
+          "passage_sha256": "84db2a1b8846eeaf3f2730ed3799c47e5935691d4ffaf94e6797e15ff46c1a0b"
+        },
+        {
+          "source_id": "cdc-backcountry-treatment",
+          "passage_sha256": "216ea2a40d0a1951ef8ff5b2636d9f6d9295edf80e2f184364bab95b46cc3fd3"
+        },
+        {
+          "source_id": "web-abfbbcc5a51a",
+          "passage_sha256": "b47dc1369c7b8061b12791f77b3f79fa4d8995c313e718900c6fb24d6013d538"
+        },
+        {
+          "source_id": "wms-water-2023-fulltext",
+          "passage_sha256": "b6e1f9e511e30a065a94579c36c8b439fec6f22acff6d4221e3cc817440b9df6"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Check the chlorine dioxide product label for Cryptosporidium performance and contact time. Protect the water from sunlight during chlorine dioxide treatment.",
+      "outcome": "supported",
+      "reason": "A tablet's Cryptosporidium performance and time cannot be inferred from chlorine dioxide chemistry alone. WMS notes limited point-of-use data and requires protection from sunlight during treatment. CDC hiking advises directions and still favors filtration first.",
+      "id": "chlorine-dioxide",
+      "sources": [
+        {
+          "source_id": "wms-water-2023-fulltext",
+          "passage_sha256": "87b4a00baa5835615663502ac1daf6166942c564bb39458ad2dd0fe616d2f63c"
+        },
+        {
+          "source_id": "wms-water-2023-fulltext",
+          "passage_sha256": "a153a4ed1945b0173c81a8e4be8b01a25d3039245032d8f45dd3ea6608e24004"
+        },
+        {
+          "source_id": "cdc-backcountry-treatment",
+          "passage_sha256": "6aca9fe57a3cb91b1291a8e65092a23bf057ec5d743337fe39a28de73affe424"
+        },
+        {
+          "source_id": "cdc-backcountry-treatment",
+          "passage_sha256": "126f126f5120592c6175c6c2b0bdf9cb45347a6625a70ba5150f174fbd15c9a0"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "A label that lists Giardia does not answer the question about Cryptosporidium. A treated bottle carried out of camp still needs the full contact interval before anyone drinks from it.",
+      "outcome": "supported",
+      "reason": "A Giardia-only label does not establish an effective Cryptosporidium regimen. A camper carrying the bottle while treatment proceeds still needs the specified contact time before drinking.",
+      "id": "specific-label-and-wait",
+      "sources": [
+        {
+          "source_id": "web-abfbbcc5a51a",
+          "passage_sha256": "209eb5a720b9117658dcc99ff0683e5e39affeb326e9c8a50283b2bbbee5d66a"
+        },
+        {
+          "source_id": "wms-water-2023-fulltext",
+          "passage_sha256": "d6db483f9ca73a47c196f78b02242e11cc89f7b86e905eb92a349565c96c6a23"
+        },
+        {
+          "source_id": "cdc-backcountry-treatment",
+          "passage_sha256": "126f126f5120592c6175c6c2b0bdf9cb45347a6625a70ba5150f174fbd15c9a0"
+        },
+        {
+          "source_id": "cdc-backcountry-treatment",
+          "passage_sha256": "6aca9fe57a3cb91b1291a8e65092a23bf057ec5d743337fe39a28de73affe424"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "CDC advises against iodine-treated water during pregnancy or with thyroid problems or iodine hypersensitivity.",
+      "outcome": "supported",
+      "reason": "CDC hiking advises avoidance for pregnancy, thyroid problems or iodine hypersensitivity. The Yellow Book specifically names unstable thyroid disease and advises pregnant travelers to choose an alternative. WMS also advises avoidance for pregnancy and hypersensitivity. The affirmative hiking attribution is accurate.",
+      "id": "iodine-cdc",
+      "sources": [
+        {
+          "source_id": "cdc-backcountry-treatment",
+          "passage_sha256": "100dc3784ad850adac76954a78a4c8743e80cac4333bda72b0767bdd49d1da43"
+        },
+        {
+          "source_id": "web-abfbbcc5a51a",
+          "passage_sha256": "0d18af12f76edd6febcff6430f5f4293a60554c15d9559f74bcb2e79be3992cb"
+        },
+        {
+          "source_id": "wms-water-2023-fulltext",
+          "passage_sha256": "b8c3670b761925a60e994e9a2bc7b73e0d77b66605c87009621f0ccb5b064f7f"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "WMS advises avoidance with past thyroid disease, even when controlled with medication.",
+      "outcome": "supported",
+      "reason": "A traveler with controlled past thyroid disease avoids iodine under WMS, which explicitly includes a history despite control on medication. The narrower Yellow Book wording does not erase the separately attributed WMS advice.",
+      "id": "iodine-history",
+      "sources": [
+        {
+          "source_id": "wms-water-2023-fulltext",
+          "passage_sha256": "ad8a11afe3d43a4d247d82c868c0a0f2d528b030cbd53466034d6d879c9ab714"
+        },
+        {
+          "source_id": "web-abfbbcc5a51a",
+          "passage_sha256": "0d18af12f76edd6febcff6430f5f4293a60554c15d9559f74bcb2e79be3992cb"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "WMS also lists a strong family history of thyroiditis and origin in a country with chronic iodine deficiency.",
+      "outcome": "supported",
+      "reason": "WMS includes strong family history of thyroid disease (thyroiditis) and origin in a chronically iodine-deficient country as separate reasons to avoid iodine. Either applies even without a personal thyroid diagnosis.",
+      "id": "iodine-family-origin",
+      "sources": [
+        {
+          "source_id": "wms-water-2023-fulltext",
+          "passage_sha256": "14ba69243e1513ac56447b30c5f65fa84200bc3a5ed99c068c9b0bc732c2d3f2"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For other travelers CDC limits use to a few weeks.",
+      "outcome": "supported",
+      "reason": "An otherwise eligible traveler planning six weeks of continuous use switches methods under the CDC hiking advice. This is a limit per period of use. WMS mentions months and the Yellow Book cites WHO’s few-week limit. The card explicitly identifies the CDC duration.",
+      "id": "iodine-duration",
+      "sources": [
+        {
+          "source_id": "cdc-backcountry-treatment",
+          "passage_sha256": "ff93e242a44ed5429b56fc148fcd365a2b48c4e9659f61690be83d7f080bd364"
+        },
+        {
+          "source_id": "wms-water-2023-fulltext",
+          "passage_sha256": "109adc2ed2b816e6487ad83a477ca9aea061385a624bbbb14c5fb17225c5568e"
+        },
+        {
+          "source_id": "web-abfbbcc5a51a",
+          "passage_sha256": "d50fb164a842a6c6125dc821cd14b276eb45836ca2cea09318978df893485340"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "CDC hiking guidance advises filtering before using a portable UV device. The Yellow Book describes UV as a stand-alone option for clear water. Suspended particles can shield pathogens.",
+      "outcome": "supported",
+      "reason": "CDC hiking tells the operator to filter before portable UV. The Yellow Book lists UV alone for suitable clear water and explains shielding in turbid water. With clear water and a functioning UV unit but no filter, the handbook supports treatment. The text attributes the different advice and leaves both available.",
+      "id": "uv-order",
+      "sources": [
+        {
+          "source_id": "cdc-backcountry-treatment",
+          "passage_sha256": "5f51cc2c68f404ea58b14f610ac7f892cde59d9daf6419b4349439c99f514aba"
+        },
+        {
+          "source_id": "cdc-backcountry-treatment",
+          "passage_sha256": "74ef192bf16c05d0bf2f98c4857b39f835bbc796f741dabe75d998b70438ef36"
+        },
+        {
+          "source_id": "web-abfbbcc5a51a",
+          "passage_sha256": "4d0ce9763530cbfaa29fcb12c8a38f798e723823bdecd435f8f13b49b28c815f"
+        },
+        {
+          "source_id": "web-abfbbcc5a51a",
+          "passage_sha256": "7c0b7b74c8900795304e61f7dd8a05287e8a3a30dc72ebe6d46fbab3214e0aa4"
+        },
+        {
+          "source_id": "wms-water-2023-fulltext",
+          "passage_sha256": "57a3d643c3ff5221d143763bf63411f56a8b6bf003a78a12fe521c0faeb64d5a"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Treat only the water volume specified for the device and complete its prescribed cycle.",
+      "outcome": "supported",
+      "reason": "A traveler should use the dose, duration and batch size prescribed for the actual device. One complete cycle for its rated volume is consistent with the handbook's metered-dose description.",
+      "id": "uv-cycle",
+      "sources": [
+        {
+          "source_id": "cdc-backcountry-treatment",
+          "passage_sha256": "6aca9fe57a3cb91b1291a8e65092a23bf057ec5d743337fe39a28de73affe424"
+        },
+        {
+          "source_id": "web-abfbbcc5a51a",
+          "passage_sha256": "b2185971bfcc02a0eeac1340c2fc3c45a71ca7f88447bf6e9aac4ee58bccc2ad"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Check how much water actually goes into the vessel. A timed cycle for a small batch cannot be assumed effective for a larger volume. UV leaves no residual protection during subsequent handling.",
+      "outcome": "supported",
+      "reason": "A hiker cannot assume a one-liter cycle treats a larger vessel. UV also leaves no persistent disinfectant to control later recontamination.",
+      "id": "uv-volume-storage",
+      "sources": [
+        {
+          "source_id": "web-abfbbcc5a51a",
+          "passage_sha256": "b2185971bfcc02a0eeac1340c2fc3c45a71ca7f88447bf6e9aac4ee58bccc2ad"
+        },
+        {
+          "source_id": "web-abfbbcc5a51a",
+          "passage_sha256": "c60d23fb5733c57a4a55d1def867a79039bbf49f65f742ae0f06aa17bf6c4426"
+        },
+        {
+          "source_id": "wms-water-2023-fulltext",
+          "passage_sha256": "d661404c4c185fcb852adb43078d0e468bf36632f262a4b83e5ed247c9028075"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Activated carbon improves taste and odor. Carbon alone does not provide reliable microbial protection.",
+      "outcome": "supported",
+      "reason": "An ordinary carbon taste cartridge alone is inadequate for water with fecal contamination. Both sources distinguish taste improvement from verified microbial removal.",
+      "id": "carbon-microbial",
+      "sources": [
+        {
+          "source_id": "wms-water-2023-fulltext",
+          "passage_sha256": "a37e70afc299c500e4f3c4a5b76476fb8b1a3ae8ad7910f6898994d9c53645e2"
+        },
+        {
+          "source_id": "web-abfbbcc5a51a",
+          "passage_sha256": "db83fca88bf9d6f3439fac7dd83ffadea1c541b120ab2fbf3fb64e0096d3fddc"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "If using carbon to improve the taste of chlorinated or iodinated water, complete the disinfectant contact time first and remove the taste only at consumption. Removing the residual disinfectant before storage loses its ongoing protection.",
+      "outcome": "supported",
+      "reason": "Water being carried for tomorrow stays chlorinated or iodinated through storage. WMS recommends stripping residual only at consumption after contact time. The Yellow Book recognizes GAC for taste without supplying the WMS timing rule.",
+      "id": "carbon-timing",
+      "sources": [
+        {
+          "source_id": "wms-water-2023-fulltext",
+          "passage_sha256": "bce56d516a98ee99cb86f881087604d66bfed11bde388187eca7c7a2c57b3f10"
+        },
+        {
+          "source_id": "wms-water-2023-fulltext",
+          "passage_sha256": "2a693855766b97b7e6f5bb11283b7d7f25c9c09b2b6b90b64619654b37f3d739"
+        },
+        {
+          "source_id": "wms-water-2023-fulltext",
+          "passage_sha256": "5caa376a87b1d7b1b51005c5156cb75bc412176e7309d3615cf89a94cac5c27a"
+        },
+        {
+          "source_id": "web-abfbbcc5a51a",
+          "passage_sha256": "c3085ac74208563e59c2b0f7b789e142c3bdf7c2d02658769c2aec74fe7249e5"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "**Check the treatment chain.** At the collection stop, keep raw water and the intake equipment on one side and the clean cap, outlet and drinking container on the other. This arrangement is a practical way to apply the guidance on recontamination.",
+      "outcome": "supported",
+      "reason": "Keeping dirty intake gear away from clean caps is a practical implementation of the hygiene recommendation. It avoids direct transfer even though neither original prescribes a camp layout.",
+      "id": "group-station",
+      "sources": [
+        {
+          "source_id": "wms-water-2023-fulltext",
+          "passage_sha256": "081253d4ed6b17a82baf7aa1e9e6493444ae72480ff0d7a74aa672155c18e060"
+        },
+        {
+          "source_id": "wms-water-2023-fulltext",
+          "passage_sha256": "cc4ce97d21b530939d31ca239e9faa4b4af3fed533f152531721a4730fa65dd0"
+        },
+        {
+          "source_id": "web-abfbbcc5a51a",
+          "passage_sha256": "c7c9218031f4f0fa0e5721e8c193ceccb3438e1d223a73e152e0450c14d777b0"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "If a raw-water scoop is dipped into the clean container, treat the exposed batch again or replace it. A good filter cannot protect water after it leaves the outlet.",
+      "outcome": "supported",
+      "reason": "A scoop known to have touched raw water can reintroduce organisms into drinking water. Replacing or retreating that exposed batch is an operational inference from the storage and hygiene guidance.",
+      "id": "exposed-batch",
+      "sources": [
+        {
+          "source_id": "wms-water-2023-fulltext",
+          "passage_sha256": "cc4ce97d21b530939d31ca239e9faa4b4af3fed533f152531721a4730fa65dd0"
+        },
+        {
+          "source_id": "wms-water-2023-fulltext",
+          "passage_sha256": "081253d4ed6b17a82baf7aa1e9e6493444ae72480ff0d7a74aa672155c18e060"
+        },
+        {
+          "source_id": "web-abfbbcc5a51a",
+          "passage_sha256": "c7c9218031f4f0fa0e5721e8c193ceccb3438e1d223a73e152e0450c14d777b0"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "The Yellow Book advises practicing the treatment method before departure. [@web-abfbbcc5a51a] As a planning exercise, ask how the team would get safe water if its UV device failed. In one camp a stove and adequate fuel might provide an alternative. In another the practical choice might be to carry treated water. A backup chemical that requires clear water and long contact may be unusable during a short stop at a silty stream. Evaluate the time, fuel, water volume and carrying capacity for the whole group.",
+      "outcome": "supported",
+      "reason": "Practice before departure is explicit Yellow Book advice. With a failed UV unit at a short silty stop, the group's available stove, fuel, already safe supply, volume and time affect feasibility. The backup examples are choices, not a mandatory equipment list.",
+      "id": "group-planning",
+      "sources": [
+        {
+          "source_id": "web-abfbbcc5a51a",
+          "passage_sha256": "ca02cb13599dd17648f46b43ab4dfb9c848decd91ffbf3c97a283e6e0dfcfb4a"
+        },
+        {
+          "source_id": "wms-water-2023-fulltext",
+          "passage_sha256": "4cb43ed1085eb904724ac8e723564c7b5d5ae8997addbb32c15af6a819230d06"
+        },
+        {
+          "source_id": "web-abfbbcc5a51a",
+          "passage_sha256": "4cff6541b801bc1243de77dbb861139112109730f6bd47515ad2c59b98ce1535"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "A leak around the filter, a skipped disinfection step or raw water on the outlet is reason to question that batch even when it tastes normal. Identify which containers were exposed and whether an effective barrier still addressed every suspected organism. If protection is uncertain, retreat the batch with a functioning method or replace it before drinking. These are operational inferences from the mechanisms above. Clear appearance does not verify microbial safety.",
+      "outcome": "supported",
+      "reason": "If a filter leaks or the clean outlet contacts raw water, determine whether another effective barrier already protected the batch. If assurance is lost, retreat or replace it. WMS discusses actual failures and sensory unreliability, and the specific disposition is identified as an operational inference.",
+      "id": "failed-barrier",
+      "sources": [
+        {
+          "source_id": "wms-water-2023-fulltext",
+          "passage_sha256": "cd0d0acbd9fe4657802aff325e33775ad4ef427e87c711768705f5018a20c690"
+        },
+        {
+          "source_id": "wms-water-2023-fulltext",
+          "passage_sha256": "dd0712f9b9d9fcb03870d4eb875ffd3714317ddc33cb2e7e0887866d7c538eba"
+        },
+        {
+          "source_id": "web-abfbbcc5a51a",
+          "passage_sha256": "c7c9218031f4f0fa0e5721e8c193ceccb3438e1d223a73e152e0450c14d777b0"
+        },
+        {
+          "source_id": "cdc-backcountry-treatment",
+          "passage_sha256": "fece818fd87bda47cd253a1b26757ded9a59ae3283678de82401c813504ed7cd"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Water treatment addresses only one route of enteric exposure. Handwashing before preparing or eating food and after toileting addresses transmission outside the drinking-water supply.",
+      "outcome": "supported",
+      "reason": "Handwashing before handling or eating food and after toileting addresses exposure that water treatment alone misses. The hiking source includes these times.",
+      "id": "hand-hygiene",
+      "sources": [
+        {
+          "source_id": "cdc-backcountry-treatment",
+          "passage_sha256": "f72cda56ca36b08c6c203ff9e25ea61ba2cf4f9d76f5806495f923f1f4c2ccb7"
+        },
+        {
+          "source_id": "web-abfbbcc5a51a",
+          "passage_sha256": "788ec9b92d3221d414a6e4767398a5b1fdb5e39b9aea10541e5569de7215fd16"
+        },
+        {
+          "source_id": "wms-water-2023-fulltext",
+          "passage_sha256": "081253d4ed6b17a82baf7aa1e9e6493444ae72480ff0d7a74aa672155c18e060"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Laboratory removal and inactivation data concern particular organisms, devices, doses and water conditions. The clinically relevant question is whether every step can be repeated reliably by a tired group for the duration of the trip. A performance claim about an intact device cannot quantify the risk from a damaged seal, contaminated cap or missed contact interval. No sight, taste or smell test supplies that missing information.",
+      "outcome": "supported",
+      "reason": "An undamaged product’s laboratory claim cannot establish the risk for a leaking device or a contaminated cap. The WMS table footnotes distinguish optimal performance from actual field conditions; a normal taste cannot resolve that uncertainty.",
+      "id": "evidence-limits",
+      "sources": [
+        {
+          "source_id": "wms-water-2023-fulltext",
+          "passage_sha256": "9a71b91dc80b6acd0987deea340264a155e95d1a1c631f975cf43e47f8e6df65"
+        },
+        {
+          "source_id": "wms-water-2023-fulltext",
+          "passage_sha256": "c38b9f2e9b208d898e5ce5c2a05bab2225d47adf694c80c4ef155f5064b3d46b"
+        },
+        {
+          "source_id": "wms-water-2023-fulltext",
+          "passage_sha256": "cd0d0acbd9fe4657802aff325e33775ad4ef427e87c711768705f5018a20c690"
+        },
+        {
+          "source_id": "wms-water-2023-fulltext",
+          "passage_sha256": "ca8eb0774bcab5a4dfee964db83229c5b5214242a7ced8507664b1380737367e"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: If harmful chemicals, cyanobacterial toxins or radioactive contamination\n        are suspected, change the source or use safe bottled water.",
+      "outcome": "supported",
+      "reason": "A stream may carry both sewage and a bloom. The direction to switch on suspicion still applies to mixed hazards. CDC directs travelers to another supply for chemicals, toxins or radioactive material. WMS explains cyanotoxin risk and incomplete removal by charcoal.",
+      "id": "card-source-hazard",
+      "sources": [
+        {
+          "source_id": "cdc-backcountry-treatment",
+          "passage_sha256": "be94347c4123038093b6e5a8e36429e71788108c21b54974ee9ec2d0ce8010f0"
+        },
+        {
+          "source_id": "wms-water-2023-fulltext",
+          "passage_sha256": "d36bc04419c669d2ad1e71734bbea045587cade63eff3208ffa86ef312ec2b85"
+        },
+        {
+          "source_id": "wms-water-2023-fulltext",
+          "passage_sha256": "bc7a6eb58718d626cb5d25170f64fdf5a2c3306d4be1245b5fe9e9ef63ebc349"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: When microbial contamination is possible, bring clear water to a rolling\n        boil for 1 minute. Above 6,500 feet, maintain the boil for 3 minutes. Let\n        it cool before use.",
+      "outcome": "supported",
+      "reason": "At exactly 6,500 feet the hiking schedule for clear water is one minute, and above that elevation it is three minutes. Waiting for cooling also preserves CDC’s burn precaution.",
+      "id": "card-field-boil",
+      "sources": [
+        {
+          "source_id": "cdc-backcountry-treatment",
+          "passage_sha256": "ceb227f2b747935673b37db6d75320642f8cd4afef3b74b37f85ffc631d3387a"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: When boiling is impracticable, CDC hiking guidance favors filtering followed\n        by disinfection according to the product directions.\n      claim_ids:\n      - W03\n      source_ids:\n      - cdc-backcountry-treatment\n      - web-abfbbcc5a51a\n      display_source_ids: []\n    - text: The Yellow Book also describes alternatives.\n      claim_ids:\n      - W03\n      source_ids:\n      - cdc-backcountry-treatment\n      - web-abfbbcc5a51a\n      display_source_ids: []\n    - text: Match the method to the organisms and water conditions; check product\n        ratings where applicable.",
+      "outcome": "supported",
+      "reason": "For a camper unable to boil, CDC hiking guidance ranks filtration followed by disinfection next. It also permits other methods. The Yellow Book offers several effective choices by source, including UV for clear water and ultrafiltration. The field summary expresses a preference, acknowledges alternatives and directs matching rather than prohibiting a suitable single-step method.",
+      "id": "card-field-method-choice",
+      "sources": [
+        {
+          "source_id": "cdc-backcountry-treatment",
+          "passage_sha256": "0742c8bdfcf6f32536be70c8dd782858ea17d84b01e534292631e7ce9c2f648d"
+        },
+        {
+          "source_id": "cdc-backcountry-treatment",
+          "passage_sha256": "1fe861be7c269f49e627724fe39c384a1b3d8fbf53081381b1e1bd9a4ed7ceb4"
+        },
+        {
+          "source_id": "cdc-backcountry-treatment",
+          "passage_sha256": "af77e9285f36c5c714fa5775a35a47ac45a241e6c3a0d3870c061aacc6bbf760"
+        },
+        {
+          "source_id": "cdc-backcountry-treatment",
+          "passage_sha256": "6aca9fe57a3cb91b1291a8e65092a23bf057ec5d743337fe39a28de73affe424"
+        },
+        {
+          "source_id": "web-abfbbcc5a51a",
+          "passage_sha256": "7c0b7b74c8900795304e61f7dd8a05287e8a3a30dc72ebe6d46fbab3214e0aa4"
+        },
+        {
+          "source_id": "web-abfbbcc5a51a",
+          "passage_sha256": "5f119e26c2bd096ff3bc0c53db40c7a315163b6ae04e892557cfb4f8563ded8c"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: If clarifying by sedimentation, let solids settle.\n      claim_ids:\n      - W04\n      source_ids:\n      - wms-water-2023-fulltext\n      - web-abfbbcc5a51a\n      display_source_ids: []\n    - text: Decant the clearer top layer or pass that layer through a coffee filter\n        or finely woven cloth.\n      claim_ids:\n      - W04\n      source_ids:\n      - wms-water-2023-fulltext\n      - web-abfbbcc5a51a\n      display_source_ids: []\n    - text: Continue with treatment that addresses the organisms of concern.",
+      "outcome": "supported",
+      "reason": "Once silt has settled, WMS permits decanting alone or straining the clearer layer before microbial treatment. A hiker without a cloth can decant and proceed. The Yellow Book similarly distinguishes clarification from making water potable.",
+      "id": "card-sedimentation",
+      "sources": [
+        {
+          "source_id": "wms-water-2023-fulltext",
+          "passage_sha256": "ad657f6019229480435c33602698e9538e3e9311aeaaf5f657ec3a7a0c8dda93"
+        },
+        {
+          "source_id": "web-abfbbcc5a51a",
+          "passage_sha256": "8be02935936a4565592b808078d6ee286f03482ec62ea5a7d7c99e36a5061950"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: Ordinary field concentrations of chlorine or iodine are unreliable against\n        Cryptosporidium.",
+      "outcome": "supported",
+      "reason": "For water with possible Cryptosporidium, additional wait with ordinary chlorine or iodine does not establish dependable protection. The Yellow Book, WMS and CDC hiking text agree on this practical limitation.",
+      "id": "card-crypto-halogens",
+      "sources": [
+        {
+          "source_id": "wms-water-2023-fulltext",
+          "passage_sha256": "685f17fe503d7f4d87705815cd5977d55e1f14b3115baf2ea5393bda3238eb48"
+        },
+        {
+          "source_id": "web-abfbbcc5a51a",
+          "passage_sha256": "e8d921b638dc1335f291bcd31176cfb9437d8c48e5a073b20639d568d7e4c59b"
+        },
+        {
+          "source_id": "cdc-backcountry-treatment",
+          "passage_sha256": "b99f6be8c64c232cd48e1fb9fafec71e353bfb3df43bf492cbe41430a329c36b"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: When using filtration for Cryptosporidium, choose a filter rated to remove\n        it.\n      claim_ids:\n      - W09\n      - N06\n      source_ids:\n      - wms-water-2023-fulltext\n      - web-abfbbcc5a51a\n      - cdc-backcountry-treatment\n      display_source_ids: []\n    - text: CDC lists a pore size of 1 micron or less (absolute), or certification\n        under NSF 53 or 58 for cyst reduction or removal.",
+      "outcome": "supported",
+      "reason": "For Cryptosporidium a 1-micron absolute filter or an NSF 53/58 filter specifically certified for cyst reduction/removal fits CDC’s alternatives. A generic standard number without the cyst claim is insufficient. Filtration is conditional here; appropriate heat or UV remains an option.",
+      "id": "card-crypto-filter",
+      "sources": [
+        {
+          "source_id": "cdc-backcountry-treatment",
+          "passage_sha256": "3c990eb06aaf4f9fa46965e3fcff6636567aa95def258a6668900ad6f56f8b3c"
+        },
+        {
+          "source_id": "cdc-backcountry-treatment",
+          "passage_sha256": "84db2a1b8846eeaf3f2730ed3799c47e5935691d4ffaf94e6797e15ff46c1a0b"
+        },
+        {
+          "source_id": "cdc-backcountry-treatment",
+          "passage_sha256": "216ea2a40d0a1951ef8ff5b2636d9f6d9295edf80e2f184364bab95b46cc3fd3"
+        },
+        {
+          "source_id": "web-abfbbcc5a51a",
+          "passage_sha256": "b47dc1369c7b8061b12791f77b3f79fa4d8995c313e718900c6fb24d6013d538"
+        },
+        {
+          "source_id": "wms-water-2023-fulltext",
+          "passage_sha256": "b6e1f9e511e30a065a94579c36c8b439fec6f22acff6d4221e3cc817440b9df6"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: CDC advises against iodine-treated water during pregnancy or with thyroid\n        problems or iodine hypersensitivity.",
+      "outcome": "supported",
+      "reason": "CDC hiking advises avoidance for pregnancy, thyroid problems or iodine hypersensitivity. The Yellow Book specifically names unstable thyroid disease and advises pregnant travelers to choose an alternative. WMS also advises avoidance for pregnancy and hypersensitivity. The affirmative hiking attribution is accurate.",
+      "id": "card-iodine-cdc",
+      "sources": [
+        {
+          "source_id": "cdc-backcountry-treatment",
+          "passage_sha256": "100dc3784ad850adac76954a78a4c8743e80cac4333bda72b0767bdd49d1da43"
+        },
+        {
+          "source_id": "web-abfbbcc5a51a",
+          "passage_sha256": "0d18af12f76edd6febcff6430f5f4293a60554c15d9559f74bcb2e79be3992cb"
+        },
+        {
+          "source_id": "wms-water-2023-fulltext",
+          "passage_sha256": "b8c3670b761925a60e994e9a2bc7b73e0d77b66605c87009621f0ccb5b064f7f"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: WMS advises avoidance with past thyroid disease, even when controlled\n        with medication.",
+      "outcome": "supported",
+      "reason": "A traveler with controlled past thyroid disease avoids iodine under WMS, which explicitly includes a history despite control on medication. The narrower Yellow Book wording does not erase the separately attributed WMS advice.",
+      "id": "card-iodine-history",
+      "sources": [
+        {
+          "source_id": "wms-water-2023-fulltext",
+          "passage_sha256": "ad8a11afe3d43a4d247d82c868c0a0f2d528b030cbd53466034d6d879c9ab714"
+        },
+        {
+          "source_id": "web-abfbbcc5a51a",
+          "passage_sha256": "0d18af12f76edd6febcff6430f5f4293a60554c15d9559f74bcb2e79be3992cb"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: WMS also lists a strong family history of thyroiditis and origin in a\n        country with chronic iodine deficiency.",
+      "outcome": "supported",
+      "reason": "WMS includes strong family history of thyroid disease (thyroiditis) and origin in a chronically iodine-deficient country as separate reasons to avoid iodine. Either applies even without a personal thyroid diagnosis.",
+      "id": "card-iodine-family-origin",
+      "sources": [
+        {
+          "source_id": "wms-water-2023-fulltext",
+          "passage_sha256": "14ba69243e1513ac56447b30c5f65fa84200bc3a5ed99c068c9b0bc732c2d3f2"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: For other travelers CDC limits use to a few weeks.",
+      "outcome": "supported",
+      "reason": "An otherwise eligible traveler planning six weeks of continuous use switches methods under the CDC hiking advice. This is a limit per period of use. WMS mentions months and the Yellow Book cites WHO’s few-week limit. The card explicitly identifies the CDC duration.",
+      "id": "card-iodine-duration",
+      "sources": [
+        {
+          "source_id": "cdc-backcountry-treatment",
+          "passage_sha256": "ff93e242a44ed5429b56fc148fcd365a2b48c4e9659f61690be83d7f080bd364"
+        },
+        {
+          "source_id": "wms-water-2023-fulltext",
+          "passage_sha256": "109adc2ed2b816e6487ad83a477ca9aea061385a624bbbb14c5fb17225c5568e"
+        },
+        {
+          "source_id": "web-abfbbcc5a51a",
+          "passage_sha256": "d50fb164a842a6c6125dc821cd14b276eb45836ca2cea09318978df893485340"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: Check the rated organisms on the filter. A filter rated for cyst removal\n        alone does not establish protection against bacteria or viruses.",
+      "outcome": "supported",
+      "reason": "A cyst rating alone gives no general assurance against bacteria or viruses. An operator confronting both groups must verify another rating or add effective treatment.",
+      "id": "card-cyst-label",
+      "sources": [
+        {
+          "source_id": "cdc-backcountry-treatment",
+          "passage_sha256": "3c990eb06aaf4f9fa46965e3fcff6636567aa95def258a6668900ad6f56f8b3c"
+        },
+        {
+          "source_id": "cdc-backcountry-treatment",
+          "passage_sha256": "84db2a1b8846eeaf3f2730ed3799c47e5935691d4ffaf94e6797e15ff46c1a0b"
+        },
+        {
+          "source_id": "cdc-backcountry-treatment",
+          "passage_sha256": "216ea2a40d0a1951ef8ff5b2636d9f6d9295edf80e2f184364bab95b46cc3fd3"
+        },
+        {
+          "source_id": "web-abfbbcc5a51a",
+          "passage_sha256": "ee31aa435d1a4dddb89a0859e00bb4f87d4e3f643a707b820a0e7b23241a232f"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: CDC hiking guidance advises filtering before using a portable UV device.\n      claim_ids:\n      - W10\n      source_ids:\n      - cdc-backcountry-treatment\n      - web-abfbbcc5a51a\n      display_source_ids: []\n    - text: The Yellow Book describes UV as a stand-alone option for clear water.\n      claim_ids:\n      - W10\n      source_ids:\n      - cdc-backcountry-treatment\n      - web-abfbbcc5a51a\n      display_source_ids: []\n    - text: Suspended particles can shield pathogens.",
+      "outcome": "supported",
+      "reason": "CDC hiking tells the operator to filter before portable UV. The Yellow Book lists UV alone for suitable clear water and explains shielding in turbid water. With clear water and a functioning UV unit but no filter, the handbook supports treatment. The text attributes the different advice and leaves both available.",
+      "id": "card-uv-order",
+      "sources": [
+        {
+          "source_id": "cdc-backcountry-treatment",
+          "passage_sha256": "5f51cc2c68f404ea58b14f610ac7f892cde59d9daf6419b4349439c99f514aba"
+        },
+        {
+          "source_id": "cdc-backcountry-treatment",
+          "passage_sha256": "74ef192bf16c05d0bf2f98c4857b39f835bbc796f741dabe75d998b70438ef36"
+        },
+        {
+          "source_id": "web-abfbbcc5a51a",
+          "passage_sha256": "4d0ce9763530cbfaa29fcb12c8a38f798e723823bdecd435f8f13b49b28c815f"
+        },
+        {
+          "source_id": "web-abfbbcc5a51a",
+          "passage_sha256": "7c0b7b74c8900795304e61f7dd8a05287e8a3a30dc72ebe6d46fbab3214e0aa4"
+        },
+        {
+          "source_id": "wms-water-2023-fulltext",
+          "passage_sha256": "57a3d643c3ff5221d143763bf63411f56a8b6bf003a78a12fe521c0faeb64d5a"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: Treat only the water volume specified for the device and complete its\n        prescribed cycle.",
+      "outcome": "supported",
+      "reason": "A traveler should use the dose, duration and batch size prescribed for the actual device. One complete cycle for its rated volume is consistent with the handbook's metered-dose description.",
+      "id": "card-uv-cycle",
+      "sources": [
+        {
+          "source_id": "cdc-backcountry-treatment",
+          "passage_sha256": "6aca9fe57a3cb91b1291a8e65092a23bf057ec5d743337fe39a28de73affe424"
+        },
+        {
+          "source_id": "web-abfbbcc5a51a",
+          "passage_sha256": "b2185971bfcc02a0eeac1340c2fc3c45a71ca7f88447bf6e9aac4ee58bccc2ad"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: Keep drinking water in a clean covered container and avoid recontaminating\n        it during handling.",
+      "outcome": "supported",
+      "reason": "After disinfection, a covered, clean vessel limits contact by hands, utensils or dirt. WMS specifically discusses closed prolonged storage and protected daily access. The Yellow Book notes that filtration does not prevent later recontamination.",
+      "id": "card-finished-vessel",
+      "sources": [
+        {
+          "source_id": "wms-water-2023-fulltext",
+          "passage_sha256": "7a1c327a6482b22d742e45593064a79d712eae93b567050df3a581b43d8c10c6"
+        },
+        {
+          "source_id": "wms-water-2023-fulltext",
+          "passage_sha256": "cc4ce97d21b530939d31ca239e9faa4b4af3fed533f152531721a4730fa65dd0"
+        },
+        {
+          "source_id": "web-abfbbcc5a51a",
+          "passage_sha256": "c7c9218031f4f0fa0e5721e8c193ceccb3438e1d223a73e152e0450c14d777b0"
+        }
+      ]
+    }
+  ]
+}

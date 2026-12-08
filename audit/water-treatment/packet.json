@@ -1,0 +1,514 @@
+{
+  "topic_id": "water-treatment",
+  "generated_at": "2026-12-07T23:00:00-07:00",
+  "evidence_through": "2026-12-07",
+  "sources": [
+    {
+      "source_id": "wms-water-2023-fulltext",
+      "type": "Wilderness Medical Society practice guideline",
+      "note": "Backer et al. Water Treatment for Wilderness, International Travel, and Austere Situations, 2024 update. Original guideline, sections on clarification, heat, filtration, halogens and combined methods.",
+      "evidence_tier": 1
+    },
+    {
+      "source_id": "web-abfbbcc5a51a",
+      "type": "Official travel medicine handbook",
+      "note": "CDC Yellow Book, Water Disinfection for Travelers. Treatment methods and Tables 1.8.1–1.8.3.",
+      "evidence_tier": 3
+    },
+    {
+      "source_id": "cdc-backcountry-treatment",
+      "type": "Issuing agency field guidance",
+      "note": "CDC, About Water Treatment Options When Hiking, Camping, or Traveling. Boiling, filtering, disinfecting and hand hygiene.",
+      "evidence_tier": 3
+    }
+  ],
+  "claims": [
+    {
+      "id": "W01",
+      "category": "prevention",
+      "claim": "If harmful chemicals, cyanobacterial toxins or radioactive contamination are suspected, change the source or use safe bottled water.",
+      "source_ids": [
+        "cdc-backcountry-treatment",
+        "wms-water-2023-fulltext"
+      ],
+      "evidence_strength": "Selecting a water source",
+      "confidence": "moderate",
+      "wilderness_specific": true,
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-backcountry-treatment",
+        "wms-water-2023-fulltext"
+      ]
+    },
+    {
+      "id": "W02",
+      "category": "prevention",
+      "claim": "When microbial contamination is possible, bring clear water to a rolling boil for 1 minute. Above 6,500 feet, maintain the boil for 3 minutes. Let it cool before use.",
+      "source_ids": [
+        "cdc-backcountry-treatment"
+      ],
+      "evidence_strength": "CDC field instructions, Boil",
+      "confidence": "moderate",
+      "wilderness_specific": true,
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-backcountry-treatment"
+      ]
+    },
+    {
+      "id": "W03",
+      "category": "prevention",
+      "claim": "When boiling is impracticable, CDC hiking guidance favors filtering followed by disinfection according to the product directions. The Yellow Book also describes alternatives. Match the method to the organisms and water conditions; check product ratings where applicable.",
+      "source_ids": [
+        "cdc-backcountry-treatment",
+        "web-abfbbcc5a51a"
+      ],
+      "evidence_strength": "Choosing a method",
+      "confidence": "moderate",
+      "wilderness_specific": true,
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-backcountry-treatment",
+        "web-abfbbcc5a51a"
+      ]
+    },
+    {
+      "id": "W04",
+      "category": "prevention",
+      "claim": "If clarifying by sedimentation, let solids settle. Decant the clearer top layer or pass that layer through a coffee filter or finely woven cloth. Continue with treatment that addresses the organisms of concern.",
+      "source_ids": [
+        "wms-water-2023-fulltext",
+        "web-abfbbcc5a51a"
+      ],
+      "evidence_strength": "Clarification and sedimentation",
+      "confidence": "moderate",
+      "wilderness_specific": true,
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-water-2023-fulltext",
+        "web-abfbbcc5a51a"
+      ]
+    },
+    {
+      "id": "W05",
+      "category": "prevention",
+      "claim": "Check the rated organisms on the filter. A filter rated for cyst removal alone does not establish protection against bacteria or viruses.",
+      "source_ids": [
+        "cdc-backcountry-treatment",
+        "web-abfbbcc5a51a"
+      ],
+      "evidence_strength": "Filtration and pore size",
+      "confidence": "moderate",
+      "wilderness_specific": true,
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-backcountry-treatment",
+        "web-abfbbcc5a51a"
+      ]
+    },
+    {
+      "id": "W06",
+      "category": "prevention",
+      "claim": "A filter with an absolute pore size of 0.3 microns or smaller removes bacteria and parasites. That specification alone does not establish virus removal.",
+      "source_ids": [
+        "cdc-backcountry-treatment"
+      ],
+      "evidence_strength": "CDC field instructions, Filter",
+      "confidence": "moderate",
+      "wilderness_specific": true,
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-backcountry-treatment"
+      ]
+    },
+    {
+      "id": "W07",
+      "category": "prevention",
+      "claim": "CDC advises against iodine-treated water during pregnancy or with thyroid problems or iodine hypersensitivity. WMS advises avoidance with past thyroid disease, even when controlled with medication. WMS also lists a strong family history of thyroiditis and origin in a country with chronic iodine deficiency. For other travelers CDC limits use to a few weeks.",
+      "source_ids": [
+        "cdc-backcountry-treatment",
+        "wms-water-2023-fulltext"
+      ],
+      "evidence_strength": "CDC field instructions and WMS Halogen toxicity, Who should avoid water disinfected with iodine",
+      "confidence": "moderate",
+      "wilderness_specific": true,
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-backcountry-treatment",
+        "wms-water-2023-fulltext"
+      ]
+    },
+    {
+      "id": "W08",
+      "category": "prevention",
+      "claim": "Use the contact time specified for the disinfectant, volume, water temperature and organism. Cold or turbid water can reduce the effectiveness of chemical treatment.",
+      "source_ids": [
+        "wms-water-2023-fulltext",
+        "web-abfbbcc5a51a"
+      ],
+      "evidence_strength": "Halogen contact time",
+      "confidence": "moderate",
+      "wilderness_specific": true,
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-water-2023-fulltext",
+        "web-abfbbcc5a51a"
+      ]
+    },
+    {
+      "id": "W09",
+      "category": "prevention",
+      "claim": "Ordinary field concentrations of chlorine or iodine are unreliable against Cryptosporidium. When using filtration for Cryptosporidium, choose a filter rated to remove it. CDC lists a pore size of 1 micron or less (absolute), or certification under NSF 53 or 58 for cyst reduction or removal.",
+      "source_ids": [
+        "wms-water-2023-fulltext",
+        "web-abfbbcc5a51a",
+        "cdc-backcountry-treatment"
+      ],
+      "evidence_strength": "Halogens and filtration; CDC hiking guidance, Filter",
+      "confidence": "moderate",
+      "wilderness_specific": true,
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-water-2023-fulltext",
+        "web-abfbbcc5a51a",
+        "cdc-backcountry-treatment"
+      ]
+    },
+    {
+      "id": "W10",
+      "category": "prevention",
+      "claim": "CDC hiking guidance advises filtering before using a portable UV device. The Yellow Book describes UV as a stand-alone option for clear water. Suspended particles can shield pathogens. Treat only the water volume specified for the device and complete its prescribed cycle.",
+      "source_ids": [
+        "cdc-backcountry-treatment",
+        "web-abfbbcc5a51a"
+      ],
+      "evidence_strength": "Ultraviolet irradiation",
+      "confidence": "moderate",
+      "wilderness_specific": true,
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-backcountry-treatment",
+        "web-abfbbcc5a51a"
+      ]
+    },
+    {
+      "id": "W11",
+      "category": "prevention",
+      "claim": "Keep drinking water in a clean covered container and avoid recontaminating it during handling.",
+      "source_ids": [
+        "wms-water-2023-fulltext",
+        "web-abfbbcc5a51a"
+      ],
+      "evidence_strength": "Safe storage",
+      "confidence": "moderate",
+      "wilderness_specific": true,
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-water-2023-fulltext",
+        "web-abfbbcc5a51a"
+      ]
+    },
+    {
+      "id": "W12",
+      "category": "prevention",
+      "claim": "The Yellow Book advises practicing the treatment method before departure.",
+      "source_ids": [
+        "web-abfbbcc5a51a"
+      ],
+      "evidence_strength": "Choosing a treatment or disinfection technique",
+      "confidence": "moderate",
+      "wilderness_specific": true,
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "web-abfbbcc5a51a"
+      ]
+    },
+    {
+      "id": "W13",
+      "category": "prevention",
+      "claim": "Check the chlorine dioxide product label for Cryptosporidium performance and contact time. Protect the water from sunlight during chlorine dioxide treatment.",
+      "source_ids": [
+        "wms-water-2023-fulltext",
+        "cdc-backcountry-treatment"
+      ],
+      "evidence_strength": "Chlorine dioxide",
+      "confidence": "moderate",
+      "wilderness_specific": true,
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-water-2023-fulltext",
+        "cdc-backcountry-treatment"
+      ]
+    },
+    {
+      "id": "W14",
+      "category": "prevention",
+      "claim": "Activated carbon improves taste and odor. Carbon alone does not provide reliable microbial protection.",
+      "source_ids": [
+        "wms-water-2023-fulltext",
+        "web-abfbbcc5a51a"
+      ],
+      "evidence_strength": "Adsorption",
+      "confidence": "moderate",
+      "wilderness_specific": true,
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-water-2023-fulltext",
+        "web-abfbbcc5a51a"
+      ]
+    },
+    {
+      "id": "W15",
+      "category": "prevention",
+      "claim": "Handwashing before preparing or eating food and after toileting addresses transmission outside the drinking-water supply.",
+      "source_ids": [
+        "cdc-backcountry-treatment"
+      ],
+      "evidence_strength": "Hand hygiene",
+      "confidence": "moderate",
+      "wilderness_specific": true,
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-backcountry-treatment"
+      ]
+    },
+    {
+      "id": "W16",
+      "category": "prevention",
+      "claim": "For clear water affected by cattle runoff or upstream village sewage, select a method or combination covering all enteric pathogens, including Cryptosporidium and viruses.",
+      "source_ids": [
+        "web-abfbbcc5a51a"
+      ],
+      "evidence_strength": "Table 1.8.3, clear surface water and footnote c",
+      "confidence": "moderate",
+      "wilderness_specific": true,
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "web-abfbbcc5a51a"
+      ]
+    },
+    {
+      "id": "W17",
+      "category": "prevention",
+      "claim": "When using carbon to improve the taste of chlorinated or iodinated water, wait until required contact time has elapsed and use carbon only at consumption. Preserve the disinfectant residual while storing the water.",
+      "source_ids": [
+        "wms-water-2023-fulltext"
+      ],
+      "evidence_strength": "Improving halogen taste",
+      "confidence": "moderate",
+      "wilderness_specific": true,
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-water-2023-fulltext"
+      ]
+    },
+    {
+      "id": "W18",
+      "category": "prevention",
+      "claim": "Reaching a rapid boil is regarded by WMS as adequate against enteric pathogens. CDC hiking instructions add timed margins.",
+      "source_ids": [
+        "wms-water-2023-fulltext",
+        "cdc-backcountry-treatment"
+      ],
+      "evidence_strength": "Heat treatment in WMS and CDC hiking guidance",
+      "confidence": "moderate",
+      "wilderness_specific": true,
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-water-2023-fulltext",
+        "cdc-backcountry-treatment"
+      ]
+    },
+    {
+      "id": "W19",
+      "category": "prevention",
+      "claim": "A chlorine dioxide product label naming Giardia alone does not establish efficacy against Cryptosporidium. Check the organism-specific product claim.",
+      "source_ids": [
+        "web-abfbbcc5a51a",
+        "wms-water-2023-fulltext"
+      ],
+      "evidence_strength": "Chlorine dioxide, product-specific limitations",
+      "confidence": "moderate",
+      "wilderness_specific": true,
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "web-abfbbcc5a51a",
+        "wms-water-2023-fulltext"
+      ]
+    },
+    {
+      "id": "I1",
+      "category": "prevention",
+      "claim": "CDC advises against iodine-treated water during pregnancy or with thyroid problems or iodine hypersensitivity.",
+      "source_ids": [
+        "cdc-backcountry-treatment"
+      ],
+      "evidence_strength": "CDC, Who should avoid water disinfected with iodine",
+      "confidence": "moderate",
+      "wilderness_specific": true,
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-backcountry-treatment"
+      ]
+    },
+    {
+      "id": "I2",
+      "category": "prevention",
+      "claim": "WMS advises avoidance with past thyroid disease, even when controlled with medication.",
+      "source_ids": [
+        "wms-water-2023-fulltext"
+      ],
+      "evidence_strength": "WMS Halogen toxicity",
+      "confidence": "moderate",
+      "wilderness_specific": true,
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-water-2023-fulltext"
+      ]
+    },
+    {
+      "id": "I3",
+      "category": "prevention",
+      "claim": "WMS also lists a strong family history of thyroiditis and origin in a country with chronic iodine deficiency.",
+      "source_ids": [
+        "wms-water-2023-fulltext"
+      ],
+      "evidence_strength": "WMS Halogen toxicity",
+      "confidence": "moderate",
+      "wilderness_specific": true,
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-water-2023-fulltext"
+      ]
+    },
+    {
+      "id": "I4",
+      "category": "prevention",
+      "claim": "For other travelers CDC limits use to a few weeks.",
+      "source_ids": [
+        "cdc-backcountry-treatment"
+      ],
+      "evidence_strength": "CDC, Who should avoid water disinfected with iodine",
+      "confidence": "moderate",
+      "wilderness_specific": true,
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-backcountry-treatment"
+      ]
+    }
+  ],
+  "numeric_claims": [
+    {
+      "claim_id": "N01",
+      "type": "duration",
+      "statement": "When microbial contamination is possible, bring clear water to a rolling boil for 1 minute. Above 6,500 feet, maintain the boil for 3 minutes. Let it cool before use.",
+      "value": "1",
+      "unit": "minute",
+      "indication": "Standard rolling boil",
+      "population": "Backcountry water users",
+      "source_ids": [
+        "cdc-backcountry-treatment"
+      ],
+      "source_location": "CDC field instructions, Boil",
+      "verified": false,
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-backcountry-treatment"
+      ]
+    },
+    {
+      "claim_id": "N02",
+      "type": "altitude",
+      "statement": "When microbial contamination is possible, bring clear water to a rolling boil for 1 minute. Above 6,500 feet, maintain the boil for 3 minutes. Let it cool before use.",
+      "value": "6500",
+      "unit": "feet",
+      "indication": "Elevation above which CDC extends boiling time",
+      "population": "Backcountry water users",
+      "source_ids": [
+        "cdc-backcountry-treatment"
+      ],
+      "source_location": "CDC field instructions, Boil",
+      "verified": false,
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-backcountry-treatment"
+      ]
+    },
+    {
+      "claim_id": "N03",
+      "type": "duration",
+      "statement": "When microbial contamination is possible, bring clear water to a rolling boil for 1 minute. Above 6,500 feet, maintain the boil for 3 minutes. Let it cool before use.",
+      "value": "3",
+      "unit": "minutes",
+      "indication": "Rolling boil above the CDC elevation cutoff",
+      "population": "Backcountry water users",
+      "source_ids": [
+        "cdc-backcountry-treatment"
+      ],
+      "source_location": "CDC field instructions, Boil",
+      "verified": false,
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-backcountry-treatment"
+      ]
+    },
+    {
+      "claim_id": "N04",
+      "type": "other",
+      "statement": "A filter with an absolute pore size of 0.3 microns or smaller removes bacteria and parasites. That specification alone does not establish virus removal.",
+      "value": "0.3",
+      "unit": "microns",
+      "indication": "Absolute filter pore size for bacteria and parasites",
+      "population": "Backcountry water users",
+      "source_ids": [
+        "cdc-backcountry-treatment"
+      ],
+      "source_location": "CDC field instructions, Filter",
+      "verified": false,
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-backcountry-treatment"
+      ]
+    },
+    {
+      "claim_id": "N05",
+      "type": "duration",
+      "statement": "If fuel is scarce, after the first sign of simmering, reduce or remove heat and leave the container covered for 30 minutes.",
+      "value": "30",
+      "unit": "minutes",
+      "indication": "Fuel-limited heat treatment",
+      "source_ids": [
+        "web-abfbbcc5a51a"
+      ],
+      "source_location": "Heat",
+      "verified": false,
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "web-abfbbcc5a51a"
+      ]
+    },
+    {
+      "claim_id": "N06",
+      "type": "other",
+      "statement": "CDC lists a pore size of 1 micron or less (absolute), or certification under NSF 53 or 58 for cyst reduction or removal.",
+      "value": "1",
+      "unit": "micron",
+      "indication": "Filter pore rating for parasite removal",
+      "source_ids": [
+        "cdc-backcountry-treatment"
+      ],
+      "source_location": "Filter, first two listed parasite options",
+      "verified": false,
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-backcountry-treatment"
+      ]
+    }
+  ],
+  "controversies": [
+    "WMS describes reaching a rapid boil as microbiologically adequate. The chapter teaches the more conservative explicit CDC hiking schedule."
+  ],
+  "knowledge_gaps": [
+    "Device performance is product-specific. Field illness also depends on sanitation and on post-treatment handling."
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "cost_usd": 0,
+  "criteria_evaluation": null,
+  "critical_errors": [],
+  "deterministic_overrides": [],
+  "guideline_currency_verified": true,
+  "issues": [],
+  "major_errors": [],
+  "minor_errors": [],
+  "model": "session reviewer",
+  "numeric_claims_verified": true,
+  "provider": "codex-session",
+  "publication_allowed": true,
+  "references_verified": true,
+  "request": "3ea58a6fe91654a77bcb9884da66f4dcfeb5f6b503269e5d12c3c4ba90a7c52d",
+  "response_sha256": "43aac056e7c018bfb29dee4fb661b9e10a89228f3dc19d4a72ff39662735c201",
+  "reviewer": "codex-water-seven-primary-whole-chapter",
+  "topic_id": "water-treatment",
+  "verdict": "pass",
+  "verification_matrix": null
+}

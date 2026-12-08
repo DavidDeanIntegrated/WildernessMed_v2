@@ -306,5 +306,16 @@
       "knowledge/published/trauma-shock/verification-binding.json": "4264598d6ebdcc5d90f9f6be3c100af3c100a0585be6eae1b7e2b04a5a8f36ee",
       "knowledge/published/trauma-shock/verification.json": "789406e0a2e3f7e97cfe96d2ea584adc3d2aaef3c95c792b95c7d321fa54f7fb"
     }
+  },
+  "water-treatment": {
+    "status": "needs_physician_review",
+    "manuscript_sha256": "8f4ef535b278828cc923bc0c9209348802234d2fe8825bc6bb6ca1b83c1c6bdc",
+    "request": "3ea58a6fe91654a77bcb9884da66f4dcfeb5f6b503269e5d12c3c4ba90a7c52d",
+    "reading": "433d0e8ffee566a67aa3a2c7de51ad65d73f9e830dfa02c5216c4a61758144bf",
+    "packet_sha256": "f85555fbd5c146aed43a60c94ff2887d80695d4d6f8f6184e48c954749c5aead",
+    "comparisons_sha256": "aafec59b825193b7f4f7a3bc810df65be7e4cd5890516ec290c32ef595e1000d",
+    "eligibility_sha256": "1219b6e960702decbdf86e4cb33c3aa14a4db7d5f39390fc6da4e011f4834168",
+    "whole_chapter_comparisons": 36,
+    "independent_comparisons": 51
   }
 }
