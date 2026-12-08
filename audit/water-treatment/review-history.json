@@ -1,0 +1,300 @@
+[
+  {
+    "revision": "v1",
+    "request": "94019ec1bbf4a0d16aecfdda279e64ad5f7399f47dedc802933359da128c7ba9",
+    "reading": "b77b5d47ad0562038852e8e3cbe55dd2829063cf8c5a7fcfe78df61b72d260c9",
+    "primary_verdict": "pass_with_revisions",
+    "result": "independent findings require reconciliation",
+    "whole_chapter_comparisons": 36,
+    "independent_comparisons": 37,
+    "open_instruction_ids": [
+      "card-fallback",
+      "card-uv",
+      "summary-fallback",
+      "uv",
+      "grazing-and-settlement",
+      "boil-authority",
+      "carbon-storage",
+      "fallback-planning",
+      "possible-failure"
+    ],
+    "primary_findings": [
+      {
+        "id": "I01",
+        "severity": "major",
+        "description": "The CDC-based warning is accurate as far as it goes. Its direction for 'other travelers' omits WMS avoidance for a strong family history of thyroid disease (thyroiditis) and origin in a country with chronic iodine deficiency. Add the WMS-specific groups to the packet, card and prose with WMS attribution."
+      },
+      {
+        "id": "I02",
+        "severity": "major",
+        "description": "The comparison reserves explicit viral planning for downstream settlements. CDC Yellow Book Table 1.8.3 footnote c places agricultural runoff with cattle grazing and upstream sewage effluent in the same all-enteric-pathogens row. Distinguish natural animal activity from agricultural runoff and make broad protection clear in both example settings."
+      },
+      {
+        "id": "I03",
+        "severity": "major",
+        "description": "The bottle-in-transit example specifies full contact time but omits the WMS instruction to protect water undergoing chlorine-dioxide treatment from sunlight. Product-specific performance and contact time do not establish that a batch exposed to sunlight met the conditions."
+      },
+      {
+        "id": "I04",
+        "severity": "minor",
+        "description": "The draft equates a container larger than the rated treatment volume with an untested procedure. The source describes the volume irradiated per timed exposure; actual vessel geometry requirements depend on the device. Specify water volume and compliance with the device's vessel and operating instructions."
+      },
+      {
+        "id": "I05",
+        "severity": "major",
+        "description": "The taste-improvement instruction specifies completed contact time but omits WMS's second condition that residual-removing measures wait until consumption. A stored batch may have its protective residual removed before storage even when the reader followed the draft."
+      },
+      {
+        "id": "I06",
+        "severity": "major",
+        "description": "Pretrip practice is explicit CDC Yellow Book advice. WMS recommends knowing how to clean a filter or considering a backup when a filter might clog. Neither issuing passage establishes a current recommendation for a second usable method across all technologies. Split the supported practice guidance from a conditional recommendation or a clearly identified editorial planning choice."
+      },
+      {
+        "id": "I07",
+        "severity": "major",
+        "description": "The sole citation on the cluster paragraph supports hand hygiene and waterborne illness, but does not establish reviewing ill-person contact or an outbreak assessment protocol. The Yellow Book introduction supports food and water as shared routes. Identify the exposure review as an operational inference and support its components, or narrow it to what the packet establishes. This is an attribution defect, not a recommendation to omit a clinically appropriate history."
+      }
+    ],
+    "independent_findings": [
+      {
+        "id": "card-fallback",
+        "outcome": "contradicted",
+        "reason": "CDC hiking calls filtration followed by disinfection the next-best option and directs users to follow product instructions. Its overview allows other methods. Yellow Book Table 1.8.3 allows ultrafiltration alone or microfilter plus halogen in either order for clear surface water near human and animal activity. Without a stove, a traveler with a suitable ultrafilter but no chemical could withhold adequately treated water under this instruction. Identify this sequence as CDC hiking’s preferred fallback and retain the source-appropriate alternatives."
+      },
+      {
+        "id": "card-uv",
+        "outcome": "contradicted",
+        "reason": "CDC hiking explicitly says to prefilter and follow product instructions. Yellow Book instead accepts a timed, metered UV dose in an appropriately sized batch of clear water, including UV as a stand-alone technique in Table 1.8.3. Both agree suspended material shields microbes. For clear water and an appropriate working UV device with no filter, the joint imperative withholds a Yellow Book option. Attribute prefiltration specifically to CDC hiking and describe the clear-water option and device limits."
+      },
+      {
+        "id": "summary-fallback",
+        "outcome": "contradicted",
+        "reason": "CDC hiking calls filtration followed by disinfection the next-best option and directs users to follow product instructions. Its overview allows other methods. Yellow Book Table 1.8.3 allows ultrafiltration alone or microfilter plus halogen in either order for clear surface water near human and animal activity. Without a stove, a traveler with a suitable ultrafilter but no chemical could withhold adequately treated water under this instruction. Identify this sequence as CDC hiking’s preferred fallback and retain the source-appropriate alternatives."
+      },
+      {
+        "id": "uv",
+        "outcome": "contradicted",
+        "reason": "CDC hiking explicitly says to prefilter and follow product instructions. Yellow Book instead accepts a timed, metered UV dose in an appropriately sized batch of clear water, including UV as a stand-alone technique in Table 1.8.3. Both agree suspended material shields microbes. For clear water and an appropriate working UV device with no filter, the joint imperative withholds a Yellow Book option. Attribute prefiltration specifically to CDC hiking and describe the clear-water option and device limits."
+      },
+      {
+        "id": "grazing-and-settlement",
+        "outcome": "contradicted",
+        "reason": "The paired instructions reserve explicit viral planning for the settlement example. A camper below cattle pasture with clear agricultural runoff but no settlement could select a bacteria-and-protozoa microfilter. Yellow Book Table 1.8.3 and footnote c put this runoff and village effluent in the same all-enteric-pathogens row, including viral coverage. WMS recommends treatment below grazing and CDC confirms the cyst-only limitation. Include the runoff example in the all-pathogen decision."
+      },
+      {
+        "id": "boil-authority",
+        "outcome": "contradicted",
+        "reason": "The individual heat descriptions and the CDC timer are accurate. The new instruction to brief groups consistently on the hiking schedule gives that schedule priority for every group. At 8,000 feet with scarce fuel, a group might spend its last fuel maintaining a three-minute boil or produce less water. WMS accepts reaching a rapid boil even at altitude. WMS and the Yellow Book also give a low-fuel simmer-and-covered-hold option. CDC hiking supplies a safety margin and no group-precedence rule. Identify the default as a chapter choice, preserve the exceptions, and continue to protect cooling water."
+      },
+      {
+        "id": "carbon-storage",
+        "outcome": "contradicted",
+        "reason": "For a chlorinated batch to be stored overnight, the chapter identifies completion of contact time as the point when taste treatment can proceed. WMS specifically reserves residual-removing techniques for consumption. Yellow Book supports taste removal and recognizes the benefit of residual in storage. Retain both conditions so a group does not carbon-filter stored water prematurely."
+      },
+      {
+        "id": "fallback-planning",
+        "outcome": "contradicted",
+        "reason": "Practice before travel is directly supported. WMS tells filter users to know how to clean their filter OR consider a backup because of clogging. The Yellow Book encourages practice but gives no universal two-method planning requirement. A party with a serviceable filter and the ability to clean it could satisfy WMS, while the chapter still directs planning a second method. Attribute this contingency to the chapter or restore the discretion in WMS."
+      },
+      {
+        "id": "possible-failure",
+        "outcome": "contradicted",
+        "reason": "A leak, raw-water contact or omission of a barrier needed for the method warrants withholding the exposed water. The paired sentences go from questioning a skipped disinfection step to prohibiting use until re-treatment or replacement. A team already using an intact virus-rated ultrafilter could omit an optional chemical step without losing the coverage required for that clear source. The Yellow Book and CDC recognize stand-alone filtration appropriate to this example. Check whether an effective barrier actually failed before requiring re-treatment. WMS and Yellow Book support the response when it did."
+      }
+    ]
+  },
+  {
+    "revision": "v2",
+    "request": "bff0773a1593268c3c958e889221c4cbb9b244905533ade7b72bd69a6c2d1aa5",
+    "reading": "c4f7e8ba1d72d3eafa720e57c7589f38fb67542c1a88d899e6421a4f3e708790",
+    "primary_verdict": "fail",
+    "result": "independent findings require reconciliation",
+    "whole_chapter_comparisons": 24,
+    "independent_comparisons": 35,
+    "open_instruction_ids": [
+      "card-iodine",
+      "body-iodine"
+    ],
+    "primary_findings": [
+      {
+        "id": "I01",
+        "severity": "major",
+        "description": "WMS Halogen toxicity advises against iodine for a personal history of thyroid disease, even if controlled on medication. W07, E01 and Filtration and disinfection name current thyroid problems and family history, leaving a traveler with resolved thyroiditis and no current symptoms outside the explicit warning. Add personal history, including controlled disease, to all three; retain the CDC limit of a few weeks at a time for others."
+      },
+      {
+        "id": "I02",
+        "severity": "critical",
+        "description": "The two named exposure settings trigger a requirement for protozoal, bacterial and viral coverage. Yellow Book Table 1.8.3 and footnote c directly support this clinical instruction, but no packet claim ties cattle runoff or upstream village sewage effluent to that hazard set. Record that source-specific mapping before publishing the instruction. This is a rule-5 packet defect; the clinical instruction matches the original."
+      },
+      {
+        "id": "I03",
+        "severity": "critical",
+        "description": "Removing halogen residual with carbon only at consumption changes what an operator does with a fully treated batch to be stored. WMS Halogen taste explicitly supports it. W14 covers palatability and microbial limitations, W08 covers contact time, and W11 covers safe storage; none records the timing or residual-preservation instruction. Add the WMS-backed claim to the packet. The medicine is supported in the original."
+      }
+    ],
+    "independent_findings": [
+      {
+        "id": "card-iodine",
+        "outcome": "contradicted",
+        "reason": "A traveler whose prior thyroiditis resolved could read “with thyroid problems” as current disease and use iodine for a short trip under “other travelers.” WMS excludes any personal history, including disease controlled with medication. Explicitly include prior thyroid disease before the duration rule. The hiking source supports the pregnancy, hypersensitivity and few-weeks wording; the WMS family-history and country qualifiers are correctly attributed. The Yellow Book is less restrictive on thyroid status."
+      },
+      {
+        "id": "body-iodine",
+        "outcome": "contradicted",
+        "reason": "A traveler whose prior thyroiditis resolved could read “with thyroid problems” as current disease and use iodine for a short trip under “other travelers.” WMS excludes any personal history, including disease controlled with medication. Explicitly include prior thyroid disease before the duration rule. The hiking source supports the pregnancy, hypersensitivity and few-weeks wording; the WMS family-history and country qualifiers are correctly attributed. The Yellow Book is less restrictive on thyroid status."
+      }
+    ]
+  },
+  {
+    "revision": "v3",
+    "request": "fe8bc6646b3790119cd0f53cb829225701c611c74b196175e495b108add2fb36",
+    "reading": "9a81a430b4333186bc569e62e6f078eabc12ff345777987438fb0366ccf3e787",
+    "primary_verdict": "pass_with_revisions",
+    "result": "independent findings require reconciliation",
+    "whole_chapter_comparisons": 43,
+    "independent_comparisons": 42,
+    "open_instruction_ids": [
+      "card-clar",
+      "card-crypt",
+      "clarify",
+      "chapter-crypto"
+    ],
+    "primary_findings": [
+      {
+        "id": "I01",
+        "severity": "minor",
+        "description": "W04 and the corresponding card and body instructions permit immediate straining through an unspecified clean cloth. WMS Sedimentation specifies settling first and decanting or filtering the clearer upper layer through a coffee filter or finely woven cloth. The Yellow Book likewise specifies clean tight-weave cloth after settling in its flocculation procedure. Restore the sequence and fabric qualification. The subsequent pathogen-treatment step remains explicit."
+      }
+    ],
+    "independent_findings": [
+      {
+        "id": "card-clar",
+        "outcome": "contradicted",
+        "reason": "With silty water and only loose gauze, the literal cloth branch permits pouring raw water through clean gauze and proceeding to a particle-sensitive treatment. WMS describes decanting or passing the clearer top layer through fine weave after settling. The Yellow Book specifies tight weave after settling floc and warns that remaining particles shield organisms from UV. Retain the subsequent treatment instruction, specify fine weave, and make adequate clarification a condition of using a method that needs clear water."
+      },
+      {
+        "id": "card-crypt",
+        "outcome": "contradicted",
+        "reason": "The halogen warning agrees with both originals. The filter alternative leaves the cyst unspecified. A filter rated only to remove Giardia cysts at 3 µm fits that description but does not meet the Yellow Book’s ≤1 µm criterion for Cryptosporidium. Using it with ordinary iodine would leave a gap. Require a filter rated for Cryptosporidium, a recognized cyst-reduction/removal certification covering it, or the corresponding absolute pore specification. A recognized cyst-removal certification does provide that barrier."
+      },
+      {
+        "id": "clarify",
+        "outcome": "contradicted",
+        "reason": "With silty water and only loose gauze, the literal cloth branch permits pouring raw water through clean gauze and proceeding to a particle-sensitive treatment. WMS describes decanting or passing the clearer top layer through fine weave after settling. The Yellow Book specifies tight weave after settling floc and warns that remaining particles shield organisms from UV. Retain the subsequent treatment instruction, specify fine weave, and make adequate clarification a condition of using a method that needs clear water."
+      },
+      {
+        "id": "chapter-crypto",
+        "outcome": "contradicted",
+        "reason": "The halogen warning agrees with both originals. The filter alternative leaves the cyst unspecified. A filter rated only to remove Giardia cysts at 3 µm fits that description but does not meet the Yellow Book’s ≤1 µm criterion for Cryptosporidium. Using it with ordinary iodine would leave a gap. Require a filter rated for Cryptosporidium, a recognized cyst-reduction/removal certification covering it, or the corresponding absolute pore specification. A recognized cyst-removal certification does provide that barrier."
+      }
+    ]
+  },
+  {
+    "revision": "v4",
+    "request": "c67f06ac736431fa0dbbd84651bec2fb76910a1939555bada1914b12a8f3cb39",
+    "reading": "01678ac8aac70bf624d0eecfa697c0338742adde7f2e10532b1a22ccf058de27",
+    "primary_verdict": "pass",
+    "result": "independent findings require reconciliation",
+    "whole_chapter_comparisons": 24,
+    "independent_comparisons": 53,
+    "open_instruction_ids": [
+      "sedimentation-1",
+      "sedimentation-2"
+    ],
+    "primary_findings": [],
+    "independent_findings": [
+      {
+        "id": "sedimentation-1",
+        "outcome": "contradicted",
+        "reason": "As a sedimentation procedure the sequence and need for microbial treatment are correct. As a direct, unqualified instruction it makes settling a prerequisite. At a short stop with particle-laden water and a suitable filter or a stove, a reader could wait for settling while the Yellow Book permits direct clarification by filtration or immediate heat for microbial inactivation. WMS describes the steps when using sedimentation. Make the opening conditional on choosing sedimentation."
+      },
+      {
+        "id": "sedimentation-2",
+        "outcome": "contradicted",
+        "reason": "As a sedimentation procedure the sequence and need for microbial treatment are correct. As a direct, unqualified instruction it makes settling a prerequisite. At a short stop with particle-laden water and a suitable filter or a stove, a reader could wait for settling while the Yellow Book permits direct clarification by filtration or immediate heat for microbial inactivation. WMS describes the steps when using sedimentation. Make the opening conditional on choosing sedimentation."
+      }
+    ]
+  },
+  {
+    "revision": "v5",
+    "request": "97aa11a7c12331d779a6baec8c7edb001933eee6c689d0592526b001fc89b314",
+    "reading": "d91dce71e35e91f1e7d7d4a4cb3937ca44b8d2a0936a1a7754b34c8306a680ff",
+    "primary_verdict": "pass",
+    "result": "independent findings require reconciliation",
+    "whole_chapter_comparisons": 41,
+    "independent_comparisons": 55,
+    "open_instruction_ids": [
+      "fallback-alternatives-card",
+      "fallback-alternatives-summary",
+      "crypto-filter-card",
+      "crypto-filter-chapter"
+    ],
+    "primary_findings": [],
+    "independent_findings": [
+      {
+        "id": "fallback-alternatives-card",
+        "outcome": "contradicted",
+        "reason": "The CDC preference is accurately attributed. As a field selection rule, the qualifier about rated performance can exclude an option without a rating. A fuel-limited traveler with clear water, a transparent bottle and suitable sunshine can use the Yellow Book solar disinfection protocol. It specifies water and exposure conditions without requiring a rated device. Describe options effective for the water conditions and organisms, checking ratings where applicable."
+      },
+      {
+        "id": "fallback-alternatives-summary",
+        "outcome": "contradicted",
+        "reason": "The CDC preference is accurately attributed. As a field selection rule, the qualifier about rated performance can exclude an option without a rating. A fuel-limited traveler with clear water, a transparent bottle and suitable sunshine can use the Yellow Book solar disinfection protocol. It specifies water and exposure conditions without requiring a rated device. Describe options effective for the water conditions and organisms, checking ratings where applicable."
+      },
+      {
+        "id": "crypto-filter-card",
+        "outcome": "contradicted",
+        "reason": "Ordinary field chlorine/iodine cannot be relied on for Cryptosporidium. The instruction to choose a filter specifically rated for the organism gives too narrow a selection rule if the filter bears only a qualifying absolute pore rating or cyst-reduction certification. A traveler with a 1-micron absolute filter can use it for this parasite under the sources without an organism-specific claim. Explicitly accept those ratings as well."
+      },
+      {
+        "id": "crypto-filter-chapter",
+        "outcome": "contradicted",
+        "reason": "Ordinary field chlorine/iodine cannot be relied on for Cryptosporidium. The instruction to choose a filter specifically rated for the organism gives too narrow a selection rule if the filter bears only a qualifying absolute pore rating or cyst-reduction certification. A traveler with a 1-micron absolute filter can use it for this parasite under the sources without an organism-specific claim. Explicitly accept those ratings as well."
+      }
+    ]
+  },
+  {
+    "revision": "v6",
+    "request": "138151d88ed46fd1e8878e6b0465288cf9a3b2ac1bc17b26c18804eb07c6a46a",
+    "reading": "ea0ea443b3763a1c820385c37afc658dd5994e546742b0d048701339e50f7596",
+    "primary_verdict": "pass_with_revisions",
+    "result": "independent findings require reconciliation",
+    "whole_chapter_comparisons": 38,
+    "independent_comparisons": 58,
+    "open_instruction_ids": [
+      "19",
+      "card-10"
+    ],
+    "primary_findings": [
+      {
+        "id": "I01",
+        "severity": "major",
+        "description": "The standalone instruction “For Cryptosporidium, use a filter that removes this parasite” loses the ordinary-halogen context. It can direct a group to seek a filter even when boiling, or correctly dosed UV in clear water under the Yellow Book, already addresses this parasite. Identify a cyst-rated filter as a suitable added barrier when relying on ordinary chlorine or iodine. Preserve the existing CDC rating alternatives. Apply the qualification to W09, E01 and the corresponding body sentence."
+      }
+    ],
+    "independent_findings": [
+      {
+        "id": "19",
+        "outcome": "contradicted",
+        "reason": "A hiker with a stove, clear Cryptosporidium-risk water and no filter could withhold water or search for a filter after a successful boil. CDC hiking guidance accepts boiling and prefers filtration when using chemical disinfectants. The Yellow Book also accepts adequate UV for clear water, and WMS accepts heat. Make filtration conditional on choosing a filter or on relying on ordinary chlorine or iodine. The adjacent correct specifications do not make a filter universally necessary."
+      },
+      {
+        "id": "card-10",
+        "outcome": "contradicted",
+        "reason": "A hiker with a stove, clear Cryptosporidium-risk water and no filter could withhold water or search for a filter after a successful boil. CDC hiking guidance accepts boiling and prefers filtration when using chemical disinfectants. The Yellow Book also accepts adequate UV for clear water, and WMS accepts heat. Make filtration conditional on choosing a filter or on relying on ordinary chlorine or iodine. The adjacent correct specifications do not make a filter universally necessary."
+      }
+    ]
+  },
+  {
+    "revision": "v7",
+    "request": "3ea58a6fe91654a77bcb9884da66f4dcfeb5f6b503269e5d12c3c4ba90a7c52d",
+    "reading": "433d0e8ffee566a67aa3a2c7de51ad65d73f9e830dfa02c5216c4a61758144bf",
+    "primary_verdict": "pass",
+    "result": "pass",
+    "whole_chapter_comparisons": 36,
+    "independent_comparisons": 51,
+    "open_instruction_ids": [],
+    "primary_findings": [],
+    "independent_findings": []
+  }
+]
