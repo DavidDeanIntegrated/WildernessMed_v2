@@ -1,0 +1,371 @@
+[
+  {
+    "revision": "v1",
+    "request": "572091dbd2d189261f9415c829b6d16c154f6575e8b7ae27b0223b4eb247eb3d",
+    "manuscript_sha256": "bf570275ee90960480314454a15a4fe4eabe32be8f2ec15302d1ea47decd9340",
+    "published_version": false,
+    "primary": null,
+    "independent": null
+  },
+  {
+    "revision": "v2",
+    "request": "68cf94d004a2270aa2ef787440431cc6cd9c012e2d1f4abdd99cf49d11093eda",
+    "manuscript_sha256": "e33af9ac660d7118412e4a1313edcd3da933186b97d3ba22eb3c92d0ff3ff9d1",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "6ebb8f0b35a68a1fa3fc8773717804f16ddf22475829696f9b74bb526a690ce3",
+      "comparisons": 27,
+      "verdict": "fail",
+      "findings": [
+        {
+          "issue_id": "I01",
+          "severity": "major",
+          "finding_class": "missing_contract_concept",
+          "location": "clinical_summary/E02/evacuation_criteria"
+        },
+        {
+          "issue_id": "I02",
+          "severity": "major",
+          "finding_class": "citation_misattribution",
+          "location": "Field assessment and evolution, paragraph 2 / packet L08"
+        },
+        {
+          "issue_id": "I03",
+          "severity": "critical",
+          "finding_class": "unsupported_recommendation",
+          "location": "A second diagnosis after freshwater exposure, paragraph 1"
+        },
+        {
+          "issue_id": "I04",
+          "severity": "critical",
+          "finding_class": "unsupported_recommendation",
+          "location": "Diagnostic timing and handoff"
+        },
+        {
+          "issue_id": "I05",
+          "severity": "critical",
+          "finding_class": "unsupported_recommendation",
+          "location": "Antibiotic and supportive treatment, paragraph 1"
+        },
+        {
+          "issue_id": "I06",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "Antibiotic and supportive treatment, paragraph 2"
+        },
+        {
+          "issue_id": "I07",
+          "severity": "critical",
+          "finding_class": "unsupported_recommendation",
+          "location": "Prevention, prophylaxis and return advice, paragraph 1"
+        },
+        {
+          "issue_id": "I08",
+          "severity": "major",
+          "finding_class": "evidence_inadequate",
+          "location": "clinical_summary/E02/evacuation_criteria / packet L15/recommendation"
+        },
+        {
+          "issue_id": "I09",
+          "severity": "major",
+          "finding_class": "missing_contract_concept",
+          "location": "A second diagnosis after freshwater exposure / agents_and_epidemiology and prevention"
+        }
+      ]
+    },
+    "independent": {
+      "response_sha256": "a9eaf487bfce1166bd50c8b79c56a7168604b0cad5ab8fade4f1f09e106febab",
+      "comparisons": 27,
+      "open_instructions": [
+        {
+          "id": "field-antibiotic",
+          "outcome": "contradicted",
+          "candidate_quote": "**Treatment and evacuation.** With high clinical suspicion, start appropriate antibiotics promptly without waiting for diagnostic results."
+        },
+        {
+          "id": "exposure-barriers",
+          "outcome": "contradicted",
+          "candidate_quote": "**Before and after exposure.** Avoid potentially contaminated freshwater and floodwater. If exposure is unavoidable, use protective footwear and clothing and cover cuts with waterproof dressings."
+        },
+        {
+          "id": "weil",
+          "outcome": "contradicted",
+          "candidate_quote": "A temporary fall in fever can precede the immune phase. Jaundice and renal failure characterize Weil syndrome. Pulmonary hemorrhage can be life-threatening."
+        },
+        {
+          "id": "schisto-consult",
+          "outcome": "contradicted",
+          "candidate_quote": "CDC advises contacting an infectious diseases or tropical medicine specialist when the practitioner is unfamiliar with this diagnosis."
+        },
+        {
+          "id": "regional-disposition",
+          "outcome": "contradicted",
+          "candidate_quote": "The same document also lists jaundice, gastrointestinal symptoms, meningeal irritation and sepsis. These are admission criteria in that system."
+        },
+        {
+          "id": "body-antibiotic",
+          "outcome": "contradicted",
+          "candidate_quote": "With high clinical suspicion, start appropriate antibiotics promptly without waiting for diagnostic results. [@cdc-leptospirosis-clinical] [@cdc-yellow-book-leptospirosis] CDC lists doxycycline 100 mg orally twice daily for 7 days for adults with mild disease when doxycycline is suitable."
+        },
+        {
+          "id": "severe-dose",
+          "outcome": "unresolved",
+          "candidate_quote": "For severe leptospirosis CDC lists penicillin 1.5 million units IV every 6 hours as first choice, or ceftriaxone 1 g IV every 24 hours."
+        },
+        {
+          "id": "symptomatic-path",
+          "outcome": "contradicted",
+          "candidate_quote": "A symptomatic traveler with high clinical suspicion enters the treatment pathway."
+        }
+      ]
+    }
+  },
+  {
+    "revision": "v3",
+    "request": "6b295a1b30718e1219bdc519174400e154d90215439ea5851dd022d0c693d610",
+    "manuscript_sha256": "e8929ec74dd6630b5e701ea857395127a78a05d6b8d0a1cc8c4b506c948c2874",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "242dd92d362c966598dddf469fd8d1735be1d864fae67c4fae8c2badfcc3e2a3",
+      "comparisons": 29,
+      "verdict": "pass_with_revisions",
+      "findings": [
+        {
+          "issue_id": "I01",
+          "severity": "major",
+          "finding_class": "omitted_contraindication",
+          "location": "clinical_summary/E02/evacuation_criteria; 30-Second Field Summary/Treatment and evacuation"
+        }
+      ]
+    },
+    "independent": {
+      "response_sha256": "dcbc387735ca7fcfcf078d6cc89613705385e5d05f5e32024a2505db1dfa8f19",
+      "comparisons": 29,
+      "open_instructions": [
+        {
+          "id": "field-referral",
+          "outcome": "contradicted",
+          "candidate_quote": "Arrange urgent hospital transfer for suspected leptospirosis with bleeding, respiratory compromise, hypotension, oliguria or altered consciousness."
+        }
+      ]
+    }
+  },
+  {
+    "revision": "v4",
+    "request": "8d1f264a5ae55d53411a7914bd2f4fabfe096c5d93d73c011f38f8a90e6b5f50",
+    "manuscript_sha256": "eef6cf8515d9a911c7019a8780d9b0cd68c533d4f4474de05e74a9c107e95970",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "86b5a6e4db7d5e28c3f4c90c2dd314956b0a041980386b975ee8f59d3e8fbae2",
+      "comparisons": 25,
+      "verdict": "pass_with_revisions",
+      "findings": [
+        {
+          "issue_id": "I01",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "clinical_summary/E02/evacuation_criteria and 30-Second Field Summary"
+        }
+      ]
+    },
+    "independent": {
+      "response_sha256": "12556c2854363c21a6d32f110c0a2d5c4b9c9dd96a3bd968d1545244536bd80d",
+      "comparisons": 29,
+      "open_instructions": []
+    }
+  },
+  {
+    "revision": "v5",
+    "request": "298262f848a7848e0193c8db8424a9e530f490ed394579970b63068e49402ed5",
+    "manuscript_sha256": "00aac326894c588eee41b22a4c15c8503f50e3f01e3865f5fe55d2868288bab8",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "b6c9aa5c57358b61865844fc8f28c4c5e703a2287721aa5cf3c5684fe1e24ea7",
+      "comparisons": 41,
+      "verdict": "pass_with_revisions",
+      "findings": [
+        {
+          "issue_id": "I01",
+          "severity": "major",
+          "finding_class": "citation_misattribution",
+          "location": "A second diagnosis after freshwater exposure / regional hospital referral paragraph"
+        }
+      ]
+    },
+    "independent": null
+  },
+  {
+    "revision": "v6",
+    "request": "7eda203eaf2ada9bdfcaab72218e0d02219a8aa0c56ee524ec95d091e7f68d7f",
+    "manuscript_sha256": "a503d12b5bc759983d073e7bd98145eaec9ab97ef0440eae065e1a48136e6e0f",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "006775d4df03639baa1702871b9f58d9c8ca5fe38c83e9b5c0ca46f64920fee9",
+      "comparisons": 62,
+      "verdict": "pass",
+      "findings": []
+    },
+    "independent": {
+      "response_sha256": "cbfb7b32ed34ce146167947becbaafad99dc40d252f6cb91d398cded08f9371b",
+      "comparisons": 35,
+      "open_instructions": [
+        {
+          "id": "LEP-06",
+          "outcome": "contradicted",
+          "candidate_quote": "Arrange urgent hospital transfer for suspected leptospirosis with bleeding, respiratory compromise, hypotension, urinary changes (usually oliguria), or altered consciousness. [@br-health-lepto-2026] [@cdc-yellow-book-leptospirosis] In the Brazilian protocol, frequent vomiting, arrhythmias or jaundice also independently warrant hospital referral in a suspected case. [@br-health-lepto-2026] Brazil’s flowchart for suspected febrile illness after risk exposure lists dyspnea, cough and tachypnea as respiratory warning signs and urinary changes, usually oliguria, as a separate warning sign. [@br-health-lepto-2026]"
+        }
+      ]
+    }
+  },
+  {
+    "revision": "v7",
+    "request": "27802af4644b970f62b81d3e537da0fd043a2149819d69168e3249b5647b3952",
+    "manuscript_sha256": "b02e4658c6dd13771089a5b73a0ade2e7db64bdda1f8f1efdb131dce9bd3cdc3",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "8a8b796fefff192792340e0c32c85f05b0a24b01bd5ead0fb5f54a366e096ff0",
+      "comparisons": 37,
+      "verdict": "pass",
+      "findings": []
+    },
+    "independent": {
+      "response_sha256": "1d69043f7d5161335aa32387892a20924309f9f16c16dd691bdf8151e360a9fb",
+      "comparisons": 35,
+      "open_instructions": []
+    }
+  },
+  {
+    "revision": "v8",
+    "request": "e9f34dc216d32a087231c1076ab434f38b3c56adf6b9934148bb74555e5561be",
+    "manuscript_sha256": "0b368c11fa6af09c05415bbac7d5601f4d5f655fe405c9d34b19db3453b9fd9f",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "107770200e70ffa2992c98628a2cb4d29a308a4542bf590116acfe8d58396065",
+      "comparisons": 24,
+      "verdict": "pass_with_revisions",
+      "findings": [
+        {
+          "issue_id": "I01",
+          "severity": "major",
+          "finding_class": "omitted_contraindication",
+          "location": "Prevention, prophylaxis and return advice"
+        }
+      ]
+    },
+    "independent": null
+  },
+  {
+    "revision": "v9",
+    "request": "cdbeeae79d1e4c6c180c1cc5c84b12a0956f0112fa7128b485b532bb21a406df",
+    "manuscript_sha256": "c4ebe03a1c19a0a7f7e278b99a685495fe4bf58875e138b79dc87f451ce29e7a",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "027dfb45a80b0fe92e46c6ab99c3979092cef3d9058ac90686380560d63c411b",
+      "comparisons": 28,
+      "verdict": "pass_with_revisions",
+      "findings": [
+        {
+          "issue_id": "I01",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "clinical_summary/E02/immediate_actions and Prevention, prophylaxis and return advice"
+        },
+        {
+          "issue_id": "I02",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "clinical_summary/E02/evacuation_criteria and 30-Second Field Summary"
+        }
+      ]
+    },
+    "independent": null
+  },
+  {
+    "revision": "v10",
+    "request": "2f3a71ce605d84359942325937829bc3edd3544b339a93f77d483d887d464e8e",
+    "manuscript_sha256": "02356a160a30083513618140d7ad4fa1cc0e98a2afdff2aacede114404007189",
+    "published_version": false,
+    "primary": null,
+    "independent": {
+      "response_sha256": "222181915bf17cce760416b48e0b196ebb5e1b9ba19323f8b0f3a21395c8b3dd",
+      "comparisons": 34,
+      "open_instructions": [
+        {
+          "id": "field-urgent-transfer",
+          "outcome": "contradicted",
+          "candidate_quote": "Arrange urgent hospital transfer for suspected leptospirosis with bleeding, respiratory compromise, hypotension, urinary changes (usually oliguria), or altered consciousness. [@br-health-lepto-2026] [@cdc-yellow-book-leptospirosis]"
+        },
+        {
+          "id": "field-flowchart-entry",
+          "outcome": "contradicted",
+          "candidate_quote": "Brazil’s flowchart refers a suspected febrile case after risk exposure for any warning sign, including dyspnea, cough, tachypnea or urinary changes (usually oliguria). [@br-health-lepto-2026]"
+        },
+        {
+          "id": "field-respiratory-group",
+          "outcome": "unresolved",
+          "candidate_quote": "Brazil’s flowchart refers a suspected febrile case after risk exposure for any warning sign, including dyspnea, cough, tachypnea or urinary changes (usually oliguria). [@br-health-lepto-2026]"
+        }
+      ]
+    }
+  },
+  {
+    "revision": "v11",
+    "request": "dd6350671e63cba98e6a94aa16746f5fe64c0fa9b7d9a490a7be7aca0d35a9fb",
+    "manuscript_sha256": "b2cba5c081a9104e7e8c3890519eee230f833843fa2c89fa584fc7cd618ac190",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "ceea7953906f75adf2245425a566c4e9398756bd54936d9c945f9bcf0fbe146e",
+      "comparisons": 39,
+      "verdict": "pass",
+      "findings": []
+    },
+    "independent": {
+      "response_sha256": "a75e809161a79c700b2a616aa0cd6511f2aeee3a1bb579d76f890d503306d4aa",
+      "comparisons": 46,
+      "open_instructions": []
+    }
+  },
+  {
+    "revision": "v12",
+    "request": "31d61450c77b979a548a2ac1e426ace62207fd7c0360826c1f8f67bdec3bdfb9",
+    "manuscript_sha256": "447e33bfcc5b8e67abcfb60578d190d2d094df2dcbf4737690a1320be076a0c3",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "2bcb266f353eeef0e9cb0034e014deee5e20cd78195d673cd5d7f0eda2f53987",
+      "comparisons": 61,
+      "verdict": "pass_with_revisions",
+      "findings": [
+        {
+          "issue_id": "I01",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "clinical_summary/E02/diagnostic_clues"
+        },
+        {
+          "issue_id": "I02",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "clinical_summary/E02/evacuation_criteria"
+        }
+      ]
+    },
+    "independent": null
+  },
+  {
+    "revision": "v13",
+    "request": "c747f562e0a24b434514956b6425313bcdaac3eed082a3e11e834a2fc66f1d03",
+    "manuscript_sha256": "dd4fde0e0488e0daeec498abb08f974475bb5ae1d24c9cceda9ce6aadc5ab6fa",
+    "published_version": true,
+    "primary": {
+      "response_sha256": "463e6c69de3633eeeb3794c1c4269685d4212d47ad240bdddfa713b4f9468679",
+      "comparisons": 30,
+      "verdict": "pass",
+      "findings": []
+    },
+    "independent": {
+      "response_sha256": "afb5413ac1a5981f8ca1a89e258872c342f0e3fa12245a1cca5a16c285f9ab4e",
+      "comparisons": 37,
+      "open_instructions": []
+    }
+  }
+]

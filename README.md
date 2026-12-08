@@ -22,3 +22,5 @@ From the root, run `.venv/bin/python -m pytest -q pipeline/tests` and `.venv/bin
 The public repository carries bibliographic records; keep a separate protected copy of private evidence, frozen requests and original reader responses. The public register documents what was checked. It cannot reconstruct licensed source text or demonstrate clinical correctness by itself.
 
 The local migration preserved the inherited release artifacts in `runs/inherited-releases/`. Recheck them with `.venv/bin/python scripts/check_editions.py --original-archive runs/inherited-releases`. The separate private evidence store includes 1,273 inherited source records. Completeness varies by record. A bibliographic entry alone cannot support a clinical instruction.
+
+For chapters with a private sequence of paired handoffs, run `.venv/bin/python scripts/revision_history.py TOPIC runs/REVISION_FOLDER` to generate a public index of earlier findings, raw response digests and the edition that cleared release. A missing reading is recorded explicitly. [Water treatment revisions](audit/water-treatment/review-history.json) · [Leptospirosis revisions](audit/id-lepto-zoonoses/review-history.json)

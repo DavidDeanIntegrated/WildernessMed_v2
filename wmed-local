@@ -4,7 +4,7 @@ root=$(CDPATH= cd -- "$(dirname -- "$0")" && pwd)
 export PYTHONPATH="$root/pipeline/src"
 export WMED_ROOT="$root" WMED_BEHAVIOR_ROOT="$root" PYTHONDONTWRITEBYTECODE=1
 if [ ! -x "$root/.venv/bin/python" ]; then
-  echo "Install the project into .venv as described in LOCAL-REVIEW.md." >&2
+  echo "Install the project into .venv as described in README.md." >&2
   exit 2
 fi
 if [ "$(uname -s)" = Darwin ]; then
