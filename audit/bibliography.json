@@ -3,9 +3,25 @@
     "title": "Warning Signs of a Heart Attack",
     "url": "https://www.heart.org/en/health-topics/heart-attack/warning-signs-of-a-heart-attack"
   },
+  "br-health-lepto-2026": {
+    "title": "Nota Técnica Conjunta Nº 354/2026. Vigilância e manejo clínico da leptospirose. Ministério da Saúde, Brasil.",
+    "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/notas-tecnicas/2026/nota-tecnica-conjunta-no-3542026.pdf/@@download/file"
+  },
   "cdc-backcountry-treatment": {
     "title": "Water Treatment Options When Hiking, Camping or Traveling",
     "url": "https://www.cdc.gov/drinking-water/prevention/water-treatment-hiking-camping-traveling.html"
+  },
+  "cdc-leptospirosis-clinical": {
+    "title": "Clinical Overview of Leptospirosis",
+    "url": "https://www.cdc.gov/leptospirosis/hcp/clinical-overview/"
+  },
+  "cdc-schistosomiasis": {
+    "title": "Schistosomiasis, CDC Yellow Book",
+    "url": "https://www.cdc.gov/yellow-book/hcp/travel-associated-infections-diseases/schistosomiasis.html"
+  },
+  "cdc-yellow-book-leptospirosis": {
+    "title": "Leptospirosis, CDC Yellow Book",
+    "url": "https://www.cdc.gov/yellow-book/hcp/travel-associated-infections-diseases/leptospirosis.html"
   },
   "doi-10-1001-jamadermatol-2018-3465": {
     "title": "Evaluation of Prevention Interventions for Taxane-Induced Dermatologic Adverse Events: A Systematic Review",
@@ -2326,6 +2342,10 @@
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5731448/",
     "doi": "10.1093/jtm/tax026",
     "pmid": "28521004"
+  },
+  "philhealth-leptospirosis": {
+    "title": "Philippine clinical guidance on leptospirosis",
+    "url": "https://www.philhealth.gov.ph/partners/providers/pdf/Leptospirosis_Policy_Statements.pdf"
   },
   "pmid-10086438": {
     "title": "The rational clinical examination. Is this patient hypovolemic?",

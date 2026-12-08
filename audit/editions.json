@@ -214,6 +214,17 @@
       "knowledge/published/human-factors/verification.json": "e240ffeb722c6e73b46b7c227ef38596a5e329d46a05c9b1191506121fda59ab"
     }
   },
+  "id-lepto-zoonoses": {
+    "status": "needs_physician_review",
+    "manuscript_sha256": "dd4fde0e0488e0daeec498abb08f974475bb5ae1d24c9cceda9ce6aadc5ab6fa",
+    "request": "c747f562e0a24b434514956b6425313bcdaac3eed082a3e11e834a2fc66f1d03",
+    "reading": "4f92f72b4db58a207275eae9ccfbc4b47f4dc899f4592ca25419eb0ff5c0d885",
+    "packet_sha256": "da93e1f9ef09c889de60d15814050fa74274bcd499a6c2460686e83943597666",
+    "comparisons_sha256": "d5b36262c5fd67bb1c5bd09f8c4c2e8e430bc8f7dea8b445273a57c16e5c0a1b",
+    "eligibility_sha256": "9c2fecac6e0bb1c9b2c1710037621815cd8850a3b373e425e948a5da7d0e717b",
+    "whole_chapter_comparisons": 30,
+    "independent_comparisons": 37
+  },
   "lightning-injury": {
     "status": "original_publication",
     "manuscript_sha256": "6e4b653ba4aa2aafa8b0f37ea394be690961b3550df43c1458e6978d9061d01f",

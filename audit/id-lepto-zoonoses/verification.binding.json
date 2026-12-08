@@ -1,0 +1,15 @@
+{
+  "binding_kind": "direct_evaluation",
+  "candidate_bytes_sha256": "dd4fde0e0488e0daeec498abb08f974475bb5ae1d24c9cceda9ce6aadc5ab6fa",
+  "candidate_identity_sha256": "f23c96b586cf995aadf542eec9bd4adfc0a701979993a4b9a2af4b9dc1deea63",
+  "evaluation_input_sha256": "8ed1f99d294731262e2e0cab6db0f03e96138cc01ddd4536445f8a0457e8b218",
+  "evaluation_run": "codex-local/c747f562e0a24b434514956b6425313bcdaac3eed082a3e11e834a2fc66f1d03/98dac6d7e035dd22a5ff77d10546bab9db88d5a04eca896a76d8e2a19361afdf/afb5413ac1a5981f8ca1a89e258872c342f0e3fa12245a1cca5a16c285f9ab4e",
+  "evidence_packet_sha256": "da93e1f9ef09c889de60d15814050fa74274bcd499a6c2460686e83943597666",
+  "record": "verification pair binding",
+  "schema_version": 2,
+  "source_binding_sha256": null,
+  "source_verification_sha256": null,
+  "topic_id": "id-lepto-zoonoses",
+  "verification_context_id": null,
+  "verification_sha256": "d94768e2bf5be288d54fc887e89db199ea865de9cc0cc7f381847aca06a1a9ec"
+}

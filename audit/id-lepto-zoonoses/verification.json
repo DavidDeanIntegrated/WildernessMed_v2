@@ -1,0 +1,21 @@
+{
+  "cost_usd": 0,
+  "criteria_evaluation": null,
+  "critical_errors": [],
+  "deterministic_overrides": [],
+  "guideline_currency_verified": true,
+  "issues": [],
+  "major_errors": [],
+  "minor_errors": [],
+  "model": "session reviewer",
+  "numeric_claims_verified": true,
+  "provider": "codex-session",
+  "publication_allowed": true,
+  "references_verified": true,
+  "request": "c747f562e0a24b434514956b6425313bcdaac3eed082a3e11e834a2fc66f1d03",
+  "response_sha256": "98dac6d7e035dd22a5ff77d10546bab9db88d5a04eca896a76d8e2a19361afdf",
+  "reviewer": "codex-independent-primary-v13-lepto-fresh",
+  "topic_id": "id-lepto-zoonoses",
+  "verdict": "pass",
+  "verification_matrix": null
+}

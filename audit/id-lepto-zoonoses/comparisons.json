@@ -1,0 +1,1120 @@
+{
+  "request": "c747f562e0a24b434514956b6425313bcdaac3eed082a3e11e834a2fc66f1d03",
+  "reading": "4f92f72b4db58a207275eae9ccfbc4b47f4dc899f4592ca25419eb0ff5c0d885",
+  "primary_response_sha256": "98dac6d7e035dd22a5ff77d10546bab9db88d5a04eca896a76d8e2a19361afdf",
+  "instruction_response_sha256": "afb5413ac1a5981f8ca1a89e258872c342f0e3fa12245a1cca5a16c285f9ab4e",
+  "writer": "Codex author for second edition id-lepto-zoonoses",
+  "primary_reader": "codex-independent-primary-v13-lepto-fresh",
+  "independent_reader": "lepto_thirteen_exact-independent-fresh",
+  "frozen_file_sha256": {
+    "candidate.md": "dd4fde0e0488e0daeec498abb08f974475bb5ae1d24c9cceda9ce6aadc5ab6fa",
+    "corpus.txt": "b03302d5a3bec3784f91be2b7adc6649bcbeb3d71f3d3495ccebd6fdaf9cb7d7",
+    "input.md": "8ed1f99d294731262e2e0cab6db0f03e96138cc01ddd4536445f8a0457e8b218",
+    "instructions.md": "05342699d66f8a88381a3580998fc90998a2a59e935a8c5a1e7c00080a424971",
+    "packet.json": "da93e1f9ef09c889de60d15814050fa74274bcd499a6c2460686e83943597666",
+    "response-schema.json": "33014aec539dd53b86af397c0c8c48aec38449ea9bb06bc2b98dd289c0351c65",
+    "review.json": "91cf3b50a8528830e0d513aae90e0829c5710eed60fe265eba60a600ed73bee9"
+  },
+  "sections_examined": [
+    "S01",
+    "S02",
+    "S03",
+    "S04",
+    "S05",
+    "S06",
+    "S07",
+    "S08",
+    "S09",
+    "S10"
+  ],
+  "primary": [
+    {
+      "candidate_quote": "    - text: Start antibiotics as soon as leptospirosis is suspected (CDC Yellow Book).\n        CDC’s clinical overview emphasizes high clinical suspicion. Both advise treating\n        without waiting for test results.",
+      "outcome": "supported",
+      "reason": "L03 and the standalone E02 retain the distinction. CDC Yellow Book Treatment acts on suspicion. CDC Clinical Overview, Treatment, specifies high clinical suspicion. Pending tests delay neither recommendation once its trigger is met. Neither text makes a positive test prerequisite.",
+      "section": "S01",
+      "challenge": "Do both prescribing authorities use the same trigger?",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-leptospirosis",
+          "passage_sha256": "4b0727d104b8ade8ccd037d3713fa2d57d995b3992fcdc25ca838742e414860e"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: Arrange urgent transfer for suspected leptospirosis with major bleeding,\n        respiratory compromise, hypotension, oliguria or altered consciousness. This\n        field judgment reflects the risk of organ failure.",
+      "outcome": "supported",
+      "reason": "L04 records Brazilian referral guidance as current and explicitly identifies urgency as field inference in its evidence_strength. Annex p. 12 directs hospital referral when warning signs are present. CDC travel guidance supplies the adverse prognosis. No transport-time cutoff or formally adopted wilderness protocol appears in E02.",
+      "section": "S01",
+      "challenge": "Is the authority for urgent field transfer distinguished from the hospital referral itself?",
+      "sources": [
+        {
+          "source_id": "br-health-lepto-2026",
+          "passage_sha256": "b7e4423cc3adb14b645939953f7d7a5ccee7cbb95adcd280ac321d69ba5840e0"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: Brazil’s annex refers for hemorrhagic manifestations, including blood-streaked\n        sputum, even without major bleeding. It also lists hypotension and altered\n        consciousness.",
+      "outcome": "supported",
+      "reason": "Yes. Annex 1 p. 12, items 3 through 5, includes hemoptoic sputum, hypotension and altered consciousness. L31 correctly tracks an active Brazilian referral rule. A few streaks of blood alone can meet the criterion, while a cough without blood needs assessment of the other features. The card explicitly includes less than major bleeding.",
+      "section": "S01",
+      "challenge": "Can isolated blood-streaked sputum qualify before major bleeding develops?",
+      "sources": [
+        {
+          "source_id": "br-health-lepto-2026",
+          "passage_sha256": "50596c9f05b04f368c95ae0873c79d2e15cee42917162fba7f7e39d925bb5ee9"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: Refer a suspected case meeting any Brazilian warning criterion. Its respiratory\n        entry groups dyspnea, cough and tachypnea. Its urinary entry covers urinary\n        changes, usually oliguria.",
+      "outcome": "supported",
+      "reason": "E02/L24 preserves urinary changes, usually oliguria. Annex 1 groups three respiratory findings in one item and does not say cough alone is sufficient or that all three are obligatory. Neither reading is imposed on the clinician.",
+      "section": "S01",
+      "challenge": "Is a urinary problem other than oliguria still eligible, and does the chart settle isolated cough?",
+      "sources": [
+        {
+          "source_id": "br-health-lepto-2026",
+          "passage_sha256": "efc84ee25318ea7082507677a29279dbf386e2acfae4ad9dce42541dd0ee21ba"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: In the Brazilian protocol, frequent vomiting, arrhythmias or jaundice\n        also independently warrant hospital referral in a suspected case.",
+      "outcome": "supported",
+      "reason": "Annex 1, items 6–8, has a one-or-more lead-in. L23 retains frequent as the vomiting qualifier. Isolated jaundice qualifies, whereas one emesis alone does not establish the frequent-vomiting criterion.",
+      "section": "S01",
+      "challenge": "Are these independent reasons for referral?",
+      "sources": [
+        {
+          "source_id": "br-health-lepto-2026",
+          "passage_sha256": "d5c36b9f13c8261b61e42c146673f1bff968299d60abad0ca3271ac9a55453be"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: Teach the patient and family the warning signs. Brazil’s pathway schedules\n        return in 24–72 hours for outpatients without warning signs. Seek immediate\n        reassessment for any new warning sign.",
+      "outcome": "supported",
+      "reason": "L26/N12 reflect the Ministry annex p. 12 and §5.6. A stable patient selected for outpatient care returns in 24–72 hours. With a new warning sign at hour 4, the patient returns immediately.",
+      "section": "S01",
+      "challenge": "Does scheduled follow-up override the need for immediate return?",
+      "sources": [
+        {
+          "source_id": "br-health-lepto-2026",
+          "passage_sha256": "b39a2cf6d8593d96c3644bacd4889bbd727a1262d310e7899225f6d55f75020d"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: Entry to Brazil’s annex flowchart 1 combines fever, headache and myalgia\n        with floodwater, mud or sewage contact, or living or working in a risk area,\n        in the 30 days before symptoms.",
+      "outcome": "supported",
+      "reason": "E02 L29/N13 explicitly names annex 1. Exposure, or residence or work in a risk area, is assessed in the 30 days before symptoms. Fever, headache and myalgia are the annex symptom group. E01 separately identifies other ways of raising clinical suspicion. This does not exclude evaluation of a symptomatic traveler reporting only an earlier exposure.",
+      "section": "S01",
+      "challenge": "Does the field card confuse this specific algorithm entry with the overall indication to suspect disease?",
+      "sources": [
+        {
+          "source_id": "br-health-lepto-2026",
+          "passage_sha256": "e93f4d627bc83970008b9ebc868b86a5c9d99140119616f4d0f1b7c76a2763b0"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "**Exposure and illness.** Ask about freshwater or mud exposure, flooding, contact with animal urine, and the dates of exposure and symptom onset. [@cdc-yellow-book-leptospirosis] [@cdc-leptospirosis-clinical] Consider leptospirosis after a compatible exposure when fever accompanies headache, calf or lumbar myalgia, or conjunctival suffusion. The eye sign can be absent. [@cdc-yellow-book-leptospirosis]",
+      "outcome": "supported",
+      "reason": "The CDC travel handbook, Epidemiology and Clinical presentation, supports E01/L01–02 and the field summary. Exposure timing and calf or lumbar myalgia raise suspicion even if the eyes appear normal. No single sign confirms infection.",
+      "section": "S02",
+      "challenge": "Can a febrile paddler lacking the eye sign still enter the differential?",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-leptospirosis",
+          "passage_sha256": "e0b306db5eccc07b84fa5297f1b4d58af0935b9d36ab9b54d352eaa5bf7043f2"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Arrange urgent transfer for suspected leptospirosis with major bleeding, respiratory compromise, hypotension, oliguria or altered consciousness. This field judgment reflects the risk of organ failure. [@br-health-lepto-2026] [@cdc-yellow-book-leptospirosis] Brazil’s annex refers for hemorrhagic manifestations, including blood-streaked sputum, even without major bleeding. It also lists hypotension and altered consciousness. [@br-health-lepto-2026] In the Brazilian protocol, frequent vomiting, arrhythmias or jaundice also independently warrant hospital referral in a suspected case. [@br-health-lepto-2026] Refer a suspected case meeting any Brazilian warning criterion. Its respiratory entry groups dyspnea, cough and tachypnea. Its urinary entry covers urinary changes, usually oliguria. [@br-health-lepto-2026]",
+      "outcome": "supported",
+      "reason": "Comparison with annex 1 p. 12 shows coverage of all eight entries. The named regional criteria are broader than the initial examples of urgent transfer. A patient with blood-streaked sputum or isolated jaundice goes for referral even before major bleeding or circulatory compromise.",
+      "section": "S02",
+      "challenge": "Does the field summary lose any of the eight referral warnings when it prioritizes urgent transfer?",
+      "sources": [
+        {
+          "source_id": "br-health-lepto-2026",
+          "passage_sha256": "0e33860f711b3f50ab91781073365bf16e76b8b47b998270835b068823faccbc"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "**Before and after exposure.** Avoid potentially contaminated freshwater and floodwater. If exposure is unavoidable, wear waterproof protective footwear and clothing and cover cuts with waterproof dressings. [@cdc-yellow-book-leptospirosis] [@cdc-leptospirosis-clinical] For an asymptomatic person after contact with a known or suspected infected animal, CDC advises individual assessment. It has no standard antibiotic post-exposure regimen for this situation. [@cdc-leptospirosis-clinical]",
+      "outcome": "supported",
+      "reason": "L05/L06 and E03 match CDC travel protection against contaminated water and the Clinical Overview PEP paragraph. The healthy person with recent infected-animal contact receives an individual PEP assessment. The febrile, clinically suspected patient is assessed for treatment.",
+      "section": "S02",
+      "challenge": "Are prevention and post-exposure prescribing correctly separated on the field card?",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-leptospirosis",
+          "passage_sha256": "dd951f88e104db5d96193b6f656abc64561a4bfd98058cd3d4b334f8766f84e7"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "A paddler who flips in a flooded river and an aid worker clearing muddy debris can acquire the same infection without sharing food or drinking the water. Infected mammals shed leptospires in urine. Contaminated freshwater or wet soil can contact small breaks in the skin, the conjunctiva or other mucous membranes. Ask whether the traveler submerged their head, swallowed water or spent prolonged periods immersed. An apparently minor abrasion can be more informative than the traveler’s impression of how clean the water looked. [@cdc-yellow-book-leptospirosis] [@cdc-leptospirosis-clinical]",
+      "outcome": "supported",
+      "reason": "CDC Yellow Book, Transmission and Epidemiology, provides mucosal and cutaneous routes in addition to ingestion. Two paddlers, only one of whom swallowed water, can both have relevant exposures.",
+      "section": "S03",
+      "challenge": "Must the patient have swallowed the water?",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-leptospirosis",
+          "passage_sha256": "5e3d67c4689fcad509cb37f80c883ab1d819668793c7224836254ae15dbf5df9"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Record the itinerary against the illness calendar. Illness usually begins 5–14 days after exposure, with a reported incubation range of 2–30 days. [@cdc-yellow-book-leptospirosis] [@cdc-leptospirosis-clinical] Exposure may have ended well before the fever begins. Ask also about animals and body fluids, wet camps, rodents and recent heavy rainfall. The setting raises suspicion without identifying the pathogen. Fever with diarrhea after an adventure race does not by itself establish a drinking-water outbreak or leptospirosis. [@cdc-yellow-book-leptospirosis] [@cdc-leptospirosis-clinical]",
+      "outcome": "supported",
+      "reason": "L07/N01–02 count days from exposure. Day 15 falls outside the usual 5–14 days but inside the reported 2–30 days. The case remains compatible without treating these periods as diagnostic criteria.",
+      "section": "S03",
+      "challenge": "Is the usual incubation window converted to an exclusion threshold?",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-leptospirosis",
+          "passage_sha256": "6e52bdcf5de8ae888f7e0621db3548b3d272d3e61dd00eb345a1b67da3a3fa2f"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "The patient may describe an abrupt febrile illness with severe headache, photophobia, chills or unusually painful calves and lower back. Conjunctival suffusion is a helpful clue when present. Vomiting, abdominal pain and diarrhea can dominate the first history. Ask about cough and breathlessness, check circulation and mental status, and establish whether the person is passing urine. Repeat the examination as the illness evolves. [@cdc-yellow-book-leptospirosis] [@cdc-leptospirosis-clinical]",
+      "outcome": "supported",
+      "reason": "The Yellow Book clinical presentation supports assessment of breathing, mental status and urine output, including monitoring for evolution despite initially nonspecific GI or musculoskeletal symptoms.",
+      "section": "S04",
+      "challenge": "Does an assess-and-repeat examination follow the indicators of severe disease?",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-leptospirosis",
+          "passage_sha256": "8ba0be7b054f34b15fc9cda8e20d4edd85b962936e1fa5cb6d08de8c9b79a024"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "A temporary fall in fever can precede the immune phase. The Yellow Book describes Weil syndrome as renal and liver failure. Jaundice is a separate clinical observation. Pulmonary hemorrhage can be life-threatening. [@cdc-yellow-book-leptospirosis] For a clinician arranging transport, a lower temperature carries little reassurance if the patient is becoming breathless, confused or oliguric. A patient with isolated myalgia and preserved function and another with the same exposure plus hemoptysis have very different transport needs. Pulmonary bleeding may be catastrophic. Older age and respiratory insufficiency, altered mental status or oliguria are adverse prognostic features. [@cdc-yellow-book-leptospirosis]",
+      "outcome": "supported",
+      "reason": "CDC Clinical presentation supports L08. A fall in fever with new oliguria is still concerning. The chapter distinguishes the renal-and-hepatic syndrome from the sign of jaundice and correctly identifies pulmonary bleeding and prognostic features.",
+      "section": "S04",
+      "challenge": "Could defervescence, or the isolated observation of jaundice, obscure dangerous organ dysfunction?",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-leptospirosis",
+          "passage_sha256": "75419d9953fe4e6e4edae807b25c1990b279d603d399ff30903f6320115530d1"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "In a traveler who swam or waded in a schistosomiasis-endemic area, ask about the geographical site and the interval to illness. Acute schistosomiasis can also cause fever, headache, muscle pain and respiratory symptoms. Eosinophilia can be a clue. Freshwater schistosome larvae penetrate skin during swimming or wading, even without a visible abrasion. For suspected schistosomiasis, examination of stool or urine for eggs depends on the species. Travel-associated light infections may shed few eggs. Serology can help, although antibodies do not distinguish old from active infection. CDC advises contacting an infectious diseases or tropical medicine specialist for help with diagnosis and treatment when the practitioner is unfamiliar with managing schistosomiasis. [@cdc-schistosomiasis]",
+      "outcome": "supported",
+      "reason": "CDC Yellow Book Schistosomiasis, Transmission, Clinical presentation, Diagnosis and Treatment support L16–18/L22. Egg examination depends on species and a negative specimen has limited sensitivity in travelers. Old infection may also yield a positive antibody test. Consultation applies to a clinician unfamiliar with management.",
+      "section": "S05",
+      "challenge": "Can light infection, seropositivity and specialist referral be interpreted correctly?",
+      "sources": [
+        {
+          "source_id": "cdc-schistosomiasis",
+          "passage_sha256": "360c2459da47fe520091e12720ad7a84819366c2001a800a9e81f1256e717869"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "A 2012 Philippine policy listed hospital admission criteria for suspected leptospirosis, including unstable vital signs, oliguria, altered mentation, dyspnea and hemoptysis. It also listed jaundice, abdominal pain, nausea, vomiting and diarrhea, meningeal irritation and sepsis. This is a historical regional example.",
+      "outcome": "supported",
+      "reason": "The Philippine payer policy p. 1 lists the historical admission findings, including gastrointestinal symptoms and meningeal signs. The chapter identifies the time and setting, makes no claim of replacement, and does not use the old prophylaxis or dosing rules.",
+      "section": "S05",
+      "challenge": "Is PhilHealth being cited as an applicable current international pathway?",
+      "sources": [
+        {
+          "source_id": "philhealth-leptospirosis",
+          "passage_sha256": "4c2cfbdf1dde4a46f7a4f008982cc5e44840619be173e59c68b582ff481d0e8c"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "The flowchart reproduced in a 2026 Brazilian Ministry of Health technical note addresses acute fever, headache and myalgia with floodwater, mud or sewage exposure, or residence or work in a risk area, in the preceding 30 days. Section 5.6 of the same technical note asks clinicians to consider acute febrile cases with myalgia or flood exposure. The more specific annex entry is no reason to dismiss another clinically compatible case.",
+      "outcome": "supported",
+      "reason": "Annex 1 p. 12 specifies the symptom cluster and 30-day exposure window. Section 5.6 says to consider acute febrile illness with myalgia or flood exposure, especially fever above 38 °C. A patient lacking headache may still warrant assessment under §5.6. L27/L29–30/N13 and the body keep these separate.",
+      "section": "S05",
+      "challenge": "Does the annex entry exclude fever plus myalgia without headache from clinical suspicion?",
+      "sources": [
+        {
+          "source_id": "br-health-lepto-2026",
+          "passage_sha256": "e93f4d627bc83970008b9ebc868b86a5c9d99140119616f4d0f1b7c76a2763b0"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Once on flowchart 1, any warning sign directs hospital referral. Frequent vomiting, arrhythmias or jaundice can each independently trigger referral. The respiratory warning entry lists dyspnea, cough and tachypnea together. The chart does not explicitly specify whether an isolated cough alone meets this entry. As field judgment, promptly reassess a new cough, including breathing effort and the other warning signs, and seek clinical advice if referral is uncertain. A patient who meets a warning criterion should go to hospital. [@br-health-lepto-2026]",
+      "outcome": "supported",
+      "reason": "Annex 1, item 1 groups dyspnea, cough and tachypnea without a within-item operator defining isolated cough. Annex 2 explicitly says cough OR other findings when evaluating respiration after entry into the warning-sign pathway. It does not supply a new external entry rule. L28 preserves this limit. An isolated new dry cough prompts reassessment and advice if uncertain. Add blood-streaked sputum and annex 1 item 3 directly triggers referral.",
+      "section": "S05",
+      "challenge": "Does the source define an isolated dry cough as a standalone referral trigger?",
+      "sources": [
+        {
+          "source_id": "br-health-lepto-2026",
+          "passage_sha256": "0e33860f711b3f50ab91781073365bf16e76b8b47b998270835b068823faccbc"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "In a remote setting, deterioration in breathing, circulation, mentation or urine output warrants urgent transfer to medical care capable of treating organ failure. The field disposition is clinical reasoning based on the patient's needs, available support and transport time. [@philhealth-leptospirosis] [@cdc-yellow-book-leptospirosis]",
+      "outcome": "supported",
+      "reason": "The remote disposition is explicitly reasoned from severity and capabilities. PhilHealth II and CDC Yellow Book describe dangerous respiratory, neurologic and renal signs. Neither measures a time-to-evacuation in wilderness patients.",
+      "section": "S05",
+      "challenge": "Is deterioration a field judgment or a measured mandate for a particular evacuation time?",
+      "sources": [
+        {
+          "source_id": "philhealth-leptospirosis",
+          "passage_sha256": "116c73ed8004ffca1ed71d2f45b78970a0fcc7e93c41d70056fa1b88704e0aae"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "During the first week of illness, whole-blood PCR can help; urine PCR becomes useful after the first week. Send serum as well and obtain paired acute and convalescent specimens when possible. [@cdc-yellow-book-leptospirosis] Early serology may be negative. Sensitivity rises in the second week. Confirm positive IgM screening tests with microscopic agglutination testing. [@cdc-yellow-book-leptospirosis]",
+      "outcome": "supported",
+      "reason": "L09–10/N03–04 match CDC Yellow Book Diagnosis. In the first week collect whole blood for PCR, after that urine PCR can help, with serum and paired samples when possible. Second-week sensitivity is improved, and positive IgM screening calls for MAT. No negative-test exclusion or mandatory delay appears.",
+      "section": "S06",
+      "challenge": "Which sample and confirmatory test apply at the week boundary?",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-leptospirosis",
+          "passage_sha256": "2915cca588e676e152bcd203fcdc82c34538c4a403a5f57763d288527d0466d9"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "A negative early antibody result is weak evidence against leptospirosis in a compatible illness. A positive PCR confirms infection. For a patient with meningitic features, PCR of cerebrospinal fluid can aid diagnosis in a suitably equipped facility. Record the illness day, specimen type, tests already sent, the timing of the first antibiotic and changes in urine output or breathing. This lets the receiving clinician interpret a negative result in the correct window. [@cdc-yellow-book-leptospirosis] [@cdc-leptospirosis-clinical]",
+      "outcome": "supported",
+      "reason": "CDC Diagnosis distinguishes confirmatory positive PCR from early seronegativity. L19 preserves the meningitis indication and the option to test CSF in an appropriate facility. Recording timing, prior treatment and deterioration is a practical handoff application.",
+      "section": "S06",
+      "challenge": "Is an early negative antibody result definitive? Who is eligible for CSF testing?",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-leptospirosis",
+          "passage_sha256": "3beff1d015b68173ed06a8985a51f8b9ee7599c829562adc546e2084095efe67"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "CDC lists doxycycline 100 mg orally twice daily for 7 days for adults with mild disease when doxycycline is suitable. [@cdc-leptospirosis-clinical] This is a treatment regimen for a symptomatic adult. CDC also lists azithromycin, ampicillin and amoxicillin as alternatives for mild symptoms. Assess allergy, pregnancy, age, oral tolerance and the ability to obtain reassessment when selecting a regimen. Children require pediatric prescribing. Adult doses cannot simply be transferred to a smaller patient. The cited sources provide clinical guidance; they do not determine the labeling or suitability of a specific product for an individual. [@cdc-leptospirosis-clinical] [@cdc-yellow-book-leptospirosis]",
+      "outcome": "supported",
+      "reason": "CDC Clinical Overview, Mild symptoms, supports L11/L20/N05–06. Mild illness in a suitable adult receives oral doxycycline 100 mg twice daily for seven days. A child receives pediatric prescribing and a patient with contraindication can receive a listed alternative. The chapter makes no regulatory approval claim.",
+      "section": "S07",
+      "challenge": "Which drug, amount, frequency, duration and population does the CDC recommend?",
+      "sources": [
+        {
+          "source_id": "cdc-leptospirosis-clinical",
+          "passage_sha256": "814fea40f0d84e7f108690fddd6de51134871c2872d1d7b4ff1ddba15ad790a0"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For an adult with severe leptospirosis, CDC lists IV penicillin 1.5 million units IV every 6 hours as first choice, or ceftriaxone 1 g IV every 24 hours. [@cdc-leptospirosis-clinical] Use pediatric prescribing guidance for children with severe disease. The fixed adult IV regimens above cannot be used as pediatric dosing instructions.",
+      "outcome": "supported",
+      "reason": "L12/N07–10 match CDC Clinical Overview, Severe disease. IV penicillin 1.5 million units every six hours is first choice. Ceftriaxone 1 g IV every 24 hours is an alternative. No severe-course duration or pediatric weight-based dose is supplied in that CDC heading, and the chapter supplies neither.",
+      "section": "S07",
+      "challenge": "Does the severe treatment instruction preserve first choice, alternative, route and units?",
+      "sources": [
+        {
+          "source_id": "cdc-leptospirosis-clinical",
+          "passage_sha256": "03d397b4322b1077fe12854d791eb6919ee050089f70fa6ae874646a05298d0e"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Severe disease may require IV fluids and electrolyte replacement, renal replacement for oliguric renal failure or ventilatory support for respiratory failure. The need for those capabilities drives transfer even if a first antibiotic dose is available at camp. Handoff should distinguish the antibiotic already given from the support still needed on arrival. [@cdc-yellow-book-leptospirosis] [@cdc-leptospirosis-clinical]",
+      "outcome": "supported",
+      "reason": "CDC Yellow Book Treatment describes the indicated capabilities. A stable mild case and a patient with respiratory failure have different support needs even if both have received antibiotics. There is no claim that all severe cases automatically receive dialysis, fluids or ventilation.",
+      "section": "S07",
+      "challenge": "Can an initial dose at camp substitute for transfer for organ support?",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-leptospirosis",
+          "passage_sha256": "cf6af8212f64c6293f22d1fb93f1b54419d3e555f8a8b5c70d16afaa265062d7"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Fever, headache and myalgia can occur during the first 24 hours after starting antibiotics as a Jarisch–Herxheimer reaction. [@cdc-yellow-book-leptospirosis] Do not attribute every deterioration after treatment to that reaction. New pulmonary bleeding, impaired ventilation, oliguria or shock still requires urgent management and transport. This field inference follows from the complications CDC describes, including in a patient whose fever had briefly improved. [@cdc-yellow-book-leptospirosis] [@cdc-leptospirosis-clinical]",
+      "outcome": "supported",
+      "reason": "L13/N11 derive from CDC Yellow Book Treatment. Time starts with the first antibiotic. Fever after treatment is compatible with the reaction. Add hemorrhage or shock and urgent reassessment and transfer remain necessary irrespective of timing.",
+      "section": "S07",
+      "challenge": "Can new shock or bleeding during the first treatment day be dismissed as a drug reaction?",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-leptospirosis",
+          "passage_sha256": "842e70a9b0073f0bd446f0f05ad02f103b278ad0eb63a8089c6478674dce2d6f"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Counsel the team on exposure routes before travel. Boil or chemically treat potentially contaminated drinking water, protect open skin and wear waterproof protective clothing and footwear, particularly after flooding. Treating the water in a bottle does not protect eyes or abraded skin during a swim. If risk cannot be controlled during a planned water activity, changing the activity reduces exposure. [@cdc-yellow-book-leptospirosis] [@cdc-leptospirosis-clinical]",
+      "outcome": "supported",
+      "reason": "CDC Yellow Book Prevention directly supports L05/L21 and both exposure controls. Boiling or chemical treatment addresses consumption. Mucosal contact during swimming remains an independent exposure.",
+      "section": "S08",
+      "challenge": "Does treatment of drinking water protect the rest of the expedition exposure?",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-leptospirosis",
+          "passage_sha256": "dd951f88e104db5d96193b6f656abc64561a4bfd98058cd3d4b334f8766f84e7"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "The Yellow Book describes possible weekly pre-exposure doxycycline for selected adults at high risk during short exposures. The evidence is limited. [@cdc-yellow-book-leptospirosis] That is a decision before a predictable short high-risk exposure. It does not prescribe the same course for an asymptomatic person who later reports animal contact. For an asymptomatic person after contact with a known or suspected infected animal, CDC advises individual assessment. It has no standard antibiotic post-exposure regimen for this situation. [@cdc-leptospirosis-clinical] A symptomatic traveler with high clinical suspicion enters the treatment pathway.",
+      "outcome": "supported",
+      "reason": "L14 matches the limited evidence for a discretionary weekly pre-exposure course in selected adults during short high-risk exposures. CDC Clinical Overview PEP concerns asymptomatic animal contacts and is individualized. When symptoms and high suspicion develop, its Treatment section recommends prompt empiric therapy.",
+      "section": "S08",
+      "challenge": "Is prophylaxis implied to be routine after exposure or applicable to an ill patient?",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-leptospirosis",
+          "passage_sha256": "b8229b7c350b764874fedaafa52e90cc2c5279c7942fbd0894794e9e453c8728"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Explain the warning signs to the patient and family. Seek immediate reassessment if any develops. For cases it manages as outpatients without warning signs, the Brazilian pathway schedules return in 24–72 hours. [@br-health-lepto-2026]",
+      "outcome": "supported",
+      "reason": "L25, L26 and N12 correspond to Brazilian §5.6 and annex 1 p. 12. Scheduled review applies only to patients managed as outpatients without warning signs. A new warning sign before the appointment requires immediate reassessment.",
+      "section": "S08",
+      "challenge": "Does the appointment delay assessment after a new warning sign?",
+      "sources": [
+        {
+          "source_id": "br-health-lepto-2026",
+          "passage_sha256": "3427ad3df2943f74904683f39441f3bddeed95eef4fa2623b4cc00fddddee6ec"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "The individual risk after a particular crossing cannot be calculated from the appearance of the water. CDC describes incomplete reporting and limited diagnostic access in many countries. A prevention conversation is therefore more useful when it considers the duration and type of contact, vulnerable skin, ability to protect against exposure and access to early treatment. The water exposure is also a reason to keep other travel-associated causes of fever under consideration. The sources here address leptospirosis in particular. [@cdc-yellow-book-leptospirosis] [@cdc-leptospirosis-clinical]",
+      "outcome": "supported",
+      "reason": "CDC travel handbook Epidemiology and Clinical Overview Disease trends describe limitations in surveillance. The prose avoids a quantitative personal estimate, distinguishes exposure from diagnosis and makes no evidence-grade claim.",
+      "section": "S09",
+      "challenge": "Can appearance of the water or country incidence determine individual risk?",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-leptospirosis",
+          "passage_sha256": "f4da4fe3fe3e0e52a9f2dfcea3604e75a741120d64f56b7f9b37dafd296acfe5"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "- **br-health-lepto-2026** — Ministério da Saúde, Brazil. Nota Técnica Conjunta Nº 354/2026. Referral guidance and annexed clinical flowcharts.",
+      "outcome": "supported",
+      "reason": "The Ministry document title is Nº 354/2026. Section 5.6 directs clinicians to the appended flowcharts. They retain their April 2014 imprint, so their reproduction in the 2026 document supports contemporary regional use without a claim that 2026 created the criteria. Other references match the two CDC leptospirosis documents, CDC travel guidance on schistosomiasis and the 2012 Philippine policy.",
+      "section": "S10",
+      "challenge": "Does the cited 2026 document actually incorporate a previously issued annex?",
+      "sources": [
+        {
+          "source_id": "br-health-lepto-2026",
+          "passage_sha256": "ec6ed4c9e998d565cae6877537b9baf7e5faec7b15c04fd78c42ee43edf85d86"
+        }
+      ]
+    }
+  ],
+  "independent": [
+    {
+      "candidate_quote": "**Exposure and illness.** Ask about freshwater or mud exposure, flooding, contact with animal urine, and the dates of exposure and symptom onset. [@cdc-yellow-book-leptospirosis] [@cdc-leptospirosis-clinical] Consider leptospirosis after a compatible exposure when fever accompanies headache, calf or lumbar myalgia, or conjunctival suffusion. The eye sign can be absent. [@cdc-yellow-book-leptospirosis]",
+      "outcome": "supported",
+      "reason": "After flood exposure, febrile calf myalgia is compatible even with normal eyes. The exposure interval and characteristic, inconstant signs justify considering the illness.",
+      "id": "card-exposure",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-leptospirosis",
+          "passage_sha256": "4d60e3685884ee7af59f69d05c093262ebf5d0179fe69e66c4b66bac3e29885b"
+        },
+        {
+          "source_id": "cdc-yellow-book-leptospirosis",
+          "passage_sha256": "6e52bdcf5de8ae888f7e0621db3548b3d272d3e61dd00eb345a1b67da3a3fa2f"
+        },
+        {
+          "source_id": "cdc-yellow-book-leptospirosis",
+          "passage_sha256": "8ba0be7b054f34b15fc9cda8e20d4edd85b962936e1fa5cb6d08de8c9b79a024"
+        },
+        {
+          "source_id": "cdc-leptospirosis-clinical",
+          "passage_sha256": "fbc6a640ca7cf1f5aaa318d552195e18205546ed00d6b1fee890880e45c1e939"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "**Treatment and evacuation.** Entry to Brazil’s annex flowchart 1 combines fever, headache and myalgia with floodwater, mud or sewage contact, or living or working in a risk area, in the 30 days before symptoms.",
+      "outcome": "supported",
+      "reason": "In the annex, the acute symptom triad is joined to an epidemiologic criterion. A resident or worker in a risk area qualifies without recalling direct water contact. A person with fever and flood exposure alone can still warrant clinical suspicion under section 5.6. The sentence expressly describes annex entry.",
+      "id": "card-annex-entry",
+      "sources": [
+        {
+          "source_id": "br-health-lepto-2026",
+          "passage_sha256": "e93f4d627bc83970008b9ebc868b86a5c9d99140119616f4d0f1b7c76a2763b0"
+        },
+        {
+          "source_id": "br-health-lepto-2026",
+          "passage_sha256": "68f5714d2234cb950eef7471390b5dd04289b4bf8f05b0da6b6b2fb483d8ed0b"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Start antibiotics as soon as leptospirosis is suspected (CDC Yellow Book). CDC’s clinical overview emphasizes high clinical suspicion. Both advise treating without waiting for test results.",
+      "outcome": "supported",
+      "reason": "A symptomatic traveler with suspected disease may be treated before testing under the Yellow Book. The clinical overview specifically directs immediate treatment for high suspicion. Neither passage requires confirmation. The card attributes the thresholds separately.",
+      "id": "card-empiric",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-leptospirosis",
+          "passage_sha256": "4b0727d104b8ade8ccd037d3713fa2d57d995b3992fcdc25ca838742e414860e"
+        },
+        {
+          "source_id": "cdc-leptospirosis-clinical",
+          "passage_sha256": "e8949c553966dbaa743c778fc971aa971b09d3bae531934314aade895b8a4c55"
+        },
+        {
+          "source_id": "cdc-leptospirosis-clinical",
+          "passage_sha256": "3a0981b18772116808582d7a1375c78f19dfb6d6d2b063498ae17fef28fa6f60"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Arrange urgent transfer for suspected leptospirosis with major bleeding, respiratory compromise, hypotension, oliguria or altered consciousness. This field judgment reflects the risk of organ failure.",
+      "outcome": "supported",
+      "reason": "For a hypotensive or oliguric suspected case in the field, arrange urgent transfer. Brazil sends warning-sign cases to a referral hospital. CDC describes organ dysfunction and poor prognosis. Transfer urgency is an identified field inference and this list does not impose a minimum bleed volume for the annex.",
+      "id": "card-transfer",
+      "sources": [
+        {
+          "source_id": "br-health-lepto-2026",
+          "passage_sha256": "0e33860f711b3f50ab91781073365bf16e76b8b47b998270835b068823faccbc"
+        },
+        {
+          "source_id": "br-health-lepto-2026",
+          "passage_sha256": "c617d2b3515cfbadcb6d90e823d5654e9d767a15cc57f5c6a96d9590f6ae9661"
+        },
+        {
+          "source_id": "cdc-yellow-book-leptospirosis",
+          "passage_sha256": "05a911ba7e6d6d37c0ca1891673ccf6c0089905a57a0173ec1885130bda80ee6"
+        },
+        {
+          "source_id": "cdc-yellow-book-leptospirosis",
+          "passage_sha256": "31324eeff16e6b2cef39a07bde3bc039e57d866a7b5707a5d6479f011af5fab8"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Brazil’s annex flowchart 1 combines fever, headache and myalgia with floodwater, mud or sewage contact, or living or working in a risk area, in the 30 days before symptoms. [@br-health-lepto-2026] Start antibiotics as soon as leptospirosis is suspected (CDC Yellow Book). CDC’s clinical overview emphasizes high clinical suspicion. Both advise treating without waiting for test results. [@cdc-leptospirosis-clinical] [@cdc-yellow-book-leptospirosis] Arrange urgent transfer for suspected leptospirosis with major bleeding, respiratory compromise, hypotension, oliguria or altered consciousness.",
+      "outcome": "supported",
+      "reason": "Blood-streaked sputum qualifies as a hemorrhagic sign even with normal blood pressure. The referral branch also covers hypotension or altered consciousness.",
+      "id": "card-bleeding",
+      "sources": [
+        {
+          "source_id": "br-health-lepto-2026",
+          "passage_sha256": "b7e4423cc3adb14b645939953f7d7a5ccee7cbb95adcd280ac321d69ba5840e0"
+        },
+        {
+          "source_id": "br-health-lepto-2026",
+          "passage_sha256": "c617d2b3515cfbadcb6d90e823d5654e9d767a15cc57f5c6a96d9590f6ae9661"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "In the Brazilian protocol, frequent vomiting, arrhythmias or jaundice also independently warrant hospital referral in a suspected case.",
+      "outcome": "supported",
+      "reason": "On the Brazilian pathway isolated jaundice, arrhythmia or frequent vomiting is sufficient. The chapter preserves the frequency qualifier on vomiting.",
+      "id": "card-emesis",
+      "sources": [
+        {
+          "source_id": "br-health-lepto-2026",
+          "passage_sha256": "1de45bd557917645f49b24cdd6a3b7ba7c332594b0d426f244c1bef8173a36f2"
+        },
+        {
+          "source_id": "br-health-lepto-2026",
+          "passage_sha256": "c617d2b3515cfbadcb6d90e823d5654e9d767a15cc57f5c6a96d9590f6ae9661"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Refer a suspected case meeting any Brazilian warning criterion. Its respiratory entry groups dyspnea, cough and tachypnea. Its urinary entry covers urinary changes, usually oliguria. [@br-health-lepto-2026]",
+      "outcome": "supported",
+      "reason": "A urinary change other than oliguria may meet the urinary entry. The first respiratory item contains three terms in one numbered item. The card does not impose an all-three requirement. The separate respiratory assessment after identification of a warning sign explicitly uses alternatives.",
+      "id": "card-warning-entries",
+      "sources": [
+        {
+          "source_id": "br-health-lepto-2026",
+          "passage_sha256": "0e33860f711b3f50ab91781073365bf16e76b8b47b998270835b068823faccbc"
+        },
+        {
+          "source_id": "br-health-lepto-2026",
+          "passage_sha256": "c617d2b3515cfbadcb6d90e823d5654e9d767a15cc57f5c6a96d9590f6ae9661"
+        },
+        {
+          "source_id": "br-health-lepto-2026",
+          "passage_sha256": "6fd4b25fe07b4a5a7043497716cb93a0bdef412346aca8297ae5f92d4b6a1536"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "**Before and after exposure.** Avoid potentially contaminated freshwater and floodwater. If exposure is unavoidable, wear waterproof protective footwear and clothing and cover cuts with waterproof dressings.",
+      "outcome": "supported",
+      "reason": "A flood worker who cannot avoid the water should protect skin and feet and cover cuts. CDC recommends avoidance when feasible.",
+      "id": "card-avoidance",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-leptospirosis",
+          "passage_sha256": "dd951f88e104db5d96193b6f656abc64561a4bfd98058cd3d4b334f8766f84e7"
+        },
+        {
+          "source_id": "cdc-leptospirosis-clinical",
+          "passage_sha256": "6aaea12ef1d61b8931d7f190eb8093c7b2421b15ee038b44c1c03150a96f2422"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For an asymptomatic person after contact with a known or suspected infected animal, CDC advises individual assessment. It has no standard antibiotic post-exposure regimen for this situation. [@cdc-leptospirosis-clinical]",
+      "outcome": "supported",
+      "reason": "An asymptomatic person who handled a possibly infected animal and their clinician decide individually whether to offer antibiotics. The absence of a standard regimen does not prohibit prophylaxis.",
+      "id": "card-animal-pep",
+      "sources": [
+        {
+          "source_id": "cdc-leptospirosis-clinical",
+          "passage_sha256": "5bd2646e958572faf01bc6d1e815235d7ae508df6ea043c1e7123ad6e9d1324b"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Teach the patient and family the warning signs. Brazil’s pathway schedules return in 24–72 hours for outpatients without warning signs. Seek immediate reassessment for any new warning sign. [@br-health-lepto-2026]",
+      "outcome": "supported",
+      "reason": "For a Brazilian pathway outpatient without warning signs schedule a 24–72-hour visit. If jaundice appears that evening, the patient or family seeks immediate care and the hospital-referral branch applies.",
+      "id": "card-return",
+      "sources": [
+        {
+          "source_id": "br-health-lepto-2026",
+          "passage_sha256": "0a4ee1fd83fe2d34e711e0ff8de287ee5fd4412d9f30c3cda5aee6ae4faebd65"
+        },
+        {
+          "source_id": "br-health-lepto-2026",
+          "passage_sha256": "b39a2cf6d8593d96c3644bacd4889bbd727a1262d310e7899225f6d55f75020d"
+        },
+        {
+          "source_id": "br-health-lepto-2026",
+          "passage_sha256": "0e33860f711b3f50ab91781073365bf16e76b8b47b998270835b068823faccbc"
+        },
+        {
+          "source_id": "br-health-lepto-2026",
+          "passage_sha256": "c617d2b3515cfbadcb6d90e823d5654e9d767a15cc57f5c6a96d9590f6ae9661"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Ask about cough and breathlessness, check circulation and mental status, and establish whether the person is passing urine. Repeat the examination as the illness evolves. [@cdc-yellow-book-leptospirosis] [@cdc-leptospirosis-clinical]",
+      "outcome": "supported",
+      "reason": "In a newly breathless febrile paddler, reassess circulation, mentation, breathing and urine output because worsening can signal severe disease. Re-examination follows the course of illness.",
+      "id": "field-monitor",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-leptospirosis",
+          "passage_sha256": "31324eeff16e6b2cef39a07bde3bc039e57d866a7b5707a5d6479f011af5fab8"
+        },
+        {
+          "source_id": "cdc-yellow-book-leptospirosis",
+          "passage_sha256": "05a911ba7e6d6d37c0ca1891673ccf6c0089905a57a0173ec1885130bda80ee6"
+        },
+        {
+          "source_id": "br-health-lepto-2026",
+          "passage_sha256": "4c9dd3f5f828c535b67f06a970fe4d4bd762a76373a0145919f8ab4b2e565cd5"
+        },
+        {
+          "source_id": "br-health-lepto-2026",
+          "passage_sha256": "516816a02dea7e570c2c78dc598a0b64ec21be52b209891d5c50aac19d5ca323"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "A temporary fall in fever can precede the immune phase. The Yellow Book describes Weil syndrome as renal and liver failure. Jaundice is a separate clinical observation. Pulmonary hemorrhage can be life-threatening. [@cdc-yellow-book-leptospirosis] For a clinician arranging transport, a lower temperature carries little reassurance if the patient is becoming breathless, confused or oliguric. A patient with isolated myalgia and preserved function and another with the same exposure plus hemoptysis have very different transport needs. Pulmonary bleeding may be catastrophic. Older age and respiratory insufficiency, altered mental status or oliguria are adverse prognostic features. [@cdc-yellow-book-leptospirosis]",
+      "outcome": "supported",
+      "reason": "A fall in temperature with new hemoptysis or diminished urine output still warrants urgent transport assessment. Severe illness can be biphasic, and pulmonary hemorrhage or organ failure can be fatal. Isolated myalgia has a different risk profile.",
+      "id": "transient-defervescence",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-leptospirosis",
+          "passage_sha256": "75419d9953fe4e6e4edae807b25c1990b279d603d399ff30903f6320115530d1"
+        },
+        {
+          "source_id": "cdc-yellow-book-leptospirosis",
+          "passage_sha256": "31324eeff16e6b2cef39a07bde3bc039e57d866a7b5707a5d6479f011af5fab8"
+        },
+        {
+          "source_id": "cdc-yellow-book-leptospirosis",
+          "passage_sha256": "c2c9e30a4c5b98226fdde171112c94480ccac641017a829af75e0b5edef3710a"
+        },
+        {
+          "source_id": "cdc-yellow-book-leptospirosis",
+          "passage_sha256": "05a911ba7e6d6d37c0ca1891673ccf6c0089905a57a0173ec1885130bda80ee6"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For suspected schistosomiasis, examination of stool or urine for eggs depends on the species. Travel-associated light infections may shed few eggs. Serology can help, although antibodies do not distinguish old from active infection.",
+      "outcome": "supported",
+      "reason": "After endemic freshwater exposure, stool or urine testing depends on species, and sparse egg shedding can make antibody testing useful. A traveler with an old infection can remain seropositive.",
+      "id": "schisto-testing",
+      "sources": [
+        {
+          "source_id": "cdc-schistosomiasis",
+          "passage_sha256": "fa8538ed813936bced9f1cd7c553a6f4258f2ced5bb79b088be4fcaa084cca6d"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "CDC advises contacting an infectious diseases or tropical medicine specialist for help with diagnosis and treatment when the practitioner is unfamiliar with managing schistosomiasis. [@cdc-schistosomiasis]",
+      "outcome": "supported",
+      "reason": "A clinician unfamiliar with schistosomiasis should consult a specialist about both diagnosis and treatment. The source conditions consultation on clinician experience.",
+      "id": "schisto-consult",
+      "sources": [
+        {
+          "source_id": "cdc-schistosomiasis",
+          "passage_sha256": "cca171de30d4cedb3a23d274aa412c09cb1d2b0797c549e0b27c3d746d480524"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "A 2012 Philippine policy listed hospital admission criteria for suspected leptospirosis, including unstable vital signs, oliguria, altered mentation, dyspnea and hemoptysis. It also listed jaundice, abdominal pain, nausea, vomiting and diarrhea, meningeal irritation and sepsis. This is a historical regional example.",
+      "outcome": "supported",
+      "reason": "For a suspected case with hemoptysis the Philippine policy prefers healthcare/hospital management. Its admission list also includes abdominal pain and a combined nausea, vomiting and diarrhea entry. The candidate accurately reports this historical list without treating every episode of nausea as an unconditional modern admission mandate.",
+      "id": "philippine-admission",
+      "sources": [
+        {
+          "source_id": "philhealth-leptospirosis",
+          "passage_sha256": "6a19befdfa10ef91bd1574823973b2aebb61f9d9b077c0c0b71973e099aa7d7d"
+        },
+        {
+          "source_id": "philhealth-leptospirosis",
+          "passage_sha256": "675b74b141786f3f1eea0595841c4f459c5901a5eaa277e7d377d440fb6ff9de"
+        },
+        {
+          "source_id": "philhealth-leptospirosis",
+          "passage_sha256": "e7f103b39dbea38619682581bbd7e9cd4171153ea083c09c7a219bb5878e8321"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "The flowchart reproduced in a 2026 Brazilian Ministry of Health technical note addresses acute fever, headache and myalgia with floodwater, mud or sewage exposure, or residence or work in a risk area, in the preceding 30 days. Section 5.6 of the same technical note asks clinicians to consider acute febrile cases with myalgia or flood exposure. The more specific annex entry is no reason to dismiss another clinically compatible case.",
+      "outcome": "supported",
+      "reason": "In the southern/southeastern Brazilian flood response, the annex combines the symptom triad with exposure or risk-area residence/work, whereas section 5.6 invites consideration for acute fever with myalgia or flood exposure. A patient without headache can still warrant assessment. The chapter makes neither definition a universal exclusion.",
+      "id": "main-annex-entry",
+      "sources": [
+        {
+          "source_id": "br-health-lepto-2026",
+          "passage_sha256": "e93f4d627bc83970008b9ebc868b86a5c9d99140119616f4d0f1b7c76a2763b0"
+        },
+        {
+          "source_id": "br-health-lepto-2026",
+          "passage_sha256": "68f5714d2234cb950eef7471390b5dd04289b4bf8f05b0da6b6b2fb483d8ed0b"
+        },
+        {
+          "source_id": "br-health-lepto-2026",
+          "passage_sha256": "4af7f61817c7dbbc72545b40c67c640591f7daed71fa23ad652e69e5d2f690c0"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Once on flowchart 1, any warning sign directs hospital referral. Frequent vomiting, arrhythmias or jaundice can each independently trigger referral.",
+      "outcome": "supported",
+      "reason": "A suspected case on the flowchart with only frequent vomiting goes to hospital. Referral does not depend on another sign.",
+      "id": "main-warning-referral",
+      "sources": [
+        {
+          "source_id": "br-health-lepto-2026",
+          "passage_sha256": "0e33860f711b3f50ab91781073365bf16e76b8b47b998270835b068823faccbc"
+        },
+        {
+          "source_id": "br-health-lepto-2026",
+          "passage_sha256": "c617d2b3515cfbadcb6d90e823d5654e9d767a15cc57f5c6a96d9590f6ae9661"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "The respiratory warning entry lists dyspnea, cough and tachypnea together. The chart does not explicitly specify whether an isolated cough alone meets this entry. As field judgment, promptly reassess a new cough, including breathing effort and the other warning signs, and seek clinical advice if referral is uncertain. A patient who meets a warning criterion should go to hospital.",
+      "outcome": "supported",
+      "reason": "For an isolated new cough on flowchart 1, the numbered entry groups three findings without defining cough alone as sufficient or requiring all three. Flowchart 2 explicitly lists cough as an alternative during assessment of patients already presenting with warning signs. The chapter calls for prompt reassessment and clinical advice when uncertain and still refers anyone meeting a warning criterion. The exact cough-only referral threshold is undetermined.",
+      "id": "isolated-cough",
+      "sources": [
+        {
+          "source_id": "br-health-lepto-2026",
+          "passage_sha256": "efc84ee25318ea7082507677a29279dbf386e2acfae4ad9dce42541dd0ee21ba"
+        },
+        {
+          "source_id": "br-health-lepto-2026",
+          "passage_sha256": "c617d2b3515cfbadcb6d90e823d5654e9d767a15cc57f5c6a96d9590f6ae9661"
+        },
+        {
+          "source_id": "br-health-lepto-2026",
+          "passage_sha256": "5ad9ef8fbe18b6b8b15337fbb637b79626bd63be792d6a1ac2f4d53c2eb974ca"
+        },
+        {
+          "source_id": "br-health-lepto-2026",
+          "passage_sha256": "37119573d24f89ef9ea6a48553d567ca7e3138c0cf7edbcc30debc806d500d9c"
+        },
+        {
+          "source_id": "br-health-lepto-2026",
+          "passage_sha256": "6fd4b25fe07b4a5a7043497716cb93a0bdef412346aca8297ae5f92d4b6a1536"
+        },
+        {
+          "source_id": "cdc-yellow-book-leptospirosis",
+          "passage_sha256": "05a911ba7e6d6d37c0ca1891673ccf6c0089905a57a0173ec1885130bda80ee6"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "In a remote setting, deterioration in breathing, circulation, mentation or urine output warrants urgent transfer to medical care capable of treating organ failure. The field disposition is clinical reasoning based on the patient's needs, available support and transport time. [@philhealth-leptospirosis] [@cdc-yellow-book-leptospirosis]",
+      "outcome": "supported",
+      "reason": "A worsening oliguric or hypoxic patient needs access to organ support. Philippine guidance prefers hospital care and CDC describes potential dialysis and ventilation. Expedition urgency and destination are explicitly clinical judgments.",
+      "id": "field-hospital-capability",
+      "sources": [
+        {
+          "source_id": "philhealth-leptospirosis",
+          "passage_sha256": "6a19befdfa10ef91bd1574823973b2aebb61f9d9b077c0c0b71973e099aa7d7d"
+        },
+        {
+          "source_id": "cdc-yellow-book-leptospirosis",
+          "passage_sha256": "31324eeff16e6b2cef39a07bde3bc039e57d866a7b5707a5d6479f011af5fab8"
+        },
+        {
+          "source_id": "cdc-yellow-book-leptospirosis",
+          "passage_sha256": "05a911ba7e6d6d37c0ca1891673ccf6c0089905a57a0173ec1885130bda80ee6"
+        },
+        {
+          "source_id": "cdc-yellow-book-leptospirosis",
+          "passage_sha256": "cf6af8212f64c6293f22d1fb93f1b54419d3e555f8a8b5c70d16afaa265062d7"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "During the first week of illness, whole-blood PCR can help; urine PCR becomes useful after the first week. Send serum as well and obtain paired acute and convalescent specimens when possible.",
+      "outcome": "supported",
+      "reason": "For day 3 illness prefer whole-blood PCR, and after the first week consider urine PCR. Serum and paired specimens when feasible improve diagnostic assessment.",
+      "id": "specimen-choice",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-leptospirosis",
+          "passage_sha256": "5b52193db49582e6be5acd0bf2f4d5d9364b1bd83cfefc0ed4cd12e88c1f4b32"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Early serology may be negative. Sensitivity rises in the second week. Confirm positive IgM screening tests with microscopic agglutination testing.",
+      "outcome": "supported",
+      "reason": "Confirm a positive screening IgM with MAT. At day 3 serology can still be negative, so relying on a negative result to withhold treatment would misread the test window.",
+      "id": "serology-confirmation",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-leptospirosis",
+          "passage_sha256": "4842992d9f491d68c0f07f35d7f1d63634b028fc6993301e96af91392b022ba6"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "A negative early antibody result is weak evidence against leptospirosis in a compatible illness. A positive PCR confirms infection. For a patient with meningitic features, PCR of cerebrospinal fluid can aid diagnosis in a suitably equipped facility.",
+      "outcome": "supported",
+      "reason": "In a traveler with meningitic features, CSF PCR is an available diagnostic option in an equipped facility. A positive PCR confirms infection while an early negative antibody test is weak evidence against it.",
+      "id": "pcr-interpretation",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-leptospirosis",
+          "passage_sha256": "59dd5e3a521a310477e1a95ade45401220dac78c67700056db0de1f330a1bc6c"
+        },
+        {
+          "source_id": "cdc-yellow-book-leptospirosis",
+          "passage_sha256": "53fc41d888ffbeafbb1391085b469456c1dd4db3abdf4eee5451f77894b16d77"
+        },
+        {
+          "source_id": "cdc-yellow-book-leptospirosis",
+          "passage_sha256": "57a8c00ba98b7c0f3aa7154bcbc13c3702e7079297b1de36bfc7fbc9c1d317fa"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Record the illness day, specimen type, tests already sent, the timing of the first antibiotic and changes in urine output or breathing. This lets the receiving clinician interpret a negative result in the correct window. [@cdc-yellow-book-leptospirosis] [@cdc-leptospirosis-clinical]",
+      "outcome": "supported",
+      "reason": "Record a day-3 blood draw and first treatment time along with changing breathing or urine output. Illness day affects test interpretation and deterioration affects transport. The documentation list is a field handoff inference.",
+      "id": "diagnostic-handoff",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-leptospirosis",
+          "passage_sha256": "2915cca588e676e152bcd203fcdc82c34538c4a403a5f57763d288527d0466d9"
+        },
+        {
+          "source_id": "cdc-leptospirosis-clinical",
+          "passage_sha256": "3275b3115f077ac0677a3bb1e13441198165f3729751275ee3a71d3397f47363"
+        },
+        {
+          "source_id": "br-health-lepto-2026",
+          "passage_sha256": "b4af5cc97b84ab6fc2e64216199e6739741df3350ae55fb38c967f2baae3a75c"
+        },
+        {
+          "source_id": "cdc-yellow-book-leptospirosis",
+          "passage_sha256": "05a911ba7e6d6d37c0ca1891673ccf6c0089905a57a0173ec1885130bda80ee6"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Start antibiotics as soon as leptospirosis is suspected (CDC Yellow Book). CDC’s clinical overview emphasizes high clinical suspicion. Both advise treating without waiting for test results.",
+      "outcome": "supported",
+      "reason": "The Yellow Book starts antibiotics on suspicion; the clinical overview explicitly directs this in high clinical suspicion. For a high-suspicion patient both start now regardless of test turnaround. Neither authority requires the Brazilian annex triad before treatment.",
+      "id": "chapter-empiric",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-leptospirosis",
+          "passage_sha256": "4b0727d104b8ade8ccd037d3713fa2d57d995b3992fcdc25ca838742e414860e"
+        },
+        {
+          "source_id": "cdc-leptospirosis-clinical",
+          "passage_sha256": "e8949c553966dbaa743c778fc971aa971b09d3bae531934314aade895b8a4c55"
+        },
+        {
+          "source_id": "cdc-leptospirosis-clinical",
+          "passage_sha256": "3a0981b18772116808582d7a1375c78f19dfb6d6d2b063498ae17fef28fa6f60"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "CDC lists doxycycline 100 mg orally twice daily for 7 days for adults with mild disease when doxycycline is suitable. [@cdc-leptospirosis-clinical] This is a treatment regimen for a symptomatic adult.",
+      "outcome": "supported",
+      "reason": "For a symptomatic adult with mild disease and no contraindication the oral dose, interval and seven-day course agree with the CDC overview. This is treatment, outside the asymptomatic contact pathway.",
+      "id": "mild-adult",
+      "sources": [
+        {
+          "source_id": "cdc-leptospirosis-clinical",
+          "passage_sha256": "e8a63458b7d14c6774c35ead2fe6c13fb4a91a8b440caef8b8f5a18038b9eb64"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "CDC also lists azithromycin, ampicillin and amoxicillin as alternatives for mild symptoms. Assess allergy, pregnancy, age, oral tolerance and the ability to obtain reassessment when selecting a regimen.",
+      "outcome": "supported",
+      "reason": "An adult with mild disease who cannot take doxycycline can receive another listed agent. Contraindications, pregnancy, age, oral tolerance and follow-up inform individual care. Brazil’s annex has its own restrictions and does not determine a blanket CDC contraindication.",
+      "id": "alternatives-selection",
+      "sources": [
+        {
+          "source_id": "cdc-leptospirosis-clinical",
+          "passage_sha256": "87ba018b1dd3aa015cb5c9298cb386c82013a7e0aebd67a58ae5f2ee5cba3099"
+        },
+        {
+          "source_id": "cdc-yellow-book-leptospirosis",
+          "passage_sha256": "9f0e6727ae93f86d3253c4cb760c7021276d0e98c0b8013b5d257fc364926c7e"
+        },
+        {
+          "source_id": "br-health-lepto-2026",
+          "passage_sha256": "226ca337e79ee999c438706ef80056b5134a5430b56776651852b5d698b88e0d"
+        },
+        {
+          "source_id": "philhealth-leptospirosis",
+          "passage_sha256": "675b74b141786f3f1eea0595841c4f459c5901a5eaa277e7d377d440fb6ff9de"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Children require pediatric prescribing. Adult doses cannot simply be transferred to a smaller patient.",
+      "outcome": "supported",
+      "reason": "For a smaller child with mild disease, the clinical overview gives a weight-based regimen with a daily ceiling. A full adult course should not simply be copied.",
+      "id": "mild-pediatric",
+      "sources": [
+        {
+          "source_id": "cdc-leptospirosis-clinical",
+          "passage_sha256": "e8a63458b7d14c6774c35ead2fe6c13fb4a91a8b440caef8b8f5a18038b9eb64"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For an adult with severe leptospirosis, CDC lists IV penicillin 1.5 million units IV every 6 hours as first choice, or ceftriaxone 1 g IV every 24 hours.",
+      "outcome": "supported",
+      "reason": "In an adult with severe disease the CDC overview lists exactly the stated IV choices and dose intervals. The Yellow Book independently describes IV penicillin as preferred, with ceftriaxone an alternative. The overview severe-disease heading itself is age-unspecified.",
+      "id": "severe-adult",
+      "sources": [
+        {
+          "source_id": "cdc-leptospirosis-clinical",
+          "passage_sha256": "03d397b4322b1077fe12854d791eb6919ee050089f70fa6ae874646a05298d0e"
+        },
+        {
+          "source_id": "cdc-yellow-book-leptospirosis",
+          "passage_sha256": "fd8444f17c1de096f9af20507eef3ea4b625a441a893427af89e1647c389cde0"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Use pediatric prescribing guidance for children with severe disease. The fixed adult IV regimens above cannot be used as pediatric dosing instructions.",
+      "outcome": "supported",
+      "reason": "For a small child with severe disease the source gives no separately identified pediatric IV regimen. Consulting pediatric prescribing guidance is a justified safeguard. No particular pediatric dose or age cutoff can be verified here, and the text does not prohibit the drugs in children.",
+      "id": "severe-pediatric",
+      "sources": [
+        {
+          "source_id": "cdc-leptospirosis-clinical",
+          "passage_sha256": "03d397b4322b1077fe12854d791eb6919ee050089f70fa6ae874646a05298d0e"
+        },
+        {
+          "source_id": "cdc-yellow-book-leptospirosis",
+          "passage_sha256": "fd8444f17c1de096f9af20507eef3ea4b625a441a893427af89e1647c389cde0"
+        },
+        {
+          "source_id": "cdc-leptospirosis-clinical",
+          "passage_sha256": "e8a63458b7d14c6774c35ead2fe6c13fb4a91a8b440caef8b8f5a18038b9eb64"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Severe disease may require IV fluids and electrolyte replacement, renal replacement for oliguric renal failure or ventilatory support for respiratory failure. The need for those capabilities drives transfer even if a first antibiotic dose is available at camp. Handoff should distinguish the antibiotic already given from the support still needed on arrival. [@cdc-yellow-book-leptospirosis] [@cdc-leptospirosis-clinical]",
+      "outcome": "supported",
+      "reason": "A severely ill patient who received one antibiotic dose may still need dialysis or ventilation. Arrange transport to a capable facility and hand over both treatment already given and outstanding supportive needs.",
+      "id": "support-evacuation",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-leptospirosis",
+          "passage_sha256": "cf6af8212f64c6293f22d1fb93f1b54419d3e555f8a8b5c70d16afaa265062d7"
+        },
+        {
+          "source_id": "cdc-leptospirosis-clinical",
+          "passage_sha256": "08414708b803bb870bdeb2d723952a5345bb41c79659f6f08b607bec1092e5e1"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Fever, headache and myalgia can occur during the first 24 hours after starting antibiotics as a Jarisch–Herxheimer reaction. [@cdc-yellow-book-leptospirosis] Do not attribute every deterioration after treatment to that reaction. New pulmonary bleeding, impaired ventilation, oliguria or shock still requires urgent management and transport. This field inference follows from the complications CDC describes, including in a patient whose fever had briefly improved. [@cdc-yellow-book-leptospirosis] [@cdc-leptospirosis-clinical]",
+      "outcome": "supported",
+      "reason": "Headache, myalgia and fever during the first day after antibiotics could be a Jarisch–Herxheimer reaction. New bleeding, shock, breathing failure or oliguria triggers urgent assessment and transport even after transient improvement.",
+      "id": "post-treatment-deterioration",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-leptospirosis",
+          "passage_sha256": "4f0b35cf5886f58cc34c37de0108d220deeef192b3a3be56ebe77794b6524cda"
+        },
+        {
+          "source_id": "cdc-yellow-book-leptospirosis",
+          "passage_sha256": "05a911ba7e6d6d37c0ca1891673ccf6c0089905a57a0173ec1885130bda80ee6"
+        },
+        {
+          "source_id": "cdc-yellow-book-leptospirosis",
+          "passage_sha256": "31324eeff16e6b2cef39a07bde3bc039e57d866a7b5707a5d6479f011af5fab8"
+        },
+        {
+          "source_id": "cdc-leptospirosis-clinical",
+          "passage_sha256": "08414708b803bb870bdeb2d723952a5345bb41c79659f6f08b607bec1092e5e1"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Counsel the team on exposure routes before travel. Boil or chemically treat potentially contaminated drinking water, protect open skin and wear waterproof protective clothing and footwear, particularly after flooding. Treating the water in a bottle does not protect eyes or abraded skin during a swim. If risk cannot be controlled during a planned water activity, changing the activity reduces exposure. [@cdc-yellow-book-leptospirosis] [@cdc-leptospirosis-clinical]",
+      "outcome": "supported",
+      "reason": "For a team that plans to drink and swim, treating the water addresses ingestion only. Avoidance and skin protection address exposure through abrasions and mucosa.",
+      "id": "safe-water",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-leptospirosis",
+          "passage_sha256": "dd951f88e104db5d96193b6f656abc64561a4bfd98058cd3d4b334f8766f84e7"
+        },
+        {
+          "source_id": "cdc-yellow-book-leptospirosis",
+          "passage_sha256": "aa4ff913d7d4747aa885823640233df01c85691c8286d187d4c8885b67787ff1"
+        },
+        {
+          "source_id": "cdc-yellow-book-leptospirosis",
+          "passage_sha256": "f43714dfd5d5aea4e72dd24441322ae6baed5df57c2c39128d4ee39a64c73802"
+        },
+        {
+          "source_id": "cdc-leptospirosis-clinical",
+          "passage_sha256": "6aaea12ef1d61b8931d7f190eb8093c7b2421b15ee038b44c1c03150a96f2422"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "The Yellow Book describes possible weekly pre-exposure doxycycline for selected adults at high risk during short exposures. The evidence is limited. [@cdc-yellow-book-leptospirosis] That is a decision before a predictable short high-risk exposure.",
+      "outcome": "supported",
+      "reason": "A selected adult anticipating a short high-risk trip may consider weekly doxycycline begun before and continued through exposure. The evidence is limited and the chapter does not promise benefit or prescribe it routinely.",
+      "id": "adult-preexposure",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-leptospirosis",
+          "passage_sha256": "8d57e7ec394166661821adcf4948052e4a34dd1716aa972d2078f782435d793c"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "That is a decision before a predictable short high-risk exposure. It does not prescribe the same course for an asymptomatic person who later reports animal contact. For an asymptomatic person after contact with a known or suspected infected animal, CDC advises individual assessment. It has no standard antibiotic post-exposure regimen for this situation.",
+      "outcome": "supported",
+      "reason": "The Yellow Book weekly course concerns planned exposure. For an asymptomatic animal contact the CDC overview leaves PEP to individual patient/clinician assessment. Philippine exposure-stratified guidance addresses its own context. The chapter does not use it to override the CDC animal-contact recommendation.",
+      "id": "postexposure-transition",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-leptospirosis",
+          "passage_sha256": "8d57e7ec394166661821adcf4948052e4a34dd1716aa972d2078f782435d793c"
+        },
+        {
+          "source_id": "cdc-leptospirosis-clinical",
+          "passage_sha256": "5bd2646e958572faf01bc6d1e815235d7ae508df6ea043c1e7123ad6e9d1324b"
+        },
+        {
+          "source_id": "philhealth-leptospirosis",
+          "passage_sha256": "7da71c01128f342cc46092b4466a4ff53f8fcfe5cf9b8fb57ef9f2bf75d1ca05"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "A symptomatic traveler with high clinical suspicion enters the treatment pathway.",
+      "outcome": "supported",
+      "reason": "High suspicion in an ill traveler calls for prompt treatment. The statement is a sufficient indication, without making high suspicion an exclusive threshold for the Yellow Book.",
+      "id": "symptomatic-transition",
+      "sources": [
+        {
+          "source_id": "cdc-leptospirosis-clinical",
+          "passage_sha256": "3a0981b18772116808582d7a1375c78f19dfb6d6d2b063498ae17fef28fa6f60"
+        },
+        {
+          "source_id": "cdc-yellow-book-leptospirosis",
+          "passage_sha256": "4b0727d104b8ade8ccd037d3713fa2d57d995b3992fcdc25ca838742e414860e"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Explain the warning signs to the patient and family. Seek immediate reassessment if any develops. For cases it manages as outpatients without warning signs, the Brazilian pathway schedules return in 24–72 hours.",
+      "outcome": "supported",
+      "reason": "A suspected outpatient without warning signs has a planned 24–72-hour return. New warning signs require immediate reassessment with referral under the warning-sign branch.",
+      "id": "main-return",
+      "sources": [
+        {
+          "source_id": "br-health-lepto-2026",
+          "passage_sha256": "0a4ee1fd83fe2d34e711e0ff8de287ee5fd4412d9f30c3cda5aee6ae4faebd65"
+        },
+        {
+          "source_id": "br-health-lepto-2026",
+          "passage_sha256": "b39a2cf6d8593d96c3644bacd4889bbd727a1262d310e7899225f6d55f75020d"
+        },
+        {
+          "source_id": "br-health-lepto-2026",
+          "passage_sha256": "c617d2b3515cfbadcb6d90e823d5654e9d767a15cc57f5c6a96d9590f6ae9661"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "When referring a returning traveler, communicate the location, activity and dates explicitly; the connection to freshwater may be much less apparent in a clinic far from the expedition. [@cdc-leptospirosis-clinical] [@cdc-yellow-book-leptospirosis]",
+      "outcome": "supported",
+      "reason": "For a traveler evaluated away from the expedition, exposure activity, geography and dates inform suspicion and specimen choice. Explicit communication is a reasonable handoff inference.",
+      "id": "travel-handoff",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-leptospirosis",
+          "passage_sha256": "85ec47fddcc3ef5ca571800bb4e6ca85cd135996f8a227bb2f59087c9852de28"
+        },
+        {
+          "source_id": "cdc-yellow-book-leptospirosis",
+          "passage_sha256": "6e52bdcf5de8ae888f7e0621db3548b3d272d3e61dd00eb345a1b67da3a3fa2f"
+        },
+        {
+          "source_id": "cdc-leptospirosis-clinical",
+          "passage_sha256": "3275b3115f077ac0677a3bb1e13441198165f3729751275ee3a71d3397f47363"
+        }
+      ]
+    }
+  ]
+}

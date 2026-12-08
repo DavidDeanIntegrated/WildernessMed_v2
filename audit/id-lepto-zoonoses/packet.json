@@ -1,0 +1,691 @@
+{
+  "topic_id": "id-lepto-zoonoses",
+  "generated_at": "2026-12-07T23:00:00-07:00",
+  "evidence_through": "2026-12-07",
+  "sources": [
+    {
+      "source_id": "cdc-leptospirosis-clinical",
+      "type": "US public health clinical guidance",
+      "evidence_tier": 3,
+      "note": "CDC clinical overview dated June 2, 2026. Mild and severe disease, post-exposure prophylaxis and clinical urgency."
+    },
+    {
+      "source_id": "cdc-yellow-book-leptospirosis",
+      "type": "US public health clinical guidance",
+      "evidence_tier": 3,
+      "note": "CDC Yellow Book, Leptospirosis. Epidemiology, clinical presentation, diagnosis, treatment and prevention."
+    },
+    {
+      "source_id": "philhealth-leptospirosis",
+      "type": "National payer policy adopting Philippine clinical recommendations",
+      "evidence_tier": 3,
+      "note": "Page 1, criteria for hospital admission; population and regional setting are explicit."
+    },
+    {
+      "source_id": "cdc-schistosomiasis",
+      "type": "US public health travel handbook",
+      "evidence_tier": 3,
+      "note": "CDC Yellow Book, clinical presentation, diagnosis and treatment."
+    },
+    {
+      "source_id": "br-health-lepto-2026",
+      "type": "National health ministry clinical guidance",
+      "evidence_tier": 3,
+      "note": "Ministério da Saúde, Nota Técnica Conjunta 354/2026, section 4 and appended referral flowchart 1. Addressed to southern and southeastern Brazil."
+    }
+  ],
+  "claims": [
+    {
+      "id": "L01",
+      "claim": "Ask about freshwater or mud exposure, flooding, contact with animal urine, and the dates of exposure and symptom onset.",
+      "category": "diagnosis",
+      "source_ids": [
+        "cdc-yellow-book-leptospirosis",
+        "cdc-leptospirosis-clinical"
+      ],
+      "evidence_strength": "Epidemiology, transmission and incubation",
+      "confidence": "moderate",
+      "wilderness_specific": true,
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-yellow-book-leptospirosis",
+        "cdc-leptospirosis-clinical"
+      ]
+    },
+    {
+      "id": "L02",
+      "claim": "Consider leptospirosis after a compatible exposure when fever accompanies headache, calf or lumbar myalgia, or conjunctival suffusion. The eye sign can be absent.",
+      "category": "diagnosis",
+      "source_ids": [
+        "cdc-yellow-book-leptospirosis"
+      ],
+      "evidence_strength": "Clinical presentation",
+      "confidence": "moderate",
+      "wilderness_specific": true,
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-yellow-book-leptospirosis"
+      ]
+    },
+    {
+      "id": "L03",
+      "claim": "Start antibiotics as soon as leptospirosis is suspected (CDC Yellow Book). CDC’s clinical overview emphasizes high clinical suspicion. Both advise treating without waiting for test results.",
+      "category": "treatment",
+      "source_ids": [
+        "cdc-leptospirosis-clinical",
+        "cdc-yellow-book-leptospirosis"
+      ],
+      "evidence_strength": "Treatment",
+      "confidence": "moderate",
+      "wilderness_specific": true,
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-leptospirosis-clinical",
+        "cdc-yellow-book-leptospirosis"
+      ]
+    },
+    {
+      "id": "L04",
+      "claim": "Arrange urgent transfer for suspected leptospirosis with major bleeding, respiratory compromise, hypotension, oliguria or altered consciousness. This field judgment reflects the risk of organ failure.",
+      "category": "evacuation",
+      "source_ids": [
+        "br-health-lepto-2026",
+        "cdc-yellow-book-leptospirosis"
+      ],
+      "evidence_strength": "Brazil, 2026 technical note, p. 6 and p. 12, flowchart 1. Warning signs trigger referral to a hospital; field urgency inferred from the complications and available resources.",
+      "confidence": "moderate",
+      "wilderness_specific": true,
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "br-health-lepto-2026"
+      ]
+    },
+    {
+      "id": "L05",
+      "claim": "Avoid potentially contaminated freshwater and floodwater. If exposure is unavoidable, wear waterproof protective footwear and clothing and cover cuts with waterproof dressings.",
+      "category": "prevention",
+      "source_ids": [
+        "cdc-yellow-book-leptospirosis",
+        "cdc-leptospirosis-clinical"
+      ],
+      "evidence_strength": "Prevention",
+      "confidence": "moderate",
+      "wilderness_specific": true,
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-yellow-book-leptospirosis",
+        "cdc-leptospirosis-clinical"
+      ]
+    },
+    {
+      "id": "L06",
+      "claim": "For an asymptomatic person after contact with a known or suspected infected animal, CDC advises individual assessment. It has no standard antibiotic post-exposure regimen for this situation.",
+      "category": "prevention",
+      "source_ids": [
+        "cdc-leptospirosis-clinical"
+      ],
+      "evidence_strength": "Post-exposure prophylaxis",
+      "confidence": "moderate",
+      "wilderness_specific": true,
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-leptospirosis-clinical"
+      ]
+    },
+    {
+      "id": "L07",
+      "claim": "Illness usually begins 5–14 days after exposure, with a reported incubation range of 2–30 days.",
+      "category": "diagnosis",
+      "source_ids": [
+        "cdc-yellow-book-leptospirosis",
+        "cdc-leptospirosis-clinical"
+      ],
+      "evidence_strength": "Clinical presentation and incubation",
+      "confidence": "moderate",
+      "wilderness_specific": true
+    },
+    {
+      "id": "L08",
+      "claim": "A temporary fall in fever can precede the immune phase. The Yellow Book describes Weil syndrome as renal and liver failure. Jaundice is a separate clinical observation. Pulmonary hemorrhage can be life-threatening.",
+      "category": "diagnosis",
+      "source_ids": [
+        "cdc-yellow-book-leptospirosis"
+      ],
+      "evidence_strength": "Clinical presentation and severe manifestations",
+      "confidence": "moderate",
+      "wilderness_specific": true
+    },
+    {
+      "id": "L09",
+      "claim": "During the first week of illness, whole-blood PCR can help; urine PCR becomes useful after the first week. Send serum as well and obtain paired acute and convalescent specimens when possible.",
+      "category": "diagnosis",
+      "source_ids": [
+        "cdc-yellow-book-leptospirosis"
+      ],
+      "evidence_strength": "Diagnosis, specimen timing",
+      "confidence": "moderate",
+      "wilderness_specific": true,
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-yellow-book-leptospirosis"
+      ]
+    },
+    {
+      "id": "L10",
+      "claim": "Early serology may be negative. Sensitivity rises in the second week. Confirm positive IgM screening tests with microscopic agglutination testing.",
+      "category": "diagnosis",
+      "source_ids": [
+        "cdc-yellow-book-leptospirosis"
+      ],
+      "evidence_strength": "Diagnosis",
+      "confidence": "moderate",
+      "wilderness_specific": true,
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-yellow-book-leptospirosis"
+      ]
+    },
+    {
+      "id": "L11",
+      "claim": "CDC lists doxycycline 100 mg orally twice daily for 7 days for adults with mild disease when doxycycline is suitable.",
+      "category": "treatment",
+      "source_ids": [
+        "cdc-leptospirosis-clinical"
+      ],
+      "evidence_strength": "Clinical Overview, Treatment, Mild symptoms",
+      "confidence": "moderate",
+      "wilderness_specific": true,
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-leptospirosis-clinical"
+      ]
+    },
+    {
+      "id": "L12",
+      "claim": "For an adult with severe leptospirosis, CDC lists IV penicillin 1.5 million units IV every 6 hours as first choice, or ceftriaxone 1 g IV every 24 hours.",
+      "category": "treatment",
+      "source_ids": [
+        "cdc-leptospirosis-clinical"
+      ],
+      "evidence_strength": "Clinical Overview, Treatment, Severe disease",
+      "confidence": "moderate",
+      "wilderness_specific": true,
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-leptospirosis-clinical"
+      ]
+    },
+    {
+      "id": "L13",
+      "claim": "Fever, headache and myalgia can occur during the first 24 hours after starting antibiotics as a Jarisch–Herxheimer reaction.",
+      "category": "treatment",
+      "source_ids": [
+        "cdc-yellow-book-leptospirosis"
+      ],
+      "evidence_strength": "Treatment",
+      "confidence": "moderate",
+      "wilderness_specific": true
+    },
+    {
+      "id": "L14",
+      "claim": "The Yellow Book describes possible weekly pre-exposure doxycycline for selected adults at high risk during short exposures. The evidence is limited.",
+      "category": "prevention",
+      "source_ids": [
+        "cdc-yellow-book-leptospirosis"
+      ],
+      "evidence_strength": "Prevention",
+      "confidence": "moderate",
+      "wilderness_specific": true,
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-yellow-book-leptospirosis"
+      ]
+    },
+    {
+      "id": "L15",
+      "claim": "A 2012 Philippine policy listed hospital admission criteria for suspected leptospirosis, including unstable vital signs, oliguria, altered mentation, dyspnea and hemoptysis.",
+      "source_ids": [
+        "philhealth-leptospirosis"
+      ],
+      "category": "evacuation",
+      "confidence": "moderate",
+      "evidence_strength": "PhilHealth, On Criteria for Hospital Admission. Selected examples."
+    },
+    {
+      "id": "L16",
+      "claim": "After freshwater exposure in an endemic area, acute schistosomiasis can also cause fever, headache and myalgia; respiratory symptoms and eosinophilia may be present.",
+      "source_ids": [
+        "cdc-schistosomiasis"
+      ],
+      "category": "diagnosis",
+      "confidence": "moderate",
+      "evidence_strength": "CDC Yellow Book, clinical presentation of acute schistosomiasis."
+    },
+    {
+      "id": "L17",
+      "category": "diagnosis",
+      "claim": "In suspected schistosomiasis, use species-appropriate stool or urine examination for eggs. Serology can help in travelers with light infections but cannot distinguish old from active infection.",
+      "source_ids": [
+        "cdc-schistosomiasis"
+      ],
+      "evidence_strength": "Diagnosis",
+      "confidence": "moderate",
+      "wilderness_specific": true,
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-schistosomiasis"
+      ]
+    },
+    {
+      "id": "L18",
+      "category": "treatment",
+      "claim": "Consult an infectious diseases or tropical medicine specialist for help with diagnosis and treatment when unfamiliar with managing schistosomiasis.",
+      "source_ids": [
+        "cdc-schistosomiasis"
+      ],
+      "evidence_strength": "Treatment",
+      "confidence": "moderate",
+      "wilderness_specific": true,
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-schistosomiasis"
+      ]
+    },
+    {
+      "id": "L19",
+      "category": "diagnosis",
+      "claim": "CSF PCR can assist diagnosis of leptospirosis in patients with signs of meningitis.",
+      "source_ids": [
+        "cdc-yellow-book-leptospirosis"
+      ],
+      "evidence_strength": "Diagnosis",
+      "confidence": "moderate",
+      "wilderness_specific": true,
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-yellow-book-leptospirosis"
+      ]
+    },
+    {
+      "id": "L20",
+      "category": "treatment",
+      "claim": "Azithromycin, ampicillin and amoxicillin are alternatives to doxycycline for mild leptospirosis.",
+      "source_ids": [
+        "cdc-leptospirosis-clinical",
+        "cdc-yellow-book-leptospirosis"
+      ],
+      "evidence_strength": "Treatment of mild disease",
+      "confidence": "moderate",
+      "wilderness_specific": true,
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-leptospirosis-clinical",
+        "cdc-yellow-book-leptospirosis"
+      ]
+    },
+    {
+      "id": "L21",
+      "category": "prevention",
+      "claim": "Boil or chemically treat potentially contaminated drinking water.",
+      "source_ids": [
+        "cdc-yellow-book-leptospirosis"
+      ],
+      "evidence_strength": "Prevention",
+      "confidence": "moderate",
+      "wilderness_specific": true,
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-yellow-book-leptospirosis"
+      ]
+    },
+    {
+      "id": "L22",
+      "category": "prevention",
+      "claim": "In contaminated freshwater, larval schistosomes penetrate skin during swimming, bathing or wading.",
+      "source_ids": [
+        "cdc-schistosomiasis"
+      ],
+      "evidence_strength": "Transmission",
+      "confidence": "moderate",
+      "wilderness_specific": true
+    },
+    {
+      "id": "L23",
+      "category": "evacuation",
+      "claim": "The Brazilian flowchart directs referral to a hospital for a suspected case with any listed warning sign, including frequent vomiting, arrhythmias or jaundice.",
+      "source_ids": [
+        "br-health-lepto-2026"
+      ],
+      "evidence_strength": "Annex, flowchart 1, p. 12",
+      "confidence": "moderate",
+      "wilderness_specific": true,
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "br-health-lepto-2026"
+      ]
+    },
+    {
+      "id": "L24",
+      "category": "evacuation",
+      "claim": "Refer a suspected case meeting any Brazilian warning criterion. Its respiratory entry groups dyspnea, cough and tachypnea. Its urinary entry covers urinary changes, usually oliguria.",
+      "source_ids": [
+        "br-health-lepto-2026"
+      ],
+      "evidence_strength": "Annex, first flowchart, warning signs 1 and 2",
+      "confidence": "moderate",
+      "wilderness_specific": true,
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "br-health-lepto-2026"
+      ]
+    },
+    {
+      "id": "L25",
+      "category": "evacuation",
+      "claim": "Explain the warning signs to the patient and family. Seek immediate reassessment if any develops. For cases it manages as outpatients without warning signs, the Brazilian pathway schedules return in 24–72 hours.",
+      "source_ids": [
+        "br-health-lepto-2026"
+      ],
+      "evidence_strength": "Brazil, PDF p. 6, return immediately for warning signs and arrange clinical reassessment when needed",
+      "confidence": "moderate",
+      "wilderness_specific": true,
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "br-health-lepto-2026"
+      ]
+    },
+    {
+      "id": "L26",
+      "category": "evacuation",
+      "claim": "Teach the patient and family the warning signs. Brazil’s pathway schedules return in 24–72 hours for outpatients without warning signs. Seek immediate reassessment for any new warning sign.",
+      "source_ids": [
+        "br-health-lepto-2026"
+      ],
+      "evidence_strength": "Brazil PDF pp. 6, 12, warning signs and follow-up without them",
+      "confidence": "moderate",
+      "wilderness_specific": true,
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "br-health-lepto-2026"
+      ]
+    },
+    {
+      "id": "L27",
+      "category": "diagnosis",
+      "claim": "The Brazilian flowchart addresses acute febrile syndrome with fever, headache and myalgia, plus exposure or residence or work in an at-risk area in the 30 days before symptoms.",
+      "source_ids": [
+        "br-health-lepto-2026"
+      ],
+      "evidence_strength": "Brazil, PDF p. 12, flowchart 1, entry criteria",
+      "confidence": "moderate",
+      "wilderness_specific": true
+    },
+    {
+      "id": "L28",
+      "category": "diagnosis",
+      "claim": "The respiratory entry groups dyspnea, cough and tachypnea. It does not define a standalone cough-only referral threshold. Reassessment of new isolated cough is a field inference.",
+      "source_ids": [
+        "br-health-lepto-2026",
+        "cdc-yellow-book-leptospirosis"
+      ],
+      "evidence_strength": "Brazil PDF p. 12 and CDC severe respiratory complications",
+      "confidence": "moderate",
+      "wilderness_specific": true
+    },
+    {
+      "id": "L29",
+      "category": "diagnosis",
+      "claim": "Entry to Brazil’s annex flowchart 1 combines fever, headache and myalgia with floodwater, mud or sewage contact, or living or working in a risk area, in the 30 days before symptoms.",
+      "source_ids": [
+        "br-health-lepto-2026"
+      ],
+      "evidence_strength": "Brazil annex p. 12, two boxes linked by a plus sign and the exposure lookback",
+      "confidence": "moderate",
+      "wilderness_specific": true
+    },
+    {
+      "id": "L30",
+      "category": "diagnosis",
+      "claim": "Section 5.6 of the same technical note asks clinicians to consider acute febrile cases with myalgia or flood exposure. The more specific annex entry is no reason to dismiss another clinically compatible case.",
+      "source_ids": [
+        "br-health-lepto-2026"
+      ],
+      "evidence_strength": "Technical note section 5.6 and flowchart 1 entry",
+      "confidence": "moderate",
+      "wilderness_specific": true,
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "br-health-lepto-2026"
+      ]
+    },
+    {
+      "id": "L31",
+      "category": "evacuation",
+      "claim": "Brazil’s annex refers for hemorrhagic manifestations, including blood-streaked sputum, even without major bleeding. It also lists hypotension and altered consciousness.",
+      "source_ids": [
+        "br-health-lepto-2026"
+      ],
+      "evidence_strength": "Flowchart 1 warning signs 3, 4 and 5",
+      "confidence": "moderate",
+      "wilderness_specific": true,
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "br-health-lepto-2026"
+      ]
+    }
+  ],
+  "numeric_claims": [
+    {
+      "claim_id": "N01",
+      "type": "duration",
+      "statement": "Illness usually begins 5–14 days after exposure, with a reported incubation range of 2–30 days.",
+      "value": "5–14",
+      "unit": "days",
+      "source_ids": [
+        "cdc-yellow-book-leptospirosis",
+        "cdc-leptospirosis-clinical"
+      ],
+      "source_location": "Clinical presentation and incubation",
+      "indication": "Presentation",
+      "population": "Travelers with compatible exposure",
+      "verified": false
+    },
+    {
+      "claim_id": "N02",
+      "type": "duration",
+      "statement": "Illness usually begins 5–14 days after exposure, with a reported incubation range of 2–30 days.",
+      "value": "2–30",
+      "unit": "days",
+      "source_ids": [
+        "cdc-yellow-book-leptospirosis",
+        "cdc-leptospirosis-clinical"
+      ],
+      "source_location": "Clinical presentation and incubation",
+      "indication": "Presentation",
+      "population": "Travelers with compatible exposure",
+      "verified": false
+    },
+    {
+      "claim_id": "N03",
+      "type": "timing_criterion",
+      "statement": "During the first week of illness, whole-blood PCR can help; urine PCR becomes useful after the first week. Send serum as well and obtain paired acute and convalescent specimens when possible.",
+      "value": "1",
+      "unit": "week",
+      "source_ids": [
+        "cdc-yellow-book-leptospirosis"
+      ],
+      "source_location": "Diagnosis, specimen timing",
+      "indication": "Testing",
+      "population": "Travelers with compatible exposure",
+      "verified": false
+    },
+    {
+      "claim_id": "N04",
+      "type": "timing_criterion",
+      "statement": "Early serology may be negative. Sensitivity rises in the second week. Confirm positive IgM screening tests with microscopic agglutination testing.",
+      "value": "2",
+      "unit": "week",
+      "source_ids": [
+        "cdc-yellow-book-leptospirosis"
+      ],
+      "source_location": "Diagnosis",
+      "indication": "Testing",
+      "population": "Travelers with compatible exposure",
+      "verified": false
+    },
+    {
+      "claim_id": "N05",
+      "type": "medication_dose",
+      "statement": "CDC lists doxycycline 100 mg orally twice daily for 7 days for adults with mild disease when doxycycline is suitable.",
+      "value": "100",
+      "unit": "mg",
+      "source_ids": [
+        "cdc-leptospirosis-clinical"
+      ],
+      "source_location": "Clinical Overview, Treatment, Mild symptoms",
+      "indication": "Mild adult illness",
+      "population": "Adult patients",
+      "verified": false,
+      "drug": "doxycycline",
+      "route": "oral",
+      "frequency": "twice daily",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-leptospirosis-clinical"
+      ]
+    },
+    {
+      "claim_id": "N06",
+      "type": "duration",
+      "statement": "CDC lists doxycycline 100 mg orally twice daily for 7 days for adults with mild disease when doxycycline is suitable.",
+      "value": "7",
+      "unit": "days",
+      "source_ids": [
+        "cdc-leptospirosis-clinical"
+      ],
+      "source_location": "Clinical Overview, Treatment, Mild symptoms",
+      "indication": "Mild adult illness",
+      "population": "Adult patients",
+      "verified": false
+    },
+    {
+      "claim_id": "N07",
+      "type": "medication_dose",
+      "statement": "For an adult with severe leptospirosis, CDC lists IV penicillin 1.5 million units IV every 6 hours as first choice, or ceftriaxone 1 g IV every 24 hours.",
+      "value": "1.5",
+      "unit": "million units",
+      "source_ids": [
+        "cdc-leptospirosis-clinical"
+      ],
+      "source_location": "Clinical Overview, Treatment, Severe disease",
+      "indication": "Severe illness",
+      "population": "Adult patients",
+      "verified": false,
+      "drug": "penicillin",
+      "route": "IV",
+      "frequency": "every 6 hours",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-leptospirosis-clinical"
+      ]
+    },
+    {
+      "claim_id": "N08",
+      "type": "timing_criterion",
+      "statement": "For an adult with severe leptospirosis, CDC lists IV penicillin 1.5 million units IV every 6 hours as first choice, or ceftriaxone 1 g IV every 24 hours.",
+      "value": "6",
+      "unit": "hours",
+      "source_ids": [
+        "cdc-leptospirosis-clinical"
+      ],
+      "source_location": "Clinical Overview, Treatment, Severe disease",
+      "indication": "Severe illness",
+      "population": "Adult patients",
+      "verified": false
+    },
+    {
+      "claim_id": "N09",
+      "type": "medication_dose",
+      "statement": "For an adult with severe leptospirosis, CDC lists IV penicillin 1.5 million units IV every 6 hours as first choice, or ceftriaxone 1 g IV every 24 hours.",
+      "value": "1",
+      "unit": "g",
+      "source_ids": [
+        "cdc-leptospirosis-clinical"
+      ],
+      "source_location": "Clinical Overview, Treatment, Severe disease",
+      "indication": "Severe illness",
+      "population": "Adult patients",
+      "verified": false,
+      "drug": "ceftriaxone",
+      "route": "IV",
+      "frequency": "every 24 hours",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-leptospirosis-clinical"
+      ]
+    },
+    {
+      "claim_id": "N10",
+      "type": "timing_criterion",
+      "statement": "For an adult with severe leptospirosis, CDC lists IV penicillin 1.5 million units IV every 6 hours as first choice, or ceftriaxone 1 g IV every 24 hours.",
+      "value": "24",
+      "unit": "hours",
+      "source_ids": [
+        "cdc-leptospirosis-clinical"
+      ],
+      "source_location": "Clinical Overview, Treatment, Severe disease",
+      "indication": "Severe illness",
+      "population": "Adult patients",
+      "verified": false
+    },
+    {
+      "claim_id": "N11",
+      "type": "duration",
+      "statement": "Fever, headache and myalgia can occur during the first 24 hours after starting antibiotics as a Jarisch–Herxheimer reaction.",
+      "value": "24",
+      "unit": "hours",
+      "source_ids": [
+        "cdc-yellow-book-leptospirosis"
+      ],
+      "source_location": "Treatment",
+      "indication": "Treatment reaction",
+      "population": "Travelers with compatible exposure",
+      "verified": false
+    },
+    {
+      "claim_id": "N12",
+      "type": "timing_criterion",
+      "statement": "Explain the warning signs to the patient and family. Seek immediate reassessment if any develops. For cases it manages as outpatients without warning signs, the Brazilian pathway schedules return in 24–72 hours.",
+      "value": "24–72",
+      "unit": "hours",
+      "population": "Outpatients on the Brazilian pathway without warning signs",
+      "indication": "Scheduled follow-up",
+      "source_ids": [
+        "br-health-lepto-2026"
+      ],
+      "source_location": "PDF p. 12, figure 1, absence of warning signs, outpatient follow-up",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "br-health-lepto-2026"
+      ],
+      "verified": false
+    },
+    {
+      "claim_id": "N13",
+      "type": "timing_criterion",
+      "statement": "The Brazilian flowchart addresses acute febrile syndrome with fever, headache and myalgia, plus exposure or residence or work in an at-risk area in the 30 days before symptoms.",
+      "value": "30",
+      "unit": "days",
+      "population": "Suspected cases evaluated on the Brazilian pathway",
+      "indication": "Lookback for epidemiological risk",
+      "source_ids": [
+        "br-health-lepto-2026"
+      ],
+      "source_location": "Annex flowchart 1, entrance box",
+      "verified": false
+    }
+  ],
+  "knowledge_gaps": [
+    "Exposure-specific absolute risk and the effect of antibiotics in an asymptomatic exposed individual remain uncertain. Source recommendations do not establish an individual evacuation time."
+  ]
+}
