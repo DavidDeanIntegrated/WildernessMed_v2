@@ -51,12 +51,8 @@ corpus:
 fetcher:
   max_bytes: 10485760      # 10 MB cap per fetched source
 perplexity:
-  # Search API (docs/perplexity-search.md). Billed $5 per 1000 SUCCESSFUL
-  # requests; a request may carry up to 5 queries, but max_results caps the
-  # WHOLE request (live test 2026-09-15), so a batch asks for
-  # max_results x queries (API maximum 20) and its results carry batch-level
-  # provenance only.
-  enabled: true
+  # Public review editions use evidence supplied by the Codex author.
+  enabled: false
   max_results: 10          # results wanted per query (API 1-20); WMOS still ranks and caps retrieval
   search_context_size: medium  # medium = same URLs and ranks as high in the live paired test, 1/4 the snippet text
   batch_size: 5            # queries with IDENTICAL options per request (API max 5)

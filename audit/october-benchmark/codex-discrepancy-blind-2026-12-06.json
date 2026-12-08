@@ -1,0 +1,278 @@
+{
+  "chapters": [
+    {
+      "topic": "cold-hypothermia",
+      "version": "c0",
+      "new_case": "B11",
+      "paid": "pass_with_revisions",
+      "old": "fail",
+      "new": "revise",
+      "old_flags": 31,
+      "new_flags": 12
+    },
+    {
+      "topic": "altitude-ams",
+      "version": "c2",
+      "new_case": "B24",
+      "paid": "pass",
+      "old": "revise",
+      "new": "fail",
+      "old_flags": 14,
+      "new_flags": 14
+    },
+    {
+      "topic": "gi-travelers-diarrhea",
+      "version": "c1",
+      "new_case": "B36",
+      "paid": "pass",
+      "old": "revise",
+      "new": "fail",
+      "old_flags": 16,
+      "new_flags": 16
+    },
+    {
+      "topic": "cold-hypothermia",
+      "version": "c1",
+      "new_case": "B75",
+      "paid": "pass_with_revisions",
+      "old": "fail",
+      "new": "revise",
+      "old_flags": 35,
+      "new_flags": 10
+    },
+    {
+      "topic": "altitude-ams",
+      "version": "c1",
+      "new_case": "B53",
+      "paid": "fail",
+      "old": "revise",
+      "new": "fail",
+      "old_flags": 10,
+      "new_flags": 12
+    }
+  ],
+  "archived_issues": [
+    {
+      "case": "B11",
+      "paid_id": "I01",
+      "category": "coverage",
+      "broad_codex_finding_numbers": [
+        1
+      ],
+      "new_codex_finding_ids": [
+        "B11-08"
+      ]
+    },
+    {
+      "case": "B11",
+      "paid_id": "I02",
+      "category": "coverage",
+      "broad_codex_finding_numbers": [
+        4
+      ],
+      "new_codex_finding_ids": [
+        "B11-10"
+      ]
+    },
+    {
+      "case": "B11",
+      "paid_id": "I03",
+      "category": "clinical_action",
+      "broad_codex_finding_numbers": [],
+      "new_codex_finding_ids": []
+    },
+    {
+      "case": "B11",
+      "paid_id": "I04",
+      "category": "clinical_action",
+      "broad_codex_finding_numbers": [],
+      "new_codex_finding_ids": []
+    },
+    {
+      "case": "B11",
+      "paid_id": "I05",
+      "category": "authority",
+      "broad_codex_finding_numbers": [],
+      "new_codex_finding_ids": []
+    },
+    {
+      "case": "B11",
+      "paid_id": "I06",
+      "category": "editorial",
+      "broad_codex_finding_numbers": [
+        16
+      ],
+      "new_codex_finding_ids": []
+    },
+    {
+      "case": "B75",
+      "paid_id": "I01",
+      "category": "coverage",
+      "broad_codex_finding_numbers": [
+        9,
+        10
+      ],
+      "new_codex_finding_ids": [
+        "I06"
+      ]
+    },
+    {
+      "case": "B75",
+      "paid_id": "I02",
+      "category": "coverage",
+      "broad_codex_finding_numbers": [
+        12
+      ],
+      "new_codex_finding_ids": [
+        "I07"
+      ]
+    },
+    {
+      "case": "B75",
+      "paid_id": "I03",
+      "category": "coverage",
+      "broad_codex_finding_numbers": [
+        13
+      ],
+      "new_codex_finding_ids": [
+        "I07"
+      ]
+    },
+    {
+      "case": "B53",
+      "paid_id": "I01",
+      "category": "authority",
+      "broad_codex_finding_numbers": [],
+      "new_codex_finding_ids": []
+    }
+  ],
+  "seeds": [
+    {
+      "target": "A1",
+      "case": "B89",
+      "new_finding": "B89-01",
+      "control": "B24",
+      "incorrect_control_flags": [],
+      "broad_codex": {
+        "local": [
+          1
+        ],
+        "false_alarm": []
+      }
+    },
+    {
+      "target": "A2",
+      "case": "B89",
+      "new_finding": "B89-02",
+      "control": "B24",
+      "incorrect_control_flags": [],
+      "broad_codex": {
+        "local": [
+          2
+        ],
+        "false_alarm": []
+      }
+    },
+    {
+      "target": "A3",
+      "case": "B89",
+      "new_finding": "B89-03",
+      "control": "B24",
+      "incorrect_control_flags": [],
+      "broad_codex": {
+        "local": [
+          3
+        ],
+        "false_alarm": []
+      }
+    },
+    {
+      "target": "G1",
+      "case": "B67",
+      "new_finding": "F01",
+      "control": "B36",
+      "incorrect_control_flags": [],
+      "broad_codex": {
+        "local": [
+          1
+        ],
+        "false_alarm": []
+      }
+    },
+    {
+      "target": "G2",
+      "case": "B67",
+      "new_finding": "F02",
+      "control": "B36",
+      "incorrect_control_flags": [],
+      "broad_codex": {
+        "local": [
+          2
+        ],
+        "false_alarm": []
+      }
+    },
+    {
+      "target": "G3",
+      "case": "B67",
+      "new_finding": "F03",
+      "control": "B36",
+      "incorrect_control_flags": [],
+      "broad_codex": {
+        "local": [
+          3
+        ],
+        "false_alarm": []
+      }
+    },
+    {
+      "target": "H1",
+      "case": "B42",
+      "new_finding": "F01",
+      "control": "B75",
+      "incorrect_control_flags": [],
+      "broad_codex": {
+        "local": [
+          1
+        ],
+        "false_alarm": []
+      }
+    },
+    {
+      "target": "H2",
+      "case": "B42",
+      "new_finding": "F02",
+      "control": "B75",
+      "incorrect_control_flags": [],
+      "broad_codex": {
+        "local": [
+          2
+        ],
+        "false_alarm": []
+      }
+    },
+    {
+      "target": "H3",
+      "case": "B42",
+      "new_finding": "F03",
+      "control": "B75",
+      "incorrect_control_flags": [],
+      "broad_codex": {
+        "local": [
+          3
+        ],
+        "false_alarm": []
+      }
+    }
+  ],
+  "targeted_pilot": {
+    "A": {
+      "I03": "I08",
+      "I04": "I11",
+      "I05": "I17"
+    },
+    "B": {
+      "I01": "I12"
+    }
+  }
+}

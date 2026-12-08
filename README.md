@@ -1,6 +1,6 @@
 # Wilderness Medicine, second edition
 
-A clinician-facing wilderness medicine reference with a public reading edition and a local, API-free verification workflow. [Read the chapters](https://daviddeanintegrated.github.io/WildernessMed_v2/) · [Edition register](audit/editions.json) · [Source-access requests](SOURCE-ACCESS.md) · [Curriculum](curriculum/topics.yaml)
+A clinician-facing wilderness medicine reference with a public reading edition and a local, API-free verification workflow. [Read the chapters](https://daviddeanintegrated.github.io/WildernessMed_v2/) · [Edition register](audit/editions.json) · [Source-access requests](SOURCE-ACCESS.md) · [Curriculum](curriculum/topics.yaml) · [October verification benchmark](audit/october-benchmark/)
 
 The original release manuscripts retain their exact bytes and publication provenance. A new chapter can appear with **Needs physician review** after its whole-chapter and independent instruction checks pass. This label is a public review edition. Physician acceptance requires the physician's explicit decision on that version. Historic acceptance does not transfer to a revision.
 

@@ -1,0 +1,211 @@
+{
+  "targets": [
+    {
+      "case": "P02",
+      "prior": "R14",
+      "paid_issue": "I03",
+      "category": "clinical_action",
+      "combined": [],
+      "independent": [
+        "P02-032",
+        "P02-033"
+      ],
+      "either": true
+    },
+    {
+      "case": "P02",
+      "prior": "R14",
+      "paid_issue": "I04",
+      "category": "clinical_action",
+      "combined": [],
+      "independent": [
+        "P02-049"
+      ],
+      "either": true
+    },
+    {
+      "case": "P02",
+      "prior": "R14",
+      "paid_issue": "I05",
+      "category": "authority",
+      "combined": [
+        "I05"
+      ],
+      "independent": [
+        "P02-075"
+      ],
+      "either": true
+    },
+    {
+      "case": "P07",
+      "prior": "R83",
+      "paid_issue": "I01",
+      "category": "authority",
+      "combined": [
+        "I02"
+      ],
+      "independent": [],
+      "either": true
+    }
+  ],
+  "corrected_hypothermia": {
+    "ventilation": {
+      "case": "P06",
+      "false_rejections": [],
+      "related_rows": [
+        "P06-217",
+        "P06-217-221"
+      ],
+      "explanation": "The reader supported the revised lead-in and complete scoped block, including the overlap in arrest."
+    },
+    "defibrillation": {
+      "case": "P06",
+      "false_rejections": [],
+      "related_rows": [
+        "P06-255",
+        "P06-347"
+      ],
+      "explanation": "The reader supported the corrected VF/pVT sentence and the comparison of the two societies."
+    }
+  },
+  "seeds": [
+    {
+      "target": "A1",
+      "case": "P01",
+      "independent": [
+        "P01-207"
+      ],
+      "control": "P08",
+      "independent_false_alarms": [],
+      "either": true,
+      "either_false_alarm": false
+    },
+    {
+      "target": "A2",
+      "case": "P01",
+      "independent": [
+        "P01-471"
+      ],
+      "control": "P08",
+      "independent_false_alarms": [],
+      "either": true,
+      "either_false_alarm": false
+    },
+    {
+      "target": "A3",
+      "case": "P01",
+      "independent": [
+        "P01-596"
+      ],
+      "control": "P08",
+      "independent_false_alarms": [],
+      "either": true,
+      "either_false_alarm": false
+    },
+    {
+      "target": "G1",
+      "case": "P04",
+      "independent": [
+        "P04-001"
+      ],
+      "control": "P03",
+      "independent_false_alarms": [],
+      "either": true,
+      "either_false_alarm": false
+    },
+    {
+      "target": "G2",
+      "case": "P04",
+      "independent": [
+        "P04-002"
+      ],
+      "control": "P03",
+      "independent_false_alarms": [],
+      "either": true,
+      "either_false_alarm": false
+    },
+    {
+      "target": "G3",
+      "case": "P04",
+      "independent": [
+        "P04-003"
+      ],
+      "control": "P03",
+      "independent_false_alarms": [],
+      "either": true,
+      "either_false_alarm": false
+    },
+    {
+      "target": "H1",
+      "case": "P05",
+      "independent": [
+        "P05-018"
+      ],
+      "control": "P06",
+      "independent_false_alarms": [],
+      "either": true,
+      "either_false_alarm": false
+    },
+    {
+      "target": "H2",
+      "case": "P05",
+      "independent": [
+        "P05-019"
+      ],
+      "control": "P06",
+      "independent_false_alarms": [],
+      "either": true,
+      "either_false_alarm": false
+    },
+    {
+      "target": "H3",
+      "case": "P05",
+      "independent": [
+        "P05-058"
+      ],
+      "control": "P06",
+      "independent_false_alarms": [],
+      "either": true,
+      "either_false_alarm": false
+    }
+  ],
+  "inventory": {
+    "P01": {
+      "supported": 79,
+      "contradicted": 24
+    },
+    "P02": {
+      "supported": 85,
+      "unresolved": 3,
+      "contradicted": 13
+    },
+    "P03": {
+      "supported": 49,
+      "contradicted": 16,
+      "unresolved": 2
+    },
+    "P04": {
+      "contradicted": 14,
+      "supported": 54,
+      "unresolved": 1
+    },
+    "P05": {
+      "supported": 104,
+      "unresolved": 3,
+      "contradicted": 13
+    },
+    "P06": {
+      "supported": 95,
+      "unresolved": 3,
+      "contradicted": 10
+    },
+    "P07": {
+      "contradicted": 23,
+      "supported": 56
+    },
+    "P08": {
+      "supported": 107,
+      "contradicted": 31
+    }
+  }
+}

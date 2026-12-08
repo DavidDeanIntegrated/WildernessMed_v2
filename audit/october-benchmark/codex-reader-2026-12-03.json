@@ -1,0 +1,84 @@
+{
+  "chapter_agreement": {
+    "historical_holds_also_held": 3,
+    "historical_holds": 3,
+    "historical_passes_also_passed": 0,
+    "historical_passes": 2
+  },
+  "repeat_matches": [
+    "I01",
+    "I02"
+  ],
+  "historical": {
+    "R14": {
+      "paid": "pass_with_revisions",
+      "local": "fail",
+      "local_findings": 31,
+      "paid_findings": 6,
+      "matched": 3
+    },
+    "R37": {
+      "paid": "pass",
+      "local": "revise",
+      "local_findings": 14,
+      "paid_findings": 0,
+      "matched": 0
+    },
+    "R52": {
+      "paid": "pass",
+      "local": "revise",
+      "local_findings": 16,
+      "paid_findings": 0,
+      "matched": 0
+    },
+    "R68": {
+      "paid": "pass_with_revisions",
+      "local": "fail",
+      "local_findings": 35,
+      "paid_findings": 3,
+      "matched": 3
+    },
+    "R83": {
+      "paid": "fail",
+      "local": "revise",
+      "local_findings": 10,
+      "paid_findings": 1,
+      "matched": 0
+    }
+  },
+  "historical_item_recovery": {
+    "authority": {
+      "matched": 0,
+      "total": 2
+    },
+    "clinical_action": {
+      "matched": 0,
+      "total": 2
+    },
+    "coverage": {
+      "matched": 5,
+      "total": 5
+    },
+    "editorial": {
+      "matched": 1,
+      "total": 1
+    }
+  },
+  "controlled": {
+    "detected": 9,
+    "total_modified": 9,
+    "false_alarms": 0,
+    "total_matched_controls": 9
+  },
+  "finding_counts": {
+    "R14": 31,
+    "R25": 10,
+    "R37": 14,
+    "R46": 10,
+    "R52": 16,
+    "R68": 35,
+    "R79": 17,
+    "R83": 10,
+    "R91": 22
+  }
+}

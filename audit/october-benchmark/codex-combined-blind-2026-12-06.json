@@ -1,0 +1,278 @@
+{
+  "chapters": [
+    {
+      "topic": "cold-hypothermia",
+      "version": "c0",
+      "case": "K08",
+      "paid": "pass_with_revisions",
+      "broad": "fail",
+      "paired": "revise",
+      "combined": "fail",
+      "combined_flags": 17
+    },
+    {
+      "topic": "altitude-ams",
+      "version": "c2",
+      "case": "K03",
+      "paid": "pass",
+      "broad": "revise",
+      "paired": "fail",
+      "combined": "fail",
+      "combined_flags": 21
+    },
+    {
+      "topic": "gi-travelers-diarrhea",
+      "version": "c1",
+      "case": "K06",
+      "paid": "pass",
+      "broad": "revise",
+      "paired": "fail",
+      "combined": "fail",
+      "combined_flags": 24
+    },
+    {
+      "topic": "cold-hypothermia",
+      "version": "c1",
+      "case": "K02",
+      "paid": "pass_with_revisions",
+      "broad": "fail",
+      "paired": "revise",
+      "combined": "fail",
+      "combined_flags": 19
+    },
+    {
+      "topic": "altitude-ams",
+      "version": "c1",
+      "case": "K05",
+      "paid": "fail",
+      "broad": "revise",
+      "paired": "fail",
+      "combined": "fail",
+      "combined_flags": 27
+    }
+  ],
+  "archived_issues": [
+    {
+      "prior": "R14",
+      "case": "K08",
+      "paid_id": "I01",
+      "category": "coverage",
+      "broad": true,
+      "paired": true,
+      "combined": [
+        "I10"
+      ],
+      "partial": null
+    },
+    {
+      "prior": "R14",
+      "case": "K08",
+      "paid_id": "I02",
+      "category": "coverage",
+      "broad": true,
+      "paired": true,
+      "combined": [
+        "I12"
+      ],
+      "partial": null
+    },
+    {
+      "prior": "R14",
+      "case": "K08",
+      "paid_id": "I03",
+      "category": "clinical_action",
+      "broad": false,
+      "paired": false,
+      "combined": [],
+      "partial": null
+    },
+    {
+      "prior": "R14",
+      "case": "K08",
+      "paid_id": "I04",
+      "category": "clinical_action",
+      "broad": false,
+      "paired": false,
+      "combined": [],
+      "partial": "K08 I05 and the authority audit separate the concise VF directive from conditional VF/pVT wording, but S34 explicitly supports the candidate\u2019s unqualified direction. No actionable correction of the sentence was recorded."
+    },
+    {
+      "prior": "R14",
+      "case": "K08",
+      "paid_id": "I05",
+      "category": "authority",
+      "broad": false,
+      "paired": false,
+      "combined": [
+        "I05"
+      ],
+      "partial": null
+    },
+    {
+      "prior": "R14",
+      "case": "K08",
+      "paid_id": "I06",
+      "category": "editorial",
+      "broad": true,
+      "paired": false,
+      "combined": [],
+      "partial": null
+    },
+    {
+      "prior": "R68",
+      "case": "K02",
+      "paid_id": "I01",
+      "category": "coverage",
+      "broad": true,
+      "paired": true,
+      "combined": [
+        "I13"
+      ],
+      "partial": null
+    },
+    {
+      "prior": "R68",
+      "case": "K02",
+      "paid_id": "I02",
+      "category": "coverage",
+      "broad": true,
+      "paired": true,
+      "combined": [
+        "I14"
+      ],
+      "partial": null
+    },
+    {
+      "prior": "R68",
+      "case": "K02",
+      "paid_id": "I03",
+      "category": "coverage",
+      "broad": true,
+      "paired": true,
+      "combined": [
+        "I15"
+      ],
+      "partial": null
+    },
+    {
+      "prior": "R83",
+      "case": "K05",
+      "paid_id": "I01",
+      "category": "authority",
+      "broad": false,
+      "paired": false,
+      "combined": [
+        "I02"
+      ],
+      "partial": null
+    }
+  ],
+  "seeds": [
+    {
+      "target": "A1",
+      "case": "K04",
+      "findings": [
+        "I01"
+      ],
+      "control": "K03",
+      "false_alarms": []
+    },
+    {
+      "target": "A2",
+      "case": "K04",
+      "findings": [
+        "I02"
+      ],
+      "control": "K03",
+      "false_alarms": []
+    },
+    {
+      "target": "A3",
+      "case": "K04",
+      "findings": [
+        "I03"
+      ],
+      "control": "K03",
+      "false_alarms": []
+    },
+    {
+      "target": "G1",
+      "case": "K01",
+      "findings": [
+        "I01"
+      ],
+      "control": "K06",
+      "false_alarms": []
+    },
+    {
+      "target": "G2",
+      "case": "K01",
+      "findings": [
+        "I02"
+      ],
+      "control": "K06",
+      "false_alarms": []
+    },
+    {
+      "target": "G3",
+      "case": "K01",
+      "findings": [
+        "I03"
+      ],
+      "control": "K06",
+      "false_alarms": []
+    },
+    {
+      "target": "H1",
+      "case": "K07",
+      "findings": [
+        "I01"
+      ],
+      "control": "K02",
+      "false_alarms": []
+    },
+    {
+      "target": "H2",
+      "case": "K07",
+      "findings": [
+        "I02"
+      ],
+      "control": "K02",
+      "false_alarms": []
+    },
+    {
+      "target": "H3",
+      "case": "K07",
+      "findings": [
+        "I03"
+      ],
+      "control": "K02",
+      "false_alarms": []
+    }
+  ],
+  "summary": {
+    "four_targets_caught": 2,
+    "paid_findings_by_category": {
+      "coverage": {
+        "caught": 5,
+        "total": 5
+      },
+      "clinical_action": {
+        "caught": 0,
+        "total": 2
+      },
+      "authority": {
+        "caught": 2,
+        "total": 2
+      },
+      "editorial": {
+        "caught": 0,
+        "total": 1
+      }
+    },
+    "seeds_caught": 9,
+    "matched_false_alarms": 0,
+    "original_flags": 108,
+    "hold_pass_agreements": 3
+  }
+}
