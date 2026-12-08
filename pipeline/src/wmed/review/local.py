@@ -264,9 +264,15 @@ def finish(directory, response_path, instruction_response=None):
             binding = direct_binding(meta["topic"], candidate_text=draft, packet_text=files["packet.json"].decode(),
                 record=record, evaluation_run=evaluation,
                 evaluation_input_sha256=digest(files["input.md"]))
-            artifacts["verification.json"] = encode({**record.model_dump(mode="json"), "provider": "codex-session",
+            payload = {**record.model_dump(mode="json"), "provider": "codex-session",
                 "model": "session reviewer", "request": directory.name, "response_sha256": identity,
-                "reviewer": answer["reviewer"], "cost_usd": 0, "deterministic_overrides": result.deterministic_overrides})
+                "reviewer": answer["reviewer"], "cost_usd": 0, "deterministic_overrides": result.deterministic_overrides}
+            # The original record digest preserves insertion order inside clinical matrices.
+            # Sorting those keys for storage would invalidate the binding on re-read.
+            if record.verification_matrix is None and record.criteria_evaluation is None:
+                artifacts["verification.json"] = encode(payload)
+            else:
+                artifacts["verification.json"] = (json.dumps(payload, ensure_ascii=False, indent=2) + "\n").encode()
             artifacts["verification.binding.json"] = encode(binding.model_dump(mode="json"))
             output["status"] = record.verdict.value
     report = [f"# {meta['topic']} review", "", f"Result: {output['status']}.",

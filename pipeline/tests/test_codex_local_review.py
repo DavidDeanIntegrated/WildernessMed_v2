@@ -47,6 +47,25 @@ def test_complete_reuses_postprocessing_and_binds_exact_inputs(reading):
     assert not json.loads((result / "verification.json").read_bytes())["publication_allowed"]
 
 
+def test_clinical_matrix_order_survives_release_serialization(reading, monkeypatch):
+    from wmed.models.run import VerificationRecord
+    from wmed.publication.identity import verification_digest
+    from wmed.review import local
+
+    original = local.postprocess_verifier_response
+
+    def with_matrix(*args, **kwargs):
+        result = original(*args, **kwargs)
+        result.record.verification_matrix = {"units": [{"unit_id": "N01", "disposition": "checked"}], "complete": True}
+        return result
+
+    monkeypatch.setattr(local, "postprocess_verifier_response", with_matrix)
+    output = submit(reading)
+    binding = json.loads((output / "verification.binding.json").read_bytes())
+    recovered = VerificationRecord.model_validate_json((output / "verification.json").read_bytes())
+    assert verification_digest(recovered) == binding["verification_sha256"]
+
+
 def test_partial_reading_has_no_release_artifacts(reading):
     reading[1].update(scope="partial", fresh_context=False)
     result = submit(reading)
