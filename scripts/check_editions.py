@@ -69,5 +69,25 @@ def check(root=ROOT):
             raise ValueError(f'{topic}: clinical verification or independent comparison binding failed')
     return len(articles)
 
+def check_original_archive(archive, root=ROOT):
+    records = json.loads((root / 'audit/editions.json').read_bytes())
+    count = 0
+    for topic, entry in records.items():
+        if entry['status'] != 'original_publication':
+            continue
+        for relative_path, expected in entry['original_release_files'].items():
+            original = archive / relative_path
+            if not original.is_file() or sha(original.read_bytes()) != expected:
+                raise ValueError(f'{topic}: original release missing or changed: {relative_path}')
+            count += 1
+    print(f'{count} original release artifacts match their imported hashes.')
+
+
 if __name__ == '__main__':
+    import argparse
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--original-archive', type=Path, help='Check the preserved private release files')
+    args = parser.parse_args()
     print(f'{check()} public manuscripts match their edition records.')
+    if args.original_archive is not None:
+        check_original_archive(args.original_archive)

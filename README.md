@@ -20,3 +20,5 @@ Use Python 3.12 or later. Create a venv with `python3.12 -m venv .venv`, then in
 From the root, run `.venv/bin/python -m pytest -q pipeline/tests` and `.venv/bin/python scripts/check_editions.py`. In `site/`, run `npm ci` once, then `npm run build`. GitHub Pages serves the prebuilt `docs/` directory. Editing a public manuscript invalidates its stored review identity.
 
 The public repository carries bibliographic records; keep a separate protected copy of private evidence, frozen requests and original reader responses. The public register documents what was checked. It cannot reconstruct licensed source text or demonstrate clinical correctness by itself.
+
+The local migration preserved the inherited release artifacts in `runs/inherited-releases/`. Recheck them with `.venv/bin/python scripts/check_editions.py --original-archive runs/inherited-releases`. The separate private evidence store includes 1,273 inherited source records. Completeness varies by record. A bibliographic entry alone cannot support a clinical instruction.
