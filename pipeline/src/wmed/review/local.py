@@ -82,15 +82,19 @@ def prepare(paths, args):
     candidate = args.candidate.read_bytes()
     packet_bytes = args.packet.read_bytes()
     draft = candidate.decode()
-    fm, _ = split_frontmatter(draft)
+    fm, body = split_frontmatter(draft)
     packet = EvidencePacket.model_validate_json(packet_bytes)
     if not fm or fm.get("id") != args.topic or packet.topic_id != args.topic:
         raise ValueError("Candidate frontmatter and packet must identify the requested topic")
-    from wmed.writing.writer import accept_clinical_summary
-    _, body = split_frontmatter(draft)
+    from wmed.writing.writer import accept_clinical_summary, draft_citations
+    from wmed.publication.semantics import check_semantic_preservation
     _, card_problems = accept_clinical_summary(fm.get("clinical_summary"), packet, body)
     if card_problems:
         raise ValueError("Clinical field card: " + " | ".join(card_problems))
+    conflicts = check_semantic_preservation(packet, body).critical
+    if conflicts:
+        raise ValueError("Clinical meaning changed: " + " | ".join(
+            f"{finding.claim_id}: {finding.detail}" for finding in conflicts))
     cfg = load_config(paths.config)
     contract = load_contracts(paths.curriculum).get(args.topic)
     preflight = run_preflight(args.topic, draft, packet, load_source_metadata(
@@ -116,6 +120,10 @@ def prepare(paths, args):
         corpus = assembled.text
     if not corpus.strip():
         raise ValueError("Missing source corpus")
+    included = set(re.findall(r'^<source id="([^"]+)"', corpus, re.M))
+    missing = set(draft_citations(body)) - included
+    if missing:
+        raise ValueError("Cited originals missing from the frozen evidence: " + ", ".join(sorted(missing)))
     req = build_verifier_request(args.topic, draft, packet, corpus,
         (paths.prompts / "verifier.md").read_text(),
         contract=contract, scope_text=scope, use_matrix=True,

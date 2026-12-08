@@ -64,6 +64,9 @@ def private_to_public(request, primary_path, independent_path, root, write):
     ver = (reading/'verification.json').read_bytes()
     assessment = eligibility(paths, topic, draft, files['packet.json'], VerificationRecord.model_validate_json(ver),
                              reading/'verification.binding.json')
+    local_receipt = request.parent.parent / 'edition-checks' / request.name / (reading.name + '.json')
+    local_receipt.parent.mkdir(parents=True, exist_ok=True)
+    atomic_write_text(local_receipt, assessment.model_dump_json(indent=2) + '\n')
     if not assessment.accepted:
         raise ValueError('Acceptance criteria: '+str(assessment.blockers))
     if not write:

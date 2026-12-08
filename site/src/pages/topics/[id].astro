@@ -20,4 +20,9 @@ const links=fm.sources.filter(id=>sources[id]?.url || sources[id]?.doi);
 {fm.clinical_summary&&<FieldSummary block={fm.clinical_summary} body={ch.body}/>}
 <Content/>
 {links.length>0&&<details><summary>Source publications and identifiers</summary><ul>{links.map(id=><li><a href={sources[id].url||'https://doi.org/'+sources[id].doi}>{sources[id].title||id}</a></li>)}</ul></details>}
-<p><a href="https://github.com/DavidDeanIntegrated/WildernessMed_v2/blob/main/audit/editions.json">Edition and verification record</a></p></Reader>
+{pending && <p>
+  <a href={`https://github.com/DavidDeanIntegrated/WildernessMed_v2/blob/main/audit/${ch.id}/comparisons.json`}>Clinical comparisons for this chapter</a>
+  {' · '}
+  <a href={`https://github.com/DavidDeanIntegrated/WildernessMed_v2/blob/main/audit/${ch.id}/eligibility.json`}>Release checks</a>
+</p>}
+<p><a href="https://github.com/DavidDeanIntegrated/WildernessMed_v2/blob/main/audit/editions.json">Edition register</a></p></Reader>
