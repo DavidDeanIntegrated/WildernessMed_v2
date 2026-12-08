@@ -28,6 +28,7 @@ const domainOrder = [...byDomain.keys()].sort((a, b) => {
 const statusOf = (id: string) => (published.has(id) ? "published" : (states[id]?.status ?? "pending"));
 const inPipeline = topics.filter((t) => !["published", "pending"].includes(statusOf(t.id))).length;
 const reviewed = reports.filter((r) => r.data.verification?.human_reviewed).length;
+const awaitingReview = reports.filter((r) => r.data.status === "draft").length;
 
 // Filters are offered only where the data can answer them.
 const filters = [
@@ -51,7 +52,7 @@ const filters = [
     <p class="coverage">
       {published.size} of {topics.length} curriculum topics published{
         inPipeline > 0 ? ` · ${inPipeline} in the pipeline` : ""
-      }
+      }{awaitingReview > 0 ? ` · ${awaitingReview} awaiting physician review` : ""}
     </p>
   </section>
 
