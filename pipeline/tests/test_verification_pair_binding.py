@@ -510,9 +510,12 @@ def test_22_a_legacy_acceptance_parses_and_is_never_given_a_value():
     assert back.verification_pair_binding_sha256 is None
 
 
+PRIVATE_PUBLICATIONS = Path(__file__).resolve().parents[2] / "runs/inherited-releases/knowledge/published"
+
+
 @pytest.mark.skipif(
-    not Path(__file__).resolve().parents[2].joinpath("knowledge/published/cold-hypothermia/final-acceptance.json").is_file(),
-    reason="live corpus not present",
+    not (PRIVATE_PUBLICATIONS / "cold-hypothermia/final-acceptance.json").is_file(),
+    reason="private original release archive not installed",
 )
 def test_23_the_live_acceptance_records_are_byte_stable():
     """Durable acceptance bytes must not move, and parsing must not inject a
@@ -528,13 +531,13 @@ def test_23_the_live_acceptance_records_are_byte_stable():
         ("altitude-ams", "bf3cf3dbb8dc5961e581f85f84507d49286d95d1b0e2f5d17547eeb98b99ce1b"),
         ("cold-hypothermia", None),
     ):
-        p = Path(__file__).resolve().parents[2].joinpath(f"knowledge/published/{topic}/final-acceptance.json")
+        p = PRIVATE_PUBLICATIONS / topic / "final-acceptance.json"
         before = hashlib.sha256(p.read_bytes()).hexdigest()
         acc = FinalAcceptanceRecord.model_validate_json(p.read_text())
         assert acc.verification_pair_binding_sha256 == want
         assert ("verification_pair_binding_sha256" in json.loads(p.read_text())) == (want is not None)
         assert hashlib.sha256(p.read_bytes()).hexdigest() == before
-    altitude = Path(__file__).resolve().parents[2].joinpath("knowledge/published/altitude-ams/final-acceptance.json")
+    altitude = PRIVATE_PUBLICATIONS / "altitude-ams/final-acceptance.json"
     assert hashlib.sha256(altitude.read_bytes()).hexdigest() == "8813814c1d0e9a6f7084f0a14dab4470fb101dd0e0a1414530d473fbb6fa60a6"
 
 
