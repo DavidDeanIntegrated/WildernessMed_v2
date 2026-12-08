@@ -1,0 +1,15 @@
+{
+  "binding_kind": "direct_evaluation",
+  "candidate_bytes_sha256": "58eddb5bca135c8dbcb64d7f1863b20e5f05f602c66f4148ecea5afd18935604",
+  "candidate_identity_sha256": "c654c9e796e71da88bb4cc7b9f98daea1f588f964d771564a3cbffd4d58719e4",
+  "evaluation_input_sha256": "a16877f64becd6e07a013611cac1b334663249711137740b6d735d9aaf96d99e",
+  "evaluation_run": "codex-local/af65f48bf9bccd3e57f14b39155242c910c5469029450079b1081c5fc415513e/fe72a5ef4d7ab6a516b73c2df08de1d24aeb384f4609568e5ead4632c5905bad/726310577c534a3b9869635ac6d28a778f88fb8bbd95030f8a70dbdc5b7681a0",
+  "evidence_packet_sha256": "f6cb4111c5c9755e46c151b60981ff5867c52457868a1655dac478fcd959e4f3",
+  "record": "verification pair binding",
+  "schema_version": 2,
+  "source_binding_sha256": null,
+  "source_verification_sha256": null,
+  "topic_id": "heat-hyponatremia",
+  "verification_context_id": null,
+  "verification_sha256": "758f102136835e6ab3459d0f4d98d657fa56cf6166bc21af60b1fbb4c56e3385"
+}

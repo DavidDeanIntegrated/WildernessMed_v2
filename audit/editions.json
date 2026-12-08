@@ -190,6 +190,17 @@
       "knowledge/published/heat-acclimatization/verification.json": "cc052df02db63ebb1f15a0ca52050b7ab59cab48b6737e487d7e4c270806f692"
     }
   },
+  "heat-hyponatremia": {
+    "status": "needs_physician_review",
+    "manuscript_sha256": "58eddb5bca135c8dbcb64d7f1863b20e5f05f602c66f4148ecea5afd18935604",
+    "request": "af65f48bf9bccd3e57f14b39155242c910c5469029450079b1081c5fc415513e",
+    "reading": "cb75a736d7e9b05eb27825bccd2ef4cdc354fba28d15c774dac3cc6c6645f5d9",
+    "packet_sha256": "f6cb4111c5c9755e46c151b60981ff5867c52457868a1655dac478fcd959e4f3",
+    "comparisons_sha256": "0ed21c6436fca0c3c465a05e92ecfdfc628a554a6dcee66decda878e297fb386",
+    "eligibility_sha256": "b127631e2af37e86a663af6b21c3605149a6c36ef8f7528d946246a90586da99",
+    "whole_chapter_comparisons": 41,
+    "independent_comparisons": 30
+  },
   "heat-illness": {
     "status": "original_publication",
     "manuscript_sha256": "560d327d3569d424bfb1d6eeb8876d5eb1bd5831022e05a61d949a2acd893ff1",

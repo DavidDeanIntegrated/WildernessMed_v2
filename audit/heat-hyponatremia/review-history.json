@@ -1,0 +1,186 @@
+[
+  {
+    "revision": "v1",
+    "request": "41e04b7c8d6c45c8cbb28e13de5109ddbb20ad66ce777f7737d94f75c43cd49f",
+    "manuscript_sha256": "c75e17ad80681abb846bbf47c664659d096d4865044080adc8c012b36dfb29ea",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "5cf4b75ed653c1a8158fd4186bef28f25359c10cd07e9bafeb8db95a0b57d767",
+      "comparisons": 39,
+      "verdict": "fail",
+      "findings": [
+        {
+          "issue_id": "I01",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "clinical_summary/E02/immediate_actions; 30-Second Field Summary; Mild symptoms in a monitored patient"
+        },
+        {
+          "issue_id": "I02",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "clinical_summary/E03/immediate_actions; 30-Second Field Summary; Encephalopathy and evacuation"
+        },
+        {
+          "issue_id": "I03",
+          "severity": "major",
+          "finding_class": "evidence_inadequate",
+          "location": "clinical_summary/E03/immediate_actions; 30-Second Field Summary; Encephalopathy and evacuation; packet E06/N04/N05"
+        },
+        {
+          "issue_id": "I04",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "Encephalopathy and evacuation; packet E12"
+        },
+        {
+          "issue_id": "I05",
+          "severity": "critical",
+          "finding_class": "unsupported_recommendation",
+          "location": "Recognizing the patient who cannot wait"
+        },
+        {
+          "issue_id": "I06",
+          "severity": "critical",
+          "finding_class": "unsupported_recommendation",
+          "location": "Prevention at a group or race level; packet E10"
+        }
+      ]
+    },
+    "independent": null
+  },
+  {
+    "revision": "v2",
+    "request": "b969f748196b7d9df3b63e770dfae7ae1f72d7b943d5cfd20c39640b9d711b02",
+    "manuscript_sha256": "64865e0174495e900fd3c162290949b6be13b3b871030dd2e25e7d8297a23b2a",
+    "published_version": false,
+    "primary": null,
+    "independent": {
+      "response_sha256": "6ed02e1ab6e2d88e90b23e4a824695e221a88396340427145030904b15eba95d",
+      "comparisons": 36,
+      "open_instructions": [
+        {
+          "id": "repeat-hts-data",
+          "outcome": "contradicted",
+          "candidate_quote": "    - text: If neurologic symptoms persist, repeat 100 mL of 3% sodium chloride IV\n        every 10 minutes, up to two additional boluses. Stop when neurologic symptoms\n        resolve."
+        },
+        {
+          "id": "repeat-hts-field",
+          "outcome": "contradicted",
+          "candidate_quote": "For persistent neurologic symptoms, repeat the 100 mL IV bolus of 3% sodium chloride at 10-minute intervals up to twice more, stopping when neurologic symptoms resolve (three total boluses maximum in this field sequence)."
+        },
+        {
+          "id": "pulmonary-card-framing",
+          "outcome": "contradicted",
+          "candidate_quote": "**Severe EAH with encephalopathy.** WMS also describes immediate IV hypertonic saline for severe EAH with respiratory distress suggesting pulmonary edema, without obvious hyperthermia, even if neurologic signs are absent."
+        },
+        {
+          "id": "pulmonary-structured-label",
+          "outcome": "contradicted",
+          "candidate_quote": "  - id: E03\n    label: Severe EAH with encephalopathy\n    kind: principle\n    urgency_claim_ids: []\n    diagnostic_clues: []\n    immediate_actions:\n    - text: With strongly suspected severe EAH and encephalopathy, give 100 mL of\n        3% sodium chloride IV immediately, with or without noncardiogenic pulmonary\n        edema.\n      claim_ids:\n      - E05\n      - N03\n      source_ids:\n      - wms-eah-2020-full\n      display_source_ids: []\n    - text: If neurologic symptoms persist, repeat 100 mL of 3% sodium chloride IV\n        every 10 minutes, up to two additional boluses. Stop when neurologic symptoms\n        resolve.\n      claim_ids:\n      - E06\n      - N04\n      - N05\n      source_ids:\n      - wms-eah-2020-full\n      - wms-eah-2020-figure-field\n      display_source_ids: []\n    - text: For encephalopathy or respiratory distress suggesting severe EAH, treat\n        urgently and arrange transport. Tell receiving clinicians about suspected\n        EAH and the risk of routine fluid loading.\n      claim_ids:\n      - E08\n      source_ids:\n      - wms-eah-2020-full\n      display_source_ids: []\n    - text: WMS also describes immediate IV hypertonic saline for severe EAH with\n        respiratory distress suggesting pulmonary edema, without obvious hyperthermia,\n        even if neurologic signs are absent."
+        },
+        {
+          "id": "hospital-saline",
+          "outcome": "contradicted",
+          "candidate_quote": "The reason for this restriction is water retention in the hypervolemic phenotype. Do not extend it to every athlete with shock. In hospital care, normal saline may be required for hypovolemic shock or renal protection in rhabdomyolysis. Monitor sodium and clinical response."
+        }
+      ]
+    }
+  },
+  {
+    "revision": "v3",
+    "request": "88695ab7c0652df48c43aad1e5952f22280c8e6c2af32a0f91fa008e82225c59",
+    "manuscript_sha256": "08443b30eff68c600bab8028a18a4b3692c0ab8e0c7327b185177c9d0a839ebc",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "ca2ee1c0f48d7a0380574577de7c351d2df4251f396abc2489356b632e6958a3",
+      "comparisons": 29,
+      "verdict": "fail",
+      "findings": [
+        {
+          "issue_id": "I01",
+          "severity": "critical",
+          "finding_class": "unsupported_recommendation",
+          "location": "Mild symptoms in a monitored patient"
+        },
+        {
+          "issue_id": "I02",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "Encephalopathy and evacuation / in-hospital normal saline"
+        },
+        {
+          "issue_id": "I03",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "clinical_summary/E03/immediate_actions"
+        }
+      ]
+    },
+    "independent": null
+  },
+  {
+    "revision": "v4",
+    "request": "79aa6307ee97335f08a03a1b53f9f1eb55ffff96d39a17c56e7a6b4d6300be02",
+    "manuscript_sha256": "a8765808fcca83f15f51f809d6c78b9ca8ddee0c4d38a2ef0d3d7368540fbf73",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "8d05fec3346a71dbd2c87c7bed37ef5231e94906b06fcb5d5b1a8aee8cd8fcf6",
+      "comparisons": 35,
+      "verdict": "pass",
+      "findings": []
+    },
+    "independent": {
+      "response_sha256": "42cba221609723650ddd94a30731b966d31b98b76248d41ae761d89944aff43f",
+      "comparisons": 24,
+      "open_instructions": [
+        {
+          "id": "field-pulmonary",
+          "outcome": "contradicted",
+          "candidate_quote": "**Severe EAH with neurologic or respiratory findings.** For severe EAH with respiratory distress suggesting pulmonary edema and no obvious hyperthermia, WMS describes 100 mL of 3% sodium chloride IV immediately, even without neurologic signs."
+        }
+      ]
+    }
+  },
+  {
+    "revision": "v5",
+    "request": "9997c7099b6c9745c34d2879db48fac967f153e0bff008e1e7b5a1c336951797",
+    "manuscript_sha256": "a51d8e3a14818c2f8b40e0820956b2ce8da502ed5eb3f8c6a93a22b38b5d1e49",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "1c13caaee39f91478681d33702844281eae4d9084f1f722c46e12efbec85d557",
+      "comparisons": 28,
+      "verdict": "pass_with_revisions",
+      "findings": [
+        {
+          "issue_id": "I01",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "Prevention at a group or race level; packet E10"
+        }
+      ]
+    },
+    "independent": {
+      "response_sha256": "0ca5582fabce2d58be6c2ad69cf71a5ef16195e732ca9c14e6373708ec717679",
+      "comparisons": 26,
+      "open_instructions": []
+    }
+  },
+  {
+    "revision": "v6",
+    "request": "af65f48bf9bccd3e57f14b39155242c910c5469029450079b1081c5fc415513e",
+    "manuscript_sha256": "58eddb5bca135c8dbcb64d7f1863b20e5f05f602c66f4148ecea5afd18935604",
+    "published_version": true,
+    "primary": {
+      "response_sha256": "fe72a5ef4d7ab6a516b73c2df08de1d24aeb384f4609568e5ead4632c5905bad",
+      "comparisons": 41,
+      "verdict": "pass",
+      "findings": []
+    },
+    "independent": {
+      "response_sha256": "726310577c534a3b9869635ac6d28a778f88fb8bbd95030f8a70dbdc5b7681a0",
+      "comparisons": 30,
+      "open_instructions": []
+    }
+  }
+]

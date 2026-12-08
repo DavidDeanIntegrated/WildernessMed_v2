@@ -1,0 +1,58 @@
+{
+  "topic_id": "heat-hyponatremia",
+  "verdict": "pass",
+  "critical_errors": [],
+  "major_errors": [],
+  "minor_errors": [],
+  "numeric_claims_verified": true,
+  "references_verified": true,
+  "guideline_currency_verified": true,
+  "publication_allowed": true,
+  "issues": [],
+  "verification_matrix": {
+    "schema_version": 2,
+    "units_sha256": "ba47cd8205d050908aa17f518c88c6fbb277c94342fc8cfa2c808c809e26a92e",
+    "expected_unit_ids": [
+      "preflight::count_noun:N05"
+    ],
+    "dispositions": [
+      {
+        "unit_id": "preflight::count_noun:N05",
+        "state": "pass",
+        "draft_sections": [
+          "30-Second Field Summary",
+          "Encephalopathy and evacuation"
+        ],
+        "claim_ids": [
+          "E06",
+          "N04",
+          "N05"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "The field sequence allows at most three boluses."
+      }
+    ],
+    "completeness": {
+      "expected": 1,
+      "disposed": 1,
+      "missing_unit_ids": [],
+      "duplicate_unit_ids": [],
+      "unknown_unit_ids": [],
+      "failing_without_issue": [],
+      "pass_contradicted": [],
+      "malformed": []
+    },
+    "complete": true,
+    "blocking_unit_ids": []
+  },
+  "criteria_evaluation": null,
+  "provider": "codex-session",
+  "model": "session reviewer",
+  "request": "af65f48bf9bccd3e57f14b39155242c910c5469029450079b1081c5fc415513e",
+  "response_sha256": "fe72a5ef4d7ab6a516b73c2df08de1d24aeb384f4609568e5ead4632c5905bad",
+  "reviewer": "Codex independent primary reviewer eah_six_primary",
+  "cost_usd": 0,
+  "deterministic_overrides": []
+}

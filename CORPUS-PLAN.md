@@ -1,6 +1,6 @@
 # Completing the second edition
 
-This production map links every topic still awaiting a public edition at the December 8 inventory to its original scope. The edition register and local inventory give current status as chapters clear. Each linked scope identifies the decisions a chapter must teach. [Edition register](audit/editions.json) · [Original curriculum](curriculum/topics.yaml) · [Verification instructions](README.md#author-and-verify-a-chapter)
+This production map links every topic still awaiting a public edition at the latest release to its original scope. The edition register and local inventory give current status as chapters clear. Each linked scope identifies the decisions a chapter must teach. [Edition register](audit/editions.json) · [Original curriculum](curriculum/topics.yaml) · [Verification instructions](README.md#author-and-verify-a-chapter)
 
 ## Environmental illness and rescue
 
@@ -8,7 +8,6 @@ Resolve hydration versus hyponatremia, cooling versus nonfreezing injury, and sa
 
 - [Nonfreezing Cold Injury and Chilblains](curriculum/topic-plans/cold-nfci.yaml)
 - [Cold-Water Immersion and Rescue Collapse](curriculum/topic-plans/cold-water-immersion.yaml)
-- [Exercise-Associated Hyponatremia](curriculum/topic-plans/heat-hyponatremia.yaml)
 - [Dehydration and Oral Rehydration in the Field](curriculum/topic-plans/heat-dehydration.yaml)
 - [Avalanche Terrain Risk and Travel Decision-Making](curriculum/topic-plans/avalanche-terrain.yaml)
 - [Swiftwater and Flood Rescue — Medical Considerations](curriculum/topic-plans/swiftwater-rescue.yaml)
@@ -58,7 +57,6 @@ Test incubation and specimen timing against the illness day. Distinguish prevent
 - [Tick-Borne Illnesses](curriculum/topic-plans/id-tickborne.yaml)
 - [Malaria and Mosquito-Borne Illness — Prevention and Prophylaxis](curriculum/topic-plans/id-mosquito.yaml)
 - [Animal Bites and Rabies Post-Exposure Prophylaxis](curriculum/topic-plans/animal-bites-rabies.yaml)
-- [Leptospirosis and Waterborne Zoonoses](curriculum/topic-plans/id-lepto-zoonoses.yaml)
 - [Skin and Soft-Tissue Infections in the Field](curriculum/topic-plans/id-skin-soft-tissue.yaml)
 - [Pre-Travel Vaccination and Prophylaxis Planning](curriculum/topic-plans/id-travel-prep.yaml)
 

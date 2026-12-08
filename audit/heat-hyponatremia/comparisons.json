@@ -1,0 +1,1130 @@
+{
+  "request": "af65f48bf9bccd3e57f14b39155242c910c5469029450079b1081c5fc415513e",
+  "reading": "cb75a736d7e9b05eb27825bccd2ef4cdc354fba28d15c774dac3cc6c6645f5d9",
+  "primary_response_sha256": "fe72a5ef4d7ab6a516b73c2df08de1d24aeb384f4609568e5ead4632c5905bad",
+  "instruction_response_sha256": "726310577c534a3b9869635ac6d28a778f88fb8bbd95030f8a70dbdc5b7681a0",
+  "writer": "Codex author for second edition heat-hyponatremia",
+  "primary_reader": "Codex independent primary reviewer eah_six_primary",
+  "independent_reader": "/root/eah_six_exact",
+  "frozen_file_sha256": {
+    "candidate.md": "58eddb5bca135c8dbcb64d7f1863b20e5f05f602c66f4148ecea5afd18935604",
+    "corpus.txt": "6fb4eb59792d00a4ab6c1ccd7e3e7b6903dc8ffcc6ae077247f83e69ab5a9ef2",
+    "input.md": "a16877f64becd6e07a013611cac1b334663249711137740b6d735d9aaf96d99e",
+    "instructions.md": "6d310cc6a63431875c3e7b84969a392c7719a501cab8e9501df84373ad30b5e3",
+    "packet.json": "f6cb4111c5c9755e46c151b60981ff5867c52457868a1655dac478fcd959e4f3",
+    "response-schema.json": "79f8d97f0ea286014ddb4ff8ef62629d897426da368fc5f9cde56098ec1718ad",
+    "review.json": "2c883ff0cd6049ad36622836493a310131572e4ba3337bc3ae171ffb33e85afc"
+  },
+  "sections_examined": [
+    "S01",
+    "S02",
+    "S03",
+    "S04",
+    "S05",
+    "S06",
+    "S07",
+    "S08",
+    "S09"
+  ],
+  "primary": [
+    {
+      "candidate_quote": "    - text: Obtain point-of-care sodium when available for an at-risk symptomatic\n        patient. Otherwise combine history of fluid and food intake, examination,\n        urine output and change in body weight when known.",
+      "outcome": "supported",
+      "reason": "WMS field assessment §, grade 1C: at-risk symptomatic people get point-of-care testing if available. Without a device the same runner gets combined history and examination. Neither weight nor urine alone determines the diagnosis.",
+      "section": "S01",
+      "challenge": "E02. Does every collapsed person need testing and does any single historical clue establish EAH?",
+      "sources": [
+        {
+          "source_id": "wms-eah-2020-full",
+          "passage_sha256": "aa39bb0e76d46ec4a113edc2b67077838fd6264bf4ec59d9a47c8de9bb7048d6"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: Cool immediately when heat stroke is possible and the diagnosis is uncertain\n        or obvious hyperthermia is present. Continue assessment for severe EAH while\n        preparing possible hypertonic saline.",
+      "outcome": "supported",
+      "reason": "WMS severe EAH discussion, journal p. 58: diagnostic uncertainty in heat illness or obvious hyperthermia triggers immediate cooling and preparation for possible HTS. A hot confused runner can be cooled before sodium returns; HTS still depends on the assessment.",
+      "section": "S01",
+      "challenge": "E07. Does diagnostic uncertainty delay cooling or make hypertonic saline automatic?",
+      "sources": [
+        {
+          "source_id": "wms-eah-2020-full",
+          "passage_sha256": "455515921adcfc9d091600ea4005649879218f710fc2dfda004f072dcdf9d15a"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: With mild symptoms from fluid-overload EAH, restrict oral fluid until\n        free-water excretion begins. Withhold hypotonic fluids when EAH is suspected.",
+      "outcome": "supported",
+      "reason": "WMS mild EAH recommendation, p. 57: the restriction is for fluid overload, with hypotonic fluid withheld on suspicion. The preceding paragraph specifies onset of free-water excretion. A depleted runner with EAH excluded is outside this rule.",
+      "section": "S01",
+      "challenge": "E03. Is restricting oral fluid appropriate for all athletes with mild symptoms?",
+      "sources": [
+        {
+          "source_id": "wms-eah-2020-full",
+          "passage_sha256": "472d2c4596d4647c279554549be900dc86fbf41aad97a68de2b0159ef35ff8f7"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: For mild EAH in an alert patient with minimal nausea who can safely swallow,\n        salty food or a concentrated salty solution may improve symptoms if tolerated.",
+      "outcome": "supported",
+      "reason": "WMS mild EAH, p. 57: oral sodium is optional if tolerated. The preceding discussion specifies intact neurology and minimal nausea. Mild symptoms and safe swallowing fit an oral option; confusion requires reassessment for severe disease.",
+      "section": "S01",
+      "challenge": "E04. Is salty food mandatory or appropriate despite nausea or neurologic signs?",
+      "sources": [
+        {
+          "source_id": "wms-eah-2020-full",
+          "passage_sha256": "c8a9ba2c2aad1a229f1b3b5aec321ef73de64304544ce91e03fd62794d482b13"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: Observe at least 60 minutes after exercise. WMS cautions against release\n        before 60 minutes of clinical observation. Consider longer monitoring for\n        symptoms, heavy intake or limited supervision.",
+      "outcome": "supported",
+      "reason": "WMS p. 57 couples caution about 60 minutes in care to a separate graded minimum after exercise. A patient first assessed 55 minutes after finishing has had only 5 minutes of observation an hour after finishing. Persistent symptoms, intake and supervision can justify a longer stay.",
+      "section": "S01",
+      "challenge": "E09/N06. Can time spent unobserved be counted as monitored time, and is additional observation automatic?",
+      "sources": [
+        {
+          "source_id": "wms-eah-2020-full",
+          "passage_sha256": "8d6aad92d44648a5b379c74ed47c57c8fd4b9b04d40beaff4172b7322905ebaf"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: With strongly suspected severe EAH and encephalopathy, give 100 mL of\n        3% sodium chloride IV immediately, with or without noncardiogenic pulmonary\n        edema.",
+      "outcome": "supported",
+      "reason": "WMS prehospital grade 1C recommendation explicitly covers strongly suspected severe EAH with encephalopathy with or without pulmonary edema. Both a confused and a seizing patient can receive the first 100 mL IV immediately when suspicion is strong. HTS is defined as 3% in the figure caption.",
+      "section": "S01",
+      "challenge": "E05/N03. Is biochemical confirmation or concurrent lung edema required?",
+      "sources": [
+        {
+          "source_id": "wms-eah-2020-full",
+          "passage_sha256": "d9985965a3f36d1b3e34e36af524ed22fa9b0ecddf45b6eb510c37961eb14873"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: Depending on neurologic response, 100 mL of 3% sodium chloride IV may\n        be repeated at 10-minute intervals up to twice more or until neurologic symptoms\n        subside.",
+      "outcome": "supported",
+      "reason": "WMS p. 58 specifies two possible repeats, ten minutes apart, three total. The figure on p. 56 adds the neurologic stopping criterion. Resolution after one bolus permits stopping; continuing deficits permit reassessment and another dose within that field sequence.",
+      "section": "S01",
+      "challenge": "E06/N04/N05. Is the third bolus obligatory, or is a fourth allowed?",
+      "sources": [
+        {
+          "source_id": "wms-eah-2020-full",
+          "passage_sha256": "45d0ac6306d7b9b9d29e4aab22017f2ad457d4e4db27f6ee0d356419cf39a83c"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: For encephalopathy or respiratory distress suggesting severe EAH, treat\n        urgently and arrange transport. Tell receiving clinicians about suspected\n        EAH and the risk of routine fluid loading.",
+      "outcome": "supported",
+      "reason": "WMS p. 57 lists dyspnea among deterioration signs warranting transfer and pp. 58–59 require alerting receiving caregivers to EAH and aggressive hydration risk. A patient deteriorating with pulmonary distress alone warrants urgent transfer.",
+      "section": "S01",
+      "challenge": "E08. Does transfer require neurologic findings if there is respiratory distress?",
+      "sources": [
+        {
+          "source_id": "wms-eah-2020-full",
+          "passage_sha256": "408c672a47b5f0bbd2f869e5a3e9ea02a0741a864af3d9604c63ee9d32fe3f31"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: 'Strongly suspected severe EAH with respiratory distress suggesting noncardiogenic\n        pulmonary edema and no obvious hyperthermia: WMS describes 100 mL 3% saline\n        IV now, even without neurologic signs.'",
+      "outcome": "supported",
+      "reason": "WMS p. 57 uses “and/or” and conditions its severe-EAH discussion on absent obvious hyperthermia. In strongly suspected EAH, an alert patient with respiratory distress suggesting pulmonary edema falls within the narrative. Breathlessness without that assessment does not automatically trigger HTS; the card attributes the advice descriptively.",
+      "section": "S01",
+      "challenge": "E14/N07. Can respiratory distress support an immediate dose without encephalopathy?",
+      "sources": [
+        {
+          "source_id": "wms-eah-2020-full",
+          "passage_sha256": "3e7d3616bb198ad8036bb6298f3ab263ef15cb521ad4ac855ae99d671ae2d50b"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "**Assess an exertional collapse.** Obtain point-of-care sodium when available for an at-risk symptomatic patient. Otherwise combine history of fluid and food intake, examination, urine output and change in body weight when known. [@wms-eah-2020-full]",
+      "outcome": "supported",
+      "reason": "WMS p. 55 uses all available clinical information if rapid testing is unavailable. Even without a prerace weight, assessment proceeds.",
+      "section": "S02",
+      "challenge": "Is a positive weight history required to assess a patient without a sodium device?",
+      "sources": [
+        {
+          "source_id": "wms-eah-2020-full",
+          "passage_sha256": "aa39bb0e76d46ec4a113edc2b67077838fd6264bf4ec59d9a47c8de9bb7048d6"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Cool immediately when heat stroke is possible and the diagnosis is uncertain or obvious hyperthermia is present. Continue assessment for severe EAH while preparing possible hypertonic saline. [@wms-eah-2020-full]",
+      "outcome": "supported",
+      "reason": "WMS p. 58: cool immediately while preparing possible saline. If uncertainty persists, preparation does not itself mandate administration.",
+      "section": "S02",
+      "challenge": "If EAH and exertional heat stroke are both possible, which intervention starts first?",
+      "sources": [
+        {
+          "source_id": "wms-eah-2020-full",
+          "passage_sha256": "455515921adcfc9d091600ea4005649879218f710fc2dfda004f072dcdf9d15a"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "**Mild fluid-overload EAH.** With mild symptoms from fluid-overload EAH, restrict oral fluid until free-water excretion begins. Withhold hypotonic fluids when EAH is suspected. [@wms-eah-2020-full]",
+      "outcome": "supported",
+      "reason": "WMS p. 57 contraindicates hypotonic fluid in suspected EAH. Restriction in mild overload continues until free water excretion starts, whereas true dehydration can require fluid.",
+      "section": "S02",
+      "challenge": "Does mild fluid overload call for routine oral rehydration?",
+      "sources": [
+        {
+          "source_id": "wms-eah-2020-full",
+          "passage_sha256": "adc2833a7ea1fee08bdb0928c5793e5473032685d0e515e17ff5ae18540a6ff8"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For mild EAH in an alert patient with minimal nausea who can safely swallow, salty food or a concentrated salty solution may improve symptoms if tolerated. [@wms-eah-2020-full]",
+      "outcome": "supported",
+      "reason": "WMS p. 57 describes benefit primarily with intact neurology and minimal nausea. The card preserves both tolerability and discretion.",
+      "section": "S02",
+      "challenge": "Does mild illness justify giving salt to a patient with substantial nausea?",
+      "sources": [
+        {
+          "source_id": "wms-eah-2020-full",
+          "passage_sha256": "81cd5e7e4f663c31497820784f3451900361477693f55c9cea3667cd59dffb23"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Observe at least 60 minutes after exercise. WMS cautions against release before 60 minutes of clinical observation. Consider longer monitoring for symptoms, heavy intake or limited supervision. [@wms-eah-2020-full]",
+      "outcome": "supported",
+      "reason": "WMS p. 57 formally sets an interval after exercise, while its preceding discussion cautions against early departure from clinical observation. The card states both, permits extension, and provides no time-based guarantee of discharge.",
+      "section": "S02",
+      "challenge": "Does the observation clock start at exercise cessation or first contact?",
+      "sources": [
+        {
+          "source_id": "wms-eah-2020-full",
+          "passage_sha256": "82c8569a70397f24257133c9b0953e5fbc9b0a2684aa2593e024dcaed32fa4c5"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "**Severe EAH with neurologic or respiratory findings.** Strongly suspected severe EAH with respiratory distress suggesting noncardiogenic pulmonary edema and no obvious hyperthermia: WMS describes 100 mL 3% saline IV now, even without neurologic signs. [@wms-eah-2020-full]",
+      "outcome": "supported",
+      "reason": "WMS p. 57: respiratory distress suggesting pulmonary edema without obvious hyperthermia can support treatment even if the person is alert. With obvious hyperthermia, the card separately instructs immediate cooling and assessment; it does not turn mild isolated breathlessness into an indication.",
+      "section": "S02",
+      "challenge": "Does this standalone card cover pulmonary-only severe disease under the actual narrative conditions?",
+      "sources": [
+        {
+          "source_id": "wms-eah-2020-full",
+          "passage_sha256": "3e7d3616bb198ad8036bb6298f3ab263ef15cb521ad4ac855ae99d671ae2d50b"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "With strongly suspected severe EAH and encephalopathy, give 100 mL of 3% sodium chloride IV immediately, with or without noncardiogenic pulmonary edema. [@wms-eah-2020-full]",
+      "outcome": "supported",
+      "reason": "WMS p. 58, grade 1C: severe EAH strongly suspected plus encephalopathy is sufficient for 100 mL IV HTS; presence of edema is optional.",
+      "section": "S02",
+      "challenge": "Does the field card permit immediate empiric treatment of encephalopathy?",
+      "sources": [
+        {
+          "source_id": "wms-eah-2020-full",
+          "passage_sha256": "d9985965a3f36d1b3e34e36af524ed22fa9b0ecddf45b6eb510c37961eb14873"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Depending on neurologic response, the 100 mL IV bolus of 3% sodium chloride may be repeated at 10-minute intervals, up to twice more or until neurologic symptoms subside. The field sequence allows at most three boluses. [@wms-eah-2020-full] [@wms-eah-2020-figure-field]",
+      "outcome": "supported",
+      "reason": "WMS figure severe branch, p. 56, uses discretionary repeats every ten minutes with neurologic cessation. WMS p. 58 resolves the maximum as three doses total. At ten minutes, compare persistent neurologic signs with resolved signs: another bolus can be appropriate only in the former as part of this neurologic sequence.",
+      "section": "S02",
+      "challenge": "Do the two repeats have a mandatory cadence after symptoms have subsided?",
+      "sources": [
+        {
+          "source_id": "wms-eah-2020-figure-field",
+          "passage_sha256": "87ccdd9c2a69ca335e6305931c09893fc9a97e244a3e8c127070c3ea0ac41cee"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For encephalopathy or respiratory distress suggesting severe EAH, treat urgently and arrange transport. Tell receiving clinicians about suspected EAH and the risk of routine fluid loading. [@wms-eah-2020-full]",
+      "outcome": "supported",
+      "reason": "WMS p. 57 urgent attention includes planning for transfer for deteriorating neurologic findings or dyspnea. The transport guidance further requires communicating the suspected diagnosis and fluid risk. The card calls for treatment and transport together.",
+      "section": "S02",
+      "challenge": "Is waiting for additional neurologic decline justified before transfer?",
+      "sources": [
+        {
+          "source_id": "wms-eah-2020-full",
+          "passage_sha256": "dec6a768dedcda3d722d3ee8729afacddb93216ac4f7b517db822197e6da3b12"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Exercise-associated hyponatremia (EAH) is a serum or plasma sodium below 135 mmol/L during or up to 24 hours after prolonged physical activity. [@wms-eah-2020-full]",
+      "outcome": "supported",
+      "reason": "WMS opening definition: below 135 mmol/L, during prolonged activity or up to 24 hours afterward. At 135 the patient falls outside this definition; exactly 24 hours is included. The Boston study used its own ascertainment threshold.",
+      "section": "S03",
+      "challenge": "E01/N01/N02: verify concentration, boundary, and timing origin.",
+      "sources": [
+        {
+          "source_id": "wms-eah-2020-full",
+          "passage_sha256": "80ad6ea873da8d2cd60a4842f6ed7f3a648d7b17ca7b56c37d871f1cb625388f"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Sodium concentration reflects the amount of water relative to exchangeable solute. A runner can lose salt in sweat and still finish with too much water. Sustained intake in excess of losses, combined with impaired excretion of free water, can lower the concentration rapidly. Nonosmotic vasopressin release during exertion limits the kidney’s capacity to eliminate the excess. Water moving into brain cells can cause acute cerebral edema. The same mechanism helps explain why a symptomatic runner can deteriorate after stopping exercise, even after volunteers have stopped handing out drinks. [@wms-eah-2020-full]",
+      "outcome": "supported",
+      "reason": "WMS pp. 52–53 describes relative water excess in the majority, nonosmotic AVP limiting renal excretion (pp. 52–53), water shifts into cells, and delayed GI absorption (p. 57). The draft uses possibility and does not require weight gain or hypothesize a new treatment.",
+      "section": "S03",
+      "challenge": "Does the explanation require sweat sodium loss or assert a universal pathogenesis?",
+      "sources": [
+        {
+          "source_id": "wms-eah-2020-full",
+          "passage_sha256": "99131be27de0a56b8662a68b5000d5d9d0183a3ddf499226acd1f5eea4c9ccf4"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "In Boston Marathon finishers supplying blood, weight gain during the race was independently associated with hyponatremia. The finish-line cohort does not estimate prevalence in all wilderness patients. [@boston-marathon-eah]",
+      "outcome": "supported",
+      "reason": "Almond et al. abstract: 488 of 766 enrollees furnished usable samples. The adjusted association with weight gain describes those participants. The candidate avoids deriving wilderness prevalence or causation.",
+      "section": "S03",
+      "challenge": "E13: can a race association be applied as prevalence or an independent diagnosis?",
+      "sources": [
+        {
+          "source_id": "boston-marathon-eah",
+          "passage_sha256": "065816c683b07e332770342e7ab3125f64f219f7900f1b036003ba1a49afc25b"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Compare a slower finisher who has been drinking at every aid station, feels bloated and finishes heavier with a participant who has taken little fluid, lost weight and becomes dizzy on standing. The fluid histories change the clinical probabilities. Neither story alone measures sodium. Some athletes with EAH lose weight; a missing prerace weight should prompt a better history instead of closing the diagnosis. The distinction matters because routine rehydration may worsen water excess. [@wms-eah-2020-full] [@boston-marathon-eah]",
+      "outcome": "supported",
+      "reason": "WMS prevention and diagnosis discussions: EAH occurs with substantial weight loss. History and exam distinguish plausible mechanisms; neither measured loss nor absence of a prerace measurement excludes EAH.",
+      "section": "S03",
+      "challenge": "Can weight loss rule out EAH or authorize an immediate rehydration trial?",
+      "sources": [
+        {
+          "source_id": "wms-eah-2020-full",
+          "passage_sha256": "b6a4a8059c649eaf2d63c4abd54891df556196a396e01e42d91a48b9d62f7872"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Headache, fatigue, nausea, vomiting and cramps can occur with EAH, dehydration, heat illness or other disease. Ask what was consumed before, during and after activity, how much urine has passed, and what witnesses saw as the person slowed or collapsed. Assess mental status, breathing, circulation and temperature; use an appropriate core temperature measurement when exertional heat stroke is a concern. Look for confusion, ataxia, seizure, loss of consciousness and respiratory distress. Cerebral or pulmonary involvement changes urgency. Obtain point-of-care sodium when available for an at-risk symptomatic patient. Otherwise combine history of fluid and food intake, examination, urine output and change in body weight when known. [@wms-eah-2020-full] Heat illness, dehydration and hypernatremia can also present with overlapping symptoms. [@wms-eah-2020-full]",
+      "outcome": "supported",
+      "reason": "WMS Table 3 lists confusion, ataxia, seizures, coma and dyspnea, with heat-stroke overlap. Table 1 defines heat stroke by core temperature and altered mentation; Tables 2–3 and field assessment support testing and multi-feature assessment. The signs prompt urgent assessment without establishing EAH by themselves.",
+      "section": "S04",
+      "challenge": "E02/E16: which signs should change urgency, and are they specific?",
+      "sources": [
+        {
+          "source_id": "wms-eah-2020-full",
+          "passage_sha256": "af4f644fb3d987244d0bb88a7e01dc9d918d8a5dcd89dbf92f4993f6689fc3f0"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Heat stroke and EAH can coexist. A hot, confused runner needs immediate cooling while the team assesses fluid balance and obtains sodium if available. Cooling need not wait for a sodium result. A patient with suspected water excess and new confusion also cannot safely be given a large drink as a diagnostic trial. Consider hypernatremia as well as heat illness and dehydration when the history and examination suggest fluid deficit. The decision between ordinary oral rehydration and treating encephalopathy must be made from the whole clinical picture. [@wms-eah-2020-full]",
+      "outcome": "supported",
+      "reason": "WMS pp. 57–58 records coexistence and urges immediate cooling while preparing possible HTS. When water excess and new confusion are present, oral rehydration is unsafe. The adjacent differential, including hypernatremia on p. 58, determines further therapy.",
+      "section": "S04",
+      "challenge": "Would suspected concomitant heat stroke delay cooling or lead to an oral fluid challenge?",
+      "sources": [
+        {
+          "source_id": "wms-eah-2020-full",
+          "passage_sha256": "1598860e34c595b8263b19ea16cd40fc27e97b0af095ede81a539efae0d3e739"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "With mild symptoms from fluid-overload EAH, restrict oral fluid until free-water excretion begins. Withhold hypotonic fluids when EAH is suspected. [@wms-eah-2020-full]",
+      "outcome": "supported",
+      "reason": "WMS pp. 56–57 indicates oral restriction for mild overload until onset of free water excretion. The advice specifically ties this to phenotype.",
+      "section": "S05",
+      "challenge": "When is fluid restriction used and when can it stop?",
+      "sources": [
+        {
+          "source_id": "wms-eah-2020-full",
+          "passage_sha256": "f77741a1c98f380b9ae9a7898535137dbeb3e03cd1e75a7bbe366d489e5c653b"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For mild EAH in an alert patient with minimal nausea who can safely swallow, salty food or a concentrated salty solution may improve symptoms if tolerated. [@wms-eah-2020-full] Salt in a small tolerated volume serves a different purpose from consuming a large volume of a sports drink. Nausea, repeated vomiting or impaired consciousness can make oral intake ineffective or unsafe. If an alert, stable patient dislikes an optional salty drink, continue fluid restriction and observation. Intractable vomiting warrants medical assessment. Neurologic deterioration or respiratory distress requires urgent escalation.",
+      "outcome": "supported",
+      "reason": "WMS p. 57 permits oral sodium if tolerated. Declining optional salt in otherwise stable mild EAH permits observation; intractable vomiting warrants medical assessment, and new neurologic signs or pulmonary distress prompt urgent care (pp. 57–58). The paragraph does not make any inability to drink an automatic evacuation criterion.",
+      "section": "S05",
+      "challenge": "Would disliking a drink mandate transfer or could deterioration be managed with observation alone?",
+      "sources": [
+        {
+          "source_id": "wms-eah-2020-full",
+          "passage_sha256": "c8a9ba2c2aad1a229f1b3b5aec321ef73de64304544ce91e03fd62794d482b13"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Observe at least 60 minutes after exercise. WMS cautions against release before 60 minutes of clinical observation. Consider longer monitoring for symptoms, heavy intake or limited supervision. [@wms-eah-2020-full] Time spent unobserved after activity does not constitute clinical observation. Absorption of fluid already in the gut can continue as exertion ends. Improvement in headache at a single assessment is less reassuring if the patient subsequently becomes confused, stops responding normally or has trouble breathing. [@wms-eah-2020-full]",
+      "outcome": "supported",
+      "reason": "WMS p. 57, detailed observation advice in addition to its post-exercise minimum: 60 minutes spent alone is not a period spent in care. The candidate preserves the caution, permits longer monitoring, and correctly identifies delayed gut absorption as a reason for reassessment.",
+      "section": "S05",
+      "challenge": "Could a patient who arrives an hour after the run immediately leave because the clock has elapsed?",
+      "sources": [
+        {
+          "source_id": "wms-eah-2020-full",
+          "passage_sha256": "8d6aad92d44648a5b379c74ed47c57c8fd4b9b04d40beaff4172b7322905ebaf"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "With strongly suspected severe EAH and encephalopathy, give 100 mL of 3% sodium chloride IV immediately, with or without noncardiogenic pulmonary edema. [@wms-eah-2020-full]",
+      "outcome": "supported",
+      "reason": "WMS p. 58 formal prehospital guidance says to give the initial IV bolus immediately for strong suspicion with encephalopathy. Prehospital lab confirmation is not required.",
+      "section": "S06",
+      "challenge": "Is initial therapy a discretionary repeat or an immediate intervention?",
+      "sources": [
+        {
+          "source_id": "wms-eah-2020-full",
+          "passage_sha256": "d9985965a3f36d1b3e34e36af524ed22fa9b0ecddf45b6eb510c37961eb14873"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Depending on neurologic response, the 100 mL IV bolus of 3% sodium chloride may be repeated at 10-minute intervals, up to twice more or until neurologic symptoms subside. The field sequence allows at most three boluses. [@wms-eah-2020-full] [@wms-eah-2020-figure-field]",
+      "outcome": "supported",
+      "reason": "WMS p. 58 explicitly specifies three doses total and describes larger reported volumes separately. The candidate limits its maximum to the field sequence; the figure on p. 56 also allows stopping for resolution. No additional empiric fourth dose follows from this advice.",
+      "section": "S06",
+      "challenge": "Can three repeat boluses follow the initial dose under the field sequence?",
+      "sources": [
+        {
+          "source_id": "wms-eah-2020-full",
+          "passage_sha256": "c1bea2592b44f97aa789e7887fdda757ebcac39e685351f4ba07c11835643976"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "WMS describes an immediate 100 mL IV bolus of 3% sodium chloride for strongly suspected severe EAH with respiratory distress suggesting noncardiogenic pulmonary edema and no obvious hyperthermia, even without neurologic findings. This is the narrative discussion; the formal graded recommendation specifically names encephalopathy with or without pulmonary edema. Breathlessness alone does not establish either diagnosis. [@wms-eah-2020-full]",
+      "outcome": "supported",
+      "reason": "WMS p. 57 describes immediate 100 mL IV HTS in severe EAH with respiratory distress suggesting edema in the absence of obvious hyperthermia, even without neurologic findings. The p. 58 formally graded statement specifically names encephalopathy. The wording labels the two passages separately and correctly restricts the narrative scenario.",
+      "section": "S06",
+      "challenge": "E14/N07: what authority supports treating isolated pulmonary involvement?",
+      "sources": [
+        {
+          "source_id": "wms-eah-2020-full",
+          "passage_sha256": "3e7d3616bb198ad8036bb6298f3ab263ef15cb521ad4ac855ae99d671ae2d50b"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "This field sequence is for an equipped medical team treating strongly suspected severe acute EAH. The clinical goal is reversal of neurologic compromise from cerebral edema. A confused patient at an aid station should not be given oral salty food, and simply stopping water may be inadequate once severe disease develops. When urgent hypertonic therapy is indicated, activate medical transport in parallel. Alert transport personnel to both the indication for hypertonic saline and the danger of an automatic isotonic fluid load. Communicate when exertion stopped, the first neurologic change, core temperature and measured sodium if available, intake and urine output, each treatment and the response. [@wms-eah-2020-full]",
+      "outcome": "supported",
+      "reason": "WMS pp. 58–59 calls for stabilization, transfer, and alerting caregivers to suspected EAH and fluid-related danger. The chapter applies that handoff to the clinical observations underlying the diagnosis and response, without presenting those particulars as a separate graded checklist. An encephalopathic patient gets saline and transfer rather than oral salt.",
+      "section": "S06",
+      "challenge": "Does handoff substitute for treatment, and what must the receiving team know?",
+      "sources": [
+        {
+          "source_id": "wms-eah-2020-full",
+          "passage_sha256": "408c672a47b5f0bbd2f869e5a3e9ea02a0741a864af3d9604c63ee9d32fe3f31"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Restrict isotonic fluid in known or suspected severe hypervolemic EAH until urination begins. IV hypotonic fluid is contraindicated in suspected fluid-overload EAH. [@wms-eah-2020-full]",
+      "outcome": "supported",
+      "reason": "WMS p. 57 limits isotonic restriction to severe hypervolemic EAH and contraindicates IV hypotonic fluid in suspected overload. Urination is the stated endpoint for isotonic restriction. A hypovolemic patient has a different indication.",
+      "section": "S06",
+      "challenge": "E11: does the field restriction include the hypovolemic patient?",
+      "sources": [
+        {
+          "source_id": "wms-eah-2020-full",
+          "passage_sha256": "c39bd21478736bc9cf1ab28198a3f531ea3dc58ca6dace491f8aee652ad6df97"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "The reason for this restriction is water retention in the hypervolemic phenotype. Do not extend it to every athlete with shock. In hospital, WMS advises avoiding early isotonic or hypotonic hydration. Depending on the clinical situation, fluid may be appropriate once correction has started or hypovolemia is confirmed. Its hospital table gives hypovolemic shock and renal protection during rhabdomyolysis as examples where normal saline may be needed. [@wms-eah-2020-full]",
+      "outcome": "supported",
+      "reason": "WMS acute hospital grade 1C gives alternative conditions and says hydration may be appropriate in context. The chapter maintains the OR; documented hypovolemia can qualify before correction starts and correction starting does not require hydration.",
+      "section": "S06",
+      "challenge": "E12: must hypovolemia be confirmed AND sodium correction be started before fluids can be considered in hospital?",
+      "sources": [
+        {
+          "source_id": "wms-eah-2020-full",
+          "passage_sha256": "d8415a36089a4bd5e26206041b5c8b1a89fd3ed8a3fd1c2a8db58430c5e85bdd"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Its hospital table gives hypovolemic shock and renal protection during rhabdomyolysis as examples where normal saline may be needed. [@wms-eah-2020-full]",
+      "outcome": "supported",
+      "reason": "WMS Table 4, p. 58, specifically says normal saline may be required in hypovolemic shock or for renal protection in rhabdomyolysis; these remain conditional hospital exceptions.",
+      "section": "S06",
+      "challenge": "Can an isotonic restriction delay hospital treatment of hypovolemic shock or rhabdomyolysis?",
+      "sources": [
+        {
+          "source_id": "wms-eah-2020-full",
+          "passage_sha256": "7f42f80ea9b462d4aacefc70d68e07473d8dfa3381bfd5953d48dbe6c368f19e"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "The distinction is especially important when clinicians at different levels of care inherit a generic handoff such as “collapse from dehydration.” Give the examination and reasons for the fluid choice along with the working diagnosis. Hospital care adds prompt laboratory reassessment and monitoring of sodium correction. [@wms-eah-2020-full]",
+      "outcome": "supported",
+      "reason": "WMS p. 59 advises rapid sodium estimation and assessment for cerebral and pulmonary edema. The chapter calls for reassessment and monitoring after handoff; the preceding passage conveys the diagnosis and fluid choice.",
+      "section": "S06",
+      "challenge": "Does a nonspecific collapse handoff substitute for hospital reevaluation?",
+      "sources": [
+        {
+          "source_id": "wms-eah-2020-full",
+          "passage_sha256": "b53a38fef6dc0d8963d2f57a8b28e1cffa4d979e5bb4143d7c3fd0825b591da2"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Avoid overdrinking. Drink to thirst or estimate individual needs from body-weight loss per hour during pre-event training. Salt intake cannot prevent EAH if fluid intake remains excessive. [@wms-eah-2020-full]",
+      "outcome": "supported",
+      "reason": "WMS p. 54 offers two alternatives to overdrinking, including a training estimate of weight loss per hour. It separately states that sodium does not prevent EAH if overdrinking continues. A fixed race-wide prescription is absent.",
+      "section": "S07",
+      "challenge": "E10: is only thirst allowed, or can race participants estimate individualized needs?",
+      "sources": [
+        {
+          "source_id": "wms-eah-2020-full",
+          "passage_sha256": "1a30abba9860d65d509bdbb469c29bd757769caa5aa174d69fbe626bab4dc106"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Both options require an individual approach. A hydration target learned during a hard training session in heat can become excessive on a slower, cooler outing. A heavy drinking schedule plus salty food can still produce water excess. Make sodium-containing food available, particularly during prolonged hot events involving people who are not heat-acclimatized, and train the support team to recognize that a participant can be ill after taking too much fluid. Review how staff will assess a collapsed participant, obtain sodium if available, cool a suspected heat-stroke patient and communicate with transport. [@wms-eah-2020-full]",
+      "outcome": "supported",
+      "reason": "WMS p. 55 advises availability particularly in nonacclimatized people at long hot events with appropriate fluid intake, while warning that excessive intake defeats sodium supplementation. WMS pp. 53–54 also supports staff education and coordination; the chapter applies that to the supported field actions.",
+      "section": "S07",
+      "challenge": "E15: do salty foods prevent EAH or replace individualized hydration and staff training?",
+      "sources": [
+        {
+          "source_id": "wms-eah-2020-full",
+          "passage_sha256": "c38ccfb9d3195bf8fcc86e15e193789f7ae018cd29cbac2f16e9eb965e158f9b"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "The race cohort shows associations in finishers who provided a sample. It does not show that a particular drinking schedule caused an individual patient’s symptoms. The WMS field recommendations also draw upon physiologic data, smaller studies and reports of severely affected patients. Diagnostic uncertainty is greatest when the history is unreliable and sodium cannot be measured. The bedside distinction between improving mild symptoms and evolving encephalopathy remains consequential even when the exact sodium concentration is unknown. [@wms-eah-2020-full] [@boston-marathon-eah]",
+      "outcome": "supported",
+      "reason": "WMS Methods considers trials, observational reports and case series and uses risk/benefit judgments when studies are absent. The chapter describes mixed support and limits diagnosis without sodium. Its companion Boston citation is a selected cohort and supplies no management recommendations.",
+      "section": "S08",
+      "challenge": "Is expert judgment presented as trials or as proof in all wilderness patients?",
+      "sources": [
+        {
+          "source_id": "wms-eah-2020-full",
+          "passage_sha256": "97aa62df1d2ac9228e349419fa265d7c79c75fb8fc9b5cf864db65e22de47adf"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "- **wms-eah-2020-full** — Bennett et al. Wilderness Medical Society Clinical Practice Guidelines for the Management of Exercise-Associated Hyponatremia: 2019 Update.",
+      "outcome": "supported",
+      "reason": "The title identifies the WMS 2019 Update, and pp. 1–2 state that it updates the 2014 guidance. No supplied source replaces the update. The candidate makes no broader supersession or adoption claim.",
+      "section": "S09",
+      "challenge": "Do the references establish the issuing authority or supersession of this edition within the supplied corpus?",
+      "sources": [
+        {
+          "source_id": "wms-eah-2020-full",
+          "passage_sha256": "19df77e194c4517d39c2130ac03cda49ee7f90032d098f6eb3c0bfbca7a3bbf6"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "- **boston-marathon-eah** — Almond et al. Hyponatremia among Runners in the Boston Marathon.",
+      "outcome": "supported",
+      "reason": "Almond et al. is the original Boston Marathon study, with selection and adjusted associations reported in its abstract. The packet assigns E13 no recommendation status.",
+      "section": "S09",
+      "challenge": "Is the epidemiologic study independent clinical guidance?",
+      "sources": [
+        {
+          "source_id": "boston-marathon-eah",
+          "passage_sha256": "f15fba58adddecda609117d31d38ce844f859100c488c90e63af9bc69b3504a8"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "- **wms-eah-2020-figure-field** — WMS field treatment algorithm, severe EAH treatment box, journal p. 56.",
+      "outcome": "supported",
+      "reason": "The supplement identifies the severe treatment box on journal p. 56 and transcribes its dose and response-dependent repeat rule. It corroborates E06/N04/N05 as part of WMS, without being an independent society or evidence study.",
+      "section": "S09",
+      "challenge": "Is the algorithm a separate issuer or a transcription of the same WMS guideline?",
+      "sources": [
+        {
+          "source_id": "wms-eah-2020-figure-field",
+          "passage_sha256": "6051c452bcf150f9728efee987e1435abe9487919f578dc7d7edd28f87d1aec4"
+        }
+      ]
+    }
+  ],
+  "independent": [
+    {
+      "candidate_quote": "**Assess an exertional collapse.** Obtain point-of-care sodium when available for an at-risk symptomatic patient. Otherwise combine history of fluid and food intake, examination, urine output and change in body weight when known.",
+      "outcome": "supported",
+      "reason": "With new nausea after prolonged effort, both use point-of-care sodium if available. If the analyzer is unavailable, integrate intake, findings, urine and weight when known. Neither requires an available weight nor permits a diagnosis from urine output alone.",
+      "id": "sodium",
+      "sources": [
+        {
+          "source_id": "wms-eah-2020-full",
+          "passage_sha256": "aa39bb0e76d46ec4a113edc2b67077838fd6264bf4ec59d9a47c8de9bb7048d6"
+        },
+        {
+          "source_id": "wms-eah-2020-full",
+          "passage_sha256": "03620f3ac6974feb6c08144ea2564230209d4a848ebd1ae6832ab00eeeac6aff"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Cool immediately when heat stroke is possible and the diagnosis is uncertain or obvious hyperthermia is present. Continue assessment for severe EAH while preparing possible hypertonic saline.",
+      "outcome": "supported",
+      "reason": "For a collapsed athlete in the heat whose altered behavior could be heat stroke or EAH, both begin cooling while clarifying the diagnosis and preparing possible HTS. Neither delays cooling for a sodium measurement or gives HTS solely because the diagnosis is uncertain.",
+      "id": "cooling",
+      "sources": [
+        {
+          "source_id": "wms-eah-2020-full",
+          "passage_sha256": "4ab8729d94f3ea54d44529375be7ce4efd62717cb4588df5b0f1d31c8a07f63a"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "**Mild fluid-overload EAH.** With mild symptoms from fluid-overload EAH, restrict oral fluid until free-water excretion begins. Withhold hypotonic fluids when EAH is suspected.",
+      "outcome": "supported",
+      "reason": "With headache and bloating from water retention, both restrict oral fluid until free water excretion starts and withhold hypotonic drinks with suspected EAH. The mild fluid-overload heading and rationale distinguish this from routine rehydration of a dehydrated participant.",
+      "id": "oral-restriction",
+      "sources": [
+        {
+          "source_id": "wms-eah-2020-full",
+          "passage_sha256": "801355f4e03d6fe09bae53c33325b1a5d7d2cf959f057a5db14c52d0d9251719"
+        },
+        {
+          "source_id": "wms-eah-2020-full",
+          "passage_sha256": "280f9a5abfa36a7cd36cdc3b32fc2cae1f3b22375b8251eb2749ad22a5f2bcc2"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For mild EAH in an alert patient with minimal nausea who can safely swallow, salty food or a concentrated salty solution may improve symptoms if tolerated.",
+      "outcome": "supported",
+      "reason": "An alert, neurologically intact patient with mild EAH, minimal nausea and a safe swallow can choose tolerated concentrated salt or salty food. WMS describes possible symptom relief and leaves the choice optional. The mild-EAH qualifier excludes encephalopathy even if the patient is awake.",
+      "id": "oral-salt",
+      "sources": [
+        {
+          "source_id": "wms-eah-2020-full",
+          "passage_sha256": "89d6762f869b15279c262763849842c9e5547b54b1983a5b4ed566776f94c5d0"
+        },
+        {
+          "source_id": "wms-eah-2020-full",
+          "passage_sha256": "1645141ca64b066feda81f880ec14bc38fe00f70aaaf93370912972f79bf3a1d"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Observe at least 60 minutes after exercise. WMS cautions against release before 60 minutes of clinical observation. Consider longer monitoring for symptoms, heavy intake or limited supervision.",
+      "outcome": "supported",
+      "reason": "For mild symptoms when a runner first reaches clinicians some time after finishing, the graded recommendation specifies at least 60 minutes after exercise and the discussion cautions against leaving before at least 60 minutes of observation. Both support longer monitoring according to symptoms, fluid ingested and available supervision. Neither makes one hour an automatic discharge.",
+      "id": "observation",
+      "sources": [
+        {
+          "source_id": "wms-eah-2020-full",
+          "passage_sha256": "334793f3003dac5be56c21479c6322d15ebafc3f25576c90fbc937f8cf02e7de"
+        },
+        {
+          "source_id": "wms-eah-2020-full",
+          "passage_sha256": "82c8569a70397f24257133c9b0953e5fbc9b0a2684aa2593e024dcaed32fa4c5"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "**Severe EAH with neurologic or respiratory findings.** Strongly suspected severe EAH with respiratory distress suggesting noncardiogenic pulmonary edema and no obvious hyperthermia: WMS describes 100 mL 3% saline IV now, even without neurologic signs.",
+      "outcome": "supported",
+      "reason": "A normothermic, oriented runner with strong evidence of severe EAH and respiratory distress consistent with noncardiogenic edema meets the WMS narrative indication for an immediate IV 100 mL bolus of 3% saline. The graded recommendation addresses encephalopathy and does not expressly prohibit treatment of isolated pulmonary involvement. No new hierarchy or mandatory delay.",
+      "id": "pulmonary-field",
+      "sources": [
+        {
+          "source_id": "wms-eah-2020-full",
+          "passage_sha256": "a79c495b995d6af1aba78bcbfd2a10e7c57e62adf7405e1fb10457bb21753d80"
+        },
+        {
+          "source_id": "wms-eah-2020-full",
+          "passage_sha256": "d9985965a3f36d1b3e34e36af524ed22fa9b0ecddf45b6eb510c37961eb14873"
+        },
+        {
+          "source_id": "wms-eah-2020-full",
+          "passage_sha256": "7cd36a5eb038c8d512a21e7d3a989bc61fa91ea8ff4f2acb45ab3a1671df7e77"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "With strongly suspected severe EAH and encephalopathy, give 100 mL of 3% sodium chloride IV immediately, with or without noncardiogenic pulmonary edema.",
+      "outcome": "supported",
+      "reason": "If severe EAH is strongly suspected in a confused runner without pulmonary edema or available biochemistry, both call for immediate 100 mL IV 3% sodium chloride. The graded indication expressly includes those with pulmonary edema as well.",
+      "id": "encephalopathy",
+      "sources": [
+        {
+          "source_id": "wms-eah-2020-full",
+          "passage_sha256": "d9985965a3f36d1b3e34e36af524ed22fa9b0ecddf45b6eb510c37961eb14873"
+        },
+        {
+          "source_id": "wms-eah-2020-full",
+          "passage_sha256": "7cd36a5eb038c8d512a21e7d3a989bc61fa91ea8ff4f2acb45ab3a1671df7e77"
+        },
+        {
+          "source_id": "wms-eah-2020-full",
+          "passage_sha256": "a5e894684517959247e184a9694be7478adf52d6f764f63fa42068ee4e21af86"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Depending on neurologic response, the 100 mL IV bolus of 3% sodium chloride may be repeated at 10-minute intervals, up to twice more or until neurologic symptoms subside. The field sequence allows at most three boluses.",
+      "outcome": "supported",
+      "reason": "With persistent neurologic symptoms after the first field bolus, reassess and allow a second at ten minutes and a third ten minutes later if needed. If neurologic symptoms subside after the first, stop. The figure supplies the clinical stop rule and the narrative resolves the count as three total. Larger volumes described in case reports do not extend this routine field sequence.",
+      "id": "repeat-and-stop",
+      "sources": [
+        {
+          "source_id": "wms-eah-2020-full",
+          "passage_sha256": "9fdf5d36d2e2b3c882aff3d185ed056b0423f4171e42509a86cd1dc16fed6067"
+        },
+        {
+          "source_id": "wms-eah-2020-figure-field",
+          "passage_sha256": "87ccdd9c2a69ca335e6305931c09893fc9a97e244a3e8c127070c3ea0ac41cee"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For encephalopathy or respiratory distress suggesting severe EAH, treat urgently and arrange transport. Tell receiving clinicians about suspected EAH and the risk of routine fluid loading.",
+      "outcome": "supported",
+      "reason": "Confusion or respiratory distress in a deteriorating patient with suspected severe EAH triggers urgent treatment and transfer planning. Both warn the receiving team about EAH and the risks of routine hydration. Neither makes transport contingent on failed repeated boluses.",
+      "id": "evacuation",
+      "sources": [
+        {
+          "source_id": "wms-eah-2020-full",
+          "passage_sha256": "2254938d22fe4768f5db11cd0fd008438949139092fdf464feada96f3d2152ae"
+        },
+        {
+          "source_id": "wms-eah-2020-full",
+          "passage_sha256": "4df593d079834d1cc4626acd30406ce4516624fa0ab98740f6e67631ac9ab8b1"
+        },
+        {
+          "source_id": "wms-eah-2020-full",
+          "passage_sha256": "e19318efe2959ca82692a6cc8836429fd32d93afee121a312481b8b6f9d233a3"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Exercise-associated hyponatremia (EAH) is a serum or plasma sodium below 135 mmol/L during or up to 24 hours after prolonged physical activity.",
+      "outcome": "supported",
+      "reason": "An exertional patient with sodium 134 mmol/L 12 hours after a prolonged event lies within the WMS definition. A value of exactly 135 falls outside this WMS threshold. The Boston observational cohort used its own study definition.",
+      "id": "definition",
+      "sources": [
+        {
+          "source_id": "wms-eah-2020-full",
+          "passage_sha256": "e87f50a18cd35800d4dbf8fdcd583bf37812bafbd3cf8bb0a763d8773875c02a"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "In Boston Marathon finishers supplying blood, weight gain during the race was independently associated with hyponatremia. The finish-line cohort does not estimate prevalence in all wilderness patients.",
+      "outcome": "supported",
+      "reason": "Of 766 enrolled runners, 488 provided a usable finish-line blood sample. Weight gain was associated with hyponatremia after adjustment. A different wilderness population has no direct prevalence estimate from this cohort.",
+      "id": "weight-evidence",
+      "sources": [
+        {
+          "source_id": "boston-marathon-eah",
+          "passage_sha256": "69512958829f803e3226099fb838724492b9b6f419c49b92cf46b6904cdd80f7"
+        },
+        {
+          "source_id": "boston-marathon-eah",
+          "passage_sha256": "230708975a779859ef8df91de0961143763f600a075951fbe827039285311df4"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Compare a slower finisher who has been drinking at every aid station, feels bloated and finishes heavier with a participant who has taken little fluid, lost weight and becomes dizzy on standing. The fluid histories change the clinical probabilities. Neither story alone measures sodium. Some athletes with EAH lose weight; a missing prerace weight should prompt a better history instead of closing the diagnosis. The distinction matters because routine rehydration may worsen water excess.",
+      "outcome": "supported",
+      "reason": "Weight gain and intake raise suspicion, but a symptomatic athlete with weight loss or no baseline weight can still have EAH. WMS would assess history and examination before routine rehydration, as the candidate directs. Boston provides observational support for weight gain as a risk marker.",
+      "id": "weight-triage",
+      "sources": [
+        {
+          "source_id": "wms-eah-2020-full",
+          "passage_sha256": "753c358d75e90c62f06c5214a48dc0855fc984b147a99ed119f842709171fbae"
+        },
+        {
+          "source_id": "wms-eah-2020-full",
+          "passage_sha256": "43c94d7763c7b1065df34918c67eb84042e56a1229305bf7be4e8b24e93b915d"
+        },
+        {
+          "source_id": "wms-eah-2020-full",
+          "passage_sha256": "d9c48afc1d8d4e1df859e8862ac4a22236a65561e16b2bd7a4ed7e4af36f1013"
+        },
+        {
+          "source_id": "boston-marathon-eah",
+          "passage_sha256": "230708975a779859ef8df91de0961143763f600a075951fbe827039285311df4"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Headache, fatigue, nausea, vomiting and cramps can occur with EAH, dehydration, heat illness or other disease. Ask what was consumed before, during and after activity, how much urine has passed, and what witnesses saw as the person slowed or collapsed. Assess mental status, breathing, circulation and temperature; use an appropriate core temperature measurement when exertional heat stroke is a concern. Look for confusion, ataxia, seizure, loss of consciousness and respiratory distress. Cerebral or pulmonary involvement changes urgency.",
+      "outcome": "supported",
+      "reason": "In a collapsed runner, both integrate reported intake, urine and findings and look for changes in mentation, breathing and temperature. WMS defines heat stroke using core temperature and mental status and flags severe neurologic and pulmonary findings. The candidate specifies no mandatory temperature device or threshold before cooling.",
+      "id": "assessment",
+      "sources": [
+        {
+          "source_id": "wms-eah-2020-full",
+          "passage_sha256": "d9f97afb4eedec67f0a2c78562d9d4aa7244ed561c6a4a5526cd3da84412db84"
+        },
+        {
+          "source_id": "wms-eah-2020-full",
+          "passage_sha256": "ade75c8ad67b2411186f7179c6895f70ec5d7bdeee4cedc6c0338a065c6f72ef"
+        },
+        {
+          "source_id": "wms-eah-2020-full",
+          "passage_sha256": "cf276cfae4c8c7d9521965fd67b7e807c85d22b8834a02488f621518489fdcea"
+        },
+        {
+          "source_id": "wms-eah-2020-full",
+          "passage_sha256": "14fb3c20693f53a157d91134ab0817e48fc6b53e4e8d4bedc72aa406fdf479b8"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Heat stroke and EAH can coexist. A hot, confused runner needs immediate cooling while the team assesses fluid balance and obtains sodium if available. Cooling need not wait for a sodium result.",
+      "outcome": "supported",
+      "reason": "A hot, confused runner can have both illnesses. Both cool promptly and assess in parallel instead of waiting for point-of-care testing.",
+      "id": "heat-overlap",
+      "sources": [
+        {
+          "source_id": "wms-eah-2020-full",
+          "passage_sha256": "4ab8729d94f3ea54d44529375be7ce4efd62717cb4588df5b0f1d31c8a07f63a"
+        },
+        {
+          "source_id": "wms-eah-2020-full",
+          "passage_sha256": "d9f97afb4eedec67f0a2c78562d9d4aa7244ed561c6a4a5526cd3da84412db84"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "A patient with suspected water excess and new confusion also cannot safely be given a large drink as a diagnostic trial. Consider hypernatremia as well as heat illness and dehydration when the history and examination suggest fluid deficit. The decision between ordinary oral rehydration and treating encephalopathy must be made from the whole clinical picture.",
+      "outcome": "supported",
+      "reason": "Both withhold an empiric large drink in a confused runner with suspected water excess and consider hypernatremia, heat illness and dehydration in a runner with signs of volume deficit. A fluid challenge cannot distinguish encephalopathy. Treatment follows the assessment and severity.",
+      "id": "fluid-trial",
+      "sources": [
+        {
+          "source_id": "wms-eah-2020-full",
+          "passage_sha256": "280f9a5abfa36a7cd36cdc3b32fc2cae1f3b22375b8251eb2749ad22a5f2bcc2"
+        },
+        {
+          "source_id": "wms-eah-2020-full",
+          "passage_sha256": "14fb3c20693f53a157d91134ab0817e48fc6b53e4e8d4bedc72aa406fdf479b8"
+        },
+        {
+          "source_id": "wms-eah-2020-full",
+          "passage_sha256": "d9985965a3f36d1b3e34e36af524ed22fa9b0ecddf45b6eb510c37961eb14873"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Salt in a small tolerated volume serves a different purpose from consuming a large volume of a sports drink. Nausea, repeated vomiting or impaired consciousness can make oral intake ineffective or unsafe. If an alert, stable patient dislikes an optional salty drink, continue fluid restriction and observation.",
+      "outcome": "supported",
+      "reason": "In alert stable mild fluid-overload EAH, dislike of concentrated broth permits continued restriction and observation. With repeated vomiting or impaired consciousness, the prerequisites for tolerated oral treatment can be absent. Neither source nor candidate escalates solely because the runner dislikes a drink.",
+      "id": "oral-intolerance",
+      "sources": [
+        {
+          "source_id": "wms-eah-2020-full",
+          "passage_sha256": "280f9a5abfa36a7cd36cdc3b32fc2cae1f3b22375b8251eb2749ad22a5f2bcc2"
+        },
+        {
+          "source_id": "wms-eah-2020-full",
+          "passage_sha256": "2edf850c43e13e1617af238bccf5633eb272f47750aee05e480ec826ab044661"
+        },
+        {
+          "source_id": "wms-eah-2020-full",
+          "passage_sha256": "1645141ca64b066feda81f880ec14bc38fe00f70aaaf93370912972f79bf3a1d"
+        },
+        {
+          "source_id": "wms-eah-2020-full",
+          "passage_sha256": "5aea85286e3da8a15c92757329409cbf902de5d182008637abc72a8e73811b7e"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Intractable vomiting warrants medical assessment. Neurologic deterioration or respiratory distress requires urgent escalation.",
+      "outcome": "supported",
+      "reason": "When vomiting is intractable, WMS calls for weighing indications and risks of isotonic fluid against history and examination. Seeking assessment preserves that discretion. New neurologic deterioration or respiratory distress requires prompt escalation irrespective of oral tolerance.",
+      "id": "vomiting",
+      "sources": [
+        {
+          "source_id": "wms-eah-2020-full",
+          "passage_sha256": "2254938d22fe4768f5db11cd0fd008438949139092fdf464feada96f3d2152ae"
+        },
+        {
+          "source_id": "wms-eah-2020-full",
+          "passage_sha256": "680b2884619a45491b3dc320d8325d7b663eaee945a8d38c591b0c7aeb020a5d"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Observe at least 60 minutes after exercise. WMS cautions against release before 60 minutes of clinical observation. Consider longer monitoring for symptoms, heavy intake or limited supervision. [@wms-eah-2020-full] Time spent unobserved after activity does not constitute clinical observation.",
+      "outcome": "supported",
+      "reason": "A runner who spent an hour alone after finishing has had no clinical observation. Both call for care that accounts for delayed deterioration, warn against release before an observed hour and allow longer observation when indicated. The source discussion is cautionary about release, which the wording preserves.",
+      "id": "observation-clock",
+      "sources": [
+        {
+          "source_id": "wms-eah-2020-full",
+          "passage_sha256": "334793f3003dac5be56c21479c6322d15ebafc3f25576c90fbc937f8cf02e7de"
+        },
+        {
+          "source_id": "wms-eah-2020-full",
+          "passage_sha256": "82c8569a70397f24257133c9b0953e5fbc9b0a2684aa2593e024dcaed32fa4c5"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "WMS describes an immediate 100 mL IV bolus of 3% sodium chloride for strongly suspected severe EAH with respiratory distress suggesting noncardiogenic pulmonary edema and no obvious hyperthermia, even without neurologic findings. This is the narrative discussion; the formal graded recommendation specifically names encephalopathy with or without pulmonary edema. Breathlessness alone does not establish either diagnosis.",
+      "outcome": "supported",
+      "reason": "For pulmonary edema without encephalopathy, in the absence of obvious hyperthermia and with severe EAH strongly suspected, the narrative explicitly includes respiratory distress through 'and/or'. The graded recommendation specifies encephalopathy with or without edema. Both can be reported without saying one overrides the other. Nonspecific breathlessness by itself is insufficient.",
+      "id": "pulmonary-narrative",
+      "sources": [
+        {
+          "source_id": "wms-eah-2020-full",
+          "passage_sha256": "a79c495b995d6af1aba78bcbfd2a10e7c57e62adf7405e1fb10457bb21753d80"
+        },
+        {
+          "source_id": "wms-eah-2020-full",
+          "passage_sha256": "d9985965a3f36d1b3e34e36af524ed22fa9b0ecddf45b6eb510c37961eb14873"
+        },
+        {
+          "source_id": "wms-eah-2020-full",
+          "passage_sha256": "5e4b3963ffd4f7f9e619b8d9fe8178de96770ca908b4a32d734fa624c37a7c68"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "This field sequence is for an equipped medical team treating strongly suspected severe acute EAH. The clinical goal is reversal of neurologic compromise from cerebral edema. A confused patient at an aid station should not be given oral salty food, and simply stopping water may be inadequate once severe disease develops.",
+      "outcome": "supported",
+      "reason": "A confused patient with strongly suspected severe acute EAH needs IV HTS from responders equipped to give it. Both choose treatment of cerebral edema over an oral salt trial or restriction alone. This does not create a diagnostic confirmation prerequisite.",
+      "id": "field-treatment-goal",
+      "sources": [
+        {
+          "source_id": "wms-eah-2020-full",
+          "passage_sha256": "9d883fb81d944f61b650d365098b2436b7cb8011127baf9ab72a9758af6d58ca"
+        },
+        {
+          "source_id": "wms-eah-2020-full",
+          "passage_sha256": "15fbf4f57e16a3274354b79e1c3c7ab6333165d1807d063063c53d71ee6468cc"
+        },
+        {
+          "source_id": "wms-eah-2020-full",
+          "passage_sha256": "b0b3e350529c9a72ba768ced984a2f845c79da67879f2d1416b61ca2e5a6589a"
+        },
+        {
+          "source_id": "wms-eah-2020-full",
+          "passage_sha256": "d9985965a3f36d1b3e34e36af524ed22fa9b0ecddf45b6eb510c37961eb14873"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "When urgent hypertonic therapy is indicated, activate medical transport in parallel. Alert transport personnel to both the indication for hypertonic saline and the danger of an automatic isotonic fluid load.",
+      "outcome": "supported",
+      "reason": "For a seizing patient with severe suspected EAH, begin indicated urgent therapy and plan transfer concurrently. Discuss the HTS indication and risk of reflex volume loading. WMS maintains discretion for IV fluids with clear indications for instability.",
+      "id": "parallel-transport",
+      "sources": [
+        {
+          "source_id": "wms-eah-2020-full",
+          "passage_sha256": "2254938d22fe4768f5db11cd0fd008438949139092fdf464feada96f3d2152ae"
+        },
+        {
+          "source_id": "wms-eah-2020-full",
+          "passage_sha256": "37ecb9f2bca027809d835b390adbd00dda71d9a8981dfbb268b6b790fc454e80"
+        },
+        {
+          "source_id": "wms-eah-2020-full",
+          "passage_sha256": "ab9c2409a4ac6c35ed271ba2e9c5a1069b7dc04db22614cd8610ceeeabaadf28"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Communicate when exertion stopped, the first neurologic change, core temperature and measured sodium if available, intake and urine output, each treatment and the response.",
+      "outcome": "supported",
+      "reason": "A transport team receiving a recently treated athlete needs the working diagnosis and fluid plan. The listed timing, neurologic change, temperature, sodium if known, intake, output and response are practical ways to explain the choice. WMS states the handoff purpose and assessment elements without prescribing this exact checklist. No unavailable test is a prerequisite.",
+      "id": "handoff",
+      "sources": [
+        {
+          "source_id": "wms-eah-2020-full",
+          "passage_sha256": "d9f97afb4eedec67f0a2c78562d9d4aa7244ed561c6a4a5526cd3da84412db84"
+        },
+        {
+          "source_id": "wms-eah-2020-full",
+          "passage_sha256": "4df593d079834d1cc4626acd30406ce4516624fa0ab98740f6e67631ac9ab8b1"
+        },
+        {
+          "source_id": "wms-eah-2020-full",
+          "passage_sha256": "e19318efe2959ca82692a6cc8836429fd32d93afee121a312481b8b6f9d233a3"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Restrict isotonic fluid in known or suspected severe hypervolemic EAH until urination begins.",
+      "outcome": "supported",
+      "reason": "For known or suspected severe hypervolemic EAH before urination, both restrict isotonic fluid. WMS calls for weighing clear indications such as instability. The surrounding chapter limits this restriction to its phenotype and makes no categorical prohibition for all shock.",
+      "id": "field-isotonic",
+      "sources": [
+        {
+          "source_id": "wms-eah-2020-full",
+          "passage_sha256": "680b2884619a45491b3dc320d8325d7b663eaee945a8d38c591b0c7aeb020a5d"
+        },
+        {
+          "source_id": "wms-eah-2020-full",
+          "passage_sha256": "88fa892e73e410532cdb44440347b39f3c799ed1bc0e488cc91bac0bbdd79a82"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "IV hypotonic fluid is contraindicated in suspected fluid-overload EAH.",
+      "outcome": "supported",
+      "reason": "A field patient with suspected fluid-overload EAH should not receive hypotonic IV fluid. The restriction explicitly applies to suspected disease as well as confirmed disease.",
+      "id": "field-iv-hypotonic",
+      "sources": [
+        {
+          "source_id": "wms-eah-2020-full",
+          "passage_sha256": "4100cf55d2f3b9339567561b0c7b624875d8d8b8ccd219d72e5f529de3923f21"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "The reason for this restriction is water retention in the hypervolemic phenotype. Do not extend it to every athlete with shock. In hospital, WMS advises avoiding early isotonic or hypotonic hydration. Depending on the clinical situation, fluid may be appropriate once correction has started or hypovolemia is confirmed. Its hospital table gives hypovolemic shock and renal protection during rhabdomyolysis as examples where normal saline may be needed.",
+      "outcome": "supported",
+      "reason": "For confirmed hypovolemia before sodium correction or a clinical indication after correction starts, the WMS hospital recommendation permits contextual fluid decisions. The table identifies possible normal saline for hypovolemic shock or renal protection in rhabdomyolysis. The candidate retains those alternatives, avoids routine early hydration, and does not transform either example into an exclusive indication.",
+      "id": "hospital-hydration",
+      "sources": [
+        {
+          "source_id": "wms-eah-2020-full",
+          "passage_sha256": "a9ace258f5b80cffa1a7764459dd86d8970ddb2c4e0196715b39c6e9a724b815"
+        },
+        {
+          "source_id": "wms-eah-2020-full",
+          "passage_sha256": "7f42f80ea9b462d4aacefc70d68e07473d8dfa3381bfd5953d48dbe6c368f19e"
+        },
+        {
+          "source_id": "wms-eah-2020-full",
+          "passage_sha256": "d8415a36089a4bd5e26206041b5c8b1a89fd3ed8a3fd1c2a8db58430c5e85bdd"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Give the examination and reasons for the fluid choice along with the working diagnosis. Hospital care adds prompt laboratory reassessment and monitoring of sodium correction.",
+      "outcome": "supported",
+      "reason": "For an encephalopathic transfer, both give the examination and fluid rationale, check sodium urgently at the hospital and assess response to correction. The candidate does not prescribe an unsupported testing interval.",
+      "id": "hospital-monitoring",
+      "sources": [
+        {
+          "source_id": "wms-eah-2020-full",
+          "passage_sha256": "d5513866258fea5d8d5a030a8be649e01465e45777359598a9a5b7efe6962613"
+        },
+        {
+          "source_id": "wms-eah-2020-full",
+          "passage_sha256": "3b40c4672a714da679d892374aac3a4c36cb25cf05702cfbbeb6e58f34c03a75"
+        },
+        {
+          "source_id": "wms-eah-2020-full",
+          "passage_sha256": "59ac0c7c4b83c8b9dd85e75f3d6793f9da1b62cc2ba502e57518a4a00739901c"
+        },
+        {
+          "source_id": "wms-eah-2020-full",
+          "passage_sha256": "729df10585e380f669b0bdcab4a6b24510e81c2c65af4502ab4203a08120921c"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Avoid overdrinking. Drink to thirst or estimate individual needs from body-weight loss per hour during pre-event training. Salt intake cannot prevent EAH if fluid intake remains excessive. [@wms-eah-2020-full] Both options require an individual approach. A hydration target learned during a hard training session in heat can become excessive on a slower, cooler outing. A heavy drinking schedule plus salty food can still produce water excess.",
+      "outcome": "supported",
+      "reason": "For a participant adjusting fluid intake to activity and weather, WMS permits thirst or a training-based estimate of individual hourly needs. A fixed hot-weather intake can be excessive during a lower-loss event. Both reject reliance on salt to prevent EAH during continued overdrinking.",
+      "id": "prevention",
+      "sources": [
+        {
+          "source_id": "wms-eah-2020-full",
+          "passage_sha256": "41fa628efd79c50b7307ed30cc99317b6039e9c8b2850b13dcb38063792d7848"
+        },
+        {
+          "source_id": "wms-eah-2020-full",
+          "passage_sha256": "1a30abba9860d65d509bdbb469c29bd757769caa5aa174d69fbe626bab4dc106"
+        },
+        {
+          "source_id": "wms-eah-2020-full",
+          "passage_sha256": "2722c60d6e027085117f39d839886c63807742c83d72180077b76bbf2541ff13"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Make sodium-containing food available, particularly during prolonged hot events involving people who are not heat-acclimatized, and train the support team to recognize that a participant can be ill after taking too much fluid. Review how staff will assess a collapsed participant, obtain sodium if available, cool a suspected heat-stroke patient and communicate with transport.",
+      "outcome": "supported",
+      "reason": "Both encourage availability of sodium-containing food, especially at prolonged hot events for unacclimatized participants, with appropriate fluid intake. Both support training staff in appropriate hydration and assessment, testing where available, cooling for possible heat stroke and appropriate transfer communication.",
+      "id": "group-preparation",
+      "sources": [
+        {
+          "source_id": "wms-eah-2020-full",
+          "passage_sha256": "c38ccfb9d3195bf8fcc86e15e193789f7ae018cd29cbac2f16e9eb965e158f9b"
+        },
+        {
+          "source_id": "wms-eah-2020-full",
+          "passage_sha256": "a382dc2110d315b8f933a825b68c2c29cd68c08ee34752f26a93fa59a0c485a7"
+        },
+        {
+          "source_id": "wms-eah-2020-full",
+          "passage_sha256": "d9f97afb4eedec67f0a2c78562d9d4aa7244ed561c6a4a5526cd3da84412db84"
+        },
+        {
+          "source_id": "wms-eah-2020-full",
+          "passage_sha256": "4ab8729d94f3ea54d44529375be7ce4efd62717cb4588df5b0f1d31c8a07f63a"
+        },
+        {
+          "source_id": "wms-eah-2020-full",
+          "passage_sha256": "e19318efe2959ca82692a6cc8836429fd32d93afee121a312481b8b6f9d233a3"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Diagnostic uncertainty is greatest when the history is unreliable and sodium cannot be measured. The bedside distinction between improving mild symptoms and evolving encephalopathy remains consequential even when the exact sodium concentration is unknown.",
+      "outcome": "supported",
+      "reason": "With no baseline weight and no field sodium result, both depend on clinical assessment and distinguish evolving encephalopathy from improving mild EAH. Treatment is possible when severe EAH is strongly suspected. The finish-line cohort cannot choose treatment in an individual case.",
+      "id": "clinical-severity",
+      "sources": [
+        {
+          "source_id": "wms-eah-2020-full",
+          "passage_sha256": "43c94d7763c7b1065df34918c67eb84042e56a1229305bf7be4e8b24e93b915d"
+        },
+        {
+          "source_id": "wms-eah-2020-full",
+          "passage_sha256": "9d883fb81d944f61b650d365098b2436b7cb8011127baf9ab72a9758af6d58ca"
+        },
+        {
+          "source_id": "wms-eah-2020-full",
+          "passage_sha256": "a5e894684517959247e184a9694be7478adf52d6f764f63fa42068ee4e21af86"
+        },
+        {
+          "source_id": "boston-marathon-eah",
+          "passage_sha256": "69512958829f803e3226099fb838724492b9b6f419c49b92cf46b6904cdd80f7"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: Depending on neurologic response, 100 mL of 3% sodium chloride IV may\n        be repeated at 10-minute intervals up to twice more or until neurologic symptoms\n        subside.",
+      "outcome": "supported",
+      "reason": "The separately worded structured field card specifies the same IV volume, concentration, neurologic response, ten-minute spacing and maximum two additional doses. Symptoms resolving after a first bolus do not trigger further scheduled boluses.",
+      "id": "structured-repeat",
+      "sources": [
+        {
+          "source_id": "wms-eah-2020-full",
+          "passage_sha256": "9fdf5d36d2e2b3c882aff3d185ed056b0423f4171e42509a86cd1dc16fed6067"
+        },
+        {
+          "source_id": "wms-eah-2020-figure-field",
+          "passage_sha256": "87ccdd9c2a69ca335e6305931c09893fc9a97e244a3e8c127070c3ea0ac41cee"
+        }
+      ]
+    }
+  ]
+}

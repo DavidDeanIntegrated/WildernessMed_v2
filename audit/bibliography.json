@@ -3,6 +3,11 @@
     "title": "Warning Signs of a Heart Attack",
     "url": "https://www.heart.org/en/health-topics/heart-attack/warning-signs-of-a-heart-attack"
   },
+  "boston-marathon-eah": {
+    "title": "Hyponatremia among Runners in the Boston Marathon",
+    "url": "https://alecri.github.io/downloads/hyponatremia.pdf",
+    "doi": "10.1056/NEJMoa043901"
+  },
   "br-health-lepto-2026": {
     "title": "Nota Técnica Conjunta Nº 354/2026. Vigilância e manejo clínico da leptospirose. Ministério da Saúde, Brasil.",
     "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/notas-tecnicas/2026/nota-tecnica-conjunta-no-3542026.pdf/@@download/file"
@@ -3184,6 +3189,16 @@
     "url": "https://doi.org/10.1177/10806032241227460",
     "doi": "10.1177/10806032241227460",
     "pmid": "38379489"
+  },
+  "wms-eah-2020-figure-field": {
+    "title": "WMS EAH 2019 update, field treatment figure, severe EAH treatment box",
+    "url": "https://static1.squarespace.com/static/5af48f780dbda3e2c3d65074/t/65d50f148d428d1347d51383/1708461845299/Exercise-Associated%2BHyponatremia.pdf",
+    "doi": "10.1016/j.wem.2019.11.003"
+  },
+  "wms-eah-2020-full": {
+    "title": "Wilderness Medical Society Clinical Practice Guidelines for the Management of Exercise-Associated Hyponatremia: 2019 Update",
+    "url": "https://static1.squarespace.com/static/5af48f780dbda3e2c3d65074/t/65d50f148d428d1347d51383/1708461845299/Exercise-Associated%2BHyponatremia.pdf",
+    "doi": "10.1016/j.wem.2019.11.003"
   },
   "wms-frostbite-2024": {
     "title": "Wilderness Medical Society Clinical Practice Guidelines for the Prevention and Treatment of Frostbite: 2024 Update",
