@@ -1,0 +1,21 @@
+{
+  "cost_usd": 0,
+  "criteria_evaluation": null,
+  "critical_errors": [],
+  "deterministic_overrides": [],
+  "guideline_currency_verified": true,
+  "issues": [],
+  "major_errors": [],
+  "minor_errors": [],
+  "model": "session reviewer",
+  "numeric_claims_verified": true,
+  "provider": "codex-session",
+  "publication_allowed": true,
+  "references_verified": true,
+  "request": "a4e591670b63e3fb595fe0ab4e5ca4b989ca6e7bb1f09d090161ef514aa72d90",
+  "response_sha256": "01a2a9d337e34eded62f02b20e3323a226a693fd543a2946673567aef1ce6033",
+  "reviewer": "codex-sealed-preg7-primary-r",
+  "topic_id": "pregnancy-wilderness",
+  "verdict": "pass",
+  "verification_matrix": null
+}

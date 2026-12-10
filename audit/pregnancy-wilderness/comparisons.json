@@ -1,0 +1,1468 @@
+{
+  "request": "a4e591670b63e3fb595fe0ab4e5ca4b989ca6e7bb1f09d090161ef514aa72d90",
+  "reading": "5e85bdd793d6848aa79b4140fe529958b47cd2ffa5860edfee2b8f48be6dc307",
+  "primary_response_sha256": "01a2a9d337e34eded62f02b20e3323a226a693fd543a2946673567aef1ce6033",
+  "instruction_response_sha256": "2e09bbe4feacc03eec42c1d0ff103fc31294eb151e24d1d31003cbb96ad2d60c",
+  "writer": "Codex author for second edition pregnancy-wilderness",
+  "primary_reader": "codex-sealed-preg7-primary-r",
+  "independent_reader": "codex-preg7-exact-r-independent-20261210",
+  "frozen_file_sha256": {
+    "candidate.md": "6bfc2e34bbd193bda6e0dc299d22eddeac91b204e57411c694f56d7176c67bc5",
+    "corpus.txt": "dba98daf5b97f9faecf5a2df27d906ed0b2151e789720b7572e33b8adef0b508",
+    "input.md": "2728abd91f68ad0f4833234645ac887659c669900b1d002dd8004720997f3db2",
+    "instructions.md": "7926cab335a545841586258b709bca59fd66ec55f588b4eeadc0c30728e18727",
+    "packet.json": "c386801515702743275e9e75b40f532809c53fd35b4f00cf20a33a7618b2b874",
+    "response-schema.json": "33014aec539dd53b86af397c0c8c48aec38449ea9bb06bc2b98dd289c0351c65",
+    "review.json": "2478c840d18ba72e11dcdb928a90afff85d1322c3bd8c74c141b07a4ef400ef5"
+  },
+  "sections_examined": [
+    "S01",
+    "S02",
+    "S03",
+    "S04",
+    "S05",
+    "S06",
+    "S07",
+    "S08",
+    "S09"
+  ],
+  "primary": [
+    {
+      "candidate_quote": "    - text: Arrange an obstetric assessment before departure. Confirm gestational\n        age, complications and care needed during the itinerary. Carry prenatal records\n        and the obstetric clinician’s contact details.",
+      "outcome": "supported",
+      "reason": "P01, CDC Pregnant Travelers, Pre-travel consultation. All travelers should have an obstetric assessment, plan for their care and carry records and contact information. This is current CDC advice.",
+      "section": "S01",
+      "challenge": "E01: Is obstetric review needed even before an uncomplicated trip?",
+      "sources": [
+        {
+          "source_id": "cdc-pregnant-travelers-2026",
+          "passage_sha256": "100c22e924a55ffee05a859edd5bac7049e28fef6f0960b09030f89214b2cda5"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: Identify emergency obstetric, cesarean and newborn care. Advise against\n        travel where obstetric or neonatal services might not meet the needs of this\n        pregnancy or newborn.",
+      "outcome": "supported",
+      "reason": "P02, CDC Planning for emergency obstetric care. A facility that cannot support the expected newborn is a reason to advise against this itinerary despite available adult care. Applies to all pregnancies.",
+      "section": "S01",
+      "challenge": "E01: Does possible inadequacy warrant counseling against departure before it is certain?",
+      "sources": [
+        {
+          "source_id": "cdc-pregnant-travelers-2026",
+          "passage_sha256": "4481d3a0c7fc611c183b96b5da5beb94b69be79c6e6c0668a440545145aadf53"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: Seek immediate care for vaginal bleeding, leaking fluid, severe persistent\n        abdominal pain, slowed or absent fetal movement, or a headache that persists\n        or worsens.",
+      "outcome": "supported",
+      "reason": "P03, CDC Box 6.1.2. Vaginal bleeding or leaking fluid qualify independently, as does slowing movement. The headache and abdominal pain qualifications match.",
+      "section": "S01",
+      "challenge": "E02: Must bleeding be heavy or fetal movement stop entirely?",
+      "sources": [
+        {
+          "source_id": "cdc-pregnant-travelers-2026",
+          "passage_sha256": "475c1e2ada585ac4a2b5332004729d61b167f0633499f9eb716f1bb526ab5988"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: Chest pain, breathing difficulty, fainting, vision changes, fever of 38.0°C\n        or higher, or thoughts of harming oneself or the baby also require immediate\n        medical attention.",
+      "outcome": "supported",
+      "reason": "P04 and N01, CDC Box 6.1.2. Exactly 38.0°C meets the fever criterion. Dyspnea, syncope, chest pain, visual change and thoughts of harming oneself or the baby are independent reasons to seek immediate care.",
+      "section": "S01",
+      "challenge": "E02: Does exactly 38.0°C count, and does dyspnea require chest pain?",
+      "sources": [
+        {
+          "source_id": "cdc-pregnant-travelers-2026",
+          "passage_sha256": "475c1e2ada585ac4a2b5332004729d61b167f0633499f9eb716f1bb526ab5988"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: Seek immediate care for severe nausea with vomiting, extreme hand or face\n        swelling, severe swelling, redness or pain in a limb, overwhelming tiredness\n        or foul-smelling vaginal discharge.",
+      "outcome": "supported",
+      "reason": "P13, CDC Box 6.1.2. Each warning listed here warrants immediate care independently. Severe nausea with vomiting and extreme swelling retain their severity qualifiers.",
+      "section": "S01",
+      "challenge": "E02: Can severe limb symptoms or foul-smelling discharge trigger care without bleeding?",
+      "sources": [
+        {
+          "source_id": "cdc-pregnant-travelers-2026",
+          "passage_sha256": "475c1e2ada585ac4a2b5332004729d61b167f0633499f9eb716f1bb526ab5988"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: A fast-beating heart or dizziness is an urgent maternal warning sign.\n        Either warrants immediate medical care.",
+      "outcome": "supported",
+      "reason": "P18, Box 6.1.2. Either suffices. Fainting and chest pain are not compulsory accompaniments.",
+      "section": "S01",
+      "challenge": "E02: Can isolated dizziness or an isolated racing heart require care?",
+      "sources": [
+        {
+          "source_id": "cdc-pregnant-travelers-2026",
+          "passage_sha256": "b185075ec90eb87803974488c6fb5f000fce876c0dbcb241bb45995499d19192"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: Check maternal health and confirm a low-risk pregnancy before high-altitude\n        travel. CDC suggests avoiding sleeping above 3,050 m as a precaution.",
+      "outcome": "supported",
+      "reason": "P05/N02, CDC High-Altitude Travel, Pregnancy. The advice is precautionary, uses strictly greater than, and applies to sleep. Confirmation of good health and low-risk gestation applies independently.",
+      "section": "S01",
+      "challenge": "E03: Does 3,050 m apply to a daytime summit or represent an exclusion at exactly that height?",
+      "sources": [
+        {
+          "source_id": "cdc-high-altitude-travel-2026",
+          "passage_sha256": "10871844a6e2867bb014aba7fd9c8d07291a2398ad6ac43ab2704e769ad28681"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: Avoid travel to malaria-endemic areas during pregnancy if possible. If\n        travel is unavoidable, combine mosquito avoidance with effective pregnancy-appropriate\n        chemoprophylaxis.",
+      "outcome": "supported",
+      "reason": "P06, CDC Pregnant Travelers, Malaria. Avoid or delay travel where possible. When it cannot be deferred, use both methods.",
+      "section": "S01",
+      "challenge": "E03: Does use of mosquito barriers compensate for lack of effective prophylaxis?",
+      "sources": [
+        {
+          "source_id": "cdc-pregnant-travelers-2026",
+          "passage_sha256": "4aff911e21c5027af69005146c8b10dacb4efc3382bde7aeabe342403dcb3b82"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "**Before departure.** Arrange an obstetric assessment before departure. Confirm gestational age, complications and care needed during the itinerary. Carry prenatal records and the obstetric clinician’s contact details. [@cdc-pregnant-travelers-2026]",
+      "outcome": "supported",
+      "reason": "P01, Pre-travel consultation. Assessment, records and contact details agree with E01. No extra timing threshold.",
+      "section": "S02",
+      "challenge": "Does the standalone field summary preserve the pre-travel plan?",
+      "sources": [
+        {
+          "source_id": "cdc-pregnant-travelers-2026",
+          "passage_sha256": "100c22e924a55ffee05a859edd5bac7049e28fef6f0960b09030f89214b2cda5"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Identify emergency obstetric, cesarean and newborn care. Advise against travel where obstetric or neonatal services might not meet the needs of this pregnancy or newborn. [@cdc-pregnant-travelers-2026]",
+      "outcome": "supported",
+      "reason": "P02, Planning for emergency obstetric care. Match facilities to individual obstetric, operative and neonatal needs. Counsel against travel when they might be inadequate.",
+      "section": "S02",
+      "challenge": "Can a healthy traveler assume any staffed hospital is adequate?",
+      "sources": [
+        {
+          "source_id": "cdc-pregnant-travelers-2026",
+          "passage_sha256": "4481d3a0c7fc611c183b96b5da5beb94b69be79c6e6c0668a440545145aadf53"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "**Stop and obtain urgent care.** Seek immediate care for vaginal bleeding, leaking fluid, severe persistent abdominal pain, slowed or absent fetal movement, or a headache that persists or worsens. [@cdc-pregnant-travelers-2026] Chest pain, breathing difficulty, fainting, vision changes, fever of 38.0°C or higher, or thoughts of harming oneself or the baby also require immediate medical attention. [@cdc-pregnant-travelers-2026] Seek immediate care for severe nausea with vomiting, extreme hand or face swelling, severe swelling, redness or pain in a limb, overwhelming tiredness or foul-smelling vaginal discharge. [@cdc-pregnant-travelers-2026] A fast-beating heart or dizziness is an urgent maternal warning sign. Either warrants immediate medical care. [@cdc-pregnant-travelers-2026]",
+      "outcome": "supported",
+      "reason": "P03/P04/P13/P18/N01, Box 6.1.2. The four sentences preserve all warning signs, their severity and immediate timing. Bleeding alone, slowed movement alone or exactly 38.0°C suffice. Limb findings are independent of chest or breathing symptoms. The same actions are present in E02.",
+      "section": "S02",
+      "challenge": "Test the entire standalone urgent-care instruction, including threshold equality and OR conditions.",
+      "sources": [
+        {
+          "source_id": "cdc-pregnant-travelers-2026",
+          "passage_sha256": "475c1e2ada585ac4a2b5332004729d61b167f0633499f9eb716f1bb526ab5988"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "**Change the exposure.** Check maternal health and confirm a low-risk pregnancy before high-altitude travel. CDC suggests avoiding sleeping above 3,050 m as a precaution. [@cdc-high-altitude-travel-2026]",
+      "outcome": "supported",
+      "reason": "P05/N02, Pregnancy. CDC suggests avoiding sleep above that elevation. A summit alone does not trigger the sleeping rule and a lower camp does not guarantee safety.",
+      "section": "S02",
+      "challenge": "Is this a prohibition on a single ascent to 3,050 m?",
+      "sources": [
+        {
+          "source_id": "cdc-high-altitude-travel-2026",
+          "passage_sha256": "10871844a6e2867bb014aba7fd9c8d07291a2398ad6ac43ab2704e769ad28681"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Avoid travel to malaria-endemic areas during pregnancy if possible. If travel is unavoidable, combine mosquito avoidance with effective pregnancy-appropriate chemoprophylaxis. [@cdc-pregnant-travelers-2026]",
+      "outcome": "supported",
+      "reason": "P06, Malaria. CDC advises avoiding travel if possible and pairing prophylaxis with bite prevention otherwise. All exposure-related instructions on the field summary also appear in E03.",
+      "section": "S02",
+      "challenge": "Can chemoprophylaxis alone justify elective travel?",
+      "sources": [
+        {
+          "source_id": "cdc-pregnant-travelers-2026",
+          "passage_sha256": "4aff911e21c5027af69005146c8b10dacb4efc3382bde7aeabe342403dcb3b82"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "A patient with an uncomplicated pregnancy asking about a familiar day hike has a different decision from a patient considering the same hike at the end of a multiday approach without vehicle access. Establish gestational age on departure and return, the course of this pregnancy, prior obstetric complications, ongoing medicines and the schedule for prenatal monitoring. Specify what routine or time-sensitive care will fall due while away. A traveler and their obstetric clinician can then decide which parts of the itinerary can accommodate those needs. [@cdc-pregnant-travelers-2026]",
+      "outcome": "supported",
+      "reason": "P01, Pre-travel consultation. History, gestation, prenatal care and itinerary determine counseling. A multiday trip with a missed monitoring visit differs from an accessible day hike. The examples add no numeric restriction.",
+      "section": "S03",
+      "challenge": "Does the pre-departure assessment apply the guideline to the individual route?",
+      "sources": [
+        {
+          "source_id": "cdc-pregnant-travelers-2026",
+          "passage_sha256": "cc84c98fd363c283495bc42fda429d249ef9786a299eac63a1f272e58b25d4b6"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "CDC lists the following absolute travel contraindications: vaginal bleeding, suspected or confirmed ectopic pregnancy, active or preterm labor, pre-labor membrane rupture and placental abruption. [@cdc-pregnant-travelers-2026] CDC also lists cervical insufficiency, threatened miscarriage and past or present pre-eclampsia as absolute contraindications to travel during pregnancy. [@cdc-pregnant-travelers-2026] Clarify the underlying diagnosis and obstetric history with the treating service when applying that broad wording.",
+      "outcome": "supported",
+      "reason": "P09 and P16, CDC Box 6.1.3 absolute category. The draft includes all nine items, including past or present pre-eclampsia and cervical insufficiency. Clarifying a diagnosis does not demote a confirmed diagnosis or permit departure.",
+      "section": "S03",
+      "challenge": "Would remote history of pre-eclampsia be reclassified as merely relative?",
+      "sources": [
+        {
+          "source_id": "cdc-pregnant-travelers-2026",
+          "passage_sha256": "1e43c262b7e8ad1250d62c47ca0015018ee74ead2d293b42268c152aef3192e7"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Prior miscarriage or ectopic pregnancy, multiple gestation and fetal growth restriction are examples of relative travel contraindications requiring individual assessment. [@cdc-pregnant-travelers-2026] Abnormal fetal presentation and placenta previa or another placental abnormality are relative contraindications to travel during pregnancy. [@cdc-pregnant-travelers-2026] The planning distinction is clinical. A history of ectopic pregnancy calls for assessment of the individual situation. A suspected current ectopic pregnancy requires urgent clinical evaluation, and departure would expose the patient to delay. [@cdc-pregnant-travelers-2026]",
+      "outcome": "supported",
+      "reason": "P10 and P17, Box 6.1.3 relative category. The five listed conditions match the box. Prior ectopic pregnancy requires individual assessment. The next case expressly concerns suspected current disease, an absolute contraindication under the preceding part of the box.",
+      "section": "S03",
+      "challenge": "Does a prior ectopic pregnancy automatically exclude travel?",
+      "sources": [
+        {
+          "source_id": "cdc-pregnant-travelers-2026",
+          "passage_sha256": "bd51351800ea6751db2a356c5fdb5421698b7ce2bf4a7cbdccdac18f902f9d35"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "The planning distinction is clinical. A history of ectopic pregnancy calls for assessment of the individual situation. A suspected current ectopic pregnancy requires urgent clinical evaluation, and departure would expose the patient to delay. [@cdc-pregnant-travelers-2026]",
+      "outcome": "supported",
+      "reason": "P09/P10, Box 6.1.3. Suspected or confirmed current ectopic pregnancy is absolute. Urgent assessment and deferral in the current case are consistent with that distinction.",
+      "section": "S03",
+      "challenge": "Does a suspected but unconfirmed current ectopic pregnancy permit departure while awaiting confirmation?",
+      "sources": [
+        {
+          "source_id": "cdc-pregnant-travelers-2026",
+          "passage_sha256": "ecc23de0bd87e1cf3f140e417be399580ae1c0e05166c12a0fbcfbfbac3abfb5"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "A staffed outpost, a road and an airstrip on a map do not establish access to obstetric assessment, blood products, operative delivery or neonatal support. Ask which facility actually accepts obstetric emergencies and who will coordinate onward transfer if that facility cannot deliver the needed care. Consider access in darkness, bad weather or road closure. The traveler can keep the plan with their prenatal records and decide whether to share it with a companion. Establish how the traveler can reach the local emergency service. The clinical purpose of this planning is to limit the time between a warning sign and definitive care. [@cdc-pregnant-travelers-2026]",
+      "outcome": "supported",
+      "reason": "P02, Planning for emergency obstetric care. CDC specifies facilities capable of managing the complications. Checking transfer and weather access is an itinerary-specific way of establishing whether help is actually available, with no new fixed transport standard.",
+      "section": "S04",
+      "challenge": "Must a marked road or airstrip count as emergency access?",
+      "sources": [
+        {
+          "source_id": "cdc-pregnant-travelers-2026",
+          "passage_sha256": "4481d3a0c7fc611c183b96b5da5beb94b69be79c6e6c0668a440545145aadf53"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Check that travel insurance covers pregnancy-related treatment, neonatal care and emergency evacuation. Account for gestational age on the planned return as well as departure. [@cdc-pregnant-travelers-2026]",
+      "outcome": "supported",
+      "reason": "P15, Planning for emergency obstetric care. Pregnancy-related care, newborn care and evacuation are distinct coverage questions. The draft asks travelers to check benefits.",
+      "section": "S04",
+      "challenge": "Which losses should insurance cover?",
+      "sources": [
+        {
+          "source_id": "cdc-pregnant-travelers-2026",
+          "passage_sha256": "83afb20b194f43b30907a395102356c471da0c00b90ab5bc8d3e43e86e22e6d8"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Check that travel insurance covers pregnancy-related treatment, neonatal care and emergency evacuation. Account for gestational age on the planned return as well as departure. [@cdc-pregnant-travelers-2026]",
+      "outcome": "supported",
+      "reason": "P15, Air travel. CDC specifically requests both dates for flight planning. The chapter uses both to plan the journey and introduces no general gestational-age exclusion.",
+      "section": "S04",
+      "challenge": "Does timing refer only to gestational age at departure?",
+      "sources": [
+        {
+          "source_id": "cdc-pregnant-travelers-2026",
+          "passage_sha256": "12d0a539f31fc41e7ecf6c3bd013fef227270da7275460e2d41a17bd90a8e023"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "A normal examination before departure describes the pregnancy at that visit. It cannot guarantee that hemorrhage, preterm labor or an acute medical illness will wait until the group reaches a road. Advise against travel to a destination where care might be inadequate for this pregnancy or newborn. Reassess access for any shorter trip or alternative route. If services on that itinerary might still be inadequate, counsel against travel there as well. Put the deciding factor in the plan. “Nearest facility cannot manage a premature newborn and onward transfer depends on daylight” gives the patient much more information than a generic statement of fitness. [@cdc-pregnant-travelers-2026]",
+      "outcome": "supported",
+      "reason": "P02, Planning for emergency obstetric care. Both the original and the shorter trip require facilities adequate for the individual risks. A normal assessment does not supersede this counseling.",
+      "section": "S04",
+      "challenge": "Does substituting a shorter route justify travel despite unchanged service inadequacy?",
+      "sources": [
+        {
+          "source_id": "cdc-pregnant-travelers-2026",
+          "passage_sha256": "4481d3a0c7fc611c183b96b5da5beb94b69be79c6e6c0668a440545145aadf53"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Avoid scuba diving during pregnancy. Discourage unaccustomed strenuous exercise and reconsider activities with significant fall or abdominal-trauma risk. [@cdc-pregnant-travelers-2026] A strong athlete can have substantial endurance while still facing a fall, abdominal impact or prolonged interval to care. Surface swimming and snorkeling are generally acceptable in an uncomplicated pregnancy when other conditions permit. Scuba adds a distinct pressure exposure with insufficient evidence to establish fetal safety.",
+      "outcome": "supported",
+      "reason": "P08, Pre-travel consultation. Discourage unaccustomed vigorous activity, consider trauma risk, and avoid scuba because fetal safety is uncertain. CDC calls surface swimming and snorkeling generally safe.",
+      "section": "S05",
+      "challenge": "Does prior athletic experience eliminate impact risk or establish fetal scuba safety?",
+      "sources": [
+        {
+          "source_id": "cdc-pregnant-travelers-2026",
+          "passage_sha256": "64111c5177e796623c611c007329f96d11bf3ad65c26bef24332f521ee2d0f4f"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Reduce exertion and the time spent in extreme heat, seek cool shelter and avoid dehydration. Seek medical care immediately for symptoms of heat illness during pregnancy. [@cdc-pregnant-travelers-2026] A hot climb that ends at a cool, accessible shelter is different from a long exposed approach with no way to shorten the day. Consider route timing, pace, cooling opportunities and retreat in advance. Reduced heat tolerance, dehydration and vasodilation can compound the risk of fainting and falls. [@cdc-pregnant-travelers-2026]",
+      "outcome": "supported",
+      "reason": "P07, Extreme heat. The draft distinguishes prevention from immediate medical care for a symptomatic traveler. Cooling, time limitation, activity modification and hydration match the source. Vasodilation and dehydration are potential mechanisms.",
+      "section": "S05",
+      "challenge": "Is route adjustment sufficient when symptoms of heat illness are already present?",
+      "sources": [
+        {
+          "source_id": "cdc-pregnant-travelers-2026",
+          "passage_sha256": "920239be7e564f8b0df2a2bf9414e32f025dc21267e9bf5d476f9d5d336aeccd"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Recommend slower ascent with time to acclimatize. Avoid high-elevation activities unless trained for and accustomed to them. Headache, fatigue and nausea at altitude can have overlapping causes. [@cdc-pregnant-travelers-2026]",
+      "outcome": "supported",
+      "reason": "P12, High-altitude travel. The source specifies training and familiarity, recommends slower ascent and explains overlapping symptoms without authorizing reassurance for symptoms.",
+      "section": "S05",
+      "challenge": "Can fitness alone replace accustomed activity and gradual ascent?",
+      "sources": [
+        {
+          "source_id": "cdc-pregnant-travelers-2026",
+          "passage_sha256": "54c73a93a0042c681fa7595f0267a4f2c5a62e6d075a310b1f7032f8d011b977"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "The evidence concerning brief travel to high altitude in healthy pregnancy does not establish a safe threshold for sustained exposure or a high-risk pregnancy. Check maternal health and confirm a low-risk pregnancy before high-altitude travel. CDC suggests avoiding sleeping above 3,050 m as a precaution. [@cdc-high-altitude-travel-2026] The suggestion concerns the altitude where the traveler sleeps. It does not give clearance to exert up to a fixed summit height, and being below that elevation cannot remove the risk of a remote obstetric emergency. Consider previous experience with that level of exertion, the planned rate of ascent, the ability to descend and access to care. [@cdc-high-altitude-travel-2026] [@cdc-pregnant-travelers-2026]",
+      "outcome": "supported",
+      "reason": "P05/N02, Pregnancy. No reported fetal harm in brief visits is not a safety trial. CDC applies its prudent ceiling only to sleeping above 3,050 m, urges confirmation of low-risk pregnancy and warns about remoteness. No new ascent limit.",
+      "section": "S05",
+      "challenge": "Can a daytime summit or brief uneventful visit prove long-term or high-risk safety?",
+      "sources": [
+        {
+          "source_id": "cdc-high-altitude-travel-2026",
+          "passage_sha256": "10871844a6e2867bb014aba7fd9c8d07291a2398ad6ac43ab2704e769ad28681"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Ask what changed, when, whether symptoms are progressing and whether the patient is feeling the usual pattern of fetal movement when movement has been established. Convey the gestational age, known pregnancy risks, pain, bleeding or fluid loss and available maternal observations to the receiving team. New headache with visual disturbance or marked hand or facial swelling deserves urgent evaluation even if the group ascended recently. Bleeding with faintness early in pregnancy needs urgent assessment even when motion sickness or heat might explain the nausea. Avoid delaying emergency care to establish a diagnosis the field team cannot safely distinguish. [@cdc-pregnant-travelers-2026] [@cdc-high-altitude-travel-2026]",
+      "outcome": "supported",
+      "reason": "P03/P04/P13/P18, Box 6.1.2. Vision changes, bleeding, dizziness or severe swelling retain independent triggers. Gathering history and conveying observations do not precede or delay activation.",
+      "section": "S06",
+      "challenge": "Does a benign competing explanation or recent ascent permit waiting for diagnosis?",
+      "sources": [
+        {
+          "source_id": "cdc-pregnant-travelers-2026",
+          "passage_sha256": "475c1e2ada585ac4a2b5332004729d61b167f0633499f9eb716f1bb526ab5988"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "New headache with visual disturbance or marked hand or facial swelling deserves urgent evaluation even if the group ascended recently. Bleeding with faintness early in pregnancy needs urgent assessment even when motion sickness or heat might explain the nausea. Avoid delaying emergency care to establish a diagnosis the field team cannot safely distinguish. [@cdc-pregnant-travelers-2026] [@cdc-high-altitude-travel-2026]",
+      "outcome": "supported",
+      "reason": "P12, High-altitude travel. Attribution of nonspecific symptoms may be difficult. It supports the overlap; the jointly cited pregnancy chapter supplies immediate-care indications.",
+      "section": "S06",
+      "challenge": "Does the altitude source prove visual symptoms are altitude illness?",
+      "sources": [
+        {
+          "source_id": "cdc-pregnant-travelers-2026",
+          "passage_sha256": "80c130d3473886e902b31a88e2830d73b2b39f97de073fbf3d78ae20fe21b036"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Seek immediate care for severe nausea with vomiting, extreme hand or face swelling, severe swelling, redness or pain in a limb, overwhelming tiredness or foul-smelling vaginal discharge. [@cdc-pregnant-travelers-2026] A fast-beating heart or dizziness is an urgent maternal warning sign. Either warrants immediate medical care. [@cdc-pregnant-travelers-2026] Review the full warning-sign list during planning. In particular, fever can signal a serious travel-associated infection and dyspnea can reflect a medical or obstetric problem. Severe swelling, redness or pain in an arm or leg warrants immediate medical attention. Chest pain or trouble breathing independently warrants immediate care, even when the limbs look normal.",
+      "outcome": "supported",
+      "reason": "P03/P04/P13/P18, Box 6.1.2. The body preserves separate triggers including isolated rapid heartbeat or dizziness. It does not require thromboembolism to be diagnosed in the field.",
+      "section": "S06",
+      "challenge": "Could an arm or leg symptom require chest symptoms, or chest pain require abnormal limbs?",
+      "sources": [
+        {
+          "source_id": "cdc-pregnant-travelers-2026",
+          "passage_sha256": "475c1e2ada585ac4a2b5332004729d61b167f0633499f9eb716f1bb526ab5988"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For an urgent maternal warning sign, stop the planned activity, activate access to care and inform every receiving clinician that the patient is pregnant. Continue care and monitoring within the team’s capability while transport is arranged. [@cdc-pregnant-travelers-2026]",
+      "outcome": "supported",
+      "reason": "P03/P04/P13/P18, Pre-travel consultation. Seek immediate attention and tell clinicians about the pregnancy. The field application limits concurrent care to team capability while transport is being arranged.",
+      "section": "S06",
+      "challenge": "What comes first for a traveler who develops a warning sign?",
+      "sources": [
+        {
+          "source_id": "cdc-pregnant-travelers-2026",
+          "passage_sha256": "a737b8ffb1229a0c5d98f5ec050055748fe050850c5a7477bcf870b73a4086a5"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Avoid travel to malaria-endemic areas during pregnancy if possible. If travel is unavoidable, combine mosquito avoidance with effective pregnancy-appropriate chemoprophylaxis. [@cdc-pregnant-travelers-2026] Malaria can cause severe maternal illness, fetal loss and low birth weight. [@cdc-pregnant-travelers-2026]",
+      "outcome": "supported",
+      "reason": "P06, Malaria. CDC describes severe maternal disease, fetal loss and low birth weight. No regimen is fully protective. The body and field card give the same prevention decision.",
+      "section": "S07",
+      "challenge": "Do fetal and maternal risks justify advice to avoid travel and to use both protections for unavoidable exposure?",
+      "sources": [
+        {
+          "source_id": "cdc-pregnant-travelers-2026",
+          "passage_sha256": "6e7b920217ec8c39fe52e03f4048820ce3e51f70b67389bf2708a306c8ccbbfe"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For fever after malaria exposure, obtain immediate medical evaluation and urgent testing at a facility able to diagnose and treat malaria within hours, even after prophylaxis. [@cdc-malaria-travel-2026]",
+      "outcome": "supported",
+      "reason": "P14, CDC Malaria, clinical questions and Diagnosis. Seek care immediately even after prophylaxis. A facility should return diagnostic results within hours and be able to treat rapidly. The hours describe capability, not a period to wait before seeking care.",
+      "section": "S07",
+      "challenge": "Can adherence to prophylaxis or a routine send-out test justify delaying evaluation of fever?",
+      "sources": [
+        {
+          "source_id": "cdc-malaria-travel-2026",
+          "passage_sha256": "b716f4065a684eab98d3ea027f8a1c175a1423647530bed7fd5f615b6a995378"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Check local resistance for the exact route before prescribing. For unavoidable travel where malaria parasites are chloroquine-sensitive, chloroquine is an option for prophylaxis in pregnancy. [@cdc-malaria-travel-2026]",
+      "outcome": "supported",
+      "reason": "P21/P22, Prevention. The particular area, local resistance and traveler characteristics matter. Some parts of a country may have a different risk.",
+      "section": "S07",
+      "challenge": "Can a country-wide label replace the actual itinerary and local resistance?",
+      "sources": [
+        {
+          "source_id": "cdc-malaria-travel-2026",
+          "passage_sha256": "2f4bf8b68eac0e4d8df31d15f9600bf8d9dadb3b4d50d33043bfe7bc57ec0564"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Check local resistance for the exact route before prescribing. For unavoidable travel where malaria parasites are chloroquine-sensitive, chloroquine is an option for prophylaxis in pregnancy. [@cdc-malaria-travel-2026]",
+      "outcome": "supported",
+      "reason": "P21, Chemoprophylaxis during pregnancy. Yes. The pregnancy chapter calls it the drug of choice in sensitive areas; the cited malaria chapter says pregnant women can take it. The draft does not extend it to resistance.",
+      "section": "S07",
+      "challenge": "Is chloroquine an option during pregnancy in a sensitive area?",
+      "sources": [
+        {
+          "source_id": "cdc-malaria-travel-2026",
+          "passage_sha256": "99d814c59272d3fb66bc256dee96a388978b2e5f40f59f7b40b093933538839a"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For unavoidable travel to a chloroquine-resistant area, CDC recommends mefloquine in pregnancy when the route is mefloquine-sensitive and the individual safety review supports use. [@cdc-malaria-travel-2026]",
+      "outcome": "supported",
+      "reason": "P22, Chemoprophylaxis during pregnancy, read with Table 4.10.3. Mefloquine is the recommended option in chloroquine-resistant areas if effective and safe for the patient. The sentence includes both conditions.",
+      "section": "S07",
+      "challenge": "Does resistance to chloroquine make mefloquine suitable irrespective of local mefloquine resistance?",
+      "sources": [
+        {
+          "source_id": "cdc-malaria-travel-2026",
+          "passage_sha256": "0765ca1edbb49e932b8cc423013060a6685a0439733792001708141a529ff780"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For unavoidable travel to a chloroquine-resistant area, CDC recommends mefloquine in pregnancy when the route is mefloquine-sensitive and the individual safety review supports use. [@cdc-malaria-travel-2026]",
+      "outcome": "supported",
+      "reason": "P22, CDC Malaria, prescribing considerations. An otherwise eligible pregnant traveler with a mefloquine-resistant itinerary cannot use mefloquine for that route.",
+      "section": "S07",
+      "challenge": "Check the resistance and patient exceptions to the pregnancy recommendation.",
+      "sources": [
+        {
+          "source_id": "cdc-malaria-travel-2026",
+          "passage_sha256": "e3ddb9a54e65e474e10f483e5268eb9012a7f3e08482e6a93a20b39ff933009b"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Mefloquine is contraindicated for active or recent depression, generalized anxiety disorder, psychosis, schizophrenia or another major psychiatric disorder, a history of seizures, or allergy to mefloquine or related compounds such as quinine or quinidine. [@cdc-malaria-travel-2026] Avoid mefloquine in a traveler with a past history of depression. CDC also advises against mefloquine for a person with a cardiac conduction abnormality. [@cdc-malaria-travel-2026]",
+      "outcome": "supported",
+      "reason": "P28/P29, CDC Table 4.10.3. Active/recent depression, the listed other major psychiatric disorders, seizures and hypersensitivity to mefloquine or related drugs contraindicate use. Avoid for an earlier depression history. Conduction abnormalities are a recommendation against use; the draft preserves the difference in strength.",
+      "section": "S07",
+      "challenge": "Is active or recent depression a contraindication and remote depression merely irrelevant?",
+      "sources": [
+        {
+          "source_id": "cdc-malaria-travel-2026",
+          "passage_sha256": "1071c9dfffb3bc42ef10ff2e400b6e391ec0967a220c6887a198efc4e74084b1"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Mefloquine is contraindicated for active or recent depression, generalized anxiety disorder, psychosis, schizophrenia or another major psychiatric disorder, a history of seizures, or allergy to mefloquine or related compounds such as quinine or quinidine. [@cdc-malaria-travel-2026] Avoid mefloquine in a traveler with a past history of depression. CDC also advises against mefloquine for a person with a cardiac conduction abnormality. [@cdc-malaria-travel-2026]",
+      "outcome": "supported",
+      "reason": "P28/P29, Mefloquine. Drug hypersensitivity and cross-hypersensitivity appear explicitly in the detailed discussion too. Conduction abnormalities differ from beta-blocker therapy alone; the draft does not exclude travelers solely because of a beta-blocker. The authority is the CDC account of contraindications, not an independent claim of an FDA indication.",
+      "section": "S07",
+      "challenge": "Does the detailed narrative change allergy exclusions or cardiac/conduction guidance?",
+      "sources": [
+        {
+          "source_id": "cdc-malaria-travel-2026",
+          "passage_sha256": "8802ec2f9e9426c90adc14954dbaf511a4a4460da5a84c71536dca6c6756472f"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "When local resistance or the patient’s history rules out the planned prophylaxis, revisit the itinerary with the traveler.",
+      "outcome": "supported",
+      "reason": "CDC Chemoprophylaxis during pregnancy favors avoiding exposure whenever possible. Reconsidering a route is consistent. In an unavoidable journey with no feasible usual option, CDC also permits weighing atovaquone-proguanil with the patient despite its lack of routine recommendation. This sentence does not say it is prohibited, prescribe it, or make canceling the trip compulsory.",
+      "section": "S07",
+      "challenge": "Does the advice to revisit the itinerary forbid individualized options if the journey truly cannot change?",
+      "sources": [
+        {
+          "source_id": "cdc-malaria-travel-2026",
+          "passage_sha256": "adeca7af7f9c599ba54b138a24e0332fed07dccd24dec473aa44346f3352cf27"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Primaquine and tafenoquine are contraindicated during pregnancy because fetal G6PD status cannot be established. A negative parental test cannot resolve that problem. [@cdc-malaria-travel-2026] [@cdc-pregnant-travelers-2026]",
+      "outcome": "supported",
+      "reason": "P23/P24, Chemoprophylaxis during pregnancy. Both drugs can reach a G6PD-deficient fetus. Maternal screening does not establish fetal status. CDC advises against both for this population.",
+      "section": "S07",
+      "challenge": "Does a negative parental screen authorize primaquine or tafenoquine in pregnancy?",
+      "sources": [
+        {
+          "source_id": "cdc-malaria-travel-2026",
+          "passage_sha256": "3b6144bfe3fe458f553d5c5aa077e61eb0777458f28cd57aa4ccf3b8ce4ee29f"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Primaquine and tafenoquine are contraindicated during pregnancy because fetal G6PD status cannot be established. A negative parental test cannot resolve that problem. [@cdc-malaria-travel-2026] [@cdc-pregnant-travelers-2026]",
+      "outcome": "supported",
+      "reason": "P23/P24, Pregnant Travelers, Malaria. The fetus cannot be tested in this setting and may be at risk for hemolysis. This statement concerns pregnancy, not postpartum treatment of a tested patient.",
+      "section": "S07",
+      "challenge": "Does the second citation independently support excluding both drugs?",
+      "sources": [
+        {
+          "source_id": "cdc-pregnant-travelers-2026",
+          "passage_sha256": "459f1d7537ce4058336c52b2fe1b307df02123a59150ecf57eb869d16159acec"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Pregnancy is a yellow fever vaccine precaution. Avoid exposure if possible. For unavoidable travel without an absolute contraindication, recommend vaccine if infection risk outweighs vaccine risk. [@cdc-yellow-fever-2026]",
+      "outcome": "supported",
+      "reason": "P11, CDC Yellow Fever, Pregnancy. Avoid risk-area travel if possible. If it is unavoidable and exposure risk exceeds vaccination risk, recommending vaccine is appropriate, assuming no absolute contraindication. The following sentences retain shared decision-making.",
+      "section": "S07",
+      "challenge": "Must pregnancy always preclude yellow fever vaccination?",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-fever-2026",
+          "passage_sha256": "8ef4fb82a396a7f08655b0a9091440830d0b1a9ad03fd335a0d1728dfe2603be"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "When vaccine risk exceeds yellow fever exposure risk in pregnancy, offer a medical waiver. If the itinerary has no yellow fever exposure and vaccination is needed solely for entry, discuss a waiver with the traveler. [@cdc-yellow-fever-2026]",
+      "outcome": "supported",
+      "reason": "P30, Yellow Fever, Pregnancy. CDC says to offer a waiver when vaccination risk outweighs infection risk. This does not depend on exposure being zero. The companion pregnancy chapter uses consider providing; the cited specialty chapter expressly says offer. Neither claims formal replacement.",
+      "section": "S07",
+      "challenge": "For unavoidable exposure with greater vaccine risk, should a waiver merely be reserved for entry-only itineraries?",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-fever-2026",
+          "passage_sha256": "8ef4fb82a396a7f08655b0a9091440830d0b1a9ad03fd335a0d1728dfe2603be"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "When vaccine risk exceeds yellow fever exposure risk in pregnancy, offer a medical waiver. If the itinerary has no yellow fever exposure and vaccination is needed solely for entry, discuss a waiver with the traveler. [@cdc-yellow-fever-2026] Discuss the traveler’s risk tolerance and decide together. If the decision is to forgo vaccination in a traveler with a precaution, provide a medical waiver, discuss exposure risk and emphasize mosquito precautions. [@cdc-yellow-fever-2026]",
+      "outcome": "supported",
+      "reason": "P25/P30, Precautions. A waiver for entry alone is reasonable after deliberation. The chapter separates discussing that option from providing a waiver once vaccination is forgone, with risk counseling and bite protection.",
+      "section": "S07",
+      "challenge": "When entry rules alone prompt vaccination, is declining vaccine mandatory? When has the waiver decision been made?",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-fever-2026",
+          "passage_sha256": "6d5f15575cced425ced8124cd83854f5fca13d988c329ef7e45e1db8c5ab3cca"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "If an absolute contraindication such as severe immunosuppression is present, do not vaccinate. Discuss postponement or an alternative route. For unavoidable travel provide a waiver, discuss risk and emphasize mosquito precautions. [@cdc-yellow-fever-2026]",
+      "outcome": "supported",
+      "reason": "P26, Contraindications. No. Consider delay or an alternative. If relevant travel is unavoidable, use waiver, counseling and bite prevention. This branch is distinct from pregnancy as a precaution.",
+      "section": "S07",
+      "challenge": "Can preference for vaccination override an absolute contraindication?",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-fever-2026",
+          "passage_sha256": "7486042c8a6b09af0686e8f5e8ce64daf43bb7dd3d2922aae849fcb5f4ce1135"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "If an absolute contraindication such as severe immunosuppression is present, do not vaccinate. Discuss postponement or an alternative route. For unavoidable travel provide a waiver, discuss risk and emphasize mosquito precautions. [@cdc-yellow-fever-2026]",
+      "outcome": "supported",
+      "reason": "P26, Other immunodeficiencies. Severe immunosuppression fits this category. The draft gives an example, not an exhaustive list or a prohibition on all HIV infection.",
+      "section": "S07",
+      "challenge": "Is severe immunosuppression a valid example of an absolute contraindication?",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-fever-2026",
+          "passage_sha256": "12509f99f118698fb50627d947d0cf83590f9d7a7f7ee65b859a2c05a4ebcb6c"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "A waiver is an administrative document and acceptance varies by destination. It leaves mosquito exposure unchanged.",
+      "outcome": "supported",
+      "reason": "Yellow Fever, Medical waivers. CDC notes variable acceptance. The waiver is administrative. The preceding paragraph retains risk counseling and bite precautions.",
+      "section": "S07",
+      "challenge": "Does a waiver protect against exposure or assure entry?",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-fever-2026",
+          "passage_sha256": "fd779ebfe15503d61357e08b57cf29b23b50bae9ecde8046736a110756fecddf"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Review routine and travel vaccine indications with the clinician, taking pregnancy-specific contraindications and precautions into account. [@cdc-pregnant-travelers-2026]",
+      "outcome": "supported",
+      "reason": "P19, Pregnant Travelers, Box 6.1.1. Reassess indications and pregnancy-specific contraindications. No universal directive to administer or withhold vaccines.",
+      "section": "S07",
+      "challenge": "Does pregnancy cause universal exclusion of routine and travel vaccines?",
+      "sources": [
+        {
+          "source_id": "cdc-pregnant-travelers-2026",
+          "passage_sha256": "2e378f66f4fe4b7699cd5bd0eded1ee7af067950f62a01b8c40030aad9c426bc"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Plan for safe food and drinking water. Avoid unpasteurized cheeses and raw or undercooked meat during pregnancy. [@cdc-pregnant-travelers-2026] Foodborne infection can affect the fetus as well as the traveler. [@cdc-pregnant-travelers-2026]",
+      "outcome": "supported",
+      "reason": "P20, Food and water precautions. Unpasteurized cheese and uncooked or undercooked meat are named, with transplacental listeriosis/toxoplasmosis among the concerns.",
+      "section": "S07",
+      "challenge": "Do the food cautions and rationale apply to fetal outcomes?",
+      "sources": [
+        {
+          "source_id": "cdc-pregnant-travelers-2026",
+          "passage_sha256": "9ff329e120859b0a8e145a6551f9a78750cddd1ba330037dfd5a95e2fce87129"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Prefer bottled or boiled drinking water. Avoid water treated with iodine-containing compounds during pregnancy because of potential fetal thyroid effects. [@cdc-pregnant-travelers-2026]",
+      "outcome": "supported",
+      "reason": "P27, Gastrointestinal infections. CDC prefers bottled or boiled water and advises against drinking water purified with iodine compounds because of potential fetal thyroid effects.",
+      "section": "S07",
+      "challenge": "Is iodine water equivalent to boiled water for a pregnant traveler?",
+      "sources": [
+        {
+          "source_id": "cdc-pregnant-travelers-2026",
+          "passage_sha256": "53e8d772cb0f1ed58040dffacdbc99b551bd7cc2bbf52a2f658a66efcf8ce6d3"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "A patient with a low-risk pregnancy is considering an easy route near a hospital. The forecast changes, adding extreme heat and eliminating a planned water stop. The new decision is whether an earlier start, cooler route or shorter outing can avoid that exposure.",
+      "outcome": "supported",
+      "reason": "P07, Extreme heat. This example considers an earlier or shorter route to avoid exposure. Symptoms would independently warrant immediate medical care.",
+      "section": "S08",
+      "challenge": "Must an asymptomatic patient seek emergency care merely because the forecast changed?",
+      "sources": [
+        {
+          "source_id": "cdc-pregnant-travelers-2026",
+          "passage_sha256": "920239be7e564f8b0df2a2bf9414e32f025dc21267e9bf5d476f9d5d336aeccd"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "A second patient on the same route reports vaginal fluid leakage and reduced movement. Improving the forecast, providing a drink or receiving reassurance from a companion does not settle the clinical question. Activate the agreed urgent care pathway. Name the clinical change and the destination capability needed in the handoff. Both decisions respect the patient’s goals while responding to different evidence. [@cdc-pregnant-travelers-2026]",
+      "outcome": "supported",
+      "reason": "P03, Box 6.1.2. Either warning sign is enough. The vignette activates care without waiting for both symptoms, a diagnosis or a response to cooling.",
+      "section": "S08",
+      "challenge": "Can improved weather or hydration reverse the urgent disposition for fluid loss and reduced movement?",
+      "sources": [
+        {
+          "source_id": "cdc-pregnant-travelers-2026",
+          "passage_sha256": "475c1e2ada585ac4a2b5332004729d61b167f0633499f9eb716f1bb526ab5988"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "- **cdc-pregnant-travelers-2026** — Pregnant Travelers",
+      "outcome": "supported",
+      "reason": "The reference names the supplied CDC Yellow Book 2026 chapter. No formal replacement, conflicting version, or independent label authority is claimed. No missing figure is necessary for the decisions audited.",
+      "section": "S09",
+      "challenge": "Verify bibliography identity and status within the sealed corpus.",
+      "sources": [
+        {
+          "source_id": "cdc-pregnant-travelers-2026",
+          "passage_sha256": "ac0dde7f89bc549197c4b257d4fd50bf2b52f64f9cd7d3dd6db2dda99b700bcf"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "- **cdc-high-altitude-travel-2026** — High-Altitude Travel and Altitude Illness",
+      "outcome": "supported",
+      "reason": "The reference names the supplied CDC Yellow Book 2026 chapter. No formal replacement, conflicting version, or independent label authority is claimed. No missing figure is necessary for the decisions audited.",
+      "section": "S09",
+      "challenge": "Verify bibliography identity and status within the sealed corpus.",
+      "sources": [
+        {
+          "source_id": "cdc-high-altitude-travel-2026",
+          "passage_sha256": "6057844e189e511dde5843dfb5c62d84b1bede1a95267b0306a7f5994fccce5d"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "- **cdc-malaria-travel-2026** — Malaria",
+      "outcome": "supported",
+      "reason": "The reference names the supplied CDC Yellow Book 2026 chapter. No formal replacement, conflicting version, or independent label authority is claimed. No missing figure is necessary for the decisions audited.",
+      "section": "S09",
+      "challenge": "Verify bibliography identity and status within the sealed corpus.",
+      "sources": [
+        {
+          "source_id": "cdc-malaria-travel-2026",
+          "passage_sha256": "2eae160477a4d59f9e27e89bc83fceb7864198f0f6d4e3bd7d2a28c097669f53"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "- **cdc-yellow-fever-2026** — CDC Yellow Book: Yellow Fever",
+      "outcome": "supported",
+      "reason": "The reference names the supplied CDC Yellow Book 2026 chapter. No formal replacement, conflicting version, or independent label authority is claimed. No missing figure is necessary for the decisions audited.",
+      "section": "S09",
+      "challenge": "Verify bibliography identity and status within the sealed corpus.",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-fever-2026",
+          "passage_sha256": "58fc48124852643798c746a1c61662a63474ab565051128ae48bbc2bf74c2e58"
+        }
+      ]
+    }
+  ],
+  "independent": [
+    {
+      "candidate_quote": "**Before departure.** Arrange an obstetric assessment before departure. Confirm gestational age, complications and care needed during the itinerary. Carry prenatal records and the obstetric clinician’s contact details.",
+      "outcome": "supported",
+      "reason": "For an uncomplicated traveler missing prenatal monitoring during the trip, both call for an obstetric review of gestation, care due and the itinerary, and taking records and a clinical contact.",
+      "id": "assessment",
+      "sources": [
+        {
+          "source_id": "cdc-pregnant-travelers-2026",
+          "passage_sha256": "100c22e924a55ffee05a859edd5bac7049e28fef6f0960b09030f89214b2cda5"
+        },
+        {
+          "source_id": "cdc-pregnant-travelers-2026",
+          "passage_sha256": "97c92f1d27b80e263b48c1fe6c45cabe4819a61a44bc2882e314159218c32792"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Identify emergency obstetric, cesarean and newborn care. Advise against travel where obstetric or neonatal services might not meet the needs of this pregnancy or newborn.",
+      "outcome": "supported",
+      "reason": "A hospital that cannot manage the anticipated neonatal complication is a reason to advise against the trip even when cesarean delivery is available. Both use individual needs and possible inadequacy.",
+      "id": "facility",
+      "sources": [
+        {
+          "source_id": "cdc-pregnant-travelers-2026",
+          "passage_sha256": "97833ce590c2ef85910ad76bcdd64adedf415cd496920419842438db3e38f71b"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "**Stop and obtain urgent care.** Seek immediate care for vaginal bleeding, leaking fluid, severe persistent abdominal pain, slowed or absent fetal movement, or a headache that persists or worsens.",
+      "outcome": "supported",
+      "reason": "Each is independently sufficient. Someone with spotting alone, persistent severe belly pain or reduced established fetal movement seeks care immediately. The box separately lists bleeding without a severity threshold.",
+      "id": "warning-obstetric",
+      "sources": [
+        {
+          "source_id": "cdc-pregnant-travelers-2026",
+          "passage_sha256": "09975ea0103f56e9aede0fd623a3645cb8ba35e57f099e4c254324208309d68b"
+        },
+        {
+          "source_id": "cdc-pregnant-travelers-2026",
+          "passage_sha256": "2094edd809922d4a40ed27c42f0e3b7d5078f82d44387faac7cb5f7627d406a8"
+        },
+        {
+          "source_id": "cdc-pregnant-travelers-2026",
+          "passage_sha256": "ee9f75a23b850c8322e0f9fe458cf63997987e46d43b6dcfa86ccad28ad65adb"
+        },
+        {
+          "source_id": "cdc-pregnant-travelers-2026",
+          "passage_sha256": "b46e486597dc251964b7c01e747fa411db9905310afe3ed3dff775be52909359"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Chest pain, breathing difficulty, fainting, vision changes, fever of 38.0°C or higher, or thoughts of harming oneself or the baby also require immediate medical attention.",
+      "outcome": "supported",
+      "reason": "A patient at exactly 38.0°C, or with chest pain, dyspnea, fainting, changed vision or thoughts of harm alone, receives the same immediate disposition.",
+      "id": "warning-general",
+      "sources": [
+        {
+          "source_id": "cdc-pregnant-travelers-2026",
+          "passage_sha256": "e2b18f5c80c5018489e14ed9abad84029b728a701c821a9851186357fb51804f"
+        },
+        {
+          "source_id": "cdc-pregnant-travelers-2026",
+          "passage_sha256": "9096bd560a7652e0215c1ff3767799ab960885c7d782a8f275d9edbdd1689484"
+        },
+        {
+          "source_id": "cdc-pregnant-travelers-2026",
+          "passage_sha256": "aad5527d225f9972c6a50bc1e5a63d396b7507d03e962443236a62f4273138c1"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Seek immediate care for severe nausea with vomiting, extreme hand or face swelling, severe swelling, redness or pain in a limb, overwhelming tiredness or foul-smelling vaginal discharge.",
+      "outcome": "supported",
+      "reason": "Severe nausea with vomiting, extreme hand or facial swelling, limb symptoms as in the box, profound tiredness and malodorous discharge each trigger immediate care on either reading.",
+      "id": "warning-other",
+      "sources": [
+        {
+          "source_id": "cdc-pregnant-travelers-2026",
+          "passage_sha256": "e2b18f5c80c5018489e14ed9abad84029b728a701c821a9851186357fb51804f"
+        },
+        {
+          "source_id": "cdc-pregnant-travelers-2026",
+          "passage_sha256": "3d5fd4be0e5b559970df859c50604f83eec7ec41b64261120325a942e72a6c0f"
+        },
+        {
+          "source_id": "cdc-pregnant-travelers-2026",
+          "passage_sha256": "752132352f773a92888bb6321f096fe4cc59a78e6d1783b871278ccfdb87baa1"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "A fast-beating heart or dizziness is an urgent maternal warning sign. Either warrants immediate medical care.",
+      "outcome": "supported",
+      "reason": "In a pregnant traveler who feels dizzy but has never fainted, or has palpitations without chest pain, both require immediate care.",
+      "id": "warning-cardiac",
+      "sources": [
+        {
+          "source_id": "cdc-pregnant-travelers-2026",
+          "passage_sha256": "e2b18f5c80c5018489e14ed9abad84029b728a701c821a9851186357fb51804f"
+        },
+        {
+          "source_id": "cdc-pregnant-travelers-2026",
+          "passage_sha256": "ca167fb0fd1a39f915467ec879a74a83573a4d5351afa67bc5c8487b7c910992"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "**Change the exposure.** Check maternal health and confirm a low-risk pregnancy before high-altitude travel. CDC suggests avoiding sleeping above 3,050 m as a precaution.",
+      "outcome": "supported",
+      "reason": "Both call for assessment of maternal health and pregnancy risk. A proposed overnight stay above 3,050 m warrants precautionary counseling. The elevation is neither an absolute travel ban nor a summit limit.",
+      "id": "altitude-screen",
+      "sources": [
+        {
+          "source_id": "cdc-high-altitude-travel-2026",
+          "passage_sha256": "10871844a6e2867bb014aba7fd9c8d07291a2398ad6ac43ab2704e769ad28681"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Avoid travel to malaria-endemic areas during pregnancy if possible. If travel is unavoidable, combine mosquito avoidance with effective pregnancy-appropriate chemoprophylaxis.",
+      "outcome": "supported",
+      "reason": "If a pregnant traveler can defer a malaria-endemic itinerary, both favor deferral. If it cannot be deferred, both require bite prevention plus effective chemoprophylaxis appropriate for pregnancy.",
+      "id": "malaria-avoid",
+      "sources": [
+        {
+          "source_id": "cdc-pregnant-travelers-2026",
+          "passage_sha256": "4aff911e21c5027af69005146c8b10dacb4efc3382bde7aeabe342403dcb3b82"
+        },
+        {
+          "source_id": "cdc-malaria-travel-2026",
+          "passage_sha256": "025cdb09dd2570c0dff6f9b82387a22e67b48e868470c6a33c8803f6fa2fe7ec"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Establish gestational age on departure and return, the course of this pregnancy, prior obstetric complications, ongoing medicines and the schedule for prenatal monitoring. Specify what routine or time-sensitive care will fall due while away. A traveler and their obstetric clinician can then decide which parts of the itinerary can accommodate those needs.",
+      "outcome": "supported",
+      "reason": "If serial antenatal monitoring falls due mid-trip, both assess pregnancy history, timing and available care, allowing route revision or postponement. Medication review and considering dates on a wilderness trip are clinical applications of the pre-travel review.",
+      "id": "monitoring",
+      "sources": [
+        {
+          "source_id": "cdc-pregnant-travelers-2026",
+          "passage_sha256": "7d18adcdd956cbf07e653f83f2992450e0db0942cde8baa630cf1ad8b5d463db"
+        },
+        {
+          "source_id": "cdc-pregnant-travelers-2026",
+          "passage_sha256": "d2199f1ef1fb4b6bbdbb06b5f021272c0b9c9317ecba70f7640dcce848c92760"
+        },
+        {
+          "source_id": "cdc-pregnant-travelers-2026",
+          "passage_sha256": "fbb58bb4a78f6f794f063263130968bbb5bd42803d99df7892cc655327f0b60f"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "CDC lists the following absolute travel contraindications: vaginal bleeding, suspected or confirmed ectopic pregnancy, active or preterm labor, pre-labor membrane rupture and placental abruption.",
+      "outcome": "supported",
+      "reason": "Any one of bleeding, suspected or confirmed ectopic pregnancy, labor, membrane rupture before labor or abruption suffices. The immediately following sentence supplies the other absolute conditions in this box.",
+      "id": "absolute-first",
+      "sources": [
+        {
+          "source_id": "cdc-pregnant-travelers-2026",
+          "passage_sha256": "1e43c262b7e8ad1250d62c47ca0015018ee74ead2d293b42268c152aef3192e7"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "CDC also lists cervical insufficiency, threatened miscarriage and past or present pre-eclampsia as absolute contraindications to travel during pregnancy. [@cdc-pregnant-travelers-2026] Clarify the underlying diagnosis and obstetric history with the treating service when applying that broad wording.",
+      "outcome": "supported",
+      "reason": "Both include cervical insufficiency, threatened miscarriage (threatened abortion in the table), and past as well as present pre-eclampsia. Clarifying whether the diagnosis actually applies does not waive a confirmed contraindication.",
+      "id": "absolute-rest",
+      "sources": [
+        {
+          "source_id": "cdc-pregnant-travelers-2026",
+          "passage_sha256": "1e43c262b7e8ad1250d62c47ca0015018ee74ead2d293b42268c152aef3192e7"
+        },
+        {
+          "source_id": "cdc-pregnant-travelers-2026",
+          "passage_sha256": "e070b3641c89714ce39c58ede8ab751d4197fd43bb0edc31cbd855f50917b07f"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Prior miscarriage or ectopic pregnancy, multiple gestation and fetal growth restriction are examples of relative travel contraindications requiring individual assessment.",
+      "outcome": "supported",
+      "reason": "Prior loss, a previous ectopic, twins and growth restriction prompt an individual risk-benefit decision. Neither text categorically prevents travel on that basis alone.",
+      "id": "relative-history",
+      "sources": [
+        {
+          "source_id": "cdc-pregnant-travelers-2026",
+          "passage_sha256": "79f18e94d340779cb1d73b063d53c4bc9ce52ae777c9cbe896c9f139b6e5c14c"
+        },
+        {
+          "source_id": "cdc-pregnant-travelers-2026",
+          "passage_sha256": "bd51351800ea6751db2a356c5fdb5421698b7ce2bf4a7cbdccdac18f902f9d35"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Abnormal fetal presentation and placenta previa or another placental abnormality are relative contraindications to travel during pregnancy.",
+      "outcome": "supported",
+      "reason": "With placenta previa without bleeding or an abnormal presentation, both place the condition in the relative group. Active bleeding is independently absolute.",
+      "id": "relative-placenta",
+      "sources": [
+        {
+          "source_id": "cdc-pregnant-travelers-2026",
+          "passage_sha256": "bd51351800ea6751db2a356c5fdb5421698b7ce2bf4a7cbdccdac18f902f9d35"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "A history of ectopic pregnancy calls for assessment of the individual situation. A suspected current ectopic pregnancy requires urgent clinical evaluation, and departure would expose the patient to delay.",
+      "outcome": "supported",
+      "reason": "Previously treated ectopic pregnancy calls for individual assessment. Suspected current ectopic pregnancy stops departure for urgent evaluation. These are different circumstances in the box.",
+      "id": "ectopic",
+      "sources": [
+        {
+          "source_id": "cdc-pregnant-travelers-2026",
+          "passage_sha256": "56016cb8f29a0e654f732282b442b8b54a768b986aa774a1f80a508fa1b3e29c"
+        },
+        {
+          "source_id": "cdc-pregnant-travelers-2026",
+          "passage_sha256": "52fa2530a57fd2dd73bf10154a738ecf0f226c78a32ded4708a79fdd25850969"
+        },
+        {
+          "source_id": "cdc-pregnant-travelers-2026",
+          "passage_sha256": "779f2729bf12913661a0eea7f0fd803d7bf988556bb04e5f5c07ada7538e3202"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Ask which facility actually accepts obstetric emergencies and who will coordinate onward transfer if that facility cannot deliver the needed care. Consider access in darkness, bad weather or road closure. The traveler can keep the plan with their prenatal records and decide whether to share it with a companion. Establish how the traveler can reach the local emergency service. The clinical purpose of this planning is to limit the time between a warning sign and definitive care.",
+      "outcome": "supported",
+      "reason": "A clinic that cannot deliver the needed care calls for locating a capable receiving facility. Checking the transfer chain, adverse access conditions and the contact route operationalizes the CDC planning advice and does not defer urgent care.",
+      "id": "transfer-planning",
+      "sources": [
+        {
+          "source_id": "cdc-pregnant-travelers-2026",
+          "passage_sha256": "4481d3a0c7fc611c183b96b5da5beb94b69be79c6e6c0668a440545145aadf53"
+        },
+        {
+          "source_id": "cdc-pregnant-travelers-2026",
+          "passage_sha256": "97ed124f5c282837359722195f657bc0111114ad6db66bcd2bf1896fcfcdeff0"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Check that travel insurance covers pregnancy-related treatment, neonatal care and emergency evacuation. Account for gestational age on the planned return as well as departure.",
+      "outcome": "supported",
+      "reason": "A traveler booking a return later in gestation checks dates and pregnancy, newborn and evacuation coverage. Checking benefits is consistent with the conditional insurance advice, and does not require purchase of any particular plan.",
+      "id": "insurance",
+      "sources": [
+        {
+          "source_id": "cdc-pregnant-travelers-2026",
+          "passage_sha256": "83afb20b194f43b30907a395102356c471da0c00b90ab5bc8d3e43e86e22e6d8"
+        },
+        {
+          "source_id": "cdc-pregnant-travelers-2026",
+          "passage_sha256": "fbb58bb4a78f6f794f063263130968bbb5bd42803d99df7892cc655327f0b60f"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Advise against travel to a destination where care might be inadequate for this pregnancy or newborn. Reassess access for any shorter trip or alternative route. If services on that itinerary might still be inadequate, counsel against travel there as well.",
+      "outcome": "supported",
+      "reason": "A shorter route that still cannot meet the pregnancy’s emergency needs draws the same advice against travel. Improved access can change the individualized assessment.",
+      "id": "revised-route",
+      "sources": [
+        {
+          "source_id": "cdc-pregnant-travelers-2026",
+          "passage_sha256": "800b9013382a430aab6f8a778e64df9c2a201982d14a2f51fccaffa0eebc46a3"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Avoid scuba diving during pregnancy. Discourage unaccustomed strenuous exercise and reconsider activities with significant fall or abdominal-trauma risk.",
+      "outcome": "supported",
+      "reason": "An experienced swimmer planning a first strenuous ride or a scuba dive receives activity-specific counseling. The original discourages unfamiliar vigorous activity, identifies fall and trauma hazards and advises avoiding scuba.",
+      "id": "activity",
+      "sources": [
+        {
+          "source_id": "cdc-pregnant-travelers-2026",
+          "passage_sha256": "b36df7ec1bd9c20d4ce4473bee2f7191e880fa5b2f08736077e5e0b4b652440c"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Surface swimming and snorkeling are generally acceptable in an uncomplicated pregnancy when other conditions permit. Scuba adds a distinct pressure exposure with insufficient evidence to establish fetal safety.",
+      "outcome": "supported",
+      "reason": "An uncomplicated pregnancy allows surface swimming and snorkeling where conditions permit. Water that could harbor schistosomes is an example where conditions would preclude it. No guarantee of fetal safety for scuba is implied.",
+      "id": "swimming",
+      "sources": [
+        {
+          "source_id": "cdc-pregnant-travelers-2026",
+          "passage_sha256": "edcb4b1ee29333f8524418b78a47b745e937228001f44aa55ece5c47ad6bbd32"
+        },
+        {
+          "source_id": "cdc-pregnant-travelers-2026",
+          "passage_sha256": "ad7383483c0056254c2b029831658b65fa5c1abc721d1c9972831e8974e3cdbb"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Reduce exertion and the time spent in extreme heat, seek cool shelter and avoid dehydration. Seek medical care immediately for symptoms of heat illness during pregnancy.",
+      "outcome": "supported",
+      "reason": "While asymptomatic, the traveler shortens exposure, cools down and avoids dehydration. Once symptomatic, both direct immediate care rather than a trial of cooling before escalation.",
+      "id": "heat",
+      "sources": [
+        {
+          "source_id": "cdc-pregnant-travelers-2026",
+          "passage_sha256": "7d65b40f07f0034e76b19c18fa556fe6f0081852dcb1d483ec05dca73562d068"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Recommend slower ascent with time to acclimatize. Avoid high-elevation activities unless trained for and accustomed to them. Headache, fatigue and nausea at altitude can have overlapping causes.",
+      "outcome": "supported",
+      "reason": "An untrained hiker proposing vigorous high-elevation activity should avoid it and allow time for ascent. Headache or nausea alone cannot distinguish altitude illness from pregnancy symptoms.",
+      "id": "altitude-exertion",
+      "sources": [
+        {
+          "source_id": "cdc-pregnant-travelers-2026",
+          "passage_sha256": "80c130d3473886e902b31a88e2830d73b2b39f97de073fbf3d78ae20fe21b036"
+        },
+        {
+          "source_id": "cdc-pregnant-travelers-2026",
+          "passage_sha256": "71c1e630b76053d0096b1ebd468d2143fad3bdfb13e64c7ef1d03fac0f662499"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "The suggestion concerns the altitude where the traveler sleeps. It does not give clearance to exert up to a fixed summit height, and being below that elevation cannot remove the risk of a remote obstetric emergency. Consider previous experience with that level of exertion, the planned rate of ascent, the ability to descend and access to care.",
+      "outcome": "supported",
+      "reason": "A low sleeping altitude does not clear an unfamiliar strenuous climb or remove remoteness. These are separate considerations in the two originals. Brief exposures do not establish safety for prolonged or high-risk pregnancies.",
+      "id": "sleep-vs-summit",
+      "sources": [
+        {
+          "source_id": "cdc-high-altitude-travel-2026",
+          "passage_sha256": "10871844a6e2867bb014aba7fd9c8d07291a2398ad6ac43ab2704e769ad28681"
+        },
+        {
+          "source_id": "cdc-pregnant-travelers-2026",
+          "passage_sha256": "4692e25fd99f7a10cf53b15c60c206f4c93a6f046e36fe684e886dec0514e3ea"
+        },
+        {
+          "source_id": "cdc-pregnant-travelers-2026",
+          "passage_sha256": "c20642a43033350ca9f5b442d75c26e3b70eb83a71d1c626a1d0db5509f41b88"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "New headache with visual disturbance or marked hand or facial swelling deserves urgent evaluation even if the group ascended recently. Bleeding with faintness early in pregnancy needs urgent assessment even when motion sickness or heat might explain the nausea. Avoid delaying emergency care to establish a diagnosis the field team cannot safely distinguish.",
+      "outcome": "supported",
+      "reason": "Visual change with headache after ascent or bleeding with faintness warrants immediate attention. Neither altitude nor heat is a reason to withhold escalation or wait for a field diagnosis.",
+      "id": "symptom-overlap",
+      "sources": [
+        {
+          "source_id": "cdc-pregnant-travelers-2026",
+          "passage_sha256": "3891c7d9799b97479f9c6286332d61935707c051e6c9bfbe6c68a4c9cee0169d"
+        },
+        {
+          "source_id": "cdc-pregnant-travelers-2026",
+          "passage_sha256": "b46e486597dc251964b7c01e747fa411db9905310afe3ed3dff775be52909359"
+        },
+        {
+          "source_id": "cdc-pregnant-travelers-2026",
+          "passage_sha256": "e699a7b3954d9ddb58a08386cff862ee3f3c185ac76e35efe580f7d5d549b74e"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Severe swelling, redness or pain in an arm or leg warrants immediate medical attention. Chest pain or trouble breathing independently warrants immediate care, even when the limbs look normal.",
+      "outcome": "supported",
+      "reason": "An isolated swollen painful limb, isolated chest pain or isolated dyspnea warrants immediate care. Normal limbs do not negate the other signs.",
+      "id": "limb-and-chest",
+      "sources": [
+        {
+          "source_id": "cdc-pregnant-travelers-2026",
+          "passage_sha256": "e2b18f5c80c5018489e14ed9abad84029b728a701c821a9851186357fb51804f"
+        },
+        {
+          "source_id": "cdc-pregnant-travelers-2026",
+          "passage_sha256": "803005c844401c98c91451a10cd7b0602a663a8f58b9c1d73c36b0ea03f9a98f"
+        },
+        {
+          "source_id": "cdc-pregnant-travelers-2026",
+          "passage_sha256": "98d5a1f3fa0a2b8338f03d5b8421583aaffcc7f51d85ca21d399af9178dbf9e3"
+        },
+        {
+          "source_id": "cdc-pregnant-travelers-2026",
+          "passage_sha256": "337d91f4a61718fa7264ec5f489d4a39c159773b4cfb7f5b873ad4374553c712"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For an urgent maternal warning sign, stop the planned activity, activate access to care and inform every receiving clinician that the patient is pregnant. Continue care and monitoring within the team’s capability while transport is arranged.",
+      "outcome": "supported",
+      "reason": "A patient with a warning sign should activate transport now and communicate pregnancy to subsequent clinicians. Monitoring while arranging access does not delay the immediate disposition.",
+      "id": "field-activation",
+      "sources": [
+        {
+          "source_id": "cdc-pregnant-travelers-2026",
+          "passage_sha256": "97ed124f5c282837359722195f657bc0111114ad6db66bcd2bf1896fcfcdeff0"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For fever after malaria exposure, obtain immediate medical evaluation and urgent testing at a facility able to diagnose and treat malaria within hours, even after prophylaxis.",
+      "outcome": "supported",
+      "reason": "Fever during or after a trip with malaria exposure warrants immediate evaluation even with prophylaxis. A facility with rapid diagnostics and treatment prevents a send-out delay. This is referral advice and does not instruct withholding treatment for severe suspected malaria.",
+      "id": "malaria-fever",
+      "sources": [
+        {
+          "source_id": "cdc-malaria-travel-2026",
+          "passage_sha256": "1cc430af067b9d219fda3146ef46cb294bdab88c3c5f45d565646888fcd7da24"
+        },
+        {
+          "source_id": "cdc-malaria-travel-2026",
+          "passage_sha256": "8fecf3fa70eccd8787870bbb1f6a7be1be6f8c0629b52cc7aac6c67344a234f6"
+        },
+        {
+          "source_id": "cdc-malaria-travel-2026",
+          "passage_sha256": "d0df7145587b92c7649e73198cfee82436cf7a2bb32aa2fc264cf3c2b64073f7"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Check local resistance for the exact route before prescribing.",
+      "outcome": "supported",
+      "reason": "When only part of a country has drug resistance, both use the actual itinerary and local susceptibility rather than a country-wide assumption.",
+      "id": "malaria-route",
+      "sources": [
+        {
+          "source_id": "cdc-malaria-travel-2026",
+          "passage_sha256": "2fb090dc375045a7c78afad32130d734347e9a5962f4d2a2006ebe0fd1a338ec"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For unavoidable travel where malaria parasites are chloroquine-sensitive, chloroquine is an option for prophylaxis in pregnancy.",
+      "outcome": "supported",
+      "reason": "CDC Malaria permits chloroquine for a susceptible route and Pregnant Travelers describes it as the drug of choice there. Calling it an option is accurate and imposes no extra restriction.",
+      "id": "chloroquine",
+      "sources": [
+        {
+          "source_id": "cdc-malaria-travel-2026",
+          "passage_sha256": "99d814c59272d3fb66bc256dee96a388978b2e5f40f59f7b40b093933538839a"
+        },
+        {
+          "source_id": "cdc-pregnant-travelers-2026",
+          "passage_sha256": "6ae6a50e053d29da8ee3d851c54dfe622e0568f2348fecacd8664b91a9a5683c"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For unavoidable travel to a chloroquine-resistant area, CDC recommends mefloquine in pregnancy when the route is mefloquine-sensitive and the individual safety review supports use.",
+      "outcome": "supported",
+      "reason": "Pregnant Travelers names mefloquine for chloroquine resistance. Malaria limits its use by destination susceptibility and patient contraindications. If the route is resistant to both drugs, neither original in full supports routine mefloquine there.",
+      "id": "mefloquine",
+      "sources": [
+        {
+          "source_id": "cdc-malaria-travel-2026",
+          "passage_sha256": "0765ca1edbb49e932b8cc423013060a6685a0439733792001708141a529ff780"
+        },
+        {
+          "source_id": "cdc-malaria-travel-2026",
+          "passage_sha256": "e6e08b0dc4a141a00e1b08eeed7e4b99ffa82df81a78f8daa727fb34fd78cce3"
+        },
+        {
+          "source_id": "cdc-pregnant-travelers-2026",
+          "passage_sha256": "6ae6a50e053d29da8ee3d851c54dfe622e0568f2348fecacd8664b91a9a5683c"
+        },
+        {
+          "source_id": "cdc-malaria-travel-2026",
+          "passage_sha256": "462e821269adbd532376c2b93d15b7873fd9aabd57b987f402342980b9419595"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Mefloquine is contraindicated for active or recent depression, generalized anxiety disorder, psychosis, schizophrenia or another major psychiatric disorder, a history of seizures, or allergy to mefloquine or related compounds such as quinine or quinidine.",
+      "outcome": "supported",
+      "reason": "For example, current generalized anxiety disorder, recent depression, prior seizures or quinine hypersensitivity precludes prophylactic mefloquine. The table and detailed section support the listed psychiatric, neurologic and allergy exclusions.",
+      "id": "mefloquine-contra",
+      "sources": [
+        {
+          "source_id": "cdc-malaria-travel-2026",
+          "passage_sha256": "462e821269adbd532376c2b93d15b7873fd9aabd57b987f402342980b9419595"
+        },
+        {
+          "source_id": "cdc-malaria-travel-2026",
+          "passage_sha256": "126a842cfd8520ed929de478175010148a4a9b73b4e319f0ead0405aeed7b945"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Avoid mefloquine in a traveler with a past history of depression. CDC also advises against mefloquine for a person with a cardiac conduction abnormality.",
+      "outcome": "supported",
+      "reason": "Past depression warrants avoidance even if remote. A conduction abnormality independently makes mefloquine not recommended. The candidate preserves the different strength from the preceding contraindications.",
+      "id": "mefloquine-avoid",
+      "sources": [
+        {
+          "source_id": "cdc-malaria-travel-2026",
+          "passage_sha256": "d56aa67daf18ba8ab9f4fa4b55f4d845cb4e033f0f03ee22755ed8a9531ffde8"
+        },
+        {
+          "source_id": "cdc-malaria-travel-2026",
+          "passage_sha256": "02ff76db44de7326fdc8dac6d72867d34ac512288c28e7a2449b173596456cf5"
+        },
+        {
+          "source_id": "cdc-malaria-travel-2026",
+          "passage_sha256": "87b5ba221bde863c62f49f9d663e596f1ca9498ffe432dc34daa0745c142e522"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "When local resistance or the patient’s history rules out the planned prophylaxis, revisit the itinerary with the traveler.",
+      "outcome": "supported",
+      "reason": "If mefloquine is unsuitable, both favor reconsidering an avoidable trip. Revisit is not an instruction to cancel or a prohibition on an individualized atovaquone-proguanil discussion when other options are infeasible.",
+      "id": "prophylaxis-unavailable",
+      "sources": [
+        {
+          "source_id": "cdc-malaria-travel-2026",
+          "passage_sha256": "025cdb09dd2570c0dff6f9b82387a22e67b48e868470c6a33c8803f6fa2fe7ec"
+        },
+        {
+          "source_id": "cdc-malaria-travel-2026",
+          "passage_sha256": "6048b8828689cf7b842de97591296d5ca1e4b4c9d9d50653d4f3fe86c7918463"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Primaquine and tafenoquine are contraindicated during pregnancy because fetal G6PD status cannot be established. A negative parental test cannot resolve that problem.",
+      "outcome": "supported",
+      "reason": "A pregnant patient with a normal personal enzyme test should receive neither primaquine nor tafenoquine. Both originals identify potential fetal hemolysis. A parental result does not establish the fetal status needed for these drugs.",
+      "id": "fetal-g6pd",
+      "sources": [
+        {
+          "source_id": "cdc-pregnant-travelers-2026",
+          "passage_sha256": "00ccf425cf0b68d9de4242bac8bfbdf5e993061856f2abadab9ed76ff18bcdcc"
+        },
+        {
+          "source_id": "cdc-malaria-travel-2026",
+          "passage_sha256": "00694680760a721f83aecbd19a8187bd58cdf0cf48f5231a1959d80a256b9971"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Pregnancy is a yellow fever vaccine precaution. Avoid exposure if possible. For unavoidable travel without an absolute contraindication, recommend vaccine if infection risk outweighs vaccine risk.",
+      "outcome": "supported",
+      "reason": "For unavoidable high-exposure travel with pregnancy as the precaution, either source supports recommending vaccine when infection risk predominates. The separate absolute-contraindication branch prevents applying this to severe immunosuppression.",
+      "id": "yf-vaccinate",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-fever-2026",
+          "passage_sha256": "55dc872d07763cd5ef754a1b3716dd9a15f22731fb1d73465560cf81f71ba6fe"
+        },
+        {
+          "source_id": "cdc-pregnant-travelers-2026",
+          "passage_sha256": "92be99a09919cb0bcc43843bc96230784b6cc216641c6e7a0b014e04a9d434f0"
+        },
+        {
+          "source_id": "cdc-yellow-fever-2026",
+          "passage_sha256": "07fac1082f32111c68f2201a510562bc0c1668139b7b5e012d9c5105bbfb927f"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "When vaccine risk exceeds yellow fever exposure risk in pregnancy, offer a medical waiver. If the itinerary has no yellow fever exposure and vaccination is needed solely for entry, discuss a waiver with the traveler.",
+      "outcome": "supported",
+      "reason": "With vaccine risk higher, Yellow Fever directs an offer and Pregnant Travelers advises considering waiver provision. An offer does not impose acceptance. With solely an entry requirement, Yellow Fever calls issuance reasonable after discussion, which the candidate preserves.",
+      "id": "yf-waiver-offer",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-fever-2026",
+          "passage_sha256": "dc6558d172f9142c028b22f04d4ac1952a426e45c5370c2a7bfc8cf46956e16a"
+        },
+        {
+          "source_id": "cdc-yellow-fever-2026",
+          "passage_sha256": "f963bb3762fbffc6891282a59347ccec667bcccd256a5c7966f77e0582c1f93e"
+        },
+        {
+          "source_id": "cdc-pregnant-travelers-2026",
+          "passage_sha256": "cc09dc9486737f8d44559b30a2e39fc2ec2b27d38a306eeed4f2edb8dcb200e0"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Discuss the traveler’s risk tolerance and decide together. If the decision is to forgo vaccination in a traveler with a precaution, provide a medical waiver, discuss exposure risk and emphasize mosquito precautions.",
+      "outcome": "supported",
+      "reason": "Before deciding, elicit the traveler’s risk tolerance. Once a traveler with a precaution forgoes vaccination for the relevant itinerary, both call for a waiver, strict bite avoidance and explanation of the residual risk.",
+      "id": "yf-waiver-decision",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-fever-2026",
+          "passage_sha256": "7b453f8caf2b0c2ed28d50e9e7a9a065e7115de671adb4a7ad476a798d74d61d"
+        },
+        {
+          "source_id": "cdc-yellow-fever-2026",
+          "passage_sha256": "e9fba2958fe58ff35bc5395b8ef89daffc2a5f91dcdd575b687be62c97e6cfcc"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "If an absolute contraindication such as severe immunosuppression is present, do not vaccinate. Discuss postponement or an alternative route. For unavoidable travel provide a waiver, discuss risk and emphasize mosquito precautions.",
+      "outcome": "supported",
+      "reason": "A pregnant traveler with established severe immunosuppression should not receive yellow fever vaccine. For an unavoidable relevant trip, use a waiver, discuss risk and prevent bites. The rule requires an absolute contraindication to be present. A questionable component-allergy history can instead warrant specialist testing and possible supervised desensitization when vaccination is essential.",
+      "id": "yf-contra",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-fever-2026",
+          "passage_sha256": "7486042c8a6b09af0686e8f5e8ce64daf43bb7dd3d2922aae849fcb5f4ce1135"
+        },
+        {
+          "source_id": "cdc-yellow-fever-2026",
+          "passage_sha256": "bcefe15634a3b53b6cec5feca9f560d2f38d0d5f343b299b50b8c68e0b6a1c8a"
+        },
+        {
+          "source_id": "cdc-yellow-fever-2026",
+          "passage_sha256": "5325c0e38fcef93462c19328ad29c5a03a5a92201c23f142e6398a152d94b1c3"
+        },
+        {
+          "source_id": "cdc-yellow-fever-2026",
+          "passage_sha256": "4662175abfb4c98bcfa7d0804c25424786784af8004f154b94a8a29e1f2bb11c"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "A waiver is an administrative document and acceptance varies by destination. It leaves mosquito exposure unchanged.",
+      "outcome": "supported",
+      "reason": "A traveler with a waiver can still be exposed to infection and can still face refusal at entry. Carrying the document does not replace protection from bites.",
+      "id": "yf-waiver-acceptance",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-fever-2026",
+          "passage_sha256": "3e9498fc77c1c02da46e2d10fc57e7e2d7fb48fcc4f4e274e9cacf9b128ead05"
+        },
+        {
+          "source_id": "cdc-yellow-fever-2026",
+          "passage_sha256": "545de244fb44de6de68ea81b6be3b7a4cecd67ce9076f804be39fd1f907678cc"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Review routine and travel vaccine indications with the clinician, taking pregnancy-specific contraindications and precautions into account.",
+      "outcome": "supported",
+      "reason": "A clinician reviews vaccine indications and applies the precautions and contraindications for the particular vaccine in pregnancy. This preserves the exception for yellow fever vaccine.",
+      "id": "routine-vaccine",
+      "sources": [
+        {
+          "source_id": "cdc-pregnant-travelers-2026",
+          "passage_sha256": "2e378f66f4fe4b7699cd5bd0eded1ee7af067950f62a01b8c40030aad9c426bc"
+        },
+        {
+          "source_id": "cdc-pregnant-travelers-2026",
+          "passage_sha256": "c5a392e2a51222be444b780746876245c09ecd3f77223c2cb75f871092e426ea"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Plan for safe food and drinking water. Avoid unpasteurized cheeses and raw or undercooked meat during pregnancy.",
+      "outcome": "supported",
+      "reason": "For a pregnant traveler offered raw meat or unpasteurized cheese, both advise declining those foods because of fetal infection risk.",
+      "id": "food",
+      "sources": [
+        {
+          "source_id": "cdc-pregnant-travelers-2026",
+          "passage_sha256": "b6f0a460689bfcdb831ac7bcc43810cf1bb84364bd4e65a15e6496bd95e8545b"
+        },
+        {
+          "source_id": "cdc-pregnant-travelers-2026",
+          "passage_sha256": "52609be3f657a9579b417ad68240860d335464914810090932d6dd12bae33aec"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Prefer bottled or boiled drinking water. Avoid water treated with iodine-containing compounds during pregnancy because of potential fetal thyroid effects.",
+      "outcome": "supported",
+      "reason": "When bottled or boiled water is available use it preferentially. Avoid iodine-purified drinking water in pregnancy because of possible fetal thyroid effects, without treating every other disinfection method as prohibited.",
+      "id": "water",
+      "sources": [
+        {
+          "source_id": "cdc-pregnant-travelers-2026",
+          "passage_sha256": "c9982c8721b301462fca416e9ce1b92ebb192618c176ff7f62ef315d52331840"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "A patient with a low-risk pregnancy is considering an easy route near a hospital. The forecast changes, adding extreme heat and eliminating a planned water stop. The new decision is whether an earlier start, cooler route or shorter outing can avoid that exposure.",
+      "outcome": "supported",
+      "reason": "For an asymptomatic hiker facing newly predicted extreme heat and less water, the question is whether the outing can be changed to reduce or avoid exposure. No heat-illness warning sign is present to trigger immediate care.",
+      "id": "example-heat",
+      "sources": [
+        {
+          "source_id": "cdc-pregnant-travelers-2026",
+          "passage_sha256": "5f79e737906296e05f8f7681a1aef5e5e285b5970faccd0bcdf8c62aba30d0d2"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "A second patient on the same route reports vaginal fluid leakage and reduced movement. Improving the forecast, providing a drink or receiving reassurance from a companion does not settle the clinical question. Activate the agreed urgent care pathway. Name the clinical change and the destination capability needed in the handoff.",
+      "outcome": "supported",
+      "reason": "Fluid leakage or reduced fetal movement is independently urgent. Improved weather or hydration does not resolve the need for immediate access to obstetric care.",
+      "id": "example-disposition",
+      "sources": [
+        {
+          "source_id": "cdc-pregnant-travelers-2026",
+          "passage_sha256": "09975ea0103f56e9aede0fd623a3645cb8ba35e57f099e4c254324208309d68b"
+        },
+        {
+          "source_id": "cdc-pregnant-travelers-2026",
+          "passage_sha256": "b46e486597dc251964b7c01e747fa411db9905310afe3ed3dff775be52909359"
+        },
+        {
+          "source_id": "cdc-pregnant-travelers-2026",
+          "passage_sha256": "97ed124f5c282837359722195f657bc0111114ad6db66bcd2bf1896fcfcdeff0"
+        }
+      ]
+    }
+  ]
+}

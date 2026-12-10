@@ -1,0 +1,522 @@
+{
+  "topic_id": "pregnancy-wilderness",
+  "generated_at": "2026-12-10T00:00:00-07:00",
+  "evidence_through": "2026-12-10",
+  "sources": [
+    {
+      "source_id": "cdc-pregnant-travelers-2026",
+      "type": "CDC Yellow Book",
+      "evidence_tier": 2,
+      "note": "Pregnant Travelers"
+    },
+    {
+      "source_id": "cdc-high-altitude-travel-2026",
+      "type": "CDC Yellow Book",
+      "evidence_tier": 2,
+      "note": "High-Altitude Travel and Altitude Illness"
+    },
+    {
+      "source_id": "cdc-malaria-travel-2026",
+      "type": "CDC Yellow Book",
+      "evidence_tier": 2,
+      "note": "Malaria"
+    },
+    {
+      "source_id": "cdc-yellow-fever-2026",
+      "type": "CDC Yellow Book",
+      "evidence_tier": 2,
+      "note": "CDC Yellow Book: Yellow Fever"
+    }
+  ],
+  "claims": [
+    {
+      "id": "P01",
+      "category": "prevention",
+      "claim": "Arrange an obstetric assessment before departure. Confirm gestational age, complications and care needed during the itinerary. Carry prenatal records and the obstetric clinician’s contact details.",
+      "source_ids": [
+        "cdc-pregnant-travelers-2026"
+      ],
+      "evidence_strength": "Pre-travel consultation",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-pregnant-travelers-2026"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P02",
+      "category": "prevention",
+      "claim": "Identify emergency obstetric, cesarean and newborn care. Advise against travel where obstetric or neonatal services might not meet the needs of this pregnancy or newborn.",
+      "source_ids": [
+        "cdc-pregnant-travelers-2026"
+      ],
+      "evidence_strength": "Planning for emergency obstetric care",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-pregnant-travelers-2026"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P03",
+      "category": "evacuation",
+      "claim": "Seek immediate care for vaginal bleeding, leaking fluid, severe persistent abdominal pain, slowed or absent fetal movement, or a headache that persists or worsens.",
+      "source_ids": [
+        "cdc-pregnant-travelers-2026"
+      ],
+      "evidence_strength": "Box 6.1.2, selected urgent maternal warning signs",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-pregnant-travelers-2026"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P04",
+      "category": "evacuation",
+      "claim": "Chest pain, breathing difficulty, fainting, vision changes, fever of 38.0°C or higher, or thoughts of harming oneself or the baby also require immediate medical attention.",
+      "source_ids": [
+        "cdc-pregnant-travelers-2026"
+      ],
+      "evidence_strength": "Box 6.1.2, selected urgent maternal warning signs",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-pregnant-travelers-2026"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P05",
+      "category": "prevention",
+      "claim": "Check maternal health and confirm a low-risk pregnancy before high-altitude travel. CDC suggests avoiding sleeping above 3,050 m as a precaution.",
+      "source_ids": [
+        "cdc-high-altitude-travel-2026"
+      ],
+      "evidence_strength": "Pregnancy, concluding paragraph",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-high-altitude-travel-2026"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "P06",
+      "category": "prevention",
+      "claim": "Avoid travel to malaria-endemic areas during pregnancy if possible. If travel is unavoidable, combine mosquito avoidance with effective pregnancy-appropriate chemoprophylaxis.",
+      "source_ids": [
+        "cdc-pregnant-travelers-2026"
+      ],
+      "evidence_strength": "Malaria",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-pregnant-travelers-2026"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P07",
+      "category": "prevention",
+      "claim": "Reduce exertion and the time spent in extreme heat, seek cool shelter and avoid dehydration. Seek medical care immediately for symptoms of heat illness during pregnancy.",
+      "source_ids": [
+        "cdc-pregnant-travelers-2026"
+      ],
+      "evidence_strength": "Environmental health concerns, Extreme heat",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-pregnant-travelers-2026"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P08",
+      "category": "prevention",
+      "claim": "Avoid scuba diving during pregnancy. Discourage unaccustomed strenuous exercise and reconsider activities with significant fall or abdominal-trauma risk.",
+      "source_ids": [
+        "cdc-pregnant-travelers-2026"
+      ],
+      "evidence_strength": "Pre-travel consultation, activities",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-pregnant-travelers-2026"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P09",
+      "category": "prevention",
+      "claim": "CDC lists the following absolute travel contraindications: vaginal bleeding, suspected or confirmed ectopic pregnancy, active or preterm labor, pre-labor membrane rupture and placental abruption.",
+      "source_ids": [
+        "cdc-pregnant-travelers-2026"
+      ],
+      "evidence_strength": "Box 6.1.3, examples of absolute contraindications",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-pregnant-travelers-2026"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P10",
+      "category": "prevention",
+      "claim": "Prior miscarriage or ectopic pregnancy, multiple gestation and fetal growth restriction are examples of relative travel contraindications requiring individual assessment.",
+      "source_ids": [
+        "cdc-pregnant-travelers-2026"
+      ],
+      "evidence_strength": "Box 6.1.3, Relative contraindications",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-pregnant-travelers-2026"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P11",
+      "category": "prevention",
+      "claim": "Pregnancy is a yellow fever vaccine precaution. Avoid exposure if possible. For unavoidable travel without an absolute contraindication, recommend vaccine if infection risk outweighs vaccine risk.",
+      "source_ids": [
+        "cdc-yellow-fever-2026"
+      ],
+      "evidence_strength": "Pregnancy; Medical waivers",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-yellow-fever-2026"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P12",
+      "category": "prevention",
+      "claim": "Recommend slower ascent with time to acclimatize. Avoid high-elevation activities unless trained for and accustomed to them. Headache, fatigue and nausea at altitude can have overlapping causes.",
+      "source_ids": [
+        "cdc-pregnant-travelers-2026"
+      ],
+      "evidence_strength": "High-altitude travel",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-pregnant-travelers-2026"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P13",
+      "category": "evacuation",
+      "claim": "Seek immediate care for severe nausea with vomiting, extreme hand or face swelling, severe swelling, redness or pain in a limb, overwhelming tiredness or foul-smelling vaginal discharge.",
+      "source_ids": [
+        "cdc-pregnant-travelers-2026"
+      ],
+      "evidence_strength": "Box 6.1.2",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-pregnant-travelers-2026"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P14",
+      "category": "prevention",
+      "claim": "For fever after malaria exposure, obtain immediate medical evaluation and urgent testing at a facility able to diagnose and treat malaria within hours, even after prophylaxis.",
+      "source_ids": [
+        "cdc-malaria-travel-2026"
+      ],
+      "evidence_strength": "Chemoprophylaxis during pregnancy; Diagnosis",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-malaria-travel-2026"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P15",
+      "category": "prevention",
+      "claim": "Check that travel insurance covers pregnancy-related treatment, neonatal care and emergency evacuation. Account for gestational age on the planned return as well as departure.",
+      "source_ids": [
+        "cdc-pregnant-travelers-2026"
+      ],
+      "evidence_strength": "Planning for emergency obstetric care; Air travel",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-pregnant-travelers-2026"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P16",
+      "category": "prevention",
+      "claim": "CDC also lists cervical insufficiency, threatened miscarriage and past or present pre-eclampsia as absolute contraindications to travel during pregnancy.",
+      "source_ids": [
+        "cdc-pregnant-travelers-2026"
+      ],
+      "evidence_strength": "Box 6.1.3, Absolute contraindications",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-pregnant-travelers-2026"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P17",
+      "category": "prevention",
+      "claim": "Abnormal fetal presentation and placenta previa or another placental abnormality are relative contraindications to travel during pregnancy.",
+      "source_ids": [
+        "cdc-pregnant-travelers-2026"
+      ],
+      "evidence_strength": "Box 6.1.3, Relative contraindications",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-pregnant-travelers-2026"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P18",
+      "category": "evacuation",
+      "claim": "A fast-beating heart or dizziness is an urgent maternal warning sign. Either warrants immediate medical care.",
+      "source_ids": [
+        "cdc-pregnant-travelers-2026"
+      ],
+      "evidence_strength": "Box 6.1.2",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-pregnant-travelers-2026"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P19",
+      "category": "prevention",
+      "claim": "Review routine and travel vaccine indications with the clinician, taking pregnancy-specific contraindications and precautions into account.",
+      "source_ids": [
+        "cdc-pregnant-travelers-2026"
+      ],
+      "evidence_strength": "Box 6.1.1 and Vaccines",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-pregnant-travelers-2026"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P20",
+      "category": "prevention",
+      "claim": "Plan for safe food and drinking water. Avoid unpasteurized cheeses and raw or undercooked meat during pregnancy.",
+      "source_ids": [
+        "cdc-pregnant-travelers-2026"
+      ],
+      "evidence_strength": "Food- and water-related illnesses",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-pregnant-travelers-2026"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P21",
+      "category": "prevention",
+      "claim": "For unavoidable travel where malaria parasites are chloroquine-sensitive, chloroquine is an option for prophylaxis in pregnancy.",
+      "source_ids": [
+        "cdc-malaria-travel-2026"
+      ],
+      "evidence_strength": "Chemoprophylaxis during pregnancy; Table 4.10.3",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-malaria-travel-2026"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P22",
+      "category": "prevention",
+      "claim": "For unavoidable travel to a chloroquine-resistant area, CDC recommends mefloquine in pregnancy when the route is mefloquine-sensitive and the individual safety review supports use.",
+      "source_ids": [
+        "cdc-malaria-travel-2026"
+      ],
+      "evidence_strength": "Chemoprophylaxis during pregnancy; Table 4.10.3",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-malaria-travel-2026"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P23",
+      "category": "prevention",
+      "claim": "Do not prescribe primaquine for prophylaxis in pregnancy. Fetal G6PD status cannot be established.",
+      "source_ids": [
+        "cdc-malaria-travel-2026"
+      ],
+      "evidence_strength": "Chemoprophylaxis during pregnancy; Table 4.10.3",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-malaria-travel-2026"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P24",
+      "category": "prevention",
+      "claim": "Do not prescribe tafenoquine for prophylaxis in pregnancy because fetal G6PD status is unknown.",
+      "source_ids": [
+        "cdc-malaria-travel-2026"
+      ],
+      "evidence_strength": "Chemoprophylaxis during pregnancy; Table 4.10.3",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-malaria-travel-2026"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P25",
+      "category": "prevention",
+      "claim": "Discuss the traveler’s risk tolerance and decide together. If the decision is to forgo vaccination in a traveler with a precaution, provide a medical waiver, discuss exposure risk and emphasize mosquito precautions.",
+      "source_ids": [
+        "cdc-yellow-fever-2026"
+      ],
+      "evidence_strength": "Precautions, shared decision-making and medical waivers; Pregnancy",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-yellow-fever-2026"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P26",
+      "category": "prevention",
+      "claim": "If an absolute contraindication such as severe immunosuppression is present, do not vaccinate. Discuss postponement or an alternative route. For unavoidable travel provide a waiver, discuss risk and emphasize mosquito precautions.",
+      "source_ids": [
+        "cdc-yellow-fever-2026"
+      ],
+      "evidence_strength": "Contraindications to receiving yellow fever vaccine",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-yellow-fever-2026"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P27",
+      "category": "prevention",
+      "claim": "Prefer bottled or boiled drinking water. Avoid water treated with iodine-containing compounds during pregnancy because of potential fetal thyroid effects.",
+      "source_ids": [
+        "cdc-pregnant-travelers-2026"
+      ],
+      "evidence_strength": "Gastrointestinal infections, food and water precautions",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-pregnant-travelers-2026"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P28",
+      "category": "prevention",
+      "claim": "Mefloquine is contraindicated for active or recent depression, generalized anxiety disorder, psychosis, schizophrenia or another major psychiatric disorder, a history of seizures, or allergy to mefloquine or related compounds such as quinine or quinidine.",
+      "source_ids": [
+        "cdc-malaria-travel-2026"
+      ],
+      "evidence_strength": "Table 4.10.3 and Mefloquine, contraindications and precautions",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-malaria-travel-2026"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P29",
+      "category": "prevention",
+      "claim": "Avoid mefloquine in a traveler with a past history of depression. CDC also advises against mefloquine for a person with a cardiac conduction abnormality.",
+      "source_ids": [
+        "cdc-malaria-travel-2026"
+      ],
+      "evidence_strength": "Table 4.10.3 and Mefloquine, contraindications and precautions",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-malaria-travel-2026"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P30",
+      "category": "prevention",
+      "claim": "When vaccine risk exceeds yellow fever exposure risk in pregnancy, offer a medical waiver. If the itinerary has no yellow fever exposure and vaccination is needed solely for entry, discuss a waiver with the traveler.",
+      "source_ids": [
+        "cdc-yellow-fever-2026"
+      ],
+      "evidence_strength": "Pregnancy; Precautions; Medical waivers",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-yellow-fever-2026"
+      ],
+      "wilderness_specific": false
+    }
+  ],
+  "numeric_claims": [
+    {
+      "claim_id": "N01",
+      "type": "temperature",
+      "statement": "Chest pain, breathing difficulty, fainting, vision changes, fever of 38.0°C or higher, or thoughts of harming oneself or the baby also require immediate medical attention.",
+      "source_ids": [
+        "cdc-pregnant-travelers-2026"
+      ],
+      "source_location": "Box 6.1.2, selected urgent maternal warning signs",
+      "value": "38.0",
+      "unit": "°C",
+      "indication": "minimum fever threshold for immediate maternal medical attention",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-pregnant-travelers-2026"
+      ],
+      "verified": false
+    },
+    {
+      "claim_id": "N02",
+      "type": "altitude",
+      "statement": "Check maternal health and confirm a low-risk pregnancy before high-altitude travel. CDC suggests avoiding sleeping above 3,050 m as a precaution.",
+      "source_ids": [
+        "cdc-high-altitude-travel-2026"
+      ],
+      "source_location": "Pregnancy, concluding paragraph",
+      "value": "3050",
+      "unit": "m",
+      "indication": "suggested upper sleeping altitude during pregnancy, wording applies above this value",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-high-altitude-travel-2026"
+      ],
+      "verified": false
+    }
+  ],
+  "knowledge_gaps": [
+    "Evidence on brief visits to altitude cannot establish the safety of prolonged stays, high-risk pregnancy or every sleeping altitude. CDC presents the suggested elevation as prudent advice."
+  ]
+}

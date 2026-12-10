@@ -1,0 +1,15 @@
+{
+  "binding_kind": "direct_evaluation",
+  "candidate_bytes_sha256": "6bfc2e34bbd193bda6e0dc299d22eddeac91b204e57411c694f56d7176c67bc5",
+  "candidate_identity_sha256": "1b9e9930631b7d1b242e2e4ebb070b555fe60cd0d8f0732b148045ff6c050428",
+  "evaluation_input_sha256": "2728abd91f68ad0f4833234645ac887659c669900b1d002dd8004720997f3db2",
+  "evaluation_run": "codex-local/a4e591670b63e3fb595fe0ab4e5ca4b989ca6e7bb1f09d090161ef514aa72d90/01a2a9d337e34eded62f02b20e3323a226a693fd543a2946673567aef1ce6033/2e09bbe4feacc03eec42c1d0ff103fc31294eb151e24d1d31003cbb96ad2d60c",
+  "evidence_packet_sha256": "c386801515702743275e9e75b40f532809c53fd35b4f00cf20a33a7618b2b874",
+  "record": "verification pair binding",
+  "schema_version": 2,
+  "source_binding_sha256": null,
+  "source_verification_sha256": null,
+  "topic_id": "pregnancy-wilderness",
+  "verification_context_id": null,
+  "verification_sha256": "887064b559b87838cccf25dab7fd7320b8c238fc5c5f5c1fca6be4d56ece3673"
+}

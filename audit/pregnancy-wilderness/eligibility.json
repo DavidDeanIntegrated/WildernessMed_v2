@@ -1,0 +1,12 @@
+{
+  "topic_id": "pregnancy-wilderness",
+  "accepted": true,
+  "blockers": [],
+  "advisories": [
+    "[coverage_contract:not_applicable] the curriculum declares no mechanism contract for this topic, so no mechanistic coverage was promised",
+    "[numeric:manual_review] 3,050 m",
+    "[numeric:manual_review] 3,050 m"
+  ],
+  "not_evaluated": [],
+  "derived_dimension_resolutions": []
+}

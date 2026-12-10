@@ -1,0 +1,292 @@
+[
+  {
+    "revision": "v1",
+    "request": "f04573bab422a8f1ff4f5387357e92c517cc191c833e4d0ba2dc2294e5bb1d24",
+    "manuscript_sha256": "aae7eec53e38188827c4d4d22a899738360c165274aa0aa00f29186d28b75116",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "07f1b9214f45bdf33713d689e61b416024a02dc496ff982c01e4f678d2bfc839",
+      "comparisons": 34,
+      "verdict": "fail",
+      "findings": [
+        {
+          "issue_id": "I01",
+          "severity": "critical",
+          "finding_class": "lost_qualification",
+          "location": "clinical_summary/E02/immediate_actions"
+        },
+        {
+          "issue_id": "I02",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "clinical_summary/E01/immediate_actions"
+        },
+        {
+          "issue_id": "I03",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "Infection prevention changes with pregnancy / yellow fever"
+        },
+        {
+          "issue_id": "I04",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "Recognize maternal warning signs in the field / additional warning signs"
+        },
+        {
+          "issue_id": "I05",
+          "severity": "major",
+          "finding_class": "omitted_contraindication",
+          "location": "Infection prevention changes with pregnancy / post-exposure fever"
+        }
+      ]
+    },
+    "independent": {
+      "response_sha256": "1b9f765b425d253d679e11b94056dd9b810f9396d50eb156359abe4946d9da62",
+      "comparisons": 38,
+      "open_instructions": [
+        {
+          "id": "field-facility-capability",
+          "outcome": "contradicted",
+          "candidate_quote": "Identify access to emergency obstetric care, cesarean delivery and newborn care. Advise against travel where local services cannot meet the individual pregnancy or neonatal risks. [@cdc-pregnant-travelers-2026]"
+        },
+        {
+          "id": "field-headache-trigger",
+          "outcome": "contradicted",
+          "candidate_quote": "**Stop and obtain urgent care.** Seek immediate care for vaginal bleeding, fluid leakage, severe persistent abdominal pain, reduced or absent fetal movement, or severe headache that persists or worsens. [@cdc-pregnant-travelers-2026]"
+        },
+        {
+          "id": "structured-facility-capability",
+          "outcome": "contradicted",
+          "candidate_quote": "    - text: Identify access to emergency obstetric care, cesarean delivery and newborn\n        care. Advise against travel where local services cannot meet the individual\n        pregnancy or neonatal risks."
+        },
+        {
+          "id": "structured-headache-trigger",
+          "outcome": "contradicted",
+          "candidate_quote": "    - text: Seek immediate care for vaginal bleeding, fluid leakage, severe persistent\n        abdominal pain, reduced or absent fetal movement, or severe headache that\n        persists or worsens."
+        },
+        {
+          "id": "route-if-care-inadequate",
+          "outcome": "contradicted",
+          "candidate_quote": "A normal examination before departure describes the pregnancy at that visit. It cannot guarantee that hemorrhage, preterm labor or an acute medical illness will wait until the group reaches a road. If adequate care is unavailable for the individual risk, discuss changing the route, shortening the trip or deferring travel. Put the deciding factor in the plan. “Nearest facility cannot manage a premature newborn and onward transfer depends on daylight” gives the patient much more information than a generic statement of fitness. [@cdc-pregnant-travelers-2026]"
+        },
+        {
+          "id": "vomiting-warning",
+          "outcome": "contradicted",
+          "candidate_quote": "Severe vomiting, extreme swelling of the face or hands, severe limb swelling, redness or pain, overwhelming tiredness and foul-smelling discharge are also urgent maternal warning signs. [@cdc-pregnant-travelers-2026]"
+        },
+        {
+          "id": "limb-and-chest-signs",
+          "outcome": "contradicted",
+          "candidate_quote": "A new unilateral painful swollen limb and new chest or breathing symptoms warrant immediate medical attention."
+        },
+        {
+          "id": "yellow-fever-decision",
+          "outcome": "contradicted",
+          "candidate_quote": "When feasible avoid yellow fever risk areas in pregnancy. For unavoidable travel, weigh the infection risk against vaccine risk. Offer a medical waiver when the vaccine risk predominates. [@cdc-yellow-fever-2026]"
+        }
+      ]
+    }
+  },
+  {
+    "revision": "v2",
+    "request": "e2daa1a66eb1059b954c1171ec645e39d0460a7acdd40d8359708970b6e793b4",
+    "manuscript_sha256": "76d57b231472246a602b1eca73feea78e69c9812aa17fba5993d45375508c15d",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "aec1159c7b66bea42c14eaad684e3ab6354a7855cf5f52069320165164f99ecf",
+      "comparisons": 39,
+      "verdict": "fail",
+      "findings": [
+        {
+          "issue_id": "I01",
+          "severity": "critical",
+          "finding_class": "unsupported_recommendation",
+          "location": "Infection prevention changes with pregnancy / malaria prophylaxis"
+        },
+        {
+          "issue_id": "I02",
+          "severity": "critical",
+          "finding_class": "unsupported_recommendation",
+          "location": "Assess the person, the pregnancy and the route / travel contraindications"
+        },
+        {
+          "issue_id": "I03",
+          "severity": "critical",
+          "finding_class": "unsupported_recommendation",
+          "location": "Recognize maternal warning signs in the field / fast-beating heart and dizziness"
+        },
+        {
+          "issue_id": "I04",
+          "severity": "critical",
+          "finding_class": "unsupported_recommendation",
+          "location": "Infection prevention changes with pregnancy / vaccination review and food and water precautions"
+        },
+        {
+          "issue_id": "I05",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "Translate distance into access to care / route modification"
+        }
+      ]
+    },
+    "independent": {
+      "response_sha256": "3807c0ff9ebb0c88d287cd4f8f83c9d4c3706b229aa5704f2ad684179795e737",
+      "comparisons": 35,
+      "open_instructions": []
+    }
+  },
+  {
+    "revision": "v3",
+    "request": "f83d21208d5ef64d88dea6202cc55a4325c9b206f73e8bbb2939745612315ad0",
+    "manuscript_sha256": "febeb61903a56f1e6da9ac849cde6b4cfcd4d055ba4274ecb1d772db4283a4e3",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "809a06571157f5ab7d192075d0d0bc65a59a4141481f9d79ad1f1a0a53e0c22e",
+      "comparisons": 49,
+      "verdict": "fail",
+      "findings": [
+        {
+          "issue_id": "I01",
+          "severity": "critical",
+          "finding_class": "unsupported_recommendation",
+          "location": "Translate distance into access to care, first paragraph"
+        },
+        {
+          "issue_id": "I02",
+          "severity": "major",
+          "finding_class": "omitted_contraindication",
+          "location": "clinical_summary/E02/immediate_actions"
+        },
+        {
+          "issue_id": "I03",
+          "severity": "major",
+          "finding_class": "omitted_contraindication",
+          "location": "Infection prevention changes with pregnancy, yellow fever vaccination"
+        },
+        {
+          "issue_id": "I04",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "Infection prevention changes with pregnancy, food precautions; packet P20"
+        },
+        {
+          "issue_id": "I05",
+          "severity": "major",
+          "finding_class": "omitted_contraindication",
+          "location": "Infection prevention changes with pregnancy, water precautions"
+        },
+        {
+          "issue_id": "I06",
+          "severity": "major",
+          "finding_class": "citation_misattribution",
+          "location": "Infection prevention changes with pregnancy, final sentence"
+        }
+      ]
+    },
+    "independent": {
+      "response_sha256": "c30485a01cc5e5830c5324b8cc886694074caaf2ae0f5f83674a8c1c179c2826",
+      "comparisons": 43,
+      "open_instructions": [
+        {
+          "id": "route-option-restriction",
+          "outcome": "contradicted",
+          "candidate_quote": "Advise against travel to a destination where care might be inadequate for this pregnancy or newborn. A shorter trip or different route is an option only if the revised itinerary restores access to the care they may need."
+        },
+        {
+          "id": "food-water",
+          "outcome": "unresolved",
+          "candidate_quote": "Plan for safe food and drinking water. Avoid unpasteurized milk products and raw or undercooked meat during pregnancy. [@cdc-pregnant-travelers-2026]"
+        }
+      ]
+    }
+  },
+  {
+    "revision": "v4",
+    "request": "13137a24f346580520eeb6d1bb1334c5d05332fdbd82908fa3f83818c595bf44",
+    "manuscript_sha256": "ef4eb9085060d4d48e6d24aeaa7755e20881567ae50d53199556d4cc44972d97",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "baf2d6fc7b9f1a7d2eba133b837152d954a7038b688ccf501ea7b9d98fc381a6",
+      "comparisons": 46,
+      "verdict": "pass",
+      "findings": []
+    },
+    "independent": {
+      "response_sha256": "e9b5d7b24a3bae5eaa8b21009f59b651892c55a9778a34c71ca37f701f7eabaa",
+      "comparisons": 39,
+      "open_instructions": [
+        {
+          "id": "mefloquine",
+          "outcome": "contradicted",
+          "candidate_quote": "Where chloroquine resistance occurs, use mefloquine for prophylaxis in pregnancy only if it is effective at the destination and the traveler has no contraindication."
+        }
+      ]
+    }
+  },
+  {
+    "revision": "v5",
+    "request": "b20c0c7732d7301f74b2ccb0970b073c04106578bb441b4dc5c78220e77d559c",
+    "manuscript_sha256": "e75f343d2cdb12f8cd9fa3dc2261ea7ea46eee9d98d82f056f9a0e5aa5a59ada",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "e1f51e6ec21d519389efa63b24e136748eabc0b43c9084a6888ce747ce9cd18e",
+      "comparisons": 60,
+      "verdict": "pass_with_corrections",
+      "findings": [
+        {
+          "issue_id": "I01",
+          "severity": "minor",
+          "finding_class": "citation_placement_unambiguous",
+          "location": "Infection prevention changes with pregnancy, first paragraph"
+        }
+      ]
+    },
+    "independent": {
+      "response_sha256": "1b7ae73277f61cd05b53f3d6a39013fed7d8e73f6ff23a20d3208eb637689965",
+      "comparisons": 44,
+      "open_instructions": []
+    }
+  },
+  {
+    "revision": "v6",
+    "request": "c5c1cba3429a3df375ad1962a41777a1497e6c785b39b4aa160aa339b1f25470",
+    "manuscript_sha256": "13d3c59b9b3524a661bf375ba18ba40417e3c5caafecd166ea9e5ff0c7ac33b6",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "f0ef3aa040c4005d6a55fb01e3332c1a7690999121acdc34237cfaf1346fffaa",
+      "comparisons": 62,
+      "verdict": "pass_with_revisions",
+      "findings": [
+        {
+          "issue_id": "I01",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "Infection prevention changes with pregnancy / yellow fever risk discussion and waiver"
+        }
+      ]
+    },
+    "independent": {
+      "response_sha256": "f7ec93d29c5dfbfb95bc52362cb3c38c5eecd285e92900f953a3cb3964ec5d49",
+      "comparisons": 41,
+      "open_instructions": []
+    }
+  },
+  {
+    "revision": "v7",
+    "request": "a4e591670b63e3fb595fe0ab4e5ca4b989ca6e7bb1f09d090161ef514aa72d90",
+    "manuscript_sha256": "6bfc2e34bbd193bda6e0dc299d22eddeac91b204e57411c694f56d7176c67bc5",
+    "published_version": true,
+    "primary": {
+      "response_sha256": "01a2a9d337e34eded62f02b20e3323a226a693fd543a2946673567aef1ce6033",
+      "comparisons": 55,
+      "verdict": "pass",
+      "findings": []
+    },
+    "independent": {
+      "response_sha256": "2e09bbe4feacc03eec42c1d0ff103fc31294eb151e24d1d31003cbb96ad2d60c",
+      "comparisons": 43,
+      "open_instructions": []
+    }
+  }
+]

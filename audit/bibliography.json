@@ -175,6 +175,10 @@
     "title": "Outbreak of Acute Gastroenteritis Among Rafters and Backpackers in the Backcountry of Grand Canyon National Park",
     "url": "https://www.cdc.gov/mmwr/volumes/71/wr/mm7138a2.htm"
   },
+  "cdc-high-altitude-travel-2026": {
+    "title": "High-Altitude Travel and Altitude Illness",
+    "url": "https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/high-altitude-travel-and-altitude-illness.html"
+  },
   "cdc-last-minute-travel-2026": {
     "title": "Last-Minute Travelers",
     "url": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/last-minute-travelers.html"
@@ -195,6 +199,10 @@
   "cdc-norovirus-prevention": {
     "title": "How to Prevent Norovirus",
     "url": "https://www.cdc.gov/norovirus/prevention/index.html"
+  },
+  "cdc-pregnant-travelers-2026": {
+    "title": "Pregnant Travelers",
+    "url": "https://www.cdc.gov/yellow-book/hcp/family-travel/pregnant-travelers.html"
   },
   "cdc-pretravel-consult-2026": {
     "title": "The Pre-Travel Consultation",
