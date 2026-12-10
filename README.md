@@ -15,6 +15,10 @@ Use Python 3.12 or later. Create a venv with `python3.12 -m venv .venv`, then in
 5. Run `./wmed-local finish REQUEST PRIMARY.json --instruction-response INDEPENDENT.json`. Preserve the complete private reading, content hashes and prior attempts. Resolve clinical defects against original evidence and refreeze. Unread sections, a contradictory instruction or an unresolved high-risk issue keep the draft out of the public reading edition.
 6. Inspect the final preview with `./wmed-local preview REQUEST --reading READING`. Run `.venv/bin/python scripts/review_edition.py REQUEST PRIMARY.json INDEPENDENT.json` to apply the original finite acceptance criteria and validate the field card. Add `--stage` to export the checked edition to the public tree. Review the export before committing and rebuilding the site. The public register records the manuscript hash, packet, verifier result, paired response hashes and a row-by-row clinical comparison index. Source passage digests allow a custodian with the private files to reproduce the comparisons without redistributing textbooks or publisher full text.
 
+### Running a fresh reader from the terminal
+
+For a private revision with separate `primary/` and `independent/` directories, run `.venv/bin/python scripts/read_with_codex.py runs/REVISION/vN/primary` and repeat with the independent directory. Each invocation uses a fresh Codex CLI session with ChatGPT sign-in and gives it only the files for that role. The script validates the returned response against the original handoff and keeps the attempt in the private revision directory. Continue with the paired `finish` and edition checks above.
+
 ## Build and test
 
 From the root, run `.venv/bin/python -m pytest -q pipeline/tests` and `.venv/bin/python scripts/check_editions.py`. In `site/`, run `npm ci` once, then `npm run build`. GitHub Pages serves the prebuilt `docs/` directory. Editing a public manuscript invalidates its stored review identity.
