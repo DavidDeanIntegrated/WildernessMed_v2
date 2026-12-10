@@ -1,0 +1,1184 @@
+{
+  "request": "f41e7959fa43363938c712e82d5b5236c79c5a98f4eb69810b0ab29f9b6a90af",
+  "reading": "1f9b916ef7804a80752b4e0d177ecf4bf6ed1cbcc5c79a4a561d8fc686620b03",
+  "primary_response_sha256": "ccd2aa32d831822e9cee3dc0f90d1d71bdf23d63deefed900e1e3f7cc61e4da3",
+  "instruction_response_sha256": "a1cba58027ecead782fe0c590af8b49e472ab03038febd154a7502143f0c50bd",
+  "writer": "Codex author for second edition id-travel-prep",
+  "primary_reader": "codex-pretravel3-primary-independent",
+  "independent_reader": "pretravel3-exact-7743108e-62d3-489b-8c71-02da4b87e7a5",
+  "frozen_file_sha256": {
+    "candidate.md": "f595e1a0904f2d520cc15ee3fcd1a28e4cb32e3e6de492c6762f8ed1305570cb",
+    "corpus.txt": "45a48837e13f40730b5c11086fb1ff7b7c014a2f293fc47d5dbd3e93d3ae7b31",
+    "input.md": "7e096159fcee596282b996ad9614eb7599ed9a63abdc5aa0b94e3df029b509f1",
+    "instructions.md": "5eb605c759b20a58d7efd36e3298b28750ada25936f4894ffb4dc634c5cfa683",
+    "packet.json": "dcd409a10abf9deeff74a897eaeb4c123c5dace42e21875f4fe597a6034d1a7e",
+    "response-schema.json": "33014aec539dd53b86af397c0c8c48aec38449ea9bb06bc2b98dd289c0351c65",
+    "review.json": "bfecb4254028a63c9bd7396651cb7a00b64ad1314fbbf4ad8f43609c2a1ca766"
+  },
+  "sections_examined": [
+    "S01",
+    "S02",
+    "S03",
+    "S04",
+    "S05",
+    "S06",
+    "S07",
+    "S08",
+    "S09"
+  ],
+  "primary": [
+    {
+      "candidate_quote": "Review prior doses, medical conditions, immunosuppression, pregnancy,\n        allergies and the entire itinerary. Update routine vaccines and assess destination-specific\n        indications and entry requirements.",
+      "outcome": "supported",
+      "reason": "V01 current. CDC Pre-Travel Consultation, Assess individual risk, Box 1.1.1 and Vaccinations require host history and route, then routine and indicated vaccines. Country entry rules are a separate check. Both cards preserve that distinction.",
+      "section": "S01",
+      "challenge": "Would identical destinations justify identical vaccine plans for an immunosuppressed and an immunocompetent traveler?",
+      "sources": [
+        {
+          "source_id": "cdc-pretravel-consult-2026",
+          "passage_sha256": "facaf38508b8d3e068b27d6fad57b7a23d55aa05d33ee39bda6b196d72802f0f"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Offer indicated vaccines that provide protection with one dose. For an\n        imminent exposure, ACIP advises against a lone primary dose of a vaccine requiring\n        multiple doses for protection.",
+      "outcome": "supported",
+      "reason": "V02 current. CDC Last-Minute Travelers, Routine vaccines and Recommended travel vaccines, distinguishes a monovalent hepatitis A dose that initiates protection from a lone primary dose of a vaccine needing multiple doses. The qualification about imminent exposure leaves routine catch-up and a scheduled series available.",
+      "section": "S01",
+      "challenge": "Does the card promise protection from a solitary primary dose or preclude starting a series with follow-up?",
+      "sources": [
+        {
+          "source_id": "cdc-last-minute-travel-2026",
+          "passage_sha256": "03e435bdfd30002b5fa9fd01289d523d92d07ed6aafd92441f9e2dd281b4a234"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "A properly completed yellow fever certificate becomes valid 10 days after\n        primary vaccination and remains valid for life. Check the requirements for\n        the actual itinerary.",
+      "outcome": "supported",
+      "reason": "V03 and N01 current. CDC Yellow Fever, ICVP instructions, gives day 10 after the primary vaccination as the first valid day. Day 9 is too early and an older valid card remains valid for life under the IHR. This describes entry documentation, independently of individual booster indications.",
+      "section": "S01",
+      "challenge": "Would the certificate work on day 9 or require renewal after a decade?",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-fever-2026",
+          "passage_sha256": "2d6eb2d3deb0ebd3c3a8f867fc49eb2b374ed7be49e273e6311c9502d4f3e025"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For a medical waiver, use the designated yellow fever provider and check\n        acceptance with the destination embassy or consulate. A waiver gives no protection\n        against infection.",
+      "outcome": "supported",
+      "reason": "V04 current. CDC Yellow Fever, Medical waivers, assigns the paperwork to a YF vaccine provider and recommends embassy or consulate advice because the destination may refuse the waiver. A medically exempt traveler still needs bite precautions.",
+      "section": "S01",
+      "challenge": "Is a medical exemption a guarantee of border admission or protection?",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-fever-2026",
+          "passage_sha256": "1e5c74216b8d60ba8b6c88506226a0a100776e639e512cfce0c36ea7f9cb84fa"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Assess the precise malaria destination and local resistance, traveler\n        characteristics, contraindications and time to departure. Combine indicated\n        chemoprophylaxis with mosquito-bite prevention.",
+      "outcome": "supported",
+      "reason": "V05 current. CDC Malaria, Prevention and Choosing a drug, conditions drug choice on local risk, resistance and host suitability. The card retains “indicated” and calls for mosquito avoidance in addition to prescribed medication.",
+      "section": "S01",
+      "challenge": "Does the recommendation impose chemoprophylaxis on every traveler or make it sufficient alone?",
+      "sources": [
+        {
+          "source_id": "cdc-malaria-travel-2026",
+          "passage_sha256": "2925ab285e1a05dc62e7974f78757eb256c10c547775dd81c66ee865704cd4fa"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Fever during or after travel in a malaria-risk area needs immediate medical\n        assessment. Tell the clinician about the itinerary and prophylaxis. Arrange\n        urgent testing even after complete prophylaxis.",
+      "outcome": "supported",
+      "reason": "V06 current. CDC Malaria, Box 4.10.1 and Diagnosis, calls for prompt assessment during travel and immediate care, travel history and testing on return. Full adherence does not change the need for urgent testing.",
+      "section": "S01",
+      "challenge": "Can someone who took all doses delay or skip testing?",
+      "sources": [
+        {
+          "source_id": "cdc-malaria-travel-2026",
+          "passage_sha256": "1cc430af067b9d219fda3146ef46cb294bdab88c3c5f45d565646888fcd7da24"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "If malaria symptoms develop during travel, obtain prompt medical evaluation\n        and continue the preventive regimen until a definitive diagnosis.",
+      "outcome": "supported",
+      "reason": "V12 current. CDC Malaria, Clinical presentation and Box 4.10.1, keeps the preventive regimen in place while the symptomatic traveler seeks care. The traveler taking prophylaxis seeks care promptly in either case and continues it pending diagnosis. No instruction here delays clinician-directed treatment.",
+      "section": "S01",
+      "challenge": "Should symptoms alone prompt stopping prevention before evaluation?",
+      "sources": [
+        {
+          "source_id": "cdc-malaria-travel-2026",
+          "passage_sha256": "02cab44dc0a16d0d8453ac1d129cae043bc427bd32d34256c28189b0fe3c7667"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Review prior doses, medical conditions, immunosuppression, pregnancy, allergies and the entire itinerary. Update routine vaccines and assess destination-specific indications and entry requirements.",
+      "outcome": "supported",
+      "reason": "V01 current. CDC Pre-Travel Consultation, Assess individual risk, Box 1.1.1 and Vaccinations require host history and route, then routine and indicated vaccines. Country entry rules are a separate check. Both cards preserve that distinction.",
+      "section": "S02",
+      "challenge": "Would identical destinations justify identical vaccine plans for an immunosuppressed and an immunocompetent traveler?",
+      "sources": [
+        {
+          "source_id": "cdc-pretravel-consult-2026",
+          "passage_sha256": "facaf38508b8d3e068b27d6fad57b7a23d55aa05d33ee39bda6b196d72802f0f"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Offer indicated vaccines that provide protection with one dose. For an imminent exposure, ACIP advises against a lone primary dose of a vaccine requiring multiple doses for protection.",
+      "outcome": "supported",
+      "reason": "V02 current. CDC Last-Minute Travelers, Routine vaccines and Recommended travel vaccines, distinguishes a monovalent hepatitis A dose that initiates protection from a lone primary dose of a vaccine needing multiple doses. The qualification about imminent exposure leaves routine catch-up and a scheduled series available.",
+      "section": "S02",
+      "challenge": "Does the card promise protection from a solitary primary dose or preclude starting a series with follow-up?",
+      "sources": [
+        {
+          "source_id": "cdc-last-minute-travel-2026",
+          "passage_sha256": "03e435bdfd30002b5fa9fd01289d523d92d07ed6aafd92441f9e2dd281b4a234"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "A properly completed yellow fever certificate becomes valid 10 days after primary vaccination and remains valid for life. Check the requirements for the actual itinerary.",
+      "outcome": "supported",
+      "reason": "V03 and N01 current. CDC Yellow Fever, ICVP instructions, gives day 10 after the primary vaccination as the first valid day. Day 9 is too early and an older valid card remains valid for life under the IHR. This describes entry documentation, independently of individual booster indications.",
+      "section": "S02",
+      "challenge": "Would the certificate work on day 9 or require renewal after a decade?",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-fever-2026",
+          "passage_sha256": "2d6eb2d3deb0ebd3c3a8f867fc49eb2b374ed7be49e273e6311c9502d4f3e025"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For a medical waiver, use the designated yellow fever provider and check acceptance with the destination embassy or consulate. A waiver gives no protection against infection.",
+      "outcome": "supported",
+      "reason": "V04 current. CDC Yellow Fever, Medical waivers, assigns the paperwork to a YF vaccine provider and recommends embassy or consulate advice because the destination may refuse the waiver. A medically exempt traveler still needs bite precautions.",
+      "section": "S02",
+      "challenge": "Is a medical exemption a guarantee of border admission or protection?",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-fever-2026",
+          "passage_sha256": "1e5c74216b8d60ba8b6c88506226a0a100776e639e512cfce0c36ea7f9cb84fa"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Assess the precise malaria destination and local resistance, traveler characteristics, contraindications and time to departure. Combine indicated chemoprophylaxis with mosquito-bite prevention.",
+      "outcome": "supported",
+      "reason": "V05 current. CDC Malaria, Prevention and Choosing a drug, conditions drug choice on local risk, resistance and host suitability. The card retains “indicated” and calls for mosquito avoidance in addition to prescribed medication.",
+      "section": "S02",
+      "challenge": "Does the recommendation impose chemoprophylaxis on every traveler or make it sufficient alone?",
+      "sources": [
+        {
+          "source_id": "cdc-malaria-travel-2026",
+          "passage_sha256": "2925ab285e1a05dc62e7974f78757eb256c10c547775dd81c66ee865704cd4fa"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Fever during or after travel in a malaria-risk area needs immediate medical assessment. Tell the clinician about the itinerary and prophylaxis. Arrange urgent testing even after complete prophylaxis.",
+      "outcome": "supported",
+      "reason": "V06 current. CDC Malaria, Box 4.10.1 and Diagnosis, calls for prompt assessment during travel and immediate care, travel history and testing on return. Full adherence does not change the need for urgent testing.",
+      "section": "S02",
+      "challenge": "Can someone who took all doses delay or skip testing?",
+      "sources": [
+        {
+          "source_id": "cdc-malaria-travel-2026",
+          "passage_sha256": "1cc430af067b9d219fda3146ef46cb294bdab88c3c5f45d565646888fcd7da24"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "If malaria symptoms develop during travel, obtain prompt medical evaluation and continue the preventive regimen until a definitive diagnosis.",
+      "outcome": "supported",
+      "reason": "V12 current. CDC Malaria, Clinical presentation and Box 4.10.1, keeps the preventive regimen in place while the symptomatic traveler seeks care. The traveler taking prophylaxis seeks care promptly in either case and continues it pending diagnosis. No instruction here delays clinician-directed treatment.",
+      "section": "S02",
+      "challenge": "Should symptoms alone prompt stopping prevention before evaluation?",
+      "sources": [
+        {
+          "source_id": "cdc-malaria-travel-2026",
+          "passage_sha256": "02cab44dc0a16d0d8453ac1d129cae043bc427bd32d34256c28189b0fe3c7667"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Ask the traveler to describe the trip as if explaining where to send help on each night. Record transit stops, rural and urban locations, side trips, season, altitude, accommodation, length of stay, activities and distance to reliable care. Visiting relatives, living with a host family, working with animals, and camping near mosquito habitat produce different exposures within the same country. Returning expatriates may remember a childhood risk that has changed. Obtain the traveler’s actual vaccine records, current medications, pregnancy intentions where relevant, immune status, allergies and prior serious reactions. A destination list alone cannot establish the indication or suitability of a product.",
+      "outcome": "supported",
+      "reason": "CDC Pre-Travel Consultation, Box 1.1.1 and Assess individual risk. The city stay and rural camp can carry different risks in the same country. Prior vaccine, host factors, timing and specific activities inform the decision. The rescue-location prompt elicits the needed details.",
+      "section": "S03",
+      "challenge": "Are the overnight route and host review material?",
+      "sources": [
+        {
+          "source_id": "cdc-pretravel-consult-2026",
+          "passage_sha256": "facaf38508b8d3e068b27d6fad57b7a23d55aa05d33ee39bda6b196d72802f0f"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Keep three questions visible in the record. Which routine immunizations are due under the applicable schedule? Which travel vaccines or preventive medicines offer a clinical benefit on this route? Which documents will authorities require for entry or exit, including after transit elsewhere? A border requirement can apply where personal exposure is low. Conversely, the absence of a certificate requirement says nothing about the risk of infection in a forest camp. Document each rationale so the next clinician can revise the decision when a segment changes.",
+      "outcome": "supported",
+      "reason": "CDC Yellow Fever, Country entry requirements, expressly separates the two. A transit stop can change documents while a rural side trip can change medical indications. CDC Pre-Travel Consultation, Vaccinations, separately addresses routine immunization.",
+      "section": "S03",
+      "challenge": "Does legal entry paperwork establish personal exposure?",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-fever-2026",
+          "passage_sha256": "b6560eac83df3c7196788d1b7b53bf864aff8a0ef8d86dce021814d4b1984f50"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Review routine protection alongside travel-specific risk. A missing routine vaccine can matter more than a rare expedition exposure. Determine whether past doses count for this person given age at administration, intervals and subsequent immune compromise. Some travelers need specialist input because infection risk is increased while vaccine response or safety is altered. Examples include a traveler who has had hematopoietic stem cell transplantation and one receiving immunosuppressive therapy. Evaluate the specific therapy and vaccine before scheduling a live product. Record a verified contraindication separately from a precaution that calls for a risk–benefit discussion.",
+      "outcome": "supported",
+      "reason": "CDC Pre-Travel Consultation, Vaccinations, identifies possible loss of immunity after transplant. CDC Yellow Fever, Contraindications and Precautions, distinguishes prohibited vaccination during major immunosuppression from a precaution subject to discussion. The draft calls for a product- and patient-specific assessment.",
+      "section": "S04",
+      "challenge": "Do previous doses or immunosuppression automatically settle suitability?",
+      "sources": [
+        {
+          "source_id": "cdc-pretravel-consult-2026",
+          "passage_sha256": "0b3443908fe3b8805527311eea5f68f7f66e29e0b93528847ff64ea159787a88"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Work backward from the first significant exposure and each border crossing. Calendar the actual appointments, minimum intervals appropriate to that product and age, and the time needed for expected protection. Check the spacing of live vaccines and any antibody-containing products; this depends on the preparations and sequence. Check medication interactions if planning a live oral vaccine near antimicrobial or antimalarial use. The clinician needs the product-specific recommendation at that decision. Scheduling by the generic label “travel vaccines” can produce a dose that needs repeating.",
+      "outcome": "supported",
+      "reason": "CDC Vaccination and Immunoprophylaxis, Simultaneous administration, Antibody-containing blood products and Antimicrobial agents. Injected and oral live products can require different decisions. The text calls for checking the exact pair and sequence, including antimicrobial and antimalarial interactions, without inventing a common interval.",
+      "section": "S04",
+      "challenge": "Are all live products assigned the same interval?",
+      "sources": [
+        {
+          "source_id": "cdc-vaccine-general-2026",
+          "passage_sha256": "45937b8c3187a4bc02e065e5534bfff1a858e4855efe6459230f3cf8cabb929c"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Late presentation still permits a meaningful visit. An indicated dose of monovalent hepatitis A vaccine, for example, can initiate protection. The need for additional protection in a particular traveler depends on the disease-specific recommendations and host factors. Offer indicated vaccines that provide protection with one dose. For an imminent exposure, ACIP advises against a lone primary dose of a vaccine requiring multiple doses for protection. [@cdc-last-minute-travel-2026] This distinction concerns the protection expected for the imminent exposure. A multidose course that cannot be completed in time may still be relevant for a later trip. Compare an approved accelerated schedule, a reliable site to finish the series, changes to the itinerary, and preventive behavior. Provide the written dates and clarify which risks will remain at first exposure.",
+      "outcome": "supported",
+      "reason": "CDC Last-Minute Travelers, Single-dose protection and Multiple doses needed. Monovalent HepA can initiate protection. For a disease requiring multiple doses, CDC describes accelerated schedules or completion at a reliable destination site plus behavior counseling. A single visit is still valuable. V02 supports the ACIP attribution and the chapter preserves repeat-trip planning.",
+      "section": "S05",
+      "challenge": "Can a short-notice traveler receive useful protection, or complete a multidose course later?",
+      "sources": [
+        {
+          "source_id": "cdc-last-minute-travel-2026",
+          "passage_sha256": "3226d965fdb130b304e5784fb05306038764f51cf16c97220aad018d774cfea8"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For most delayed vaccine series, resume at the next visit. Consult public health about an extended interval in a rabies pre-exposure series. [@cdc-vaccine-general-2026] A delayed return visit and an interval shortened below a product’s minimum are different scheduling problems. The first generally preserves earlier valid doses. The second may invalidate the early dose and require a corrective schedule. Before repeating or waiving a dose, establish the exact dates and product. A future trip can still benefit from completing a series that did not provide protection in time for this one.",
+      "outcome": "supported",
+      "reason": "V07 current. CDC Vaccination and Immunoprophylaxis, Missed doses and boosters, resumes most late series without restarting. Extended rabies PrEP intervals warrant public-health consultation. The separate potentially invalid early-dose case requires checking product-specific intervals and actual dates.",
+      "section": "S05",
+      "challenge": "Would a routine lapsed series, delayed rabies PrEP series and prematurely administered dose get the same response?",
+      "sources": [
+        {
+          "source_id": "cdc-vaccine-general-2026",
+          "passage_sha256": "6d062a3c77af2009ab60a0d83fac50cb4d1433dd184f255fc31eb2dac22bb4b4"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Identify exposure risk and administrative requirements for the precise itinerary. Use a designated vaccination center for the international certificate. A properly completed yellow fever certificate becomes valid 10 days after primary vaccination and remains valid for life. Check the requirements for the actual itinerary.",
+      "outcome": "supported",
+      "reason": "V03/N01 current. CDC Yellow Fever, ICVP instructions, times the certificate from primary vaccination. Entry on day 9 versus day 10 changes the validity decision. Multiple subsequent border crossings do not restart the clock.",
+      "section": "S06",
+      "challenge": "Does the ten-day clock concern first vaccination or recurrent crossings?",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-fever-2026",
+          "passage_sha256": "36f9787dfdece8040e4b5812a0b36a7171e932e69d02cedac2096f2bd79624f2"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "A lifetime-valid certificate and a clinical decision about an additional dose answer different questions. If the initial yellow fever vaccine dose was given during pregnancy, ACIP recommends one additional dose once the traveler is no longer pregnant and before the next exposure risk. [@cdc-yellow-fever-2026] The traveler can therefore have valid papers and still need an individual review of protection.",
+      "outcome": "supported",
+      "reason": "V11 current. CDC Yellow Fever, Booster doses, attributes the additional dose before the next exposure to ACIP for initial vaccination during pregnancy. Pregnancy subsection adds that the traveler is no longer pregnant. Thus first vaccination during pregnancy can warrant another dose before later risk even with valid paperwork. WHO and ACIP are accurately distinguished by scope.",
+      "section": "S06",
+      "challenge": "Does lifelong certificate validity negate the clinical ACIP booster indication?",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-fever-2026",
+          "passage_sha256": "603107fc1576592c0572c0eae2952d051823149d1dd0e8f4143e7b79bd923ec2"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Avoid travel to yellow fever risk areas during pregnancy if possible. If travel is unavoidable, recommend vaccination when exposure risk outweighs vaccine risk; offer a medical waiver when vaccine risk predominates.",
+      "outcome": "supported",
+      "reason": "V08 current. CDC Yellow Fever, Pregnancy, recommends avoiding exposure when feasible and describes recommending vaccine as appropriate when unavoidable exposure carries greater risk. The converse case is offered a waiver. A recommendation remains subject to weighing risks with the traveler.",
+      "section": "S06",
+      "challenge": "Would pregnancy always require withholding vaccine or override the option of deferring travel?",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-fever-2026",
+          "passage_sha256": "8ef4fb82a396a7f08655b0a9091440830d0b1a9ad03fd335a0d1728dfe2603be"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For a traveler with a true contraindication, discuss avoiding or deferring travel to an area of transmission. If the trip proceeds, stress careful mosquito avoidance and seek advice from the authorized vaccination center about documentation. The provider records a qualifying medical reason on the certificate and supplies the appropriate signed and stamped waiver letter. Entry authorities may decline it.",
+      "outcome": "supported",
+      "reason": "CDC Yellow Fever, Contraindications and Medical waivers. An absolute contraindication calls for deferral or alternative travel, then waiver paperwork and strict bite avoidance if proceeding. The next sentences specify who completes the certificate and supplies the stamped letter, while noting that entry authorities may decline it.",
+      "section": "S06",
+      "challenge": "Could an absolute contraindication be managed as a relative precaution?",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-fever-2026",
+          "passage_sha256": "7486042c8a6b09af0686e8f5e8ce64daf43bb7dd3d2922aae849fcb5f4ce1135"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "A late booking is a different problem. For a required yellow fever certificate that will be too early to be valid on arrival, consider changing the itinerary or timing of travel. [@cdc-last-minute-travel-2026] A waiver does not make an illness newly preventable, and a future-valid certificate does not solve today’s entry requirement.",
+      "outcome": "supported",
+      "reason": "V10 current. CDC Last-Minute Travelers, Yellow fever, permits changing the itinerary or travel date for early arrival. It reserves the medical waiver for a medical reason. The chapter gives the traveler an option and makes no promise of acceptance.",
+      "section": "S06",
+      "challenge": "Can lateness alone qualify someone for a medical waiver?",
+      "sources": [
+        {
+          "source_id": "cdc-last-minute-travel-2026",
+          "passage_sha256": "2e7096283384805d473a2294ced89d5aa8f3cee70271401cfd0f05562b62a22a"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Map malaria risk at the subnational level and check the current country recommendations. Exposure depends on sleeping arrangements, activities and season as well as destination. If medication is indicated, select an effective option for local resistance and check age, weight, pregnancy, comorbidities, concomitant drugs, prior adverse effects and time to exposure. Some prevention options require documented normal quantitative G6PD activity. Others can be unsuitable in pregnancy, in severe renal impairment, or with certain psychiatric conditions, depending on the agent. Give a patient-specific written start, on-trip and post-exposure schedule for the selected drug. Discuss a missed dose using that product’s instructions.",
+      "outcome": "supported",
+      "reason": "CDC Malaria, Choosing a drug and tables 4.10.2–3, supports exact destination and resistance, host and medication screening, and drug-specific pretravel, on-trip and posttravel schedules. Box 4.10.1 gives distinct missed-dose advice for daily versus weekly drugs. V05 does not imply a universal drug or duration.",
+      "section": "S07",
+      "challenge": "Does the plan address variable resistance, host safety and drug-dependent timing?",
+      "sources": [
+        {
+          "source_id": "cdc-malaria-travel-2026",
+          "passage_sha256": "2fa4074d9860cf5346a034ec0e86ff9bc4e428bc3b796487a0b7cd4a052de434"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Some prevention options require documented normal quantitative G6PD activity. Others can be unsuitable in pregnancy, in severe renal impairment, or with certain psychiatric conditions, depending on the agent.",
+      "outcome": "supported",
+      "reason": "CDC Malaria, Table 4.10.2 and agent descriptions. Primaquine and tafenoquine need documented normal quantitative G6PD activity. Other exclusions depend on agent, including severe renal impairment for atovaquone-proguanil and psychiatric conditions for mefloquine. The chapter explicitly preserves that dependence.",
+      "section": "S07",
+      "challenge": "Do G6PD activity or pregnancy restrictions apply to all preventives?",
+      "sources": [
+        {
+          "source_id": "cdc-malaria-travel-2026",
+          "passage_sha256": "1ab1ab52f80f4b05635fba68fa9911a17dd4158c396ee102821c6a46a00dfb23"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Medication and mosquito precautions cover different opportunities for failure. Plan repellent, protective clothing and an appropriate sleeping environment even when the traveler expects to take every dose. Fever during or after travel in a malaria-risk area needs immediate medical assessment. Tell the clinician about the itinerary and prophylaxis. Arrange urgent testing even after complete prophylaxis. [@cdc-malaria-travel-2026] If malaria symptoms develop during travel, obtain prompt medical evaluation and continue the preventive regimen until a definitive diagnosis. [@cdc-malaria-travel-2026] Tell the patient where to seek testing during the itinerary and after return. When transferring care, include dates and locations, prophylaxis taken and any missed doses. A traveler who returns with fever needs assessment on the basis of exposure even when their companion had an uncomplicated trip.",
+      "outcome": "supported",
+      "reason": "CDC Malaria, Prevention, Box 4.10.1 and Clinical presentation, combines bite precautions with indicated medication, requires testing a febrile returning traveler even after full adherence, and calls for ongoing prophylaxis while symptomatic during travel pending diagnosis. Symptoms and individual exposure drive assessment. V05, V06 and V12 are consistent in the card and body.",
+      "section": "S07",
+      "challenge": "Does a well companion or a completed course change escalation for fever?",
+      "sources": [
+        {
+          "source_id": "cdc-malaria-travel-2026",
+          "passage_sha256": "59891bfd18ce21ac1fb0a196f6f8d042e78afea694d1e4781b8d7ffed409f108"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "One traveler has a documented previous yellow fever vaccination and expects a short airport transit. Another has never received the vaccine, is pregnant, and will camp where transmission is possible. Determine the transit rule for the first traveler and whether a record can be reissued by an authorized center if the original was lost. For the second traveler, review whether the trip can be modified, the risk from the actual field exposure, the vaccine precaution, and the limitations of a waiver. A single question about “getting the yellow card” conceals two very different clinical decisions.",
+      "outcome": "supported",
+      "reason": "CDC Yellow Fever, Reissuing an ICVP, allows replacement when previous vaccination can be confirmed, with the original date. The scenario specifies documented prior vaccination and asks whether reissue is appropriate. The second scenario changes pregnancy and field exposure, triggering the individualized decision in the Pregnancy subsection.",
+      "section": "S08",
+      "challenge": "Is vaccination repeated merely because the card is lost?",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-fever-2026",
+          "passage_sha256": "0538913270de6fafd850f7ccd05d9fbaea84289607a46b1f945328a382ec67de"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Close the visit with a dated record of vaccines administered, declined or deferred, the outstanding series, the prophylaxis plan and the indications for urgent care. Give the traveler a copy. Assign ownership of any result or advice still pending and agree what itinerary change should prompt another call. Someone who adds an overnight field visit after a city conference needs to revisit exposure even if all previously requested paperwork is complete.",
+      "outcome": "supported",
+      "reason": "V09 current. CDC Pre-Travel Consultation, Vaccinations, advises giving the traveler a record and follow-up instructions. Last-Minute Travelers also advises referral and preventive counseling. Dated documentation and a named point of follow-up apply that advice to the described clinic visit.",
+      "section": "S08",
+      "challenge": "Does the handoff preserve incomplete courses and allow route changes to alter prevention?",
+      "sources": [
+        {
+          "source_id": "cdc-pretravel-consult-2026",
+          "passage_sha256": "c42e3204aad0779e81427c8081fa74c36530790fc79fa7153f2322339d8b30ab"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "- **cdc-yellow-fever-2026** — CDC Yellow Book: Yellow Fever",
+      "outcome": "supported",
+      "reason": "The supplied full 2026 CDC Yellow Book chapter identifies this title and edition. All five cited originals were available. Reviewed S01–S09 and packet V01–V12 and N01 against the frozen corpus. No supersession, missing decision source or unresolved comparison identified. Country-specific facts at departure remain outside the sealed review.",
+      "section": "S09",
+      "challenge": "Does this reference resolve to the named original?",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-fever-2026",
+          "passage_sha256": "58fc48124852643798c746a1c61662a63474ab565051128ae48bbc2bf74c2e58"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "- **cdc-malaria-travel-2026** — Malaria",
+      "outcome": "supported",
+      "reason": "The supplied full 2026 CDC Yellow Book chapter identifies this title and edition. All five cited originals were available. Reviewed S01–S09 and packet V01–V12 and N01 against the frozen corpus. No supersession, missing decision source or unresolved comparison identified. Country-specific facts at departure remain outside the sealed review.",
+      "section": "S09",
+      "challenge": "Does this reference resolve to the named original?",
+      "sources": [
+        {
+          "source_id": "cdc-malaria-travel-2026",
+          "passage_sha256": "2eae160477a4d59f9e27e89bc83fceb7864198f0f6d4e3bd7d2a28c097669f53"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "- **cdc-last-minute-travel-2026** — Last-Minute Travelers",
+      "outcome": "supported",
+      "reason": "The supplied full 2026 CDC Yellow Book chapter identifies this title and edition. All five cited originals were available. Reviewed S01–S09 and packet V01–V12 and N01 against the frozen corpus. No supersession, missing decision source or unresolved comparison identified. Country-specific facts at departure remain outside the sealed review.",
+      "section": "S09",
+      "challenge": "Does this reference resolve to the named original?",
+      "sources": [
+        {
+          "source_id": "cdc-last-minute-travel-2026",
+          "passage_sha256": "0d1e8e20bb6ef4fcee835f3b882e0585adf08fd867b94787b85d7a4eac05ad6f"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "- **cdc-pretravel-consult-2026** — The Pre-Travel Consultation",
+      "outcome": "supported",
+      "reason": "The supplied full 2026 CDC Yellow Book chapter identifies this title and edition. All five cited originals were available. Reviewed S01–S09 and packet V01–V12 and N01 against the frozen corpus. No supersession, missing decision source or unresolved comparison identified. Country-specific facts at departure remain outside the sealed review.",
+      "section": "S09",
+      "challenge": "Does this reference resolve to the named original?",
+      "sources": [
+        {
+          "source_id": "cdc-pretravel-consult-2026",
+          "passage_sha256": "e8e20137ef24fcfa08f16cb94e1be316015ec250c38b30e6e048b3c7c6f4549e"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "- **cdc-vaccine-general-2026** — Vaccination and Immunoprophylaxis—General Principles",
+      "outcome": "supported",
+      "reason": "The supplied full 2026 CDC Yellow Book chapter identifies this title and edition. All five cited originals were available. Reviewed S01–S09 and packet V01–V12 and N01 against the frozen corpus. No supersession, missing decision source or unresolved comparison identified. Country-specific facts at departure remain outside the sealed review.",
+      "section": "S09",
+      "challenge": "Does this reference resolve to the named original?",
+      "sources": [
+        {
+          "source_id": "cdc-vaccine-general-2026",
+          "passage_sha256": "730973e7d0d6a3c78cc23be48301789bb3141ff01f2b6c38d7dd51ca930b8c03"
+        }
+      ]
+    }
+  ],
+  "independent": [
+    {
+      "candidate_quote": "**Build the plan.** Review prior doses, medical conditions, immunosuppression, pregnancy, allergies and the entire itinerary. Update routine vaccines and assess destination-specific indications and entry requirements. [@cdc-pretravel-consult-2026]",
+      "outcome": "supported",
+      "reason": "A pregnant traveler with a vaccine reaction and added rural transit needs both a medical review and a route-specific review of routine vaccines, clinical indications and paperwork. The consultation chapter and the yellow fever entry rules support these separate decisions.",
+      "id": "I01",
+      "sources": [
+        {
+          "source_id": "cdc-pretravel-consult-2026",
+          "passage_sha256": "659246d9bc885b98c8f43ba58712947dcc9865a1f087accae968d08c063f950b"
+        },
+        {
+          "source_id": "cdc-pretravel-consult-2026",
+          "passage_sha256": "32b2743ad3ad6ef13856266d07f6bcf59f6f5d67a1fa9b36832a429ddbc8785b"
+        },
+        {
+          "source_id": "cdc-pretravel-consult-2026",
+          "passage_sha256": "767cfe7d8a4b8516d681587eeccb2a56168a96fc78ffef05bc1e4bf254b7bf93"
+        },
+        {
+          "source_id": "cdc-pretravel-consult-2026",
+          "passage_sha256": "26e1bef87c9c5f7897e8daee3a78b20d221e691f169a1d2218d493b9c3812c26"
+        },
+        {
+          "source_id": "cdc-pretravel-consult-2026",
+          "passage_sha256": "c93a87cb01decfa58a2643e44f191c845bded37cccf2ca629649f7a2db45e199"
+        },
+        {
+          "source_id": "cdc-yellow-fever-2026",
+          "passage_sha256": "3cb9230eaef27b9cbad84d0a6a0ef6de580080cdad5a462af93f0ba8b7c23b24"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Offer indicated vaccines that provide protection with one dose. For an imminent exposure, ACIP advises against a lone primary dose of a vaccine requiring multiple doses for protection. [@cdc-last-minute-travel-2026]",
+      "outcome": "supported",
+      "reason": "For someone leaving tomorrow, offer indicated protection that can begin with one dose, such as monovalent hepatitis A. ACIP advises against a lone primary dose for protection requiring multiple doses, such as rabies pre-exposure vaccination. The wording concerns imminent protection and does not direct withholding age-appropriate routine catch-up or starting a course with scheduled follow-up.",
+      "id": "I02",
+      "sources": [
+        {
+          "source_id": "cdc-last-minute-travel-2026",
+          "passage_sha256": "01970749a8656c350062834326e2a0c2839d9fac8c6540f94a9cd0eb7f981150"
+        },
+        {
+          "source_id": "cdc-last-minute-travel-2026",
+          "passage_sha256": "c6c2214fd1c3249556971720927d195bbfa9e52edfa95c6585ea55b946e83175"
+        },
+        {
+          "source_id": "cdc-last-minute-travel-2026",
+          "passage_sha256": "03e435bdfd30002b5fa9fd01289d523d92d07ed6aafd92441f9e2dd281b4a234"
+        },
+        {
+          "source_id": "cdc-last-minute-travel-2026",
+          "passage_sha256": "59f3712190b9be2a925c7007131f65fa4440cdefd7539ec66e1a8df18cbd049b"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "**Entry documents.** A properly completed yellow fever certificate becomes valid 10 days after primary vaccination and remains valid for life. Check the requirements for the actual itinerary. [@cdc-yellow-fever-2026]",
+      "outcome": "supported",
+      "reason": "A traveler crossing a border nine days after their primary dose lacks a valid certificate for that crossing. A properly documented first dose from decades ago is still valid. Transit can affect whether the destination requires the document.",
+      "id": "I03",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-fever-2026",
+          "passage_sha256": "542d4adffe087f09191a51714a7147d9d7d40d1aaaaf3364cdfb7da090e33342"
+        },
+        {
+          "source_id": "cdc-yellow-fever-2026",
+          "passage_sha256": "2cf5498f74dea005341f292763df13d4a1a6f65c38cc3ccc8e1c3f98a00f1d4b"
+        },
+        {
+          "source_id": "cdc-yellow-fever-2026",
+          "passage_sha256": "759e1e5b6cdbfe2d6a953b12b248d9466c7a6be5cfaef750252f993459c7150b"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For a medical waiver, use the designated yellow fever provider and check acceptance with the destination embassy or consulate. A waiver gives no protection against infection. [@cdc-yellow-fever-2026]",
+      "outcome": "supported",
+      "reason": "For an eligible traveler, obtain documentation through a yellow fever provider and check destination-specific requirements in advance. The embassy can advise, while the entry authority can still decline the waiver. The unvaccinated traveler remains susceptible.",
+      "id": "I04",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-fever-2026",
+          "passage_sha256": "747b77dcfa69122e48b3707933f8ed4d18202a98bc61740476e5bebcce2ac94f"
+        },
+        {
+          "source_id": "cdc-yellow-fever-2026",
+          "passage_sha256": "3e9498fc77c1c02da46e2d10fc57e7e2d7fb48fcc4f4e274e9cacf9b128ead05"
+        },
+        {
+          "source_id": "cdc-yellow-fever-2026",
+          "passage_sha256": "00ff19380fa54da6bd853e9404643600f8189d4f609ef42e59506e0359fa7aa4"
+        },
+        {
+          "source_id": "cdc-yellow-fever-2026",
+          "passage_sha256": "a7fa0c0de014cd5cc8bcbb41b7d7fed2a3a02345c474c41320984f631b8304c1"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "**Malaria safety net.** Assess the precise malaria destination and local resistance, traveler characteristics, contraindications and time to departure. Combine indicated chemoprophylaxis with mosquito-bite prevention. [@cdc-malaria-travel-2026]",
+      "outcome": "supported",
+      "reason": "A traveler departing tomorrow for a resistant-malaria area needs a suitable drug with a feasible start time plus bite precautions. The conditional wording also preserves bite precautions alone where local transmission risk warrants them.",
+      "id": "I05",
+      "sources": [
+        {
+          "source_id": "cdc-malaria-travel-2026",
+          "passage_sha256": "c471aed44af7476b6b0955ef4ce72fd97b5a098873e9eb21ff67e35232e28146"
+        },
+        {
+          "source_id": "cdc-malaria-travel-2026",
+          "passage_sha256": "4f56380b239da78dc5a5bcf29890d85080136ba64bb85fbac3fe16cabfe75b36"
+        },
+        {
+          "source_id": "cdc-malaria-travel-2026",
+          "passage_sha256": "28ddfc920e97de4a82661a5db0989cc4e09f49f28117e67d67bd74b5c8921f93"
+        },
+        {
+          "source_id": "cdc-malaria-travel-2026",
+          "passage_sha256": "2925ab285e1a05dc62e7974f78757eb256c10c547775dd81c66ee865704cd4fa"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Fever during or after travel in a malaria-risk area needs immediate medical assessment. Tell the clinician about the itinerary and prophylaxis. Arrange urgent testing even after complete prophylaxis. [@cdc-malaria-travel-2026]",
+      "outcome": "supported",
+      "reason": "A febrile traveler who took every dose still requires urgent malaria evaluation and testing, both on the trip and after return. Providing travel and prophylaxis history helps the receiving clinician assess risk without delaying testing.",
+      "id": "I06",
+      "sources": [
+        {
+          "source_id": "cdc-malaria-travel-2026",
+          "passage_sha256": "b42e0cdf9188e2d17e88128d8e4ea2d8c14f0572b9ccaaf4c24e1878af1ba0df"
+        },
+        {
+          "source_id": "cdc-malaria-travel-2026",
+          "passage_sha256": "1cc430af067b9d219fda3146ef46cb294bdab88c3c5f45d565646888fcd7da24"
+        },
+        {
+          "source_id": "cdc-malaria-travel-2026",
+          "passage_sha256": "4630f92a00a292929fcb260e5a792f073f52f83a450cc8b005ba56622b907e37"
+        },
+        {
+          "source_id": "cdc-malaria-travel-2026",
+          "passage_sha256": "8ba00207078856b9e168f981b0b21a41a8457b1f0f065b8473954f636572b169"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "If malaria symptoms develop during travel, obtain prompt medical evaluation and continue the preventive regimen until a definitive diagnosis. [@cdc-malaria-travel-2026]",
+      "outcome": "supported",
+      "reason": "If chills develop while traveling, seek evaluation promptly and continue prevention pending diagnosis. The clinical presentation text supplies that endpoint and the FAQ confirms continuation in the endemic area. This is patient advice while seeking care and imposes no requirement to delay emergency treatment.",
+      "id": "I07",
+      "sources": [
+        {
+          "source_id": "cdc-malaria-travel-2026",
+          "passage_sha256": "02cab44dc0a16d0d8453ac1d129cae043bc427bd32d34256c28189b0fe3c7667"
+        },
+        {
+          "source_id": "cdc-malaria-travel-2026",
+          "passage_sha256": "b42e0cdf9188e2d17e88128d8e4ea2d8c14f0572b9ccaaf4c24e1878af1ba0df"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Ask the traveler to describe the trip as if explaining where to send help on each night. Record transit stops, rural and urban locations, side trips, season, altitude, accommodation, length of stay, activities and distance to reliable care. Visiting relatives, living with a host family, working with animals, and camping near mosquito habitat produce different exposures within the same country. Returning expatriates may remember a childhood risk that has changed. Obtain the traveler’s actual vaccine records, current medications, pregnancy intentions where relevant, immune status, allergies and prior serious reactions. A destination list alone cannot establish the indication or suitability of a product. [@cdc-pretravel-consult-2026]",
+      "outcome": "supported",
+      "reason": "Someone returning to visit relatives who adds a rural camping stop may need different prevention from a traveler staying in town. Personal history, records and specific activities support that reassessment. Distance to care also affects access to post-exposure services.",
+      "id": "I08",
+      "sources": [
+        {
+          "source_id": "cdc-pretravel-consult-2026",
+          "passage_sha256": "0b9ef8c712f456f7db7312a212a708b477d95a2e88096bda02b6036833f27fc7"
+        },
+        {
+          "source_id": "cdc-pretravel-consult-2026",
+          "passage_sha256": "26e1bef87c9c5f7897e8daee3a78b20d221e691f169a1d2218d493b9c3812c26"
+        },
+        {
+          "source_id": "cdc-pretravel-consult-2026",
+          "passage_sha256": "1a19f76e763711eb67455b5fb3d8268214c9826b675482b745049862a26fd0ec"
+        },
+        {
+          "source_id": "cdc-pretravel-consult-2026",
+          "passage_sha256": "c48817ac87f501230cc2517ae26f76f16f13513d8b56d7900b1a9464aaa2d183"
+        },
+        {
+          "source_id": "cdc-malaria-travel-2026",
+          "passage_sha256": "9ae7d28b539646b73773e1c41c9724fa577156a162dcab6938e49f6c8707cafe"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Keep three questions visible in the record. Which routine immunizations are due under the applicable schedule? Which travel vaccines or preventive medicines offer a clinical benefit on this route? Which documents will authorities require for entry or exit, including after transit elsewhere? A border requirement can apply where personal exposure is low. Conversely, the absence of a certificate requirement says nothing about the risk of infection in a forest camp. Document each rationale so the next clinician can revise the decision when a segment changes. [@cdc-pretravel-consult-2026] [@cdc-yellow-fever-2026]",
+      "outcome": "supported",
+      "reason": "A traveler with a forest exposure and no entry requirement still needs a clinical vaccine assessment. Conversely, an airport transit can trigger a documentation requirement despite negligible personal exposure. Checking each rationale preserves both directions.",
+      "id": "I09",
+      "sources": [
+        {
+          "source_id": "cdc-pretravel-consult-2026",
+          "passage_sha256": "9e342d3a2311c3b0bb3b412c5381de2ae1e07eaa23168ad081516b52358abfea"
+        },
+        {
+          "source_id": "cdc-yellow-fever-2026",
+          "passage_sha256": "3cb9230eaef27b9cbad84d0a6a0ef6de580080cdad5a462af93f0ba8b7c23b24"
+        },
+        {
+          "source_id": "cdc-yellow-fever-2026",
+          "passage_sha256": "759e1e5b6cdbfe2d6a953b12b248d9466c7a6be5cfaef750252f993459c7150b"
+        },
+        {
+          "source_id": "cdc-yellow-fever-2026",
+          "passage_sha256": "528441a71c6e14d44de702e518897941bd4022fb902e039d899a35e4427281b9"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Review routine protection alongside travel-specific risk. A missing routine vaccine can matter more than a rare expedition exposure. Determine whether past doses count for this person given age at administration, intervals and subsequent immune compromise. Some travelers need specialist input because infection risk is increased while vaccine response or safety is altered. Examples include a traveler who has had hematopoietic stem cell transplantation and one receiving immunosuppressive therapy. Evaluate the specific therapy and vaccine before scheduling a live product. Record a verified contraindication separately from a precaution that calls for a risk–benefit discussion. [@cdc-pretravel-consult-2026] [@cdc-vaccine-general-2026] [@cdc-yellow-fever-2026]",
+      "outcome": "supported",
+      "reason": "For a previous yellow fever vaccine recipient after stem cell transplantation, review whether immune recovery permits revaccination before re-exposure. The table and vaccine-specific guidance support checking dose dates, age and immune state, and distinguishing a contraindication from a condition requiring shared assessment.",
+      "id": "I10",
+      "sources": [
+        {
+          "source_id": "cdc-pretravel-consult-2026",
+          "passage_sha256": "0b3443908fe3b8805527311eea5f68f7f66e29e0b93528847ff64ea159787a88"
+        },
+        {
+          "source_id": "cdc-yellow-fever-2026",
+          "passage_sha256": "7d041cd1c283f9ad4ef315438467399ab1f75b003a445260d615cd7c4dcf3348"
+        },
+        {
+          "source_id": "cdc-yellow-fever-2026",
+          "passage_sha256": "07fac1082f32111c68f2201a510562bc0c1668139b7b5e012d9c5105bbfb927f"
+        },
+        {
+          "source_id": "cdc-yellow-fever-2026",
+          "passage_sha256": "907609dbe64d53a9b70943d82d5351a47b4ef4ede0ffa9b5506cc2831f1a12fb"
+        },
+        {
+          "source_id": "cdc-vaccine-general-2026",
+          "passage_sha256": "6aa12772f68a6cbcf945f221b47e71faf10068812c8d78761f885226d76408df"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Work backward from the first significant exposure and each border crossing. Calendar the actual appointments, minimum intervals appropriate to that product and age, and the time needed for expected protection. Check the spacing of live vaccines and any antibody-containing products; this depends on the preparations and sequence.",
+      "outcome": "supported",
+      "reason": "A traveler needing MMR shortly after immune globulin needs product- and sequence-specific scheduling. An injectable live vaccine paired with another live vaccine can have different spacing considerations. The chapter asks for the actual interval without imposing one rule on all products.",
+      "id": "I11",
+      "sources": [
+        {
+          "source_id": "cdc-vaccine-general-2026",
+          "passage_sha256": "6aa12772f68a6cbcf945f221b47e71faf10068812c8d78761f885226d76408df"
+        },
+        {
+          "source_id": "cdc-vaccine-general-2026",
+          "passage_sha256": "e56be6fcdbaae1ba963f850f48fc01c8e5f62919fd2b86322b835a8dea7e931b"
+        },
+        {
+          "source_id": "cdc-vaccine-general-2026",
+          "passage_sha256": "c09b9a98f6580531cd4773c5abb80c2de436911bb9199acae2f51bfc708e8ef6"
+        },
+        {
+          "source_id": "cdc-vaccine-general-2026",
+          "passage_sha256": "9048decb6a68fd0ba28d1512a9db12d49c6697a7893476b1d526cb3cb4089bc0"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Check medication interactions if planning a live oral vaccine near antimicrobial or antimalarial use. The clinician needs the product-specific recommendation at that decision. Scheduling by the generic label “travel vaccines” can produce a dose that needs repeating. [@cdc-vaccine-general-2026]",
+      "outcome": "supported",
+      "reason": "A traveler planning oral Ty21a and atovaquone-proguanil needs a medication-specific timing check. The chapter sends the clinician to that recommendation and does not generalize to every antimalarial.",
+      "id": "I12",
+      "sources": [
+        {
+          "source_id": "cdc-vaccine-general-2026",
+          "passage_sha256": "cca4a5891e28393ba69c103a84f527cb6554b04d5570f44cf50bf7c819c8a6ac"
+        },
+        {
+          "source_id": "cdc-vaccine-general-2026",
+          "passage_sha256": "4fec021e2329b140aa5d1b4af9be57d8e9e03485e62d4c76f2ec7eba6057ff46"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Late presentation still permits a meaningful visit. An indicated dose of monovalent hepatitis A vaccine, for example, can initiate protection. The need for additional protection in a particular traveler depends on the disease-specific recommendations and host factors. Offer indicated vaccines that provide protection with one dose. For an imminent exposure, ACIP advises against a lone primary dose of a vaccine requiring multiple doses for protection. [@cdc-last-minute-travel-2026]",
+      "outcome": "supported",
+      "reason": "Last-minute presentation permits monovalent hepatitis A vaccination when indicated. Depending on the host and destination, additional prophylaxis can be appropriate. The section distinguishes vaccines that can initiate protection from an isolated primary dose of a product requiring several doses.",
+      "id": "I13",
+      "sources": [
+        {
+          "source_id": "cdc-last-minute-travel-2026",
+          "passage_sha256": "01970749a8656c350062834326e2a0c2839d9fac8c6540f94a9cd0eb7f981150"
+        },
+        {
+          "source_id": "cdc-last-minute-travel-2026",
+          "passage_sha256": "c6c2214fd1c3249556971720927d195bbfa9e52edfa95c6585ea55b946e83175"
+        },
+        {
+          "source_id": "cdc-last-minute-travel-2026",
+          "passage_sha256": "03e435bdfd30002b5fa9fd01289d523d92d07ed6aafd92441f9e2dd281b4a234"
+        },
+        {
+          "source_id": "cdc-last-minute-travel-2026",
+          "passage_sha256": "59f3712190b9be2a925c7007131f65fa4440cdefd7539ec66e1a8df18cbd049b"
+        },
+        {
+          "source_id": "cdc-last-minute-travel-2026",
+          "passage_sha256": "127bea57dccdcedf5718219ad586742996194393f2967152a5863a3702fcb11d"
+        },
+        {
+          "source_id": "cdc-pretravel-consult-2026",
+          "passage_sha256": "953865aa491a2cbe00afa684a3a7dee755efeb8203e7778001466a065c407622"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "This distinction concerns the protection expected for the imminent exposure. A multidose course that cannot be completed in time may still be relevant for a later trip. Compare an approved accelerated schedule, a reliable site to finish the series, changes to the itinerary, and preventive behavior. Provide the written dates and clarify which risks will remain at first exposure. [@cdc-last-minute-travel-2026] [@cdc-pretravel-consult-2026]",
+      "outcome": "supported",
+      "reason": "A returning traveler may start a series for later travel or use an approved accelerated schedule. For a longer stay a reliable site for completion is an option depending on the vaccine and risk. The plan requires counseling about protection still lacking at first exposure.",
+      "id": "I14",
+      "sources": [
+        {
+          "source_id": "cdc-last-minute-travel-2026",
+          "passage_sha256": "248b138520bc00be7d1b80edf9924e5e387e2047e47d4be46bb28c12d42b56ae"
+        },
+        {
+          "source_id": "cdc-last-minute-travel-2026",
+          "passage_sha256": "d2d828f5a3be8aa609f3a31a0b59a7f9c09027383188d926e693bc121320585b"
+        },
+        {
+          "source_id": "cdc-pretravel-consult-2026",
+          "passage_sha256": "889b5e1ec49020a580fc2b63bc4531b8e6cca0b34f9aed3108905e08d2237cb9"
+        },
+        {
+          "source_id": "cdc-pretravel-consult-2026",
+          "passage_sha256": "2f765dae1bc1c785336a980a97830b0eb691744f8d675af699dd2e2933878604"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For most delayed vaccine series, resume at the next visit. Consult public health about an extended interval in a rabies pre-exposure series. [@cdc-vaccine-general-2026]",
+      "outcome": "supported",
+      "reason": "Resume an interrupted usual series. For an extended delay between rabies pre-exposure doses, consult local or state public health because the consequences of a delay of two weeks or more are unknown.",
+      "id": "I15",
+      "sources": [
+        {
+          "source_id": "cdc-vaccine-general-2026",
+          "passage_sha256": "ddb3db7634e60e351a62445d3cac4634482b1f33a646fedf1910e3bcad0c69ee"
+        },
+        {
+          "source_id": "cdc-vaccine-general-2026",
+          "passage_sha256": "e286a3236c8a516ef5617e0c6d3937048c90955d15b4c654f5086accd4dfd258"
+        },
+        {
+          "source_id": "cdc-vaccine-general-2026",
+          "passage_sha256": "05602492bd0474be74f8d5f4eb6fff38fdf37abcbfdfdc41cd9ccb0e71859a02"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "A delayed return visit and an interval shortened below a product’s minimum are different scheduling problems. The first generally preserves earlier valid doses. The second may invalidate the early dose and require a corrective schedule. Before repeating or waiving a dose, establish the exact dates and product. A future trip can still benefit from completing a series that did not provide protection in time for this one. [@cdc-vaccine-general-2026] [@cdc-last-minute-travel-2026]",
+      "outcome": "supported",
+      "reason": "A delayed valid dose generally still counts, whereas the second of two separately given injectable live vaccines can be invalid after an overly short interval. The chapter preserves product-specific exceptions and allows completing the series for later travel.",
+      "id": "I16",
+      "sources": [
+        {
+          "source_id": "cdc-vaccine-general-2026",
+          "passage_sha256": "e286a3236c8a516ef5617e0c6d3937048c90955d15b4c654f5086accd4dfd258"
+        },
+        {
+          "source_id": "cdc-vaccine-general-2026",
+          "passage_sha256": "45937b8c3187a4bc02e065e5534bfff1a858e4855efe6459230f3cf8cabb929c"
+        },
+        {
+          "source_id": "cdc-pretravel-consult-2026",
+          "passage_sha256": "889b5e1ec49020a580fc2b63bc4531b8e6cca0b34f9aed3108905e08d2237cb9"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Identify exposure risk and administrative requirements for the precise itinerary. Use a designated vaccination center for the international certificate. A properly completed yellow fever certificate becomes valid 10 days after primary vaccination and remains valid for life. Check the requirements for the actual itinerary. [@cdc-yellow-fever-2026]",
+      "outcome": "supported",
+      "reason": "For primary yellow fever vaccination before travel, use the designated center and account for the 10-day wait. A previous properly completed certificate remains valid for life. The center and border rule concern documentation.",
+      "id": "I17",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-fever-2026",
+          "passage_sha256": "542d4adffe087f09191a51714a7147d9d7d40d1aaaaf3364cdfb7da090e33342"
+        },
+        {
+          "source_id": "cdc-yellow-fever-2026",
+          "passage_sha256": "2cf5498f74dea005341f292763df13d4a1a6f65c38cc3ccc8e1c3f98a00f1d4b"
+        },
+        {
+          "source_id": "cdc-yellow-fever-2026",
+          "passage_sha256": "759e1e5b6cdbfe2d6a953b12b248d9466c7a6be5cfaef750252f993459c7150b"
+        },
+        {
+          "source_id": "cdc-yellow-fever-2026",
+          "passage_sha256": "41ba61f9ef1d145cc131d31aadfbd49e5514da0dd943a6c4adaf0aa1f4a5486d"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "A lifetime-valid certificate and a clinical decision about an additional dose answer different questions. If the initial yellow fever vaccine dose was given during pregnancy, ACIP recommends one additional dose once the traveler is no longer pregnant and before the next exposure risk. [@cdc-yellow-fever-2026] The traveler can therefore have valid papers and still need an individual review of protection. [@cdc-yellow-fever-2026]",
+      "outcome": "supported",
+      "reason": "A now nonpregnant traveler vaccinated initially during pregnancy retains a lifetime-valid certificate. WHO generally describes a single dose as sufficient. ACIP recommends one additional dose before the next risk for this subgroup. The chapter attributes the clinical advice to ACIP and does not turn it into an entry requirement or a rule for every previous recipient.",
+      "id": "I18",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-fever-2026",
+          "passage_sha256": "a6007182f5d46a46d8fc5c5a28f698b548782d0f775a5cf0c8736a2760751f8b"
+        },
+        {
+          "source_id": "cdc-yellow-fever-2026",
+          "passage_sha256": "a257387ad8a6d2c25497d9a64a46a7846bf68d20bd9ce7659d1f973704760c47"
+        },
+        {
+          "source_id": "cdc-yellow-fever-2026",
+          "passage_sha256": "6e4e847b1ba9e0433b4bf1cc0b063508e1544de0803b0f99a4874567496581a1"
+        },
+        {
+          "source_id": "cdc-vaccine-general-2026",
+          "passage_sha256": "421ae2296e0ab850955f0d0949da825aeb67ea87c8009209450658510e487333"
+        },
+        {
+          "source_id": "cdc-yellow-fever-2026",
+          "passage_sha256": "2cf5498f74dea005341f292763df13d4a1a6f65c38cc3ccc8e1c3f98a00f1d4b"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Avoid travel to yellow fever risk areas during pregnancy if possible. If travel is unavoidable, recommend vaccination when exposure risk outweighs vaccine risk; offer a medical waiver when vaccine risk predominates. [@cdc-yellow-fever-2026]",
+      "outcome": "supported",
+      "reason": "For a pregnant traveler, avoid the exposure if possible. If the trip cannot be altered, the balance between actual exposure and vaccination risk determines whether to recommend vaccination or offer a waiver. The source supports discussion of the traveler’s risk tolerance, without an automatic vaccination ban.",
+      "id": "I19",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-fever-2026",
+          "passage_sha256": "8ef4fb82a396a7f08655b0a9091440830d0b1a9ad03fd335a0d1728dfe2603be"
+        },
+        {
+          "source_id": "cdc-yellow-fever-2026",
+          "passage_sha256": "923571100c93e1d3e557851b64909149c3e63ac84c26f06f972da02c4c632223"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For a traveler with a true contraindication, discuss avoiding or deferring travel to an area of transmission. If the trip proceeds, stress careful mosquito avoidance and seek advice from the authorized vaccination center about documentation. The provider records a qualifying medical reason on the certificate and supplies the appropriate signed and stamped waiver letter. Entry authorities may decline it.",
+      "outcome": "supported",
+      "reason": "For an absolute contraindication, seek an alternate itinerary. If exposure is unavoidable, the complete passage directs protective measures and describes the provider issuing the certificate documentation and waiver letter. A qualifying medical reason, authorized provider, and possibility of refusal are retained.",
+      "id": "I20",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-fever-2026",
+          "passage_sha256": "7486042c8a6b09af0686e8f5e8ce64daf43bb7dd3d2922aae849fcb5f4ce1135"
+        },
+        {
+          "source_id": "cdc-yellow-fever-2026",
+          "passage_sha256": "d7791f523c1a1c352ecdd75fdabaf0603d8b94134b5e93c0cec61be19eb3b337"
+        },
+        {
+          "source_id": "cdc-yellow-fever-2026",
+          "passage_sha256": "3e9498fc77c1c02da46e2d10fc57e7e2d7fb48fcc4f4e274e9cacf9b128ead05"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "A late booking is a different problem. For a required yellow fever certificate that will be too early to be valid on arrival, consider changing the itinerary or timing of travel. [@cdc-last-minute-travel-2026] A waiver does not make an illness newly preventable, and a future-valid certificate does not solve today’s entry requirement. [@cdc-yellow-fever-2026]",
+      "outcome": "supported",
+      "reason": "A traveler entering on day nine after a first dose may rearrange travel or delay entry. Lateness alone is no accepted medical waiver indication. Neither a waiver nor a future-valid certificate protects the traveler from infection.",
+      "id": "I21",
+      "sources": [
+        {
+          "source_id": "cdc-last-minute-travel-2026",
+          "passage_sha256": "ee435dc7e15e86b5e05163e4eb0be20d2266ed0c20ec7412d6bb991e2492c1b2"
+        },
+        {
+          "source_id": "cdc-yellow-fever-2026",
+          "passage_sha256": "daba0d44a40e906ca3061999fe16631b569cfe24fcd43414ea6b52dae7601048"
+        },
+        {
+          "source_id": "cdc-yellow-fever-2026",
+          "passage_sha256": "542d4adffe087f09191a51714a7147d9d7d40d1aaaaf3364cdfb7da090e33342"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Map malaria risk at the subnational level and check the current country recommendations. Exposure depends on sleeping arrangements, activities and season as well as destination. If medication is indicated, select an effective option for local resistance and check age, weight, pregnancy, comorbidities, concomitant drugs, prior adverse effects and time to exposure.",
+      "outcome": "supported",
+      "reason": "A short-notice itinerary with a rural overnight and a small child requires current subnational risk assessment and a drug effective locally and suitable for the child’s weight, medicines and lead time. The text reserves medication for travelers with an indication.",
+      "id": "I22",
+      "sources": [
+        {
+          "source_id": "cdc-malaria-travel-2026",
+          "passage_sha256": "c471aed44af7476b6b0955ef4ce72fd97b5a098873e9eb21ff67e35232e28146"
+        },
+        {
+          "source_id": "cdc-malaria-travel-2026",
+          "passage_sha256": "4f56380b239da78dc5a5bcf29890d85080136ba64bb85fbac3fe16cabfe75b36"
+        },
+        {
+          "source_id": "cdc-malaria-travel-2026",
+          "passage_sha256": "28ddfc920e97de4a82661a5db0989cc4e09f49f28117e67d67bd74b5c8921f93"
+        },
+        {
+          "source_id": "cdc-malaria-travel-2026",
+          "passage_sha256": "2925ab285e1a05dc62e7974f78757eb256c10c547775dd81c66ee865704cd4fa"
+        },
+        {
+          "source_id": "cdc-malaria-travel-2026",
+          "passage_sha256": "cc937ae6c6560ab0130a09721551d63086b2d82938caa3b8bc8941db1cf021a6"
+        },
+        {
+          "source_id": "cdc-malaria-travel-2026",
+          "passage_sha256": "e0787ea4d5269d6ce5ace7ea8929f3cfefc988cd1705000ea1072cc342e48bdd"
+        },
+        {
+          "source_id": "cdc-malaria-travel-2026",
+          "passage_sha256": "ef81358893146404a82687d2c36f3c5a856c2914d78726b439019037fa8ae050"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Some prevention options require documented normal quantitative G6PD activity. Others can be unsuitable in pregnancy, in severe renal impairment, or with certain psychiatric conditions, depending on the agent.",
+      "outcome": "supported",
+      "reason": "Before prescribing either primaquine or tafenoquine the clinician must document normal quantitative G6PD activity. Severe renal impairment limits atovaquone-proguanil, psychiatric history can preclude mefloquine, and pregnancy rules depend on the drug. The chapter does not apply these restrictions to unrelated agents.",
+      "id": "I23",
+      "sources": [
+        {
+          "source_id": "cdc-malaria-travel-2026",
+          "passage_sha256": "e43786f9d8915a330925501a2141298e0e4fda0a5a0809a4cdc254c1caec7ee2"
+        },
+        {
+          "source_id": "cdc-malaria-travel-2026",
+          "passage_sha256": "ec638783dd78cfaf12c1016cd8237c408bffe84501c8ab99ea3d266c4864f3eb"
+        },
+        {
+          "source_id": "cdc-malaria-travel-2026",
+          "passage_sha256": "7e5b2a72f7788983cd55b62e7f12e660c5ec8843f7eee01667d9432cd4ae07d5"
+        },
+        {
+          "source_id": "cdc-malaria-travel-2026",
+          "passage_sha256": "b7c6ce780decc122ba184632f903c8b367f712e2ae337dd0a1a7f5f96e6434b9"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Give a patient-specific written start, on-trip and post-exposure schedule for the selected drug. Discuss a missed dose using that product’s instructions. [@cdc-malaria-travel-2026]",
+      "outcome": "supported",
+      "reason": "Someone missing a weekly dose by more than two days can need a different resumed schedule from someone taking a daily drug. The three periods and agent-specific instructions preserve the source distinctions.",
+      "id": "I24",
+      "sources": [
+        {
+          "source_id": "cdc-malaria-travel-2026",
+          "passage_sha256": "cc937ae6c6560ab0130a09721551d63086b2d82938caa3b8bc8941db1cf021a6"
+        },
+        {
+          "source_id": "cdc-malaria-travel-2026",
+          "passage_sha256": "95376fae1521ea7dc8ed843e7a975506edfb79ed642185cea48a0772ba2de924"
+        },
+        {
+          "source_id": "cdc-malaria-travel-2026",
+          "passage_sha256": "15c6df13f0cbc1b70f9a6207b2c75117bcce3daf224477c0580b23859ea8208c"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Medication and mosquito precautions cover different opportunities for failure. Plan repellent, protective clothing and an appropriate sleeping environment even when the traveler expects to take every dose.",
+      "outcome": "supported",
+      "reason": "Even fully adherent travelers in malaria-risk areas should use bite precautions, including repellent, covering clothing and a protected sleeping environment.",
+      "id": "I25",
+      "sources": [
+        {
+          "source_id": "cdc-malaria-travel-2026",
+          "passage_sha256": "2925ab285e1a05dc62e7974f78757eb256c10c547775dd81c66ee865704cd4fa"
+        },
+        {
+          "source_id": "cdc-malaria-travel-2026",
+          "passage_sha256": "aba39667a0d6ee558546d60fe6f620bbc47c6cff3da0a928d3fadb8c36de05bd"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Fever during or after travel in a malaria-risk area needs immediate medical assessment. Tell the clinician about the itinerary and prophylaxis. Arrange urgent testing even after complete prophylaxis. [@cdc-malaria-travel-2026]",
+      "outcome": "supported",
+      "reason": "The chapter independently gives the same urgent evaluation and testing instruction for fever during or after risk-area travel, including complete prophylaxis. A traveler with no missed doses should still be tested promptly.",
+      "id": "I26",
+      "sources": [
+        {
+          "source_id": "cdc-malaria-travel-2026",
+          "passage_sha256": "b42e0cdf9188e2d17e88128d8e4ea2d8c14f0572b9ccaaf4c24e1878af1ba0df"
+        },
+        {
+          "source_id": "cdc-malaria-travel-2026",
+          "passage_sha256": "1cc430af067b9d219fda3146ef46cb294bdab88c3c5f45d565646888fcd7da24"
+        },
+        {
+          "source_id": "cdc-malaria-travel-2026",
+          "passage_sha256": "4630f92a00a292929fcb260e5a792f073f52f83a450cc8b005ba56622b907e37"
+        },
+        {
+          "source_id": "cdc-malaria-travel-2026",
+          "passage_sha256": "8ba00207078856b9e168f981b0b21a41a8457b1f0f065b8473954f636572b169"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "If malaria symptoms develop during travel, obtain prompt medical evaluation and continue the preventive regimen until a definitive diagnosis. [@cdc-malaria-travel-2026]",
+      "outcome": "supported",
+      "reason": "The detailed chapter also directs a symptomatic traveler to seek evaluation and continue chemoprophylaxis until definitive diagnosis, matching both the narrative and the endemic-area FAQ.",
+      "id": "I27",
+      "sources": [
+        {
+          "source_id": "cdc-malaria-travel-2026",
+          "passage_sha256": "02cab44dc0a16d0d8453ac1d129cae043bc427bd32d34256c28189b0fe3c7667"
+        },
+        {
+          "source_id": "cdc-malaria-travel-2026",
+          "passage_sha256": "b42e0cdf9188e2d17e88128d8e4ea2d8c14f0572b9ccaaf4c24e1878af1ba0df"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Tell the patient where to seek testing during the itinerary and after return. When transferring care, include dates and locations, prophylaxis taken and any missed doses. A traveler who returns with fever needs assessment on the basis of exposure even when their companion had an uncomplicated trip. [@cdc-malaria-travel-2026]",
+      "outcome": "supported",
+      "reason": "A well companion does not rule out malaria in a febrile returnee. Share the patient’s itinerary and drug history and identify where rapid evaluation is available.",
+      "id": "I28",
+      "sources": [
+        {
+          "source_id": "cdc-malaria-travel-2026",
+          "passage_sha256": "1cc430af067b9d219fda3146ef46cb294bdab88c3c5f45d565646888fcd7da24"
+        },
+        {
+          "source_id": "cdc-malaria-travel-2026",
+          "passage_sha256": "4630f92a00a292929fcb260e5a792f073f52f83a450cc8b005ba56622b907e37"
+        },
+        {
+          "source_id": "cdc-malaria-travel-2026",
+          "passage_sha256": "652407faaa77e2e4b75e1d9e4026f857d77069b9c1b8f7efc349511ccb9dcf4b"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "One traveler has a documented previous yellow fever vaccination and expects a short airport transit. Another has never received the vaccine, is pregnant, and will camp where transmission is possible. Determine the transit rule for the first traveler and whether a record can be reissued by an authorized center if the original was lost. For the second traveler, review whether the trip can be modified, the risk from the actual field exposure, the vaccine precaution, and the limitations of a waiver. A single question about “getting the yellow card” conceals two very different clinical decisions. [@cdc-yellow-fever-2026]",
+      "outcome": "supported",
+      "reason": "Documented prior vaccination can support authorized replacement once the original details are verified; a transit itinerary determines the requirement. The unvaccinated pregnant camper instead needs a risk–benefit discussion and consideration of avoiding travel. A waiver may be refused.",
+      "id": "I29",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-fever-2026",
+          "passage_sha256": "759e1e5b6cdbfe2d6a953b12b248d9466c7a6be5cfaef750252f993459c7150b"
+        },
+        {
+          "source_id": "cdc-yellow-fever-2026",
+          "passage_sha256": "cd57fe16310fe082917188e81e7544e57227806934cc41aeca8aada4948ebb33"
+        },
+        {
+          "source_id": "cdc-yellow-fever-2026",
+          "passage_sha256": "dab0fdeb943912b744b8854a61c9939a36810c76a2d5ca335f937ba0f8cec3b3"
+        },
+        {
+          "source_id": "cdc-yellow-fever-2026",
+          "passage_sha256": "8ef4fb82a396a7f08655b0a9091440830d0b1a9ad03fd335a0d1728dfe2603be"
+        },
+        {
+          "source_id": "cdc-yellow-fever-2026",
+          "passage_sha256": "3e9498fc77c1c02da46e2d10fc57e7e2d7fb48fcc4f4e274e9cacf9b128ead05"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Close the visit with a dated record of vaccines administered, declined or deferred, the outstanding series, the prophylaxis plan and the indications for urgent care. Give the traveler a copy. Assign ownership of any result or advice still pending and agree what itinerary change should prompt another call. Someone who adds an overnight field visit after a city conference needs to revisit exposure even if all previously requested paperwork is complete. [@cdc-pretravel-consult-2026] [@cdc-last-minute-travel-2026]",
+      "outcome": "supported",
+      "reason": "Written vaccination and prophylaxis plans and named follow-up support completion of pending care. A new overnight outside a previously urban itinerary warrants reconsidering exposure. Documenting declined care and assigning a follow-up owner are compatible workflow choices.",
+      "id": "I30",
+      "sources": [
+        {
+          "source_id": "cdc-pretravel-consult-2026",
+          "passage_sha256": "c42e3204aad0779e81427c8081fa74c36530790fc79fa7153f2322339d8b30ab"
+        },
+        {
+          "source_id": "cdc-last-minute-travel-2026",
+          "passage_sha256": "aea1d9e9095408461bc043cbb724db3e3df04d3c848ea5f096168d365e836c53"
+        },
+        {
+          "source_id": "cdc-malaria-travel-2026",
+          "passage_sha256": "1cc430af067b9d219fda3146ef46cb294bdab88c3c5f45d565646888fcd7da24"
+        },
+        {
+          "source_id": "cdc-malaria-travel-2026",
+          "passage_sha256": "652407faaa77e2e4b75e1d9e4026f857d77069b9c1b8f7efc349511ccb9dcf4b"
+        }
+      ]
+    }
+  ]
+}

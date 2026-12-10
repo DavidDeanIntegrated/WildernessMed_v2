@@ -1,0 +1,102 @@
+[
+  {
+    "revision": "v1",
+    "request": "b3b891ec7605bb729764df00c8120560e1673bd8180bba369aceda4017a1f485",
+    "manuscript_sha256": "af856ac275547ad05f4111db8b0b6a5a28e6577b5903d3cb9219394a431ea9ce",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "1bf0dfe8c944bfed57770928ef14c693d480616477d018addf42a90a8f6e329f",
+      "comparisons": 30,
+      "verdict": "fail",
+      "findings": [
+        {
+          "issue_id": "I01",
+          "severity": "critical",
+          "finding_class": "unsupported_recommendation",
+          "location": "Yellow fever and an unavoidable border, paragraph 1"
+        },
+        {
+          "issue_id": "I02",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "When departure is imminent, paragraph 1"
+        },
+        {
+          "issue_id": "I03",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "clinical_summary/E03/immediate_actions"
+        },
+        {
+          "issue_id": "I04",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "Yellow fever and an unavoidable border, paragraph 2, and Two travelers asking for the same certificate"
+        }
+      ]
+    },
+    "independent": {
+      "response_sha256": "8cfc50c1a2037c0f3276fa9c6a434b9fcdaef0f568de4dab9c5775c545ef6bd2",
+      "comparisons": 29,
+      "open_instructions": [
+        {
+          "id": "P02",
+          "outcome": "contradicted",
+          "candidate_quote": "Even shortly before departure, offer indicated vaccines that can initiate protection and arrange follow-up. Use an approved accelerated series when appropriate for the traveler and product. [@cdc-last-minute-travel-2026]"
+        },
+        {
+          "id": "P14",
+          "outcome": "contradicted",
+          "candidate_quote": "Late presentation still permits a meaningful visit. An indicated dose of monovalent hepatitis A vaccine, for example, can initiate protection. The need for additional protection in a particular traveler depends on the disease-specific recommendations and host factors. In contrast, presenting the first dose of an incomplete multidose primary series as if it covered the forthcoming exposure can create false reassurance. Compare an approved accelerated schedule, a reliable site to finish the series, changes to the itinerary, and preventive behavior. Provide the written dates and clarify which risks will remain at first exposure. [@cdc-last-minute-travel-2026] [@cdc-pretravel-consult-2026]"
+        }
+      ]
+    }
+  },
+  {
+    "revision": "v2",
+    "request": "80f5fd5b4b1e8f34bbd03ea963691ff160c50a6c87849614b49545b29c21aa5b",
+    "manuscript_sha256": "cd43ce5786f1078dd83309e99a3d48c39434ee1e90dc436c427703dd4cea3a98",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "81d6afc6fa74613261f1a1fdcc43ad46bf0c0463ae18599e782ed2debdc7414a",
+      "comparisons": 34,
+      "verdict": "pass_with_revisions",
+      "findings": [
+        {
+          "issue_id": "I01",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "Yellow fever and an unavoidable border, first paragraph; packet V11"
+        }
+      ]
+    },
+    "independent": {
+      "response_sha256": "3e088282620212d6353ed68f4bcd11f887a907006e8be74dea23b04f644477cc",
+      "comparisons": 32,
+      "open_instructions": [
+        {
+          "id": "pregnancy-additional-dose",
+          "outcome": "contradicted",
+          "candidate_quote": "A lifetime-valid certificate and a clinical decision about an additional dose answer different questions. After yellow fever vaccination during pregnancy, CDC recommends another dose before the next exposure risk once the traveler is no longer pregnant. [@cdc-yellow-fever-2026] The traveler can therefore have valid papers and still need an individual review of protection. [@cdc-yellow-fever-2026]"
+        }
+      ]
+    }
+  },
+  {
+    "revision": "v3",
+    "request": "f41e7959fa43363938c712e82d5b5236c79c5a98f4eb69810b0ab29f9b6a90af",
+    "manuscript_sha256": "f595e1a0904f2d520cc15ee3fcd1a28e4cb32e3e6de492c6762f8ed1305570cb",
+    "published_version": true,
+    "primary": {
+      "response_sha256": "ccd2aa32d831822e9cee3dc0f90d1d71bdf23d63deefed900e1e3f7cc61e4da3",
+      "comparisons": 35,
+      "verdict": "pass",
+      "findings": []
+    },
+    "independent": {
+      "response_sha256": "a1cba58027ecead782fe0c590af8b49e472ab03038febd154a7502143f0c50bd",
+      "comparisons": 30,
+      "open_instructions": []
+    }
+  }
+]

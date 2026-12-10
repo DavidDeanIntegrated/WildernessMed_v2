@@ -1,0 +1,15 @@
+{
+  "binding_kind": "direct_evaluation",
+  "candidate_bytes_sha256": "f595e1a0904f2d520cc15ee3fcd1a28e4cb32e3e6de492c6762f8ed1305570cb",
+  "candidate_identity_sha256": "aaa52b153dbe69d88511d8657fb1008d6cf14c58a9429fd5bcca4e3fa59c2862",
+  "evaluation_input_sha256": "7e096159fcee596282b996ad9614eb7599ed9a63abdc5aa0b94e3df029b509f1",
+  "evaluation_run": "codex-local/f41e7959fa43363938c712e82d5b5236c79c5a98f4eb69810b0ab29f9b6a90af/ccd2aa32d831822e9cee3dc0f90d1d71bdf23d63deefed900e1e3f7cc61e4da3/a1cba58027ecead782fe0c590af8b49e472ab03038febd154a7502143f0c50bd",
+  "evidence_packet_sha256": "dcd409a10abf9deeff74a897eaeb4c123c5dace42e21875f4fe597a6034d1a7e",
+  "record": "verification pair binding",
+  "schema_version": 2,
+  "source_binding_sha256": null,
+  "source_verification_sha256": null,
+  "topic_id": "id-travel-prep",
+  "verification_context_id": null,
+  "verification_sha256": "c8a61a3aff8ca92050495372e760c968cdd9f650cd5b10473ce468ef97ff7ed4"
+}

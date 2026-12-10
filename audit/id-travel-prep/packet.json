@@ -1,0 +1,241 @@
+{
+  "topic_id": "id-travel-prep",
+  "generated_at": "2026-12-10T00:00:00-07:00",
+  "evidence_through": "2026-12-10",
+  "sources": [
+    {
+      "source_id": "cdc-pretravel-consult-2026",
+      "type": "CDC Yellow Book",
+      "evidence_tier": 2,
+      "note": "The Pre-Travel Consultation"
+    },
+    {
+      "source_id": "cdc-last-minute-travel-2026",
+      "type": "CDC Yellow Book",
+      "evidence_tier": 2,
+      "note": "Last-Minute Travelers"
+    },
+    {
+      "source_id": "cdc-vaccine-general-2026",
+      "type": "CDC Yellow Book",
+      "evidence_tier": 2,
+      "note": "Vaccination and Immunoprophylaxis—General Principles"
+    },
+    {
+      "source_id": "cdc-yellow-fever-2026",
+      "type": "CDC Yellow Book",
+      "evidence_tier": 2,
+      "note": "CDC Yellow Book: Yellow Fever"
+    },
+    {
+      "source_id": "cdc-malaria-travel-2026",
+      "type": "CDC Yellow Book",
+      "evidence_tier": 2,
+      "note": "Malaria"
+    }
+  ],
+  "claims": [
+    {
+      "id": "V01",
+      "category": "prevention",
+      "claim": "Review prior doses, medical conditions, immunosuppression, pregnancy, allergies and the entire itinerary. Update routine vaccines and assess destination-specific indications and entry requirements.",
+      "source_ids": [
+        "cdc-pretravel-consult-2026"
+      ],
+      "evidence_strength": "Pre-travel risk assessment and Vaccine-preventable diseases",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-pretravel-consult-2026"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "V02",
+      "category": "prevention",
+      "claim": "Offer indicated vaccines that provide protection with one dose. For an imminent exposure, ACIP advises against a lone primary dose of a vaccine requiring multiple doses for protection.",
+      "source_ids": [
+        "cdc-last-minute-travel-2026"
+      ],
+      "evidence_strength": "Routine vaccines; recommended travel vaccines: single-dose protection and multiple doses needed",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-last-minute-travel-2026"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "V03",
+      "category": "prevention",
+      "claim": "A properly completed yellow fever certificate becomes valid 10 days after primary vaccination and remains valid for life. Check the requirements for the actual itinerary.",
+      "source_ids": [
+        "cdc-yellow-fever-2026"
+      ],
+      "evidence_strength": "International Certificate of Vaccination or Prophylaxis, instructions",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-yellow-fever-2026"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "V04",
+      "category": "prevention",
+      "claim": "For a medical waiver, use the designated yellow fever provider and check acceptance with the destination embassy or consulate. A waiver gives no protection against infection.",
+      "source_ids": [
+        "cdc-yellow-fever-2026"
+      ],
+      "evidence_strength": "Medical waivers",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-yellow-fever-2026"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "V05",
+      "category": "prevention",
+      "claim": "Assess the precise malaria destination and local resistance, traveler characteristics, contraindications and time to departure. Combine indicated chemoprophylaxis with mosquito-bite prevention.",
+      "source_ids": [
+        "cdc-malaria-travel-2026"
+      ],
+      "evidence_strength": "Prevention, risk assessment and Choosing a drug to prevent malaria",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-malaria-travel-2026"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "V06",
+      "category": "evacuation",
+      "claim": "Fever during or after travel in a malaria-risk area needs immediate medical assessment. Tell the clinician about the itinerary and prophylaxis. Arrange urgent testing even after complete prophylaxis.",
+      "source_ids": [
+        "cdc-malaria-travel-2026"
+      ],
+      "evidence_strength": "Clinical presentation and Diagnosis",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-malaria-travel-2026"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "V07",
+      "category": "prevention",
+      "claim": "For most delayed vaccine series, resume at the next visit. Consult public health about an extended interval in a rabies pre-exposure series.",
+      "source_ids": [
+        "cdc-vaccine-general-2026"
+      ],
+      "evidence_strength": "Lapsed vaccination schedule",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-vaccine-general-2026"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "V08",
+      "category": "prevention",
+      "claim": "Avoid travel to yellow fever risk areas during pregnancy if possible. If travel is unavoidable, recommend vaccination when exposure risk outweighs vaccine risk; offer a medical waiver when vaccine risk predominates.",
+      "source_ids": [
+        "cdc-yellow-fever-2026"
+      ],
+      "evidence_strength": "Precautions, Pregnancy and Medical waivers",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-yellow-fever-2026"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "V09",
+      "category": "prevention",
+      "claim": "Give the traveler an immunization record and follow-up plan. Discuss risk-reduction measures and the limitations of incomplete vaccination.",
+      "source_ids": [
+        "cdc-pretravel-consult-2026"
+      ],
+      "evidence_strength": "Vaccines and risk communication",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-pretravel-consult-2026"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "V10",
+      "category": "prevention",
+      "claim": "For a required yellow fever certificate that will be too early to be valid on arrival, consider changing the itinerary or timing of travel.",
+      "source_ids": [
+        "cdc-last-minute-travel-2026"
+      ],
+      "evidence_strength": "Yellow fever",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-last-minute-travel-2026"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "V11",
+      "category": "prevention",
+      "claim": "If the initial yellow fever vaccine dose was given during pregnancy, ACIP recommends one additional dose once the traveler is no longer pregnant and before the next exposure risk.",
+      "source_ids": [
+        "cdc-yellow-fever-2026"
+      ],
+      "evidence_strength": "Booster doses, ACIP indication after initial vaccination during pregnancy; Pregnancy subsection",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-yellow-fever-2026"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "V12",
+      "category": "treatment",
+      "claim": "If malaria symptoms develop during travel, obtain prompt medical evaluation and continue the preventive regimen until a definitive diagnosis.",
+      "source_ids": [
+        "cdc-malaria-travel-2026"
+      ],
+      "evidence_strength": "Seeking medical care and malaria diagnosis",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-malaria-travel-2026"
+      ],
+      "wilderness_specific": false
+    }
+  ],
+  "numeric_claims": [
+    {
+      "claim_id": "N01",
+      "type": "other",
+      "statement": "A properly completed yellow fever certificate becomes valid 10 days after primary vaccination and remains valid for life. Check the requirements for the actual itinerary.",
+      "source_ids": [
+        "cdc-yellow-fever-2026"
+      ],
+      "source_location": "International Certificate of Vaccination or Prophylaxis, instructions",
+      "value": "10",
+      "unit": "days",
+      "indication": "start of validity of correctly completed yellow fever certificate after primary vaccination",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-yellow-fever-2026"
+      ],
+      "verified": false
+    }
+  ],
+  "knowledge_gaps": [
+    "Destination outbreaks, entry requirements and malaria resistance can change between the planning visit and departure. Check current official destination recommendations and product-specific schedules when issuing prescriptions or certificates."
+  ]
+}

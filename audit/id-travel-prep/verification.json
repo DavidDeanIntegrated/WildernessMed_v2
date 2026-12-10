@@ -1,0 +1,21 @@
+{
+  "cost_usd": 0,
+  "criteria_evaluation": null,
+  "critical_errors": [],
+  "deterministic_overrides": [],
+  "guideline_currency_verified": true,
+  "issues": [],
+  "major_errors": [],
+  "minor_errors": [],
+  "model": "session reviewer",
+  "numeric_claims_verified": true,
+  "provider": "codex-session",
+  "publication_allowed": true,
+  "references_verified": true,
+  "request": "f41e7959fa43363938c712e82d5b5236c79c5a98f4eb69810b0ab29f9b6a90af",
+  "response_sha256": "ccd2aa32d831822e9cee3dc0f90d1d71bdf23d63deefed900e1e3f7cc61e4da3",
+  "reviewer": "codex-pretravel3-primary-independent",
+  "topic_id": "id-travel-prep",
+  "verdict": "pass",
+  "verification_matrix": null
+}

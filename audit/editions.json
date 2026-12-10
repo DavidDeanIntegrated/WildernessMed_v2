@@ -313,6 +313,17 @@
     "whole_chapter_comparisons": 30,
     "independent_comparisons": 37
   },
+  "id-travel-prep": {
+    "status": "needs_physician_review",
+    "manuscript_sha256": "f595e1a0904f2d520cc15ee3fcd1a28e4cb32e3e6de492c6762f8ed1305570cb",
+    "request": "f41e7959fa43363938c712e82d5b5236c79c5a98f4eb69810b0ab29f9b6a90af",
+    "reading": "1f9b916ef7804a80752b4e0d177ecf4bf6ed1cbcc5c79a4a561d8fc686620b03",
+    "packet_sha256": "dcd409a10abf9deeff74a897eaeb4c123c5dace42e21875f4fe597a6034d1a7e",
+    "comparisons_sha256": "fffb79ae35c8fc159f5d3c5d930a0e09bd2e11384a43ae31eaf67355772fac47",
+    "eligibility_sha256": "27c822b09c83837302970bd66d87f42ab67e9e0c4b01d4f43025fc2e8d3da9ef",
+    "whole_chapter_comparisons": 35,
+    "independent_comparisons": 30
+  },
   "lightning-injury": {
     "status": "original_publication",
     "manuscript_sha256": "6e4b653ba4aa2aafa8b0f37ea394be690961b3550df43c1458e6978d9061d01f",

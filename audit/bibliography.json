@@ -175,9 +175,17 @@
     "title": "Outbreak of Acute Gastroenteritis Among Rafters and Backpackers in the Backcountry of Grand Canyon National Park",
     "url": "https://www.cdc.gov/mmwr/volumes/71/wr/mm7138a2.htm"
   },
+  "cdc-last-minute-travel-2026": {
+    "title": "Last-Minute Travelers",
+    "url": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/last-minute-travelers.html"
+  },
   "cdc-leptospirosis-clinical": {
     "title": "Clinical Overview of Leptospirosis",
     "url": "https://www.cdc.gov/leptospirosis/hcp/clinical-overview/"
+  },
+  "cdc-malaria-travel-2026": {
+    "title": "Malaria",
+    "url": "https://www.cdc.gov/yellow-book/hcp/travel-associated-infections-diseases/malaria.html"
   },
   "cdc-mmwr-gastroenteritis-2003-physiology": {
     "title": "Managing Acute Gastroenteritis Among Children — Physiologic Basis for Using Oral Rehydration Solutions (excerpt)",
@@ -216,6 +224,10 @@
     "title": "Traveling with Children, CDC Travelers’ Health: caregiver advice on diarrhea",
     "url": "https://wwwnc.cdc.gov/travel/page/children"
   },
+  "cdc-vaccine-general-2026": {
+    "title": "Vaccination and Immunoprophylaxis—General Principles",
+    "url": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/vaccination-and-immunoprophylaxis-general-principles.html"
+  },
   "cdc-yellow-book-infants-children": {
     "title": "Traveling Safely with Infants and Children",
     "url": "https://www.cdc.gov/yellow-book/hcp/family-travel/traveling-safely-with-infants-and-children.html"
@@ -235,6 +247,10 @@
   "cdc-yellow-book-travelers-diarrhea": {
     "title": "Travelers’ Diarrhea",
     "url": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/travelers-diarrhea.html"
+  },
+  "cdc-yellow-fever-2026": {
+    "title": "CDC Yellow Book: Yellow Fever",
+    "url": "https://www.cdc.gov/yellow-book/hcp/travel-associated-infections-diseases/yellow-fever.html"
   },
   "cochrane-2015-hems-major-trauma-fulltext-abstract-and-discussion": {
     "title": "Helicopter emergency medical services for adults with major trauma (Cochrane Review 2015, CD009228.pub3; open-access repository copy) — abstract, plain-language summary and discussion (section extract)",
