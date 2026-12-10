@@ -1,0 +1,389 @@
+{
+  "topic_id": "sanitation-hygiene",
+  "generated_at": "2026-12-08T00:00:00-07:00",
+  "evidence_through": "2026-12-08",
+  "sources": [
+    {
+      "source_id": "cdc-grand-canyon-2022",
+      "type": "Outbreak field investigation",
+      "evidence_tier": 3,
+      "note": "Outbreak of Acute Gastroenteritis Among Rafters and Backpackers in the Backcountry of Grand Canyon National Park"
+    },
+    {
+      "source_id": "nps-backcountry-health",
+      "type": "Issuing authority guidance",
+      "evidence_tier": 3,
+      "note": "Backcountry Health"
+    },
+    {
+      "source_id": "nps-denali-waste",
+      "type": "Issuing authority guidance",
+      "evidence_tier": 3,
+      "note": "Leave No Trace at Denali"
+    },
+    {
+      "source_id": "nps-olympic-sanitation",
+      "type": "Issuing authority guidance",
+      "evidence_tier": 3,
+      "note": "Wilderness Sanitation and Water Treatment"
+    },
+    {
+      "source_id": "cdc-norovirus-prevention",
+      "type": "Issuing authority guidance",
+      "evidence_tier": 3,
+      "note": "How to Prevent Norovirus"
+    },
+    {
+      "source_id": "cdc-yellow-book-norovirus",
+      "type": "Issuing authority guidance",
+      "evidence_tier": 3,
+      "note": "Norovirus"
+    },
+    {
+      "source_id": "idsa-infectious-diarrhea-2017-recommendations",
+      "type": "Issuing society guidance",
+      "evidence_tier": 2,
+      "note": "2017 Infectious Diseases Society of America Clinical Practice Guidelines for the Diagnosis and Management of Infectious Diarrhea — Executive Summary and abridged Recommendations (extracted from the society's own full-text page)"
+    }
+  ],
+  "claims": [
+    {
+      "id": "S01",
+      "claim": "Wash hands with soap and water for at least 20 seconds after using the toilet and before preparing food or eating. Hand sanitizer alone is inadequate against norovirus.",
+      "category": "prevention",
+      "source_ids": [
+        "cdc-norovirus-prevention",
+        "cdc-yellow-book-norovirus"
+      ],
+      "evidence_strength": "CDC, Wash hands often; Yellow Book, Prevention",
+      "wilderness_specific": false,
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-norovirus-prevention",
+        "cdc-yellow-book-norovirus"
+      ]
+    },
+    {
+      "id": "S02",
+      "claim": "Anyone with vomiting or diarrhea from suspected norovirus should stop preparing or handling food for others and caring for others until at least 48 hours after symptoms stop.",
+      "category": "prevention",
+      "source_ids": [
+        "cdc-norovirus-prevention"
+      ],
+      "evidence_strength": "When you are sick",
+      "wilderness_specific": false,
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-norovirus-prevention"
+      ]
+    },
+    {
+      "id": "S03",
+      "claim": "Check the waste rules for the specific route before leaving. Use toilets where provided. Carry the required pack-out system where burial is prohibited.",
+      "category": "prevention",
+      "source_ids": [
+        "nps-backcountry-health",
+        "nps-denali-waste",
+        "nps-olympic-sanitation"
+      ],
+      "evidence_strength": "Bathroom basics; Denali, Dispose of waste properly; Olympic, Waste disposal on Mount Olympus",
+      "wilderness_specific": true,
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "nps-backcountry-health",
+        "nps-denali-waste",
+        "nps-olympic-sanitation"
+      ]
+    },
+    {
+      "id": "S04",
+      "claim": "During a suspected outbreak, separate ill and well people when feasible, reinforce handwashing, protect drinking water and report cases promptly through the local reporting system.",
+      "category": "prevention",
+      "source_ids": [
+        "cdc-grand-canyon-2022"
+      ],
+      "evidence_strength": "Public health response, outbreak control and reporting",
+      "wilderness_specific": true,
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-grand-canyon-2022"
+      ]
+    },
+    {
+      "id": "S05",
+      "claim": "For a personal backcountry trip, choose food that does not need refrigeration, keep it sealed and store it apart from fuel, cleaning supplies, garbage and human waste.",
+      "category": "prevention",
+      "source_ids": [
+        "nps-backcountry-health"
+      ],
+      "evidence_strength": "Food safety",
+      "wilderness_specific": true,
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "nps-backcountry-health"
+      ]
+    },
+    {
+      "id": "S06",
+      "claim": "After vomiting or diarrhea, wear gloves. Wipe the entire affected area with paper towels, bag the waste, then disinfect the whole area immediately with a product effective against norovirus. Follow its label.",
+      "category": "prevention",
+      "source_ids": [
+        "cdc-norovirus-prevention",
+        "cdc-yellow-book-norovirus"
+      ],
+      "evidence_strength": "Clean and disinfect surfaces",
+      "wilderness_specific": false,
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-norovirus-prevention",
+        "cdc-yellow-book-norovirus"
+      ]
+    },
+    {
+      "id": "S07",
+      "claim": "Store treated drinking water in clean containers and use potable water to rinse dishes and utensils.",
+      "category": "prevention",
+      "source_ids": [
+        "nps-backcountry-health"
+      ],
+      "evidence_strength": "Clean drinking water and Food safety",
+      "wilderness_specific": true,
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "nps-backcountry-health"
+      ]
+    },
+    {
+      "id": "S08",
+      "claim": "At Olympic, keep soap out of lakes and streams, strain dishwater and pack out the food particles.",
+      "category": "prevention",
+      "source_ids": [
+        "nps-olympic-sanitation"
+      ],
+      "evidence_strength": "Washing",
+      "wilderness_specific": true,
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "nps-olympic-sanitation"
+      ]
+    },
+    {
+      "id": "S09",
+      "claim": "Assess fluid losses and the ability to maintain hydration. Young children and older or immunocompromised participants with gastroenteritis can require medical care for dehydration.",
+      "category": "diagnosis",
+      "source_ids": [
+        "cdc-yellow-book-norovirus"
+      ],
+      "evidence_strength": "Clinical presentation and treatment",
+      "wilderness_specific": false,
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-yellow-book-norovirus"
+      ]
+    },
+    {
+      "id": "S10",
+      "claim": "For a Grand Canyon river launch, screen participants for acute gastroenteritis symptoms before departure and exclude ill participants from the launch.",
+      "category": "prevention",
+      "source_ids": [
+        "cdc-grand-canyon-2022"
+      ],
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-grand-canyon-2022"
+      ],
+      "confidence": "moderate",
+      "evidence_strength": "Prevention and control of future outbreaks; prelaunch screening",
+      "wilderness_specific": true
+    },
+    {
+      "id": "S11",
+      "claim": "Choose an EPA-registered product effective against norovirus and follow its label, or use CDC’s recommended bleach solution. For bleach, allow at least 5 minutes of contact.",
+      "category": "prevention",
+      "source_ids": [
+        "cdc-norovirus-prevention"
+      ],
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-norovirus-prevention"
+      ],
+      "confidence": "moderate",
+      "evidence_strength": "Clean and disinfect surfaces",
+      "wilderness_specific": false
+    },
+    {
+      "id": "S12",
+      "claim": "When the disinfectant has had the required contact time, clean the whole area again with soap and hot water. Remove waste, launder soiled items and wash hands.",
+      "category": "prevention",
+      "source_ids": [
+        "cdc-norovirus-prevention"
+      ],
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-norovirus-prevention"
+      ],
+      "confidence": "moderate",
+      "evidence_strength": "Clean and disinfect surfaces",
+      "wilderness_specific": false
+    },
+    {
+      "id": "S13",
+      "claim": "For acute diarrhea with severe dehydration, shock, altered mental status with ORS failure, or ileus, IDSA recommends isotonic IV fluid.",
+      "category": "prevention",
+      "source_ids": [
+        "idsa-infectious-diarrhea-2017-recommendations"
+      ],
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "idsa-infectious-diarrhea-2017-recommendations"
+      ],
+      "confidence": "moderate",
+      "evidence_strength": "Recommendation 41, fluid and nutritional management",
+      "wilderness_specific": false
+    },
+    {
+      "id": "S14",
+      "claim": "At Olympic, wash dishes, clothing and the body at least 200 feet from campsites and water sources. Dispose of soapy water 200 feet from lakes and streams.",
+      "category": "prevention",
+      "source_ids": [
+        "nps-olympic-sanitation"
+      ],
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "nps-olympic-sanitation"
+      ],
+      "confidence": "moderate",
+      "evidence_strength": "Washing and wastewater",
+      "wilderness_specific": true
+    },
+    {
+      "id": "S15",
+      "claim": "Use reduced-osmolarity ORS as first-line treatment for infants, children and adults with mild or moderate dehydration due to acute diarrhea.",
+      "source_ids": [
+        "idsa-infectious-diarrhea-2017-recommendations"
+      ],
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "idsa-infectious-diarrhea-2017-recommendations"
+      ],
+      "evidence_strength": "Recommendation 39",
+      "confidence": "high",
+      "category": "treatment",
+      "wilderness_specific": false
+    },
+    {
+      "id": "S16",
+      "claim": "Clean and sanitize kitchen equipment and food-contact surfaces routinely, particularly after handling shellfish. Discard food that may have been contaminated with norovirus.",
+      "source_ids": [
+        "cdc-norovirus-prevention"
+      ],
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-norovirus-prevention"
+      ],
+      "evidence_strength": "Preparing and handling food safely",
+      "confidence": "high",
+      "category": "prevention",
+      "wilderness_specific": false
+    },
+    {
+      "id": "S17",
+      "claim": "Immediately remove and wash soiled clothes and linens, wearing gloves and handling the items without shaking. Use detergent and hot water on the longest available cycle. Machine dry on the highest heat setting.",
+      "source_ids": [
+        "cdc-norovirus-prevention"
+      ],
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-norovirus-prevention"
+      ],
+      "evidence_strength": "Wash laundry well",
+      "confidence": "high",
+      "category": "prevention",
+      "wilderness_specific": false
+    }
+  ],
+  "numeric_claims": [
+    {
+      "claim_id": "N01",
+      "type": "duration",
+      "statement": "Wash hands with soap and water for at least 20 seconds after using the toilet and before preparing food or eating. Hand sanitizer alone is inadequate against norovirus.",
+      "source_ids": [
+        "cdc-norovirus-prevention",
+        "cdc-yellow-book-norovirus"
+      ],
+      "source_location": "CDC, Wash hands often; Yellow Book, Prevention",
+      "value": "20",
+      "unit": "seconds",
+      "indication": "Norovirus prevention",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-norovirus-prevention",
+        "cdc-yellow-book-norovirus"
+      ],
+      "verified": false
+    },
+    {
+      "claim_id": "N02",
+      "type": "duration",
+      "statement": "Anyone with vomiting or diarrhea from suspected norovirus should stop preparing or handling food for others and caring for others until at least 48 hours after symptoms stop.",
+      "source_ids": [
+        "cdc-norovirus-prevention"
+      ],
+      "source_location": "When you are sick",
+      "value": "48",
+      "unit": "hours",
+      "indication": "Norovirus prevention",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-norovirus-prevention"
+      ],
+      "verified": false
+    },
+    {
+      "claim_id": "N03",
+      "type": "other",
+      "statement": "Choose an EPA-registered product effective against norovirus and follow its label, or use CDC’s recommended bleach solution. For bleach, allow at least 5 minutes of contact.",
+      "source_ids": [
+        "cdc-norovirus-prevention"
+      ],
+      "source_location": "Clean and disinfect surfaces",
+      "value": "5",
+      "unit": "minutes",
+      "indication": "Choose an EPA-registered product effective against norovirus and follow its label, or use CDC’s recommended bleach solution. For bleach, allow at least 5 minutes of contact.",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-norovirus-prevention"
+      ],
+      "verified": false
+    },
+    {
+      "claim_id": "N04",
+      "type": "other",
+      "statement": "At Olympic, wash dishes, clothing and the body at least 200 feet from campsites and water sources. Dispose of soapy water 200 feet from lakes and streams.",
+      "source_ids": [
+        "nps-olympic-sanitation"
+      ],
+      "source_location": "Washing and wastewater",
+      "value": "200",
+      "unit": "feet",
+      "indication": "At Olympic, wash dishes, clothing and the body at least 200 feet from campsites and water sources. Dispose of soapy water 200 feet from lakes and streams.",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "nps-olympic-sanitation"
+      ],
+      "verified": false
+    }
+  ],
+  "knowledge_gaps": [
+    "An observed cluster does not identify a unique source or establish that every affected participant had the same pathogen. Camp waste requirements vary by location."
+  ]
+}

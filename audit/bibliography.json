@@ -16,9 +16,17 @@
     "title": "Water Treatment Options When Hiking, Camping or Traveling",
     "url": "https://www.cdc.gov/drinking-water/prevention/water-treatment-hiking-camping-traveling.html"
   },
+  "cdc-grand-canyon-2022": {
+    "title": "Outbreak of Acute Gastroenteritis Among Rafters and Backpackers in the Backcountry of Grand Canyon National Park",
+    "url": "https://www.cdc.gov/mmwr/volumes/71/wr/mm7138a2.htm"
+  },
   "cdc-leptospirosis-clinical": {
     "title": "Clinical Overview of Leptospirosis",
     "url": "https://www.cdc.gov/leptospirosis/hcp/clinical-overview/"
+  },
+  "cdc-norovirus-prevention": {
+    "title": "How to Prevent Norovirus",
+    "url": "https://www.cdc.gov/norovirus/prevention/index.html"
   },
   "cdc-schistosomiasis": {
     "title": "Schistosomiasis, CDC Yellow Book",
@@ -27,6 +35,10 @@
   "cdc-yellow-book-leptospirosis": {
     "title": "Leptospirosis, CDC Yellow Book",
     "url": "https://www.cdc.gov/yellow-book/hcp/travel-associated-infections-diseases/leptospirosis.html"
+  },
+  "cdc-yellow-book-norovirus": {
+    "title": "Norovirus",
+    "url": "https://www.cdc.gov/yellow-book/hcp/travel-associated-infections-diseases/norovirus.html"
   },
   "doi-10-1001-jamadermatol-2018-3465": {
     "title": "Evaluation of Prevention Interventions for Taxane-Induced Dermatologic Adverse Events: A Systematic Review",
@@ -4447,6 +4459,18 @@
     "artifact": {
       "completeness": "full_text"
     }
+  },
+  "nps-backcountry-health": {
+    "title": "Backcountry Health",
+    "url": "https://www.nps.gov/subjects/healthandsafety/backcountry-health.htm"
+  },
+  "nps-denali-waste": {
+    "title": "Leave No Trace at Denali",
+    "url": "https://www.nps.gov/dena/planyourvisit/leavenotrace.htm"
+  },
+  "nps-olympic-sanitation": {
+    "title": "Wilderness Sanitation and Water Treatment",
+    "url": "https://www.nps.gov/olym/planyourvisit/wilderness-sanitation.htm"
   },
   "philhealth-leptospirosis": {
     "title": "Philippine clinical guidance on leptospirosis",

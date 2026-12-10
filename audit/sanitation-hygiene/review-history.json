@@ -1,0 +1,196 @@
+[
+  {
+    "revision": "v1",
+    "request": "49fbcb5a569eec5abfd22b098f45c54a1c3aad7cc6273ed87ea22cade4d9dc72",
+    "manuscript_sha256": "942ae3027539d8a6bb36d1f51496a70393df8b22801cb4b89d058de3e60394e1",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "a29c47f6985c3f48ba45f2451023e5f978e38f0e48bede7aa783febd711044d0",
+      "comparisons": 74,
+      "verdict": "fail",
+      "findings": [
+        {
+          "issue_id": "I01",
+          "severity": "critical",
+          "finding_class": "unsupported_recommendation",
+          "location": "Hands, wastewater and human waste / final potable reserve"
+        },
+        {
+          "issue_id": "I02",
+          "severity": "critical",
+          "finding_class": "unsupported_recommendation",
+          "location": "A cluster of vomiting on the third evening / transport decision"
+        },
+        {
+          "issue_id": "I03",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "Pack for the whole trip / kitchen surfaces"
+        },
+        {
+          "issue_id": "I04",
+          "severity": "minor",
+          "finding_class": "factual_error",
+          "location": "Hands, wastewater and human waste / composting toilets"
+        },
+        {
+          "issue_id": "I05",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "Hands, wastewater and human waste / Olympic washing site"
+        },
+        {
+          "issue_id": "I06",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "A cluster of vomiting on the third evening / cleanup"
+        },
+        {
+          "issue_id": "I07",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "A cluster of vomiting on the third evening / linens"
+        },
+        {
+          "issue_id": "I08",
+          "severity": "major",
+          "finding_class": "omitted_contraindication",
+          "location": "clinical_summary/E01/immediate_actions; 30-Second Field Summary / Before departure; narrative"
+        }
+      ]
+    },
+    "independent": {
+      "response_sha256": "43fdeb0900a1d9e869c295cae82338af95c4d25b0e85b1b7af27ac655e6ed7e2",
+      "comparisons": 25,
+      "open_instructions": [
+        {
+          "id": "food-contact",
+          "outcome": "contradicted",
+          "candidate_quote": "Routinely clean kitchen utensils and food-contact surfaces."
+        },
+        {
+          "id": "last-water",
+          "outcome": "contradicted",
+          "candidate_quote": "Allocate soap and clean water before allocating the final potable reserve solely to drinking. If a group cannot supply its basic hygiene and drinking needs, revise the route or resupply plan. This is an operational decision for the trip leader."
+        },
+        {
+          "id": "toilet-paper",
+          "outcome": "contradicted",
+          "candidate_quote": "Toilet paper, diapers and menstrual products also need a disposal plan. Do not put these hygiene products in a composting toilet."
+        },
+        {
+          "id": "olympic-washing",
+          "outcome": "contradicted",
+          "candidate_quote": "At Olympic, keep soap out of lakes and streams. Carry wash water away from the source, strain dishwater and pack out food particles."
+        },
+        {
+          "id": "transport",
+          "outcome": "unresolved",
+          "candidate_quote": "A participant who cannot maintain intake or is deteriorating needs prompt medical assessment and a transport decision based on severity, available treatment, and distance."
+        },
+        {
+          "id": "spill-cleanup",
+          "outcome": "contradicted",
+          "candidate_quote": "After vomiting or diarrhea, wear gloves, remove visible contamination, bag the waste and disinfect the entire affected area promptly with a product effective against norovirus. Follow its label. [@cdc-norovirus-prevention] [@cdc-yellow-book-norovirus] Use a disinfectant registered for norovirus where available, following the required contact time and surface instructions. CDC also describes a bleach option for environmental surfaces. Drinking-water disinfection and environmental cleanup have different concentrations and uses."
+        },
+        {
+          "id": "laundry",
+          "outcome": "contradicted",
+          "candidate_quote": "Pack contaminated linens without shaking them and arrange proper laundering. Wash hands after removing gloves and cleanup."
+        }
+      ]
+    }
+  },
+  {
+    "revision": "v2",
+    "request": "bf3714ddfe9f6db75b878d756b62bf860d4c451e6d50c625c75a5bb674c52838",
+    "manuscript_sha256": "a3b204367d17866fe500642ade8aea10eb85bf422711ea16e5cb62720e5371d8",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "35153c9c240e385e0ce0f8947a04235d7bfc4ed00a35811fa6bacd7ed4c967ab",
+      "comparisons": 32,
+      "verdict": "fail",
+      "findings": [
+        {
+          "issue_id": "I01",
+          "severity": "critical",
+          "finding_class": "unsupported_recommendation",
+          "location": "A cluster of vomiting on the third evening / oral rehydration"
+        },
+        {
+          "issue_id": "I02",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "packet/S13/recommendation"
+        },
+        {
+          "issue_id": "I03",
+          "severity": "critical",
+          "finding_class": "unsupported_recommendation",
+          "location": "Pack for the whole trip / food-contact surfaces and food disposal"
+        },
+        {
+          "issue_id": "I04",
+          "severity": "critical",
+          "finding_class": "unsupported_recommendation",
+          "location": "Hands, wastewater and human waste / projected water shortfall"
+        },
+        {
+          "issue_id": "I05",
+          "severity": "critical",
+          "finding_class": "unsupported_recommendation",
+          "location": "A cluster of vomiting on the third evening / laundry"
+        },
+        {
+          "issue_id": "I06",
+          "severity": "minor",
+          "finding_class": "citation_placement_unambiguous",
+          "location": "Pack for the whole trip / treated water"
+        }
+      ]
+    },
+    "independent": {
+      "response_sha256": "9036667d5291fe85256c7f3b34df47bed6a1ca752aaab42aa33278ea068983c6",
+      "comparisons": 41,
+      "open_instructions": [
+        {
+          "id": "water-budget",
+          "outcome": "unresolved",
+          "candidate_quote": "Budget soap and clean water for handwashing while planning drinking-water supplies. If the projected stock cannot cover both, shorten the dry leg or arrange resupply while options remain. A patient who develops dehydration changes that calculation."
+        },
+        {
+          "id": "cohort-setup",
+          "outcome": "unresolved",
+          "candidate_quote": "Reduce unnecessary interaction with other parties, arrange a well person to handle food and provide a separate toilet area for ill participants when the local setup permits. Preserve access to care and observation for someone who is separated from the group."
+        },
+        {
+          "id": "initial-cleanup",
+          "outcome": "contradicted",
+          "candidate_quote": "After vomiting or diarrhea, wear gloves, remove visible contamination, bag the waste and disinfect the entire affected area promptly with a product effective against norovirus. Follow its label."
+        },
+        {
+          "id": "laundry-remote",
+          "outcome": "unresolved",
+          "candidate_quote": "If a remote camp lacks a washer, contain soiled items until laundering is possible. This field contingency limits handling during transport. Wash hands with soap and water after removing gloves."
+        }
+      ]
+    }
+  },
+  {
+    "revision": "v3",
+    "request": "32405e1546ac403740f91a30db99c9be29dcabf8edcd463373632907cfd85ca6",
+    "manuscript_sha256": "77dbb4761c0f4af3256c7fc35ca6b998275b81d4f804b8c5f992445a399a8f57",
+    "published_version": true,
+    "primary": {
+      "response_sha256": "d58d9f8669f4c08a4384a8a0def9c96e3c00f4286c4d433940e3f450704ee468",
+      "comparisons": 32,
+      "verdict": "pass",
+      "findings": []
+    },
+    "independent": {
+      "response_sha256": "461d3a204addff616fd399ba192c4063a24f5c606baf3580130396e21447d182",
+      "comparisons": 46,
+      "open_instructions": []
+    }
+  }
+]

@@ -276,6 +276,17 @@
       "knowledge/published/risk-assessment/verification.json": "ec014ef1d81a3af2bcdb4ad03bfe46b7366fe3eb17be7a57c0ca6ce311c28781"
     }
   },
+  "sanitation-hygiene": {
+    "status": "needs_physician_review",
+    "manuscript_sha256": "77dbb4761c0f4af3256c7fc35ca6b998275b81d4f804b8c5f992445a399a8f57",
+    "request": "32405e1546ac403740f91a30db99c9be29dcabf8edcd463373632907cfd85ca6",
+    "reading": "01f149c7aeea9e7984727dec94142640f4b22ba1e0acf404f86c05a925efa8ac",
+    "packet_sha256": "88d8d940ac542beb8bc4f89ab419e3505330adbcc3106ec86eca8e69251b0602",
+    "comparisons_sha256": "1228f17998ac44a39b615c33ed41b3a13f9762d7b1db90da8c67cb4a770b4a70",
+    "eligibility_sha256": "6b48f72e4bd331fd89f66ce9ea08400e3f3a72136d6f1d9684edd175dee23ea8",
+    "whole_chapter_comparisons": 32,
+    "independent_comparisons": 46
+  },
   "thermoregulation": {
     "status": "original_publication",
     "manuscript_sha256": "508fe37eeed1b757c38bef44600ff82a313c9b72f75a2b95d11643c6bcc98a4a",

@@ -1,0 +1,15 @@
+{
+  "binding_kind": "direct_evaluation",
+  "candidate_bytes_sha256": "77dbb4761c0f4af3256c7fc35ca6b998275b81d4f804b8c5f992445a399a8f57",
+  "candidate_identity_sha256": "ddad6f50da5f7e06c8f656e485a315b70f4b30d23d826d8c4fd436e71fd54e81",
+  "evaluation_input_sha256": "4f035f1435d632fa2bb11ba8a9ce4dcf3ddc36ce0d245e5b153bf9ee04474555",
+  "evaluation_run": "codex-local/32405e1546ac403740f91a30db99c9be29dcabf8edcd463373632907cfd85ca6/d58d9f8669f4c08a4384a8a0def9c96e3c00f4286c4d433940e3f450704ee468/461d3a204addff616fd399ba192c4063a24f5c606baf3580130396e21447d182",
+  "evidence_packet_sha256": "88d8d940ac542beb8bc4f89ab419e3505330adbcc3106ec86eca8e69251b0602",
+  "record": "verification pair binding",
+  "schema_version": 2,
+  "source_binding_sha256": null,
+  "source_verification_sha256": null,
+  "topic_id": "sanitation-hygiene",
+  "verification_context_id": null,
+  "verification_sha256": "9ff3eed921a4d0f93526ea0779f66fb7ff126e657c8bad2eaea12249574958eb"
+}

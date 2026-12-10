@@ -1,0 +1,21 @@
+{
+  "cost_usd": 0,
+  "criteria_evaluation": null,
+  "critical_errors": [],
+  "deterministic_overrides": [],
+  "guideline_currency_verified": true,
+  "issues": [],
+  "major_errors": [],
+  "minor_errors": [],
+  "model": "session reviewer",
+  "numeric_claims_verified": true,
+  "provider": "codex-session",
+  "publication_allowed": true,
+  "references_verified": true,
+  "request": "32405e1546ac403740f91a30db99c9be29dcabf8edcd463373632907cfd85ca6",
+  "response_sha256": "d58d9f8669f4c08a4384a8a0def9c96e3c00f4286c4d433940e3f450704ee468",
+  "reviewer": "fresh-primary-90cdcfd3-9457-4d25-8bff-4c712a1bca85",
+  "topic_id": "sanitation-hygiene",
+  "verdict": "pass",
+  "verification_matrix": null
+}

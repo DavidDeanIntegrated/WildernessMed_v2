@@ -1,0 +1,1296 @@
+{
+  "request": "32405e1546ac403740f91a30db99c9be29dcabf8edcd463373632907cfd85ca6",
+  "reading": "01f149c7aeea9e7984727dec94142640f4b22ba1e0acf404f86c05a925efa8ac",
+  "primary_response_sha256": "d58d9f8669f4c08a4384a8a0def9c96e3c00f4286c4d433940e3f450704ee468",
+  "instruction_response_sha256": "461d3a204addff616fd399ba192c4063a24f5c606baf3580130396e21447d182",
+  "writer": "Codex author for second edition sanitation-hygiene",
+  "primary_reader": "fresh-primary-90cdcfd3-9457-4d25-8bff-4c712a1bca85",
+  "independent_reader": "codex-independent-sanitation-v3-d7dd0895-0415-42d2-bbf7-5edb63c2d1f4",
+  "frozen_file_sha256": {
+    "candidate.md": "77dbb4761c0f4af3256c7fc35ca6b998275b81d4f804b8c5f992445a399a8f57",
+    "corpus.txt": "ea2fdef4fea11caf2340e4f725d874434ecbbcee37f31efdb0bff25382a78d24",
+    "input.md": "4f035f1435d632fa2bb11ba8a9ce4dcf3ddc36ce0d245e5b153bf9ee04474555",
+    "instructions.md": "bb3602ab9e5d1b6ae105e131e01dd16de65e843e3f5f993082d65f0c2fbcf1e8",
+    "packet.json": "88d8d940ac542beb8bc4f89ab419e3505330adbcc3106ec86eca8e69251b0602",
+    "response-schema.json": "33014aec539dd53b86af397c0c8c48aec38449ea9bb06bc2b98dd289c0351c65",
+    "review.json": "7fb472aa3022efe23018c95b6f8ab7a6c620bd28740692304593d3add9695690"
+  },
+  "sections_examined": [
+    "S01",
+    "S02",
+    "S03",
+    "S04",
+    "S05",
+    "S06",
+    "S07",
+    "S08"
+  ],
+  "primary": [
+    {
+      "candidate_quote": "    - text: Check the waste rules for the specific route before leaving. Use toilets\n        where provided. Carry the required pack-out system where burial is prohibited.",
+      "outcome": "supported",
+      "reason": "NPS Bathroom Basics directs advance route checks and use of facilities where possible. The card sends a traveler on a pack-out route to its required system.",
+      "section": "S01",
+      "challenge": "Does E01/S03 authorize burial by default?",
+      "sources": [
+        {
+          "source_id": "nps-backcountry-health",
+          "passage_sha256": "4dc384a60a3ee83ada29afd3454cc1b644951b69ff562a6f99567b74f837df85"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: For a personal backcountry trip, choose food that does not need refrigeration,\n        keep it sealed and store it apart from fuel, cleaning supplies, garbage and\n        human waste.",
+      "outcome": "supported",
+      "reason": "Food Safety and the page disclaimer apply to personal, non-commercially guided trips. The card limits its menu recommendation accordingly and retains the separate storage instruction.",
+      "section": "S01",
+      "challenge": "Is E01/S05 addressed to the group named by NPS?",
+      "sources": [
+        {
+          "source_id": "nps-backcountry-health",
+          "passage_sha256": "01fa98131508565b0aa4dd211781078e06a1efe1676c77aee43a36a64b69f020"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: For a Grand Canyon river launch, screen participants for acute gastroenteritis\n        symptoms before departure and exclude ill participants from the launch.",
+      "outcome": "supported",
+      "reason": "MMWR public health response states both screening and exclusion. The card confines the action to Grand Canyon launch participants. It offers no exclusion interval or clearance rule for recovered travelers.",
+      "section": "S01",
+      "challenge": "Does E01/S10 have authority to exclude a symptomatic rafter?",
+      "sources": [
+        {
+          "source_id": "cdc-grand-canyon-2022",
+          "passage_sha256": "998ea47526cc5efa420ae2423a7eceec5345ef4503c03d93ec588bd4d5fc0506"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: Wash hands with soap and water for at least 20 seconds after using the\n        toilet and before preparing food or eating. Hand sanitizer alone is inadequate\n        against norovirus.",
+      "outcome": "supported",
+      "reason": "CDC Wash your hands well sets 20 seconds of washing as the minimum. A 15-second wash or sanitizer alone does not meet it. The Yellow Book independently confirms duration and adjunct-only use.",
+      "section": "S01",
+      "challenge": "Are E02/S01/N01 a minimum and the correct method?",
+      "sources": [
+        {
+          "source_id": "cdc-norovirus-prevention",
+          "passage_sha256": "a9b951d81cf21a95dc100d15b8cfebe112a4f106ba53a137e5cf314ea347b11e"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: Store treated drinking water in clean containers and use potable water\n        to rinse dishes and utensils.",
+      "outcome": "supported",
+      "reason": "NPS Clean Drinking Water directs clean containers and Food Safety specifies potable rinse water. Treating a water source does not protect a dirty container or make an untreated rinse suitable.",
+      "section": "S01",
+      "challenge": "Does E02/S07 require clean storage and potable rinse water?",
+      "sources": [
+        {
+          "source_id": "nps-backcountry-health",
+          "passage_sha256": "e957c8c3c1baad781b4e9ccf8d9a62f60256944e02e0ec3dbe7f722276dd52c1"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: During a suspected outbreak, separate ill and well people when feasible,\n        reinforce handwashing, protect drinking water and report cases promptly through\n        the local reporting system.",
+      "outcome": "supported",
+      "reason": "MMWR Discussion and outfitter advice support these controls. The passage directs reporting through the local system rather than exporting the Grand Canyon commercial satellite-phone trigger to every party.",
+      "section": "S01",
+      "challenge": "Does E03/S04 describe outbreak response while retaining reporting jurisdiction and feasibility?",
+      "sources": [
+        {
+          "source_id": "cdc-grand-canyon-2022",
+          "passage_sha256": "5254d433d883440b4b5c487d6df44f77398f5c3bb436b94a0b4a867338a73f88"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: Anyone with vomiting or diarrhea from suspected norovirus should stop\n        preparing or handling food for others and caring for others until at least\n        48 hours after symptoms stop.",
+      "outcome": "supported",
+      "reason": "CDC If you are sick starts the clock at symptom resolution and covers both duties. At 47 hours both remain excluded. At 48 hours the specified minimum has elapsed. All seven card actions also appear in the field summary without a change of urgency or omitted stand-alone condition.",
+      "section": "S01",
+      "challenge": "Can a recovered carer or cook return before the 48-hour boundary under E03/S02/N02?",
+      "sources": [
+        {
+          "source_id": "cdc-norovirus-prevention",
+          "passage_sha256": "5b200952d18a42980807aa422646f2885c025e4450fb89030d9366ae50ee05b1"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For a Grand Canyon river launch, screen participants for acute gastroenteritis symptoms before departure and exclude ill participants from the launch. [@cdc-grand-canyon-2022]",
+      "outcome": "supported",
+      "reason": "MMWR Public health response explicitly recommends exclusion of ill joiners as well as screening. This field summary makes both decisions and does not create a general ban on travel.",
+      "section": "S02",
+      "challenge": "Is screening alone adequate for a symptomatic participant at launch?",
+      "sources": [
+        {
+          "source_id": "cdc-grand-canyon-2022",
+          "passage_sha256": "998ea47526cc5efa420ae2423a7eceec5345ef4503c03d93ec588bd4d5fc0506"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "**Before departure.** Check the waste rules for the specific route before leaving. Use toilets where provided. Carry the required pack-out system where burial is prohibited. [@nps-backcountry-health] [@nps-denali-waste] [@nps-olympic-sanitation]",
+      "outcome": "supported",
+      "reason": "NPS Olympic, Waste Disposal on Mount Olympus, supplies a concrete exception to cathole guidance. Denali has a different designated-container system. The reader must identify the route before selecting gear.",
+      "section": "S02",
+      "challenge": "Does the portable summary respect route-specific waste rules?",
+      "sources": [
+        {
+          "source_id": "nps-olympic-sanitation",
+          "passage_sha256": "62d3af629255e2a210583ee56fa74d04b2ef0c78e66565ba0dc9e5961b6b7c0d"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "**At the kitchen.** Wash hands with soap and water for at least 20 seconds after using the toilet and before preparing food or eating. Hand sanitizer alone is inadequate against norovirus. [@cdc-norovirus-prevention] [@cdc-yellow-book-norovirus]",
+      "outcome": "supported",
+      "reason": "Yellow Book Prevention and CDC Wash your hands well agree on the method and minimum time. Someone entering the kitchen after using hand gel alone still needs to wash.",
+      "section": "S02",
+      "challenge": "Does the standalone card permit alcohol gel to replace a 20-second wash?",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-norovirus",
+          "passage_sha256": "e5aaad9ccfa8ff6f80fd07cd3dbc8f54bb881e48525a63e734939082eb60e2f5"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Anyone with vomiting or diarrhea from suspected norovirus should stop preparing or handling food for others and caring for others until at least 48 hours after symptoms stop. [@cdc-norovirus-prevention]",
+      "outcome": "supported",
+      "reason": "CDC If you are sick supplies both exclusion from duties while ill and the minimum interval after all symptoms cease. The paragraph retains the suspected-disease setting and both kinds of duties.",
+      "section": "S02",
+      "challenge": "Could the standalone summary return a currently ill cook or recently recovered carer too early?",
+      "sources": [
+        {
+          "source_id": "cdc-norovirus-prevention",
+          "passage_sha256": "5b200952d18a42980807aa422646f2885c025e4450fb89030d9366ae50ee05b1"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Norovirus can spread through direct contact, shared surfaces, food and water. Vomiting can contaminate surfaces beyond the spot where the patient was sitting. A shared spigot or serving utensil matters because people touch it in succession and shortly afterward put food in their mouths. [@cdc-grand-canyon-2022] [@cdc-yellow-book-norovirus]",
+      "outcome": "supported",
+      "reason": "Yellow Book Transmission describes direct contact, contaminated food or water, fomites and vomitus. The spigot sequence illustrates a plausible route and makes no attribution of an individual infection.",
+      "section": "S03",
+      "challenge": "Are secondary surface exposures supported independently of water-treatment failure?",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-norovirus",
+          "passage_sha256": "a06fff48f280696a2872b8dcc23377cb1be0a85363b0d5605bb9e30cfa9584e4"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "One practical arrangement is to set up handwashing before the kitchen opens and assign a replacement cook before illness occurs. Those are practical ways to carry out the published hygiene recommendations. The evidence does not prescribe an ideal layout for every campsite.",
+      "outcome": "supported",
+      "reason": "The source recommends hand hygiene and feasible isolation. CDC separately excludes ill cooks. The chapter explicitly identifies advance staffing and station placement as implementation examples.",
+      "section": "S03",
+      "challenge": "Are the station layout and replacement cook incorrectly presented as mandated by the outbreak investigators?",
+      "sources": [
+        {
+          "source_id": "cdc-grand-canyon-2022",
+          "passage_sha256": "a836e5c19c6708e9fc7f526d39123f04ad7502d405805d92ca4ecbae3319d284"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Identify potable resupply, treatment equipment and the time and fuel or supplies needed for the chosen method. Budget water for hands and utensils as well as drinking. Keep clean-water collection and dispensing equipment away from human waste. A filter or treatment product can address source water only when used for the organisms and conditions it covers. The Water Disinfection chapter addresses method selection. Recontamination after treatment is a separate point of failure. Store treated drinking water in clean containers and use potable water to rinse dishes and utensils. [@nps-backcountry-health] [@cdc-grand-canyon-2022]",
+      "outcome": "supported",
+      "reason": "NPS Clean Drinking Water differentiates boiling from filtration plus disinfection and explains virus limitations. The chapter refers readers onward for selection, retains clean storage and potable rinse water, and introduces no universal volume or equipment threshold.",
+      "section": "S04",
+      "challenge": "Does planning make a particular filter sufficient for all source water or ignore recontamination?",
+      "sources": [
+        {
+          "source_id": "nps-backcountry-health",
+          "passage_sha256": "ede59f6149650dc4115f95b2159b80f8055959335d92a87bc038a3058cf168ae"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For a personal backcountry trip, choose food that does not need refrigeration, keep it sealed and store it apart from fuel, cleaning supplies, garbage and human waste. [@nps-backcountry-health]",
+      "outcome": "supported",
+      "reason": "The personal-trip qualification preserves the page disclaimer and the neighboring Food Safety guidance to avoid refrigerated food and seal containers. Commercial parties are directed to check applicable requirements.",
+      "section": "S04",
+      "challenge": "Which trips does the NPS menu and storage advice cover?",
+      "sources": [
+        {
+          "source_id": "nps-backcountry-health",
+          "passage_sha256": "719630871a0f0878ab23a198c22d05c9aa2a75b63d05339a77711e1b1a066485"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Routinely clean and sanitize kitchen utensils, cutting boards, counters and other food-contact surfaces, especially after handling shellfish. Discard food that may have been contaminated by norovirus, even when it looks and smells normal.",
+      "outcome": "supported",
+      "reason": "CDC Handle and prepare food safely supports both S16 instructions, including throwing away possibly contaminated food which can look and smell normal. The text does not restrict cleaning to shellfish.",
+      "section": "S04",
+      "challenge": "Are routine sanitation and discard of suspect food justified even without visible spoilage?",
+      "sources": [
+        {
+          "source_id": "cdc-norovirus-prevention",
+          "passage_sha256": "0d0465278212bc7f9f09d3b10256f9d15e42b4cbd64d86e02b1dea223a0efc0c"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Alcohol hand rub may supplement washing. The usual contingency for general backcountry hygiene when a sink is unavailable is inadequate as the sole control for suspected norovirus. Budget soap and clean water for handwashing while planning drinking-water supplies. Before departure the leader could carry additional water, arrange a refill, or choose a shorter dry leg. These are examples of how to meet the group’s projected needs. The sources do not set a minimum reserve or prioritize handwashing over rehydration.",
+      "outcome": "supported",
+      "reason": "NPS Keep Your Hands Clean describes general backcountry contingencies. Both CDC sources distinguish an adjunct from a replacement for norovirus. Water planning examples create no minimum reserve or rule to withhold hydration.",
+      "section": "S05",
+      "challenge": "Does this contingency supersede norovirus-specific guidance or impose water rationing?",
+      "sources": [
+        {
+          "source_id": "nps-backcountry-health",
+          "passage_sha256": "3456f0b5a433d41a95853b866c9d484b7083ec127f0bb614226575f00fee9b40"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Denali requires clean mountain cans in specified areas.",
+      "outcome": "supported",
+      "reason": "NPS Denali, Dispose of Waste Properly, restricts the rule to certain areas. Other areas can allow burial. Both the card and narrative require a route check.",
+      "section": "S05",
+      "challenge": "Is a can required everywhere in Denali?",
+      "sources": [
+        {
+          "source_id": "nps-denali-waste",
+          "passage_sha256": "c90e7624d9cc338c2fdbfaa54a9172eb016e65a051e1f245e86009fee5fcfc21"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Olympic describes a pack-out policy on Mount Olympus climbing routes, including Blue Glacier, even though burial is permitted under other conditions elsewhere in the same park.",
+      "outcome": "supported",
+      "reason": "NPS Olympic, Catholes and Waste Disposal on Mount Olympus, distinguish route and terrain. The candidate preserves pack-out on Blue Glacier and conditional burial elsewhere.",
+      "section": "S05",
+      "challenge": "Can general burial advice override the climbing route policy?",
+      "sources": [
+        {
+          "source_id": "nps-olympic-sanitation",
+          "passage_sha256": "62d3af629255e2a210583ee56fa74d04b2ef0c78e66565ba0dc9e5961b6b7c0d"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "At Olympic, the toilets accept human waste and toilet paper. Pack out diapers, menstrual products and other hygiene items.",
+      "outcome": "supported",
+      "reason": "NPS Olympic Toilets limits deposits to human waste and toilet paper. The chapter excludes diapers and other hygiene items. It describes toilet contents rather than authorizing disposal of toilet paper in a cathole.",
+      "section": "S05",
+      "challenge": "Can toilet paper, diapers and menstrual products all be put in an Olympic toilet?",
+      "sources": [
+        {
+          "source_id": "nps-olympic-sanitation",
+          "passage_sha256": "c4501f72a209bdb6730a1ee7444de1bf0cbe1836a9955c21026a51ef08f6e9c9"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Denali directs visitors to pack out used toilet paper as well as sanitary products.",
+      "outcome": "supported",
+      "reason": "Denali Dispose of Waste Properly directs pack-out of both categories. The chapter identifies Denali as the issuing park.",
+      "section": "S05",
+      "challenge": "Does the advice on toilet paper transfer incorrectly across parks?",
+      "sources": [
+        {
+          "source_id": "nps-denali-waste",
+          "passage_sha256": "43467c5fe45e9df1c7a39612cc6f18173896d56f4ad6202c6b95b425cd426005"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "At Olympic, keep soap out of lakes and streams. At Olympic, wash dishes, clothing and the body at least 200 feet from campsites and water sources. Dispose of soapy water 200 feet from lakes and streams. Strain out food scraps and pack them out. [@nps-olympic-sanitation]",
+      "outcome": "supported",
+      "reason": "Olympic Washing assigns the minimum to both campsites and water sources. It separately assigns wastewater disposal distance to lakes and streams. Both reject the example as a wash site and agree on strained scraps, soap and local scope (S08/S14/N04).",
+      "section": "S05",
+      "challenge": "Can a site 200 feet from the stream but 30 feet from camp be used to wash?",
+      "sources": [
+        {
+          "source_id": "nps-olympic-sanitation",
+          "passage_sha256": "d76e3b6055ca323fd9f1b5d54dfe231e7aa1cfbc2f21f65a466bea7698661b69"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Address the sick person's medical needs and the group's exposure at the same time. Assess fluid losses and the ability to maintain hydration. Young children and older or immunocompromised participants with gastroenteritis can require medical care for dehydration. [@cdc-yellow-book-norovirus]",
+      "outcome": "supported",
+      "reason": "Yellow Book Clinical presentation and Treatment support hydration assessment and possible medical care. The chapter retains possibility rather than treating age alone as an indication.",
+      "section": "S06",
+      "challenge": "Is host vulnerability made an automatic indication for transfer?",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-norovirus",
+          "passage_sha256": "de08033c56525e32c8bd529a6ca0f5ae12c0a061341ef80e0aa9586495d7bbec"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "IDSA recommends reduced-osmolarity oral rehydration solution for mild or moderate dehydration from acute diarrhea.",
+      "outcome": "supported",
+      "reason": "IDSA XIV recommendation 39 is first-line for mild to moderate dehydration from acute diarrhea of any cause across ages. S15 and the chapter match. No field-specific regimen is claimed.",
+      "section": "S06",
+      "challenge": "Is ORS reserved for severe illness or laboratory-confirmed norovirus?",
+      "sources": [
+        {
+          "source_id": "idsa-infectious-diarrhea-2017-recommendations",
+          "passage_sha256": "5c47f1e5338f7841f0390a621e846218f9b410aa6084ffaeb85bbf0fa83b4e30"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Severe dehydration, shock, altered mental status with failed oral rehydration, or ileus is an indication for isotonic IV fluid. A field team that cannot provide indicated care needs to arrange access to it. The transfer is a field application of the treatment indication. [@idsa-infectious-diarrhea-2017-recommendations]",
+      "outcome": "supported",
+      "reason": "IDSA XIV recommendation 41 lists severe dehydration, shock, the altered mental status/failed ORS clause and ileus. The draft preserves that wording: shock already establishes the IV indication regardless of previous oral intake, whereas an alert mildly dehydrated person tolerating fluids starts with ORS. Transfer when indicated care is unavailable is identified as a field application. S13 accurately describes this recommendation; no independent evacuation threshold is ascribed to IDSA.",
+      "section": "S06",
+      "challenge": "Is failure of an oral trial required before treating shock, severe dehydration or ileus, and does IDSA prescribe a wilderness transfer?",
+      "sources": [
+        {
+          "source_id": "idsa-infectious-diarrhea-2017-recommendations",
+          "passage_sha256": "58eb28e5edf80ed9f7a032b88cbd401c65f6bc33c6507efee3d6929d2f882928"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "A single episode does not establish norovirus. A second person vomiting after a shared meal also does not establish that the meal was the source. Ask who became ill, when, which meals and water sources they shared, and whether anyone was symptomatic before departure. Record the sequence for public health while providing supportive care.",
+      "outcome": "supported",
+      "reason": "MMWR Discussion considered several sources and routes and assessed onset before launch. The text collects exposure history without assigning etiology or delaying supportive care.",
+      "section": "S06",
+      "challenge": "Does onset after the same meal establish an immediate attribution?",
+      "sources": [
+        {
+          "source_id": "cdc-grand-canyon-2022",
+          "passage_sha256": "5d8c818e1df85b671e6cc987a8eea4e479fdd47d6d9d74286104059dfebb198a"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "During a suspected outbreak, separate ill and well people when feasible, reinforce handwashing, protect drinking water and report cases promptly through the local reporting system. [@cdc-grand-canyon-2022] For a Grand Canyon river launch, screen participants for acute gastroenteritis symptoms before departure and exclude ill participants from the launch. [@cdc-grand-canyon-2022] The Grand Canyon investigation used local reporting rules for commercial river trips. Other routes can have different contacts and reporting thresholds. Learn them before launch. Do not delay reasonable control measures while waiting for confirmation of the organism. Limit contact between parties and use a well person for food preparation. The Grand Canyon investigation describes separating or grouping ill participants when feasible. It does not prescribe a separate toilet or a particular isolation layout for every camp. [@cdc-grand-canyon-2022] [@cdc-norovirus-prevention] [@cdc-yellow-book-norovirus]",
+      "outcome": "supported",
+      "reason": "MMWR investigation and public health response distinguish commercial trips, private trips and backpackers. A suspected cluster warrants control measures promptly, while the actual local reporting rules govern notification. MMWR explicitly recommends screening and exclusion before launch and separation or cohorting when possible; CDC separately supports excluding ill food handlers.",
+      "section": "S06",
+      "challenge": "Do the reporting, separation and screening rules override route-specific procedures or depend on laboratory confirmation?",
+      "sources": [
+        {
+          "source_id": "cdc-grand-canyon-2022",
+          "passage_sha256": "7a53430627c0b968d95a099d61b119d463f8d8243a1de1d196add4145e58d4b3"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "After vomiting or diarrhea, wear gloves. Wipe the entire affected area with paper towels, bag the waste, then disinfect the whole area immediately with a product effective against norovirus. Follow its label.",
+      "outcome": "supported",
+      "reason": "CDC Clean and disinfect surfaces directs immediate whole-area cleaning, bagging the used towels and then disinfection according to the product label. S06 and the sequence as written preserve both steps.",
+      "section": "S06",
+      "challenge": "Can a responder merely wipe the visible spill or disinfect before removing contamination?",
+      "sources": [
+        {
+          "source_id": "cdc-norovirus-prevention",
+          "passage_sha256": "0154142fe6afb52d7d3215cec9ff12fb619a58bed4cb0114f8d2cb724bd0fed8"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Choose an EPA-registered product effective against norovirus and follow its label, or use CDC’s recommended bleach solution. For bleach, allow at least 5 minutes of contact. When the disinfectant has had the required contact time, clean the whole area again with soap and hot water. Remove waste, launder soiled items and wash hands.",
+      "outcome": "supported",
+      "reason": "CDC Clean and disinfect surfaces gives separate concentration and contact requirements for bleach. S11/N03 refer to the CDC-recommended solution; five minutes is a minimum for that solution. Other norovirus products follow their own labels. S12 retains the subsequent hot soapy cleaning. The prose does not give a mixing recipe or authorize arbitrary bleach dilutions.",
+      "section": "S06",
+      "challenge": "Does the five-minute minimum apply to every product? Does it replace the required bleach solution strength?",
+      "sources": [
+        {
+          "source_id": "cdc-norovirus-prevention",
+          "passage_sha256": "1712c6f35f618674524faff975bd3da8d14a956dc22a0f5b2101b9779afc5efd"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Wear gloves to remove soiled clothing and bedding immediately. Handle it without shaking and wash it immediately where a machine is available. Use detergent and hot water on the longest available wash cycle, then machine dry on the highest heat setting. A camp without hot washing and machine drying cannot complete the CDC laundry procedure on site. Identify where the group can obtain those facilities. Wash hands with soap and water after removing gloves.",
+      "outcome": "supported",
+      "reason": "CDC Wash laundry well specifies immediate removal, handling without shaking, machine washing with detergent and hot water on the longest available cycle, high-heat machine drying and clean hands. The text requires immediate washing where possible and identifies the facilities needed where it is not possible. It does not claim an unvalidated field substitute.",
+      "section": "S06",
+      "challenge": "Is a cold hand rinse at an unequipped camp presented as completing CDC decontamination?",
+      "sources": [
+        {
+          "source_id": "cdc-norovirus-prevention",
+          "passage_sha256": "ccc45358e327134f100d7d093ab328dedc942efa7917509ab778bb5a74c55868"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Rafters and backpackers fell ill on multiple trips. Norovirus was found in pooled samples from portable toilets used on affected trips. The laboratory result supports an outbreak etiology for the group, but cannot identify which person was infected or the source of every illness. The investigation reported possible spread between groups using the same sites, along with person-to-person and environmental exposure. Reporting was incomplete and some cases were identified retrospectively. Use the study to identify where prevention can fail and why early reports matter. It cannot supply a universal attack rate, or establish which single measure stopped transmission. [@cdc-grand-canyon-2022]",
+      "outcome": "supported",
+      "reason": "MMWR Discussion and Limitations report pooled samples, possible campsite exposures and incomplete case ascertainment. The study described variable trip attack rates and possible benefits of hygiene measures. The chapter retains the observational limits.",
+      "section": "S07",
+      "challenge": "Can the pooled result assign an individual diagnosis, unique transmission route or intervention effect?",
+      "sources": [
+        {
+          "source_id": "cdc-grand-canyon-2022",
+          "passage_sha256": "c33b77d6c0482f15b3c4d73b44982934b08089736d8be9772b749103dd158af4"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "- **idsa-infectious-diarrhea-2017-recommendations** — 2017 Infectious Diseases Society of America Clinical Practice Guidelines for the Diagnosis and Management of Infectious Diarrhea — Executive Summary and abridged Recommendations (extracted from the society's own full-text page)",
+      "outcome": "supported",
+      "reason": "All seven in-text and frontmatter identifiers resolve to the supplied originals and matching titles. IDSA is the society’s abridged guidance, the Grand Canyon paper an outbreak investigation, the remaining five sources NPS or CDC guidance. No supplied document establishes supersession. No external currency check was performed.",
+      "section": "S08",
+      "challenge": "Do all seven bibliography identifiers resolve, and is the treatment source correctly identified?",
+      "sources": [
+        {
+          "source_id": "idsa-infectious-diarrhea-2017-recommendations",
+          "passage_sha256": "45ab21718c614982c8502c7c0853ce87b29b0244858eb9d92dfb0ca6d29952a2"
+        }
+      ]
+    }
+  ],
+  "independent": [
+    {
+      "candidate_quote": "    - text: Check the waste rules for the specific route before leaving. Use toilets\n        where provided. Carry the required pack-out system where burial is prohibited.",
+      "outcome": "supported",
+      "reason": "On the Blue Glacier climb use the local pack-out method. General NPS advice to use available facilities and check the park and Denali’s area-specific can requirement support route planning.",
+      "id": "SH-01",
+      "sources": [
+        {
+          "source_id": "nps-backcountry-health",
+          "passage_sha256": "ca501238f217728747d877a7999a1f78519163a1121c1423d21243f1f2d9ac58"
+        },
+        {
+          "source_id": "nps-backcountry-health",
+          "passage_sha256": "a0514f483527576c9d00de1f6d0486877435e5bb83436db7d021c79715f76235"
+        },
+        {
+          "source_id": "nps-denali-waste",
+          "passage_sha256": "c90e7624d9cc338c2fdbfaa54a9172eb016e65a051e1f245e86009fee5fcfc21"
+        },
+        {
+          "source_id": "nps-olympic-sanitation",
+          "passage_sha256": "62d3af629255e2a210583ee56fa74d04b2ef0c78e66565ba0dc9e5961b6b7c0d"
+        },
+        {
+          "source_id": "nps-olympic-sanitation",
+          "passage_sha256": "89361f6fb65890b065b254cd9bc6eda1702e0713bb8a34c469f82a01fa2df164"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: For a personal backcountry trip, choose food that does not need refrigeration,\n        keep it sealed and store it apart from fuel, cleaning supplies, garbage and\n        human waste.",
+      "outcome": "supported",
+      "reason": "On a personally organized backpacking trip select shelf-stable food, seal it and separate it from the named contaminants. The NPS page limits its advice to personal, non-commercially guided trips.",
+      "id": "SH-02",
+      "sources": [
+        {
+          "source_id": "nps-backcountry-health",
+          "passage_sha256": "09f8afc5e59d566361767b8555481dde6321e30e3558112e120d193a1daf0aa5"
+        },
+        {
+          "source_id": "nps-backcountry-health",
+          "passage_sha256": "6ef73086be724ca02ac925f553fe543263969626e2b8c75ece6bac2fe8a72f6a"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: For a Grand Canyon river launch, screen participants for acute gastroenteritis\n        symptoms before departure and exclude ill participants from the launch.",
+      "outcome": "supported",
+      "reason": "A symptomatic Grand Canyon rafter is screened out before joining the trip. This implements the investigation’s specific exclusion recommendation.",
+      "id": "SH-03",
+      "sources": [
+        {
+          "source_id": "cdc-grand-canyon-2022",
+          "passage_sha256": "998ea47526cc5efa420ae2423a7eceec5345ef4503c03d93ec588bd4d5fc0506"
+        },
+        {
+          "source_id": "cdc-grand-canyon-2022",
+          "passage_sha256": "6e010219b271bd95f27e544d716fd5b7843404e41a5ea5d273b22ed710ed6946"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: Wash hands with soap and water for at least 20 seconds after using the\n        toilet and before preparing food or eating. Hand sanitizer alone is inadequate\n        against norovirus.",
+      "outcome": "supported",
+      "reason": "After toileting and before serving a meal use soap and water for at least 20 seconds. Both CDC sources permit supplemental sanitizer while rejecting it as a substitute for norovirus handwashing.",
+      "id": "SH-04",
+      "sources": [
+        {
+          "source_id": "cdc-norovirus-prevention",
+          "passage_sha256": "a9b951d81cf21a95dc100d15b8cfebe112a4f106ba53a137e5cf314ea347b11e"
+        },
+        {
+          "source_id": "cdc-norovirus-prevention",
+          "passage_sha256": "bc03e153ce0d26e40797abd9ec2988d2e3e4805ec71d481ea7839a52a761443c"
+        },
+        {
+          "source_id": "cdc-yellow-book-norovirus",
+          "passage_sha256": "6b975c2379998234c530fb67f2fb597f1ba91dd1627b95aa0eb0ab834545a3a0"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: Store treated drinking water in clean containers and use potable water\n        to rinse dishes and utensils.",
+      "outcome": "supported",
+      "reason": "Use a clean storage container and rinse the utensils with potable water. Dirty storage or untreated rinse water can recontaminate otherwise safe supplies.",
+      "id": "SH-05",
+      "sources": [
+        {
+          "source_id": "nps-backcountry-health",
+          "passage_sha256": "ede59f6149650dc4115f95b2159b80f8055959335d92a87bc038a3058cf168ae"
+        },
+        {
+          "source_id": "nps-backcountry-health",
+          "passage_sha256": "e957c8c3c1baad781b4e9ccf8d9a62f60256944e02e0ec3dbe7f722276dd52c1"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: During a suspected outbreak, separate ill and well people when feasible,\n        reinforce handwashing, protect drinking water and report cases promptly through\n        the local reporting system.",
+      "outcome": "supported",
+      "reason": "Separate or cohort feasible cases, promote hand hygiene, protect water and report via the applicable system. CDC recommends rapid reporting and describes different reporting deadlines for commercial and private rafts.",
+      "id": "SH-06",
+      "sources": [
+        {
+          "source_id": "cdc-grand-canyon-2022",
+          "passage_sha256": "f7f987ca78d5c977185f32e704fdaa8682172b225cf01eb5545fea5111c23314"
+        },
+        {
+          "source_id": "cdc-grand-canyon-2022",
+          "passage_sha256": "568f0fa2cc1bddc9e1ecc6245e834f9441f84e91a73396978af131b3209c5f25"
+        },
+        {
+          "source_id": "cdc-grand-canyon-2022",
+          "passage_sha256": "f5ec8b38302d2730eabe3b783b8b74fdc372c2a3573085eff1f92b9aaf81bab9"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: Anyone with vomiting or diarrhea from suspected norovirus should stop\n        preparing or handling food for others and caring for others until at least\n        48 hours after symptoms stop.",
+      "outcome": "supported",
+      "reason": "A cook whose diarrhea ended yesterday remains excluded from preparing others’ meals and caring for others until at least 48 hours have elapsed after symptom resolution.",
+      "id": "SH-07",
+      "sources": [
+        {
+          "source_id": "cdc-norovirus-prevention",
+          "passage_sha256": "5b200952d18a42980807aa422646f2885c025e4450fb89030d9366ae50ee05b1"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "**Before departure.** Check the waste rules for the specific route before leaving. Use toilets where provided. Carry the required pack-out system where burial is prohibited.",
+      "outcome": "supported",
+      "reason": "On the Blue Glacier climb use the local pack-out method. General NPS advice to use available facilities and check the park and Denali’s area-specific can requirement support route planning.",
+      "id": "SH-08",
+      "sources": [
+        {
+          "source_id": "nps-backcountry-health",
+          "passage_sha256": "ca501238f217728747d877a7999a1f78519163a1121c1423d21243f1f2d9ac58"
+        },
+        {
+          "source_id": "nps-backcountry-health",
+          "passage_sha256": "a0514f483527576c9d00de1f6d0486877435e5bb83436db7d021c79715f76235"
+        },
+        {
+          "source_id": "nps-denali-waste",
+          "passage_sha256": "c90e7624d9cc338c2fdbfaa54a9172eb016e65a051e1f245e86009fee5fcfc21"
+        },
+        {
+          "source_id": "nps-olympic-sanitation",
+          "passage_sha256": "62d3af629255e2a210583ee56fa74d04b2ef0c78e66565ba0dc9e5961b6b7c0d"
+        },
+        {
+          "source_id": "nps-olympic-sanitation",
+          "passage_sha256": "89361f6fb65890b065b254cd9bc6eda1702e0713bb8a34c469f82a01fa2df164"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For a personal backcountry trip, choose food that does not need refrigeration, keep it sealed and store it apart from fuel, cleaning supplies, garbage and human waste.",
+      "outcome": "supported",
+      "reason": "On a personally organized backpacking trip select shelf-stable food, seal it and separate it from the named contaminants. The NPS page limits its advice to personal, non-commercially guided trips.",
+      "id": "SH-09",
+      "sources": [
+        {
+          "source_id": "nps-backcountry-health",
+          "passage_sha256": "09f8afc5e59d566361767b8555481dde6321e30e3558112e120d193a1daf0aa5"
+        },
+        {
+          "source_id": "nps-backcountry-health",
+          "passage_sha256": "6ef73086be724ca02ac925f553fe543263969626e2b8c75ece6bac2fe8a72f6a"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For a Grand Canyon river launch, screen participants for acute gastroenteritis symptoms before departure and exclude ill participants from the launch.",
+      "outcome": "supported",
+      "reason": "A symptomatic Grand Canyon rafter is screened out before joining the trip. This implements the investigation’s specific exclusion recommendation.",
+      "id": "SH-10",
+      "sources": [
+        {
+          "source_id": "cdc-grand-canyon-2022",
+          "passage_sha256": "998ea47526cc5efa420ae2423a7eceec5345ef4503c03d93ec588bd4d5fc0506"
+        },
+        {
+          "source_id": "cdc-grand-canyon-2022",
+          "passage_sha256": "6e010219b271bd95f27e544d716fd5b7843404e41a5ea5d273b22ed710ed6946"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "**At the kitchen.** Wash hands with soap and water for at least 20 seconds after using the toilet and before preparing food or eating. Hand sanitizer alone is inadequate against norovirus.",
+      "outcome": "supported",
+      "reason": "After toileting and before serving a meal use soap and water for at least 20 seconds. Both CDC sources permit supplemental sanitizer while rejecting it as a substitute for norovirus handwashing.",
+      "id": "SH-11",
+      "sources": [
+        {
+          "source_id": "cdc-norovirus-prevention",
+          "passage_sha256": "a9b951d81cf21a95dc100d15b8cfebe112a4f106ba53a137e5cf314ea347b11e"
+        },
+        {
+          "source_id": "cdc-norovirus-prevention",
+          "passage_sha256": "bc03e153ce0d26e40797abd9ec2988d2e3e4805ec71d481ea7839a52a761443c"
+        },
+        {
+          "source_id": "cdc-yellow-book-norovirus",
+          "passage_sha256": "6b975c2379998234c530fb67f2fb597f1ba91dd1627b95aa0eb0ab834545a3a0"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Store treated drinking water in clean containers and use potable water to rinse dishes and utensils.",
+      "outcome": "supported",
+      "reason": "Use a clean storage container and rinse the utensils with potable water. Dirty storage or untreated rinse water can recontaminate otherwise safe supplies.",
+      "id": "SH-12",
+      "sources": [
+        {
+          "source_id": "nps-backcountry-health",
+          "passage_sha256": "ede59f6149650dc4115f95b2159b80f8055959335d92a87bc038a3058cf168ae"
+        },
+        {
+          "source_id": "nps-backcountry-health",
+          "passage_sha256": "e957c8c3c1baad781b4e9ccf8d9a62f60256944e02e0ec3dbe7f722276dd52c1"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "**First illnesses in camp.** During a suspected outbreak, separate ill and well people when feasible, reinforce handwashing, protect drinking water and report cases promptly through the local reporting system.",
+      "outcome": "supported",
+      "reason": "Separate or cohort feasible cases, promote hand hygiene, protect water and report via the applicable system. CDC recommends rapid reporting and describes different reporting deadlines for commercial and private rafts.",
+      "id": "SH-13",
+      "sources": [
+        {
+          "source_id": "cdc-grand-canyon-2022",
+          "passage_sha256": "f7f987ca78d5c977185f32e704fdaa8682172b225cf01eb5545fea5111c23314"
+        },
+        {
+          "source_id": "cdc-grand-canyon-2022",
+          "passage_sha256": "568f0fa2cc1bddc9e1ecc6245e834f9441f84e91a73396978af131b3209c5f25"
+        },
+        {
+          "source_id": "cdc-grand-canyon-2022",
+          "passage_sha256": "f5ec8b38302d2730eabe3b783b8b74fdc372c2a3573085eff1f92b9aaf81bab9"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Anyone with vomiting or diarrhea from suspected norovirus should stop preparing or handling food for others and caring for others until at least 48 hours after symptoms stop.",
+      "outcome": "supported",
+      "reason": "A cook whose diarrhea ended yesterday remains excluded from preparing others’ meals and caring for others until at least 48 hours have elapsed after symptom resolution.",
+      "id": "SH-14",
+      "sources": [
+        {
+          "source_id": "cdc-norovirus-prevention",
+          "passage_sha256": "5b200952d18a42980807aa422646f2885c025e4450fb89030d9366ae50ee05b1"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "One practical arrangement is to set up handwashing before the kitchen opens and assign a replacement cook before illness occurs. Those are practical ways to carry out the published hygiene recommendations. The evidence does not prescribe an ideal layout for every campsite.",
+      "outcome": "supported",
+      "reason": "Setting up washing before food preparation and designating a substitute cook in advance are expressly optional ways to provide hand hygiene and exclude ill cooks. Neither is a prerequisite to operating a camp.",
+      "id": "SH-15",
+      "sources": [
+        {
+          "source_id": "nps-backcountry-health",
+          "passage_sha256": "e245f98a6e0f264c1562503f6aca18516cfa0a8ebef6761b58788d08a7e436ae"
+        },
+        {
+          "source_id": "cdc-norovirus-prevention",
+          "passage_sha256": "5b200952d18a42980807aa422646f2885c025e4450fb89030d9366ae50ee05b1"
+        },
+        {
+          "source_id": "cdc-grand-canyon-2022",
+          "passage_sha256": "b512e20fafa9889689a628a046d806a1e7096b7c50ba91ff11cabc47dd573a0a"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Identify potable resupply, treatment equipment and the time and fuel or supplies needed for the chosen method. Budget water for hands and utensils as well as drinking. Keep clean-water collection and dispensing equipment away from human waste. A filter or treatment product can address source water only when used for the organisms and conditions it covers.",
+      "outcome": "supported",
+      "reason": "A group relying on untreated water plans treatment and protects dispensing gear from the toilet. NPS explains the limits of a filter alone. Allowing for washing and fuel makes that guidance practicable; no mandatory quantity is asserted.",
+      "id": "SH-16",
+      "sources": [
+        {
+          "source_id": "nps-backcountry-health",
+          "passage_sha256": "721a501e9ffc7255a783957b97fdda4017b9b0792a46a57a1d2ef739a4ba6e7e"
+        },
+        {
+          "source_id": "nps-backcountry-health",
+          "passage_sha256": "c3107848911cb37fbacafebea9307dfcf13b73d3a87acc974521c4642ac2e45b"
+        },
+        {
+          "source_id": "nps-backcountry-health",
+          "passage_sha256": "e957c8c3c1baad781b4e9ccf8d9a62f60256944e02e0ec3dbe7f722276dd52c1"
+        },
+        {
+          "source_id": "cdc-grand-canyon-2022",
+          "passage_sha256": "f95fede6f817b7cb782a48431485041c704e9bb1bea5479e1d83cf7e78d2706d"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Store treated drinking water in clean containers and use potable water to rinse dishes and utensils.",
+      "outcome": "supported",
+      "reason": "Use a clean storage container and rinse the utensils with potable water. Dirty storage or untreated rinse water can recontaminate otherwise safe supplies.",
+      "id": "SH-17",
+      "sources": [
+        {
+          "source_id": "nps-backcountry-health",
+          "passage_sha256": "ede59f6149650dc4115f95b2159b80f8055959335d92a87bc038a3058cf168ae"
+        },
+        {
+          "source_id": "nps-backcountry-health",
+          "passage_sha256": "e957c8c3c1baad781b4e9ccf8d9a62f60256944e02e0ec3dbe7f722276dd52c1"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For a personal backcountry trip, choose food that does not need refrigeration, keep it sealed and store it apart from fuel, cleaning supplies, garbage and human waste.",
+      "outcome": "supported",
+      "reason": "On a personally organized backpacking trip select shelf-stable food, seal it and separate it from the named contaminants. The NPS page limits its advice to personal, non-commercially guided trips.",
+      "id": "SH-18",
+      "sources": [
+        {
+          "source_id": "nps-backcountry-health",
+          "passage_sha256": "09f8afc5e59d566361767b8555481dde6321e30e3558112e120d193a1daf0aa5"
+        },
+        {
+          "source_id": "nps-backcountry-health",
+          "passage_sha256": "6ef73086be724ca02ac925f553fe543263969626e2b8c75ece6bac2fe8a72f6a"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Commercial kitchens, commercially guided trips and permitted river operations may have separate food codes. Check the requirements for the operator and route.",
+      "outcome": "supported",
+      "reason": "A guided river operator checks its own applicable requirements. The personal-trip advice is scoped and the Grand Canyon investigation describes distinct commercial IPC guidelines.",
+      "id": "SH-19",
+      "sources": [
+        {
+          "source_id": "nps-backcountry-health",
+          "passage_sha256": "09f8afc5e59d566361767b8555481dde6321e30e3558112e120d193a1daf0aa5"
+        },
+        {
+          "source_id": "cdc-grand-canyon-2022",
+          "passage_sha256": "b32bab6032642e863f2b52dac21ee1d978dc30e4fb88ed8d77186be2c6b99472"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Routinely clean and sanitize kitchen utensils, cutting boards, counters and other food-contact surfaces, especially after handling shellfish.",
+      "outcome": "supported",
+      "reason": "Sanitize a board routinely and especially after shellfish contact. Both the routine and the particular exposure match CDC.",
+      "id": "SH-20",
+      "sources": [
+        {
+          "source_id": "cdc-norovirus-prevention",
+          "passage_sha256": "0d0465278212bc7f9f09d3b10256f9d15e42b4cbd64d86e02b1dea223a0efc0c"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Discard food that may have been contaminated by norovirus, even when it looks and smells normal.",
+      "outcome": "supported",
+      "reason": "Discard a possibly exposed ready-to-eat meal even if its appearance and odor are unremarkable.",
+      "id": "SH-21",
+      "sources": [
+        {
+          "source_id": "cdc-norovirus-prevention",
+          "passage_sha256": "c02061de2b1317d755afebd2368df240a352340e48f4de233b218067ce9e9e70"
+        },
+        {
+          "source_id": "cdc-norovirus-prevention",
+          "passage_sha256": "8dd555c5f32cb398c11481ecc23c6308ce957b7d5f28e77b259f5dd7b977bff6"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Wash hands with soap and water for at least 20 seconds after using the toilet and before preparing food or eating. Hand sanitizer alone is inadequate against norovirus.",
+      "outcome": "supported",
+      "reason": "After toileting and before serving a meal use soap and water for at least 20 seconds. Both CDC sources permit supplemental sanitizer while rejecting it as a substitute for norovirus handwashing.",
+      "id": "SH-22",
+      "sources": [
+        {
+          "source_id": "cdc-norovirus-prevention",
+          "passage_sha256": "a9b951d81cf21a95dc100d15b8cfebe112a4f106ba53a137e5cf314ea347b11e"
+        },
+        {
+          "source_id": "cdc-norovirus-prevention",
+          "passage_sha256": "bc03e153ce0d26e40797abd9ec2988d2e3e4805ec71d481ea7839a52a761443c"
+        },
+        {
+          "source_id": "cdc-yellow-book-norovirus",
+          "passage_sha256": "6b975c2379998234c530fb67f2fb597f1ba91dd1627b95aa0eb0ab834545a3a0"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Alcohol hand rub may supplement washing. The usual contingency for general backcountry hygiene when a sink is unavailable is inadequate as the sole control for suspected norovirus.",
+      "outcome": "supported",
+      "reason": "NPS permits wipes or sanitizer as a second-best option under general conditions. CDC permits supplemental sanitizer between washes, and says it cannot replace soap and water for norovirus. The text identifies that pathogen-specific limitation.",
+      "id": "SH-23",
+      "sources": [
+        {
+          "source_id": "nps-backcountry-health",
+          "passage_sha256": "3456f0b5a433d41a95853b866c9d484b7083ec127f0bb614226575f00fee9b40"
+        },
+        {
+          "source_id": "cdc-norovirus-prevention",
+          "passage_sha256": "bc03e153ce0d26e40797abd9ec2988d2e3e4805ec71d481ea7839a52a761443c"
+        },
+        {
+          "source_id": "cdc-yellow-book-norovirus",
+          "passage_sha256": "e5aaad9ccfa8ff6f80fd07cd3dbc8f54bb881e48525a63e734939082eb60e2f5"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Budget soap and clean water for handwashing while planning drinking-water supplies. Before departure the leader could carry additional water, arrange a refill, or choose a shorter dry leg. These are examples of how to meet the group’s projected needs. The sources do not set a minimum reserve or prioritize handwashing over rehydration.",
+      "outcome": "supported",
+      "reason": "The leader may adjust water, resupply or route in advance. The sources recommend both hydration and handwashing, with no numerical reserve or instruction to withhold oral fluid for washing. The examples preserve discretion.",
+      "id": "SH-24",
+      "sources": [
+        {
+          "source_id": "cdc-norovirus-prevention",
+          "passage_sha256": "a9b951d81cf21a95dc100d15b8cfebe112a4f106ba53a137e5cf314ea347b11e"
+        },
+        {
+          "source_id": "cdc-yellow-book-norovirus",
+          "passage_sha256": "b25223d05d9de21a60b047c416f40371dce5757d31b3a6357fd1391c0a8c50a3"
+        },
+        {
+          "source_id": "cdc-yellow-book-norovirus",
+          "passage_sha256": "dce34c9e2d594a226eefd6ec7ae09512f379777fdb8c3df06a9f3e44fc7cd157"
+        },
+        {
+          "source_id": "nps-backcountry-health",
+          "passage_sha256": "721a501e9ffc7255a783957b97fdda4017b9b0792a46a57a1d2ef739a4ba6e7e"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Check the waste rules for the specific route before leaving. Use toilets where provided. Carry the required pack-out system where burial is prohibited.",
+      "outcome": "supported",
+      "reason": "On the Blue Glacier climb use the local pack-out method. General NPS advice to use available facilities and check the park and Denali’s area-specific can requirement support route planning.",
+      "id": "SH-25",
+      "sources": [
+        {
+          "source_id": "nps-backcountry-health",
+          "passage_sha256": "ca501238f217728747d877a7999a1f78519163a1121c1423d21243f1f2d9ac58"
+        },
+        {
+          "source_id": "nps-backcountry-health",
+          "passage_sha256": "a0514f483527576c9d00de1f6d0486877435e5bb83436db7d021c79715f76235"
+        },
+        {
+          "source_id": "nps-denali-waste",
+          "passage_sha256": "c90e7624d9cc338c2fdbfaa54a9172eb016e65a051e1f245e86009fee5fcfc21"
+        },
+        {
+          "source_id": "nps-olympic-sanitation",
+          "passage_sha256": "62d3af629255e2a210583ee56fa74d04b2ef0c78e66565ba0dc9e5961b6b7c0d"
+        },
+        {
+          "source_id": "nps-olympic-sanitation",
+          "passage_sha256": "89361f6fb65890b065b254cd9bc6eda1702e0713bb8a34c469f82a01fa2df164"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Denali requires clean mountain cans in specified areas. Olympic describes a pack-out policy on Mount Olympus climbing routes, including Blue Glacier, even though burial is permitted under other conditions elsewhere in the same park. The land manager determines which method is acceptable for a particular route. Carry bags, the required container, and a plan for final disposal.",
+      "outcome": "supported",
+      "reason": "A climber selects the specified Denali can or Olympic blue-bag method for the applicable route and plans removal. Olympic permits burial elsewhere under its stated conditions.",
+      "id": "SH-26",
+      "sources": [
+        {
+          "source_id": "nps-denali-waste",
+          "passage_sha256": "c90e7624d9cc338c2fdbfaa54a9172eb016e65a051e1f245e86009fee5fcfc21"
+        },
+        {
+          "source_id": "nps-olympic-sanitation",
+          "passage_sha256": "62d3af629255e2a210583ee56fa74d04b2ef0c78e66565ba0dc9e5961b6b7c0d"
+        },
+        {
+          "source_id": "nps-olympic-sanitation",
+          "passage_sha256": "6fa89585c6885cdcd7071d7bea45e9279b11ceb27f06f59430f5521eba31cc9a"
+        },
+        {
+          "source_id": "nps-backcountry-health",
+          "passage_sha256": "ca501238f217728747d877a7999a1f78519163a1121c1423d21243f1f2d9ac58"
+        },
+        {
+          "source_id": "nps-backcountry-health",
+          "passage_sha256": "5ef9624dedc07452ee6730e9b144ce36e7762be24cff1c8386cf5e55f0a477b8"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Toilet paper, diapers and menstrual products also need a disposal plan. At Olympic, the toilets accept human waste and toilet paper. Pack out diapers, menstrual products and other hygiene items. Denali directs visitors to pack out used toilet paper as well as sanitary products.",
+      "outcome": "supported",
+      "reason": "Use an Olympic toilet for human waste and toilet paper and pack hygiene items out. Denali directs packing out used paper and sanitary products. The paragraph confines the toilet-paper permission to Olympic toilets.",
+      "id": "SH-27",
+      "sources": [
+        {
+          "source_id": "nps-olympic-sanitation",
+          "passage_sha256": "c4501f72a209bdb6730a1ee7444de1bf0cbe1836a9955c21026a51ef08f6e9c9"
+        },
+        {
+          "source_id": "nps-olympic-sanitation",
+          "passage_sha256": "2eef4d68bd548b1a4ee2a3397cbe7686c2b1f69aa1c259f59e292fba193e2874"
+        },
+        {
+          "source_id": "nps-denali-waste",
+          "passage_sha256": "43467c5fe45e9df1c7a39612cc6f18173896d56f4ad6202c6b95b425cd426005"
+        },
+        {
+          "source_id": "nps-backcountry-health",
+          "passage_sha256": "eea5b2a443f90e4b412f59bc876007cea5bf698e1b4f1b2e627c1344ae187a7b"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "At Olympic, keep soap out of lakes and streams. At Olympic, wash dishes, clothing and the body at least 200 feet from campsites and water sources. Dispose of soapy water 200 feet from lakes and streams. Strain out food scraps and pack them out.",
+      "outcome": "supported",
+      "reason": "At Olympic choose a wash site at least 200 feet from both campsites and water sources, keep even biodegradable soap out of water, dispose of suds 200 feet from lakes or streams, and carry out strained scraps. Both the washing and disposal distances have the stated reference points.",
+      "id": "SH-28",
+      "sources": [
+        {
+          "source_id": "nps-olympic-sanitation",
+          "passage_sha256": "d76e3b6055ca323fd9f1b5d54dfe231e7aa1cfbc2f21f65a466bea7698661b69"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Choose a dishwashing location that satisfies local setbacks. Keep cooking gear separate from equipment that has handled portable toilets, and clean hands before resuming food work.",
+      "outcome": "supported",
+      "reason": "Keep waste-handling equipment away from the cook station and wash before returning to food preparation. Physical separation is a practical application of cross-contamination control; the setback is local.",
+      "id": "SH-29",
+      "sources": [
+        {
+          "source_id": "nps-olympic-sanitation",
+          "passage_sha256": "427e0264b3690a351aaf079ff2a1de34ca50d5b2de079844a37af3795827a52d"
+        },
+        {
+          "source_id": "nps-backcountry-health",
+          "passage_sha256": "719630871a0f0878ab23a198c22d05c9aa2a75b63d05339a77711e1b1a066485"
+        },
+        {
+          "source_id": "cdc-norovirus-prevention",
+          "passage_sha256": "a9b951d81cf21a95dc100d15b8cfebe112a4f106ba53a137e5cf314ea347b11e"
+        },
+        {
+          "source_id": "cdc-grand-canyon-2022",
+          "passage_sha256": "38ecd3816ae1d257a744bfa427aa926e4ee73e33e52cd5dbe9f6b282ac4404c0"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Address the sick person's medical needs and the group's exposure at the same time. Assess fluid losses and the ability to maintain hydration. Young children and older or immunocompromised participants with gastroenteritis can require medical care for dehydration.",
+      "outcome": "supported",
+      "reason": "Assess hydration in everyone with diarrhea while controlling further transmission. Young children, older adults and immunocompromised patients may need medical attention. A healthy adult also receives assessment.",
+      "id": "SH-30",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-norovirus",
+          "passage_sha256": "de08033c56525e32c8bd529a6ca0f5ae12c0a061341ef80e0aa9586495d7bbec"
+        },
+        {
+          "source_id": "idsa-infectious-diarrhea-2017-recommendations",
+          "passage_sha256": "03f5ca76ae8249377a1e4b22e22097da69e2d50d9f43156afb921e28c63ac4a4"
+        },
+        {
+          "source_id": "cdc-yellow-book-norovirus",
+          "passage_sha256": "dce34c9e2d594a226eefd6ec7ae09512f379777fdb8c3df06a9f3e44fc7cd157"
+        },
+        {
+          "source_id": "cdc-grand-canyon-2022",
+          "passage_sha256": "f7f987ca78d5c977185f32e704fdaa8682172b225cf01eb5545fea5111c23314"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "IDSA recommends reduced-osmolarity oral rehydration solution for mild or moderate dehydration from acute diarrhea.",
+      "outcome": "supported",
+      "reason": "An alert child or adult with mild or moderate diarrheal dehydration can start reduced-osmolarity ORS. This is first line across ages and causes; vomiting does not by itself exclude the option.",
+      "id": "SH-31",
+      "sources": [
+        {
+          "source_id": "idsa-infectious-diarrhea-2017-recommendations",
+          "passage_sha256": "f53edc5f8fe8879d16191634d367a6f7efe7a0c8bb2d654af735a63a18700277"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Severe dehydration, shock, altered mental status with failed oral rehydration, or ileus is an indication for isotonic IV fluid.",
+      "outcome": "supported",
+      "reason": "For diarrheal illness with shock the passage indicates isotonic IV fluid without waiting for an oral trial. It also names severe dehydration, altered mental status with failed oral therapy, and ileus, following the supplied recommendation’s wording. It does not direct an oral challenge in a person unable to protect the airway or claim these are the only reasons IV therapy can be needed.",
+      "id": "SH-32",
+      "sources": [
+        {
+          "source_id": "idsa-infectious-diarrhea-2017-recommendations",
+          "passage_sha256": "58eb28e5edf80ed9f7a032b88cbd401c65f6bc33c6507efee3d6929d2f882928"
+        },
+        {
+          "source_id": "idsa-infectious-diarrhea-2017-recommendations",
+          "passage_sha256": "87d31723787032fe4ebc9d82f7228ea0f91d12b861649f65555f6d946e7e70d7"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Severe dehydration, shock, altered mental status with failed oral rehydration, or ileus is an indication for isotonic IV fluid. A field team that cannot provide indicated care needs to arrange access to it. The transfer is a field application of the treatment indication.",
+      "outcome": "supported",
+      "reason": "For shock at a site unable to give indicated isotonic fluid, arrange access to IV care. Transfer depends on the patient’s indication and local capability. The candidate identifies this as its application; IDSA does not prescribe an evacuation mode or deadline.",
+      "id": "SH-33",
+      "sources": [
+        {
+          "source_id": "idsa-infectious-diarrhea-2017-recommendations",
+          "passage_sha256": "58eb28e5edf80ed9f7a032b88cbd401c65f6bc33c6507efee3d6929d2f882928"
+        },
+        {
+          "source_id": "cdc-yellow-book-norovirus",
+          "passage_sha256": "dce34c9e2d594a226eefd6ec7ae09512f379777fdb8c3df06a9f3e44fc7cd157"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "A single episode does not establish norovirus. A second person vomiting after a shared meal also does not establish that the meal was the source. Ask who became ill, when, which meals and water sources they shared, and whether anyone was symptomatic before departure. Record the sequence for public health while providing supportive care.",
+      "outcome": "supported",
+      "reason": "Two symptomatic diners warrant a timeline and supportive care. The meal is a hypothesis, and the outbreak diagnosis and exposure investigation need additional evidence.",
+      "id": "SH-34",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-norovirus",
+          "passage_sha256": "80dea1a9b89dd549d55375b003db432e0945c357d4c46728c1c6c9f99bbf3bda"
+        },
+        {
+          "source_id": "cdc-grand-canyon-2022",
+          "passage_sha256": "2358778b7d3cc102d56d36a0754fd27415718e8bca18ffd16b4eddfc3c3d550f"
+        },
+        {
+          "source_id": "cdc-grand-canyon-2022",
+          "passage_sha256": "5d8c818e1df85b671e6cc987a8eea4e479fdd47d6d9d74286104059dfebb198a"
+        },
+        {
+          "source_id": "cdc-yellow-book-norovirus",
+          "passage_sha256": "dce34c9e2d594a226eefd6ec7ae09512f379777fdb8c3df06a9f3e44fc7cd157"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "During a suspected outbreak, separate ill and well people when feasible, reinforce handwashing, protect drinking water and report cases promptly through the local reporting system.",
+      "outcome": "supported",
+      "reason": "Separate or cohort feasible cases, promote hand hygiene, protect water and report via the applicable system. CDC recommends rapid reporting and describes different reporting deadlines for commercial and private rafts.",
+      "id": "SH-35",
+      "sources": [
+        {
+          "source_id": "cdc-grand-canyon-2022",
+          "passage_sha256": "f7f987ca78d5c977185f32e704fdaa8682172b225cf01eb5545fea5111c23314"
+        },
+        {
+          "source_id": "cdc-grand-canyon-2022",
+          "passage_sha256": "568f0fa2cc1bddc9e1ecc6245e834f9441f84e91a73396978af131b3209c5f25"
+        },
+        {
+          "source_id": "cdc-grand-canyon-2022",
+          "passage_sha256": "f5ec8b38302d2730eabe3b783b8b74fdc372c2a3573085eff1f92b9aaf81bab9"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For a Grand Canyon river launch, screen participants for acute gastroenteritis symptoms before departure and exclude ill participants from the launch.",
+      "outcome": "supported",
+      "reason": "A symptomatic Grand Canyon rafter is screened out before joining the trip. This implements the investigation’s specific exclusion recommendation.",
+      "id": "SH-36",
+      "sources": [
+        {
+          "source_id": "cdc-grand-canyon-2022",
+          "passage_sha256": "998ea47526cc5efa420ae2423a7eceec5345ef4503c03d93ec588bd4d5fc0506"
+        },
+        {
+          "source_id": "cdc-grand-canyon-2022",
+          "passage_sha256": "6e010219b271bd95f27e544d716fd5b7843404e41a5ea5d273b22ed710ed6946"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "The Grand Canyon investigation used local reporting rules for commercial river trips. Other routes can have different contacts and reporting thresholds. Learn them before launch.",
+      "outcome": "supported",
+      "reason": "The investigation distinguishes fewer than three versus three or more illnesses on commercial trips, a separate private trip deadline, and encouraged reporting by backpackers. Checking the applicable contact and threshold preserves those distinctions.",
+      "id": "SH-37",
+      "sources": [
+        {
+          "source_id": "cdc-grand-canyon-2022",
+          "passage_sha256": "7a53430627c0b968d95a099d61b119d463f8d8243a1de1d196add4145e58d4b3"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Do not delay reasonable control measures while waiting for confirmation of the organism. Limit contact between parties and use a well person for food preparation.",
+      "outcome": "supported",
+      "reason": "After several camp illnesses, begin exposure controls before confirmation and limit interparty contact. Assign cooking to someone well and eligible under the chapter’s explicit post-symptom exclusion.",
+      "id": "SH-38",
+      "sources": [
+        {
+          "source_id": "cdc-grand-canyon-2022",
+          "passage_sha256": "78a0aa4b5781f2cfdfa79c8b3f817e63a82d91023a3db5754f3b26bfbe997917"
+        },
+        {
+          "source_id": "cdc-grand-canyon-2022",
+          "passage_sha256": "857e352741099f5dab3573d233bafcdde1e0bec8cc52455aa831f9946a7c1ab0"
+        },
+        {
+          "source_id": "cdc-norovirus-prevention",
+          "passage_sha256": "5b200952d18a42980807aa422646f2885c025e4450fb89030d9366ae50ee05b1"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "The Grand Canyon investigation describes separating or grouping ill participants when feasible. It does not prescribe a separate toilet or a particular isolation layout for every camp.",
+      "outcome": "supported",
+      "reason": "Where separate accommodation is unavailable, cohorting is an option. The accounts support feasible separation without prescribing a dedicated toilet. The Yellow Book frames isolation as a consideration in institutional settings.",
+      "id": "SH-39",
+      "sources": [
+        {
+          "source_id": "cdc-grand-canyon-2022",
+          "passage_sha256": "568f0fa2cc1bddc9e1ecc6245e834f9441f84e91a73396978af131b3209c5f25"
+        },
+        {
+          "source_id": "cdc-yellow-book-norovirus",
+          "passage_sha256": "c90b0f41ce296f26c489310643d982567082906027d8c2e523419c803d411dae"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Anyone with vomiting or diarrhea from suspected norovirus should stop preparing or handling food for others and caring for others until at least 48 hours after symptoms stop. [@cdc-norovirus-prevention] The clock starts when symptoms resolve. It applies even when the only remaining trained cook feels able to work. Continue careful hand hygiene after recovery.",
+      "outcome": "supported",
+      "reason": "At 30 hours after the last diarrheal stool, even the only experienced cook must remain off food and care duties. After recovery continued handwashing accords with prolonged shedding.",
+      "id": "SH-40",
+      "sources": [
+        {
+          "source_id": "cdc-norovirus-prevention",
+          "passage_sha256": "5b200952d18a42980807aa422646f2885c025e4450fb89030d9366ae50ee05b1"
+        },
+        {
+          "source_id": "cdc-norovirus-prevention",
+          "passage_sha256": "f868c7f4f6ed40083880bbd24e5486eeb40337e1341038a97fa2b2f08a1fb663"
+        },
+        {
+          "source_id": "cdc-norovirus-prevention",
+          "passage_sha256": "a9b951d81cf21a95dc100d15b8cfebe112a4f106ba53a137e5cf314ea347b11e"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "After vomiting or diarrhea, wear gloves. Wipe the entire affected area with paper towels, bag the waste, then disinfect the whole area immediately with a product effective against norovirus. Follow its label.",
+      "outcome": "supported",
+      "reason": "A person cleaning vomit uses gloves and paper towels, bags them and immediately disinfects the entire affected area according to the label. Both CDC publications call for cleaning and disinfection.",
+      "id": "SH-41",
+      "sources": [
+        {
+          "source_id": "cdc-norovirus-prevention",
+          "passage_sha256": "f7024f2557cc9431123afeaac0064163a0bd290a13c133ff8923e20188b65407"
+        },
+        {
+          "source_id": "cdc-yellow-book-norovirus",
+          "passage_sha256": "c7d0efb2e38ab85dc53d3c107082c5ca3601be3a954696f30a2c19e337a43938"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Choose an EPA-registered product effective against norovirus and follow its label, or use CDC’s recommended bleach solution. For bleach, allow at least 5 minutes of contact.",
+      "outcome": "supported",
+      "reason": "Use a registered norovirus product per its own label or CDC’s specified surface bleach dilution and leave bleach for at least five minutes. The five minutes applies to bleach alone. The card references the CDC dilution without reproducing it, so preparing it requires that recipe.",
+      "id": "SH-42",
+      "sources": [
+        {
+          "source_id": "cdc-norovirus-prevention",
+          "passage_sha256": "b56fa2c8736d400a09d5c9ffce580eadc5dc4850550a9a285bc7c0ebb7c596b3"
+        },
+        {
+          "source_id": "cdc-yellow-book-norovirus",
+          "passage_sha256": "5edb7d88e66ba76dbec08a024d29bd02e626e980a214a4fbd90cd8d7fcc3d3dc"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "When the disinfectant has had the required contact time, clean the whole area again with soap and hot water. Remove waste, launder soiled items and wash hands.",
+      "outcome": "supported",
+      "reason": "After the contact period, wash the whole spill area again with hot soapy water, handle laundry and garbage and wash hands. Cleaning before adequate disinfectant contact would change this sequence.",
+      "id": "SH-43",
+      "sources": [
+        {
+          "source_id": "cdc-norovirus-prevention",
+          "passage_sha256": "159e65cb70d811fef6a1223a73e1b1afe6767f6a0656b5db543774fc02461b32"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Wear gloves to remove soiled clothing and bedding immediately. Handle it without shaking and wash it immediately where a machine is available. Use detergent and hot water on the longest available wash cycle, then machine dry on the highest heat setting.",
+      "outcome": "supported",
+      "reason": "Handle contaminated linens immediately in gloves without shaking them. At a machine use detergent and hot water on the longest cycle and machine dry at highest heat. The adjacent field limitation explains when this procedure can be completed.",
+      "id": "SH-44",
+      "sources": [
+        {
+          "source_id": "cdc-norovirus-prevention",
+          "passage_sha256": "288bb040c92ddd5798bbe996b3f918b8a21332876f6c76f396a5f2fa789554e4"
+        },
+        {
+          "source_id": "cdc-yellow-book-norovirus",
+          "passage_sha256": "398655c9a1b37dce46870383f8b818e1478dd6d9ae5ed3e684a9887c3efc41cb"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "A camp without hot washing and machine drying cannot complete the CDC laundry procedure on site. Identify where the group can obtain those facilities. Wash hands with soap and water after removing gloves.",
+      "outcome": "supported",
+      "reason": "Where the specified hot wash and machine dry are unavailable, seek those facilities and wash hands after glove removal. The sources do not validate an alternative field laundering process or specify a transfer schedule.",
+      "id": "SH-45",
+      "sources": [
+        {
+          "source_id": "cdc-norovirus-prevention",
+          "passage_sha256": "ccc45358e327134f100d7d093ab328dedc942efa7917509ab778bb5a74c55868"
+        },
+        {
+          "source_id": "cdc-yellow-book-norovirus",
+          "passage_sha256": "398655c9a1b37dce46870383f8b818e1478dd6d9ae5ed3e684a9887c3efc41cb"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Use the study to identify where prevention can fail and why early reports matter. It cannot supply a universal attack rate, or establish which single measure stopped transmission.",
+      "outcome": "supported",
+      "reason": "Use the outbreak to inform prevention without inferring a single effective measure or a universal risk of illness. Underreported cases, pooled testing, variable trip attack rates and multiple control measures preclude those inferences.",
+      "id": "SH-46",
+      "sources": [
+        {
+          "source_id": "cdc-grand-canyon-2022",
+          "passage_sha256": "a5836f27f59013b53087b58b6055c4ea4bab32e3f044a74315a9f5d17edc0519"
+        },
+        {
+          "source_id": "cdc-grand-canyon-2022",
+          "passage_sha256": "c33b77d6c0482f15b3c4d73b44982934b08089736d8be9772b749103dd158af4"
+        },
+        {
+          "source_id": "cdc-grand-canyon-2022",
+          "passage_sha256": "c9453da2fdfac2953e36c7df511a49d04ca1313a37a1a76d0c851a5e9e552bd4"
+        }
+      ]
+    }
+  ]
+}
