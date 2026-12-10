@@ -1,0 +1,56 @@
+{
+  "topic_id": "cardiac-wilderness",
+  "verdict": "pass",
+  "critical_errors": [],
+  "major_errors": [],
+  "minor_errors": [],
+  "numeric_claims_verified": true,
+  "references_verified": true,
+  "guideline_currency_verified": true,
+  "publication_allowed": true,
+  "issues": [],
+  "verification_matrix": {
+    "schema_version": 2,
+    "units_sha256": "875c6f4bf0926dfed4080d8d8a539a06c533969e0980a04cb5db1c19be0e5f08",
+    "expected_unit_ids": [
+      "preflight::numeric_unrepresented:N13"
+    ],
+    "dispositions": [
+      {
+        "unit_id": "preflight::numeric_unrepresented:N13",
+        "state": "pass",
+        "draft_sections": [
+          "After a coronary event"
+        ],
+        "claim_ids": [
+          "N13",
+          "C12"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "three months after complicated acute coronary syndrome before traveling to altitude."
+      }
+    ],
+    "completeness": {
+      "expected": 1,
+      "disposed": 1,
+      "missing_unit_ids": [],
+      "duplicate_unit_ids": [],
+      "unknown_unit_ids": [],
+      "failing_without_issue": [],
+      "pass_contradicted": [],
+      "malformed": []
+    },
+    "complete": true,
+    "blocking_unit_ids": []
+  },
+  "criteria_evaluation": null,
+  "provider": "codex-session",
+  "model": "session reviewer",
+  "request": "d0712729e916ccd3933c765543da8fc329692aed36588c6178251b950918de9f",
+  "response_sha256": "82dcf77e53b3ca49cf514a4ca216e06a28cf7e42c2394e59e45c3720ebda6b6a",
+  "reviewer": "codex-sealed-cardiac3-primary",
+  "cost_usd": 0,
+  "deterministic_overrides": []
+}

@@ -1,0 +1,15 @@
+{
+  "binding_kind": "direct_evaluation",
+  "candidate_bytes_sha256": "6c3bf185897530dd0798940347d200db29785ed0562e13040c4f69f0690cf4c9",
+  "candidate_identity_sha256": "b002a3f8a1d99dce3fc9b34c9fa7beff20ccd987701f5d16f595b9f80fda261f",
+  "evaluation_input_sha256": "7e3dd79bcd3fbdccdcbedb7544b7a127e7519de1018b8fcb208a4bd7cee5b26d",
+  "evaluation_run": "codex-local/d0712729e916ccd3933c765543da8fc329692aed36588c6178251b950918de9f/82dcf77e53b3ca49cf514a4ca216e06a28cf7e42c2394e59e45c3720ebda6b6a/4df486cb3f28ea79d25a9f72768e2c10a491b02717715a20343356af7682a82d",
+  "evidence_packet_sha256": "cec0e21cba01f6de63a35233422c166a787fdbecad4c33b60920640d7f9e436e",
+  "record": "verification pair binding",
+  "schema_version": 2,
+  "source_binding_sha256": null,
+  "source_verification_sha256": null,
+  "topic_id": "cardiac-wilderness",
+  "verification_context_id": null,
+  "verification_sha256": "04e451c89077ca53ae3d96197dacbb7c4853dd94b5f043d57dc243b991b5d6ad"
+}

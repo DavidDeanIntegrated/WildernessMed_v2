@@ -1,0 +1,1322 @@
+{
+  "request": "d0712729e916ccd3933c765543da8fc329692aed36588c6178251b950918de9f",
+  "reading": "4ec0ee1ba44b3b75d38b091e55320c6840c93f37f0f8975064cfec09fbe2786b",
+  "primary_response_sha256": "82dcf77e53b3ca49cf514a4ca216e06a28cf7e42c2394e59e45c3720ebda6b6a",
+  "instruction_response_sha256": "4df486cb3f28ea79d25a9f72768e2c10a491b02717715a20343356af7682a82d",
+  "writer": "Codex author for second edition cardiac-wilderness",
+  "primary_reader": "codex-sealed-cardiac3-primary",
+  "independent_reader": "codex-cardiac3-source-independent-20261210",
+  "frozen_file_sha256": {
+    "candidate.md": "6c3bf185897530dd0798940347d200db29785ed0562e13040c4f69f0690cf4c9",
+    "corpus.txt": "b11f27316bd36aeaa88f7234ce948348514a3a03c46f288f8add29685ff15561",
+    "input.md": "7e3dd79bcd3fbdccdcbedb7544b7a127e7519de1018b8fcb208a4bd7cee5b26d",
+    "instructions.md": "864323a6d0455fc28e34bfe9bcc6592cdf0a42020cab66baa020ffd79229dc44",
+    "packet.json": "cec0e21cba01f6de63a35233422c166a787fdbecad4c33b60920640d7f9e436e",
+    "response-schema.json": "79f8d97f0ea286014ddb4ff8ef62629d897426da368fc5f9cde56098ec1718ad",
+    "review.json": "77ad35d165c8f135189d2e57428d3d3977fae760e3bbb29562470b628daa4e55"
+  },
+  "sections_examined": [
+    "S01",
+    "S02",
+    "S03",
+    "S04",
+    "S05",
+    "S06",
+    "S07",
+    "S08",
+    "S09"
+  ],
+  "primary": [
+    {
+      "candidate_quote": "Establish stability at home and compare current exercise tolerance with\n        the proposed load, terrain, altitude and available rescue. Plan acclimatization\n        and slower early activity with the traveler.",
+      "outcome": "supported",
+      "reason": "AHA scientific statement, physiology and conclusions: C01 applies the personalized pretravel assessment to load, escape options and acclimatization. Equal fitness with an inaccessible evacuation route gives a different planning decision.",
+      "section": "S01",
+      "challenge": "Does stability alone settle the itinerary?",
+      "sources": [
+        {
+          "source_id": "doi-10-1161-jaha-121-023225",
+          "passage_sha256": "7dd8510721a5e8186bac897185bf7678c1b456999ba0626878c9447c0c34e0e1"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "CDC lists unstable angina and decompensated heart failure as contraindications\n        to ascent. Stable angina and compensated heart failure require caution.",
+      "outcome": "supported",
+      "reason": "CDC Yellow Book Table 3.5.3, caution and contraindication columns. Stable angina and compensated failure are listed for caution, unstable angina and decompensated failure appear in the contraindications column. C02 retains that distinction and the high-altitude scope.",
+      "section": "S01",
+      "challenge": "Does stable disease carry the same exclusion as active decompensation?",
+      "sources": [
+        {
+          "source_id": "cdc-high-altitude-travel-2026",
+          "passage_sha256": "713fa230235576472653c887258b230c444def7ee7089a87adc62cc964e1772a"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "CDC lists myocardial infarction or stroke less than 90 days before ascent\n        as a contraindication. Its table pertains to high-altitude ascent.",
+      "outcome": "supported",
+      "reason": "CDC Yellow Book Table 3.5.3 contraindications. At 89 days a prior MI or stroke meets the listed exclusion. At 90 days this particular time criterion expires. No automatic clearance follows. C11 and N11 accurately describe the CDC position.",
+      "section": "S01",
+      "challenge": "Are the CDC event, inequality and reference date intact?",
+      "sources": [
+        {
+          "source_id": "cdc-high-altitude-travel-2026",
+          "passage_sha256": "e029c122710956e88e536c49a53c323f7293943281425921192e09bfed2ea500"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "The AHA altitude statement advises waiting at least four weeks after uncomplicated\n        acute coronary syndrome and three months after complicated acute coronary\n        syndrome before traveling to altitude.",
+      "outcome": "supported",
+      "reason": "AHA scientific statement, Sudden Cardiac Death, Clinical Implications. At six weeks the uncomplicated interval has elapsed while the complicated interval continues. C12/N12/N13 reflect the issuing text and retain months as months.",
+      "section": "S01",
+      "challenge": "Does the AHA statement distinguish uncomplicated from complicated ACS?",
+      "sources": [
+        {
+          "source_id": "doi-10-1161-jaha-121-023225",
+          "passage_sha256": "80cc133c35943275db7853a2deffd174e9d072d25a97bcab82a752684ddab8f2"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Coronary artery disease warrants consultation with a physician familiar\n        with altitude medicine before high-altitude travel, even when disease is well\n        controlled.",
+      "outcome": "supported",
+      "reason": "CDC, Preexisting medical conditions, paragraph preceding Table 3.5.3. C17 applies even to the revascularized traveler in the lower-risk column. It asks for consultation and does not mandate a stress test.",
+      "section": "S01",
+      "challenge": "Does revascularized or controlled CAD eliminate the advice to consult?",
+      "sources": [
+        {
+          "source_id": "cdc-high-altitude-travel-2026",
+          "passage_sha256": "ab190c26866ec68390d366b352a747d04836c4ea031dde649cbe7ff5acecef15"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Activate emergency medical services for suspected heart attack, including\n        a presentation with suggestive symptoms and no chest pain.",
+      "outcome": "supported",
+      "reason": "AHA patient emergency guidance, Quick Facts. Any symptoms indicative of a heart attack prompt EMS. A person with suspected infarction and dyspnea alone also qualifies. The separate aspirin rule still requires chest pain. C21 is faithful to the original authority.",
+      "section": "S01",
+      "challenge": "Must there be chest pain to summon help?",
+      "sources": [
+        {
+          "source_id": "aha-heart-attack-warning-signs",
+          "passage_sha256": "f05746c31a00b936020bbaabec7505141401fb95b7ff26a56c43e44c966c72ce"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Activate EMS for acute chest pain in an adult and arrange EMS transport\n        to the closest emergency department. In remote terrain use the expedition\n        emergency communications plan to reach rescuers.",
+      "outcome": "supported",
+      "reason": "AHA/Red Cross first-aid guideline, Top 10 Take-Home Messages 3, and activation section. Adult acute chest pain prompts EMS for closest ED transport, even when symptoms improve. Expedition communications implement the general response in a remote setting. C03 does not substitute private transport.",
+      "section": "S01",
+      "challenge": "Who calls EMS, for which pain, and who transports?",
+      "sources": [
+        {
+          "source_id": "aha-redcross-2024-first-aid-full",
+          "passage_sha256": "ad38021dec70910b246e816bd82256dd23a8ac748c4d61bc03472e43e722776e"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "While awaiting EMS, an alert adult with nontraumatic chest pain may be\n        encouraged to chew and swallow 162–325 mg of aspirin unless allergic or previously\n        advised by a clinician to avoid it.",
+      "outcome": "supported",
+      "reason": "AHA/Red Cross First Aid for Chest Pain, recommendation 2 (2b B-NR). C04/N04 apply to an alert adult with nontraumatic chest pain awaiting EMS. A first-aider may encourage chewing and swallowing 162–325 mg, and should withhold when allergic to aspirin or previously advised against it. No repeat regimen is given.",
+      "section": "S01",
+      "challenge": "Do dose, route, exclusions, timing and optionality agree?",
+      "sources": [
+        {
+          "source_id": "aha-redcross-2024-first-aid-full",
+          "passage_sha256": "b9af208a92437269c871081b759691dc1193656c6edb3e4593a0d1bca5ce614a"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "If uncertain whether the person should take aspirin, waiting for EMS without\n        giving aspirin is reasonable.",
+      "outcome": "supported",
+      "reason": "AHA/Red Cross recommendation 3 (2b C-EO). If a contraindication is uncertain, waiting without giving aspirin is reasonable. With clear eligibility offering aspirin remains optional. C05 preserves that discretion.",
+      "section": "S01",
+      "challenge": "Must the first-aider give aspirin if uncertain?",
+      "sources": [
+        {
+          "source_id": "aha-redcross-2024-first-aid-full",
+          "passage_sha256": "d0111229cffdd87d49d5d54d22dfcbd9ab7dd5f71b8c7d335e45a15cb486802b"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "With suspected high-altitude pulmonary edema (HAPE), urgent descent is\n        mandatory in most circumstances. Minimize exertion and give oxygen if available.\n        See the mild HAPE exception below.",
+      "outcome": "supported",
+      "reason": "CDC HAPE Treatment. Most circumstances require urgent descent, least possible exertion, and available oxygen. One more severe presentation stays in this pathway even if oxygen is available. C18 explicitly points to the separate mild exception.",
+      "section": "S01",
+      "challenge": "Does oxygen availability cancel the usual need for urgent descent?",
+      "sources": [
+        {
+          "source_id": "cdc-high-altitude-travel-2026",
+          "passage_sha256": "750e7ce639d7bcc1fefdab3287c5f6623aad6c9c21a28e872fe10632880848dd"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For selected mild HAPE with access to oxygen, CDC describes oxygen over\n        2–4 days and bed rest at the current altitude. Descend if symptoms worsen\n        despite rest or treatment there.",
+      "outcome": "supported",
+      "reason": "CDC HAPE Treatment gives hospitals and clinics as examples. Selected mild cases with oxygen for the described 2–4 days and bed rest may remain; a brief oxygen supply cannot deliver this course. This is an option, not a mandatory wait. The general descent rule at corpus line 171 covers deterioration. C20 and N20 retain the duration and escalation.",
+      "section": "S01",
+      "challenge": "Does the exception require a clinic, or permit all patients holding a cylinder to stay?",
+      "sources": [
+        {
+          "source_id": "cdc-high-altitude-travel-2026",
+          "passage_sha256": "2930cd2eb88333327d6087052e78fb21b8392878519d55c5d712628f94ce284c"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "When descent is indicated but not immediately feasible, use available\n        oxygen or portable hyperbaric treatment while arranging descent.",
+      "outcome": "supported",
+      "reason": "CDC HAPE Treatment. C19 preserves the alternative between available oxygen and portable hyperbaric treatment as a bridge when descent is indicated. If immediate descent becomes feasible the obstacle to it is removed.",
+      "section": "S01",
+      "challenge": "What changes when urgent descent is temporarily impossible?",
+      "sources": [
+        {
+          "source_id": "cdc-high-altitude-travel-2026",
+          "passage_sha256": "9c30cd6dce731d41270423f1252142edf0899dbfdbe4d471bfdf408c0a069390"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Establish stability at home and compare current exercise tolerance with the proposed load, terrain, altitude and available rescue. Plan acclimatization and slower early activity with the traveler.",
+      "outcome": "supported",
+      "reason": "AHA scientific statement, physiology and conclusions: C01 applies the personalized pretravel assessment to load, escape options and acclimatization. Equal fitness with an inaccessible evacuation route gives a different planning decision.",
+      "section": "S02",
+      "challenge": "Does stability alone settle the itinerary?",
+      "sources": [
+        {
+          "source_id": "doi-10-1161-jaha-121-023225",
+          "passage_sha256": "7dd8510721a5e8186bac897185bf7678c1b456999ba0626878c9447c0c34e0e1"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "CDC lists unstable angina and decompensated heart failure as contraindications to ascent. Stable angina and compensated heart failure require caution.",
+      "outcome": "supported",
+      "reason": "CDC Yellow Book Table 3.5.3, caution and contraindication columns. Stable angina and compensated failure are listed for caution, unstable angina and decompensated failure appear in the contraindications column. C02 retains that distinction and the high-altitude scope.",
+      "section": "S02",
+      "challenge": "Does stable disease carry the same exclusion as active decompensation?",
+      "sources": [
+        {
+          "source_id": "cdc-high-altitude-travel-2026",
+          "passage_sha256": "713fa230235576472653c887258b230c444def7ee7089a87adc62cc964e1772a"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "CDC lists myocardial infarction or stroke less than 90 days before ascent as a contraindication. Its table pertains to high-altitude ascent.",
+      "outcome": "supported",
+      "reason": "CDC Yellow Book Table 3.5.3 contraindications. At 89 days a prior MI or stroke meets the listed exclusion. At 90 days this particular time criterion expires. No automatic clearance follows. C11 and N11 accurately describe the CDC position.",
+      "section": "S02",
+      "challenge": "Are the CDC event, inequality and reference date intact?",
+      "sources": [
+        {
+          "source_id": "cdc-high-altitude-travel-2026",
+          "passage_sha256": "e029c122710956e88e536c49a53c323f7293943281425921192e09bfed2ea500"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "The AHA altitude statement advises waiting at least four weeks after uncomplicated acute coronary syndrome and three months after complicated acute coronary syndrome before traveling to altitude.",
+      "outcome": "supported",
+      "reason": "AHA scientific statement, Sudden Cardiac Death, Clinical Implications. At six weeks the uncomplicated interval has elapsed while the complicated interval continues. C12/N12/N13 reflect the issuing text and retain months as months.",
+      "section": "S02",
+      "challenge": "Does the AHA statement distinguish uncomplicated from complicated ACS?",
+      "sources": [
+        {
+          "source_id": "doi-10-1161-jaha-121-023225",
+          "passage_sha256": "80cc133c35943275db7853a2deffd174e9d072d25a97bcab82a752684ddab8f2"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Coronary artery disease warrants consultation with a physician familiar with altitude medicine before high-altitude travel, even when disease is well controlled.",
+      "outcome": "supported",
+      "reason": "CDC, Preexisting medical conditions, paragraph preceding Table 3.5.3. C17 applies even to the revascularized traveler in the lower-risk column. It asks for consultation and does not mandate a stress test.",
+      "section": "S02",
+      "challenge": "Does revascularized or controlled CAD eliminate the advice to consult?",
+      "sources": [
+        {
+          "source_id": "cdc-high-altitude-travel-2026",
+          "passage_sha256": "ab190c26866ec68390d366b352a747d04836c4ea031dde649cbe7ff5acecef15"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Activate emergency medical services for suspected heart attack, including a presentation with suggestive symptoms and no chest pain.",
+      "outcome": "supported",
+      "reason": "AHA patient emergency guidance, Quick Facts. Any symptoms indicative of a heart attack prompt EMS. A person with suspected infarction and dyspnea alone also qualifies. The separate aspirin rule still requires chest pain. C21 is faithful to the original authority.",
+      "section": "S02",
+      "challenge": "Must there be chest pain to summon help?",
+      "sources": [
+        {
+          "source_id": "aha-heart-attack-warning-signs",
+          "passage_sha256": "f05746c31a00b936020bbaabec7505141401fb95b7ff26a56c43e44c966c72ce"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Activate EMS for acute chest pain in an adult and arrange EMS transport to the closest emergency department. In remote terrain use the expedition emergency communications plan to reach rescuers.",
+      "outcome": "supported",
+      "reason": "AHA/Red Cross first-aid guideline, Top 10 Take-Home Messages 3, and activation section. Adult acute chest pain prompts EMS for closest ED transport, even when symptoms improve. Expedition communications implement the general response in a remote setting. C03 does not substitute private transport.",
+      "section": "S02",
+      "challenge": "Who calls EMS, for which pain, and who transports?",
+      "sources": [
+        {
+          "source_id": "aha-redcross-2024-first-aid-full",
+          "passage_sha256": "ad38021dec70910b246e816bd82256dd23a8ac748c4d61bc03472e43e722776e"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "While awaiting EMS, an alert adult with nontraumatic chest pain may be encouraged to chew and swallow 162–325 mg of aspirin unless allergic or previously advised by a clinician to avoid it.",
+      "outcome": "supported",
+      "reason": "AHA/Red Cross First Aid for Chest Pain, recommendation 2 (2b B-NR). C04/N04 apply to an alert adult with nontraumatic chest pain awaiting EMS. A first-aider may encourage chewing and swallowing 162–325 mg, and should withhold when allergic to aspirin or previously advised against it. No repeat regimen is given.",
+      "section": "S02",
+      "challenge": "Do dose, route, exclusions, timing and optionality agree?",
+      "sources": [
+        {
+          "source_id": "aha-redcross-2024-first-aid-full",
+          "passage_sha256": "b9af208a92437269c871081b759691dc1193656c6edb3e4593a0d1bca5ce614a"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "If uncertain whether the person should take aspirin, waiting for EMS without giving aspirin is reasonable.",
+      "outcome": "supported",
+      "reason": "AHA/Red Cross recommendation 3 (2b C-EO). If a contraindication is uncertain, waiting without giving aspirin is reasonable. With clear eligibility offering aspirin remains optional. C05 preserves that discretion.",
+      "section": "S02",
+      "challenge": "Must the first-aider give aspirin if uncertain?",
+      "sources": [
+        {
+          "source_id": "aha-redcross-2024-first-aid-full",
+          "passage_sha256": "d0111229cffdd87d49d5d54d22dfcbd9ab7dd5f71b8c7d335e45a15cb486802b"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "With suspected high-altitude pulmonary edema (HAPE), urgent descent is mandatory in most circumstances. Minimize exertion and give oxygen if available. See the mild HAPE exception below.",
+      "outcome": "supported",
+      "reason": "CDC HAPE Treatment. Most circumstances require urgent descent, least possible exertion, and available oxygen. One more severe presentation stays in this pathway even if oxygen is available. C18 explicitly points to the separate mild exception.",
+      "section": "S02",
+      "challenge": "Does oxygen availability cancel the usual need for urgent descent?",
+      "sources": [
+        {
+          "source_id": "cdc-high-altitude-travel-2026",
+          "passage_sha256": "750e7ce639d7bcc1fefdab3287c5f6623aad6c9c21a28e872fe10632880848dd"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For selected mild HAPE with access to oxygen, CDC describes oxygen over 2–4 days and bed rest at the current altitude. Descend if symptoms worsen despite rest or treatment there.",
+      "outcome": "supported",
+      "reason": "CDC HAPE Treatment gives hospitals and clinics as examples. Selected mild cases with oxygen for the described 2–4 days and bed rest may remain; a brief oxygen supply cannot deliver this course. This is an option, not a mandatory wait. The general descent rule at corpus line 171 covers deterioration. C20 and N20 retain the duration and escalation.",
+      "section": "S02",
+      "challenge": "Does the exception require a clinic, or permit all patients holding a cylinder to stay?",
+      "sources": [
+        {
+          "source_id": "cdc-high-altitude-travel-2026",
+          "passage_sha256": "2930cd2eb88333327d6087052e78fb21b8392878519d55c5d712628f94ce284c"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "When descent is indicated but not immediately feasible, use available oxygen or portable hyperbaric treatment while arranging descent.",
+      "outcome": "supported",
+      "reason": "CDC HAPE Treatment. C19 preserves the alternative between available oxygen and portable hyperbaric treatment as a bridge when descent is indicated. If immediate descent becomes feasible the obstacle to it is removed.",
+      "section": "S02",
+      "challenge": "What changes when urgent descent is temporarily impossible?",
+      "sources": [
+        {
+          "source_id": "cdc-high-altitude-travel-2026",
+          "passage_sha256": "9c30cd6dce731d41270423f1252142edf0899dbfdbe4d471bfdf408c0a069390"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "In healthy coronary arteries, increased flow can partly offset reduced arterial oxygen content. Atherosclerosis limits that response and in some circumstances a diseased vessel constricts during exercise. Heart rate and blood pressure can rise with hypoxic sympathetic activation. The resulting mismatch helps explain why a workload that was comfortable yesterday at home may provoke symptoms today. Acclimatization and gradual workload progression can improve tolerance. They cannot make active ischemia safe.",
+      "outcome": "supported",
+      "reason": "AHA CAD physiology documents increased demand and possible paradoxical constriction. C10 permits the individual variability expressed here. The adjacent functional-capacity discussion describes lower work intensity at comparable heart rate. Neither is offered as evidence of safety during active ischemia.",
+      "section": "S03",
+      "challenge": "Does the causal account claim every diseased vessel constricts?",
+      "sources": [
+        {
+          "source_id": "doi-10-1161-jaha-121-023225",
+          "passage_sha256": "8b2a6f0a3bc6f669cd6b897724f7d587f08e4241d6bd2422223d565560dcbffe"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Ask about the most demanding *recent* activity completed comfortably, exertional symptoms, recent events or hospitalization, signs of congestion, arrhythmia control and any recent medication or device changes. Put the itinerary next to that history. Record the highest sleeping and working elevations, the largest change in elevation, when the heaviest work occurs, whether the group can shorten a day, and how long it takes to reach clinical care. A participant who can leave an accessible day walk at any point faces a different decision on a committing traverse. These questions translate the AHA pretravel assessment into route choices.",
+      "outcome": "supported",
+      "reason": "AHA physiology, Figure 4 caption, conclusions and evacuation planning support a patient-specific plan. A remote traverse with identical walking capacity entails different access to care. These are expressly described as applications. The figure image is absent, but the accompanying prose supports the claims.",
+      "section": "S04",
+      "challenge": "Are itinerary questions presented as a validated clearance algorithm?",
+      "sources": [
+        {
+          "source_id": "doi-10-1161-jaha-121-023225",
+          "passage_sha256": "a52dfb2bbf3cd2ea601d24b664dc38c6c74ed21be1e0e3b0f843b7d6ae4b5caa"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "CDC lists unstable angina and decompensated heart failure as contraindications to ascent. Stable angina and compensated heart failure require caution. [@cdc-high-altitude-travel-2026] The CDC table distinguishes controlled hypertension from poorly controlled hypertension, compensated heart failure from decompensation, and revascularized coronary disease from ongoing stable or unstable angina. A procedure in the past does not erase symptoms in the present.",
+      "outcome": "supported",
+      "reason": "CDC Table 3.5.3. Revascularization appears under likely no extra risk. Stable angina and poorly controlled hypertension are caution conditions and unstable angina is contraindicated. Current symptoms and control still affect planning.",
+      "section": "S04",
+      "challenge": "Does a previous procedure override a change in symptoms?",
+      "sources": [
+        {
+          "source_id": "cdc-high-altitude-travel-2026",
+          "passage_sha256": "97d933cedced2a810d2a5f74abce452ab7b20df87e3695127b58083a56daffa8"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "In coronary disease, a gradual ascent and gradual increases in exercise load allow time for acclimatization. Tailor pretravel exercise testing to the patient and planned workload. [@doi-10-1161-jaha-121-023225] A clinician might use exercise testing when reported capacity is uncertain or when symptoms or the proposed activity warrant further evaluation. An isolated test result cannot reproduce repeated climbs, equipment loads, heat, hypoxia and evacuation delay. Acute hypoxic exercise testing lacks validation as a general predictor of altitude safety.",
+      "outcome": "supported",
+      "reason": "AHA CAD clinical implications and conclusions support C14, gradual ascent, tempered workload and testing based on individual risk. Normal testing does not establish general clearance. Uncertain capacity can warrant evaluation.",
+      "section": "S04",
+      "challenge": "Is testing mandatory, predictive or precluded?",
+      "sources": [
+        {
+          "source_id": "doi-10-1161-jaha-121-023225",
+          "passage_sha256": "6f5e2ba911604049445c88cc1d4c837eb1a7332676d3394eca6624ee001ea129"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "The heart-failure data are more limited for preserved than reduced ejection fraction. The AHA statement reports no published tolerance studies in preserved ejection fraction at the time of its review.",
+      "outcome": "supported",
+      "reason": "AHA Heart Failure With Preserved Ejection Fraction. C16 is explicitly dated to the statement and does not transfer reduced-EF tolerance findings unqualified.",
+      "section": "S04",
+      "challenge": "Does a historical absence of HFpEF studies become a timeless claim?",
+      "sources": [
+        {
+          "source_id": "doi-10-1161-jaha-121-023225",
+          "passage_sha256": "37fc8a5c8b5184531ce27932f1776e2f8eb879696b921ab040a370499079788a"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "CDC lists myocardial infarction or stroke less than 90 days before ascent as a contraindication. Its table pertains to high-altitude ascent. [@cdc-high-altitude-travel-2026] The AHA altitude statement advises waiting at least four weeks after uncomplicated acute coronary syndrome and three months after complicated acute coronary syndrome before traveling to altitude. [@doi-10-1161-jaha-121-023225] These statements address overlapping diagnoses using different classifications. A myocardial infarction can be an uncomplicated acute coronary syndrome. At six weeks such a patient could have passed the AHA minimum while still meeting the CDC contraindication to ascent. A patient with a stroke has a CDC category, whereas the AHA coronary-syndrome interval answers a different question. Record which event occurred, any complications, the intended altitude and which source applies. At six weeks after an uncomplicated infarction, CDC still lists ascent as contraindicated. The AHA minimum interval for uncomplicated acute coronary syndrome has elapsed. The statements give no rule for choosing between them. Review both with the treating cardiologist and a physician familiar with altitude medicine.",
+      "outcome": "supported",
+      "reason": "CDC Table 3.5.3. At six weeks after uncomplicated MI its <90 day contraindication applies. The text explicitly retains the overlapping advice and offers individual review. A stroke alone is covered by CDC but is not an ACS. Neither the table nor its note declares replacement.",
+      "section": "S05",
+      "challenge": "Is CDC formally replacing AHA, or does the draft invent precedence?",
+      "sources": [
+        {
+          "source_id": "cdc-high-altitude-travel-2026",
+          "passage_sha256": "e029c122710956e88e536c49a53c323f7293943281425921192e09bfed2ea500"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "The AHA altitude statement advises waiting at least four weeks after uncomplicated acute coronary syndrome and three months after complicated acute coronary syndrome before traveling to altitude. [@doi-10-1161-jaha-121-023225] These statements address overlapping diagnoses using different classifications. A myocardial infarction can be an uncomplicated acute coronary syndrome. At six weeks such a patient could have passed the AHA minimum while still meeting the CDC contraindication to ascent. A patient with a stroke has a CDC category, whereas the AHA coronary-syndrome interval answers a different question. Record which event occurred, any complications, the intended altitude and which source applies. At six weeks after an uncomplicated infarction, CDC still lists ascent as contraindicated. The AHA minimum interval for uncomplicated acute coronary syndrome has elapsed. The statements give no rule for choosing between them.",
+      "outcome": "supported",
+      "reason": "AHA Sudden Cardiac Death, Clinical Implications. Its uncomplicated wait has elapsed, while a complicated ACS at six weeks still falls inside its three months. AHA supplies no rule displacing the CDC category; the candidate explicitly treats this as an overlap without individual clearance.",
+      "section": "S05",
+      "challenge": "Could the elapsed AHA wait be taken as clearance for the same six-week patient?",
+      "sources": [
+        {
+          "source_id": "doi-10-1161-jaha-121-023225",
+          "passage_sha256": "80cc133c35943275db7853a2deffd174e9d072d25a97bcab82a752684ddab8f2"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Optimize and continue established coronary disease therapy. Altitude alone does not justify increasing doses or starting new drugs in the absence of an indication at sea level.",
+      "outcome": "supported",
+      "reason": "AHA CAD clinical implications, C06. No empirical altitude-only escalation is advocated. A sea-level indication still permits clinically indicated changes.",
+      "section": "S06",
+      "challenge": "Should travel itself initiate or escalate coronary medication?",
+      "sources": [
+        {
+          "source_id": "doi-10-1161-jaha-121-023225",
+          "passage_sha256": "e2ca7bd7a5201ac0ad095faa228291bc464a37eb73a9bd9b5740ea26fbeab035"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Make a written hot-weather plan for medication changes, fluid needs and return to the usual regimen. Avoid abrupt medication cessation and monitor people with heart failure for both dehydration and overload.",
+      "outcome": "supported",
+      "reason": "CDC clinician guidance, Medications. C08 supports documented individual adjustments and return to baseline. A hot day alone does not trigger stopping treatment. The fluid-management section specifically calls for monitoring for both dehydration and overload in heart failure.",
+      "section": "S06",
+      "challenge": "Does the hot-day plan prescribe a routine diuretic hold?",
+      "sources": [
+        {
+          "source_id": "cdc-heat-cardiovascular-guidance",
+          "passage_sha256": "dad64fc97388ced9a77570b7b7bad70f82b6f2dab6132a66f8fb219e1cafce3e"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Greater breathlessness or exertional fatigue than usual warrants attention even if another participant attributes the change to the heat.",
+      "outcome": "supported",
+      "reason": "CDC clinician guidance lists increased breathlessness and fatigue as worsening cardiovascular symptoms. The example preserves a personal baseline.",
+      "section": "S06",
+      "challenge": "Is a change in symptoms from usual clinically meaningful in hot weather?",
+      "sources": [
+        {
+          "source_id": "cdc-heat-cardiovascular-guidance",
+          "passage_sha256": "b90110bb0d64e156860d0d17df9ce0c569305d80bc330ea1dd85a27bd03c7855"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Check pacemaker or implanted defibrillator function before travel. Review mechanical interference from equipment such as pack straps. Uncontrolled arrhythmias require particular caution.",
+      "outcome": "supported",
+      "reason": "AHA Sudden Cardiac Death, Clinical Implications. C07 covers function and possible mechanical interference separately. The next sentence specifically advises caution in uncontrolled arrhythmia without predicting every patient will deteriorate.",
+      "section": "S06",
+      "challenge": "Does normal device function dispense with checking equipment fit?",
+      "sources": [
+        {
+          "source_id": "doi-10-1161-jaha-121-023225",
+          "passage_sha256": "7ef61520724fec43a3e68f15399c0f8c858500f9b960b1f0aaaa8bc96fb4c6d8"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Carry medication in original containers, with extra for delays. Keep a list of conditions, drugs and allergies, destination care options and medical evacuation arrangements.",
+      "outcome": "supported",
+      "reason": "CDC Yellow Book, Box 2.4.1. Extra medicines and original containers are explicit. The same box specifies the clinician letter, allergies, provider contacts and evacuation assistance. C09 applies these planning items to a remote journey.",
+      "section": "S06",
+      "challenge": "Does the travel advice preserve the supply and documentation requirements?",
+      "sources": [
+        {
+          "source_id": "cdc-travel-chronic-2026",
+          "passage_sha256": "179fc3c63add3a67b23286531a730a3a7e012b67dfd04eb7775928053a9167c6"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Activate emergency medical services for suspected heart attack, including a presentation with suggestive symptoms and no chest pain.",
+      "outcome": "supported",
+      "reason": "AHA patient emergency guidance, Quick Facts. Any symptoms indicative of a heart attack prompt EMS. A person with suspected infarction and dyspnea alone also qualifies. The separate aspirin rule still requires chest pain. C21 is faithful to the original authority.",
+      "section": "S07",
+      "challenge": "Must there be chest pain to summon help?",
+      "sources": [
+        {
+          "source_id": "aha-heart-attack-warning-signs",
+          "passage_sha256": "f05746c31a00b936020bbaabec7505141401fb95b7ff26a56c43e44c966c72ce"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Activate EMS for acute chest pain in an adult and arrange EMS transport to the closest emergency department. In remote terrain use the expedition emergency communications plan to reach rescuers.",
+      "outcome": "supported",
+      "reason": "AHA/Red Cross first-aid guideline, Top 10 Take-Home Messages 3, and activation section. Adult acute chest pain prompts EMS for closest ED transport, even when symptoms improve. Expedition communications implement the general response in a remote setting. C03 does not substitute private transport.",
+      "section": "S07",
+      "challenge": "Who calls EMS, for which pain, and who transports?",
+      "sources": [
+        {
+          "source_id": "aha-redcross-2024-first-aid-full",
+          "passage_sha256": "ad38021dec70910b246e816bd82256dd23a8ac748c4d61bc03472e43e722776e"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "While awaiting EMS, an alert adult with nontraumatic chest pain may be encouraged to chew and swallow 162–325 mg of aspirin unless allergic or previously advised by a clinician to avoid it.",
+      "outcome": "supported",
+      "reason": "AHA/Red Cross First Aid for Chest Pain, recommendation 2 (2b B-NR). C04/N04 apply to an alert adult with nontraumatic chest pain awaiting EMS. A first-aider may encourage chewing and swallowing 162–325 mg, and should withhold when allergic to aspirin or previously advised against it. No repeat regimen is given.",
+      "section": "S07",
+      "challenge": "Do dose, route, exclusions, timing and optionality agree?",
+      "sources": [
+        {
+          "source_id": "aha-redcross-2024-first-aid-full",
+          "passage_sha256": "b9af208a92437269c871081b759691dc1193656c6edb3e4593a0d1bca5ce614a"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "If uncertain whether the person should take aspirin, waiting for EMS without giving aspirin is reasonable.",
+      "outcome": "supported",
+      "reason": "AHA/Red Cross recommendation 3 (2b C-EO). If a contraindication is uncertain, waiting without giving aspirin is reasonable. With clear eligibility offering aspirin remains optional. C05 preserves that discretion.",
+      "section": "S07",
+      "challenge": "Must the first-aider give aspirin if uncertain?",
+      "sources": [
+        {
+          "source_id": "aha-redcross-2024-first-aid-full",
+          "passage_sha256": "d0111229cffdd87d49d5d54d22dfcbd9ab7dd5f71b8c7d335e45a15cb486802b"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "With suspected high-altitude pulmonary edema (HAPE), urgent descent is mandatory in most circumstances. Minimize exertion and give oxygen if available. See the mild HAPE exception below.",
+      "outcome": "supported",
+      "reason": "CDC HAPE Treatment. Most circumstances require urgent descent, least possible exertion, and available oxygen. One more severe presentation stays in this pathway even if oxygen is available. C18 explicitly points to the separate mild exception.",
+      "section": "S07",
+      "challenge": "Does oxygen availability cancel the usual need for urgent descent?",
+      "sources": [
+        {
+          "source_id": "cdc-high-altitude-travel-2026",
+          "passage_sha256": "750e7ce639d7bcc1fefdab3287c5f6623aad6c9c21a28e872fe10632880848dd"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For selected mild HAPE with access to oxygen, CDC describes oxygen over 2–4 days and bed rest at the current altitude. Descend if symptoms worsen despite rest or treatment there.",
+      "outcome": "supported",
+      "reason": "CDC HAPE Treatment gives hospitals and clinics as examples. Selected mild cases with oxygen for the described 2–4 days and bed rest may remain; a brief oxygen supply cannot deliver this course. This is an option, not a mandatory wait. The general descent rule at corpus line 171 covers deterioration. C20 and N20 retain the duration and escalation.",
+      "section": "S07",
+      "challenge": "Does the exception require a clinic, or permit all patients holding a cylinder to stay?",
+      "sources": [
+        {
+          "source_id": "cdc-high-altitude-travel-2026",
+          "passage_sha256": "2930cd2eb88333327d6087052e78fb21b8392878519d55c5d712628f94ce284c"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "When descent is indicated but not immediately feasible, use available oxygen or portable hyperbaric treatment while arranging descent.",
+      "outcome": "supported",
+      "reason": "CDC HAPE Treatment. C19 preserves the alternative between available oxygen and portable hyperbaric treatment as a bridge when descent is indicated. If immediate descent becomes feasible the obstacle to it is removed.",
+      "section": "S07",
+      "challenge": "What changes when urgent descent is temporarily impossible?",
+      "sources": [
+        {
+          "source_id": "cdc-high-altitude-travel-2026",
+          "passage_sha256": "9c30cd6dce731d41270423f1252142edf0899dbfdbe4d471bfdf408c0a069390"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Chest discomfort may be absent in acute myocardial infarction. Shortness of breath, nausea, sweating, lightheadedness or discomfort in the stomach, jaw, neck or back can accompany a heart attack.",
+      "outcome": "supported",
+      "reason": "AHA/Red Cross recommendation-specific supportive text 1, C13. Dyspnea, back, neck, jaw or stomach discomfort, sweating, nausea and lightheadedness are explicitly listed. The separate AHA Quick Facts is the source of the emergency response instruction.",
+      "section": "S07",
+      "challenge": "Does the symptom list suggest that painless infarction can occur?",
+      "sources": [
+        {
+          "source_id": "aha-redcross-2024-first-aid-full",
+          "passage_sha256": "159b49be9a77112ccfa5945d7172086272a0276389ae86bde71be08146c50ea8"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "High-altitude pulmonary edema can resemble myocardial infarction or heart failure. A history of heart disease does not settle the cause of new breathlessness after ascent.",
+      "outcome": "supported",
+      "reason": "CDC HAPE Diagnosis, C15. Dyspnea at altitude permits both cardiac causes and HAPE. CDC describes pulse oximetry as an aid. The first-aid guideline also calls for a complete assessment before acting on oximetry.",
+      "section": "S07",
+      "challenge": "Does cardiac history or an oximeter settle the diagnosis?",
+      "sources": [
+        {
+          "source_id": "cdc-high-altitude-travel-2026",
+          "passage_sha256": "edc8b85c177a42d4a7e358970b022a6905140a032ead1d9d1719bce5d0189338"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For selected mild HAPE with access to oxygen, CDC describes oxygen over 2–4 days and bed rest at the current altitude. Descend if symptoms worsen despite rest or treatment there.",
+      "outcome": "supported",
+      "reason": "CDC Preventing severe altitude illness or death. Deterioration despite rest or treatment at the current elevation triggers descent regardless of time remaining in the described mild-HAPE treatment course.",
+      "section": "S07",
+      "challenge": "Must the full 2–4 days elapse before descent if the patient worsens?",
+      "sources": [
+        {
+          "source_id": "cdc-high-altitude-travel-2026",
+          "passage_sha256": "bdf70a6799e77047dbdf52ee1a03bc0073bc80186c1ed820bb9c8db6c78c530d"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Change one detail: the traveler now feels chest pressure on the approach at an effort that was comfortable last week. The pretravel discussion no longer answers the field question. Activate emergency help for acute chest pain and reassess while awaiting transport.",
+      "outcome": "supported",
+      "reason": "AHA/Red Cross Top 10 message 3. A stable and symptom-free traveler can assess route suitability. New acute chest pressure prompts EMS. General principles also support reassessment until help arrives.",
+      "section": "S08",
+      "challenge": "Does an apparently manageable route or recent good performance override new acute chest pressure?",
+      "sources": [
+        {
+          "source_id": "aha-redcross-2024-first-aid-full",
+          "passage_sha256": "ad38021dec70910b246e816bd82256dd23a8ac748c4d61bc03472e43e722776e"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For a traveler with compensated heart failure, a hot lower-elevation itinerary may avoid hypoxic stress yet increase heat and fluid-balance problems. Review the forecast, cooling opportunities, workload, medication access and individualized fluid plan. If congestion or symptoms at rest have developed before departure, reconsider the journey with the treating team.",
+      "outcome": "supported",
+      "reason": "CDC clinician guidance, Patient management and fluid management. Compensated heart failure calls for an individual heat plan. A change in congestion or rest symptoms warrants revisiting stability before participation. The text gives no fixed fluid dose.",
+      "section": "S08",
+      "challenge": "Does the route example treat lower altitude as sufficient protection against heat?",
+      "sources": [
+        {
+          "source_id": "cdc-heat-cardiovascular-guidance",
+          "passage_sha256": "9ad6c38a22047268e30154c9ec77448f6caedf38e3904be54bb8d4a47f1a27ad"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "- **aha-redcross-2024-first-aid-full** — 2024 American Heart Association and American Red Cross Guidelines for First Aid",
+      "outcome": "supported",
+      "reason": "The article is the 2024 AHA and American Red Cross first-aid guideline. The take-home text and detailed recommendation 2 and 3 and supportive text are available; other sections are omitted from the sealed corpus. All six reference titles and issuers match their originals. No supersession is shown. The card and prose present the same actions. All C01–C21, N04/N11/N12/N13/N20 and all nine sections have been accounted for. No relevant decision remains unresolved.",
+      "section": "S09",
+      "challenge": "Do the references identify the actual authority, and can its claims be checked despite the partial extract?",
+      "sources": [
+        {
+          "source_id": "aha-redcross-2024-first-aid-full",
+          "passage_sha256": "1d8bcdaeb94d354e3d8aa505234a84f06f08e3a0d3f0255af7691847843f859b"
+        }
+      ]
+    }
+  ],
+  "independent": [
+    {
+      "candidate_quote": "**Before committing to a route.** Establish stability at home and compare current exercise tolerance with the proposed load, terrain, altitude and available rescue. Plan acclimatization and slower early activity with the traveler.",
+      "outcome": "supported",
+      "reason": "An asymptomatic traveler who manages level walks still needs a workload and rescue assessment for a loaded climb. Both texts call for a shared plan, baseline stability and time to acclimatize.",
+      "id": "R01",
+      "sources": [
+        {
+          "source_id": "doi-10-1161-jaha-121-023225",
+          "passage_sha256": "6ee461ca0d2e3f475b30c9118fc67cc202e838a9dfb9eda2fd7647181e92369d"
+        },
+        {
+          "source_id": "doi-10-1161-jaha-121-023225",
+          "passage_sha256": "541ac286116a6ed703672a57f5270b9ac43cc5dd917cb5a22fb397a0aa1da136"
+        },
+        {
+          "source_id": "doi-10-1161-jaha-121-023225",
+          "passage_sha256": "3169a5c9ebf3fe1a7e17bee76f20b139804b14d5fdc04494f05d005bf8feda47"
+        },
+        {
+          "source_id": "doi-10-1161-jaha-121-023225",
+          "passage_sha256": "b31f0336d1ed8a5a1f7195bb842228ab419057b570e637c87592cc8ed8fffbb9"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "CDC lists unstable angina and decompensated heart failure as contraindications to ascent. Stable angina and compensated heart failure require caution.",
+      "outcome": "supported",
+      "reason": "For a high-altitude ascent CDC places stable angina and compensated failure in its caution column and their unstable or decompensated counterparts in its contraindications column. The card likewise distinguishes deferral from assessment.",
+      "id": "R02",
+      "sources": [
+        {
+          "source_id": "cdc-high-altitude-travel-2026",
+          "passage_sha256": "37f0afbb95cb1dde5db5c1831aec464774911e6811e3c26d4a3d95e92b3716ce"
+        },
+        {
+          "source_id": "cdc-high-altitude-travel-2026",
+          "passage_sha256": "aeeea26834d78a18655fe47ef26ac799c933f7ab80698af45d84df938a94ca8b"
+        },
+        {
+          "source_id": "cdc-high-altitude-travel-2026",
+          "passage_sha256": "05c1d22a4667c80dd61112cdd1a6934a0ea909df62066e461d740a331a36a39c"
+        },
+        {
+          "source_id": "cdc-high-altitude-travel-2026",
+          "passage_sha256": "335ee8394ad1d96c243d72a5b9b16737583b2eb6c58a9907f03f307fcd555517"
+        },
+        {
+          "source_id": "cdc-high-altitude-travel-2026",
+          "passage_sha256": "867cf79b6831ebbf97485db6c2d91f2e0ff51bdb633bf63cf1dca65b50a3e4b5"
+        },
+        {
+          "source_id": "cdc-high-altitude-travel-2026",
+          "passage_sha256": "d98e92a7fe403be34d95efd2bee8fc47ec72f210f91b13a9114e29718ec8ee86"
+        },
+        {
+          "source_id": "cdc-high-altitude-travel-2026",
+          "passage_sha256": "c7b406eec1049dd12be3272e9e357a5bb7f4c0b4b3c0d30ffacb7b2c49dfbf38"
+        },
+        {
+          "source_id": "cdc-high-altitude-travel-2026",
+          "passage_sha256": "15a8cb83a828a6419ca730b0824d4523ac4aef62b0b01a185ba64dcea32e6bea"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "CDC lists myocardial infarction or stroke less than 90 days before ascent as a contraindication. Its table pertains to high-altitude ascent.",
+      "outcome": "supported",
+      "reason": "CDC lists either infarction or stroke strictly less than 90 days before ascent. On day 89 both the card and CDC flag a contraindication. Day 90 ends this particular criterion and does not confer clearance for other conditions or other travel.",
+      "id": "R03",
+      "sources": [
+        {
+          "source_id": "cdc-high-altitude-travel-2026",
+          "passage_sha256": "2c78d133ab93abc21ddccc4d2c6e7397ea8917b1627bf7346e8e10deca3bc8e4"
+        },
+        {
+          "source_id": "cdc-high-altitude-travel-2026",
+          "passage_sha256": "05c1d22a4667c80dd61112cdd1a6934a0ea909df62066e461d740a331a36a39c"
+        },
+        {
+          "source_id": "cdc-high-altitude-travel-2026",
+          "passage_sha256": "b3290982ac103a15d0f6a8275edc2f7a4d6ad3f384a4cd41c32bbeac1229bbf8"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "The AHA altitude statement advises waiting at least four weeks after uncomplicated acute coronary syndrome and three months after complicated acute coronary syndrome before traveling to altitude.",
+      "outcome": "supported",
+      "reason": "AHA gives a minimum four weeks for uncomplicated ACS and three months for complicated ACS. At week five after a complicated episode, both still advise deferring altitude. This recommendation does not establish a stroke waiting interval.",
+      "id": "R04",
+      "sources": [
+        {
+          "source_id": "doi-10-1161-jaha-121-023225",
+          "passage_sha256": "80cc133c35943275db7853a2deffd174e9d072d25a97bcab82a752684ddab8f2"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Coronary artery disease warrants consultation with a physician familiar with altitude medicine before high-altitude travel, even when disease is well controlled.",
+      "outcome": "supported",
+      "reason": "An asymptomatic patient following revascularization remains in the population advised to consult an altitude-experienced physician even though the table lists likely no extra risk for that subgroup. Both direct consultation before high-altitude travel.",
+      "id": "R05",
+      "sources": [
+        {
+          "source_id": "cdc-high-altitude-travel-2026",
+          "passage_sha256": "ab190c26866ec68390d366b352a747d04836c4ea031dde649cbe7ff5acecef15"
+        },
+        {
+          "source_id": "cdc-high-altitude-travel-2026",
+          "passage_sha256": "36c981d84a22e4a3b3432c055b0ad1e34b8a024985b96c66da9fe4a908029c9c"
+        },
+        {
+          "source_id": "cdc-high-altitude-travel-2026",
+          "passage_sha256": "74b0f81149e028ed918944659ce9ced5d6f7c4a98bfc48da6b7e946d4fd55730"
+        },
+        {
+          "source_id": "cdc-high-altitude-travel-2026",
+          "passage_sha256": "15a8cb83a828a6419ca730b0824d4523ac4aef62b0b01a185ba64dcea32e6bea"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "These statements address overlapping diagnoses using different classifications. A myocardial infarction can be an uncomplicated acute coronary syndrome. At six weeks such a patient could have passed the AHA minimum while still meeting the CDC contraindication to ascent. A patient with a stroke has a CDC category, whereas the AHA coronary-syndrome interval answers a different question. Record which event occurred, any complications, the intended altitude and which source applies. At six weeks after an uncomplicated infarction, CDC still lists ascent as contraindicated. The AHA minimum interval for uncomplicated acute coronary syndrome has elapsed. The statements give no rule for choosing between them.",
+      "outcome": "supported",
+      "reason": "At six weeks after an uncomplicated MI both descriptions acknowledge that the AHA minimum has elapsed while CDC still lists ascent as contraindicated. Neither original supplies a priority rule, and the candidate does not resolve the conflict by declaring one issuer controlling. Stroke alone meets only CDC's event definition here.",
+      "id": "R06",
+      "sources": [
+        {
+          "source_id": "cdc-high-altitude-travel-2026",
+          "passage_sha256": "b3290982ac103a15d0f6a8275edc2f7a4d6ad3f384a4cd41c32bbeac1229bbf8"
+        },
+        {
+          "source_id": "doi-10-1161-jaha-121-023225",
+          "passage_sha256": "80cc133c35943275db7853a2deffd174e9d072d25a97bcab82a752684ddab8f2"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "At six weeks after an uncomplicated infarction, CDC still lists ascent as contraindicated. The AHA minimum interval for uncomplicated acute coronary syndrome has elapsed. The statements give no rule for choosing between them. Review both with the treating cardiologist and a physician familiar with altitude medicine. A lower-elevation itinerary can avoid this exposure while recovery continues. Passing a calendar interval still leaves symptoms, ventricular function, functional capacity, continuing treatment and the rescue plan to be assessed.",
+      "outcome": "supported",
+      "reason": "For an individual planning altitude after an uncomplicated infarction, the advice to discuss both with clinicians preserves the unresolved disagreement. CDC chronic-illness guidance explicitly involves the treating cardiologist for recent MI in the travel setting, and CDC altitude guidance advises an altitude-informed physician for CAD. The lower route is an option. The interval by itself cannot establish stability, capacity or access to rescue.",
+      "id": "R07",
+      "sources": [
+        {
+          "source_id": "cdc-high-altitude-travel-2026",
+          "passage_sha256": "b3290982ac103a15d0f6a8275edc2f7a4d6ad3f384a4cd41c32bbeac1229bbf8"
+        },
+        {
+          "source_id": "doi-10-1161-jaha-121-023225",
+          "passage_sha256": "80cc133c35943275db7853a2deffd174e9d072d25a97bcab82a752684ddab8f2"
+        },
+        {
+          "source_id": "cdc-high-altitude-travel-2026",
+          "passage_sha256": "ab190c26866ec68390d366b352a747d04836c4ea031dde649cbe7ff5acecef15"
+        },
+        {
+          "source_id": "doi-10-1161-jaha-121-023225",
+          "passage_sha256": "7dc043e83294015fd5268bbc9c411a07334e396ece46b3c1bf3c721d5c4609ec"
+        },
+        {
+          "source_id": "doi-10-1161-jaha-121-023225",
+          "passage_sha256": "b31f0336d1ed8a5a1f7195bb842228ab419057b570e637c87592cc8ed8fffbb9"
+        },
+        {
+          "source_id": "cdc-travel-chronic-2026",
+          "passage_sha256": "2a9164afd534d0d0db70d40c92bca46ec145bd0b3a2689e09b3d5e61e93d119b"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "**Suspected heart attack or acute chest pain.** Activate emergency medical services for suspected heart attack, including a presentation with suggestive symptoms and no chest pain.",
+      "outcome": "supported",
+      "reason": "For an older adult with unexplained dyspnea, diaphoresis and jaw discomfort suggestive of MI, AHA calls for EMS without requiring chest pain. The detailed first-aid text identifies the symptoms. The candidate preserves suspicion as the trigger.",
+      "id": "R08",
+      "sources": [
+        {
+          "source_id": "aha-heart-attack-warning-signs",
+          "passage_sha256": "430edc558f0389f973af3602dd1a046e01e52baed4cdc296516bd0c475f11880"
+        },
+        {
+          "source_id": "aha-redcross-2024-first-aid-full",
+          "passage_sha256": "46e269dc2cdf90ffe17d26c0bba6ceb565cc5c9d724d275ccf017c8a6f7587e3"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Activate EMS for acute chest pain in an adult and arrange EMS transport to the closest emergency department. In remote terrain use the expedition emergency communications plan to reach rescuers.",
+      "outcome": "supported",
+      "reason": "For acute adult chest pain on a trail, EMS initiates transport to the closest ED. Using the group's means of contacting rescue implements the guideline's emergency-plan instruction. It does not require confirming ischemia or choosing a private vehicle.",
+      "id": "R09",
+      "sources": [
+        {
+          "source_id": "aha-redcross-2024-first-aid-full",
+          "passage_sha256": "fbdf4167d2edb41c52893509c47d3797bb46f5ef98775ce5bcc9ecfd8ea153bb"
+        },
+        {
+          "source_id": "aha-redcross-2024-first-aid-full",
+          "passage_sha256": "a000092789034ccb89d5166537413f3069a4ebe34add69a2a4e61b064500bb27"
+        },
+        {
+          "source_id": "aha-redcross-2024-first-aid-full",
+          "passage_sha256": "f14f56d5825148abd6ca8bc3d6758676ddc353958ce9708c31a08a9ab67c5ff6"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "While awaiting EMS, an alert adult with nontraumatic chest pain may be encouraged to chew and swallow 162–325 mg of aspirin unless allergic or previously advised by a clinician to avoid it.",
+      "outcome": "supported",
+      "reason": "An alert adult with nontraumatic chest pain awaiting EMS, no known allergy and no prior professional advice to avoid aspirin may be encouraged to chew and swallow 162–325 mg. Both the concise and detailed AHA/Red Cross texts make this optional and state both exclusions.",
+      "id": "R10",
+      "sources": [
+        {
+          "source_id": "aha-redcross-2024-first-aid-full",
+          "passage_sha256": "29380c95c3091204813511996d3bafd933c7944433baaffc3386f38b35686da8"
+        },
+        {
+          "source_id": "aha-redcross-2024-first-aid-full",
+          "passage_sha256": "0a9fb0ecad387ed7cca4847312b54357bc53d1206193e16286272b1b0564136d"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "If uncertain whether the person should take aspirin, waiting for EMS without giving aspirin is reasonable.",
+      "outcome": "supported",
+      "reason": "When a companion is unsure whether aspirin is appropriate, both the card and recommendation 3 permit waiting for EMS without a dose. Neither obliges the rescuer to give the drug just because it is available.",
+      "id": "R11",
+      "sources": [
+        {
+          "source_id": "aha-redcross-2024-first-aid-full",
+          "passage_sha256": "d6acfc42a07d12d144e32f37dfec541833978bfab6210743a5750d01c9aadbf3"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "The distinction matters when the tablet is available but the person cannot answer questions, swallowing is unsafe, the pain followed chest trauma, or a companion remembers that the patient was told to avoid aspirin. The first-aid recommendation is limited to alert adults with nontraumatic chest pain and the stated exclusions. Giving a tablet does not replace the emergency call.",
+      "outcome": "supported",
+      "reason": "A person with a traumatic chest injury or unsafe swallowing is outside the offered oral first-aid pathway. When a history cannot be clarified, withholding under uncertainty is reasonable. Calling EMS still stands even if the tablet was taken.",
+      "id": "R12",
+      "sources": [
+        {
+          "source_id": "aha-redcross-2024-first-aid-full",
+          "passage_sha256": "0a9fb0ecad387ed7cca4847312b54357bc53d1206193e16286272b1b0564136d"
+        },
+        {
+          "source_id": "aha-redcross-2024-first-aid-full",
+          "passage_sha256": "d6acfc42a07d12d144e32f37dfec541833978bfab6210743a5750d01c9aadbf3"
+        },
+        {
+          "source_id": "aha-redcross-2024-first-aid-full",
+          "passage_sha256": "fbdf4167d2edb41c52893509c47d3797bb46f5ef98775ce5bcc9ecfd8ea153bb"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "**Breathlessness after ascent.** With suspected high-altitude pulmonary edema (HAPE), urgent descent is mandatory in most circumstances. Minimize exertion and give oxygen if available. See the mild HAPE exception below.",
+      "outcome": "supported",
+      "reason": "A deteriorating dyspneic climber with suspected HAPE needs urgent descent with minimal exertion and available oxygen. The card's lead-in explicitly retains CDC's exception for selected mild disease.",
+      "id": "R13",
+      "sources": [
+        {
+          "source_id": "cdc-high-altitude-travel-2026",
+          "passage_sha256": "93e62d558b7b2bdacca76b3a457eb06ac201ae491f82a9f68b67d377f7bcfc36"
+        },
+        {
+          "source_id": "cdc-high-altitude-travel-2026",
+          "passage_sha256": "2930cd2eb88333327d6087052e78fb21b8392878519d55c5d712628f94ce284c"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For selected mild HAPE with access to oxygen, CDC describes oxygen over 2–4 days and bed rest at the current altitude. Descend if symptoms worsen despite rest or treatment there.",
+      "outcome": "supported",
+      "reason": "For mild HAPE with supplies for an oxygen course and bed rest, both permit treatment at the current altitude over 2–4 days. The hospital and high-altitude clinic are examples in CDC, not an exclusive setting. A short-lived oxygen supply does not deliver that course. Under either text worsening despite rest or treatment calls for descent.",
+      "id": "R14",
+      "sources": [
+        {
+          "source_id": "cdc-high-altitude-travel-2026",
+          "passage_sha256": "2930cd2eb88333327d6087052e78fb21b8392878519d55c5d712628f94ce284c"
+        },
+        {
+          "source_id": "cdc-high-altitude-travel-2026",
+          "passage_sha256": "bdf70a6799e77047dbdf52ee1a03bc0073bc80186c1ed820bb9c8db6c78c530d"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "When descent is indicated but not immediately feasible, use available oxygen or portable hyperbaric treatment while arranging descent.",
+      "outcome": "supported",
+      "reason": "When weather prevents an indicated immediate descent, both use supplemental oxygen or portable hyperbaric treatment. The card retains the indication for descent and preserves the separate mild-case exception.",
+      "id": "R15",
+      "sources": [
+        {
+          "source_id": "cdc-high-altitude-travel-2026",
+          "passage_sha256": "9c30cd6dce731d41270423f1252142edf0899dbfdbe4d471bfdf408c0a069390"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Ask about the most demanding *recent* activity completed comfortably, exertional symptoms, recent events or hospitalization, signs of congestion, arrhythmia control and any recent medication or device changes. Put the itinerary next to that history. Record the highest sleeping and working elevations, the largest change in elevation, when the heaviest work occurs, whether the group can shorten a day, and how long it takes to reach clinical care. A participant who can leave an accessible day walk at any point faces a different decision on a committing traverse. These questions translate the AHA pretravel assessment into route choices.",
+      "outcome": "supported",
+      "reason": "A stable person expecting repeated loaded climbs and delayed rescue warrants a different assessment from a short accessible walk. The particulars of the itinerary operationalize AHA's assessment of baseline, activities, exposure and evacuation.",
+      "id": "R16",
+      "sources": [
+        {
+          "source_id": "doi-10-1161-jaha-121-023225",
+          "passage_sha256": "4a6b64fa6cd1e59bed13471ce33332989c881a579997ad32aa86d40a782af14d"
+        },
+        {
+          "source_id": "doi-10-1161-jaha-121-023225",
+          "passage_sha256": "6ee461ca0d2e3f475b30c9118fc67cc202e838a9dfb9eda2fd7647181e92369d"
+        },
+        {
+          "source_id": "doi-10-1161-jaha-121-023225",
+          "passage_sha256": "c7a7868978be05ae8a1f9afb854ebf0c76de5b4edfb145b1fff6d75a03bf15ce"
+        },
+        {
+          "source_id": "doi-10-1161-jaha-121-023225",
+          "passage_sha256": "b31f0336d1ed8a5a1f7195bb842228ab419057b570e637c87592cc8ed8fffbb9"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "The CDC table distinguishes controlled hypertension from poorly controlled hypertension, compensated heart failure from decompensation, and revascularized coronary disease from ongoing stable or unstable angina. A procedure in the past does not erase symptoms in the present. For a clinically stable traveler, changing the first overnight stop, carrying less, or substituting a shorter out-and-back route may make the planned effort consistent with measured capacity. A traveler who has developed chest pain on routine walks needs evaluation before a decision about departure.",
+      "outcome": "supported",
+      "reason": "A past revascularization does not clear someone who has since developed symptoms walking at baseline. Both sources support evaluation before departure, with route modification only for the clinically stable. The later acute-symptom section covers a current episode.",
+      "id": "R17",
+      "sources": [
+        {
+          "source_id": "cdc-high-altitude-travel-2026",
+          "passage_sha256": "36c981d84a22e4a3b3432c055b0ad1e34b8a024985b96c66da9fe4a908029c9c"
+        },
+        {
+          "source_id": "cdc-high-altitude-travel-2026",
+          "passage_sha256": "e9ec6ef96e0f7e3d3c6a759b8262abbc4b276315c5de41a8729268414476f818"
+        },
+        {
+          "source_id": "cdc-high-altitude-travel-2026",
+          "passage_sha256": "335ee8394ad1d96c243d72a5b9b16737583b2eb6c58a9907f03f307fcd555517"
+        },
+        {
+          "source_id": "cdc-high-altitude-travel-2026",
+          "passage_sha256": "74b0f81149e028ed918944659ce9ced5d6f7c4a98bfc48da6b7e946d4fd55730"
+        },
+        {
+          "source_id": "cdc-high-altitude-travel-2026",
+          "passage_sha256": "867cf79b6831ebbf97485db6c2d91f2e0ff51bdb633bf63cf1dca65b50a3e4b5"
+        },
+        {
+          "source_id": "cdc-high-altitude-travel-2026",
+          "passage_sha256": "1bfeb13a96a7909058481978300fbc13afbc0c9bf462059ad8ece4de0ba1d2f8"
+        },
+        {
+          "source_id": "cdc-high-altitude-travel-2026",
+          "passage_sha256": "d98e92a7fe403be34d95efd2bee8fc47ec72f210f91b13a9114e29718ec8ee86"
+        },
+        {
+          "source_id": "cdc-high-altitude-travel-2026",
+          "passage_sha256": "c7b406eec1049dd12be3272e9e357a5bb7f4c0b4b3c0d30ffacb7b2c49dfbf38"
+        },
+        {
+          "source_id": "cdc-high-altitude-travel-2026",
+          "passage_sha256": "f70fafdd83e3b4dcf94b4fb29912236244c26967bb7ce3a15d0ebea861b5888b"
+        },
+        {
+          "source_id": "doi-10-1161-jaha-121-023225",
+          "passage_sha256": "6ee461ca0d2e3f475b30c9118fc67cc202e838a9dfb9eda2fd7647181e92369d"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "In coronary disease, a gradual ascent and gradual increases in exercise load allow time for acclimatization. Tailor pretravel exercise testing to the patient and planned workload. [@doi-10-1161-jaha-121-023225] A clinician might use exercise testing when reported capacity is uncertain or when symptoms or the proposed activity warrant further evaluation. An isolated test result cannot reproduce repeated climbs, equipment loads, heat, hypoxia and evacuation delay. Acute hypoxic exercise testing lacks validation as a general predictor of altitude safety.",
+      "outcome": "supported",
+      "reason": "For stable CAD with uncertain exercise capacity, a clinician may select a test. The text preserves gradual ascent and workload adjustment and allows individualized testing without using a negative hypoxic test as a validated clearance test.",
+      "id": "R18",
+      "sources": [
+        {
+          "source_id": "doi-10-1161-jaha-121-023225",
+          "passage_sha256": "0e62c3c3fe85a7f06d2ced572413abfcec55b829ce2e375d72fa6820c11b2e35"
+        },
+        {
+          "source_id": "doi-10-1161-jaha-121-023225",
+          "passage_sha256": "6f5e2ba911604049445c88cc1d4c837eb1a7332676d3394eca6624ee001ea129"
+        },
+        {
+          "source_id": "doi-10-1161-jaha-121-023225",
+          "passage_sha256": "57196275e210101dcf8fc1de1a1da30490b5fe2b68d642fa2eeb1edb29305fae"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "The limits of the evidence are particularly important in patients poorly represented in studies of successful ascents. The heart-failure data are more limited for preserved than reduced ejection fraction. The AHA statement reports no published tolerance studies in preserved ejection fraction at the time of its review.",
+      "outcome": "supported",
+      "reason": "A traveler with preserved ejection fraction cannot be assumed to share the studied reduced-ejection-fraction cohort's altitude tolerance. The candidate accurately limits its statement to the evidence available in the AHA review.",
+      "id": "R19",
+      "sources": [
+        {
+          "source_id": "doi-10-1161-jaha-121-023225",
+          "passage_sha256": "37fc8a5c8b5184531ce27932f1776e2f8eb879696b921ab040a370499079788a"
+        },
+        {
+          "source_id": "doi-10-1161-jaha-121-023225",
+          "passage_sha256": "d872195d81e7926f19a2d88ec03d426e7c887d5af4ba583266722e1acbe09c82"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Optimize and continue established coronary disease therapy. Altitude alone does not justify increasing doses or starting new drugs in the absence of an indication at sea level.",
+      "outcome": "supported",
+      "reason": "Stable CAD with no new medication indication calls for continued optimized therapy. Both texts discourage preemptive escalation for the altitude exposure alone, leaving indicated changes to the treating clinician.",
+      "id": "R20",
+      "sources": [
+        {
+          "source_id": "doi-10-1161-jaha-121-023225",
+          "passage_sha256": "e2ca7bd7a5201ac0ad095faa228291bc464a37eb73a9bd9b5740ea26fbeab035"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Someone with heart failure who takes a diuretic may face external fluid loss from heavy sweating, yet may also develop congestion. A standing instruction to drink a fixed amount or to skip a diuretic whenever the day is hot ignores one side of this problem. Make a written hot-weather plan for medication changes, fluid needs and return to the usual regimen. Avoid abrupt medication cessation and monitor people with heart failure for both dehydration and overload.",
+      "outcome": "supported",
+      "reason": "On a hot day a person with heart failure taking a diuretic can become dehydrated or congested. Both call for a clinician-directed plan with any adjustments and timing of return, checking both volume extremes without a routine skipped dose or fixed fluid volume.",
+      "id": "R21",
+      "sources": [
+        {
+          "source_id": "cdc-heat-cardiovascular-guidance",
+          "passage_sha256": "281ecc28ad7eba7721ecac7c796316ed9c7c9a3f27fcc6ae1c43aa9113713660"
+        },
+        {
+          "source_id": "cdc-heat-cardiovascular-guidance",
+          "passage_sha256": "b9e7e8a0bddf03e4bc06df5f5058cb180cf071b79150b31678351c41623a83ce"
+        },
+        {
+          "source_id": "cdc-heat-cardiovascular-guidance",
+          "passage_sha256": "1a2f4636413945cc4f2a221bc398ef05265a86b487aa1b89f386cde4e337eca5"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Include the symptoms the traveler should report, circumstances for contacting the clinician, an agreed change if one is clinically indicated, and when to resume the baseline schedule. Greater breathlessness or exertional fatigue than usual warrants attention even if another participant attributes the change to the heat.",
+      "outcome": "supported",
+      "reason": "A traveler whose breathlessness or exertional fatigue exceeds baseline needs attention and should follow the agreed plan for contacting care. CDC names these changes and calls for defining emergency actions, in addition to documenting medication adjustments and resumption.",
+      "id": "R22",
+      "sources": [
+        {
+          "source_id": "cdc-heat-cardiovascular-guidance",
+          "passage_sha256": "b90110bb0d64e156860d0d17df9ce0c569305d80bc330ea1dd85a27bd03c7855"
+        },
+        {
+          "source_id": "cdc-heat-cardiovascular-guidance",
+          "passage_sha256": "4e704db18057e42125b592e1ebb9419cf902325f4c2232b661b99bee3f703a1d"
+        },
+        {
+          "source_id": "cdc-heat-cardiovascular-guidance",
+          "passage_sha256": "1a2f4636413945cc4f2a221bc398ef05265a86b487aa1b89f386cde4e337eca5"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Check pacemaker or implanted defibrillator function before travel. Review mechanical interference from equipment such as pack straps. Uncontrolled arrhythmias require particular caution. [@doi-10-1161-jaha-121-023225] Have the traveler wear the loaded pack before a remote departure to identify direct pressure over the device. Verify how to reach help and where a device problem could actually be evaluated.",
+      "outcome": "supported",
+      "reason": "For an ICD wearer, both address device function and mechanical interference before mountain travel. Testing pack fit and identifying a place for help implement these points. A patient whose arrhythmia is uncontrolled at sea level warrants particular caution.",
+      "id": "R23",
+      "sources": [
+        {
+          "source_id": "doi-10-1161-jaha-121-023225",
+          "passage_sha256": "7ef61520724fec43a3e68f15399c0f8c858500f9b960b1f0aaaa8bc96fb4c6d8"
+        },
+        {
+          "source_id": "doi-10-1161-jaha-121-023225",
+          "passage_sha256": "c24b99c384f740e2be5a28361d02ddff16d78d3646ce8ccd2df9dcec63a73a54"
+        },
+        {
+          "source_id": "doi-10-1161-jaha-121-023225",
+          "passage_sha256": "13b2b9507b05ed175fd4f14e93ce4b2d0297b667adc184ac834de2745e75e63f"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Carry medication in original containers, with extra for delays. Keep a list of conditions, drugs and allergies, destination care options and medical evacuation arrangements.",
+      "outcome": "supported",
+      "reason": "A delayed traveler with a chronic condition should have surplus medication in original containers and accessible illness, medication, allergy and evacuation information. CDC gives these preparations for international travel. They are workable expedition adaptations.",
+      "id": "R24",
+      "sources": [
+        {
+          "source_id": "cdc-travel-chronic-2026",
+          "passage_sha256": "387f832659d541dd36ba06b29457f693eff6895122f4a08b3f46063e3450b664"
+        },
+        {
+          "source_id": "cdc-travel-chronic-2026",
+          "passage_sha256": "4e391aeee221bd56e89b5ca5292fc9af9e590a90016c81634bb4ccf50f1e6e47"
+        },
+        {
+          "source_id": "cdc-travel-chronic-2026",
+          "passage_sha256": "58e1c16d9e526415b0ac85a5e31f978d1e3479ff5534840a4670d9bdabe3a0de"
+        },
+        {
+          "source_id": "cdc-travel-chronic-2026",
+          "passage_sha256": "be077a84d57dab110444411a753d70e50e2f27d63594bbd1b06f8361292aa42f"
+        },
+        {
+          "source_id": "cdc-travel-chronic-2026",
+          "passage_sha256": "8b6eeff130c5271787c9c0a4e2fd0fdac61dd4ca1afb827580ab282947997e69"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Chest discomfort may be absent in acute myocardial infarction. Shortness of breath, nausea, sweating, lightheadedness or discomfort in the stomach, jaw, neck or back can accompany a heart attack. [@aha-redcross-2024-first-aid-full] Activate emergency medical services for suspected heart attack, including a presentation with suggestive symptoms and no chest pain.",
+      "outcome": "supported",
+      "reason": "If diaphoresis, jaw discomfort and dyspnea suggest a heart attack without chest pain, both sources together support an emergency call. No aspirin instruction is extended to this no-pain presentation.",
+      "id": "R25",
+      "sources": [
+        {
+          "source_id": "aha-redcross-2024-first-aid-full",
+          "passage_sha256": "46e269dc2cdf90ffe17d26c0bba6ceb565cc5c9d724d275ccf017c8a6f7587e3"
+        },
+        {
+          "source_id": "aha-heart-attack-warning-signs",
+          "passage_sha256": "430edc558f0389f973af3602dd1a046e01e52baed4cdc296516bd0c475f11880"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "The absence of the patient's familiar angina pattern does not settle the diagnosis. Treat acute chest pain as time sensitive even if it starts during a strenuous pitch, improves with rest, or occurs on a day of unusually high temperatures. Activate EMS for acute chest pain in an adult and arrange EMS transport to the closest emergency department. In remote terrain use the expedition emergency communications plan to reach rescuers.",
+      "outcome": "supported",
+      "reason": "Acute exertional chest pain that improves with rest still meets the adult acute chest-pain trigger. Both favor prompt EMS activation for transport to the closest ED, including the local rescue pathway where communications are remote.",
+      "id": "R26",
+      "sources": [
+        {
+          "source_id": "aha-redcross-2024-first-aid-full",
+          "passage_sha256": "fbdf4167d2edb41c52893509c47d3797bb46f5ef98775ce5bcc9ecfd8ea153bb"
+        },
+        {
+          "source_id": "aha-heart-attack-warning-signs",
+          "passage_sha256": "430edc558f0389f973af3602dd1a046e01e52baed4cdc296516bd0c475f11880"
+        },
+        {
+          "source_id": "aha-redcross-2024-first-aid-full",
+          "passage_sha256": "a000092789034ccb89d5166537413f3069a4ebe34add69a2a4e61b064500bb27"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Tell the dispatcher where the patient is, what access is possible, when the symptoms started, and how their condition is changing. A plan to meet an ambulance at an access point should be coordinated with responders. A long delay to definitive care is a reason to activate communications promptly.",
+      "outcome": "supported",
+      "reason": "A backcountry caller anticipating a long evacuation should call promptly and coordinate with dispatch. Giving the location, means of access and evolving symptoms are applications of the emergency response plan and dispatcher guidance, not prerequisites that could delay activation.",
+      "id": "R27",
+      "sources": [
+        {
+          "source_id": "aha-redcross-2024-first-aid-full",
+          "passage_sha256": "52ec32c01b259fcb37868411f0208bfff9283329a8347fccf768998432f12735"
+        },
+        {
+          "source_id": "aha-redcross-2024-first-aid-full",
+          "passage_sha256": "a000092789034ccb89d5166537413f3069a4ebe34add69a2a4e61b064500bb27"
+        },
+        {
+          "source_id": "aha-redcross-2024-first-aid-full",
+          "passage_sha256": "c462dc040e27806196031a06950eae1e9a2559222df2a1c2ec37388aa422bfda"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "High-altitude pulmonary edema can resemble myocardial infarction or heart failure. A history of heart disease does not settle the cause of new breathlessness after ascent. [@cdc-high-altitude-travel-2026] At a high camp, new breathlessness, declining exercise tolerance or respiratory distress can signal pulmonary edema. Coronary ischemia and decompensated heart failure also remain possible. Pass on the ascent profile, symptoms at rest and with exertion, and previous baseline.",
+      "outcome": "supported",
+      "reason": "Declining performance and breathlessness after ascent in someone with CAD can indicate HAPE, MI or heart failure. Transmitting the course and baseline helps responders without requiring a diagnosis before acting.",
+      "id": "R28",
+      "sources": [
+        {
+          "source_id": "cdc-high-altitude-travel-2026",
+          "passage_sha256": "609f6c34cb9b5c8ee6a8b7c3f81a7db8524785d37054ae26801ffb303da48b18"
+        },
+        {
+          "source_id": "cdc-high-altitude-travel-2026",
+          "passage_sha256": "edc8b85c177a42d4a7e358970b022a6905140a032ead1d9d1719bce5d0189338"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Arrange urgent help and tell responders that the patient may also have a cardiac emergency. A single oximeter reading cannot distinguish these diagnoses.",
+      "outcome": "supported",
+      "reason": "A low saturation supports suspicion of HAPE but cannot decide among competing diagnoses. CDC provides a differential and AHA calls for EMS if MI is suspected. Urgent help remains appropriate when more than one diagnosis is possible.",
+      "id": "R29",
+      "sources": [
+        {
+          "source_id": "cdc-high-altitude-travel-2026",
+          "passage_sha256": "953819c1fa3f6a036cff45358c7ad16bd8206c1e3cffb616685a28590e7ffea1"
+        },
+        {
+          "source_id": "cdc-high-altitude-travel-2026",
+          "passage_sha256": "edc8b85c177a42d4a7e358970b022a6905140a032ead1d9d1719bce5d0189338"
+        },
+        {
+          "source_id": "aha-heart-attack-warning-signs",
+          "passage_sha256": "430edc558f0389f973af3602dd1a046e01e52baed4cdc296516bd0c475f11880"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "A traveler with stable coronary disease has been walking comparable grades without symptoms and has arranged gradual ascent, light early days, and an accessible return route. The treating clinician and traveler can weigh residual risk against those actual demands. Change one detail: the traveler now feels chest pressure on the approach at an effort that was comfortable last week. The pretravel discussion no longer answers the field question. Activate emergency help for acute chest pain and reassess while awaiting transport.",
+      "outcome": "supported",
+      "reason": "Pretravel planning can proceed jointly for stable CAD. When the same traveler develops acute chest pressure on the approach, EMS activation and continued observation replace reliance on the earlier assessment.",
+      "id": "R30",
+      "sources": [
+        {
+          "source_id": "doi-10-1161-jaha-121-023225",
+          "passage_sha256": "7dc043e83294015fd5268bbc9c411a07334e396ece46b3c1bf3c721d5c4609ec"
+        },
+        {
+          "source_id": "doi-10-1161-jaha-121-023225",
+          "passage_sha256": "541ac286116a6ed703672a57f5270b9ac43cc5dd917cb5a22fb397a0aa1da136"
+        },
+        {
+          "source_id": "aha-redcross-2024-first-aid-full",
+          "passage_sha256": "fbdf4167d2edb41c52893509c47d3797bb46f5ef98775ce5bcc9ecfd8ea153bb"
+        },
+        {
+          "source_id": "aha-redcross-2024-first-aid-full",
+          "passage_sha256": "7f2dc84622b490a832fdc7808a3da6feb4f62f101d3d091d9f0c3f9603299606"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For a traveler with compensated heart failure, a hot lower-elevation itinerary may avoid hypoxic stress yet increase heat and fluid-balance problems. Review the forecast, cooling opportunities, workload, medication access and individualized fluid plan. If congestion or symptoms at rest have developed before departure, reconsider the journey with the treating team. When communicating the decision, name the finding that changed it: new symptoms, inadequate activity reserve, unstable disease, or a route with too little access to care.",
+      "outcome": "supported",
+      "reason": "A hot low-altitude route still requires heat precautions and individual fluid planning. New rest symptoms or congestion invalidate a judgment based on compensated failure. Both favor reassessment before travel. CDC's separate contraindication to high-altitude ascent does not automatically prohibit an entire lower-elevation itinerary.",
+      "id": "R31",
+      "sources": [
+        {
+          "source_id": "cdc-heat-cardiovascular-guidance",
+          "passage_sha256": "0f31ffa66a8efa4ea723087c402eee7862287d77919bd6b805299e83fa28c63a"
+        },
+        {
+          "source_id": "cdc-heat-cardiovascular-guidance",
+          "passage_sha256": "281ecc28ad7eba7721ecac7c796316ed9c7c9a3f27fcc6ae1c43aa9113713660"
+        },
+        {
+          "source_id": "cdc-heat-cardiovascular-guidance",
+          "passage_sha256": "1a2f4636413945cc4f2a221bc398ef05265a86b487aa1b89f386cde4e337eca5"
+        },
+        {
+          "source_id": "cdc-high-altitude-travel-2026",
+          "passage_sha256": "f70fafdd83e3b4dcf94b4fb29912236244c26967bb7ce3a15d0ebea861b5888b"
+        },
+        {
+          "source_id": "cdc-travel-chronic-2026",
+          "passage_sha256": "b359f489e0a0af20254e70a6a4a85d0bb07bc4ea25f9ff283a8b73935790e88d"
+        },
+        {
+          "source_id": "doi-10-1161-jaha-121-023225",
+          "passage_sha256": "b31f0336d1ed8a5a1f7195bb842228ab419057b570e637c87592cc8ed8fffbb9"
+        }
+      ]
+    }
+  ]
+}

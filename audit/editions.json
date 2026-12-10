@@ -100,6 +100,17 @@
     "whole_chapter_comparisons": 43,
     "independent_comparisons": 23
   },
+  "cardiac-wilderness": {
+    "status": "needs_physician_review",
+    "manuscript_sha256": "6c3bf185897530dd0798940347d200db29785ed0562e13040c4f69f0690cf4c9",
+    "request": "d0712729e916ccd3933c765543da8fc329692aed36588c6178251b950918de9f",
+    "reading": "4ec0ee1ba44b3b75d38b091e55320c6840c93f37f0f8975064cfec09fbe2786b",
+    "packet_sha256": "cec0e21cba01f6de63a35233422c166a787fdbecad4c33b60920640d7f9e436e",
+    "comparisons_sha256": "f787ff2665cb5983d404d557f61bf731e665b345423ecb8bcf9a8bfdd223e2d4",
+    "eligibility_sha256": "fdf2644cfc3cde5240e3a45e4598964a2f36dca48dde9279bf838d674ab37e3f",
+    "whole_chapter_comparisons": 49,
+    "independent_comparisons": 31
+  },
   "cold-frostbite": {
     "status": "original_publication",
     "manuscript_sha256": "fb7e9009eddf593556f38334a1db4ab842999afa70f6baaa3d0412fa5c224e14",

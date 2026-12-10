@@ -1,0 +1,102 @@
+[
+  {
+    "revision": "v1",
+    "request": "1ba0354493be84555e39e10e16adb5746f2e5704379e31075608c52bfe9181ff",
+    "manuscript_sha256": "4b85bcb58641591cd1828eb4819b348b306b0f4b5ed501c62ba64baa0a2ed383",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "2b3244a7ca54794c404756044fb2a8c03b27fef65f7bd7359f0ce9e5984c1a7e",
+      "comparisons": 38,
+      "verdict": "pass_with_revisions",
+      "findings": [
+        {
+          "issue_id": "I01",
+          "severity": "major",
+          "finding_class": "omitted_contraindication",
+          "location": "clinical_summary/E01/immediate_actions"
+        },
+        {
+          "issue_id": "I02",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "Assessing the proposed journey"
+        },
+        {
+          "issue_id": "I03",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "Acute symptoms and evacuation"
+        }
+      ]
+    },
+    "independent": {
+      "response_sha256": "7d2baaeed2983738b11987af65803af85c6004dc440c3173b8e828ecf9d1748d",
+      "comparisons": 30,
+      "open_instructions": [
+        {
+          "id": "I15",
+          "outcome": "contradicted",
+          "candidate_quote": "Record which event occurred, any complications, the intended altitude and which source applies. For the patient recovering from an infarction at six weeks, defer the high-altitude trip under the CDC guidance and discuss a lower-elevation alternative with the treating clinician."
+        }
+      ]
+    }
+  },
+  {
+    "revision": "v2",
+    "request": "687abeb07cb61c20df3d87370d79f31f2f99ceacd7ab83b0cd8854a221d3e6d0",
+    "manuscript_sha256": "eb3deacfac81b74917544d3fe07798fde3fedbbdd3c8b9efcf211e2c7b2921cd",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "7a05fbc1790160642004e892bee3d816380d8e5de0508bc51888ef0083599f15",
+      "comparisons": 40,
+      "verdict": "pass_with_revisions",
+      "findings": [
+        {
+          "issue_id": "I01",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "clinical_summary/E03/immediate_actions"
+        },
+        {
+          "issue_id": "I02",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "Acute symptoms and evacuation"
+        }
+      ]
+    },
+    "independent": {
+      "response_sha256": "732ab153d188b3f4d3834fa8303749d80cf391c6df4a594b907fd5893e56d956",
+      "comparisons": 34,
+      "open_instructions": [
+        {
+          "id": "CV-09",
+          "outcome": "contradicted",
+          "candidate_quote": "**Breathlessness after ascent.** For suspected high-altitude pulmonary edema in the backcountry, initiate urgent descent, give oxygen if available and minimize exertion."
+        },
+        {
+          "id": "CV-31",
+          "outcome": "contradicted",
+          "candidate_quote": "For suspected high-altitude pulmonary edema in the backcountry, initiate urgent descent, give oxygen if available and minimize exertion. [@cdc-high-altitude-travel-2026] If immediate descent is impossible in suspected high-altitude pulmonary edema, provide oxygen or portable hyperbaric treatment while arranging evacuation."
+        }
+      ]
+    }
+  },
+  {
+    "revision": "v3",
+    "request": "d0712729e916ccd3933c765543da8fc329692aed36588c6178251b950918de9f",
+    "manuscript_sha256": "6c3bf185897530dd0798940347d200db29785ed0562e13040c4f69f0690cf4c9",
+    "published_version": true,
+    "primary": {
+      "response_sha256": "82dcf77e53b3ca49cf514a4ca216e06a28cf7e42c2394e59e45c3720ebda6b6a",
+      "comparisons": 49,
+      "verdict": "pass",
+      "findings": []
+    },
+    "independent": {
+      "response_sha256": "4df486cb3f28ea79d25a9f72768e2c10a491b02717715a20343356af7682a82d",
+      "comparisons": 31,
+      "open_instructions": []
+    }
+  }
+]
