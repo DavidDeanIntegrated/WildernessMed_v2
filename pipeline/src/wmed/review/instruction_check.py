@@ -22,6 +22,26 @@ def source_text(text):
     return " ".join(text.translate(ligatures).split())
 
 
+def validate_physician_note(row, candidate):
+    if "physician_review" not in row:
+        return
+    note = row["physician_review"]
+    fields = {"question", "decision_owner", "interim_action_quote"}
+    if (row["outcome"] != "supported" or not isinstance(note, dict) or set(note) != fields
+            or any(not isinstance(v, str) or not v.strip() for v in note.values())
+            or note["interim_action_quote"] not in candidate):
+        raise ValueError("A physician review note needs a supported comparison, owner, question and exact interim action")
+
+
+def physician_questions(ledger):
+    questions = []
+    for row in ledger["primary"] + ledger["independent"]:
+        note = row.get("physician_review")
+        if note and note not in questions:
+            questions.append(note)
+    return questions
+
+
 def validate(inputs, answer, other_readers):
     if answer["request"] != identity(inputs):
         raise ValueError("Independent response belongs to different inputs")
@@ -40,6 +60,7 @@ def validate(inputs, answer, other_readers):
         if not isinstance(key, str) or not key.strip() or key in seen:
             raise ValueError("Independent check has a missing or duplicate row ID")
         seen.add(key)
+        validate_physician_note(row, candidate)
         if not row["candidate_quote"].strip() or row["candidate_quote"] not in candidate:
             raise ValueError(f"{key}: instruction must match the exact candidate text")
         if row["outcome"] not in {"supported", "contradicted", "unresolved"} or not row["reason"].strip():

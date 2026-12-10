@@ -213,3 +213,16 @@ def test_packet_claim_collision_stops_the_local_review():
         claims=[claim, {**claim, "claim": "Another observation."}]))
     with pytest.raises(ValueError, match="duplicate claim id: V16"):
         check_packet_corpus(packet, '<source id="study">\nA source.\n</source>')
+
+
+def test_supported_uncertainty_is_distinct_from_an_open_instruction():
+    from wmed.review.instruction_check import validate_physician_note
+    candidate = 'Arrange immediate transfer and consult the receiving service.'
+    row = dict(outcome='supported', physician_review=dict(question='Who selects the destination?',
+               decision_owner='Receiving service', interim_action_quote=candidate))
+    validate_physician_note(row, candidate)
+    for outcome in ('unresolved', 'contradicted'):
+        with pytest.raises(ValueError):
+            validate_physician_note(dict(row, outcome=outcome), candidate)
+    with pytest.raises(ValueError):
+        validate_physician_note(row, 'Wait here.')

@@ -14,6 +14,7 @@ from wmed.publication.identity import candidate_digest, packet_digest, split_fro
 from wmed.publication.numeric import check_numeric_preservation
 from wmed.publication.semantics import check_semantic_preservation
 from wmed.publication.strict_gate import load_policy, strict_gate_reasons
+from wmed.review.instruction_check import physician_questions
 from wmed.review.local import FILES, check_packet_corpus, finish, read_bundle
 from wmed.verification.acceptance import evaluate
 from wmed.verification.binding import binding_digest, resolve_binding
@@ -78,7 +79,7 @@ def private_to_public(request, primary_path, independent_path, root, write):
     def passage(s, q):
         return {'source_id':s, 'passage_sha256':sha(q.encode())}
     def comparison(r):
-        return {k:r[k] for k in ('candidate_quote','outcome','reason')}
+        return {k:r[k] for k in ('candidate_quote','outcome','reason','physician_review') if k in r}
     ledger = {
         'request':request.name,'reading':reading.name,'primary_response_sha256':sha(primary_path.read_bytes()),
         'instruction_response_sha256':summary['instruction_response_sha256'],'writer':meta['writer'],
@@ -89,11 +90,16 @@ def private_to_public(request, primary_path, independent_path, root, write):
         'independent':[{**comparison(r),'id':r['id'],'sources':[passage(s['source_id'],s['source_quote'])
                          for s in r['sources']]} for r in independent['rows']]
     }
+    if meta.get('workflow') == 'codex-clinical-review-v3':
+        ledger['workflow'] = meta['workflow']
     entry = {'status':'needs_physician_review','manuscript_sha256':sha(files['candidate.md']),
              'request':request.name,'reading':reading.name,'packet_sha256':sha(files['packet.json']),
              'comparisons_sha256':sha(encoded(ledger).encode()),
              'eligibility_sha256':sha((assessment.model_dump_json(indent=2)+'\n').encode()),
              'whole_chapter_comparisons':len(ledger['primary']),'independent_comparisons':len(ledger['independent'])}
+    if meta.get('workflow') == 'codex-clinical-review-v3':
+        entry['workflow'] = meta['workflow']
+        entry['physician_questions'] = physician_questions(ledger)
     # All validation happens before an export. The register is the final marker.
     with (root/'runs/.edition-lock').open('a') as lock:
         fcntl.flock(lock, fcntl.LOCK_EX)

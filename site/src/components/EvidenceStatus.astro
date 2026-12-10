@@ -18,6 +18,8 @@ interface Props {
 const { fm, nextReview, referencesHref = "#references" } = Astro.props;
 const pending = fm.status === "draft";
 const entry = editions[fm.id as keyof typeof editions];
+interface PhysicianQuestion { question: string; decision_owner: string; interim_action_quote: string; }
+const questions = (entry as { physician_questions?: PhysicianQuestion[] })?.physician_questions ?? [];
 const auditUrl = "https://github.com/DavidDeanIntegrated/WildernessMed_v2/blob/main/audit/";
 const s = pending ? { physicianReviewed: false, review: "Needs physician review", basis: "Published for physician review" } : publicationSummary(fm);
 const short = (sha?: string) => (sha ? `${sha.slice(0, 12)}…` : null);
@@ -36,6 +38,11 @@ const short = (sha?: string) => (sha ? `${sha.slice(0, 12)}…` : null);
     <div><dt>Evidence base</dt><dd><a href={referencesHref}>{fm.sources.length} preserved sources</a></dd></div>
     {nextReview && <div><dt>Next scheduled review</dt><dd><time datetime={nextReview}>{nextReview}</time></dd></div>}
   </dl>
+  {pending && questions.length > 0 && <details class="verification-details">
+    <summary>Questions for physician review ({questions.length})</summary>
+    <ul>{questions.map(note => <li><strong>{note.question}</strong> <span>{note.decision_owner}</span>
+      <blockquote>{note.interim_action_quote}</blockquote></li>)}</ul>
+  </details>}
   <details class="verification-details">
     <summary>How this chapter was verified</summary>
     <dl class="vd-grid">

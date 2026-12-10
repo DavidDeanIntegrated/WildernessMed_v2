@@ -133,13 +133,14 @@ def prepare(paths, args):
     if missing:
         raise ValueError("Cited originals missing from the frozen evidence: " + ", ".join(sorted(missing)))
     req = build_verifier_request(args.topic, draft, packet, corpus,
-        (paths.prompts / "verifier.md").read_text(),
+        (paths.prompts / "codex-chapter-review.md").read_text(),
         contract=contract, scope_text=scope, use_matrix=True,
         units=[*contract_units(contract), *preflight.attention_units])
     discrepancy_review = (paths.prompts / "clinical-discrepancy-review.md").read_text()
-    instructions = req.instructions + "\n\n" + discrepancy_review
-    meta = {"workflow": "codex-local-review-v2",
-            "instruction_protocol": (paths.prompts / "independent-instruction-check.md").read_text(),
+    note_protocol = (paths.prompts / "physician-review-note.md").read_text()
+    instructions = "\n\n".join((req.instructions, discrepancy_review, note_protocol))
+    meta = {"workflow": "codex-clinical-review-v3",
+            "instruction_protocol": (paths.prompts / "independent-instruction-check.md").read_text() + "\n\n" + note_protocol,
             "topic": args.topic, "writer": args.writer.strip(),
             "source_context": args.context, "contract": contract.model_dump(mode="json") if contract else None,
             "units": [u.model_dump(mode="json") for u in req.units],
@@ -210,6 +211,7 @@ def validate_primary(files, answer, request_id):
             raise ValueError(f"{key}: candidate quote is missing or belongs to a different section")
         if not row["challenge"].strip() or not row["reason"].strip():
             raise ValueError(f"{key}: missing counterexample or reasoning")
+        instruction_check.validate_physician_note(row, draft)
         disposition = row["outcome"]
         if disposition not in {"supported", "contradicted", "unresolved"}:
             raise ValueError(f"{key}: unknown outcome")

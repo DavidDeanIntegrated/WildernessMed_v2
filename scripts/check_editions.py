@@ -45,6 +45,13 @@ def check(root=ROOT):
         # enriched verification.json that includes Codex-specific transport metadata.
         from wmed.models.run import VerificationRecord
         from wmed.publication.identity import verification_digest
+        from wmed.review.instruction_check import physician_questions, validate_physician_note
+        for row in ledger['primary'] + ledger['independent']:
+            validate_physician_note(row, manuscript.decode())
+        if ledger.get('workflow') == 'codex-clinical-review-v3' or 'workflow' in entry:
+            if (entry.get('workflow') != ledger.get('workflow')
+                    or entry.get('physician_questions') != physician_questions(ledger)):
+                raise ValueError(f'{topic}: physician review questions differ from the signed comparisons')
         checks = [
             sha(ledger_bytes) == entry['comparisons_sha256'],
             sha(eligibility_bytes) == entry['eligibility_sha256'],

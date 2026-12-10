@@ -1,0 +1,3 @@
+## Physician review notes
+
+A supported comparison may carry a physician_review object. Set question to the remaining question for a physician, decision_owner to the clinician or service accountable in this setting, and interim_action_quote to a verbatim passage of the candidate that specifies what to do while the decision is open. Record the supporting source passage in the comparison. The note describes uncertainty the manuscript already handles safely. It cannot authorize publication of a contradicted or unresolved instruction, supply a missing action, or confer physician approval. Omit the object for ordinary supported comparisons.
