@@ -1,0 +1,56 @@
+{
+  "topic_id": "heat-dehydration",
+  "verdict": "pass",
+  "critical_errors": [],
+  "major_errors": [],
+  "minor_errors": [],
+  "numeric_claims_verified": true,
+  "references_verified": true,
+  "guideline_currency_verified": true,
+  "publication_allowed": true,
+  "issues": [],
+  "verification_matrix": {
+    "schema_version": 2,
+    "units_sha256": "1642d6de1d5741f458722f822d5fa42db5587b8462b318f7e3982ac2282c53d1",
+    "expected_unit_ids": [
+      "preflight::count_noun:N05"
+    ],
+    "dispositions": [
+      {
+        "unit_id": "preflight::count_noun:N05",
+        "state": "pass",
+        "draft_sections": [
+          "30-Second Field Summary",
+          "Heat, sodium and the first fluid decision"
+        ],
+        "claim_ids": [
+          "N05"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "The field sequence allows at most three boluses."
+      }
+    ],
+    "completeness": {
+      "expected": 1,
+      "disposed": 1,
+      "missing_unit_ids": [],
+      "duplicate_unit_ids": [],
+      "unknown_unit_ids": [],
+      "failing_without_issue": [],
+      "pass_contradicted": [],
+      "malformed": []
+    },
+    "complete": true,
+    "blocking_unit_ids": []
+  },
+  "criteria_evaluation": null,
+  "provider": "codex-session",
+  "model": "session reviewer",
+  "request": "250a3d8fde8d717c576884579f376605b00ef9dd3f41b1bc52bf5c8604d3e61d",
+  "response_sha256": "0984655b6aa26be4e878e1fb79e15eb53428437174d0b76332cf9c69594f2b63",
+  "reviewer": "Codex independent primary reader rehyd9_primary",
+  "cost_usd": 0,
+  "deterministic_overrides": []
+}

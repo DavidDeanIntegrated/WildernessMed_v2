@@ -1,0 +1,339 @@
+[
+  {
+    "revision": "v1",
+    "request": "914f38e2b666acd437c66a48b5d2cf9ca0eeaf8ecac13f21b439ec7d6796b474",
+    "manuscript_sha256": "7696cf89fdec72defc595d300309377b22945256d29b1a7f076bfe7698a8b548",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "d0c9da15a329d51da2ce04d93e70a707190eaee72aba657d7b1aeabe97987efc",
+      "comparisons": 51,
+      "verdict": "fail",
+      "findings": [
+        {
+          "issue_id": "I01",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "clinical_summary/E01/immediate_actions; 30-Second Field Summary; Heat, sodium and the first fluid decision"
+        },
+        {
+          "issue_id": "I02",
+          "severity": "critical",
+          "finding_class": "omitted_contraindication",
+          "location": "clinical_summary/E01/immediate_actions; 30-Second Field Summary; Heat, sodium and the first fluid decision"
+        },
+        {
+          "issue_id": "I03",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "clinical_summary/E03/immediate_actions; 30-Second Field Summary; Escalation and reassessment"
+        },
+        {
+          "issue_id": "I04",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "Escalation and reassessment"
+        },
+        {
+          "issue_id": "I05",
+          "severity": "critical",
+          "finding_class": "evidence_inadequate",
+          "location": "Why oral solution works in diarrhea"
+        },
+        {
+          "issue_id": "I06",
+          "severity": "major",
+          "finding_class": "epistemic_overstatement",
+          "location": "packet/claims/wilderness_specific"
+        },
+        {
+          "issue_id": "I07",
+          "severity": "minor",
+          "finding_class": "lost_qualification",
+          "location": "Children and travelers with limited reserve; packet/N01"
+        }
+      ]
+    },
+    "independent": {
+      "response_sha256": "6556046281a963a23d5c5a1ac930a83d54e1d649748e927bfe9498ce4452f311",
+      "comparisons": 36,
+      "open_instructions": [
+        {
+          "id": "D02",
+          "outcome": "contradicted",
+          "candidate_quote": "    - text: For suspected exertional heat stroke, begin cooling immediately. When\n        severe exercise-associated hyponatremia is possible, obtain point-of-care\n        sodium if available and avoid routine hypotonic fluid."
+        },
+        {
+          "id": "D07",
+          "outcome": "contradicted",
+          "candidate_quote": "For suspected exertional heat stroke, begin cooling immediately. When severe exercise-associated hyponatremia is possible, obtain point-of-care sodium if available and avoid routine hypotonic fluid. [@wms-eah-2020-full]"
+        },
+        {
+          "id": "D15",
+          "outcome": "contradicted",
+          "candidate_quote": "For suspected exertional heat stroke, begin cooling immediately. When severe exercise-associated hyponatremia is possible, obtain point-of-care sodium if available and avoid routine hypotonic fluid. [@wms-eah-2020-full]"
+        },
+        {
+          "id": "D16",
+          "outcome": "contradicted",
+          "candidate_quote": "The temperature, sodium result if available, history of drinking and neurologic trajectory guide subsequent treatment. Hypertonic therapy for severe EAH has its own indications and repeat-dose limits in the exercise-associated hyponatremia chapter. [@nata-fluid-replacement-2017] [@wms-eah-2020-full]"
+        },
+        {
+          "id": "D19",
+          "outcome": "contradicted",
+          "candidate_quote": "For modest losses in an otherwise healthy adult traveler who is drinking comfortably, preferred fluids, including a sports drink, may suffice. Very sweet soda can worsen osmotic diarrhea."
+        },
+        {
+          "id": "D20",
+          "outcome": "contradicted",
+          "candidate_quote": "As losses become substantial, use packaged ORS when the patient can drink safely. CDC's traveler advice about substantial losses presupposes a functioning oral route. Clinical shock, impaired alertness or ileus changes the route and urgency."
+        },
+        {
+          "id": "D23",
+          "outcome": "contradicted",
+          "candidate_quote": "IDSA addresses failure of oral therapy and situations in which altered mental status or ileus makes oral treatment unsafe or ineffective. In monitored care, nasogastric ORS may be considered for moderate dehydration when oral intake is inadequate, including a child with normal mental status who is too weak or refuses to drink."
+        },
+        {
+          "id": "D36",
+          "outcome": "unresolved",
+          "candidate_quote": "After diarrhea, reassess whether a person can maintain intake and participate safely before committing to another remote leg. [@wms-eah-2020-full] [@nata-fluid-replacement-2017] [@idsa-infectious-diarrhea-2017-recommendations]"
+        }
+      ]
+    }
+  },
+  {
+    "revision": "v2",
+    "request": "c355b2ac7332bea579804bcdfb31411e26f36c1c318a0626000eb038d287bc1d",
+    "manuscript_sha256": "ce1df2a0df2ce4b064388578227f6b6ca55bc66e42b965ed73d4f51749d3db86",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "b88037180296e7d9b43a5a0e43e77ab03b6544c8080d7a46f34dae8b8f93487c",
+      "comparisons": 29,
+      "verdict": "pass_with_revisions",
+      "findings": [
+        {
+          "issue_id": "I01",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "clinical_summary/E01/immediate_actions; 30-Second Field Summary; Heat, sodium and the first fluid decision"
+        },
+        {
+          "issue_id": "I02",
+          "severity": "major",
+          "finding_class": "omitted_contraindication",
+          "location": "30-Second Field Summary; Heat, sodium and the first fluid decision"
+        },
+        {
+          "issue_id": "I03",
+          "severity": "major",
+          "finding_class": "citation_misattribution",
+          "location": "Children and travelers with limited reserve; packet R09/N01 recommendation provenance"
+        }
+      ]
+    },
+    "independent": null
+  },
+  {
+    "revision": "v3",
+    "request": "b9a104902ab2676491556787ccf39d812ae8e2bddf72313e9d01d4701ad0b5b6",
+    "manuscript_sha256": "35eb7926ffd8c7bcaa32c0f4630c7dc36298c8bf1de1c7ccd99c2e227a5d9618",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "113599ff7e3e2c17392a741cab4fa67186229e28b0c2a5a23b6537276b05f1f1",
+      "comparisons": 38,
+      "verdict": "fail",
+      "findings": [
+        {
+          "issue_id": "I01",
+          "severity": "critical",
+          "finding_class": "unsupported_recommendation",
+          "location": "Preventing a recurrence on the next stage"
+        },
+        {
+          "issue_id": "I02",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "clinical_summary/E01/immediate_actions"
+        }
+      ]
+    },
+    "independent": null
+  },
+  {
+    "revision": "v4",
+    "request": "aa86b8a6ed7d5b5dbd234945c34b4585c7f727a54fac1f8dc8cf2bb832c0711f",
+    "manuscript_sha256": "74a4ce1c2c9b200f2b0c5696dc3c5a46c52709878d3a8fcbbda87de9e3ff4104",
+    "published_version": false,
+    "primary": null,
+    "independent": {
+      "response_sha256": "d741453447e54d4eedc55c061a7f9dfe7cb2fa45d0c5e37a37fa1e61a880def6",
+      "comparisons": 38,
+      "open_instructions": [
+        {
+          "id": "observation-disposition",
+          "outcome": "contradicted",
+          "candidate_quote": "For suspected mild EAH, observe for at least 60 minutes after exercise. Allow 60 minutes of observation before release. Monitor longer as needed for symptoms, heavy intake or limited supervision."
+        },
+        {
+          "id": "handoff-content",
+          "outcome": "unresolved",
+          "candidate_quote": "Report cooling, fluid intake and all hypertonic doses to the receiving clinician."
+        },
+        {
+          "id": "travel-mild-authority",
+          "outcome": "contradicted",
+          "candidate_quote": "For mild travelers’ diarrhea without clinical dehydration, an otherwise healthy adult can maintain hydration with preferred safe fluids, including a sports drink. Once mild or moderate dehydration is present, use reduced-osmolarity ORS."
+        },
+        {
+          "id": "travel-loss-severity",
+          "outcome": "contradicted",
+          "candidate_quote": "For substantial ongoing losses in a traveler who can drink safely and has no severe dehydration or other indication for IV fluid, CDC favors packaged ORS. CDC's traveler advice about substantial losses presupposes a functioning oral route."
+        },
+        {
+          "id": "travel-altered-alertness",
+          "outcome": "contradicted",
+          "candidate_quote": "CDC's traveler advice about substantial losses presupposes a functioning oral route. Clinical shock, impaired alertness or ileus changes the route and urgency."
+        },
+        {
+          "id": "pediatric-referral",
+          "outcome": "unresolved",
+          "candidate_quote": "Seek medical attention for a child with moderate or severe dehydration, bloody diarrhea, fever at the CDC threshold, or vomiting that prevents oral hydration. [@cdc-yellow-book-infants-children] The pediatric Yellow Book prints “38.5°C (>101.3°F)” in its diarrhea referral guidance. The Celsius text has no comparator. Moderate or severe dehydration, bloody stool and persistent vomiting preventing oral hydration each justify seeking medical attention regardless of temperature."
+        }
+      ]
+    }
+  },
+  {
+    "revision": "v5",
+    "request": "3ede409f7f095a193107288dd92461d9a82a4a9fddcd3e7b0a58d3b8d959daad",
+    "manuscript_sha256": "09b3f52efdeb7ac35f2c8eac13d07099afe822221dc54bc5856cdac0eac15eb8",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "81ba69d1bb8fcbf6b970e8a4a7c48d4d69a92abc98ab60388c7d452aac10e856",
+      "comparisons": 40,
+      "verdict": "pass_with_revisions",
+      "findings": [
+        {
+          "issue_id": "I01",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "clinical_summary/E01/immediate_actions; 30-Second Field Summary; Heat, sodium and the first fluid decision; packet/R12"
+        },
+        {
+          "issue_id": "I02",
+          "severity": "major",
+          "finding_class": "citation_misattribution",
+          "location": "packet/R15/recommendation_source_ids; Why oral solution works in diarrhea"
+        }
+      ]
+    },
+    "independent": null
+  },
+  {
+    "revision": "v6",
+    "request": "53180c47d1fd0c11c1d6f6725bc58f1079f68b905dc576117c1e8beb8037a052",
+    "manuscript_sha256": "4d9fc49d2f1008a288905c30a0e25c33175c796dc6f666e570e18130e0150156",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "c2a05dbd4c26c3371d33fc9e7efe3c2e5d2f37a97183203bb6bc118a492cc5c3",
+      "comparisons": 68,
+      "verdict": "pass_with_revisions",
+      "findings": [
+        {
+          "issue_id": "I01",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "clinical_summary/E01/immediate_actions; 30-Second Field Summary; Heat, sodium and the first fluid decision; packet/R18"
+        },
+        {
+          "issue_id": "I02",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "Why oral solution works in diarrhea; packet/R15"
+        }
+      ]
+    },
+    "independent": {
+      "response_sha256": "46720bec3079b5b9b04f6e082cf5845b97b0507fec1f6ab95baace5c5140d62a",
+      "comparisons": 38,
+      "open_instructions": [
+        {
+          "id": "iv-avoid",
+          "outcome": "contradicted",
+          "candidate_quote": "If intake, vital signs and examination do not support moderate to severe heat illness or dehydration as the likely cause, avoid isotonic and hypotonic IV fluid and monitor neurologic status closely."
+        }
+      ]
+    }
+  },
+  {
+    "revision": "v7",
+    "request": "8e2a9183c68da5e03b3ed3236d81e708d4bee027543ff7ff3fab2de93b834cb7",
+    "manuscript_sha256": "f57a62a3331098e12e321e938798de7b1c3610c8d706860ab233fddfdf1094e9",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "3d44a98a0d338f0558d795b1bb2523b4b761802489ae1b200ede16df8db1e37c",
+      "comparisons": 39,
+      "verdict": "pass",
+      "findings": []
+    },
+    "independent": {
+      "response_sha256": "ebd6e42aac060665215af40bf9170ae4f14946e950439da787860cddb2d29d0c",
+      "comparisons": 43,
+      "open_instructions": [
+        {
+          "id": "severe-fluid-loss-and-route",
+          "outcome": "contradicted",
+          "candidate_quote": "For severe fluid loss in travelers’ diarrhea, CDC favors packaged ORS. Assess swallowing, perfusion and mental status before choosing the route. Shock or ileus requires IV therapy. A change in alertness needs urgent reassessment. IDSA also indicates IV fluid for altered mental status with failed oral rehydration."
+        },
+        {
+          "id": "maintenance-summary",
+          "outcome": "contradicted",
+          "candidate_quote": "After diarrhea, continue maintenance fluid and replace ongoing stool losses with ORS until vomiting and diarrhea resolve."
+        }
+      ]
+    }
+  },
+  {
+    "revision": "v8",
+    "request": "6e65b281964a473583da96ac235579ef7a6a77095553edd1eb51705887b517a2",
+    "manuscript_sha256": "849958950da8326b32fde300c9df927dfeeff7fb9e30ecf592e8e3918077e6c6",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "0eb0bab62b07336db79ed4f905a74fc5afe49e11c1d14060d19fd1b866c604ff",
+      "comparisons": 64,
+      "verdict": "pass",
+      "findings": []
+    },
+    "independent": {
+      "response_sha256": "79b65a82c87e18bdd99b651ca8f937f262b32354978731ac897ff3098edd7e0c",
+      "comparisons": 38,
+      "open_instructions": [
+        {
+          "id": "severe-diarrheal-route",
+          "outcome": "contradicted",
+          "candidate_quote": "**Severe diarrheal fluid loss.** Severe diarrheal dehydration, shock, altered mental status with failed ORS, or ileus requires isotonic IV fluid. Arrange urgent care. Withhold drinks when the airway is unsafe or ileus is present."
+        },
+        {
+          "id": "reassessment-cause",
+          "outcome": "contradicted",
+          "candidate_quote": "Reassess after each treatment using the same observations as at baseline. A transient improvement followed by repeated emesis and renewed poor perfusion means the chosen route or replacement rate is failing."
+        }
+      ]
+    }
+  },
+  {
+    "revision": "v9",
+    "request": "250a3d8fde8d717c576884579f376605b00ef9dd3f41b1bc52bf5c8604d3e61d",
+    "manuscript_sha256": "e6b9a85389a6aad606f3a9eeca9d7c33501f34d968119d68d7ee2b0183c93974",
+    "published_version": true,
+    "primary": {
+      "response_sha256": "0984655b6aa26be4e878e1fb79e15eb53428437174d0b76332cf9c69594f2b63",
+      "comparisons": 35,
+      "verdict": "pass",
+      "findings": []
+    },
+    "independent": {
+      "response_sha256": "24d99eabd343b10b5f1b30054f47d2696f056ea0e2bc11e2e9f8413ea2f97863",
+      "comparisons": 42,
+      "open_instructions": []
+    }
+  }
+]

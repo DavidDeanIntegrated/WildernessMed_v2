@@ -1,0 +1,12 @@
+{
+  "topic_id": "heat-dehydration",
+  "accepted": true,
+  "blockers": [],
+  "advisories": [
+    "[coverage_contract:not_applicable] the curriculum declares no mechanism contract for this topic, so no mechanistic coverage was promised",
+    "[numeric:manual_review] 60 minutes",
+    "[numeric:manual_review] 60 minutes"
+  ],
+  "not_evaluated": [],
+  "derived_dimension_resolutions": []
+}

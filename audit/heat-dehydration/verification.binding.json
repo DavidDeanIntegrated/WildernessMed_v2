@@ -1,0 +1,15 @@
+{
+  "binding_kind": "direct_evaluation",
+  "candidate_bytes_sha256": "e6b9a85389a6aad606f3a9eeca9d7c33501f34d968119d68d7ee2b0183c93974",
+  "candidate_identity_sha256": "b79f00eed3f361b9c2e8a123c8317b2f22676f744bd1b7053b14eae1328e2bdd",
+  "evaluation_input_sha256": "d65b6d2e0ce73b9020f9e4619dc8d183b4855e4e9c69d6534bbfb73bedb3255d",
+  "evaluation_run": "codex-local/250a3d8fde8d717c576884579f376605b00ef9dd3f41b1bc52bf5c8604d3e61d/0984655b6aa26be4e878e1fb79e15eb53428437174d0b76332cf9c69594f2b63/24d99eabd343b10b5f1b30054f47d2696f056ea0e2bc11e2e9f8413ea2f97863",
+  "evidence_packet_sha256": "3b2ee242d8ba0c4ff1f8820cc81e9808dea7c87acd2e9b95dbd82adc219cd9f4",
+  "record": "verification pair binding",
+  "schema_version": 2,
+  "source_binding_sha256": null,
+  "source_verification_sha256": null,
+  "topic_id": "heat-dehydration",
+  "verification_context_id": null,
+  "verification_sha256": "66a0068b32a7d66317d08cff3d10b333f275dc05836a3d25045917c52141fbba"
+}

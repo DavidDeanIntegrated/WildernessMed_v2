@@ -1,0 +1,1204 @@
+{
+  "request": "250a3d8fde8d717c576884579f376605b00ef9dd3f41b1bc52bf5c8604d3e61d",
+  "reading": "3978127424c0678e59121d3fda2998be350589e96063313fd7671c4d1fec270b",
+  "primary_response_sha256": "0984655b6aa26be4e878e1fb79e15eb53428437174d0b76332cf9c69594f2b63",
+  "instruction_response_sha256": "24d99eabd343b10b5f1b30054f47d2696f056ea0e2bc11e2e9f8413ea2f97863",
+  "writer": "Codex author for second edition heat-dehydration",
+  "primary_reader": "Codex independent primary reader rehyd9_primary",
+  "independent_reader": "codex-ior-rehyd9-exact-blind-3c7f",
+  "frozen_file_sha256": {
+    "candidate.md": "e6b9a85389a6aad606f3a9eeca9d7c33501f34d968119d68d7ee2b0183c93974",
+    "corpus.txt": "e4e025c82fc640d168fa4a4c49c256fa877d4c6310bcd1a0927c2925cd89597d",
+    "input.md": "d65b6d2e0ce73b9020f9e4619dc8d183b4855e4e9c69d6534bbfb73bedb3255d",
+    "instructions.md": "5b5f14f54a1439d12b0832c980338a84aa55e067bf248ca070763d20c63b2629",
+    "packet.json": "3b2ee242d8ba0c4ff1f8820cc81e9808dea7c87acd2e9b95dbd82adc219cd9f4",
+    "response-schema.json": "79f8d97f0ea286014ddb4ff8ef62629d897426da368fc5f9cde56098ec1718ad",
+    "review.json": "43eb8108008513bf78376106ee07b0066cd97495de8a369f674d88a4efc0f506"
+  },
+  "sections_examined": [
+    "S01",
+    "S02",
+    "S03",
+    "S04",
+    "S05",
+    "S06",
+    "S07",
+    "S08",
+    "S09"
+  ],
+  "primary": [
+    {
+      "candidate_quote": "    - text: Depending on neurologic response, 100 mL of 3% sodium chloride IV may\n        be repeated at 10-minute intervals up to twice more or until neurologic symptoms\n        subside.",
+      "outcome": "supported",
+      "reason": "WMS p. 58 gives two repeats at ten-minute intervals. The p. 56 figure ends treatment when neurologic symptoms subside. The card matches both; persistence permits three total, resolution after dose one permits stopping.",
+      "section": "S01",
+      "challenge": "E04 structured entry: is the repeat schedule optional and limited?",
+      "sources": [
+        {
+          "source_id": "wms-eah-2020-full",
+          "passage_sha256": "45d0ac6306d7b9b9d29e4aab22017f2ad457d4e4db27f6ee0d356419cf39a83c"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "**Exertional collapse.** Assess losses, intake, change in body weight if known, heat exposure and mental status. Overdrinking can cause exertional collapse with symptoms that resemble dehydration.",
+      "outcome": "supported",
+      "reason": "NATA statement recommendation 2 lists overlapping early symptoms. An overdrinking finisher and a hiker with weight loss require different fluid assessments.",
+      "section": "S02",
+      "challenge": "R01: does collapse establish hypovolemia?",
+      "sources": [
+        {
+          "source_id": "nata-fluid-replacement-2017",
+          "passage_sha256": "d49391e64dc3613c8deea02951dfc5a6c1f509dd3993c5b9441282beb8e132b1"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Obtain point-of-care sodium when available for an at-risk symptomatic patient. Otherwise combine history of fluid and food intake, examination, urine output and change in body weight when known.",
+      "outcome": "supported",
+      "reason": "WMS prehospital assessment, p. 55: at-risk symptomatic patients get testing if available. Without a meter the clinician integrates history, exam, urine and weight.",
+      "section": "S02",
+      "challenge": "E02: who gets sodium testing and what substitutes without it?",
+      "sources": [
+        {
+          "source_id": "wms-eah-2020-full",
+          "passage_sha256": "d9f97afb4eedec67f0a2c78562d9d4aa7244ed561c6a4a5526cd3da84412db84"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Cool immediately when heat stroke is possible and the diagnosis is uncertain or obvious hyperthermia is present. Continue assessment for severe EAH while preparing possible hypertonic saline.",
+      "outcome": "supported",
+      "reason": "WMS severe EAH, p. 58: cool in uncertainty or obvious hyperthermia while preparing possible HTS. The card preserves concurrent action.",
+      "section": "S02",
+      "challenge": "E07: must sodium testing precede cooling when heat stroke is plausible?",
+      "sources": [
+        {
+          "source_id": "wms-eah-2020-full",
+          "passage_sha256": "455515921adcfc9d091600ea4005649879218f710fc2dfda004f072dcdf9d15a"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "With mild symptoms from fluid-overload EAH, restrict oral fluid until free-water excretion begins. Withhold hypotonic fluids when EAH is suspected.",
+      "outcome": "supported",
+      "reason": "WMS mild EAH field recommendation p. 57 contraindicates hypotonic fluid and restricts oral intake for mild fluid-overload EAH. The preceding p. 56 discussion sets free water excretion as the endpoint.",
+      "section": "S02",
+      "challenge": "E03: confirm fluid types, severity and overload.",
+      "sources": [
+        {
+          "source_id": "wms-eah-2020-full",
+          "passage_sha256": "472d2c4596d4647c279554549be900dc86fbf41aad97a68de2b0159ef35ff8f7"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Restrict isotonic fluid in known or suspected severe hypervolemic EAH until urination begins. IV hypotonic fluid is contraindicated in suspected fluid-overload EAH.",
+      "outcome": "supported",
+      "reason": "WMS p. 57 identifies IV hypotonic fluid as contraindicated for suspected overload. The isotonic restriction specifies known or suspected severe hypervolemic EAH until urination.",
+      "section": "S02",
+      "challenge": "E11: are the contraindication and restriction equally broad?",
+      "sources": [
+        {
+          "source_id": "wms-eah-2020-full",
+          "passage_sha256": "c39bd21478736bc9cf1ab28198a3f531ea3dc58ca6dace491f8aee652ad6df97"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Weigh the risks and benefits of isotonic IV fluid when there is a clear indication such as cardiovascular instability or intractable vomiting.",
+      "outcome": "supported",
+      "reason": "WMS IV solutions p. 57 requires weighing risks and benefits in the presence of a clear indication. Instability prompts assessment, without compelling a bolus.",
+      "section": "S02",
+      "challenge": "R12: is isotonic IV mandatory for instability?",
+      "sources": [
+        {
+          "source_id": "wms-eah-2020-full",
+          "passage_sha256": "680b2884619a45491b3dc320d8325d7b663eaee945a8d38c591b0c7aeb020a5d"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "If intake, vital signs and examination do not support moderate to severe heat illness or dehydration as a likely cause, avoid isotonic and hypotonic IV fluid and monitor neurologic status closely.",
+      "outcome": "supported",
+      "reason": "WMS p. 57: when history and examination fail to support moderate to severe heat illness or dehydration, avoid both fluids and monitor neurologic status. With supportive evidence, reassess the indication.",
+      "section": "S02",
+      "challenge": "R18: when are both IV fluid types avoided?",
+      "sources": [
+        {
+          "source_id": "wms-eah-2020-full",
+          "passage_sha256": "627afc1023afe1154ac8f8594df014a527a33a5cd88063dbf95b96ca7b3ba61f"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For suspected mild EAH, observe at least 60 minutes after exercise. WMS cautions against release before 60 minutes of observation. Consider longer for symptoms, heavy intake or limited supervision.",
+      "outcome": "supported",
+      "reason": "WMS mild EAH field recommendation p. 57 calls for at least sixty minutes after exercise. Longer monitoring remains discretionary.",
+      "section": "S02",
+      "challenge": "E09/N06: test the time origin for observation.",
+      "sources": [
+        {
+          "source_id": "wms-eah-2020-full",
+          "passage_sha256": "82c8569a70397f24257133c9b0953e5fbc9b0a2684aa2593e024dcaed32fa4c5"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For suspected mild EAH, observe at least 60 minutes after exercise. WMS cautions against release before 60 minutes of observation. Consider longer for symptoms, heavy intake or limited supervision.",
+      "outcome": "supported",
+      "reason": "The discussion on WMS p. 57 separately cautions against release before sixty minutes under observation. At minute 50 after exercise an arriving patient is not automatically released ten minutes later. Symptoms, intake and supervision modify follow-up.",
+      "section": "S02",
+      "challenge": "E09/N06: does arrival late in the first postexercise hour authorize discharge after a few minutes?",
+      "sources": [
+        {
+          "source_id": "wms-eah-2020-full",
+          "passage_sha256": "66efb13e0a988c35a654296904de95151e06b2e5f3c4e1148708a6564cab68c7"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For mild or moderate dehydration from acute diarrhea, give reduced-osmolarity oral rehydration solution (ORS) as first-line treatment to infants, children and adults.",
+      "outcome": "supported",
+      "reason": "IDSA recommendation 39 covers mild or moderate dehydration across age groups, including with vomiting. Diagnosis of shock changes the route.",
+      "section": "S02",
+      "challenge": "R03: is the safe oral route first line despite diarrhea or vomiting?",
+      "sources": [
+        {
+          "source_id": "idsa-infectious-diarrhea-2017-recommendations",
+          "passage_sha256": "f53edc5f8fe8879d16191634d367a6f7efe7a0c8bb2d654af735a63a18700277"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Mix the entire ORS packet with the volume of safe water specified on its label. Use boiled, treated or bottled water. Packet sizes can differ.",
+      "outcome": "supported",
+      "reason": "CDC pediatric Yellow Book, Fluid and nutrition management: one packet, safe water, and correct volume on its instructions. Use of its printed volume remains valid for differently sized packets.",
+      "section": "S02",
+      "challenge": "R04: is every packet made up to a fixed volume?",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-infants-children",
+          "passage_sha256": "7be6df7583032b2c3a03e25ef40a07283867ce42816c1f0fa136242cdbe6f249"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For severe dehydration from diarrhea, shock, ileus, or altered mental status with failed ORS, IDSA calls for isotonic IV fluid. Arrange urgent care. Withhold oral fluid for an unsafe airway or ileus.",
+      "outcome": "supported",
+      "reason": "IDSA recommendation 41 names severe dehydration, shock, or altered mental status and ORS failure, or ileus. Shock calls for isotonic IV without a failed oral trial. Recommendation 42 includes aspiration safety and absence of ileus.",
+      "section": "S02",
+      "challenge": "R05: do severe dehydration, shock and ileus each require prior ORS failure?",
+      "sources": [
+        {
+          "source_id": "idsa-infectious-diarrhea-2017-recommendations",
+          "passage_sha256": "58eb28e5edf80ed9f7a032b88cbd401c65f6bc33c6507efee3d6929d2f882928"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Severe dehydration in a child is an emergency. CDC describes IV or intraosseous fluid administration as usually necessary. Obtain urgent care with this capability.",
+      "outcome": "supported",
+      "reason": "CDC pediatric Yellow Book calls this a medical emergency that usually needs IV or IO. In a severely dehydrated child without IV access the card permits IO and prioritizes capable care.",
+      "section": "S02",
+      "challenge": "R20: does the pediatric card preserve an IO option without insisting on it for every child?",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-infants-children",
+          "passage_sha256": "96c5ca34c15285448eebdb8f40224e06431ad1f3ea648ee53d0539eadaca3a29"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "With strongly suspected severe EAH and encephalopathy, give 100 mL of 3% sodium chloride IV immediately, with or without noncardiogenic pulmonary edema.",
+      "outcome": "supported",
+      "reason": "WMS p. 58 graded recommendation 1C: strongly suspected severe EAH with encephalopathy warrants immediate 100 mL IV of HTS, with or without pulmonary edema. The field figure defines HTS as 3% sodium chloride.",
+      "section": "S02",
+      "challenge": "E05/N03: which findings warrant an immediate empiric bolus?",
+      "sources": [
+        {
+          "source_id": "wms-eah-2020-full",
+          "passage_sha256": "d9985965a3f36d1b3e34e36af524ed22fa9b0ecddf45b6eb510c37961eb14873"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Depending on neurologic response, the 100 mL IV bolus of 3% sodium chloride may be repeated at 10-minute intervals, up to twice more or until neurologic symptoms subside. The field sequence allows at most three boluses.",
+      "outcome": "supported",
+      "reason": "WMS p. 58 explicitly gives two repeats at ten-minute intervals, three total. Persistent symptoms after dose two permit a third. Reports of larger case doses do not change that recommended sequence.",
+      "section": "S02",
+      "challenge": "E06/N04/N05: is the recommended field sequence three repeats or three doses?",
+      "sources": [
+        {
+          "source_id": "wms-eah-2020-full",
+          "passage_sha256": "45d0ac6306d7b9b9d29e4aab22017f2ad457d4e4db27f6ee0d356419cf39a83c"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Depending on neurologic response, the 100 mL IV bolus of 3% sodium chloride may be repeated at 10-minute intervals, up to twice more or until neurologic symptoms subside. The field sequence allows at most three boluses.",
+      "outcome": "supported",
+      "reason": "WMS field figure p. 56 permits response-guided repeats. If neurologic symptoms subside after dose one, stop. If they persist after ten minutes a repeat is allowed. The body resolves the count as three total.",
+      "section": "S02",
+      "challenge": "E06/N04/N05: must three doses be given despite symptom resolution?",
+      "sources": [
+        {
+          "source_id": "wms-eah-2020-figure-field",
+          "passage_sha256": "87ccdd9c2a69ca335e6305931c09893fc9a97e244a3e8c127070c3ea0ac41cee"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For encephalopathy or respiratory distress suggesting severe EAH, treat urgently and arrange transport. Tell receiving clinicians about suspected EAH and the risk of routine fluid loading.",
+      "outcome": "supported",
+      "reason": "WMS p. 57 names altered mental status and dyspnea, urgent treatment, and definitive care transfer. On p. 58 receiving clinicians are alerted about EAH and aggressive hydration.",
+      "section": "S02",
+      "challenge": "E08: which deterioration warrants urgent treatment and planning for transport?",
+      "sources": [
+        {
+          "source_id": "wms-eah-2020-full",
+          "passage_sha256": "dec6a768dedcda3d722d3ee8729afacddb93216ac4f7b517db822197e6da3b12"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "WMS describes an immediate 100 mL IV bolus of 3% sodium chloride for strongly suspected severe EAH with respiratory distress suggesting noncardiogenic pulmonary edema and no obvious hyperthermia, even without neurologic findings.",
+      "outcome": "supported",
+      "reason": "WMS narrative p. 57 says and/or and describes treating pulmonary distress suggesting noncardiogenic edema absent obvious hyperthermia. For an alert normothermic patient with that presentation, the text supports an immediate bolus. With obvious hyperthermia, the concurrent cooling branch applies. The graded p. 58 recommendation separately addresses encephalopathy.",
+      "section": "S02",
+      "challenge": "E14/N07: can respiratory distress alone justify HTS, and does the graded recommendation actually say so?",
+      "sources": [
+        {
+          "source_id": "wms-eah-2020-full",
+          "passage_sha256": "86caafe0d333824d184763ba4318dad5e843cfeb103c9345a92887842b6e4e4b"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Thirst and concentrated urine can support a history of low intake. A single urine sample, pulse or isolated symptom cannot establish the cause or quantify a fluid deficit. In athletes, recent intake and the timing of urine collection affect interpretation. A reliable recent weight under comparable conditions contributes more than a remembered usual weight.",
+      "outcome": "supported",
+      "reason": "NATA hydration assessment supports using multiple measures and comparable weights. WMS Table 2 also warns urine output alone does not distinguish EAH.",
+      "section": "S03",
+      "challenge": "Can a single field observation settle the volume diagnosis?",
+      "sources": [
+        {
+          "source_id": "nata-fluid-replacement-2017",
+          "passage_sha256": "b4dc9ac717ac256c9ee493e8eccec82547792bd0ffbf2da7db8e529496ab1b9c"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For exercise-related fluid deficit, prefer oral rehydration if tolerated. An athlete who drinks excessively can develop dangerous water excess even while losing salt in sweat.",
+      "outcome": "supported",
+      "reason": "NATA IV fluids discussion and recommendation 26 make oral replacement first line when tolerated. Continued losses exceeding oral intake or inability to drink can warrant IV. The draft describes a preference; it gives no exclusive oral rule.",
+      "section": "S04",
+      "challenge": "R07: is the oral route a preference or an absolute in exercise hypohydration?",
+      "sources": [
+        {
+          "source_id": "nata-fluid-replacement-2017",
+          "passage_sha256": "754d2853a724161b5daf3ed6de83d58031335b85657a53bf3d4763dfd0a84bee"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "An athlete with headache, nausea and confusion after heavy drinking poses a different problem. Do not use a large drink to see whether that patient improves. Exercise-associated hyponatremia can occur without weight gain and can coexist with hyperthermia.",
+      "outcome": "supported",
+      "reason": "WMS prehospital assessment emphasizes relative intake and says gain can be indicative. Pages 54 and 58 describe EAH with weight loss and coexistence with heat stroke. A confused person after overdrinking warrants assessment before a water load.",
+      "section": "S04",
+      "challenge": "Does absence of weight gain exclude EAH?",
+      "sources": [
+        {
+          "source_id": "wms-eah-2020-full",
+          "passage_sha256": "301c3d11854558ba95048b3f6642bec66b52a83053af1de419abf5b69cbece86"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "The field team can make that handoff concrete by reporting cooling, fluid intake and each hypertonic dose already given. This is a suggested handoff format.",
+      "outcome": "supported",
+      "reason": "WMS transfer guidance p. 58 recommends relaying suspected EAH and hydration dangers. The chapter explicitly labels the specific reporting format as a suggestion and R17 has no recommendation status.",
+      "section": "S04",
+      "challenge": "R17: does WMS require recording all three proposed handoff details?",
+      "sources": [
+        {
+          "source_id": "wms-eah-2020-full",
+          "passage_sha256": "4df593d079834d1cc4626acd30406ce4516624fa0ab98740f6e67631ac9ab8b1"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Sodium and glucose are transported together in the intestine. Water absorption can continue even while the stool remains liquid.",
+      "outcome": "supported",
+      "reason": "CDC MMWR, Physiologic Basis for Using ORS: coupled transport persists during severe diarrhea and water follows solute absorption. This passage explains physiology and issues no independent treatment rule.",
+      "section": "S05",
+      "challenge": "R11: does gut transport persist during ongoing diarrhea?",
+      "sources": [
+        {
+          "source_id": "cdc-mmwr-gastroenteritis-2003-physiology",
+          "passage_sha256": "15b03d3d3b441543c149c52d30863ab92db43f1b2f0c2ea27a51617456b3d65d"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "CDC allows preferred safe fluids, including sports drinks, to maintain hydration in mild adult travelers’ diarrhea. For travelers’ diarrhea in children, ORS is the main treatment. Begin oral rehydration early in infants and younger children to prevent dehydration.",
+      "outcome": "supported",
+      "reason": "CDC Yellow Book allows preferred fluids in mild adult travelers’ diarrhea. IDSA recommendation 39 specifically treats mild/moderate dehydration with reduced-osmolarity ORS. The text separates maintaining hydration from correcting a deficit.",
+      "section": "S05",
+      "challenge": "R15: does the adult maintenance choice replace ORS for clinical dehydration?",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-travelers-diarrhea",
+          "passage_sha256": "dc5996b25b0c6fcc3ba5cdcd3aca805844ead059112d0904927b6c745a76f854"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For travelers’ diarrhea in children, ORS is the main treatment. Begin oral rehydration early in infants and younger children to prevent dehydration.",
+      "outcome": "supported",
+      "reason": "CDC Yellow Book, Travelers’ diarrhea in children, explicitly names ORS as main therapy and early oral rehydration in infants and younger children.",
+      "section": "S05",
+      "challenge": "R19: does the pediatric advice differ from adult fluid preference?",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-travelers-diarrhea",
+          "passage_sha256": "65eaecd380bc9a53eb8fd98cbb846be545e89ba7c5bac1a88df64f33bc409f1d"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "When oral therapy is appropriate, CDC favors packaged ORS for severe fluid loss in travelers’ diarrhea. A history of large stool losses alone does not establish the current degree of clinical dehydration.",
+      "outcome": "supported",
+      "reason": "CDC Yellow Book favors packaged ORS for severe fluid loss. Alert travelers with continuing large losses and safe oral intake can receive ORS, whereas clinical shock triggers IDSA IV therapy. Both options survive.",
+      "section": "S05",
+      "challenge": "R15: distinguish severe fluid losses from clinically severe dehydration.",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-travelers-diarrhea",
+          "passage_sha256": "0e9cff27059b7a66319d344c53549eedbc4f6fdaaf20128f8330b9d1d6cff7cf"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "IDSA offers two settings in which clinicians may consider nasogastric ORS. One is moderate dehydration in an infant, child or adult unable to tolerate oral intake. The other is a child with normal mental status who is too weak or refuses to drink adequately.",
+      "outcome": "supported",
+      "reason": "IDSA recommendation 40 permits consideration for moderate dehydration in an infant, child or adult unable to tolerate oral intake OR a child with normal mental status too weak or refusing adequate intake. Both independent branches and their optional strength survive.",
+      "section": "S06",
+      "challenge": "R13: has the second NG ORS indication been narrowed to moderately dehydrated children?",
+      "sources": [
+        {
+          "source_id": "idsa-infectious-diarrhea-2017-recommendations",
+          "passage_sha256": "d12ac3ba5de4d89443d83d8e302c85d6e911813bcbab36cf17c9b374ee4720b6"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "In severe diarrheal dehydration, IDSA continues IV rehydration until pulse, perfusion and mental status normalize, the patient is awake, aspiration risk is absent and there is no ileus. The remaining deficit may then be replaced with ORS.",
+      "outcome": "supported",
+      "reason": "IDSA recommendation 42 requires normalized pulse, perfusion and mental status, an awake patient, no aspiration risk and no ileus. If perfusion alone recovers, keep IV support; after all conditions are met, oral replacement of residual deficit is permitted.",
+      "section": "S06",
+      "challenge": "R14: what must improve before transitioning from IV to oral?",
+      "sources": [
+        {
+          "source_id": "idsa-infectious-diarrhea-2017-recommendations",
+          "passage_sha256": "00057dd2c12dc7b9687fe0eab5a7fb96462b536619187a45382b93b41111d85d"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "After the initial deficit has been corrected, give maintenance fluids and replace continuing stool losses with ORS until diarrhea and vomiting resolve.",
+      "outcome": "supported",
+      "reason": "IDSA recommendation 43 distinguishes maintenance after rehydration from ORS for losses in stools until diarrhea and vomiting resolve.",
+      "section": "S06",
+      "challenge": "R06: when does management shift to maintenance?",
+      "sources": [
+        {
+          "source_id": "idsa-infectious-diarrhea-2017-recommendations",
+          "passage_sha256": "b0e14e16aae704235e132a0417e261b0860926556446e5caf63b16bd1e76c242"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For a child with diarrhea, CDC tells caregivers to get medical attention immediately for fever, apparent dehydration or bloody stools. Persistent vomiting preventing oral hydration also warrants medical attention.",
+      "outcome": "supported",
+      "reason": "CDC Travelers’ Health, Diarrhea, instructs immediate attention for any fever, apparent dehydration or bloody stools. A febrile child with diarrhea at 38.5°C or with a lower measured fever is covered.",
+      "section": "S07",
+      "challenge": "R08/R09/N01: does fever at or below the Yellow Book value justify immediate caregiver action?",
+      "sources": [
+        {
+          "source_id": "cdc-traveling-with-children-caregivers",
+          "passage_sha256": "e67743a912e7ddce6300aa0fa70df253fafc903921bc375a1867ff5a7aeb6f1b"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "The pediatric Yellow Book prints “38.5°C (>101.3°F)” in its diarrhea referral guidance. The Celsius value has no comparator. For caregivers the separate CDC advice is to seek immediate medical attention for a child with diarrhea and fever, including at this boundary.",
+      "outcome": "supported",
+      "reason": "CDC pediatric Yellow Book prints no Celsius comparator but a greater-than Fahrenheit comparator. It also lists persistent vomiting preventing oral hydration. The body quotes the expression and separately attributes immediate action at equality to public caregiver guidance.",
+      "section": "S07",
+      "challenge": "R08/R09/N01: does the clinician resource establish a strict Celsius cutoff or supersede caregiver advice?",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-infants-children",
+          "passage_sha256": "4395ec4dce8177d8ef244f62c2a4e9f4281cb35d4b08a139e0bc77133c6dfbe9"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Continue breastfeeding through diarrheal illness. Resume the usual age-appropriate diet during or immediately after rehydration.",
+      "outcome": "supported",
+      "reason": "IDSA recommendations 44–45 explicitly continue breastfeeding throughout and resume usual age-appropriate food during or immediately after rehydration. The pediatric Yellow Book also supports ongoing feeding.",
+      "section": "S07",
+      "challenge": "R10: stop feeding until diarrhea has resolved?",
+      "sources": [
+        {
+          "source_id": "idsa-infectious-diarrhea-2017-recommendations",
+          "passage_sha256": "49e1b77ba0d2a83e3e87743b57642ab36bfc47da18154833f9fb44376bc7dfaa"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "WMS advises drinking to thirst or estimating needs from body-weight loss per hour during comparable pre-event training.",
+      "outcome": "supported",
+      "reason": "WMS prevention recommendation permits thirst-guided drinking OR estimating individual hourly losses in pre-event training. Comparable conditions matter, and neither option is imposed on everyone.",
+      "section": "S08",
+      "challenge": "R16: does WMS require a calculated fluid schedule in all athletes?",
+      "sources": [
+        {
+          "source_id": "wms-eah-2020-full",
+          "passage_sha256": "98785ec9c709ad7d42e924b59dc167781a59b29d5395e9a447adba149bf66197"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "- **wms-eah-2020-full** — Wilderness Medical Society Clinical Practice Guidelines for the Management of Exercise-Associated Hyponatremia: 2019 Update",
+      "outcome": "supported",
+      "reason": "All eight identities reconciled. WMS 2019 update and its severe-EAH figure box, NATA 2017, IDSA 2017, the two Yellow Book chapters, CDC caregiver guidance and CDC physiology excerpt have distinct roles. No replacement or label claim is made. All sections, four structured entries, current status and numeric claims were examined. The NATA corpus is partial and the separate figure transcription covers its severe box; needed passages were available.",
+      "section": "S09",
+      "challenge": "Do the references and packet current statuses trace to the appropriate issuing documents?",
+      "sources": [
+        {
+          "source_id": "wms-eah-2020-full",
+          "passage_sha256": "6e27dac025df179d5e19f32d6aeac13aa732d7aa356b0441ff0d52a899dc5c41"
+        }
+      ]
+    }
+  ],
+  "independent": [
+    {
+      "candidate_quote": "**Exertional collapse.** Assess losses, intake, change in body weight if known, heat exposure and mental status. Overdrinking can cause exertional collapse with symptoms that resemble dehydration.",
+      "outcome": "supported",
+      "reason": "A collapsed runner who gained weight and drank beyond losses can have EAH despite symptoms shared with dehydration. Both authorities integrate history, examination and weight when available.",
+      "id": "collapse",
+      "sources": [
+        {
+          "source_id": "wms-eah-2020-full",
+          "passage_sha256": "69ba9246ef07f0c76bb7245f64507bd37003e08ecbe58fd58fb1624632de1daa"
+        },
+        {
+          "source_id": "nata-fluid-replacement-2017",
+          "passage_sha256": "5f562816b407924721ada5179a2dc9fbce19ce79e8f48f6c565007531272fdcb"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Obtain point-of-care sodium when available for an at-risk symptomatic patient. Otherwise combine history of fluid and food intake, examination, urine output and change in body weight when known.",
+      "outcome": "supported",
+      "reason": "Test symptomatic at-risk athletes when feasible. Without testing, assess intake, food, weight, symptoms, examination and urine together. One episode of urination cannot determine the first fluid choice.",
+      "id": "sodium",
+      "sources": [
+        {
+          "source_id": "wms-eah-2020-full",
+          "passage_sha256": "aa39bb0e76d46ec4a113edc2b67077838fd6264bf4ec59d9a47c8de9bb7048d6"
+        },
+        {
+          "source_id": "wms-eah-2020-full",
+          "passage_sha256": "f4fe1ff0894655695acb050ec186f0b7e60dfe74a877885bb9fe4cb42cb18f51"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Cool immediately when heat stroke is possible and the diagnosis is uncertain or obvious hyperthermia is present. Continue assessment for severe EAH while preparing possible hypertonic saline.",
+      "outcome": "supported",
+      "reason": "When heat stroke and severe EAH overlap, WMS directs immediate cooling during diagnostic uncertainty or obvious hyperthermia while preparing possible HTS. Neither text requires diagnostic confirmation before cooling.",
+      "id": "cool",
+      "sources": [
+        {
+          "source_id": "wms-eah-2020-full",
+          "passage_sha256": "8544312ee2588e5393b40a53fc9a629de6a2964a56189eeb024a3493c9db8f0e"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "With mild symptoms from fluid-overload EAH, restrict oral fluid until free-water excretion begins. Withhold hypotonic fluids when EAH is suspected.",
+      "outcome": "supported",
+      "reason": "For mild fluid-overload EAH, restrict ordinary oral fluids until water excretion starts. Hypotonic fluid is contraindicated on suspicion. WMS allows tolerated oral hypertonic sodium or salty food, and the card leaves this option open.",
+      "id": "oral-restriction",
+      "sources": [
+        {
+          "source_id": "wms-eah-2020-full",
+          "passage_sha256": "ea82c42d97534f6c9ffe9465a063621ac1ffbaa0b4ac2accca52f782020f84ad"
+        },
+        {
+          "source_id": "wms-eah-2020-full",
+          "passage_sha256": "280f9a5abfa36a7cd36cdc3b32fc2cae1f3b22375b8251eb2749ad22a5f2bcc2"
+        },
+        {
+          "source_id": "wms-eah-2020-full",
+          "passage_sha256": "5a306396dbb8b204772dbe2e392a20ded0a8a7579c2a2cd0745a5a78b6c3218f"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Restrict isotonic fluid in known or suspected severe hypervolemic EAH until urination begins. IV hypotonic fluid is contraindicated in suspected fluid-overload EAH.",
+      "outcome": "supported",
+      "reason": "In known or suspected severe hypervolemic EAH, restrict isotonic intake until urination begins. Suspected overload contraindicates hypotonic IV fluid. This does not automatically cover an athlete with documented volume depletion.",
+      "id": "iv-restriction",
+      "sources": [
+        {
+          "source_id": "wms-eah-2020-full",
+          "passage_sha256": "c39bd21478736bc9cf1ab28198a3f531ea3dc58ca6dace491f8aee652ad6df97"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Weigh the risks and benefits of isotonic IV fluid when there is a clear indication such as cardiovascular instability or intractable vomiting.",
+      "outcome": "supported",
+      "reason": "For suspected overload with cardiovascular instability or intractable vomiting, both preserve discretion to balance a clear indication against dilutional risk. Neither mandates a routine isotonic bolus.",
+      "id": "iv-discretion",
+      "sources": [
+        {
+          "source_id": "wms-eah-2020-full",
+          "passage_sha256": "8ca43191f861ec525277530f4683f27ea6b7f1711f8bea03a1cd9eacff689de6"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "If intake, vital signs and examination do not support moderate to severe heat illness or dehydration as a likely cause, avoid isotonic and hypotonic IV fluid and monitor neurologic status closely.",
+      "outcome": "supported",
+      "reason": "When intake, vitals and examination fail to support moderate to severe heat illness or dehydration, avoid ordinary hypotonic and isotonic IV fluids and monitor neurologic status. The chapter keeps the condition that governs avoidance.",
+      "id": "iv-monitor",
+      "sources": [
+        {
+          "source_id": "wms-eah-2020-full",
+          "passage_sha256": "0c297589ee12f9aa32859000c8bbbd67894e206d6a17bbac7597d6db703e32db"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For suspected mild EAH, observe at least 60 minutes after exercise. WMS cautions against release before 60 minutes of observation. Consider longer for symptoms, heavy intake or limited supervision.",
+      "outcome": "supported",
+      "reason": "At the one-hour postexercise mark a runner who presented 45 minutes after finishing has had only 15 minutes of observation. WMS specifies postexercise time and cautions about release before an hour under observation. Symptoms, heavy intake and limited supervision can extend observation.",
+      "id": "observe",
+      "sources": [
+        {
+          "source_id": "wms-eah-2020-full",
+          "passage_sha256": "46db086a84ee48ea4016bc7dc7e0f236b77b4e16b6f97d485cb7878626229c88"
+        },
+        {
+          "source_id": "wms-eah-2020-full",
+          "passage_sha256": "82c8569a70397f24257133c9b0953e5fbc9b0a2684aa2593e024dcaed32fa4c5"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "**Severe exercise-associated hyponatremia.** With strongly suspected severe EAH and encephalopathy, give 100 mL of 3% sodium chloride IV immediately, with or without noncardiogenic pulmonary edema.",
+      "outcome": "supported",
+      "reason": "Strongly suspected severe EAH with encephalopathy warrants immediate 100 mL of 3% saline IV, including when pulmonary edema is absent.",
+      "id": "first-hts",
+      "sources": [
+        {
+          "source_id": "wms-eah-2020-full",
+          "passage_sha256": "d9985965a3f36d1b3e34e36af524ed22fa9b0ecddf45b6eb510c37961eb14873"
+        },
+        {
+          "source_id": "wms-eah-2020-full",
+          "passage_sha256": "a20d118d4a01e08a267e58bbc8dadb981328bd7cc8973a6ccd805a506d329ac6"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Depending on neurologic response, the 100 mL IV bolus of 3% sodium chloride may be repeated at 10-minute intervals, up to twice more or until neurologic symptoms subside. The field sequence allows at most three boluses.",
+      "outcome": "supported",
+      "reason": "Persistent neurologic symptoms permit up to two further 100 mL IV doses at ten-minute intervals. The figure permits early stopping and the prose explicitly counts three total. The stated limit applies to the field sequence. Descriptions of larger volumes in individual cases are not a further field dose recommendation.",
+      "id": "repeat-hts",
+      "sources": [
+        {
+          "source_id": "wms-eah-2020-full",
+          "passage_sha256": "9103164b2c73c20a2cc51b1b02d5a8414109a625298b7d9d177fe3b6152df55c"
+        },
+        {
+          "source_id": "wms-eah-2020-figure-field",
+          "passage_sha256": "2831ee37d5530ef28592831e9cdf7fde6223fc160d009f2d88b2a27eb50a3f0e"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For encephalopathy or respiratory distress suggesting severe EAH, treat urgently and arrange transport. Tell receiving clinicians about suspected EAH and the risk of routine fluid loading.",
+      "outcome": "supported",
+      "reason": "In an encephalopathic or distressed endurance athlete with suspected severe EAH, urgently treat and arrange definitive care, alerting EMS to the diagnosis and hazards of aggressive oral or IV hydration.",
+      "id": "transport-eah",
+      "sources": [
+        {
+          "source_id": "wms-eah-2020-full",
+          "passage_sha256": "86142c1e478a2b4026525cf1d975b4ae92fe1bcc63f49300dd71034ae450dccc"
+        },
+        {
+          "source_id": "wms-eah-2020-full",
+          "passage_sha256": "dfbc6b01fd006edf05518c83231a34d624c90247f7d3122174ee3f87768712bc"
+        },
+        {
+          "source_id": "wms-eah-2020-full",
+          "passage_sha256": "e19318efe2959ca82692a6cc8836429fd32d93afee121a312481b8b6f9d233a3"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "WMS describes an immediate 100 mL IV bolus of 3% sodium chloride for strongly suspected severe EAH with respiratory distress suggesting noncardiogenic pulmonary edema and no obvious hyperthermia, even without neurologic findings.",
+      "outcome": "supported",
+      "reason": "An alert overdrinker with respiratory distress suggesting noncardiogenic pulmonary edema and no obvious hyperthermia can meet the narrative immediate IV HTS indication when severe EAH is strongly suspected. The formal recommendation specifies encephalopathy with or without edema. The candidate attributes the pulmonary-only treatment to the WMS description.",
+      "id": "respiratory-only",
+      "sources": [
+        {
+          "source_id": "wms-eah-2020-full",
+          "passage_sha256": "3e7d3616bb198ad8036bb6298f3ab263ef15cb521ad4ac855ae99d671ae2d50b"
+        },
+        {
+          "source_id": "wms-eah-2020-full",
+          "passage_sha256": "d9985965a3f36d1b3e34e36af524ed22fa9b0ecddf45b6eb510c37961eb14873"
+        },
+        {
+          "source_id": "wms-eah-2020-full",
+          "passage_sha256": "a20d118d4a01e08a267e58bbc8dadb981328bd7cc8973a6ccd805a506d329ac6"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "**Diarrhea with a safe oral route.** For mild or moderate dehydration from acute diarrhea, give reduced-osmolarity oral rehydration solution (ORS) as first-line treatment to infants, children and adults.",
+      "outcome": "supported",
+      "reason": "A patient of any age with a safe oral route and mild or moderate acute diarrheal dehydration receives reduced-osmolarity ORS first line. Vomiting need not exclude oral treatment.",
+      "id": "ors",
+      "sources": [
+        {
+          "source_id": "idsa-infectious-diarrhea-2017-recommendations",
+          "passage_sha256": "f53edc5f8fe8879d16191634d367a6f7efe7a0c8bb2d654af735a63a18700277"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Mix the entire ORS packet with the volume of safe water specified on its label. Use boiled, treated or bottled water. Packet sizes can differ.",
+      "outcome": "supported",
+      "reason": "One complete packet goes into its indicated amount of safe water. CDC pediatric guidance includes bottled water and the travelers’ chapter calls one liter usual, leaving packet-specific volumes open.",
+      "id": "mix",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-infants-children",
+          "passage_sha256": "7be6df7583032b2c3a03e25ef40a07283867ce42816c1f0fa136242cdbe6f249"
+        },
+        {
+          "source_id": "cdc-yellow-book-travelers-diarrhea",
+          "passage_sha256": "a308140543a627f08477d446f59f8ed409d43a108dfd5f3d2500d9fa7071ab56"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "**Severe diarrheal fluid loss.** For severe dehydration from diarrhea, shock, ileus, or altered mental status with failed ORS, IDSA calls for isotonic IV fluid. Arrange urgent care. Withhold oral fluid for an unsafe airway or ileus.",
+      "outcome": "supported",
+      "reason": "Clinical severe dehydration, shock or ileus warrants isotonic IV fluids. IDSA joins the altered-mental-status branch to failed ORS. Aspiration risk and ileus govern oral eligibility. A shocked patient does not need to fail an oral trial.",
+      "id": "iv-indications",
+      "sources": [
+        {
+          "source_id": "idsa-infectious-diarrhea-2017-recommendations",
+          "passage_sha256": "58eb28e5edf80ed9f7a032b88cbd401c65f6bc33c6507efee3d6929d2f882928"
+        },
+        {
+          "source_id": "idsa-infectious-diarrhea-2017-recommendations",
+          "passage_sha256": "3ce00f3ca54b6f7442641ceff0d3d359c1cd53bd3a300f851c19333992747b71"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Severe dehydration in a child is an emergency. CDC describes IV or intraosseous fluid administration as usually necessary. Obtain urgent care with this capability.",
+      "outcome": "supported",
+      "reason": "Seek emergency parenteral care for a severely dehydrated child. CDC explicitly includes IO and says usually. IDSA names isotonic IV. The adjacent sentences preserve the IO option for a child without usable IV access.",
+      "id": "pediatric-access",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-infants-children",
+          "passage_sha256": "96c5ca34c15285448eebdb8f40224e06431ad1f3ea648ee53d0539eadaca3a29"
+        },
+        {
+          "source_id": "idsa-infectious-diarrhea-2017-recommendations",
+          "passage_sha256": "58eb28e5edf80ed9f7a032b88cbd401c65f6bc33c6507efee3d6929d2f882928"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Reconstruct the day from the last time the patient felt well. Ask what they drank and ate, when they last urinated, whether their body weight changed, when they stopped exercise and how much vomiting or diarrhea is continuing. Ask a companion what the patient was doing just before the change. Examine mental status, perfusion and the ability to swallow. Thirst and concentrated urine can support a history of low intake. A single urine sample, pulse or isolated symptom cannot establish the cause or quantify a fluid deficit. In athletes, recent intake and the timing of urine collection affect interpretation. A reliable recent weight under comparable conditions contributes more than a remembered usual weight.",
+      "outcome": "supported",
+      "reason": "A single episode of dark urine and a remembered usual weight cannot quantify a deficit. WMS integrates findings. NATA favors measured comparable weights and explains effects of timing, recent intake and activity on urine indices.",
+      "id": "assessment",
+      "sources": [
+        {
+          "source_id": "wms-eah-2020-full",
+          "passage_sha256": "aa39bb0e76d46ec4a113edc2b67077838fd6264bf4ec59d9a47c8de9bb7048d6"
+        },
+        {
+          "source_id": "nata-fluid-replacement-2017",
+          "passage_sha256": "087bcd9487c77b8c557bf9a63fccbe3d54694aea99302472e66e1943b368622e"
+        },
+        {
+          "source_id": "nata-fluid-replacement-2017",
+          "passage_sha256": "73dddcf9418d1bcb7ccbfbb2a1ca312bf365e32fdcf094fc315cd52c1d9ce868"
+        },
+        {
+          "source_id": "nata-fluid-replacement-2017",
+          "passage_sha256": "4e9f1937212486ea118615736a6105d16ff6adb50fb6f8e1162eb65d21f319c2"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For exercise-related fluid deficit, prefer oral rehydration if tolerated. An athlete who drinks excessively can develop dangerous water excess even while losing salt in sweat.",
+      "outcome": "supported",
+      "reason": "For a true deficit with tolerated drinking, NATA generally prefers oral replacement. Continuing losses that outpace intake can justify IV therapy. The candidate states a preference and leaves this discretion intact.",
+      "id": "oral-exercise",
+      "sources": [
+        {
+          "source_id": "nata-fluid-replacement-2017",
+          "passage_sha256": "19379a0f7dc71007ad93c2b11f104d321228c50e1bb74feb63e42ded3f5bb2c7"
+        },
+        {
+          "source_id": "wms-eah-2020-full",
+          "passage_sha256": "b3c3506a7df0ecb16e1493145f4594a1388baa0a9343fd301deb814d128731f8"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "A conscious person who has taken little fluid, has continued sweating and improves at rest may be able to recover with oral fluid, food, rest and reassessment. An athlete with headache, nausea and confusion after heavy drinking poses a different problem. Do not use a large drink to see whether that patient improves. Exercise-associated hyponatremia can occur without weight gain and can coexist with hyperthermia.",
+      "outcome": "supported",
+      "reason": "An improving low-intake hiker may drink, while a confused overdrinker should not receive a large diagnostic drink. Weight loss does not exclude EAH, and hyperthermia and EAH may coexist.",
+      "id": "exercise-branches",
+      "sources": [
+        {
+          "source_id": "wms-eah-2020-full",
+          "passage_sha256": "f90fa18e0a024647bfdfd44a9966744ae71c9f87c0ddd8f8c481f0bb50af478e"
+        },
+        {
+          "source_id": "wms-eah-2020-full",
+          "passage_sha256": "589b8b1936bc93661504d37ee8704c7dc9628af4ff341ebc8c921c454bffc3f5"
+        },
+        {
+          "source_id": "wms-eah-2020-full",
+          "passage_sha256": "d93346b04121f38b240fe5428a461ed36bee08074e315b7fa1aeafc8aac75554"
+        },
+        {
+          "source_id": "nata-fluid-replacement-2017",
+          "passage_sha256": "d1d62c739d134235a180a3913fb8acfc97790fb659b273cdbab9db6afb0b1baa"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "A sodium meter may be unavailable. When the clinical picture strongly suggests severe EAH with encephalopathy, treatment by an equipped and authorized clinician is time-critical. With strongly suspected severe EAH and encephalopathy, give 100 mL of 3% sodium chloride IV immediately, with or without noncardiogenic pulmonary edema.",
+      "outcome": "supported",
+      "reason": "If no meter is available but EAH with encephalopathy is strongly suspected, an equipped provider treats immediately. Both WMS and NATA permit empiric hypertonic saline.",
+      "id": "empiric-eah",
+      "sources": [
+        {
+          "source_id": "wms-eah-2020-full",
+          "passage_sha256": "06dd37d11b6de5c57e171ade1261addb8ceab01df7074ece51aa6a30801dceb3"
+        },
+        {
+          "source_id": "wms-eah-2020-full",
+          "passage_sha256": "d9985965a3f36d1b3e34e36af524ed22fa9b0ecddf45b6eb510c37961eb14873"
+        },
+        {
+          "source_id": "nata-fluid-replacement-2017",
+          "passage_sha256": "d0a725f93f1c845414ad2e9b138af4118f8ec8134a4606a56c9eb9a1eec96af1"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "The field team can make that handoff concrete by reporting cooling, fluid intake and each hypertonic dose already given. This is a suggested handoff format.",
+      "outcome": "supported",
+      "reason": "For a transfer after two boluses, reporting each dose and prior cooling and intake conveys treatment history. This is an expressly suggested format. WMS calls for communicating suspected EAH and appropriate fluid management.",
+      "id": "handoff",
+      "sources": [
+        {
+          "source_id": "wms-eah-2020-full",
+          "passage_sha256": "d7400dc97cdbbb110690ded49a03609605dcfd1f845d77574afb2c1825cf72b5"
+        },
+        {
+          "source_id": "wms-eah-2020-full",
+          "passage_sha256": "e19318efe2959ca82692a6cc8836429fd32d93afee121a312481b8b6f9d233a3"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "A cup of concentrated powder or a much larger container diluted by eye does not reproduce the labeled formulation. Use a marked vessel or measure the water before adding the packet.",
+      "outcome": "supported",
+      "reason": "Measuring the water before mixing implements the CDC packet-specific dilution. The chapter does not prescribe a single volume for every packet.",
+      "id": "measuring",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-infants-children",
+          "passage_sha256": "7be6df7583032b2c3a03e25ef40a07283867ce42816c1f0fa136242cdbe6f249"
+        },
+        {
+          "source_id": "cdc-yellow-book-travelers-diarrhea",
+          "passage_sha256": "a308140543a627f08477d446f59f8ed409d43a108dfd5f3d2500d9fa7071ab56"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "CDC allows preferred safe fluids, including sports drinks, to maintain hydration in mild adult travelers’ diarrhea. For travelers’ diarrhea in children, ORS is the main treatment. Begin oral rehydration early in infants and younger children to prevent dehydration. [@cdc-yellow-book-travelers-diarrhea] IDSA addresses a different clinical question. For mild or moderate dehydration due to acute diarrhea, reduced-osmolarity ORS is the first-line replacement. Assess hydration separately from the functional severity of the diarrhea.",
+      "outcome": "supported",
+      "reason": "A hydrated adult with functionally mild travelers’ diarrhea may use preferred safe fluids. ORS is the main pediatric treatment, begun early in the youngest. When clinical mild or moderate dehydration exists, IDSA recommends reduced-osmolarity ORS. Functional impact concerns activities and does not determine volume deficit. No new exclusive hierarchy is imposed.",
+      "id": "cdc-idsa",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-travelers-diarrhea",
+          "passage_sha256": "dc5996b25b0c6fcc3ba5cdcd3aca805844ead059112d0904927b6c745a76f854"
+        },
+        {
+          "source_id": "cdc-yellow-book-travelers-diarrhea",
+          "passage_sha256": "65eaecd380bc9a53eb8fd98cbb846be545e89ba7c5bac1a88df64f33bc409f1d"
+        },
+        {
+          "source_id": "idsa-infectious-diarrhea-2017-recommendations",
+          "passage_sha256": "f53edc5f8fe8879d16191634d367a6f7efe7a0c8bb2d654af735a63a18700277"
+        },
+        {
+          "source_id": "cdc-yellow-book-travelers-diarrhea",
+          "passage_sha256": "7302a25ace0e725c320dfcdf6c1cb4600687e83a7fb25dcc3259c09e92794a63"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For travelers’ diarrhea in children, ORS is the main treatment. Begin oral rehydration early in infants and younger children to prevent dehydration.",
+      "outcome": "supported",
+      "reason": "Start oral rehydration early even before dehydration develops in a young child with travelers’ diarrhea. CDC names ORS as the main treatment in children.",
+      "id": "pediatric-prevention",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-travelers-diarrhea",
+          "passage_sha256": "65eaecd380bc9a53eb8fd98cbb846be545e89ba7c5bac1a88df64f33bc409f1d"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Assess hydration clinically and check swallowing, perfusion and mental status before choosing the route. For severe dehydration itself, shock, or ileus, IDSA calls for isotonic IV fluid. CDC also describes the intraosseous route in severely dehydrated children. [@cdc-yellow-book-infants-children] IDSA also indicates IV fluid for altered mental status with failed oral rehydration. A change in alertness needs urgent reassessment.",
+      "outcome": "supported",
+      "reason": "Shock, clinical severe dehydration and ileus warrant isotonic IV under IDSA. Altered mental status with failed ORS is another indication. CDC explicitly allows IO in severe pediatric dehydration. A child in shock need not undergo an oral challenge before parenteral resuscitation.",
+      "id": "route-choice",
+      "sources": [
+        {
+          "source_id": "idsa-infectious-diarrhea-2017-recommendations",
+          "passage_sha256": "58eb28e5edf80ed9f7a032b88cbd401c65f6bc33c6507efee3d6929d2f882928"
+        },
+        {
+          "source_id": "idsa-infectious-diarrhea-2017-recommendations",
+          "passage_sha256": "3ce00f3ca54b6f7442641ceff0d3d359c1cd53bd3a300f851c19333992747b71"
+        },
+        {
+          "source_id": "cdc-yellow-book-infants-children",
+          "passage_sha256": "96c5ca34c15285448eebdb8f40224e06431ad1f3ea648ee53d0539eadaca3a29"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "When oral therapy is appropriate, CDC favors packaged ORS for severe fluid loss in travelers’ diarrhea. A history of large stool losses alone does not establish the current degree of clinical dehydration.",
+      "outcome": "supported",
+      "reason": "A perfused alert traveler with substantial historical stool losses who can drink can use packaged ORS. Shock, ileus or current severe dehydration changes the route under IDSA. Prior loss alone is not the clinical criterion.",
+      "id": "severe-loss",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-travelers-diarrhea",
+          "passage_sha256": "0e9cff27059b7a66319d344c53549eedbc4f6fdaaf20128f8330b9d1d6cff7cf"
+        },
+        {
+          "source_id": "idsa-infectious-diarrhea-2017-recommendations",
+          "passage_sha256": "58eb28e5edf80ed9f7a032b88cbd401c65f6bc33c6507efee3d6929d2f882928"
+        },
+        {
+          "source_id": "idsa-infectious-diarrhea-2017-recommendations",
+          "passage_sha256": "f53edc5f8fe8879d16191634d367a6f7efe7a0c8bb2d654af735a63a18700277"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Vomiting alone does not invariably make oral therapy impossible. Determine whether small, repeated amounts are being retained and whether perfusion and alertness are improving.",
+      "outcome": "supported",
+      "reason": "A vomiting patient retaining small drinks with mild or moderate dehydration can receive ORS. Pediatric persistent vomiting preventing oral hydration prompts medical attention. Checking retention and perfusion is an operational assessment, with no mandatory oral challenge in shock.",
+      "id": "vomiting",
+      "sources": [
+        {
+          "source_id": "idsa-infectious-diarrhea-2017-recommendations",
+          "passage_sha256": "f53edc5f8fe8879d16191634d367a6f7efe7a0c8bb2d654af735a63a18700277"
+        },
+        {
+          "source_id": "idsa-infectious-diarrhea-2017-recommendations",
+          "passage_sha256": "3ce00f3ca54b6f7442641ceff0d3d359c1cd53bd3a300f851c19333992747b71"
+        },
+        {
+          "source_id": "cdc-yellow-book-infants-children",
+          "passage_sha256": "4395ec4dce8177d8ef244f62c2a4e9f4281cb35d4b08a139e0bc77133c6dfbe9"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "IDSA offers two settings in which clinicians may consider nasogastric ORS. One is moderate dehydration in an infant, child or adult unable to tolerate oral intake. The other is a child with normal mental status who is too weak or refuses to drink adequately.",
+      "outcome": "supported",
+      "reason": "NG ORS is discretionary for a moderately dehydrated person of any age unable to tolerate oral intake, or a normally alert child too weak or unwilling to drink adequately. The chapter has not imposed moderate dehydration as an extra condition of the second branch.",
+      "id": "ng",
+      "sources": [
+        {
+          "source_id": "idsa-infectious-diarrhea-2017-recommendations",
+          "passage_sha256": "d12ac3ba5de4d89443d83d8e302c85d6e911813bcbab36cf17c9b374ee4720b6"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "That option requires suitable skills, equipment and assessment of aspiration risk. It is inappropriate to delay transport of a deteriorating patient to improvise a feeding route.",
+      "outcome": "supported",
+      "reason": "NG ORS is optional when safely available. A deteriorating child who needs emergency parenteral care should not wait for an improvised tube. Equipment and transfer details are field implementation.",
+      "id": "ng-transfer",
+      "sources": [
+        {
+          "source_id": "idsa-infectious-diarrhea-2017-recommendations",
+          "passage_sha256": "d12ac3ba5de4d89443d83d8e302c85d6e911813bcbab36cf17c9b374ee4720b6"
+        },
+        {
+          "source_id": "idsa-infectious-diarrhea-2017-recommendations",
+          "passage_sha256": "58eb28e5edf80ed9f7a032b88cbd401c65f6bc33c6507efee3d6929d2f882928"
+        },
+        {
+          "source_id": "idsa-infectious-diarrhea-2017-recommendations",
+          "passage_sha256": "3ce00f3ca54b6f7442641ceff0d3d359c1cd53bd3a300f851c19333992747b71"
+        },
+        {
+          "source_id": "cdc-yellow-book-infants-children",
+          "passage_sha256": "96c5ca34c15285448eebdb8f40224e06431ad1f3ea648ee53d0539eadaca3a29"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "In severe diarrheal dehydration, IDSA continues IV rehydration until pulse, perfusion and mental status normalize, the patient is awake, aspiration risk is absent and there is no ileus. The remaining deficit may then be replaced with ORS.",
+      "outcome": "supported",
+      "reason": "After severe dehydration, normalized pulse alone is insufficient for transition. Continue IV until perfusion and mental status normalize, the patient is awake and aspiration risk and ileus are absent. Oral replacement of remaining deficit is then optional.",
+      "id": "transition",
+      "sources": [
+        {
+          "source_id": "idsa-infectious-diarrhea-2017-recommendations",
+          "passage_sha256": "a13462dfcf7444210eaac4579f190226170c00f75caf0914955bd308ab2b2650"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Reassess after each treatment using the same observations as at baseline. Recurrent poor perfusion with vomiting after initial improvement requires urgent reassessment. Reconsider continuing losses, the adequacy of fluid delivery, and other causes of shock, including systemic infection.",
+      "outcome": "supported",
+      "reason": "Recurrent poor perfusion calls for renewed assessment of continued losses, delivery and other causes. IDSA treats shock, recommends reassessment in persistent symptoms and considers septicemia where indicated. Repeating baseline observations is practical application.",
+      "id": "reassessment",
+      "sources": [
+        {
+          "source_id": "idsa-infectious-diarrhea-2017-recommendations",
+          "passage_sha256": "58eb28e5edf80ed9f7a032b88cbd401c65f6bc33c6507efee3d6929d2f882928"
+        },
+        {
+          "source_id": "idsa-infectious-diarrhea-2017-recommendations",
+          "passage_sha256": "3ce00f3ca54b6f7442641ceff0d3d359c1cd53bd3a300f851c19333992747b71"
+        },
+        {
+          "source_id": "idsa-infectious-diarrhea-2017-recommendations",
+          "passage_sha256": "eabdd1922d652fea84266197e9832d60101672d7a2d8e29745a38326c37bb78c"
+        },
+        {
+          "source_id": "idsa-infectious-diarrhea-2017-recommendations",
+          "passage_sha256": "fdb8734bc1e48b2125ad89fb5be9982b7dd479c83ac834d9377faefc484bb984"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "After the initial deficit has been corrected, give maintenance fluids and replace continuing stool losses with ORS until diarrhea and vomiting resolve.",
+      "outcome": "supported",
+      "reason": "After rehydration, administer maintenance and replace ongoing stool losses with ORS until both diarrhea and vomiting resolve. Initial improvement does not end stool replacement.",
+      "id": "maintenance",
+      "sources": [
+        {
+          "source_id": "idsa-infectious-diarrhea-2017-recommendations",
+          "passage_sha256": "b0e14e16aae704235e132a0417e261b0860926556446e5caf63b16bd1e76c242"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Record the amount and route retained, continuing losses and response. Arrange transport while treatment continues when the deficit cannot be corrected safely with available resources.",
+      "outcome": "supported",
+      "reason": "A severely dehydrated child whose losses cannot be safely corrected locally needs emergency care with parenteral capability. Monitoring the response and arranging transfer during care implement these route requirements.",
+      "id": "resource-transfer",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-infants-children",
+          "passage_sha256": "96c5ca34c15285448eebdb8f40224e06431ad1f3ea648ee53d0539eadaca3a29"
+        },
+        {
+          "source_id": "idsa-infectious-diarrhea-2017-recommendations",
+          "passage_sha256": "58eb28e5edf80ed9f7a032b88cbd401c65f6bc33c6507efee3d6929d2f882928"
+        },
+        {
+          "source_id": "idsa-infectious-diarrhea-2017-recommendations",
+          "passage_sha256": "a13462dfcf7444210eaac4579f190226170c00f75caf0914955bd308ab2b2650"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Young children, older adults and people with chronic medical illness deserve early attention to fluid balance. In a child, ask whether the child is interacting normally, whether urine output has fallen markedly, and whether small drinks stay down. Look for irritability or lethargy, cool extremities, delayed capillary refill, dry mucosa, reduced skin turgor and, when present, a sunken fontanelle.",
+      "outcome": "supported",
+      "reason": "A child with decreased interaction and reduced urine needs assessment. The pediatric Yellow Book lists the specific signs, and the travel chapter highlights children, older adults and adults with chronic illness.",
+      "id": "risk-groups",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-travelers-diarrhea",
+          "passage_sha256": "ecf882becbf9e7cb8825feaa254a4a020c301f3200dbb06f7722fd7ca0f1ad05"
+        },
+        {
+          "source_id": "cdc-yellow-book-infants-children",
+          "passage_sha256": "210255e5890f2a24a6c062ef83a83f3a37d5c326a130c91758e8039be9ea6108"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For a child with diarrhea, CDC tells caregivers to get medical attention immediately for fever, apparent dehydration or bloody stools. Persistent vomiting preventing oral hydration also warrants medical attention.",
+      "outcome": "supported",
+      "reason": "Caregivers seek immediate attention for any one of fever, apparent dehydration or bloody stool in a child with diarrhea. Persistent vomiting preventing oral hydration independently triggers medical attention in pediatric Yellow Book guidance.",
+      "id": "urgent-child",
+      "sources": [
+        {
+          "source_id": "cdc-traveling-with-children-caregivers",
+          "passage_sha256": "e67743a912e7ddce6300aa0fa70df253fafc903921bc375a1867ff5a7aeb6f1b"
+        },
+        {
+          "source_id": "cdc-yellow-book-infants-children",
+          "passage_sha256": "4395ec4dce8177d8ef244f62c2a4e9f4281cb35d4b08a139e0bc77133c6dfbe9"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "The pediatric Yellow Book prints “38.5°C (>101.3°F)” in its diarrhea referral guidance. The Celsius value has no comparator. For caregivers the separate CDC advice is to seek immediate medical attention for a child with diarrhea and fever, including at this boundary.",
+      "outcome": "supported",
+      "reason": "At exactly 38.5°C the pediatric Yellow Book prints Celsius without a comparator and Fahrenheit with greater-than. Equality cannot be inferred from that text alone. The separate caregiver advice calls for immediate medical attention for fever and therefore covers this child. The candidate preserves that distinction.",
+      "id": "fever-boundary",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-infants-children",
+          "passage_sha256": "4395ec4dce8177d8ef244f62c2a4e9f4281cb35d4b08a139e0bc77133c6dfbe9"
+        },
+        {
+          "source_id": "cdc-traveling-with-children-caregivers",
+          "passage_sha256": "e67743a912e7ddce6300aa0fa70df253fafc903921bc375a1867ff5a7aeb6f1b"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "A child with bloody diarrhea needs assessment even if the caregiver has successfully replaced visible losses.",
+      "outcome": "supported",
+      "reason": "Bloody stools independently trigger referral even when hydration has improved. The immediately preceding caregiver instructions retain the urgent timing.",
+      "id": "bloody-child",
+      "sources": [
+        {
+          "source_id": "cdc-traveling-with-children-caregivers",
+          "passage_sha256": "e67743a912e7ddce6300aa0fa70df253fafc903921bc375a1867ff5a7aeb6f1b"
+        },
+        {
+          "source_id": "cdc-yellow-book-infants-children",
+          "passage_sha256": "4395ec4dce8177d8ef244f62c2a4e9f4281cb35d4b08a139e0bc77133c6dfbe9"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Continue breastfeeding through diarrheal illness. Resume the usual age-appropriate diet during or immediately after rehydration.",
+      "outcome": "supported",
+      "reason": "Continue breastfeeding during diarrhea. IDSA permits the usual age-appropriate diet during or immediately after rehydration. CDC encourages continued normal feeding when tolerated.",
+      "id": "feeding",
+      "sources": [
+        {
+          "source_id": "idsa-infectious-diarrhea-2017-recommendations",
+          "passage_sha256": "139f3583a1ac516a90f43abc22cce1031220c880373955160e462b0498a662f7"
+        },
+        {
+          "source_id": "idsa-infectious-diarrhea-2017-recommendations",
+          "passage_sha256": "0349a71c8f2919b2fc3ad05dae51d444aa23100996387f4c5f630efd7c48ea51"
+        },
+        {
+          "source_id": "cdc-yellow-book-infants-children",
+          "passage_sha256": "a310d19416c7dd9b5a538a238bab12035bd627b9a7edff45dd15a46328d16cf5"
+        },
+        {
+          "source_id": "cdc-yellow-book-infants-children",
+          "passage_sha256": "774a4e42b34283399d059bdd9a7c3c21e6ecbdf8550f9a0c5dd40c583c7ae28e"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For extended activity, plan access to water, opportunities to drink and a realistic resupply option. Match the plan to the individual and to the anticipated weather and workload. WMS advises drinking to thirst or estimating needs from body-weight loss per hour during comparable pre-event training. Body-weight data gathered during a fast unsupported climb do not transfer directly to an easy day with a light pack. Excessively rigid schedules expose some people to overdrinking while leaving others short. Revisit the plan when weather, pace or water access changes.",
+      "outcome": "supported",
+      "reason": "During future endurance activity WMS allows thirst-guided drinking or individualized estimates from hourly weight loss under comparable training conditions. A fixed regimen need not transfer across climates and workloads.",
+      "id": "prevention",
+      "sources": [
+        {
+          "source_id": "wms-eah-2020-full",
+          "passage_sha256": "f763ff70c27da99a4ac7a017db42db036641b7b814b5ed25137a277a616b9b6f"
+        },
+        {
+          "source_id": "wms-eah-2020-full",
+          "passage_sha256": "1a30abba9860d65d509bdbb469c29bd757769caa5aa174d69fbe626bab4dc106"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Once the patient is rehydrated, give maintenance fluid and replace ongoing stool losses with ORS until diarrhea and vomiting resolve.",
+      "outcome": "supported",
+      "reason": "The standalone closing instruction applies to a rehydrated patient with ongoing stool losses. Maintenance and replacement have different roles and stool replacement continues until both symptoms resolve.",
+      "id": "final-maintenance",
+      "sources": [
+        {
+          "source_id": "idsa-infectious-diarrhea-2017-recommendations",
+          "passage_sha256": "b0e14e16aae704235e132a0417e261b0860926556446e5caf63b16bd1e76c242"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: Depending on neurologic response, 100 mL of 3% sodium chloride IV may\n        be repeated at 10-minute intervals up to twice more or until neurologic symptoms\n        subside.",
+      "outcome": "supported",
+      "reason": "Persistent neurologic symptoms permit up to two further 100 mL IV doses at ten-minute intervals. The figure permits early stopping and the prose explicitly counts three total. The stated limit applies to the field sequence. Descriptions of larger volumes in individual cases are not a further field dose recommendation.",
+      "id": "card-repeat",
+      "sources": [
+        {
+          "source_id": "wms-eah-2020-full",
+          "passage_sha256": "9103164b2c73c20a2cc51b1b02d5a8414109a625298b7d9d177fe3b6152df55c"
+        },
+        {
+          "source_id": "wms-eah-2020-figure-field",
+          "passage_sha256": "2831ee37d5530ef28592831e9cdf7fde6223fc160d009f2d88b2a27eb50a3f0e"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: 'Strongly suspected severe EAH with respiratory distress suggesting noncardiogenic\n        pulmonary edema and no obvious hyperthermia: WMS describes 100 mL 3% saline\n        IV now, even without neurologic signs.'",
+      "outcome": "supported",
+      "reason": "An alert overdrinker with respiratory distress suggesting noncardiogenic pulmonary edema and no obvious hyperthermia can meet the narrative immediate IV HTS indication when severe EAH is strongly suspected. The formal recommendation specifies encephalopathy with or without edema. The candidate attributes the pulmonary-only treatment to the WMS description.",
+      "id": "card-respiratory",
+      "sources": [
+        {
+          "source_id": "wms-eah-2020-full",
+          "passage_sha256": "3e7d3616bb198ad8036bb6298f3ab263ef15cb521ad4ac855ae99d671ae2d50b"
+        },
+        {
+          "source_id": "wms-eah-2020-full",
+          "passage_sha256": "d9985965a3f36d1b3e34e36af524ed22fa9b0ecddf45b6eb510c37961eb14873"
+        },
+        {
+          "source_id": "wms-eah-2020-full",
+          "passage_sha256": "a20d118d4a01e08a267e58bbc8dadb981328bd7cc8973a6ccd805a506d329ac6"
+        }
+      ]
+    }
+  ]
+}

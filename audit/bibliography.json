@@ -24,6 +24,11 @@
     "title": "Clinical Overview of Leptospirosis",
     "url": "https://www.cdc.gov/leptospirosis/hcp/clinical-overview/"
   },
+  "cdc-mmwr-gastroenteritis-2003-physiology": {
+    "title": "Managing Acute Gastroenteritis Among Children — Physiologic Basis for Using Oral Rehydration Solutions (excerpt)",
+    "url": "https://www.cdc.gov/mmwr/preview/mmwrhtml/rr5216a1.htm",
+    "published": "2003-11-21"
+  },
   "cdc-norovirus-prevention": {
     "title": "How to Prevent Norovirus",
     "url": "https://www.cdc.gov/norovirus/prevention/index.html"
@@ -44,6 +49,14 @@
     "title": "Schistosomiasis, CDC Yellow Book",
     "url": "https://www.cdc.gov/yellow-book/hcp/travel-associated-infections-diseases/schistosomiasis.html"
   },
+  "cdc-traveling-with-children-caregivers": {
+    "title": "Traveling with Children, CDC Travelers’ Health: caregiver advice on diarrhea",
+    "url": "https://wwwnc.cdc.gov/travel/page/children"
+  },
+  "cdc-yellow-book-infants-children": {
+    "title": "Traveling Safely with Infants and Children",
+    "url": "https://www.cdc.gov/yellow-book/hcp/family-travel/traveling-safely-with-infants-and-children.html"
+  },
   "cdc-yellow-book-leptospirosis": {
     "title": "Leptospirosis, CDC Yellow Book",
     "url": "https://www.cdc.gov/yellow-book/hcp/travel-associated-infections-diseases/leptospirosis.html"
@@ -55,6 +68,10 @@
   "cdc-yellow-book-rabies": {
     "title": "Rabies, CDC Yellow Book",
     "url": "https://www.cdc.gov/yellow-book/hcp/travel-associated-infections-diseases/rabies.html"
+  },
+  "cdc-yellow-book-travelers-diarrhea": {
+    "title": "Travelers’ Diarrhea",
+    "url": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/travelers-diarrhea.html"
   },
   "dailymed-amitriptyline-c66e": {
     "title": "Amitriptyline hydrochloride tablets, US prescribing information (selected label passages)",
@@ -4480,6 +4497,14 @@
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5731448/",
     "doi": "10.1093/jtm/tax026",
     "pmid": "28521004",
+    "artifact": {
+      "completeness": "full_text"
+    }
+  },
+  "nata-fluid-replacement-2017": {
+    "title": "National Athletic Trainers’ Association Position Statement: Fluid Replacement for the Physically Active",
+    "url": "https://www.nata.org/sites/default/files/2025-08/fluid_replacement_for_the_physically_active.pdf",
+    "doi": "10.4085/1062-6050-52.9.02",
     "artifact": {
       "completeness": "full_text"
     }
