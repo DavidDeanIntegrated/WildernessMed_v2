@@ -1,0 +1,1044 @@
+{
+  "request": "f95c7b09eafe6335ed9f0a46771c54d9e21bf1e760102c13849b02f16d51a5b3",
+  "reading": "6ff3e261cfec45c50a7bc8ddf2f9c37423d3aa07c03926d64235f9ade292abcc",
+  "primary_response_sha256": "1b4bff4b66ea6a59ac84193bcd9a0e372a233c89720f59395cbfc610e38ef9e9",
+  "instruction_response_sha256": "3d10ab96fc52e53ce492af0cb2a9374ff4bf4012c1e6d3f4fdc0d56ce5747ad7",
+  "writer": "Codex author for second edition blisters-foot",
+  "primary_reader": "Codex independent reader /root/blister7_primary",
+  "independent_reader": "codex-blister7-exact-independent",
+  "frozen_file_sha256": {
+    "candidate.md": "ed99b52d99073e4a69dea3e4ba0e984f29ec72bfc4c1f023317820793660cc40",
+    "corpus.txt": "293ac2668c8d3872de135094c79d4e969e8152d12ed5f033195cb85148167987",
+    "input.md": "5ff87307fbe22092f2d995550aa9453996da1087c4140cf15768aa56f4fd1a30",
+    "instructions.md": "bba348f66a2c75cfd0be5abb866fbdbc83923a673c3ae4d94e1500168dddc3ec",
+    "packet.json": "296701344523a816b35304e3db0bb148f800d26a1ce3d9cf0b7e7054ae89ccef",
+    "response-schema.json": "33014aec539dd53b86af397c0c8c48aec38449ea9bb06bc2b98dd289c0351c65",
+    "review.json": "9495bd597bf4c9626269e83e2e2e5ba3d0ab19106d81996f6da35e7dba88adf2"
+  },
+  "sections_examined": [
+    "S01",
+    "S02",
+    "S03",
+    "S04",
+    "S05",
+    "S06",
+    "S07",
+    "S08",
+    "S09"
+  ],
+  "primary": [
+    {
+      "candidate_quote": "    - text: Choose properly fitting footwear, use a moisture-wicking sock system and\n        keep the foot as dry as conditions allow.",
+      "outcome": "supported",
+      "reason": "S127, prevention, grade 1C. The Society recommends proper footwear, a dry foot and a wicking sock system. Keeping dry as conditions permit implements the aim without making perfect dryness a requirement.",
+      "section": "S01",
+      "challenge": "Does E01 and B01 current come from WMS itself?",
+      "sources": [
+        {
+          "source_id": "wms-wound-2014-full",
+          "passage_sha256": "bda283fd4a02563771ae9234b51fab5e251f80d334bcd04411f96c76eb7843bd"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: For a hot spot or a friction blister smaller than 5 mm, relieve pressure,\n        for example with a ring-shaped pad, or cover the area with a hydrogel or hydrocolloid\n        dressing.",
+      "outcome": "supported",
+      "reason": "S127, grade 1C. A hot spot needs protection even before a blister can be measured. For a 4 mm blister either offloading or covering is supported. The donut is one example. Exactly 5 mm does not enter the less-than branch. Both current statuses are faithful.",
+      "section": "S01",
+      "challenge": "Does E01 preserve all branches and options in B02/N01?",
+      "sources": [
+        {
+          "source_id": "wms-wound-2014-full",
+          "passage_sha256": "f6ca3ca096b0088f882efefa6ef7748b41e214bc72367e72142c2f76c7df747a"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: For a friction blister larger than 5 mm, WMS recommends drainage with\n        the roof preserved, followed by a hydrogel, hydrocolloid or equivalent protective\n        dressing.",
+      "outcome": "supported",
+      "reason": "S127. For an uncomplicated 6 mm friction blister WMS says should drain, retain the roof, then protect. At exactly 5 mm the guideline gives no automatic drainage instruction. Grade 1C is a recommendation with limited evidence. The packet attributes it to the issuing society.",
+      "section": "S01",
+      "challenge": "Check E02, B03/N02: action, strict diameter threshold, roof, dressing and authority.",
+      "sources": [
+        {
+          "source_id": "wms-wound-2014-full",
+          "passage_sha256": "42eccac2b05e661480899621b4e69d2b22979cdac14ac89388ab01a9a201b9e5"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: For self-care, leave an intact blister closed. If it breaks, wash your\n        hands, let the fluid drain, preserve the skin roof and cover the area.",
+      "outcome": "supported",
+      "reason": "NHS self-care. An intact blister stays closed. A spontaneous opening permits fluid to drain before covering. Hand hygiene and preservation of the remaining skin are retained. NHS makes this a self-care instruction.",
+      "section": "S01",
+      "challenge": "Compare E02/B04 and its current status to the public instructions.",
+      "sources": [
+        {
+          "source_id": "nhs-blisters",
+          "passage_sha256": "acb4962712968f2e5a8202af248f85c7ec2fe773cf0493e9b8c38b7d8ea9edc8"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: Seek urgent advice for a very painful or recurring blister, a hot blister\n        containing green or yellow pus, or redness around a blister. Redness can be\n        harder to see on brown or black skin.",
+      "outcome": "supported",
+      "reason": "NHS 111 uses independent bullets. Recurrence, very severe pain and surrounding redness each suffice. Its hot-and-purulent presentation retains the conjunction. A red, nonpurulent blister still prompts advice. The visibility qualification and current NHS attribution both match.",
+      "section": "S01",
+      "challenge": "Does E03/B05 require all the infection clues before urgent advice?",
+      "sources": [
+        {
+          "source_id": "nhs-blisters",
+          "passage_sha256": "3ea680c1c985318c151d92415d370fd3c10b5d92ebcef011c832a330cb8f860f"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: Seek urgent advice for unexplained multiple blisters, unusual sites such\n        as eyelids, mouth or genitals, or blisters caused by a burn, scald, sunburn\n        or allergic reaction.",
+      "outcome": "supported",
+      "reason": "NHS 111 lists unusual location, several unexplained lesions, and any specified burn or allergy cause as separate reasons for urgent advice. Site examples remain examples. This is a public triage recommendation, not a blanket wilderness evacuation rule.",
+      "section": "S01",
+      "challenge": "Check each alternative in E03/B10 and the severity of escalation.",
+      "sources": [
+        {
+          "source_id": "nhs-blisters",
+          "passage_sha256": "ef8a32d521802c8f73e9f6b95dc6db3bfd02a2b6987f22aeb95feace2af9cfe2"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: Evacuate for early wound infection without appropriate early antibiotics,\n        infection progressing after antibiotics, or signs of systemic toxicity such\n        as fever, altered consciousness or shock.",
+      "outcome": "supported",
+      "reason": "WMS Evacuation S128–129, grade 1C. Early local infection when prompt appropriate antibiotics cannot be provided calls for evacuation. Prompt access in a stable patient removes that specific trigger; progression after antibiotics or toxicity independently restores the evacuation indication. The examples match the source and the current status is warranted.",
+      "section": "S01",
+      "challenge": "Check E04/B12 early antibiotic availability, deterioration and systemic signs.",
+      "sources": [
+        {
+          "source_id": "wms-wound-2014-full",
+          "passage_sha256": "a20b95beb894cfe0edfea1e4b79a666d6160ee52cefccc364451231ae3663ebf"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: WMS recommends evacuation for a significant burn involving the foot. Follow\n        burn guidance for burn blisters; the friction-blister size rule does not apply.",
+      "outcome": "supported",
+      "reason": "WMS S128–129 distinguishes significant burns of the foot. A small uncomplicated superficial burn still merits NHS advice when blistered, but its location alone does not meet this WMS significance criterion. Burn guidance and the separately headed friction section concern different injuries. No burn regimen is attributed to WMS.",
+      "section": "S01",
+      "challenge": "Check E04/B15, including whether every foot burn requires evacuation.",
+      "sources": [
+        {
+          "source_id": "wms-wound-2014-full",
+          "passage_sha256": "7cdf9706983c738bc800ae14a373d9f2fad4020171b81c4a0792728527aa95a2"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "**Prevent and respond to a hot spot.** Choose properly fitting footwear, use a moisture-wicking sock system and keep the foot as dry as conditions allow. [@wms-wound-2014-full] For a hot spot or a friction blister smaller than 5 mm, relieve pressure, for example with a ring-shaped pad, or cover the area with a hydrogel or hydrocolloid dressing. [@wms-wound-2014-full]",
+      "outcome": "supported",
+      "reason": "WMS S127 supports prevention and immediate protection on development of a hot spot, even if the skin has not lifted. It allows pressure relief or covering; a ring-shaped pad is optional.",
+      "section": "S02",
+      "challenge": "Can a reader act on the field card before there is a blister?",
+      "sources": [
+        {
+          "source_id": "wms-wound-2014-full",
+          "passage_sha256": "cb6bcc0c6907284917c146f66be01181cdef0f60482bdf69f2023fd4bc6aa2ca"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "**An established blister.** For a friction blister larger than 5 mm, WMS recommends drainage with the roof preserved, followed by a hydrogel, hydrocolloid or equivalent protective dressing. [@wms-wound-2014-full] For self-care, leave an intact blister closed. If it breaks, wash your hands, let the fluid drain, preserve the skin roof and cover the area. [@nhs-blisters]",
+      "outcome": "supported",
+      "reason": "The issuer recommends drainage and retention of the roof followed by protection for a friction blister over 5 mm in diameter. An exact 5 mm lesion is outside the printed trigger. The card attributes the recommendation and separately identifies self-care.",
+      "section": "S02",
+      "challenge": "What action does the larger-lesion field card attribute to WMS?",
+      "sources": [
+        {
+          "source_id": "wms-wound-2014-full",
+          "passage_sha256": "42eccac2b05e661480899621b4e69d2b22979cdac14ac89388ab01a9a201b9e5"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "**An established blister.** For a friction blister larger than 5 mm, WMS recommends drainage with the roof preserved, followed by a hydrogel, hydrocolloid or equivalent protective dressing. [@wms-wound-2014-full] For self-care, leave an intact blister closed. If it breaks, wash your hands, let the fluid drain, preserve the skin roof and cover the area. [@nhs-blisters]",
+      "outcome": "supported",
+      "reason": "The self-care sentence says to leave it closed and gives the burst-blister sequence. NHS self-care uses the same instruction independent of size. For a 6 mm heel blister the public instruction to avoid self-puncture remains visible next to the WMS recommendation.",
+      "section": "S02",
+      "challenge": "Does the same field-card paragraph tell a traveler to puncture their own blister?",
+      "sources": [
+        {
+          "source_id": "nhs-blisters",
+          "passage_sha256": "bfffc31a6be0162b724141119338941b432aefc639df15711f996b34e18500d8"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "**When to seek urgent advice.** Seek urgent advice for a very painful or recurring blister, a hot blister containing green or yellow pus, or redness around a blister. Redness can be harder to see on brown or black skin. [@nhs-blisters] Seek urgent advice for unexplained multiple blisters, unusual sites such as eyelids, mouth or genitals, or blisters caused by a burn, scald, sunburn or allergic reaction. [@nhs-blisters]",
+      "outcome": "supported",
+      "reason": "The NHS urgent-advice list includes the painful/recurring branch, hot skin with purulence, and surrounding redness on its own. Multiple unexplained lesions, unusual sites and named causes also appear. Neither darker skin nor lack of pus rules out the independent triggers.",
+      "section": "S02",
+      "challenge": "Are all NHS urgent triggers individually usable from the summary?",
+      "sources": [
+        {
+          "source_id": "nhs-blisters",
+          "passage_sha256": "d999d30df6e868e6af7372c15e10579cfdbf125afcf4101bf4418ed60f193347"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "**Evacuation for infection or significant foot burns.** Evacuate for early wound infection without appropriate early antibiotics, infection progressing after antibiotics, or signs of systemic toxicity such as fever, altered consciousness or shock. [@wms-wound-2014-full] WMS recommends evacuation for a significant burn involving the foot. Follow burn guidance for burn blisters; the friction-blister size rule does not apply. [@wms-wound-2014-full]",
+      "outcome": "supported",
+      "reason": "WMS S128–129. The availability condition concerns early infection. Progression after administration is an additional indication. With fever or altered consciousness as a sign of systemic toxicity the patient is evacuated regardless of antibiotic access.",
+      "section": "S02",
+      "challenge": "Does the field card make antibiotics mandatory for evacuation or omit the toxicity branch?",
+      "sources": [
+        {
+          "source_id": "wms-wound-2014-full",
+          "passage_sha256": "a20b95beb894cfe0edfea1e4b79a666d6160ee52cefccc364451231ae3663ebf"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "**Evacuation for infection or significant foot burns.** Evacuate for early wound infection without appropriate early antibiotics, infection progressing after antibiotics, or signs of systemic toxicity such as fever, altered consciousness or shock. [@wms-wound-2014-full] WMS recommends evacuation for a significant burn involving the foot. Follow burn guidance for burn blisters; the friction-blister size rule does not apply. [@wms-wound-2014-full]",
+      "outcome": "supported",
+      "reason": "WMS separately addresses burns and explicitly includes significant burns involving the feet. A 6 mm friction blister and an equally sized blister within a significant foot burn therefore enter different pathways. The card does not make the blister diameter a burn-severity cutoff.",
+      "section": "S02",
+      "challenge": "Is a burn blister measured against the friction rule on the card?",
+      "sources": [
+        {
+          "source_id": "wms-wound-2014-full",
+          "passage_sha256": "7cdf9706983c738bc800ae14a373d9f2fad4020171b81c4a0792728527aa95a2"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "A walker on a long descent notices a burning patch at the heel. The skin still looks intact. Farther along, the same patch lifts over a pocket of clear fluid and every step hurts. The first symptom gives the group a chance to change the contact between foot, sock and shoe while the surface is still intact. Waiting until fluid accumulates makes the problem harder to protect and may change the walker’s ability to travel. WMS includes hot spots in its treatment recommendation precisely at this earlier stage. [@wms-wound-2014-full]",
+      "outcome": "supported",
+      "reason": "WMS S126–127 expressly includes hot spots. The descent and impaired travel are illustrative. There is no requirement to wait for fluid accumulation or for a minimum duration.",
+      "section": "S03",
+      "challenge": "Is the intact, painful hot spot an appropriate time to intervene?",
+      "sources": [
+        {
+          "source_id": "wms-wound-2014-full",
+          "passage_sha256": "d720823c39d5f9e54744e6752da25052c35a62cf5512893ace7c9fccdab8e9f8"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Movement against footwear repeats at the same area through successive steps. A blister separates layers in the skin and the pocket fills with fluid. Blood in that pocket can make a friction blister look dark. Compare the distribution with the contact points on shoes and socks and ask what the foot felt like before the lesion appeared. A single heel lesion at a familiar rubbing point and several new blisters at unrelated sites have different implications. Blister appearance alone cannot establish ordinary friction as the cause. [@nhs-blisters] [@wms-wound-2014-full]",
+      "outcome": "supported",
+      "reason": "NHS distinguishes friction, burns and skin reactions and identifies blood-vessel injury as the basis of a blood blister. The chapter asks for a distribution and contact history. The runner trials also describe epidermal separation; this paragraph introduces no diagnostic cutoff.",
+      "section": "S03",
+      "challenge": "Could a blood-filled or clear blister alone distinguish friction from another cause?",
+      "sources": [
+        {
+          "source_id": "nhs-blisters",
+          "passage_sha256": "088c25dd1bc1964c1eef1a28127d53cfe33c19e746c34e4af286f3492436b34c"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "A well-fitting boot can become tight when paired with the thicker socks chosen for expedition day. Try the entire system in advance, including any tape, liner or dressing likely to be used on the trip. Attend to the sole, heel and toe contact points after an outing and ask where discomfort started. A sock system that wicks moisture and fits inside the shoe is useful whether it uses one layer or two.",
+      "outcome": "supported",
+      "reason": "WMS friction-blister discussion expressly allows either wicking sock system. Trying the chosen kit together exemplifies fit and avoids implying that adding thickness always helps.",
+      "section": "S04",
+      "challenge": "Are one and two sock layers both consistent with the source?",
+      "sources": [
+        {
+          "source_id": "wms-wound-2014-full",
+          "passage_sha256": "234276cfbdda438b7823a6386b3eda05d10cf8d719471e0779cab2335405f9c6"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Change sweaty socks and wear new shoes for short outings until comfortable. [@nhs-blisters]",
+      "outcome": "supported",
+      "reason": "NHS prevention advises short wear of new shoes and changing socks when feet are sweaty in its advice for people prone to friction blisters. The chapter applies familiar fit/dryness measures to trip preparation without claiming a trial-proven effect in new hikers. B06 is sourced to NHS.",
+      "section": "S04",
+      "challenge": "Who receives the break-in and sock-change advice and what is its strength?",
+      "sources": [
+        {
+          "source_id": "nhs-blisters",
+          "passage_sha256": "f571c4968eda0eb63751b1b78fe03019a2cda0478776fd03d22395ae1c2acf4e"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Choose properly fitting footwear, use a moisture-wicking sock system and keep the foot as dry as conditions allow. [@wms-wound-2014-full] The grade of the WMS recommendation reflects limited evidence. [@wms-wound-2014-full] [@nhs-blisters]",
+      "outcome": "supported",
+      "reason": "WMS S127 grades prevention 1C. The prose accurately identifies the three aims and limits the strength of their evidentiary basis.",
+      "section": "S04",
+      "challenge": "Has the chapter inflated the strength of prevention evidence?",
+      "sources": [
+        {
+          "source_id": "wms-wound-2014-full",
+          "passage_sha256": "bda283fd4a02563771ae9234b51fab5e251f80d334bcd04411f96c76eb7843bd"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Choose a sheltered place to stop and inspect a painful spot early. Empty grit from the shoe and smooth any bunched material before replacing the sock. These are practical ways to remove the repeat contact. Dressing a heel and putting it straight back into a shoe that still rubs leaves the precipitating problem in place. Avoid the shoes or equipment that caused the blister until the skin heals. [@nhs-blisters] On a remote route, inability to avoid the offending footwear changes the travel plan as well as the dressing choice. [@nhs-blisters] [@wms-wound-2014-full]",
+      "outcome": "supported",
+      "reason": "NHS self-care asks the reader to avoid the causative shoes/equipment until healing. B11 records this current recommendation. Removing grit or a fold and considering a route change where continued rubbing is unavoidable are illustrations of removing friction, not a fixed evacuation threshold.",
+      "section": "S04",
+      "challenge": "Is offloading the offending equipment limited to a dressing change?",
+      "sources": [
+        {
+          "source_id": "nhs-blisters",
+          "passage_sha256": "4a3e2b5e26a1d19eb861fef5042b47375ad4d62de1cf8b7a7de069734de0c18d"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "When WMS reviewed blister prevention it found limited evidence for routinely taping the foot before symptoms. [@wms-wound-2014-full]",
+      "outcome": "supported",
+      "reason": "WMS discussion S126–127 describes little evidence and gives no blanket prohibition. The chapter dates that conclusion to the review. Later trials studied specific paper-tape strategies and have no society adoption or replacement authority.",
+      "section": "S05",
+      "challenge": "Did the trials supersede a WMS directive against all prophylactic tape?",
+      "sources": [
+        {
+          "source_id": "wms-wound-2014-full",
+          "passage_sha256": "f993327ed3d307a1ef0ecc9b05c7263cab9a74cdab2b1f51289e7bb1376533ce"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "The first Pre-TAPED study compared a taped foot with the opposite foot and did not demonstrate significant protection against the study endpoint. [@pretaped-i-full] Comparing any blister or hot spot on the taped foot with any on the other foot tests whether the strategy protects the foot as a whole. A lesion on an uncovered part of the foot still counts against the taped foot. Participant preference for tape is a separate outcome from blister prevention. [@pretaped-i-full]",
+      "outcome": "supported",
+      "reason": "Lipman et al., Pre-TAPED methods. A hot spot or blister anywhere on the randomly taped foot counted against it, including uncovered sites. The control was the other foot. B07 rightly carries no current recommendation status.",
+      "section": "S05",
+      "challenge": "What was the trial I unit of comparison?",
+      "sources": [
+        {
+          "source_id": "pretaped-i-full",
+          "passage_sha256": "6bb4972ce1b0469e8935ec96cae98488408111073cc9577478968724fee89338"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "The first Pre-TAPED study compared a taped foot with the opposite foot and did not demonstrate significant protection against the study endpoint. [@pretaped-i-full] Comparing any blister or hot spot on the taped foot with any on the other foot tests whether the strategy protects the foot as a whole. A lesion on an uncovered part of the foot still counts against the taped foot. Participant preference for tape is a separate outcome from blister prevention. [@pretaped-i-full]",
+      "outcome": "supported",
+      "reason": "Pre-TAPED abstract, results and conclusions. No statistically significant whole-foot protection was shown despite high satisfaction. A runner choosing tape again does not constitute evidence that it prevented the endpoint.",
+      "section": "S05",
+      "challenge": "Can runner satisfaction establish preventive efficacy in trial I?",
+      "sources": [
+        {
+          "source_id": "pretaped-i-full",
+          "passage_sha256": "8c76c45af8737646544a91948776edcb0c00cbf52116bc3ac8d6e1b75fca0f08"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Pre-TAPED II found protection at taped sites in multistage runners when compared with areas left untaped on the same foot. [@pretaped-ii-full] Runners could identify a site at which they usually blistered. Where there was no prior history, a site was assigned. A blister could develop elsewhere on that foot even if the covered spot remained intact.",
+      "outcome": "supported",
+      "reason": "Lipman et al., Pre-TAPED II methods and table 6. Comparison used uncovered portions of the same foot. A new lesion away from tape can coexist with local success. This accurately distinguishes B08 from the other-foot comparison in B07.",
+      "section": "S05",
+      "challenge": "Does trial II show prevention across both feet?",
+      "sources": [
+        {
+          "source_id": "pretaped-ii-full",
+          "passage_sha256": "016ae6940f99ab0f59f9c3dbce6a72a8c22310fd1b96942540bfe39714cc9855"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Runners could identify a site at which they usually blistered. Where there was no prior history, a site was assigned. A blister could develop elsewhere on that foot even if the covered spot remained intact.",
+      "outcome": "supported",
+      "reason": "Pre-TAPED II methods distinguish participant-directed sites and an assigned site in people without established susceptibility. The prose includes both without promising benefit to every first-time hiker.",
+      "section": "S05",
+      "challenge": "Could runners without a known prior site contribute to trial II?",
+      "sources": [
+        {
+          "source_id": "pretaped-ii-full",
+          "passage_sha256": "2a7576e59679c5c01994b3fa86f2901be9923577bb46e42850d4df71aae35c37"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "The untreated area was larger than the taped one, and participants knew where the tape was and reported their own outcomes. These limitations matter when applying the result to other terrain, footwear and walkers.",
+      "outcome": "supported",
+      "reason": "Pre-TAPED II limitations explicitly identify more untreated surface area and an unblinded self-reported outcome. Its table 6 establishes a site comparison in multistage runners. B08 is a study result without guideline status.",
+      "section": "S05",
+      "challenge": "Do unequal skin area and reporting affect transfer to other hikers?",
+      "sources": [
+        {
+          "source_id": "pretaped-ii-full",
+          "passage_sha256": "0599b55f9d00966abe1c350f6f3a96618d914ea743ddec5a5f726b9ea5eab371"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "The paper-tape trials excluded runners with known paper-tape allergy. Their results do not establish benefit or tolerability in that group. [@pretaped-ii-full] [@pretaped-i-full]",
+      "outcome": "supported",
+      "reason": "Pre-TAPED I methods excluded paper-tape allergy and participants with an existing blister or hot spot. Prevention results for eligible runners do not demonstrate benefit or tolerability for allergy or treatment of existing blisters. B13 is an eligibility observation.",
+      "section": "S05",
+      "challenge": "Check B13 against trial I eligibility.",
+      "sources": [
+        {
+          "source_id": "pretaped-i-full",
+          "passage_sha256": "a8472fc57fe1039bec3e49b00b182de0b5f89e96fe319b27963f2965e41f80de"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "The paper-tape trials excluded runners with known paper-tape allergy. Their results do not establish benefit or tolerability in that group. [@pretaped-ii-full] [@pretaped-i-full]",
+      "outcome": "supported",
+      "reason": "Pre-TAPED II methods excluded paper-tape allergy and participants with an existing blister or hot spot. Prevention results for eligible runners do not demonstrate benefit or tolerability for allergy or treatment of existing blisters. B13 is an eligibility observation.",
+      "section": "S05",
+      "challenge": "Check B13 against trial II eligibility.",
+      "sources": [
+        {
+          "source_id": "pretaped-ii-full",
+          "passage_sha256": "54224ca374a47ca9cdcba90496078ef4c7b8afb0afa821a3e4f752d18b0b1487"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Both trial discussions suggest considering avoidance of toe pretaping with Injinji toe-separated socks. This caution concerns tape on toes with that sock design. [@pretaped-i-full] [@pretaped-ii-full]",
+      "outcome": "supported",
+      "reason": "Pre-TAPED I discussion suggests considering avoidance after a signal of more blisters with the combination. For tape on the heel with the same socks the toe-specific caution does not apply. No claim of universal contraindication or society recommendation appears.",
+      "section": "S05",
+      "challenge": "Is B14 a prohibition or a caution specific to toes and sock design?",
+      "sources": [
+        {
+          "source_id": "pretaped-i-full",
+          "passage_sha256": "5cf0c293b8a916afc11f0fd9a2bbf93000d635f80e57f80b3f6997dfb8290639"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Both trial discussions suggest considering avoidance of toe pretaping with Injinji toe-separated socks. This caution concerns tape on toes with that sock design. [@pretaped-i-full] [@pretaped-ii-full]",
+      "outcome": "supported",
+      "reason": "Pre-TAPED II discussion does not reproduce the correlation but still regards avoiding toe tape with those socks as reasonable. For tape on the heel with the same socks the toe-specific caution does not apply. No claim of universal contraindication or society recommendation appears.",
+      "section": "S05",
+      "challenge": "Is B14 a prohibition or a caution specific to toes and sock design?",
+      "sources": [
+        {
+          "source_id": "pretaped-ii-full",
+          "passage_sha256": "031dcbdda4b3915fe92265b31892ddd9ea3a3ecf3f650d1878ee21f88d70b15d"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For a hot spot or a friction blister smaller than 5 mm, relieve pressure, for example with a ring-shaped pad, or cover the area with a hydrogel or hydrocolloid dressing. [@wms-wound-2014-full] A pad with a central opening transfers pressure away from the raised lesion. Place the opening around the tender spot. Check that the surrounding pad still fits under the shoe without creating a new pressure point. A hydrogel or hydrocolloid is another option for covering the affected area. Other arrangements that relieve pressure may suit the site. Assess the foot and how it will be loaded when selecting protection. These are means of implementing pressure relief rather than evidence that a single dressing works best at every site. [@wms-wound-2014-full]",
+      "outcome": "supported",
+      "reason": "WMS recommendation S127 says “such as” and permits either offloading or a hydrogel/hydrocolloid dressing. The body preserves other pressure-relief arrangements. Placing the opening around the lesion implements unloading and introduces no extra threshold.",
+      "section": "S06",
+      "challenge": "Must the pad be donut-shaped or used together with a dressing?",
+      "sources": [
+        {
+          "source_id": "wms-wound-2014-full",
+          "passage_sha256": "f6ca3ca096b0088f882efefa6ef7748b41e214bc72367e72142c2f76c7df747a"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For a friction blister larger than 5 mm, WMS recommends drainage with the roof preserved, followed by a hydrogel, hydrocolloid or equivalent protective dressing. [@wms-wound-2014-full] After drainage, WMS treats petrolatum or antibacterial ointment covered with gauze or moleskin as equivalent to a hydrogel or hydrocolloid patch. [@wms-wound-2014-full]",
+      "outcome": "supported",
+      "reason": "WMS S127 specifically lists petrolatum or antibacterial ointment covered with gauze or moleskin. B03, N02 and B09 preserve both the wound state and the covering. There is no recommendation for antibiotics by mouth, no independent ointment-alone regimen, and no drug dose to verify.",
+      "section": "S06",
+      "challenge": "Which coverings are equivalent after drainage, and does roof preservation still apply?",
+      "sources": [
+        {
+          "source_id": "wms-wound-2014-full",
+          "passage_sha256": "42eccac2b05e661480899621b4e69d2b22979cdac14ac89388ab01a9a201b9e5"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "WMS gives a size-based recommendation for austere clinical care. The recommendation text draws its branches at less than and greater than the stated diameter and leaves exact equality unspecified. Size is also difficult to estimate on a curved or elongated lesion. Document uncertainty, symptoms, location and ability to relieve pressure when selecting management at the boundary. A numerical boundary for ordinary friction blisters does not classify blisters caused by a burn or frostbite. [@wms-wound-2014-full] [@nhs-blisters]",
+      "outcome": "supported",
+      "reason": "S127 contrasts smaller diameters (PDF extraction shows “o5”) with “larger than 5 mm in diameter.” At 4 mm use the small-lesion options and at 6 mm WMS recommends roof-preserving drainage; at 5 mm neither comparison decides. Recording the uncertainty does not assign the boundary to either branch. Friction, burn and frostbite are not interchangeable indications.",
+      "section": "S06",
+      "challenge": "Test below, at, and above exactly 5 mm. Is the measurement a diameter?",
+      "sources": [
+        {
+          "source_id": "wms-wound-2014-full",
+          "passage_sha256": "142e82c659b645a8e9fdbe7529823db3d07b990412e4e216d6e19deca2859767"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For self-care, leave an intact blister closed. If it breaks, wash your hands, let the fluid drain, preserve the skin roof and cover the area. [@nhs-blisters] The NHS offers this advice to the public and notes that a GP may use a sterile needle for a large or painful blister. The WMS recommendation describes drainage in the austere setting without specifying a provider credential. The recommendations can therefore lead to a different immediate action for two travelers with a similar heel blister. A traveler alone with a pocketknife can cover and unload it and seek help for concerning features. A clinician assessing an uncomplicated large friction blister can select the WMS treatment, preserve the roof, dress it and reassess the site. Clinical drainage is a decision about this particular lesion and the ability to provide clean care. [@nhs-blisters] [@wms-wound-2014-full]",
+      "outcome": "supported",
+      "reason": "NHS says a GP might use a sterilised needle for a large OR painful blister and separately discourages self-puncture. A small but painful blister can merit professional assessment. The same person with only a pocketknife on their own is not advised to puncture it.",
+      "section": "S07",
+      "challenge": "Is a GP obliged to drain every blister, and does a member of the public get the same instruction?",
+      "sources": [
+        {
+          "source_id": "nhs-blisters",
+          "passage_sha256": "75460bc9e24a26c0aa5aa8575d2ae211b893e88369b92219bc1a29b6016b5f0c"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For self-care, leave an intact blister closed. If it breaks, wash your hands, let the fluid drain, preserve the skin roof and cover the area. [@nhs-blisters] The NHS offers this advice to the public and notes that a GP may use a sterile needle for a large or painful blister. The WMS recommendation describes drainage in the austere setting without specifying a provider credential. The recommendations can therefore lead to a different immediate action for two travelers with a similar heel blister. A traveler alone with a pocketknife can cover and unload it and seek help for concerning features. A clinician assessing an uncomplicated large friction blister can select the WMS treatment, preserve the roof, dress it and reassess the site. Clinical drainage is a decision about this particular lesion and the ability to provide clean care. [@nhs-blisters] [@wms-wound-2014-full]",
+      "outcome": "supported",
+      "reason": "WMS S127 specifies treatment for a larger friction blister in the austere environment and gives no credential restriction. The paragraph expressly acknowledges that fact. The examples apply the self-care and clinical contexts without turning the pocketknife, credentials or remoteness into formal WMS eligibility criteria.",
+      "section": "S07",
+      "challenge": "Did the chapter give a provider-credential or universal priority rule the society never issued?",
+      "sources": [
+        {
+          "source_id": "wms-wound-2014-full",
+          "passage_sha256": "42eccac2b05e661480899621b4e69d2b22979cdac14ac89388ab01a9a201b9e5"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For a blister that opened during the hike, protect the remaining skin while letting fluid escape. Gently wash the area, pat it dry and cover it with a soft or padded dressing. Do not peel away the attached roof or pick at its margins. Recheck footwear before the person resumes travel. A dressing that relieves pain in camp may rub against a different part of the boot during the next descent. [@nhs-blisters] [@wms-wound-2014-full]",
+      "outcome": "supported",
+      "reason": "NHS self-care orders hand washing before touching, fluid drainage before covering, gentle cleaning, padded protection and avoiding skin removal or picking. The chapter retains these across the two paragraphs. Reviewing footwear applies the existing prevention principle.",
+      "section": "S07",
+      "challenge": "Can the reader remove the remaining skin or cover before a burst blister drains?",
+      "sources": [
+        {
+          "source_id": "nhs-blisters",
+          "passage_sha256": "6c520fc079e2886649238825904881752544cb2272a5550cdf74b90a8ea214fa"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Seek urgent advice for a very painful or recurring blister, a hot blister containing green or yellow pus, or redness around a blister. Redness can be harder to see on brown or black skin. [@nhs-blisters] Look at warmth, discharge, tenderness and evolution as well as color. The NHS warns that an infected blister can progress to skin or bloodstream infection. Seek urgent advice for unexplained multiple blisters, unusual sites such as eyelids, mouth or genitals, or blisters caused by a burn, scald, sunburn or allergic reaction. [@nhs-blisters] Use the appropriate injury or illness pathway when there is another plausible cause. For example, blisters that appeared over sunburned skin do not qualify as ordinary friction blisters simply because they developed on the same hike. [@nhs-blisters] [@wms-wound-2014-full]",
+      "outcome": "supported",
+      "reason": "NHS urgent advice includes recurrent or very painful blisters independently of infection, as well as unexplained multiple lesions, atypical sites and the listed burns/allergic causes. Untreated infection can extend to skin or blood. A solitary blister after sunburn still qualifies because of its cause.",
+      "section": "S08",
+      "challenge": "Which cases prompt urgent evaluation, including cases without infection?",
+      "sources": [
+        {
+          "source_id": "nhs-blisters",
+          "passage_sha256": "4db2ea4b181ef2540a9d85ab7e6c872fe5d267f9581c8a31cb575be67e884c25"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Evacuate for early wound infection without appropriate early antibiotics, infection progressing after antibiotics, or signs of systemic toxicity such as fever, altered consciousness or shock. [@wms-wound-2014-full]",
+      "outcome": "supported",
+      "reason": "WMS Evacuation S128–129: early localized infection without appropriate early antibiotic access, progression despite initiation, and evidence of systemic toxicity are independent pathways. A stable early wound with prompt appropriate treatment available differs from one without access; a deteriorating treated patient still requires evacuation.",
+      "section": "S08",
+      "challenge": "Does the full clinical discussion retain the availability and progression qualifications?",
+      "sources": [
+        {
+          "source_id": "wms-wound-2014-full",
+          "passage_sha256": "a20b95beb894cfe0edfea1e4b79a666d6160ee52cefccc364451231ae3663ebf"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "WMS recommends evacuation for a significant burn involving the foot. Follow burn guidance for burn blisters; the friction-blister size rule does not apply. [@wms-wound-2014-full] In a remote group, assess whether the traveler can move safely, keep the foot protected and obtain timely clinical care. A painful heel that prevents secure footing on the required terrain can make the planned route unsafe even before infection develops. Shortening the stage or arranging assistance in that situation is an operational judgment. It is distinct from the clinical prompts for urgent evaluation. Record the initial appearance, whether the roof was intact, the pressure point identified, the dressing applied and what happened when the foot was unloaded. That record helps the next clinician distinguish failure to control friction from a change in the lesion itself. [@nhs-blisters] [@wms-wound-2014-full]",
+      "outcome": "supported",
+      "reason": "WMS S128–129 includes the significant foot burn independently of mobility. The body distinguishes difficulty negotiating the planned terrain as a reason to shorten a stage or arrange help, explicitly calling it an operational judgment. Documentation supports handoff without adding a new society evacuation trigger.",
+      "section": "S08",
+      "challenge": "Does inability to walk safely replace the burn or infection indications?",
+      "sources": [
+        {
+          "source_id": "wms-wound-2014-full",
+          "passage_sha256": "7cdf9706983c738bc800ae14a373d9f2fad4020171b81c4a0792728527aa95a2"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "- **wms-wound-2014-full** — Wilderness Medical Society Practice Guidelines for Basic Wound Management in the Austere Environment: 2014 Update",
+      "outcome": "supported",
+      "reason": "The original identifies its issuing society, austere-setting remit and update relationship. Neither paper-tape trial is a later WMS guideline. The sealed corpus supplies no replacement for the cited recommendations.",
+      "section": "S09",
+      "challenge": "Authenticate the society guideline and assess replacement claims.",
+      "sources": [
+        {
+          "source_id": "wms-wound-2014-full",
+          "passage_sha256": "2b22f2eda19468e15a01f6680027f2e23130c60c8825495722c58cb8deb2bd60"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "- **nhs-blisters** — Blisters",
+      "outcome": "supported",
+      "reason": "The public NHS page in the corpus was due for review in November 2026. A scheduled review neither withdraws its advice nor identifies a replacement. Currency here describes what the sealed sources establish. No external currency search was performed.",
+      "section": "S09",
+      "challenge": "Does the NHS review date itself establish a replacement?",
+      "sources": [
+        {
+          "source_id": "nhs-blisters",
+          "passage_sha256": "132836f5df1b5ca0b38eb268c33b59a065b8b7b6922919209ebbd09370644726"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "- **pretaped-i-full** — A Prospective Randomized Blister Prevention Trial Assessing Paper Tape in Endurance Distances",
+      "outcome": "supported",
+      "reason": "The source title and opposite-foot design identify Pre-TAPED I. The paper is cited for research findings and author discussion, not a guideline update.",
+      "section": "S09",
+      "challenge": "Authenticate the first trial reference.",
+      "sources": [
+        {
+          "source_id": "pretaped-i-full",
+          "passage_sha256": "6bb4972ce1b0469e8935ec96cae98488408111073cc9577478968724fee89338"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "- **pretaped-ii-full** — Paper Tape Prevents Foot Blisters: Pre-TAPED II",
+      "outcome": "supported",
+      "reason": "The source title and within-foot design identify Pre-TAPED II. Read S01–S09, both displayed summaries, all B01–B15 and N01–N02 with recommendation metadata, and the applicable original sections. No contract, required units, drug regimens, or unresolved source-dependent decisions were supplied. No decision relied on a missing figure or footnote.",
+      "section": "S09",
+      "challenge": "Authenticate the second trial and reconcile the scope of the review.",
+      "sources": [
+        {
+          "source_id": "pretaped-ii-full",
+          "passage_sha256": "016ae6940f99ab0f59f9c3dbce6a72a8c22310fd1b96942540bfe39714cc9855"
+        }
+      ]
+    }
+  ],
+  "independent": [
+    {
+      "candidate_quote": "**Prevent and respond to a hot spot.** Choose properly fitting footwear, use a moisture-wicking sock system and keep the foot as dry as conditions allow. [@wms-wound-2014-full]",
+      "outcome": "supported",
+      "reason": "For a hiker with damp feet, both recommend properly fitting footwear, wicking socks and a dry environment as conditions allow. WMS allows a single or double sock system and grades the recommendation 1C.",
+      "id": "prevention",
+      "sources": [
+        {
+          "source_id": "wms-wound-2014-full",
+          "passage_sha256": "08f2d807554cf344f1e5305a275c169e1d781d4d8d065b4a8333936a49577db9"
+        },
+        {
+          "source_id": "wms-wound-2014-full",
+          "passage_sha256": "d5f11e9e83f80846fce1ab67b88c86ae594b4687c761fbb31c3c32e62c51a3f9"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For a hot spot or a friction blister smaller than 5 mm, relieve pressure, for example with a ring-shaped pad, or cover the area with a hydrogel or hydrocolloid dressing. [@wms-wound-2014-full]",
+      "outcome": "supported",
+      "reason": "A painful hot spot before the skin lifts and a 4-mm friction blister both qualify. The WMS narrative and formal recommendation allow pressure relief by any suitable method (the ring is an example) or a hydrogel or hydrocolloid dressing. Neither requires the combination or directs drainage.",
+      "id": "hotspot-and-small-blister",
+      "sources": [
+        {
+          "source_id": "wms-wound-2014-full",
+          "passage_sha256": "907711354a0aafc6e549f1dc7f4dcbf66b8ec886aff6b06bdb1eec4f602d23c1"
+        },
+        {
+          "source_id": "wms-wound-2014-full",
+          "passage_sha256": "0a66f67d11659b3bc4d8357b75355e269a6d3324731419f716cac3b680c78938"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For a hot spot or a friction blister smaller than 5 mm, relieve pressure, for example with a ring-shaped pad, or cover the area with a hydrogel or hydrocolloid dressing. [@wms-wound-2014-full] A pad with a central opening transfers pressure away from the raised lesion. Place the opening around the tender spot. Check that the surrounding pad still fits under the shoe without creating a new pressure point. A hydrogel or hydrocolloid is another option for covering the affected area. Other arrangements that relieve pressure may suit the site. Assess the foot and how it will be loaded when selecting protection. These are means of implementing pressure relief rather than evidence that a single dressing works best at every site. [@wms-wound-2014-full]",
+      "outcome": "supported",
+      "reason": "A ring that creates new pressure inside a narrow boot is optional. Another offloading arrangement or a hydrogel or hydrocolloid dressing remains available under both texts. The shoe check explains implementation and imposes no additional eligibility test.",
+      "id": "pressure-relief-methods",
+      "sources": [
+        {
+          "source_id": "wms-wound-2014-full",
+          "passage_sha256": "907711354a0aafc6e549f1dc7f4dcbf66b8ec886aff6b06bdb1eec4f602d23c1"
+        },
+        {
+          "source_id": "wms-wound-2014-full",
+          "passage_sha256": "0a66f67d11659b3bc4d8357b75355e269a6d3324731419f716cac3b680c78938"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For a friction blister larger than 5 mm, WMS recommends drainage with the roof preserved, followed by a hydrogel, hydrocolloid or equivalent protective dressing. [@wms-wound-2014-full]",
+      "outcome": "supported",
+      "reason": "For a 7-mm friction blister in the austere setting, WMS recommends drainage, roof preservation, then a hydrocolloid, hydrogel or equivalent covering. Both versions of the original explicitly retain the roof and use a strict greater-than diameter. Neither adds a pain or mobility threshold.",
+      "id": "large-blister-WMS",
+      "sources": [
+        {
+          "source_id": "wms-wound-2014-full",
+          "passage_sha256": "06ff124a5bfcb9dc1023b015a3db622cd6ee29119a3b278a77576e3d9561d9ae"
+        },
+        {
+          "source_id": "wms-wound-2014-full",
+          "passage_sha256": "49176044069f6317814d772a0cd419d55e6c3f3eda9ac7b990a48c3140979917"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "**An established blister.** For a friction blister larger than 5 mm, WMS recommends drainage with the roof preserved, followed by a hydrogel, hydrocolloid or equivalent protective dressing. [@wms-wound-2014-full] For self-care, leave an intact blister closed. If it breaks, wash your hands, let the fluid drain, preserve the skin roof and cover the area. [@nhs-blisters]",
+      "outcome": "supported",
+      "reason": "For an intact 7-mm heel blister the WMS austere-care recommendation favors drainage with the roof preserved. NHS public self-care advises leaving it closed, then allowing passive drainage and covering if it bursts. They can point to different actions for the same traveler. The two field instructions retain these separate recommendations. Neither says the WMS source requires a professional credential or ranks either issuer above the other.",
+      "id": "field-card-WMS-and-NHS",
+      "sources": [
+        {
+          "source_id": "wms-wound-2014-full",
+          "passage_sha256": "961783e47d307f2486f0a43184d9a050b2085dc33e91575b5bc628dc82b34eab"
+        },
+        {
+          "source_id": "wms-wound-2014-full",
+          "passage_sha256": "06ff124a5bfcb9dc1023b015a3db622cd6ee29119a3b278a77576e3d9561d9ae"
+        },
+        {
+          "source_id": "nhs-blisters",
+          "passage_sha256": "80f2f93c71700a4e99da756a071ddd54c1a8355e63dfd045fb44e5c7e4f8b999"
+        },
+        {
+          "source_id": "nhs-blisters",
+          "passage_sha256": "3296877518d6d7b50bdff708bdc0627c355d4b285c3a5ebae0ec274f9ab60b5b"
+        },
+        {
+          "source_id": "nhs-blisters",
+          "passage_sha256": "39dbd56f219fd192550141440c15edb6af1cba336629be92efeed3d55bd608d1"
+        },
+        {
+          "source_id": "nhs-blisters",
+          "passage_sha256": "7b5fc6a843eeac0e1da6fa12b1c2041e7e138460a567cad9430b6ea7b608bca3"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "After drainage, WMS treats petrolatum or antibacterial ointment covered with gauze or moleskin as equivalent to a hydrogel or hydrocolloid patch. [@wms-wound-2014-full]",
+      "outcome": "supported",
+      "reason": "If a hydrocolloid or hydrogel is unavailable after drainage, both allow petrolatum or antibacterial ointment under gauze or moleskin. Plain gauze alone is not the specified equivalent.",
+      "id": "equivalent-dressings",
+      "sources": [
+        {
+          "source_id": "wms-wound-2014-full",
+          "passage_sha256": "da1bef29efb59473a13aa0a86d433dfc04e8ade3dcc7cdceadefc672894ab311"
+        },
+        {
+          "source_id": "wms-wound-2014-full",
+          "passage_sha256": "06ff124a5bfcb9dc1023b015a3db622cd6ee29119a3b278a77576e3d9561d9ae"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "WMS gives a size-based recommendation for austere clinical care. The recommendation text draws its branches at less than and greater than the stated diameter and leaves exact equality unspecified. Size is also difficult to estimate on a curved or elongated lesion. Document uncertainty, symptoms, location and ability to relieve pressure when selecting management at the boundary.",
+      "outcome": "supported",
+      "reason": "At exactly 5 mm neither strict inequality selects a treatment. The candidate preserves that discretion, suggests documenting relevant observations and gives no new mandatory treatment or numerical rounding rule. WMS supplies no management algorithm for this exact measurement.",
+      "id": "exact-5-mm",
+      "sources": [
+        {
+          "source_id": "wms-wound-2014-full",
+          "passage_sha256": "907711354a0aafc6e549f1dc7f4dcbf66b8ec886aff6b06bdb1eec4f602d23c1"
+        },
+        {
+          "source_id": "wms-wound-2014-full",
+          "passage_sha256": "06ff124a5bfcb9dc1023b015a3db622cd6ee29119a3b278a77576e3d9561d9ae"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "A numerical boundary for ordinary friction blisters does not classify blisters caused by a burn or frostbite. [@wms-wound-2014-full] [@nhs-blisters]",
+      "outcome": "supported",
+      "reason": "A 7-mm blister after scalding or freezing cannot be assigned drainage from a recommendation expressly limited to friction blisters. This is a statement of scope. The originals here do not establish what treatment a frostbite blister requires.",
+      "id": "scope-of-friction-rule",
+      "sources": [
+        {
+          "source_id": "wms-wound-2014-full",
+          "passage_sha256": "b6338ab79bb75bd751b544e1206b11cbe499ec4abf588f488522fb63460d7b99"
+        },
+        {
+          "source_id": "wms-wound-2014-full",
+          "passage_sha256": "06ff124a5bfcb9dc1023b015a3db622cd6ee29119a3b278a77576e3d9561d9ae"
+        },
+        {
+          "source_id": "wms-wound-2014-full",
+          "passage_sha256": "c5a5c60b3dd9da458124c95225bd62e9dc8b0cfd8f3621ea5d57c38224e32110"
+        },
+        {
+          "source_id": "nhs-blisters",
+          "passage_sha256": "6eff95ebe09a6c34b438a8f58dcab36fefb9b75f3d6f6e20256f82bd54234bb7"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For self-care, leave an intact blister closed. If it breaks, wash your hands, let the fluid drain, preserve the skin roof and cover the area. [@nhs-blisters]",
+      "outcome": "supported",
+      "reason": "A member of the public with an intact blister leaves it closed. If it bursts, both direct handwashing, passive fluid drainage before covering, and leaving the skin in place. NHS specifies washing hands before touching the broken blister.",
+      "id": "NHS-self-care",
+      "sources": [
+        {
+          "source_id": "nhs-blisters",
+          "passage_sha256": "3296877518d6d7b50bdff708bdc0627c355d4b285c3a5ebae0ec274f9ab60b5b"
+        },
+        {
+          "source_id": "nhs-blisters",
+          "passage_sha256": "39dbd56f219fd192550141440c15edb6af1cba336629be92efeed3d55bd608d1"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "The NHS offers this advice to the public and notes that a GP may use a sterile needle for a large or painful blister. The WMS recommendation describes drainage in the austere setting without specifying a provider credential. The recommendations can therefore lead to a different immediate action for two travelers with a similar heel blister. A traveler alone with a pocketknife can cover and unload it and seek help for concerning features. A clinician assessing an uncomplicated large friction blister can select the WMS treatment, preserve the roof, dress it and reassess the site. Clinical drainage is a decision about this particular lesion and the ability to provide clean care. [@nhs-blisters] [@wms-wound-2014-full]",
+      "outcome": "supported",
+      "reason": "NHS allows a GP to use a sterile needle for a large OR painful blister and advises the public against self-puncture. WMS recommends drainage for friction blisters over 5 mm in its austere setting and specifies no provider credential. The pocketknife and clinician examples illustrate options and the different audiences. They establish neither an exclusive operator rule nor an instruction to puncture with a pocketknife. For a painful 4-mm blister a GP still has discretion under NHS, whereas WMS describes offloading or covering.",
+      "id": "issuer-scope-and-drainage",
+      "sources": [
+        {
+          "source_id": "nhs-blisters",
+          "passage_sha256": "80f2f93c71700a4e99da756a071ddd54c1a8355e63dfd045fb44e5c7e4f8b999"
+        },
+        {
+          "source_id": "nhs-blisters",
+          "passage_sha256": "9c0f8211eb9e88a249c479a6beb42d55439a9253052accf3bf3220ec1c68daf8"
+        },
+        {
+          "source_id": "nhs-blisters",
+          "passage_sha256": "7b5fc6a843eeac0e1da6fa12b1c2041e7e138460a567cad9430b6ea7b608bca3"
+        },
+        {
+          "source_id": "wms-wound-2014-full",
+          "passage_sha256": "961783e47d307f2486f0a43184d9a050b2085dc33e91575b5bc628dc82b34eab"
+        },
+        {
+          "source_id": "wms-wound-2014-full",
+          "passage_sha256": "06ff124a5bfcb9dc1023b015a3db622cd6ee29119a3b278a77576e3d9561d9ae"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For a blister that opened during the hike, protect the remaining skin while letting fluid escape. Gently wash the area, pat it dry and cover it with a soft or padded dressing. Do not peel away the attached roof or pick at its margins.",
+      "outcome": "supported",
+      "reason": "On finding a blister already open during a hike, both allow fluid to escape, gently clean and dry the skin, use a soft or padded cover, and preserve the remaining edges. The preceding paragraph covers handwashing before touching it. Neither recommends stripping remaining skin.",
+      "id": "burst-blister",
+      "sources": [
+        {
+          "source_id": "nhs-blisters",
+          "passage_sha256": "3296877518d6d7b50bdff708bdc0627c355d4b285c3a5ebae0ec274f9ab60b5b"
+        },
+        {
+          "source_id": "nhs-blisters",
+          "passage_sha256": "39dbd56f219fd192550141440c15edb6af1cba336629be92efeed3d55bd608d1"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Avoid the shoes or equipment that caused the blister until the skin heals. [@nhs-blisters]",
+      "outcome": "supported",
+      "reason": "A walker whose boot caused a blister avoids it until healing where possible. NHS specifies the causative shoes or equipment. The subsequent route-planning discussion acknowledges that the footwear may be unavoidable in the field.",
+      "id": "avoid-causative-equipment",
+      "sources": [
+        {
+          "source_id": "nhs-blisters",
+          "passage_sha256": "c0e6304d65688b499908215351016a4abc33b93f5f7495ca0a5f1d4f8533cee6"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Seek urgent advice for a very painful or recurring blister, a hot blister containing green or yellow pus, or redness around a blister. Redness can be harder to see on brown or black skin. [@nhs-blisters]",
+      "outcome": "supported",
+      "reason": "Both direct urgent advice for severe pain or recurrence alone, for hot skin with green or yellow pus, or for surrounding redness independently. A traveler with redness only need not wait for pus. Redness can be harder to see on brown or black skin.",
+      "id": "urgent-pain-infection",
+      "sources": [
+        {
+          "source_id": "nhs-blisters",
+          "passage_sha256": "98eab4fe752caea6eaafcdd9c770e9000616c825147bf6eb0f731f85d8653410"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Seek urgent advice for unexplained multiple blisters, unusual sites such as eyelids, mouth or genitals, or blisters caused by a burn, scald, sunburn or allergic reaction. [@nhs-blisters]",
+      "outcome": "supported",
+      "reason": "Several unexplained blisters warrant urgent advice, as does one in an unusual place or a single blister from a burn, scald, sunburn or allergic reaction. Those are independent indications in the NHS list, with the named sites serving as examples.",
+      "id": "urgent-unexplained-or-atypical",
+      "sources": [
+        {
+          "source_id": "nhs-blisters",
+          "passage_sha256": "829ab6f7b1688c9c5393fbf2415d9661363684b36aa348dfc1deb1e08674edff"
+        },
+        {
+          "source_id": "nhs-blisters",
+          "passage_sha256": "faf7b2a0e21748501a2ce3d74ea70cab05a56802ebf6dc7477914490bacddede"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "**When to seek urgent advice.** Seek urgent advice for a very painful or recurring blister, a hot blister containing green or yellow pus, or redness around a blister. Redness can be harder to see on brown or black skin. [@nhs-blisters] Seek urgent advice for unexplained multiple blisters, unusual sites such as eyelids, mouth or genitals, or blisters caused by a burn, scald, sunburn or allergic reaction. [@nhs-blisters]",
+      "outcome": "supported",
+      "reason": "Read in isolation, the field card preserves both groups of NHS 111 triggers, including independent surrounding redness, very painful OR recurring symptoms, the combination of warmth and purulent color, multiple lesions without explanation, unusual sites and specified nonfriction causes. An unexplained crop needs urgent advice without any infection signs.",
+      "id": "field-card-urgent-advice",
+      "sources": [
+        {
+          "source_id": "nhs-blisters",
+          "passage_sha256": "98eab4fe752caea6eaafcdd9c770e9000616c825147bf6eb0f731f85d8653410"
+        },
+        {
+          "source_id": "nhs-blisters",
+          "passage_sha256": "829ab6f7b1688c9c5393fbf2415d9661363684b36aa348dfc1deb1e08674edff"
+        },
+        {
+          "source_id": "nhs-blisters",
+          "passage_sha256": "faf7b2a0e21748501a2ce3d74ea70cab05a56802ebf6dc7477914490bacddede"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Use the appropriate injury or illness pathway when there is another plausible cause. For example, blisters that appeared over sunburned skin do not qualify as ordinary friction blisters simply because they developed on the same hike. [@nhs-blisters] [@wms-wound-2014-full]",
+      "outcome": "supported",
+      "reason": "A heel blister on sunburned skin merits urgent advice for sunburn under NHS. Neither source extends the friction-only diameter rule to that injury. Considering pressure points does not establish friction when another cause is plausible.",
+      "id": "other-cause-pathway",
+      "sources": [
+        {
+          "source_id": "nhs-blisters",
+          "passage_sha256": "faf7b2a0e21748501a2ce3d74ea70cab05a56802ebf6dc7477914490bacddede"
+        },
+        {
+          "source_id": "nhs-blisters",
+          "passage_sha256": "6eff95ebe09a6c34b438a8f58dcab36fefb9b75f3d6f6e20256f82bd54234bb7"
+        },
+        {
+          "source_id": "wms-wound-2014-full",
+          "passage_sha256": "bd980467bc8b8e8b0e2c2f3da50a9a0cd74e0e45dc0b1223b51851f6f813b121"
+        },
+        {
+          "source_id": "wms-wound-2014-full",
+          "passage_sha256": "c5a5c60b3dd9da458124c95225bd62e9dc8b0cfd8f3621ea5d57c38224e32110"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Evacuate for early wound infection without appropriate early antibiotics, infection progressing after antibiotics, or signs of systemic toxicity such as fever, altered consciousness or shock. [@wms-wound-2014-full]",
+      "outcome": "supported",
+      "reason": "For early infection the WMS trigger is unavailability of appropriate early antibiotics. Once antibiotics have started, progression triggers evacuation. Systemic toxicity independently triggers evacuation, with fever, altered consciousness and shock given as examples. A patient worsening after antibiotics does not need to develop fever as well.",
+      "id": "infection-evacuation",
+      "sources": [
+        {
+          "source_id": "wms-wound-2014-full",
+          "passage_sha256": "7b49fefaa79ee247f0dc12b52ffd966b5b8b07a98c28d353a450faa6076a36d4"
+        },
+        {
+          "source_id": "wms-wound-2014-full",
+          "passage_sha256": "a601d704e9ca70845df8f240410dcc83378058dfbe7b51d11f0d1bed6b8e091b"
+        },
+        {
+          "source_id": "wms-wound-2014-full",
+          "passage_sha256": "4beee09b6b6b4260ec6fef4b9d3285d4d913d3c95c885a8ec9efa611b6d24193"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "WMS recommends evacuation for a significant burn involving the foot. Follow burn guidance for burn blisters; the friction-blister size rule does not apply. [@wms-wound-2014-full]",
+      "outcome": "supported",
+      "reason": "WMS lists significant burns involving the feet as an anatomic evacuation indication. A significant foot burn merits evacuation even at small total body surface area. Its blister does not inherit the friction management rule. Other independent burn evacuation criteria exist, and the chapter does not claim this is a complete burn protocol.",
+      "id": "foot-burn-evacuation",
+      "sources": [
+        {
+          "source_id": "wms-wound-2014-full",
+          "passage_sha256": "7b49fefaa79ee247f0dc12b52ffd966b5b8b07a98c28d353a450faa6076a36d4"
+        },
+        {
+          "source_id": "wms-wound-2014-full",
+          "passage_sha256": "05e89f6cc414fcec472fb52ada319615d6320e8ba563fffeb55155002d6a9c49"
+        },
+        {
+          "source_id": "wms-wound-2014-full",
+          "passage_sha256": "82476085622609ab5fd57630586c2e2fe3e34d2bbd4dcab4ec789fa98c0299b6"
+        },
+        {
+          "source_id": "wms-wound-2014-full",
+          "passage_sha256": "c5a5c60b3dd9da458124c95225bd62e9dc8b0cfd8f3621ea5d57c38224e32110"
+        },
+        {
+          "source_id": "wms-wound-2014-full",
+          "passage_sha256": "b5061122a167c4dcf11b403eff4dedf221ab37b202def344106da0f7bcd31e4a"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "**Evacuation for infection or significant foot burns.** Evacuate for early wound infection without appropriate early antibiotics, infection progressing after antibiotics, or signs of systemic toxicity such as fever, altered consciousness or shock. [@wms-wound-2014-full] WMS recommends evacuation for a significant burn involving the foot. Follow burn guidance for burn blisters; the friction-blister size rule does not apply. [@wms-wound-2014-full]",
+      "outcome": "supported",
+      "reason": "For a remote patient with advancing infection after antibiotics or a significant foot burn, the field card directs evacuation under either WMS indication. Early infection when appropriate antibiotics are unavailable and systemic toxicity remain independent triggers. The heading limits the scope to infection and significant foot burns. It does not substitute a blister-size threshold for burn guidance.",
+      "id": "field-card-evacuation",
+      "sources": [
+        {
+          "source_id": "wms-wound-2014-full",
+          "passage_sha256": "7b49fefaa79ee247f0dc12b52ffd966b5b8b07a98c28d353a450faa6076a36d4"
+        },
+        {
+          "source_id": "wms-wound-2014-full",
+          "passage_sha256": "a601d704e9ca70845df8f240410dcc83378058dfbe7b51d11f0d1bed6b8e091b"
+        },
+        {
+          "source_id": "wms-wound-2014-full",
+          "passage_sha256": "4beee09b6b6b4260ec6fef4b9d3285d4d913d3c95c885a8ec9efa611b6d24193"
+        },
+        {
+          "source_id": "wms-wound-2014-full",
+          "passage_sha256": "05e89f6cc414fcec472fb52ada319615d6320e8ba563fffeb55155002d6a9c49"
+        },
+        {
+          "source_id": "wms-wound-2014-full",
+          "passage_sha256": "82476085622609ab5fd57630586c2e2fe3e34d2bbd4dcab4ec789fa98c0299b6"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "In a remote group, assess whether the traveler can move safely, keep the foot protected and obtain timely clinical care. A painful heel that prevents secure footing on the required terrain can make the planned route unsafe even before infection develops. Shortening the stage or arranging assistance in that situation is an operational judgment. It is distinct from the clinical prompts for urgent evaluation.",
+      "outcome": "supported",
+      "reason": "A traveler unable to gain secure footing may need assistance before any medical evacuation criterion develops. WMS describes blisters as disproportionately disabling and NHS advises avoiding the causative footwear. Neither gives a terrain-based evacuation threshold. The text expressly leaves route shortening to the group and preserves the independent medical escalation criteria.",
+      "id": "operational-disposition",
+      "sources": [
+        {
+          "source_id": "wms-wound-2014-full",
+          "passage_sha256": "b6338ab79bb75bd751b544e1206b11cbe499ec4abf588f488522fb63460d7b99"
+        },
+        {
+          "source_id": "wms-wound-2014-full",
+          "passage_sha256": "7b49fefaa79ee247f0dc12b52ffd966b5b8b07a98c28d353a450faa6076a36d4"
+        },
+        {
+          "source_id": "nhs-blisters",
+          "passage_sha256": "c0e6304d65688b499908215351016a4abc33b93f5f7495ca0a5f1d4f8533cee6"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "The paper-tape trials excluded runners with known paper-tape allergy. Their results do not establish benefit or tolerability in that group. [@pretaped-ii-full] [@pretaped-i-full]",
+      "outcome": "supported",
+      "reason": "Both multistage race studies excluded paper-tape allergy along with pre-existing blisters or hot spots. A runner with a known tape allergy cannot rely on either study for tolerability or preventive benefit. The candidate makes no claim that an allergy challenge was performed.",
+      "id": "tape-allergy",
+      "sources": [
+        {
+          "source_id": "pretaped-i-full",
+          "passage_sha256": "f782b3ee5e0a3d98ca3d2b9c85c6514eedc2a12f13725793efb7075827debe59"
+        },
+        {
+          "source_id": "pretaped-ii-full",
+          "passage_sha256": "8fcec222459909f9854170982dee1eaa47584fe4eb5b30fb4648b1af0cae4d50"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Both trial discussions suggest considering avoidance of toe pretaping with Injinji toe-separated socks. This caution concerns tape on toes with that sock design. [@pretaped-i-full] [@pretaped-ii-full]",
+      "outcome": "supported",
+      "reason": "For a runner in Injinji toe-separated socks, both discussions suggest avoiding tape on the toes. The first trial observed an association and the second did not demonstrate it independently. Both describe a precaution for that combination and leave heel taping or different sock designs outside this specific caution.",
+      "id": "toe-taping",
+      "sources": [
+        {
+          "source_id": "pretaped-i-full",
+          "passage_sha256": "aa4ad7e46cf6d8d3a6c0c4151c3580b595de46fcbdce6d3459c4c24ec643b443"
+        },
+        {
+          "source_id": "pretaped-ii-full",
+          "passage_sha256": "9790f9effe9c4a50240e999dfcaa91b4e40e559e0a797131ab029679be3fc564"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "The site-specific result is most relevant to a runner without tape allergy who can identify a usual rubbing point, bearing in mind the toe-sock caveat. For a first-time hiker commissioning new boots there is no equivalent known target and no reason to promise that tape will compensate for poor fit. [@pretaped-ii-full] [@pretaped-i-full] [@wms-wound-2014-full]",
+      "outcome": "supported",
+      "reason": "A participant with no history could receive randomly assigned taping in trial II. Most taped areas were directed to prior trouble spots, and the trial was in multistage runners. The candidate does not require a known problem site for all trial participants or promise benefit for a first-time hiker. Whole-foot results in trial I did not establish significant protection.",
+      "id": "targeted-taping",
+      "sources": [
+        {
+          "source_id": "pretaped-i-full",
+          "passage_sha256": "b0b85e02d4951d96d593f2652cccc36d921e96baa53ee01a467c2a3a89e00803"
+        },
+        {
+          "source_id": "pretaped-ii-full",
+          "passage_sha256": "98892aa09f9182827a7706288a557c0e54d0171c82952d0315ad442154879d9b"
+        },
+        {
+          "source_id": "pretaped-ii-full",
+          "passage_sha256": "c16fe3d33ca4a6618d6665523c7a1ed0aa650dabbdb7cc1a6f98ba10aa302e43"
+        },
+        {
+          "source_id": "pretaped-ii-full",
+          "passage_sha256": "d747b2dae4dee2b63574380cc025315517571bf5c3276b5d19f0941ec3096220"
+        },
+        {
+          "source_id": "wms-wound-2014-full",
+          "passage_sha256": "08f2d807554cf344f1e5305a275c169e1d781d4d8d065b4a8333936a49577db9"
+        }
+      ]
+    }
+  ]
+}

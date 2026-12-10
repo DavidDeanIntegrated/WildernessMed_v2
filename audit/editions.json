@@ -89,6 +89,17 @@
       "knowledge/published/avalanche-rescue/verification.json": "8f817f52377d0ad8384fa334da9c5a37274430180b178cab564e52ad17f177fd"
     }
   },
+  "blisters-foot": {
+    "status": "needs_physician_review",
+    "manuscript_sha256": "ed99b52d99073e4a69dea3e4ba0e984f29ec72bfc4c1f023317820793660cc40",
+    "request": "f95c7b09eafe6335ed9f0a46771c54d9e21bf1e760102c13849b02f16d51a5b3",
+    "reading": "6ff3e261cfec45c50a7bc8ddf2f9c37423d3aa07c03926d64235f9ade292abcc",
+    "packet_sha256": "296701344523a816b35304e3db0bb148f800d26a1ce3d9cf0b7e7054ae89ccef",
+    "comparisons_sha256": "9256cc6f4199487aa1c9ebb8353b1daca5f1d3c318ff5fb19e443cbb1476ea84",
+    "eligibility_sha256": "9f44ae4c841f07ecedc483a0141cb4cde847a84ad181db2f4345bb71d184f851",
+    "whole_chapter_comparisons": 43,
+    "independent_comparisons": 23
+  },
   "cold-frostbite": {
     "status": "original_publication",
     "manuscript_sha256": "fb7e9009eddf593556f38334a1db4ab842999afa70f6baaa3d0412fa5c224e14",

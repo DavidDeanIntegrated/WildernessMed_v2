@@ -4974,6 +4974,10 @@
       "completeness": "full_text"
     }
   },
+  "nhs-blisters": {
+    "title": "Blisters",
+    "url": "https://www.nhs.uk/conditions/blisters/"
+  },
   "nhs-chilblains-2026": {
     "title": "Chilblains",
     "url": "https://www.nhs.uk/conditions/chilblains/",
@@ -5459,6 +5463,22 @@
     "published": "1997-01-01",
     "artifact": {
       "completeness": "abstract"
+    }
+  },
+  "pretaped-i-full": {
+    "title": "A Prospective Randomized Blister Prevention Trial Assessing Paper Tape in Endurance Distances",
+    "url": "https://media.racingtheplanet.com/medical-research/a-prospective-randomized-blister-prevention-trial-assessing-paper-tape-in-endurance-distances.pdf",
+    "pmid": "25443754",
+    "artifact": {
+      "completeness": "full_text"
+    }
+  },
+  "pretaped-ii-full": {
+    "title": "Paper Tape Prevents Foot Blisters: Pre-TAPED II",
+    "url": "https://media.racingtheplanet.com/medical-research/paper-tape-prevents-foot-blisters-a-randomized-prevention-trial-assessing-paper-tape-in-endurance-distances-ii.pdf",
+    "pmid": "27070112",
+    "artifact": {
+      "completeness": "full_text"
     }
   },
   "redcross-water-safety": {
@@ -6488,6 +6508,14 @@
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10961906/",
     "doi": "10.1177/10806032231218722",
     "pmid": "38379474",
+    "artifact": {
+      "completeness": "full_text"
+    }
+  },
+  "wms-wound-2014-full": {
+    "title": "Wilderness Medical Society Practice Guidelines for Basic Wound Management in the Austere Environment: 2014 Update",
+    "url": "https://img1.wsimg.com/blobby/go/7ddd2767-0c49-4c90-9916-fbfff0acc937/downloads/WMS%20Wound%20Management.pdf?ver=1795212491530",
+    "doi": "10.1016/j.wem.2014.08.015",
     "artifact": {
       "completeness": "full_text"
     }

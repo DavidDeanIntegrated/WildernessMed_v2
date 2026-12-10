@@ -1,0 +1,15 @@
+{
+  "binding_kind": "direct_evaluation",
+  "candidate_bytes_sha256": "ed99b52d99073e4a69dea3e4ba0e984f29ec72bfc4c1f023317820793660cc40",
+  "candidate_identity_sha256": "9cb9b6dafead56e38fd7724ad26a02714c52caba69b5ef1d06acacfbb4fcb3df",
+  "evaluation_input_sha256": "5ff87307fbe22092f2d995550aa9453996da1087c4140cf15768aa56f4fd1a30",
+  "evaluation_run": "codex-local/f95c7b09eafe6335ed9f0a46771c54d9e21bf1e760102c13849b02f16d51a5b3/1b4bff4b66ea6a59ac84193bcd9a0e372a233c89720f59395cbfc610e38ef9e9/3d10ab96fc52e53ce492af0cb2a9374ff4bf4012c1e6d3f4fdc0d56ce5747ad7",
+  "evidence_packet_sha256": "296701344523a816b35304e3db0bb148f800d26a1ce3d9cf0b7e7054ae89ccef",
+  "record": "verification pair binding",
+  "schema_version": 2,
+  "source_binding_sha256": null,
+  "source_verification_sha256": null,
+  "topic_id": "blisters-foot",
+  "verification_context_id": null,
+  "verification_sha256": "266b4a0b969bc010626e78f665c60c5358fe4336f05acc513d688fcc731b9f28"
+}

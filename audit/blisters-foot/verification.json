@@ -1,0 +1,21 @@
+{
+  "cost_usd": 0,
+  "criteria_evaluation": null,
+  "critical_errors": [],
+  "deterministic_overrides": [],
+  "guideline_currency_verified": true,
+  "issues": [],
+  "major_errors": [],
+  "minor_errors": [],
+  "model": "session reviewer",
+  "numeric_claims_verified": true,
+  "provider": "codex-session",
+  "publication_allowed": true,
+  "references_verified": true,
+  "request": "f95c7b09eafe6335ed9f0a46771c54d9e21bf1e760102c13849b02f16d51a5b3",
+  "response_sha256": "1b4bff4b66ea6a59ac84193bcd9a0e372a233c89720f59395cbfc610e38ef9e9",
+  "reviewer": "Codex independent reader /root/blister7_primary",
+  "topic_id": "blisters-foot",
+  "verdict": "pass",
+  "verification_matrix": null
+}

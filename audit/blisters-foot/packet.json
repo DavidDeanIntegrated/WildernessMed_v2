@@ -1,0 +1,291 @@
+{
+  "topic_id": "blisters-foot",
+  "generated_at": "2026-12-10T00:00:00-07:00",
+  "evidence_through": "2026-12-10",
+  "sources": [
+    {
+      "source_id": "wms-wound-2014-full",
+      "type": "Society guideline",
+      "evidence_tier": 2,
+      "note": "Wilderness Medical Society Practice Guidelines for Basic Wound Management in the Austere Environment: 2014 Update"
+    },
+    {
+      "source_id": "nhs-blisters",
+      "type": "National Health Service self-care guidance",
+      "evidence_tier": 3,
+      "note": "Blisters"
+    },
+    {
+      "source_id": "pretaped-i-full",
+      "type": "Randomized trial",
+      "evidence_tier": 2,
+      "note": "A Prospective Randomized Blister Prevention Trial Assessing Paper Tape in Endurance Distances"
+    },
+    {
+      "source_id": "pretaped-ii-full",
+      "type": "Randomized trial",
+      "evidence_tier": 2,
+      "note": "Paper Tape Prevents Foot Blisters: Pre-TAPED II"
+    }
+  ],
+  "claims": [
+    {
+      "id": "B01",
+      "category": "prevention",
+      "claim": "Choose properly fitting footwear, use a moisture-wicking sock system and keep the foot as dry as conditions allow.",
+      "source_ids": [
+        "wms-wound-2014-full"
+      ],
+      "evidence_strength": "Friction blisters, prevention, S126–127; grade 1C",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-wound-2014-full"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "B02",
+      "category": "treatment",
+      "claim": "For a hot spot or a friction blister smaller than 5 mm, relieve pressure, for example with a ring-shaped pad, or cover the area with a hydrogel or hydrocolloid dressing.",
+      "source_ids": [
+        "wms-wound-2014-full"
+      ],
+      "evidence_strength": "Friction blisters, recommendation S127; grade 1C",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-wound-2014-full"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "B03",
+      "category": "treatment",
+      "claim": "For a friction blister larger than 5 mm, WMS recommends drainage with the roof preserved, followed by a hydrogel, hydrocolloid or equivalent protective dressing.",
+      "source_ids": [
+        "wms-wound-2014-full"
+      ],
+      "evidence_strength": "Friction blisters, treatment recommendation S127; grade 1C",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-wound-2014-full"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "B04",
+      "category": "treatment",
+      "claim": "For self-care, leave an intact blister closed. If it breaks, wash your hands, let the fluid drain, preserve the skin roof and cover the area.",
+      "source_ids": [
+        "nhs-blisters"
+      ],
+      "evidence_strength": "How you can treat a blister yourself",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "nhs-blisters"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "B05",
+      "category": "treatment",
+      "claim": "Seek urgent advice for a very painful or recurring blister, a hot blister containing green or yellow pus, or redness around a blister. Redness can be harder to see on brown or black skin.",
+      "source_ids": [
+        "nhs-blisters"
+      ],
+      "evidence_strength": "Urgent advice",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "nhs-blisters"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "B06",
+      "category": "prevention",
+      "claim": "Change sweaty socks and wear new shoes for short outings until comfortable.",
+      "source_ids": [
+        "nhs-blisters"
+      ],
+      "evidence_strength": "How to prevent blisters",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "nhs-blisters"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "B07",
+      "category": "other",
+      "claim": "The first Pre-TAPED study compared a taped foot with the opposite foot and did not demonstrate significant protection against the study endpoint.",
+      "source_ids": [
+        "pretaped-i-full"
+      ],
+      "evidence_strength": "Abstract and methods",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": true
+    },
+    {
+      "id": "B08",
+      "category": "other",
+      "claim": "Pre-TAPED II found protection at taped sites in multistage runners when compared with areas left untaped on the same foot.",
+      "source_ids": [
+        "pretaped-ii-full"
+      ],
+      "evidence_strength": "Methods; Results; Limitations; table 6",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": true
+    },
+    {
+      "id": "B09",
+      "category": "treatment",
+      "claim": "After drainage, WMS treats petrolatum or antibacterial ointment covered with gauze or moleskin as equivalent to a hydrogel or hydrocolloid patch.",
+      "source_ids": [
+        "wms-wound-2014-full"
+      ],
+      "evidence_strength": "Friction blisters, treatment recommendation S127",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-wound-2014-full"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "B10",
+      "category": "treatment",
+      "claim": "Seek urgent advice for unexplained multiple blisters, unusual sites such as eyelids, mouth or genitals, or blisters caused by a burn, scald, sunburn or allergic reaction.",
+      "source_ids": [
+        "nhs-blisters"
+      ],
+      "evidence_strength": "Urgent advice",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "nhs-blisters"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "B11",
+      "category": "prevention",
+      "claim": "Avoid the shoes or equipment that caused the blister until the skin heals.",
+      "source_ids": [
+        "nhs-blisters"
+      ],
+      "evidence_strength": "How you can treat a blister yourself",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "nhs-blisters"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "B12",
+      "category": "evacuation",
+      "claim": "Evacuate for early wound infection without appropriate early antibiotics, infection progressing after antibiotics, or signs of systemic toxicity such as fever, altered consciousness or shock.",
+      "source_ids": [
+        "wms-wound-2014-full"
+      ],
+      "evidence_strength": "Evacuation, S128–S129",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-wound-2014-full"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "B13",
+      "category": "other",
+      "claim": "The paper-tape trials excluded runners with known paper-tape allergy. Their results do not establish benefit or tolerability in that group.",
+      "source_ids": [
+        "pretaped-ii-full",
+        "pretaped-i-full"
+      ],
+      "evidence_strength": "Eligibility criteria, known paper tape allergy",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": true
+    },
+    {
+      "id": "B14",
+      "category": "other",
+      "claim": "Both trial discussions suggest considering avoidance of toe pretaping with Injinji toe-separated socks. This caution concerns tape on toes with that sock design.",
+      "source_ids": [
+        "pretaped-i-full",
+        "pretaped-ii-full"
+      ],
+      "evidence_strength": "Discussion: tape on toes with Injinji socks",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": true
+    },
+    {
+      "id": "B15",
+      "category": "evacuation",
+      "claim": "WMS recommends evacuation for a significant burn involving the foot. Follow burn guidance for burn blisters; the friction-blister size rule does not apply.",
+      "source_ids": [
+        "wms-wound-2014-full"
+      ],
+      "evidence_strength": "Evacuation, significant burns of feet and other sites",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-wound-2014-full"
+      ],
+      "wilderness_specific": true
+    }
+  ],
+  "numeric_claims": [
+    {
+      "claim_id": "N01",
+      "type": "other",
+      "statement": "For a hot spot or a friction blister smaller than 5 mm, relieve pressure, for example with a ring-shaped pad, or cover the area with a hydrogel or hydrocolloid dressing.",
+      "source_ids": [
+        "wms-wound-2014-full"
+      ],
+      "source_location": "Friction blisters, recommendation S127; grade 1C",
+      "value": "5",
+      "unit": "mm",
+      "indication": "upper boundary for the WMS small-blister branch, strictly less than",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-wound-2014-full"
+      ],
+      "verified": false
+    },
+    {
+      "claim_id": "N02",
+      "type": "other",
+      "statement": "For a friction blister larger than 5 mm, WMS recommends drainage with the roof preserved, followed by a hydrogel, hydrocolloid or equivalent protective dressing.",
+      "source_ids": [
+        "wms-wound-2014-full"
+      ],
+      "source_location": "Friction blisters, treatment recommendation S127; grade 1C",
+      "value": "5",
+      "unit": "mm",
+      "indication": "lower boundary for WMS drainage recommendation, strictly greater than",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-wound-2014-full"
+      ],
+      "verified": false
+    }
+  ],
+  "knowledge_gaps": [
+    "The WMS size recommendations do not assign a blister measuring exactly 5 mm. The paper-tape studies tested different interventions and endpoints in ultramarathon runners. Neither establishes universal protection for hikers."
+  ]
+}

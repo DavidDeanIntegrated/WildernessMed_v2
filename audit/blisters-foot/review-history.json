@@ -1,0 +1,235 @@
+[
+  {
+    "revision": "v1",
+    "request": "3863c33ddc1ac97c9ead67f3e127ebbbaeb663953c8f196b68ae5f0df4f7e65f",
+    "manuscript_sha256": "1b0770a1bff2b76dc2615cdd8c8d98326b5e01c0e822e586a27974c4d80c8ff1",
+    "published_version": false,
+    "primary": null,
+    "independent": null
+  },
+  {
+    "revision": "v2",
+    "request": "a50f8819835e1568c0599de4ca1c2af6c3c09df304283e56cd5be152cfb11dcc",
+    "manuscript_sha256": "66bf0498278de76ec46d46cef20ec2488decc5fda68cee2b242c1ab26db1ea3b",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "602658905017e5fc50f0c64222feb0af130a7e8f08be7569cbeed64ac34ea05a",
+      "comparisons": 27,
+      "verdict": "fail",
+      "findings": [
+        {
+          "issue_id": "I01",
+          "severity": "major",
+          "finding_class": "omitted_contraindication",
+          "location": "clinical_summary/E03/evacuation_criteria and 30-Second Field Summary/Escalation"
+        },
+        {
+          "issue_id": "I02",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "Protecting an intact blister, paragraph 2 and packet/B09/recommendation"
+        },
+        {
+          "issue_id": "I03",
+          "severity": "critical",
+          "finding_class": "unsupported_recommendation",
+          "location": "When ordinary foot care is insufficient, paragraph 1"
+        }
+      ]
+    },
+    "independent": {
+      "response_sha256": "c9507d7cc72bea74043f2898f8dd130f5bdeec2cdb3b0ed6d041753d2b61cb11",
+      "comparisons": 16,
+      "open_instructions": [
+        {
+          "id": "card-urgent-scope",
+          "outcome": "contradicted",
+          "candidate_quote": "**Escalation.** Seek urgent clinical advice for a very painful or recurrent blister, a hot blister with pus, or redness around it. Redness may be less visible on dark skin. [@nhs-blisters]"
+        },
+        {
+          "id": "dressing-equivalents",
+          "outcome": "contradicted",
+          "candidate_quote": "WMS lists petrolatum or antibacterial ointment covered with gauze or moleskin as alternatives after drainage when a hydrogel or hydrocolloid is unavailable. [@wms-wound-2014-full]"
+        },
+        {
+          "id": "alternate-causes",
+          "outcome": "contradicted",
+          "candidate_quote": "Unexplained multiple blisters, unusual sites such as mouth, eyelids or genitals, and blisters caused by burns, scalds or an allergic reaction need urgent advice. [@nhs-blisters]"
+        },
+        {
+          "id": "remote-escalation",
+          "outcome": "contradicted",
+          "candidate_quote": "In a remote group, assess whether the traveler can move safely, keep the foot protected and obtain timely clinical care. A painful heel that prevents secure footing on the required terrain can make the planned route unsafe even before infection develops. Shortening the stage or arranging assistance in that situation is an operational judgment. It is distinct from the clinical prompts for urgent evaluation."
+        }
+      ]
+    }
+  },
+  {
+    "revision": "v3",
+    "request": "95d7e51f35cd2288370fcfec80a101ff2612ffefbc3c23e3658588a7538137dc",
+    "manuscript_sha256": "2b504eb6e31811c6fec10a995c23e7ed258aec71bced687a3e1b43e1cc345038",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "2f4d5d55a2d360c062991f84c0e95cd1f2d2e3b29b9cd3a5f24292f07000ff47",
+      "comparisons": 37,
+      "verdict": "pass",
+      "findings": []
+    },
+    "independent": {
+      "response_sha256": "8013305e3c59e136d9283dd13193274a6d7d92b91c9b6be4898c80d92fd14d8d",
+      "comparisons": 25,
+      "open_instructions": [
+        {
+          "id": "card-large",
+          "outcome": "contradicted",
+          "candidate_quote": "    - text: For a friction blister larger than 5 mm, WMS recommends clinician drainage\n        with the roof preserved, followed by a hydrogel, hydrocolloid or equivalent\n        protective dressing."
+        },
+        {
+          "id": "field-large",
+          "outcome": "contradicted",
+          "candidate_quote": "**An established blister.** For a friction blister larger than 5 mm, WMS recommends clinician drainage with the roof preserved, followed by a hydrogel, hydrocolloid or equivalent protective dressing."
+        },
+        {
+          "id": "chapter-large",
+          "outcome": "contradicted",
+          "candidate_quote": "For a friction blister larger than 5 mm, WMS recommends clinician drainage with the roof preserved, followed by a hydrogel, hydrocolloid or equivalent protective dressing."
+        },
+        {
+          "id": "actor-attribution",
+          "outcome": "contradicted",
+          "candidate_quote": "The NHS offers this advice to the public and notes that a clinician may use a sterile needle for a large or painful blister. WMS describes drainage by a clinician in the austere setting. The recommendations can therefore lead to a different immediate action for two travelers with a similar heel blister."
+        }
+      ]
+    }
+  },
+  {
+    "revision": "v4",
+    "request": "f5d0ab237e87c14df72fb9bcbb5ef9c5cabecbffea0c64ff763b04a80ae6448e",
+    "manuscript_sha256": "3d4028bd5db953e4544acf264566ad00370259f153dad154a0b7bab49b6ec2ae",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "8abdc7df0244fe18fcba948aa582542c00f87f4a22b16f4470a2d35fe723164b",
+      "comparisons": 33,
+      "verdict": "pass_with_revisions",
+      "findings": [
+        {
+          "issue_id": "I01",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "clinical_summary/E03/evacuation_criteria"
+        },
+        {
+          "issue_id": "I02",
+          "severity": "major",
+          "finding_class": "omitted_contraindication",
+          "location": "What the tape trials actually tested / targeted tape in training"
+        },
+        {
+          "issue_id": "I03",
+          "severity": "minor",
+          "finding_class": "factual_error",
+          "location": "What the tape trials actually tested / untaped toe"
+        }
+      ]
+    },
+    "independent": {
+      "response_sha256": "0cf1f7ab2690293fef7536372bfd179455fe3a2d08fe12cde9173cb7e8301328",
+      "comparisons": 19,
+      "open_instructions": [
+        {
+          "id": "field-small",
+          "outcome": "contradicted",
+          "candidate_quote": "**Prevent and respond to a hot spot.** Choose properly fitting footwear, use a moisture-wicking sock system and keep the foot as dry as conditions allow. [@wms-wound-2014-full] For a hot spot or a friction blister smaller than 5 mm, relieve pressure with a ring-shaped pad or cover the area with a hydrogel or hydrocolloid dressing. [@wms-wound-2014-full]"
+        },
+        {
+          "id": "chapter-small",
+          "outcome": "contradicted",
+          "candidate_quote": "For a hot spot or a friction blister smaller than 5 mm, relieve pressure with a ring-shaped pad or cover the area with a hydrogel or hydrocolloid dressing. [@wms-wound-2014-full] A pad with a central opening transfers pressure away from the raised lesion. Place the opening around the tender spot. Check that the surrounding pad still fits under the shoe without creating a new pressure point. A hydrogel or hydrocolloid is another option for covering the affected area. Assess the foot and how it will be loaded before choosing between them. These are means of implementing pressure relief rather than evidence that a single dressing works best at every site. [@wms-wound-2014-full]"
+        }
+      ]
+    }
+  },
+  {
+    "revision": "v5",
+    "request": "34c53bd18c325991ba504b8054f4130a6acb8f56b879eee35d7b735ad89f7344",
+    "manuscript_sha256": "101e45f50bfbf165fe5f07724d44e7550930f15e0f776cbff3333e775f9b3f4b",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "56f8ef249150f89f626f21a14166c2f102ce6287ba1a8fd63d5454a51b310091",
+      "comparisons": 34,
+      "verdict": "fail",
+      "findings": [
+        {
+          "issue_id": "I01",
+          "severity": "critical",
+          "finding_class": "unsupported_recommendation",
+          "location": "What the tape trials actually tested"
+        },
+        {
+          "issue_id": "I02",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "What the tape trials actually tested"
+        },
+        {
+          "issue_id": "I03",
+          "severity": "minor",
+          "finding_class": "citation_placement_unambiguous",
+          "location": "What the tape trials actually tested"
+        }
+      ]
+    },
+    "independent": {
+      "response_sha256": "4adc67439d318eb624f57348784eb6c3b2c3c969b01c1003670edd067210c540",
+      "comparisons": 16,
+      "open_instructions": [
+        {
+          "id": "field-burn-disposition",
+          "outcome": "contradicted",
+          "candidate_quote": "**When to seek urgent advice.** Seek urgent advice for a very painful or recurring blister, a hot blister containing green or yellow pus, or redness around a blister. Redness can be harder to see on brown or black skin. [@nhs-blisters] Seek urgent advice for unexplained multiple blisters, unusual sites such as eyelids, mouth or genitals, or blisters caused by a burn, scald, sunburn or allergic reaction. [@nhs-blisters]\n\n**When to evacuate.** Evacuate for early wound infection without appropriate early antibiotics, infection progressing after antibiotics, or signs of systemic toxicity such as fever, altered consciousness or shock. [@wms-wound-2014-full]"
+        }
+      ]
+    }
+  },
+  {
+    "revision": "v6",
+    "request": "824bf95bf31dd78db42215d95987cec3bff7722b0ceb30796a3c0dd92a540f9f",
+    "manuscript_sha256": "7d7b2ef1ef729e0f3f1c4a9235a8e748da40b9cf17381ea711132915f606acbe",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "1491c3e98321659b5e5252a5ecce1ce22ec4d20d314f15cb5dc8d9a82632637c",
+      "comparisons": 41,
+      "verdict": "pass_with_corrections",
+      "findings": [
+        {
+          "issue_id": "I01",
+          "severity": "minor",
+          "finding_class": "citation_placement_unambiguous",
+          "location": "What the tape trials actually tested / opening paragraph"
+        }
+      ]
+    },
+    "independent": {
+      "response_sha256": "603d39dd25dc050fdc26cc8b882cfceff0aaed171165047b2ee9a493b50394ba",
+      "comparisons": 25,
+      "open_instructions": []
+    }
+  },
+  {
+    "revision": "v7",
+    "request": "f95c7b09eafe6335ed9f0a46771c54d9e21bf1e760102c13849b02f16d51a5b3",
+    "manuscript_sha256": "ed99b52d99073e4a69dea3e4ba0e984f29ec72bfc4c1f023317820793660cc40",
+    "published_version": true,
+    "primary": {
+      "response_sha256": "1b4bff4b66ea6a59ac84193bcd9a0e372a233c89720f59395cbfc610e38ef9e9",
+      "comparisons": 43,
+      "verdict": "pass",
+      "findings": []
+    },
+    "independent": {
+      "response_sha256": "3d10ab96fc52e53ce492af0cb2a9374ff4bf4012c1e6d3f4fdc0d56ce5747ad7",
+      "comparisons": 23,
+      "open_instructions": []
+    }
+  }
+]
