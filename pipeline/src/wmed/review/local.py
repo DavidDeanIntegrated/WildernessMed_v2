@@ -54,9 +54,9 @@ def store(parent, files):
     return target
 
 
-def read_bundle(directory, expected):
+def read_bundle(directory, expected, *, expected_identity=None):
     hashes = json.loads((directory / "hashes.json").read_bytes())
-    if directory.name != digest(encode(hashes)) or set(hashes) != expected:
+    if (expected_identity or directory.name) != digest(encode(hashes)) or set(hashes) != expected:
         raise ValueError("Review directory identity or inventory changed")
     files = {name: (directory / name).read_bytes() for name in expected}
     if any(digest(data) != hashes[name] for name, data in files.items()):
@@ -180,12 +180,10 @@ def instruction_request(directory):
                  {**inputs, "identity.txt": (instruction_check.identity(inputs) + "\n").encode()})
 
 
-def finish(directory, response_path, instruction_response=None):
-    files = read_bundle(directory, FILES)
+def validate_primary(files, answer, request_id):
+    """Check attribution, section coverage and the response schema without the other reading."""
     meta = json.loads(files["review.json"])
-    response_bytes = response_path.read_bytes()
-    answer = json.loads(response_bytes)
-    if answer["request"] != directory.name:
+    if answer["request"] != request_id:
         raise ValueError("Response belongs to a different request")
     if not isinstance(answer["reviewer"], str) or not answer["reviewer"].strip():
         raise ValueError("Name the reviewing session")
@@ -216,6 +214,35 @@ def finish(directory, response_path, instruction_response=None):
     if not seen:
         raise ValueError("No adversarial readings supplied")
     partial = answer["scope"] == "partial"
+    if not partial:
+        if (answer["scope"] != "whole_chapter" or seen != spans.keys()
+                or answer.get("fresh_context") is not True
+                or answer["reviewer"].strip().casefold() == meta["writer"].casefold()):
+            raise ValueError("Whole-chapter verification requires all sections and a distinct fresh reader")
+        raw = answer["verification"]
+        schema = json.loads(files["response-schema.json"])
+        check_response_schema(raw, schema)
+        if raw["topic_id"] != meta["topic"]:
+            raise ValueError("Verifier response names a different topic")
+        if issues and (raw["publication_allowed"] or not raw["issues"]):
+            raise ValueError("Open challenges require typed findings and a blocked publication decision")
+    return spans, seen, issues
+
+
+def check_primary(handoff, response_path):
+    answer = json.loads(response_path.read_bytes())
+    files = read_bundle(handoff, FILES, expected_identity=answer["request"])
+    validate_primary(files, answer, answer["request"])
+
+
+def finish(directory, response_path, instruction_response=None):
+    files = read_bundle(directory, FILES)
+    meta = json.loads(files["review.json"])
+    response_bytes = response_path.read_bytes()
+    answer = json.loads(response_bytes)
+    spans, seen, issues = validate_primary(files, answer, directory.name)
+    draft = files["candidate.md"].decode()
+    partial = answer["scope"] == "partial"
     output = {"request": directory.name, "reviewer": answer["reviewer"], "sections_examined": sorted(seen),
               "unreviewed_sections": sorted(spans.keys() - seen), "open_challenges": sorted(issues),
               "method": "Codex file-based reading", "project_api_calls": 0}
@@ -238,17 +265,7 @@ def finish(directory, response_path, instruction_response=None):
     if partial:
         output["status"] = "partial review"
     else:
-        if (answer["scope"] != "whole_chapter" or seen != spans.keys()
-                or answer.get("fresh_context") is not True
-                or answer["reviewer"].strip().casefold() == meta["writer"].casefold()):
-            raise ValueError("Whole-chapter verification requires all sections and a distinct fresh reader")
         raw = answer["verification"]
-        schema = json.loads(files["response-schema.json"])
-        check_response_schema(raw, schema)
-        if raw["topic_id"] != meta["topic"]:
-            raise ValueError("Verifier response names a different topic")
-        if issues and (raw["publication_allowed"] or not raw["issues"]):
-            raise ValueError("Open challenges require typed findings and a blocked publication decision")
         if independent_open:
             output["status"] = "independent findings require reconciliation"
         else:
@@ -351,6 +368,9 @@ def main():
     w.add_argument("request", type=Path)
     independent = sub.add_parser("instruction-request", help="Freeze a blind handoff for the separate instruction reader")
     independent.add_argument("request", type=Path)
+    check = sub.add_parser("check-primary", help="Validate a primary reader's own sealed handoff and response")
+    check.add_argument("handoff", type=Path)
+    check.add_argument("response", type=Path)
     f = sub.add_parser("finish", help="Validate and record a Codex reading")
     f.add_argument("request", type=Path)
     f.add_argument("response", type=Path)
@@ -359,6 +379,10 @@ def main():
     try:
         if args.command == "prepare":
             path = prepare(RepoPaths(find_root()), args)
+        elif args.command == "check-primary":
+            check_primary(args.handoff, args.response)
+            print("Primary response format, section coverage and source quotations validated.")
+            return
         elif args.command == "instruction-request":
             path = instruction_request(args.request.resolve())
         elif args.command == "preview":

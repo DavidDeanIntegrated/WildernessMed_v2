@@ -28,3 +28,9 @@ The original library already holds full material for acute altitude illness, fro
 | [Evidence-based guideline for air medical transportation of prehospital trauma patients](https://doi.org/10.3109/10903127.2013.844872) | The DOI entry has metadata and the PMID entry contains the abstract. Use for its original selection criteria in the context of later regional systems guidance. |
 | [Parallel crossover trials of point-of-use water treatment adherence in Pakistan and Zambia](https://doi.org/10.1021/acs.est.8b00167) | The library holds the abstract. Useful for separating real-world adherence from laboratory disinfection performance. |
 | [Systematic review of chemical and UV microorganism disinfection performance](https://doi.org/10.1016/j.watres.2026.126294) | The library holds the abstract. Full organism-specific tables would support deeper comparison of device or disinfectant claims. |
+
+## December 10 acquisition notes
+
+The full reports of both paper-tape trials are now in the private library. The first compares taped and untreated feet. The second compares taped and untaped sites on one foot. Their different endpoints matter for the foot-care chapter. [Pre-TAPED](https://media.racingtheplanet.com/medical-research/a-prospective-randomized-blister-prevention-trial-assessing-paper-tape-in-endurance-distances.pdf) · [Pre-TAPED II](https://media.racingtheplanet.com/medical-research/paper-tape-prevents-foot-blisters-a-randomized-prevention-trial-assessing-paper-tape-in-endurance-distances-ii.pdf)
+
+A full local copy of Knapik and colleagues’ boot-and-sock trial would support a closer comparison of blister frequency and injuries requiring medical attention. The abstract is readable. The journal PDF request did not yield a usable file. The same remains true of the eye and burns PDFs listed above. [Boot-and-sock trial](https://pubmed.ncbi.nlm.nih.gov/8918120/)

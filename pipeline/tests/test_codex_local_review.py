@@ -167,3 +167,18 @@ def test_second_reader_must_be_independent_and_source_bound(independent_reading,
     second.write_bytes(encode(answer))
     with pytest.raises(ValueError):
         finish(request, path, None if change == "missing" else second)
+
+
+def test_primary_reader_can_validate_renamed_handoff_before_return(reading, tmp_path):
+    import shutil
+    from wmed.review.local import check_primary
+    request, answer, _ = reading
+    handoff = shutil.copytree(request, tmp_path / 'primary')
+    response = tmp_path / 'my-response.json'
+    response.write_text(json.dumps(answer))
+    check_primary(handoff, response)
+    assert {p.name for p in handoff.iterdir()} == {p.name for p in request.iterdir()}
+    answer['challenges'][0]['source_quote'] = 'invented passage'
+    response.write_text(json.dumps(answer))
+    with pytest.raises(ValueError, match='attributed source'):
+        check_primary(handoff, response)
