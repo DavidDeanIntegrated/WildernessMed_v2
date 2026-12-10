@@ -1,6 +1,6 @@
 # Completing the second edition
 
-This production map links every topic still awaiting a public edition at the latest release to its original scope. The edition register and local inventory give current status as chapters clear. Each linked scope identifies the decisions a chapter must teach. [Edition register](audit/editions.json) · [Original curriculum](curriculum/topics.yaml) · [Verification instructions](README.md#author-and-verify-a-chapter)
+All 81 curriculum topics have manuscripts as of December 10, 2026. Every unpublished manuscript has a private frozen review copy, a structured field card and a source packet. A frozen manuscript still requires both independent readings and the release checks. The edition register identifies what readers can use today. The topic lists below preserve the production scope as chapters move into the public edition. [Edition register](audit/editions.json) · [Original curriculum](curriculum/topics.yaml) · [Verification instructions](README.md#author-and-verify-a-chapter)
 
 ## Environmental illness and rescue
 
