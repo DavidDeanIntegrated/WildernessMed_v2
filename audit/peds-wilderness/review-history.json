@@ -1,0 +1,685 @@
+[
+  {
+    "revision": "v1",
+    "request": "8b9a02daf58e99eefa50f48f656d236ab9d81f9397cec4b6d009689a695da32f",
+    "manuscript_sha256": "35bab461590257bff6fe4181b849b0f929af993c84c97d7977e5fa40f16e9d61",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "d50d6582cf04ca4a6c2818720c482d731349368f6dbccb0dab48e47c746788bd",
+      "comparisons": 37,
+      "verdict": "fail",
+      "findings": [
+        {
+          "issue_id": "I01",
+          "severity": "major",
+          "finding_class": "omitted_contraindication",
+          "location": "clinical_summary/E02/immediate_actions; 30-Second Field Summary; Intake, output and safe oral replacement"
+        },
+        {
+          "issue_id": "I02",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "clinical_summary/E02/immediate_actions; 30-Second Field Summary; Intake, output and safe oral replacement"
+        },
+        {
+          "issue_id": "I03",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "clinical_summary/E03/immediate_actions; 30-Second Field Summary"
+        },
+        {
+          "issue_id": "I04",
+          "severity": "major",
+          "finding_class": "citation_misattribution",
+          "location": "packet/P12/recommendation_source_ids; Age changes how illness announces itself"
+        },
+        {
+          "issue_id": "I05",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "Recognize failing compensation before transport starts/Disability"
+        },
+        {
+          "issue_id": "I06",
+          "severity": "critical",
+          "finding_class": "unsupported_recommendation",
+          "location": "Intake, output and safe oral replacement/Severe dehydration"
+        },
+        {
+          "issue_id": "I07",
+          "severity": "minor",
+          "finding_class": "omitted_contraindication",
+          "location": "Altitude, animals, insects and water/Repellent"
+        },
+        {
+          "issue_id": "I08",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "Altitude, animals, insects and water/Malaria"
+        },
+        {
+          "issue_id": "I09",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "Altitude, animals, insects and water/Rabies"
+        },
+        {
+          "issue_id": "I10",
+          "severity": "critical",
+          "finding_class": "unsupported_recommendation",
+          "location": "packet/P09/recommendation; Altitude, animals, insects and water/Rabies"
+        },
+        {
+          "issue_id": "I11",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "Altitude, animals, insects and water/Boat travel"
+        },
+        {
+          "issue_id": "I12",
+          "severity": "major",
+          "finding_class": "omitted_contraindication",
+          "location": "Two changes in behavior, two decisions/Progressively difficult to rouse"
+        },
+        {
+          "issue_id": "I13",
+          "severity": "critical",
+          "finding_class": "unsupported_recommendation",
+          "location": "Age changes how illness announces itself/Obtain a recent weight before travel"
+        }
+      ]
+    },
+    "independent": {
+      "response_sha256": "5a4b1c3fa278f9df2892f63bf873de1c2f810e7be4f2f30c61c212b22da605a3",
+      "comparisons": 34,
+      "open_instructions": [
+        {
+          "id": "card-diarrhea-disposition",
+          "outcome": "contradicted",
+          "candidate_quote": "Seek care for moderate or severe dehydration, bloody diarrhea or persistent vomiting that prevents oral hydration."
+        },
+        {
+          "id": "glucose",
+          "outcome": "contradicted",
+          "candidate_quote": "A trained clinician supports airway patency, effective oxygenation and ventilation, and perfusion within their scope. Assess disability and glucose when appropriate, look for injury or illness while limiting exposure, and repeat the examination after each intervention."
+        },
+        {
+          "id": "body-fever",
+          "outcome": "contradicted",
+          "candidate_quote": "The diarrhea guidance also flags fever for seeking care. Assess illness severity and the exposure history independently. A febrile infant with abnormal behavior, difficulty breathing or poor circulation needs urgent care irrespective of apparent improvement after a drink."
+        },
+        {
+          "id": "severe-fluid-loss",
+          "outcome": "contradicted",
+          "candidate_quote": "Severe dehydration or shock requires timely medical care with the capacity for isotonic IV rehydration."
+        },
+        {
+          "id": "mammal-wound-cleaning",
+          "outcome": "contradicted",
+          "candidate_quote": "Wash bites and scratches immediately."
+        },
+        {
+          "id": "mammal-exposure",
+          "outcome": "contradicted",
+          "candidate_quote": "Children also approach animals or conceal scratches. Wash bites and scratches immediately. After mammal exposure, obtain prompt assessment for rabies post-exposure prophylaxis, tetanus prevention and care of the wound."
+        },
+        {
+          "id": "boating",
+          "outcome": "contradicted",
+          "candidate_quote": "Where boat travel is planned, arrange appropriate flotation equipment."
+        },
+        {
+          "id": "vignette-neurological-decline",
+          "outcome": "contradicted",
+          "candidate_quote": "A child at the same site who becomes increasingly difficult to rouse with slow irregular breathing needs immediate emergency help and trained support of airway and ventilation while evacuation is arranged."
+        }
+      ]
+    }
+  },
+  {
+    "revision": "v2",
+    "request": "e0f18ffd167b15ac078be379d4b25227c5f1ac76ba5d8aaac6db7cd5a10c950b",
+    "manuscript_sha256": "1f94f20b203abcefce5f453ee4915ff2afaabae34dfc9fa6b1c071bf934bc359",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "44622113207ba247fcf89a8cd4de1949223878011696b075015075a801a1d3a7",
+      "comparisons": 35,
+      "verdict": "pass_with_revisions",
+      "findings": [
+        {
+          "issue_id": "I01",
+          "severity": "major",
+          "finding_class": "omitted_contraindication",
+          "location": "clinical_summary/E03/immediate_actions"
+        },
+        {
+          "issue_id": "I02",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "clinical_summary/E02/immediate_actions"
+        },
+        {
+          "issue_id": "I03",
+          "severity": "major",
+          "finding_class": "citation_misattribution",
+          "location": "Age changes how illness announces itself / packet P19 recommendation_source_ids"
+        },
+        {
+          "issue_id": "I04",
+          "severity": "major",
+          "finding_class": "omitted_contraindication",
+          "location": "clinical_summary/E02/immediate_actions"
+        }
+      ]
+    },
+    "independent": {
+      "response_sha256": "86e2fc3449df91cf4e93a2b657f4ab18ac42c61257d15cce353c82104afb7148",
+      "comparisons": 40,
+      "open_instructions": [
+        {
+          "id": "PED-05",
+          "outcome": "contradicted",
+          "candidate_quote": "For diarrhea, seek medical care for moderate or severe dehydration, bloody diarrhea, temperature of 38.5°C, or vomiting that prevents oral hydration. Severe dehydration is an emergency."
+        },
+        {
+          "id": "PED-38",
+          "outcome": "contradicted",
+          "candidate_quote": "A young child arrives at a higher camp tired and irritable, improves with rest, and resumes normal activity. Avoid moving higher while symptoms suggest altitude illness. Repeat the assessment before committing to the next camp."
+        },
+        {
+          "id": "PED-40",
+          "outcome": "contradicted",
+          "candidate_quote": "Suspect HACE after ascent when neurologic function or mental status deteriorates. In a remote setting, initiate descent as soon as safely feasible while summoning help and supporting vital functions."
+        }
+      ]
+    }
+  },
+  {
+    "revision": "v3",
+    "request": "490f828cac18da34698170a05f223c53277e7a596dcaabad6e9ed35ab8b567c0",
+    "manuscript_sha256": "6350957c365fe765d3cd9b1dce91a6012f3438dab39dc482fa2001050f9947b6",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "9b86ee99160073cda9da5a527cfeb64b493dec28845a9a5c13e13061dce29667",
+      "comparisons": 48,
+      "verdict": "pass_with_revisions",
+      "findings": [
+        {
+          "issue_id": "I01",
+          "severity": "major",
+          "finding_class": "citation_misattribution",
+          "location": "Intake, output and safe oral replacement"
+        },
+        {
+          "issue_id": "I02",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "clinical_summary/E02/immediate_actions"
+        },
+        {
+          "issue_id": "I03",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "clinical_summary/E03/immediate_actions"
+        },
+        {
+          "issue_id": "I04",
+          "severity": "minor",
+          "finding_class": "citation_misattribution",
+          "location": "Age changes how illness announces itself / P22 recommendation metadata"
+        }
+      ]
+    },
+    "independent": {
+      "response_sha256": "eda5b46a6e4a1aca022fba9254f290849798616a8e08a36a67953334296914ab",
+      "comparisons": 38,
+      "open_instructions": [
+        {
+          "id": "hace-adjuncts",
+          "outcome": "contradicted",
+          "candidate_quote": "If remote HACE is suspected, use available oxygen and dexamethasone with descent within training and protocol. If descent is impossible, give dexamethasone plus available oxygen or portable hyperbaric treatment."
+        }
+      ]
+    }
+  },
+  {
+    "revision": "v4",
+    "request": "feeed9bb6cce640419f2df6ad90f30f913d58e1bc6ab87e76a247c2200cfa6df",
+    "manuscript_sha256": "a06cee6b0f85e815f312a9def583c8b714ccd8b3a5c96d3c62b464ab31019d02",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "7e4466348a5d8d257ffca3d73051b80dcca9fa3de999bde49ea994a897647df7",
+      "comparisons": 62,
+      "verdict": "pass_with_revisions",
+      "findings": [
+        {
+          "issue_id": "I01",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "clinical_summary/E02/immediate_actions"
+        },
+        {
+          "issue_id": "I02",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "Age changes how illness announces itself / individualized emergency plan"
+        }
+      ]
+    },
+    "independent": {
+      "response_sha256": "8bd72c026b91c6198960063e59bd9249e1af5cf25ef49a752c67d16013644cd9",
+      "comparisons": 40,
+      "open_instructions": [
+        {
+          "id": "clinician-referral",
+          "outcome": "unresolved",
+          "candidate_quote": "For childhood diarrhea seek care for moderate or severe dehydration, bloody stool, fever reaching or exceeding 38.5°C, or vomiting that prevents oral hydration. Severe dehydration is an emergency."
+        },
+        {
+          "id": "audience-and-boundary",
+          "outcome": "unresolved",
+          "candidate_quote": "CDC advises caregivers to get immediate medical attention for a child with diarrhea and any fever, bloody stools or apparent dehydration. [@cdc-traveling-with-children-caregivers] The clinician-facing Yellow Book gives a more specific referral list. For childhood diarrhea seek care for moderate or severe dehydration, bloody stool, fever reaching or exceeding 38.5°C, or vomiting that prevents oral hydration. Severe dehydration is an emergency. [@cdc-yellow-book-infants-children] Its Celsius expression gives the fever value and the accompanying Fahrenheit expression uses a greater-than sign. A higher temperature also warrants care."
+        },
+        {
+          "id": "iv-oral-transition",
+          "outcome": "contradicted",
+          "candidate_quote": "After severe dehydration, continue IV rehydration until pulse, perfusion and mental status normalize and the patient is awake, without aspiration risk or ileus, before replacing the remainder orally."
+        }
+      ]
+    }
+  },
+  {
+    "revision": "v5",
+    "request": "1f6a7b38e1fa94a3e2f3d4fe0bfce8657b082b33576fd7eb22f036e6bbcb92af",
+    "manuscript_sha256": "06b75fa6334d055640146ca8ed20b167be7e8d0adc2a19a361de7a7218193717",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "c4401ea173606227d3ed1575ec41e9929b8eee9e2446988beb30b8aa09097e71",
+      "comparisons": 64,
+      "verdict": "pass_with_corrections",
+      "findings": [
+        {
+          "issue_id": "I01",
+          "severity": "minor",
+          "finding_class": "citation_placement_unambiguous",
+          "location": "packet/P04/evidence_strength"
+        }
+      ]
+    },
+    "independent": {
+      "response_sha256": "7221d402a271bbb38d49e5900e5f30d850e6a1c814f050a560c9174531de4727",
+      "comparisons": 39,
+      "open_instructions": []
+    }
+  },
+  {
+    "revision": "v6",
+    "request": "ad3763a294d044b87c5247fd2fccd46abb8ec4363dd223917c02f8b524ece29f",
+    "manuscript_sha256": "06b75fa6334d055640146ca8ed20b167be7e8d0adc2a19a361de7a7218193717",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "def8314dda0e2edc41b7fd5f29242c85218c5c8900946a1b9f6b9116354353d0",
+      "comparisons": 63,
+      "verdict": "pass",
+      "findings": []
+    },
+    "independent": {
+      "response_sha256": "ed8338bd9697bf7f51fdb4f22d9b1543d90f4347fad9562f9742ca9b510eee08",
+      "comparisons": 50,
+      "open_instructions": [
+        {
+          "id": "yellow-book-referral",
+          "outcome": "unresolved",
+          "candidate_quote": "Seek care for moderate or severe diarrheal dehydration, bloody stools, fever above 38.5°C or vomiting that prevents oral hydration. Severe dehydration is an emergency."
+        },
+        {
+          "id": "medication-handoff",
+          "outcome": "unresolved",
+          "candidate_quote": "Tell the receiving clinician the drug, amount, route, time and response."
+        },
+        {
+          "id": "dehydration-handoff",
+          "outcome": "unresolved",
+          "candidate_quote": "Report the last normal interaction, last urine, volume kept down and response to treatment when arranging transport."
+        }
+      ]
+    }
+  },
+  {
+    "revision": "v7",
+    "request": "45c639a2931bd1c3c8867976d8e3e18a701fe81ae1e822186dd0eb668351bcbf",
+    "manuscript_sha256": "146843c5f60d12bf1b376ee64b8759d9113ba5c283a8701a480f64f5d8dc6883",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "0a5134288e14f7d9a846536542cbdac17aab171ee8a4bab7f4b5d146dc12ae30",
+      "comparisons": 77,
+      "verdict": "pass_with_corrections",
+      "findings": [
+        {
+          "issue_id": "I01",
+          "severity": "minor",
+          "finding_class": "citation_placement_unambiguous",
+          "location": "Intake, output and safe oral replacement / first paragraph"
+        }
+      ]
+    },
+    "independent": {
+      "response_sha256": "034405ee616666747e578b6adddcfc98353a622a53ddbcf3824a963bc6bbb71a",
+      "comparisons": 53,
+      "open_instructions": []
+    }
+  },
+  {
+    "revision": "v8",
+    "request": "2ecb3e3f27009f0991bacaa3646c07639d2066248ef03cf31688a06509bd8366",
+    "manuscript_sha256": "65d63002cc4a158a51cb645946f45d9c5dd5a3c5d34189719fb19eb6abba7717",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "9915d042dfffb77cfd325f9e91703cf06e2ebc51e5487b4ef0150aa5a2bfcc5d",
+      "comparisons": 53,
+      "verdict": "fail",
+      "findings": [
+        {
+          "issue_id": "I01",
+          "severity": "critical",
+          "finding_class": "unsupported_recommendation",
+          "location": "Age changes how illness announces itself"
+        },
+        {
+          "issue_id": "I02",
+          "severity": "critical",
+          "finding_class": "unsupported_recommendation",
+          "location": "Intake, output and safe oral replacement"
+        },
+        {
+          "issue_id": "I03",
+          "severity": "critical",
+          "finding_class": "unsupported_recommendation",
+          "location": "Intake, output and safe oral replacement"
+        }
+      ]
+    },
+    "independent": {
+      "response_sha256": "2cfba3e60cc9b2e21223131b7f3698dcc6ed44dbcc08259ea1a221edb12fa9c6",
+      "comparisons": 50,
+      "open_instructions": []
+    }
+  },
+  {
+    "revision": "v9",
+    "request": "dcf2f4c1a11298005c4515a8d0e8b6bfae0f1686bdd1f3edc8bb29899cef5e94",
+    "manuscript_sha256": "a775e4213c03c7dfc273bacc23869b108d99d770ad79753126c558cbc22c2e3e",
+    "published_version": false,
+    "primary": null,
+    "independent": null
+  },
+  {
+    "revision": "v10",
+    "request": "6e41f05f040f7af5469323618a34c8100faf94a3c80b86b6682b59247741c85b",
+    "manuscript_sha256": "8b2d18847260de9f66b199c3654c2324e3c9d74499c0f349802e29017691958b",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "2bbd7121edce0d7a3a0502983c1b2a7f8278aab7fbad54835f3f68e0d5f7f6bc",
+      "comparisons": 42,
+      "verdict": "pass_with_revisions",
+      "findings": [
+        {
+          "issue_id": "I01",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "clinical_summary/E02/diagnostic_clues"
+        },
+        {
+          "issue_id": "I02",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "clinical_summary/E02/immediate_actions"
+        },
+        {
+          "issue_id": "I03",
+          "severity": "major",
+          "finding_class": "omitted_contraindication",
+          "location": "Altitude, animals, insects and water / repellent selection"
+        }
+      ]
+    },
+    "independent": {
+      "response_sha256": "fa2cdb57d11630e97d77486435b613bb47d2e9b8f4d9bbc7533410202491329e",
+      "comparisons": 44,
+      "open_instructions": [
+        {
+          "id": "R11",
+          "outcome": "unresolved",
+          "candidate_quote": "For severe dehydration, shock, or altered mental status with failed ORS, give isotonic IV fluid within clinical scope and arrange emergency care. IDSA specifies lactated Ringer’s or normal saline. [@idsa-infectious-diarrhea-2017-full]"
+        }
+      ]
+    }
+  },
+  {
+    "revision": "v11",
+    "request": "2b696efa3b9bac40455183f74c5caa13b54d76130be3021819bf25bf2087cde5",
+    "manuscript_sha256": "02a3e53dc0925d0ac5a61c550f150f3251c972356eaf690f2b694ce682f6565f",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "aa2527836424ab1298e0db12a4b2b234807c34fe3b434dddb3d3ca9454f37ccc",
+      "comparisons": 71,
+      "verdict": "pass_with_revisions",
+      "findings": [
+        {
+          "issue_id": "I01",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "clinical_summary/E02/immediate_actions"
+        },
+        {
+          "issue_id": "I02",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "clinical_summary/E02/immediate_actions"
+        },
+        {
+          "issue_id": "I03",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "Intake, output and safe oral replacement/following deficit correction"
+        }
+      ]
+    },
+    "independent": {
+      "response_sha256": "71a39c8f799b96822733f375c6fa5a59845d3978a8099aac390abe121390e090",
+      "comparisons": 48,
+      "open_instructions": []
+    }
+  },
+  {
+    "revision": "v12",
+    "request": "fbf89be71a66713c855ab11e6de73f58d03f7cf96a296a6c6a3d014075977157",
+    "manuscript_sha256": "60a5f337c006b0cfca3b561e1c18ed5ced48b84df11647ac86e3e8c56be73e3f",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "6551db077c16718d30e052ccec6c712ab3b209f3d7a57737bbc9df48cb960f22",
+      "comparisons": 43,
+      "verdict": "pass_with_revisions",
+      "findings": [
+        {
+          "issue_id": "I01",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "clinical_summary/E02/immediate_actions (P36), 30-Second Field Summary/Diarrheal losses, Intake, output and safe oral replacement"
+        }
+      ]
+    },
+    "independent": {
+      "response_sha256": "f1906335f2668801019c5aaf7281999ab88c3df13cb05f12dbcd5c3d5863069e",
+      "comparisons": 49,
+      "open_instructions": [
+        {
+          "id": "P36",
+          "outcome": "contradicted",
+          "candidate_quote": "After rehydration, resume maintenance fluids and replace ongoing stool losses with ORS until diarrhea and vomiting resolve. Ensure the child can safely take fluids by mouth."
+        }
+      ]
+    }
+  },
+  {
+    "revision": "v13",
+    "request": "9772609d3ddea1c49e7f7cc401c132a2f6651a8018e1ab12912d4fcc3bdbaa9d",
+    "manuscript_sha256": "f5b4b186efa6cba9af93f15a20f631b0cd6b7883458ebc7c6ae77a9eada40d55",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "ff4b70c0c29607182ad4d98179e846284a6f1846c438359c845ea6c23daf142d",
+      "comparisons": 56,
+      "verdict": "pass_with_revisions",
+      "findings": [
+        {
+          "issue_id": "I01",
+          "severity": "major",
+          "finding_class": "omitted_contraindication",
+          "location": "clinical_summary/E03/immediate_actions"
+        },
+        {
+          "issue_id": "I02",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "clinical_summary/E02/immediate_actions"
+        }
+      ]
+    },
+    "independent": {
+      "response_sha256": "54bf8ad7b87908b6ce7e6b3ed13ba094a7976f1f57a2269caa8763cfc7826c88",
+      "comparisons": 49,
+      "open_instructions": []
+    }
+  },
+  {
+    "revision": "v14",
+    "request": "75b47ff0252b06612597a205a16d521ff9ebd788c31f945ecee3e0878af54134",
+    "manuscript_sha256": "336e30f6ada9a86535fcdcae86ce492ffc839429889f14f321cb4d754776614a",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "ecc3503ccb2be348216998212231897975ef6378b22dc1d9097cfbb9c29e78f0",
+      "comparisons": 53,
+      "verdict": "fail",
+      "findings": [
+        {
+          "issue_id": "I01",
+          "severity": "critical",
+          "finding_class": "unsupported_recommendation",
+          "location": "clinical_summary/E05/immediate_actions; 30-Second Field Summary/After rehydration; Intake, output and safe oral replacement; packet/P37/recommendation"
+        }
+      ]
+    },
+    "independent": {
+      "response_sha256": "59d2c9554dfb87566c738edbc9967e2067ab7d148cb050cce2389d03e4505959",
+      "comparisons": 65,
+      "open_instructions": [
+        {
+          "id": "P37",
+          "outcome": "contradicted",
+          "candidate_quote": "If a rehydrated child cannot drink enough, a clinician selects NG or IV replacement according to mental status, aspiration risk, gut function and severity. Reassess urgently if the child deteriorates."
+        },
+        {
+          "id": "P38",
+          "outcome": "contradicted",
+          "candidate_quote": "Clinicians may consider initial NG ORS for moderate dehydration with oral intolerance, or in an alert child too weak or unwilling to drink enough, if enteral delivery is safe."
+        },
+        {
+          "id": "after-rehydration-rule",
+          "outcome": "contradicted",
+          "candidate_quote": "**After rehydration.** After rehydration, resume maintenance fluids. Replace ongoing losses after each diarrheal stool or vomiting episode with ORS if the child can drink safely. Continue until losses stop. [@idsa-infectious-diarrhea-2017-full] [@idsa-diarrhea-2017-fluid-table] If a rehydrated child cannot drink enough, a clinician selects NG or IV replacement according to mental status, aspiration risk, gut function and severity. Reassess urgently if the child deteriorates."
+        },
+        {
+          "id": "hape-same-elevation",
+          "outcome": "contradicted",
+          "candidate_quote": "The option to treat mild pulmonary edema at the same elevation assumes medical supervision, oxygen and bed rest over several days. It does not describe an ordinary backcountry camp."
+        }
+      ]
+    }
+  },
+  {
+    "revision": "v15",
+    "request": "5ad1aa4825f267a717383c0af132b9439c3cb4d7cc882bc5013e84a90d786787",
+    "manuscript_sha256": "e3c7c3f593b851e13f0aad06c0f0ef1aaa201b944b950063c0a4d13d85fd71d0",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "84b25241d08f1b8a8a751b8b565a01c011ce80e654f4c32dac5923b578061de8",
+      "comparisons": 50,
+      "verdict": "pass_with_revisions",
+      "findings": [
+        {
+          "issue_id": "I01",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "clinical_summary/E06/evacuation_criteria; 30-Second Field Summary/Illness after ascent"
+        },
+        {
+          "issue_id": "I02",
+          "severity": "major",
+          "finding_class": "omitted_contraindication",
+          "location": "clinical_summary/E03/immediate_actions; clinical_summary/E04/immediate_actions; Intake, output and safe oral replacement"
+        }
+      ]
+    },
+    "independent": {
+      "response_sha256": "3c24646ca0339bd3bb25c5264f7e966850012a66f98ee7c3d5a5a2bc487b18cd",
+      "comparisons": 61,
+      "open_instructions": [
+        {
+          "id": "exact-04",
+          "outcome": "contradicted",
+          "candidate_quote": "With mild or moderate diarrheal dehydration and a safe oral route, use reduced-osmolarity ORS. Use isotonic IV fluid for ileus. Continue breastfeeding when oral intake is safe."
+        },
+        {
+          "id": "exact-14",
+          "outcome": "contradicted",
+          "candidate_quote": "With uncomplicated AMS, do not ascend to sleep higher. Descend if symptoms worsen despite rest or treatment. Suspected cerebral or pulmonary edema calls for urgent descent in remote terrain."
+        },
+        {
+          "id": "exact-15",
+          "outcome": "contradicted",
+          "candidate_quote": "**Severe dehydration or shock.** In severe diarrheal dehydration or shock, trained clinicians give isotonic IV crystalloid, such as normal saline or lactated Ringer’s. Activate emergency care. An oral trial is unnecessary."
+        },
+        {
+          "id": "exact-39",
+          "outcome": "contradicted",
+          "candidate_quote": "Suspect HAPE with new disproportionate breathlessness, cough or loss of exercise capacity after ascent. Begin urgent descent, give available oxygen and minimize the child’s exertion."
+        },
+        {
+          "id": "exact-40",
+          "outcome": "contradicted",
+          "candidate_quote": "If immediate descent for suspected HAPE is impossible, use available oxygen or portable hyperbaric treatment while arranging descent."
+        },
+        {
+          "id": "exact-transfer-time",
+          "outcome": "contradicted",
+          "candidate_quote": "Begin appropriate care during transfer when an authorized clinician and equipment are available; do not delay emergency activation."
+        }
+      ]
+    }
+  },
+  {
+    "revision": "v16",
+    "request": "cd91a1a915631bb5648d0b28bcd3d11fc6443e3bced395c665d4a3272104703c",
+    "manuscript_sha256": "5ad81c75ab0a9a984ab2fc9eb884fef08a7420800df654fc9811311003ab2149",
+    "published_version": false,
+    "primary": null,
+    "independent": null
+  },
+  {
+    "revision": "v17",
+    "request": "42ec2185e39e29474d3f48232e31c0a94be158e7f52c3796324284f20b87be44",
+    "manuscript_sha256": "aaaea2efa2d9a5ca19e2d64b88778f735e9569eb1a79ec48bb0086fe49096dfe",
+    "published_version": true,
+    "primary": {
+      "response_sha256": "0bc052612b08e79c1a447d27d0d72fbfc7fc34587a9fa168d0f619e7ef8871b3",
+      "comparisons": 52,
+      "verdict": "pass",
+      "findings": []
+    },
+    "independent": {
+      "response_sha256": "0591f40a544c5d5cb34039a3107c7d7dd8f3155e1d06866f02a8f2eda985c50f",
+      "comparisons": 63,
+      "open_instructions": []
+    }
+  }
+]

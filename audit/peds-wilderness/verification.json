@@ -1,0 +1,21 @@
+{
+  "cost_usd": 0,
+  "criteria_evaluation": null,
+  "critical_errors": [],
+  "deterministic_overrides": [],
+  "guideline_currency_verified": true,
+  "issues": [],
+  "major_errors": [],
+  "minor_errors": [],
+  "model": "session reviewer",
+  "numeric_claims_verified": true,
+  "provider": "codex-session",
+  "publication_allowed": true,
+  "references_verified": true,
+  "request": "42ec2185e39e29474d3f48232e31c0a94be158e7f52c3796324284f20b87be44",
+  "response_sha256": "0bc052612b08e79c1a447d27d0d72fbfc7fc34587a9fa168d0f619e7ef8871b3",
+  "reviewer": "peds17-primary-whole-6b3a194",
+  "topic_id": "peds-wilderness",
+  "verdict": "pass",
+  "verification_matrix": null
+}

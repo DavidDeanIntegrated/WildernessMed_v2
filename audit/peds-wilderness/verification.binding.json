@@ -1,0 +1,15 @@
+{
+  "binding_kind": "direct_evaluation",
+  "candidate_bytes_sha256": "aaaea2efa2d9a5ca19e2d64b88778f735e9569eb1a79ec48bb0086fe49096dfe",
+  "candidate_identity_sha256": "daa92760f3c93fd653be7d9e9815ac64b0cbd7cf4c2c79abd9a4cfbfe65efc71",
+  "evaluation_input_sha256": "79ae41e207aad7658062f1d4ab9804b074aa38f355c393aaee1688e4c26c33b9",
+  "evaluation_run": "codex-local/42ec2185e39e29474d3f48232e31c0a94be158e7f52c3796324284f20b87be44/0bc052612b08e79c1a447d27d0d72fbfc7fc34587a9fa168d0f619e7ef8871b3/0591f40a544c5d5cb34039a3107c7d7dd8f3155e1d06866f02a8f2eda985c50f",
+  "evidence_packet_sha256": "e641da9af6487b3de4a67347a0b93bbc43e99f37c00e76b11fb02291a89550aa",
+  "record": "verification pair binding",
+  "schema_version": 2,
+  "source_binding_sha256": null,
+  "source_verification_sha256": null,
+  "topic_id": "peds-wilderness",
+  "verification_context_id": null,
+  "verification_sha256": "b1072f0cdab60dbcb87cc6dcc7fad56c1c36d533ac36b7642b054c4919b09f8a"
+}

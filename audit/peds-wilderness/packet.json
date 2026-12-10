@@ -1,0 +1,832 @@
+{
+  "topic_id": "peds-wilderness",
+  "generated_at": "2026-12-10T00:00:00-07:00",
+  "evidence_through": "2026-12-10",
+  "sources": [
+    {
+      "source_id": "rcuk-paediatric-life-support-2025",
+      "type": "Resuscitation Council UK paediatric life support guideline",
+      "evidence_tier": 1,
+      "note": "Paediatric life support"
+    },
+    {
+      "source_id": "cdc-yellow-book-infants-children",
+      "type": "CDC Yellow Book",
+      "evidence_tier": 2,
+      "note": "Traveling Safely with Infants and Children"
+    },
+    {
+      "source_id": "cdc-high-altitude-travel-2026",
+      "type": "CDC Yellow Book",
+      "evidence_tier": 2,
+      "note": "High-Altitude Travel and Altitude Illness"
+    },
+    {
+      "source_id": "idsa-infectious-diarrhea-2017-full",
+      "type": "IDSA clinical practice guideline",
+      "evidence_tier": 1,
+      "note": "2017 IDSA Clinical Practice Guidelines for the Diagnosis and Management of Infectious Diarrhea, full society text"
+    },
+    {
+      "source_id": "cdc-travel-health-kits-2026",
+      "type": "CDC Yellow Book",
+      "evidence_tier": 2,
+      "note": "Travel Health Kits"
+    },
+    {
+      "source_id": "cdc-traveling-with-children-caregivers",
+      "type": "CDC Travelers’ Health caregiver guidance",
+      "evidence_tier": 2,
+      "note": "Traveling with Children, CDC Travelers’ Health: caregiver advice on diarrhea"
+    },
+    {
+      "source_id": "who-bec-abcde",
+      "type": "WHO/ICRC Basic Emergency Care, ABCDE teaching module",
+      "evidence_tier": 2,
+      "note": "WHO–ICRC Basic Emergency Care: ABCDE and SAMPLE history approach"
+    },
+    {
+      "source_id": "idsa-diarrhea-2017-fluid-table",
+      "type": "IDSA guideline, published fluid table",
+      "evidence_tier": 1,
+      "note": "IDSA infectious diarrhea guideline, Table 7, fluid and nutritional management of diarrhea (journal page e70)"
+    }
+  ],
+  "claims": [
+    {
+      "id": "P01",
+      "category": "evacuation",
+      "claim": "Look first at behavior, breathing and body color. Get immediate medical help for signs of critical illness. Assess airway, breathing, circulation, disability and exposure and treat threats as found.",
+      "source_ids": [
+        "rcuk-paediatric-life-support-2025"
+      ],
+      "evidence_strength": "Early recognition, BBB tool and initial ABCDE assessment",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "rcuk-paediatric-life-support-2025"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P02",
+      "category": "prevention",
+      "claim": "Ask the caregiver what is different from usual and, in an emergency, for the child’s weight. If unknown, use a length-based method, ideally adjusted for body habitus.",
+      "source_ids": [
+        "rcuk-paediatric-life-support-2025"
+      ],
+      "evidence_strength": "Weight estimation; initial assessment",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "rcuk-paediatric-life-support-2025"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P03",
+      "category": "evacuation",
+      "claim": "Arrange urgent help for a child who is difficult to rouse, breathing ineffectively or poorly perfused. Reassess after intervention. A normal blood pressure can accompany compensated shock.",
+      "source_ids": [
+        "rcuk-paediatric-life-support-2025"
+      ],
+      "evidence_strength": "Early recognition and Table 2, respiratory and circulatory failure",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "rcuk-paediatric-life-support-2025"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P04",
+      "category": "treatment",
+      "claim": "For mild or moderate diarrheal dehydration, use reduced-osmolarity ORS first when it can be taken safely and tolerated. Choose isotonic IV fluid for ileus. Continue breastfeeding when safe.",
+      "source_ids": [
+        "idsa-infectious-diarrhea-2017-full"
+      ],
+      "evidence_strength": "Recommendations 39 (reduced-osmolarity ORS), 41 (IV fluid for ileus), 42 (transition from IV to oral) and 45 (breastfeeding)",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "idsa-infectious-diarrhea-2017-full"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P05",
+      "category": "evacuation",
+      "claim": "Seek medical care for bloody diarrhea, moderate or severe dehydration, or vomiting that prevents oral hydration. Severe dehydration is an emergency.",
+      "source_ids": [
+        "cdc-yellow-book-infants-children"
+      ],
+      "evidence_strength": "Fluid and nutrition management",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-yellow-book-infants-children"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P06",
+      "category": "prevention",
+      "claim": "After ascent, altered appetite, sleep, play or behavior can signal altitude illness in a preverbal child. Prefer gradual ascent.",
+      "source_ids": [
+        "cdc-yellow-book-infants-children"
+      ],
+      "evidence_strength": "Altitude illness and acute mountain sickness",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-yellow-book-infants-children"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P07",
+      "category": "prevention",
+      "claim": "When infants and toddlers are near water, keep an adult who can swim within arm’s reach. Supervise older swimmers closely without distraction.",
+      "source_ids": [
+        "cdc-yellow-book-infants-children"
+      ],
+      "evidence_strength": "Water-related injuries and drowning",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-yellow-book-infants-children"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P08",
+      "category": "prevention",
+      "claim": "Fever or flu-like symptoms after travel in a malaria-risk area warrant prompt assessment and access to malaria testing. Select prophylaxis for the destination and the child’s age and weight.",
+      "source_ids": [
+        "cdc-yellow-book-infants-children"
+      ],
+      "evidence_strength": "Malaria prevention and recognition",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-yellow-book-infants-children"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P09",
+      "category": "evacuation",
+      "claim": "For mammal bites or scratches, obtain prompt medical assessment for rabies post-exposure prophylaxis, tetanus prevention and wound care.",
+      "source_ids": [
+        "cdc-yellow-book-infants-children"
+      ],
+      "evidence_strength": "Animal exposures and rabies",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-yellow-book-infants-children"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P10",
+      "category": "prevention",
+      "claim": "Use an appropriate restraint for the child’s height, weight and age on vehicle journeys and arrange a suitable seat before departure.",
+      "source_ids": [
+        "cdc-yellow-book-infants-children"
+      ],
+      "evidence_strength": "Motor vehicle-related injuries",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-yellow-book-infants-children"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P11",
+      "category": "prevention",
+      "claim": "Use screened accommodation or mosquito netting, long clothing as conditions allow and correctly labeled repellent. Permethrin belongs on gear or fabric, never on skin.",
+      "source_ids": [
+        "cdc-yellow-book-infants-children"
+      ],
+      "evidence_strength": "Personal protective measures and repellent use",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-yellow-book-infants-children"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P12",
+      "category": "prevention",
+      "claim": "Plan appropriate medication delivery supplies and safety equipment for a child’s travel kit.",
+      "source_ids": [
+        "cdc-travel-health-kits-2026"
+      ],
+      "evidence_strength": "Personal travel health kit and items for children",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-travel-health-kits-2026"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P13",
+      "category": "prevention",
+      "claim": "Check a drug’s pediatric weight basis, maximum, formulation and local guidance. In high-BMI children RCUK generally uses ideal weight for most resuscitation drugs and individual exceptions matter.",
+      "source_ids": [
+        "rcuk-paediatric-life-support-2025"
+      ],
+      "evidence_strength": "Weight estimation and dosing",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "rcuk-paediatric-life-support-2025"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P14",
+      "category": "evacuation",
+      "claim": "With uncomplicated AMS, do not ascend to sleep higher. Descend if symptoms worsen despite rest or treatment at the same elevation. New neurologic or pulmonary findings need separate assessment.",
+      "source_ids": [
+        "cdc-high-altitude-travel-2026"
+      ],
+      "evidence_strength": "AMS prevention and treatment; treatment of remote HACE and HAPE",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-high-altitude-travel-2026"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "P15",
+      "category": "treatment",
+      "claim": "For severe diarrheal dehydration or hypovolemic shock from diarrheal losses, trained clinicians give isotonic IV crystalloid. Activate emergency care. An oral trial is unnecessary.",
+      "source_ids": [
+        "idsa-infectious-diarrhea-2017-full",
+        "idsa-diarrhea-2017-fluid-table"
+      ],
+      "evidence_strength": "IDSA recommendations 41–42 and Table 7, severe dehydration, pediatric rehydration therapy",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "idsa-infectious-diarrhea-2017-full",
+        "idsa-diarrhea-2017-fluid-table"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P16",
+      "category": "prevention",
+      "claim": "Wash bite and scratch wounds as soon as possible with soap and water, or povidone-iodine if available, for at least 20 minutes.",
+      "source_ids": [
+        "cdc-yellow-book-infants-children"
+      ],
+      "evidence_strength": "Animal exposures and rabies",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-yellow-book-infants-children"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P17",
+      "category": "prevention",
+      "claim": "Children and weak swimmers should wear a lifejacket whenever boating. Consider bringing suitable devices if unavailable at the destination.",
+      "source_ids": [
+        "cdc-yellow-book-infants-children"
+      ],
+      "evidence_strength": "Water activities",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-yellow-book-infants-children"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P18",
+      "category": "diagnosis",
+      "claim": "For a critically ill or severely injured child, check blood glucose during assessment of disability when measurement is available.",
+      "source_ids": [
+        "rcuk-paediatric-life-support-2025"
+      ],
+      "evidence_strength": "Disability in the ABCDE assessment",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P19",
+      "category": "prevention",
+      "claim": "For children with specific chronic conditions, have an emergency plan for sudden deterioration. Ensure caregivers know the plan and have training in initial lifesaving procedures.",
+      "source_ids": [
+        "rcuk-paediatric-life-support-2025"
+      ],
+      "evidence_strength": "Individualized management plans and caregiver involvement",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "rcuk-paediatric-life-support-2025"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P20",
+      "category": "evacuation",
+      "claim": "Suspect HACE after ascent when neurologic function or mental status deteriorates. In a remote setting, initiate descent as soon as safely feasible while summoning help and supporting vital functions.",
+      "source_ids": [
+        "cdc-high-altitude-travel-2026"
+      ],
+      "evidence_strength": "High-altitude cerebral edema, treatment",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-high-altitude-travel-2026"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "P21",
+      "category": "prevention",
+      "claim": "Mix oral rehydration salts with the amount of safe water specified on the packet.",
+      "source_ids": [
+        "cdc-yellow-book-infants-children"
+      ],
+      "evidence_strength": "Diarrhea and dehydration, oral rehydration salts",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-yellow-book-infants-children"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P22",
+      "category": "prevention",
+      "claim": "Pack usual and prescribed emergency medicines for the child’s condition and suitable delivery supplies.",
+      "source_ids": [
+        "cdc-travel-health-kits-2026"
+      ],
+      "evidence_strength": "Travel health kit and Table 1.9.1, personal medications",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-travel-health-kits-2026"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P23",
+      "category": "evacuation",
+      "claim": "CDC advises caregivers to get immediate medical attention for a child with diarrhea and any fever, bloody stools or apparent dehydration.",
+      "source_ids": [
+        "cdc-traveling-with-children-caregivers"
+      ],
+      "evidence_strength": "Caregiver advice on diarrhea",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-traveling-with-children-caregivers"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P24",
+      "category": "treatment",
+      "claim": "With remote HACE, use available oxygen and dexamethasone during descent within scope. If descent is not feasible, give dexamethasone with either oxygen or portable hyperbaric treatment, as available.",
+      "source_ids": [
+        "cdc-high-altitude-travel-2026"
+      ],
+      "evidence_strength": "High-altitude cerebral edema, Treatment",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-high-altitude-travel-2026"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "P25",
+      "category": "treatment",
+      "claim": "In severe dehydration continue IV fluid until pulse, perfusion and mental status normalize and the child is awake without aspiration risk or ileus. ORS may then replace the remaining deficit.",
+      "source_ids": [
+        "idsa-infectious-diarrhea-2017-full"
+      ],
+      "evidence_strength": "Recommendation 42",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "idsa-infectious-diarrhea-2017-full"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P26",
+      "category": "evacuation",
+      "claim": "Seek medical care for diarrhea with fever above 38.5°C. The clinician text is ambiguous at exactly 38.5°C. CDC separately advises caregivers to seek immediate care for any fever with diarrhea.",
+      "source_ids": [
+        "cdc-yellow-book-infants-children",
+        "cdc-traveling-with-children-caregivers"
+      ],
+      "evidence_strength": "CDC Yellow Book, Fluid and nutrition management; CDC Travelers’ Health caregiver advice on diarrhea",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-yellow-book-infants-children",
+        "cdc-traveling-with-children-caregivers"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P27",
+      "category": "evacuation",
+      "claim": "At handover convey relevant history and examination findings, interventions already given, the plan and outstanding concerns.",
+      "source_ids": [
+        "who-bec-abcde"
+      ],
+      "evidence_strength": "ABCDE teaching module, A good handover includes",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "who-bec-abcde"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P28",
+      "category": "prevention",
+      "claim": "Before departure review routine immunizations, including catch-up needs, and assess itinerary-specific vaccine indications with the child’s clinician.",
+      "source_ids": [
+        "cdc-yellow-book-infants-children"
+      ],
+      "evidence_strength": "Pre-travel preparation, Box 6.3.1",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-yellow-book-infants-children"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P29",
+      "category": "treatment",
+      "claim": "Older infants and children already receiving semisolids or solid foods can continue their usual age-appropriate diet as tolerated during diarrhea. Avoid excess simple sugars that can worsen osmotic losses.",
+      "source_ids": [
+        "cdc-yellow-book-infants-children"
+      ],
+      "evidence_strength": "Diarrhea and dehydration, Fluid and nutrition management",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-yellow-book-infants-children"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P30",
+      "category": "treatment",
+      "claim": "Severe diarrheal dehydration is an emergency that usually requires fluid by intravenous or intraosseous access. Arrange emergency care and use the route appropriate to provider training and equipment.",
+      "source_ids": [
+        "cdc-yellow-book-infants-children"
+      ],
+      "evidence_strength": "Diarrhea and dehydration, Fluid and nutrition management",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-yellow-book-infants-children"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P31",
+      "category": "prevention",
+      "claim": "An adult should put repellent on their own hands before applying it to a child’s face. Avoid the child’s hands, eyes, mouth, cuts and irritated skin.",
+      "source_ids": [
+        "cdc-traveling-with-children-caregivers"
+      ],
+      "evidence_strength": "Bug bites, instructions for applying repellent to children",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-traveling-with-children-caregivers"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P32",
+      "category": "prevention",
+      "claim": "Do not use oil of lemon eucalyptus or para-menthane-diol (PMD) on a child younger than 3 years.",
+      "source_ids": [
+        "cdc-traveling-with-children-caregivers"
+      ],
+      "evidence_strength": "Bug bites, age restriction for OLE and PMD",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-traveling-with-children-caregivers"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P33",
+      "category": "treatment",
+      "claim": "If a child cannot protect the airway, withhold oral fluid and get emergency help. Trained clinicians use a safe parenteral route for dehydration. Do not try oral fluids in an obtunded child.",
+      "source_ids": [
+        "idsa-infectious-diarrhea-2017-full"
+      ],
+      "evidence_strength": "Recommendations 40–42, mental status, aspiration risk and transition to oral fluids",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "idsa-infectious-diarrhea-2017-full"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P34",
+      "category": "treatment",
+      "claim": "In known hyponatremia with edema, the IDSA table’s general assurance about oral rehydration does not apply. Seek individualized clinical guidance.",
+      "source_ids": [
+        "idsa-diarrhea-2017-fluid-table"
+      ],
+      "evidence_strength": "Table 7, footnote on low-osmolarity ORS in dysnatremia",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "idsa-diarrhea-2017-fluid-table"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P35",
+      "category": "treatment",
+      "claim": "In shock, limit IV access efforts to 5 minutes or 2 attempts. Trained clinicians use IO rescue access if IV fails or the chance of successful IV access is minimal.",
+      "source_ids": [
+        "rcuk-paediatric-life-support-2025"
+      ],
+      "evidence_strength": "Management of the seriously ill child, Circulation, vascular access in shock",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "rcuk-paediatric-life-support-2025"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P36",
+      "category": "treatment",
+      "claim": "After rehydration, resume maintenance fluids. Replace ongoing losses after each diarrheal stool or vomiting episode with ORS if the child can drink safely. Continue until losses stop.",
+      "source_ids": [
+        "idsa-infectious-diarrhea-2017-full",
+        "idsa-diarrhea-2017-fluid-table"
+      ],
+      "evidence_strength": "Recommendation 43, maintenance and ongoing stool losses; Table 7, replacement of losses during maintenance, vomiting episodes",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "idsa-infectious-diarrhea-2017-full",
+        "idsa-diarrhea-2017-fluid-table"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P37",
+      "category": "treatment",
+      "claim": "After severe dehydration, if the child cannot drink during maintenance, IDSA Table 7 lists NG or IV replacement. Choose within clinical scope according to gut function and airway safety.",
+      "source_ids": [
+        "idsa-diarrhea-2017-fluid-table",
+        "idsa-infectious-diarrhea-2017-full"
+      ],
+      "evidence_strength": "Table 7, replacement of losses during maintenance; recommendations 40–42, selection of NG or IV route",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "idsa-diarrhea-2017-fluid-table",
+        "idsa-infectious-diarrhea-2017-full"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P38",
+      "category": "treatment",
+      "claim": "Consider initial NG ORS for moderate dehydration with oral intolerance, or for a child with normal mental status too weak or unwilling to drink adequately. Enteral delivery must be safe.",
+      "source_ids": [
+        "idsa-infectious-diarrhea-2017-full"
+      ],
+      "evidence_strength": "Recommendation 40, initial NG rehydration; recommendations 41–42, shock, ileus and aspiration risk",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "idsa-infectious-diarrhea-2017-full"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P39",
+      "category": "evacuation",
+      "claim": "After ascent, disproportionate dyspnea, cough or reduced exercise capacity can suggest HAPE. In remote terrain, usually begin urgent descent, give available oxygen and minimize exertion.",
+      "source_ids": [
+        "cdc-high-altitude-travel-2026"
+      ],
+      "evidence_strength": "High-altitude pulmonary edema, Diagnosis and Treatment",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-high-altitude-travel-2026"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "P40",
+      "category": "treatment",
+      "claim": "When descent for suspected HAPE is indicated but cannot begin immediately, use available oxygen or portable hyperbaric treatment while arranging descent.",
+      "source_ids": [
+        "cdc-high-altitude-travel-2026"
+      ],
+      "evidence_strength": "High-altitude pulmonary edema, Treatment",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-high-altitude-travel-2026"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "P41",
+      "category": "treatment",
+      "claim": "In mild HAPE with access to sustained oxygen, CDC says some patients may recover at the same elevation with oxygen over 2–4 days and bed rest. An altitude clinic or hospital is an example.",
+      "source_ids": [
+        "cdc-high-altitude-travel-2026"
+      ],
+      "evidence_strength": "High-altitude pulmonary edema, Treatment, mild HAPE with access to oxygen",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-high-altitude-travel-2026"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "P42",
+      "category": "treatment",
+      "claim": "For altered mentation with failed ORS, give isotonic IV fluid within scope. Do not try ORS with an unsafe airway. Severe diarrheal dehydration, shock from fluid loss or ileus also warrants IV.",
+      "source_ids": [
+        "idsa-infectious-diarrhea-2017-full"
+      ],
+      "evidence_strength": "Recommendation 41, isotonic IV fluids; recommendation 42, safe transition to oral rehydration",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "idsa-infectious-diarrhea-2017-full"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P43",
+      "category": "treatment",
+      "claim": "In a child with ketonemia and poor ORS tolerance, initial IV hydration may help the child tolerate ORS. Reassess intake and hydration during treatment.",
+      "source_ids": [
+        "idsa-infectious-diarrhea-2017-full"
+      ],
+      "evidence_strength": "Recommendation 41, initial IV hydration may enable tolerance of oral rehydration in ketonemia",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "idsa-infectious-diarrhea-2017-full"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P44",
+      "category": "treatment",
+      "claim": "Treat life threats as soon as they are recognized within the responder’s scope. Activate emergency help early and continue treatment and reassessment through transfer.",
+      "source_ids": [
+        "rcuk-paediatric-life-support-2025"
+      ],
+      "evidence_strength": "Recognition of critical illness, ABCDE approach and early intervention",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "rcuk-paediatric-life-support-2025"
+      ],
+      "wilderness_specific": false
+    }
+  ],
+  "numeric_claims": [
+    {
+      "claim_id": "N01",
+      "type": "temperature",
+      "statement": "Seek medical care for diarrhea with fever above 38.5°C. The clinician text is ambiguous at exactly 38.5°C. CDC separately advises caregivers to seek immediate care for any fever with diarrhea.",
+      "source_ids": [
+        "cdc-yellow-book-infants-children",
+        "cdc-traveling-with-children-caregivers"
+      ],
+      "source_location": "CDC Yellow Book, Fluid and nutrition management; CDC Travelers’ Health caregiver advice on diarrhea",
+      "value": "38.5",
+      "unit": "°C",
+      "indication": "Above the stated Celsius value the clinician source clearly advises medical care. Its two unit expressions do not resolve equality consistently. The caregiver guidance separately covers any fever.",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-yellow-book-infants-children",
+        "cdc-traveling-with-children-caregivers"
+      ],
+      "verified": false
+    },
+    {
+      "claim_id": "N02",
+      "type": "duration",
+      "statement": "Wash bite and scratch wounds as soon as possible with soap and water, or povidone-iodine if available, for at least 20 minutes.",
+      "source_ids": [
+        "cdc-yellow-book-infants-children"
+      ],
+      "source_location": "Animal exposures and rabies",
+      "value": "20",
+      "unit": "minutes",
+      "indication": "minimum CDC pediatric travel bite and scratch wound cleansing duration",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-yellow-book-infants-children"
+      ],
+      "verified": false
+    },
+    {
+      "claim_id": "N03",
+      "type": "other",
+      "statement": "Do not use oil of lemon eucalyptus or para-menthane-diol (PMD) on a child younger than 3 years.",
+      "source_ids": [
+        "cdc-traveling-with-children-caregivers"
+      ],
+      "source_location": "Bug bites, age restriction for OLE and PMD",
+      "value": "3",
+      "unit": "years",
+      "indication": "children below this age must not receive OLE or PMD repellent",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-traveling-with-children-caregivers"
+      ],
+      "verified": false
+    },
+    {
+      "claim_id": "N04",
+      "type": "timing_criterion",
+      "statement": "In shock, limit IV access efforts to 5 minutes or 2 attempts. Trained clinicians use IO rescue access if IV fails or the chance of successful IV access is minimal.",
+      "source_ids": [
+        "rcuk-paediatric-life-support-2025"
+      ],
+      "source_location": "Management of the seriously ill child, Circulation, vascular access in shock",
+      "value": "5",
+      "unit": "minutes",
+      "indication": "RCUK limit on time spent obtaining IV access in pediatric shock",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "rcuk-paediatric-life-support-2025"
+      ],
+      "verified": false
+    },
+    {
+      "claim_id": "N05",
+      "type": "other",
+      "statement": "In shock, limit IV access efforts to 5 minutes or 2 attempts. Trained clinicians use IO rescue access if IV fails or the chance of successful IV access is minimal.",
+      "source_ids": [
+        "rcuk-paediatric-life-support-2025"
+      ],
+      "source_location": "Management of the seriously ill child, Circulation, vascular access in shock",
+      "value": "2",
+      "unit": "attempts",
+      "indication": "RCUK limit on IV attempts in pediatric shock",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "rcuk-paediatric-life-support-2025"
+      ],
+      "verified": false
+    },
+    {
+      "claim_id": "N06",
+      "type": "duration",
+      "statement": "In mild HAPE with access to sustained oxygen, CDC says some patients may recover at the same elevation with oxygen over 2–4 days and bed rest. An altitude clinic or hospital is an example.",
+      "source_ids": [
+        "cdc-high-altitude-travel-2026"
+      ],
+      "source_location": "High-altitude pulmonary edema, Treatment, mild HAPE with access to oxygen",
+      "value": "2–4",
+      "unit": "days",
+      "indication": "possible oxygen treatment duration at current altitude for mild HAPE with sustained oxygen and bed rest",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-high-altitude-travel-2026"
+      ],
+      "verified": false
+    }
+  ],
+  "knowledge_gaps": [
+    "Age and development affect the history and normal vital signs. Emergency dosing must be checked for the specific indication, drug, weight basis, maximum, preparation and local protocol."
+  ]
+}

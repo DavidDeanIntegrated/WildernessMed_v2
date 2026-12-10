@@ -1,0 +1,1900 @@
+{
+  "request": "42ec2185e39e29474d3f48232e31c0a94be158e7f52c3796324284f20b87be44",
+  "reading": "76dc27e08420ef9c34decee59126bcc02f248f7d20b0c4fdbbd69aa3e34c9cf6",
+  "primary_response_sha256": "0bc052612b08e79c1a447d27d0d72fbfc7fc34587a9fa168d0f619e7ef8871b3",
+  "instruction_response_sha256": "0591f40a544c5d5cb34039a3107c7d7dd8f3155e1d06866f02a8f2eda985c50f",
+  "writer": "Codex author for second edition peds-wilderness",
+  "primary_reader": "peds17-primary-whole-6b3a194",
+  "independent_reader": "peds17_exact-7c8bfa5b-3fe8-47c7-9c29-8b6a55f2254c",
+  "frozen_file_sha256": {
+    "candidate.md": "aaaea2efa2d9a5ca19e2d64b88778f735e9569eb1a79ec48bb0086fe49096dfe",
+    "corpus.txt": "603c86dcf26032e6e79301a72d884ab883eb582a315504b4c48269b994f32419",
+    "input.md": "79ae41e207aad7658062f1d4ab9804b074aa38f355c393aaee1688e4c26c33b9",
+    "instructions.md": "6c446e0f1c2269f1b5beebee6b4f616dceb3159ef81d4e7790453a1d725e7ceb",
+    "packet.json": "e641da9af6487b3de4a67347a0b93bbc43e99f37c00e76b11fb02291a89550aa",
+    "response-schema.json": "33014aec539dd53b86af397c0c8c48aec38449ea9bb06bc2b98dd289c0351c65",
+    "review.json": "6206835afc76fcf5ea40b9132d157e65224a59ba81023f368bec2e8796e89c59"
+  },
+  "sections_examined": [
+    "S01",
+    "S02",
+    "S03",
+    "S04",
+    "S05",
+    "S06",
+    "S07",
+    "S08"
+  ],
+  "primary": [
+    {
+      "candidate_quote": "    - text: Look first at behavior, breathing and body color. Get immediate medical\n        help for signs of critical illness. Assess airway, breathing, circulation,\n        disability and exposure and treat threats as found.",
+      "outcome": "supported",
+      "reason": "RCUK 2025, Key points and caregiver BBB box (line 250). A change in alertness or breathing calls for immediate help and structured ABCDE; the three-part look does not replace treatment. E01 faithfully renders P01.",
+      "section": "S01",
+      "challenge": "P01. Compare the named issuing source, patient, decision trigger and force of the wording.",
+      "sources": [
+        {
+          "source_id": "rcuk-paediatric-life-support-2025",
+          "passage_sha256": "53e78fa67c809c73f43841e8a14c0de2cd53c1f6cb8c8f76ca3686f54cba43c6"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Ask the caregiver what is different from usual and, in an emergency, for the child’s weight. If unknown, use a length-based method, ideally adjusted for body habitus.",
+      "outcome": "supported",
+      "reason": "RCUK initial assessment and weight section (223–228). Parent report if available, length corrected for habitus ideally otherwise. A verbal child with usual behavior and a previously interactive infant who now ignores the parent warrant different concern. No age-only dosing formula is offered.",
+      "section": "S02",
+      "challenge": "P02. Compare the named issuing source, patient, decision trigger and force of the wording.",
+      "sources": [
+        {
+          "source_id": "rcuk-paediatric-life-support-2025",
+          "passage_sha256": "40b0f5cae110a81641a5b70ab50e046736a61b4f5685e34c398cf58e5d41388b"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Arrange urgent help for a child who is difficult to rouse, breathing ineffectively or poorly perfused. Reassess after intervention. A normal blood pressure can accompany compensated shock.",
+      "outcome": "supported",
+      "reason": "RCUK Table 2 lists normal pressure in compensated shock; paired children at the same pressure with normal versus poor perfusion differ in urgency. The BBB box also identifies reduced consciousness and irregular or ineffective breathing; call urgently and reassess.",
+      "section": "S02",
+      "challenge": "P03. Compare the named issuing source, patient, decision trigger and force of the wording.",
+      "sources": [
+        {
+          "source_id": "rcuk-paediatric-life-support-2025",
+          "passage_sha256": "5c8fbf5e1f1c15ff196b2c611ab662f4308db60c18948d64946aca064cc44a25"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Treat life threats as soon as they are recognized within the responder’s scope. Activate emergency help early and continue treatment and reassessment through transfer.",
+      "outcome": "supported",
+      "reason": "RCUK immediately treats threats and activates resources early, then reassesses after intervention. A threat identified before transport receives treatment immediately; recurrence in transit calls for reassessment. Application through transfer does not prescribe a before-versus-during departure sequence.",
+      "section": "S02",
+      "challenge": "P44. Compare the named issuing source, patient, decision trigger and force of the wording.",
+      "sources": [
+        {
+          "source_id": "rcuk-paediatric-life-support-2025",
+          "passage_sha256": "35098db0e008dec0755155c1b3e66671f44c6176f152b4c25a21bf32d02797d5"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "CDC advises caregivers to get immediate medical attention for a child with diarrhea and any fever, bloody stools or apparent dehydration.",
+      "outcome": "supported",
+      "reason": "CDC Travelers’ Health, Diarrhea. A caregiver with a febrile child with diarrhea seeks attention immediately, even below the clinician text’s numeric example. Any one of apparent dehydration, fever or blood suffices.",
+      "section": "S02",
+      "challenge": "P23. Compare the named issuing source, patient, decision trigger and force of the wording.",
+      "sources": [
+        {
+          "source_id": "cdc-traveling-with-children-caregivers",
+          "passage_sha256": "0b78f081c0c725a19f25cd90e1404feeedac8d5f34e45d4ecc0689633c732275"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Seek medical care for bloody diarrhea, moderate or severe dehydration, or vomiting that prevents oral hydration. Severe dehydration is an emergency.",
+      "outcome": "supported",
+      "reason": "CDC Yellow Book, Fluid and nutrition management. An infant still maintaining fluid intake and one vomiting persistently with inability to maintain hydration have different triggers. Bloody diarrhea and moderate/severe dehydration are independent triggers; severe dehydration is an emergency.",
+      "section": "S02",
+      "challenge": "P05. Compare the named issuing source, patient, decision trigger and force of the wording.",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-infants-children",
+          "passage_sha256": "9e5e1e618540ec99153ec7f7dc36fa732fa7991ef8203a6a8ddc25f29df97a04"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Seek medical care for diarrhea with fever above 38.5°C. The clinician text is ambiguous at exactly 38.5°C. CDC separately advises caregivers to seek immediate care for any fever with diarrhea.",
+      "outcome": "supported",
+      "reason": "CDC Yellow Book gives 38.5°C followed by >101.3°F. These are equivalent numbers with inconsistent equality notation. 38.6°C clearly qualifies, exactly 38.5°C cannot be uniquely resolved by this source. The chapter declares the ambiguity rather than inventing an exclusion at equality. N01/P26.",
+      "section": "S02",
+      "challenge": "P26. Compare the named issuing source, patient, decision trigger and force of the wording.",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-infants-children",
+          "passage_sha256": "9e5e1e618540ec99153ec7f7dc36fa732fa7991ef8203a6a8ddc25f29df97a04"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Seek medical care for diarrhea with fever above 38.5°C. The clinician text is ambiguous at exactly 38.5°C. CDC separately advises caregivers to seek immediate care for any fever with diarrhea.",
+      "outcome": "supported",
+      "reason": "CDC caregiver publication specifies fever without a threshold. At 38.5°C or at a lower temperature that is fever, the caregiver still acts immediately. It does not adjudicate the typography of the clinician guideline or declare its replacement.",
+      "section": "S02",
+      "challenge": "P26. Compare the named issuing source, patient, decision trigger and force of the wording.",
+      "sources": [
+        {
+          "source_id": "cdc-traveling-with-children-caregivers",
+          "passage_sha256": "0b78f081c0c725a19f25cd90e1404feeedac8d5f34e45d4ecc0689633c732275"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For mild or moderate diarrheal dehydration, use reduced-osmolarity ORS first when it can be taken safely and tolerated. Choose isotonic IV fluid for ileus. Continue breastfeeding when safe.",
+      "outcome": "supported",
+      "reason": "IDSA recommendation 39, mild-to-moderate acute diarrheal dehydration. Tolerable oral intake supports reduced-osmolarity ORS even when diarrhea is profuse or accompanied by vomiting. Rec 41 separately names ileus for isotonic IV, and rec 45 (1142) continues breastfeeding.",
+      "section": "S02",
+      "challenge": "P04. Compare the named issuing source, patient, decision trigger and force of the wording.",
+      "sources": [
+        {
+          "source_id": "idsa-infectious-diarrhea-2017-full",
+          "passage_sha256": "f53edc5f8fe8879d16191634d367a6f7efe7a0c8bb2d654af735a63a18700277"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "In known hyponatremia with edema, the IDSA table’s general assurance about oral rehydration does not apply. Seek individualized clinical guidance.",
+      "outcome": "supported",
+      "reason": "IDSA Table 7 footnote, e70. Hyponatremia without edema is within its safety assurance, whereas hyponatremia plus edema is excepted. Seeking individualized guidance conveys the exception without inventing an absolute prohibition or replacement regimen.",
+      "section": "S02",
+      "challenge": "P34. Compare the named issuing source, patient, decision trigger and force of the wording.",
+      "sources": [
+        {
+          "source_id": "idsa-diarrhea-2017-fluid-table",
+          "passage_sha256": "a20d4ebb3ba283babc6ac72265dd3ed0a97605e2f308860ac53d9db5409ab16f"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Consider initial NG ORS for moderate dehydration with oral intolerance, or for a child with normal mental status too weak or unwilling to drink adequately. Enteral delivery must be safe.",
+      "outcome": "supported",
+      "reason": "IDSA recommendation 40 is weak and discretionary. Oral intolerance with moderate dehydration is one branch; a normal-mentation child too weak or refusing to drink adequately is independently eligible. A child who can take adequate fluid orally need not have an NG tube. Recs 41–42 supply the downstream IV/airway exceptions.",
+      "section": "S02",
+      "challenge": "P38. Compare the named issuing source, patient, decision trigger and force of the wording.",
+      "sources": [
+        {
+          "source_id": "idsa-infectious-diarrhea-2017-full",
+          "passage_sha256": "d12ac3ba5de4d89443d83d8e302c85d6e911813bcbab36cf17c9b374ee4720b6"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "In a child with ketonemia and poor ORS tolerance, initial IV hydration may help the child tolerate ORS. Reassess intake and hydration during treatment.",
+      "outcome": "supported",
+      "reason": "IDSA recommendation 41 calls initial IV hydration a possible aid for ORS tolerance in ketonemia (weak, low). Ketonemia with poor tolerance can lead to IV, whereas an oral-tolerant child is not automatically required to receive IV.",
+      "section": "S02",
+      "challenge": "P43. Compare the named issuing source, patient, decision trigger and force of the wording.",
+      "sources": [
+        {
+          "source_id": "idsa-infectious-diarrhea-2017-full",
+          "passage_sha256": "c6b5be3c097ad1ae3a3fca66928d138681543298064ceb0b456242a15ca8042f"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For severe diarrheal dehydration or hypovolemic shock from diarrheal losses, trained clinicians give isotonic IV crystalloid. Activate emergency care. An oral trial is unnecessary.",
+      "outcome": "supported",
+      "reason": "IDSA recommendations 41–42. Severe dehydration or diarrheal hypovolemic shock independently indicates isotonic IV; there is no prior unsafe or unsuccessful oral trial required for the severely dehydrated child. Mild uncomplicated disease falls under rec 39.",
+      "section": "S02",
+      "challenge": "P15. Compare the named issuing source, patient, decision trigger and force of the wording.",
+      "sources": [
+        {
+          "source_id": "idsa-infectious-diarrhea-2017-full",
+          "passage_sha256": "e53cce67ec250d6512ac0ae25a603ae707cc647a65059ad320b8b094ef968a1a"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For severe diarrheal dehydration or hypovolemic shock from diarrheal losses, trained clinicians give isotonic IV crystalloid. Activate emergency care. An oral trial is unnecessary.",
+      "outcome": "supported",
+      "reason": "IDSA Table 7, severe dehydration, rehydration column, p e70. The instruction identifies the fluid class and route, without applying one bolus size to all infants; the same table individualizes boluses for malnourished infants.",
+      "section": "S02",
+      "challenge": "P15. Compare the named issuing source, patient, decision trigger and force of the wording.",
+      "sources": [
+        {
+          "source_id": "idsa-diarrhea-2017-fluid-table",
+          "passage_sha256": "ad8f72ce36a7877b62d798c4624e0a174027c0de09e9a27cd69972f46774aa03"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Severe diarrheal dehydration is an emergency that usually requires fluid by intravenous or intraosseous access. Arrange emergency care and use the route appropriate to provider training and equipment.",
+      "outcome": "supported",
+      "reason": "CDC pediatric Yellow Book explicitly calls severe dehydration an emergency and says IV or IO is usually necessary. This statement permits an appropriate parenteral route; RCUK supplies the shock-specific rescue-access criteria independently.",
+      "section": "S02",
+      "challenge": "P30. Compare the named issuing source, patient, decision trigger and force of the wording.",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-infants-children",
+          "passage_sha256": "9e5e1e618540ec99153ec7f7dc36fa732fa7991ef8203a6a8ddc25f29df97a04"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "If a child cannot protect the airway, withhold oral fluid and get emergency help. Trained clinicians use a safe parenteral route for dehydration. Do not try oral fluids in an obtunded child.",
+      "outcome": "supported",
+      "reason": "IDSA recommendation 42 requires wakefulness, absence of aspiration risk and absence of ileus for the IV-to-oral switch. Applying that to an obtunded child with an unsafe airway means withholding ORS and getting emergency help. An awake child drinking safely is different.",
+      "section": "S02",
+      "challenge": "P33. Compare the named issuing source, patient, decision trigger and force of the wording.",
+      "sources": [
+        {
+          "source_id": "idsa-infectious-diarrhea-2017-full",
+          "passage_sha256": "a13462dfcf7444210eaac4579f190226170c00f75caf0914955bd308ab2b2650"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "In shock, limit IV access efforts to 5 minutes or 2 attempts. Trained clinicians use IO rescue access if IV fails or the chance of successful IV access is minimal.",
+      "outcome": "supported",
+      "reason": "RCUK Circulation. N04/N05 are limits on an IV-access effort in shock. After two failed attempts by minute two, or at five minutes without access after one attempt, proceed to rescue access. Minimal anticipated IV success can justify immediate IO. There is no general dehydration-wide IO mandate.",
+      "section": "S02",
+      "challenge": "P35. Compare the named issuing source, patient, decision trigger and force of the wording.",
+      "sources": [
+        {
+          "source_id": "rcuk-paediatric-life-support-2025",
+          "passage_sha256": "14e69134f86112a7813a0f54ba5ca9fe0b23f73fafdffbc20c0e0831bf2b2878"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For altered mentation with failed ORS, give isotonic IV fluid within scope. Do not try ORS with an unsafe airway. Severe diarrheal dehydration, shock from fluid loss or ileus also warrants IV.",
+      "outcome": "supported",
+      "reason": "IDSA recs 41–42 explicitly join altered mental status and ORS failure and independently identify ileus. They do not require testing an unsafe airway with oral fluid. A child with both altered mentation and failed ORS warrants IV; severe dehydration already warrants IV regardless of prior oral trial.",
+      "section": "S02",
+      "challenge": "P42. Compare the named issuing source, patient, decision trigger and force of the wording.",
+      "sources": [
+        {
+          "source_id": "idsa-infectious-diarrhea-2017-full",
+          "passage_sha256": "e53cce67ec250d6512ac0ae25a603ae707cc647a65059ad320b8b094ef968a1a"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "After rehydration, resume maintenance fluids. Replace ongoing losses after each diarrheal stool or vomiting episode with ORS if the child can drink safely. Continue until losses stop.",
+      "outcome": "supported",
+      "reason": "IDSA rec 43 begins maintenance after rehydration and continues replacement of losses while diarrhea/vomiting persists. Table 7 specifies the vomiting-episode detail. This is separate from correction of the initial deficit.",
+      "section": "S02",
+      "challenge": "P36. Compare the named issuing source, patient, decision trigger and force of the wording.",
+      "sources": [
+        {
+          "source_id": "idsa-infectious-diarrhea-2017-full",
+          "passage_sha256": "b0e14e16aae704235e132a0417e261b0860926556446e5caf63b16bd1e76c242"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "After rehydration, resume maintenance fluids. Replace ongoing losses after each diarrheal stool or vomiting episode with ORS if the child can drink safely. Continue until losses stop.",
+      "outcome": "supported",
+      "reason": "IDSA Table 7, right-hand column and footnote c. Replaces each diarrheal stool or vomiting episode during maintenance, while losses continue; an isolated episode after rehydration is handled even without another stool.",
+      "section": "S02",
+      "challenge": "P36. Compare the named issuing source, patient, decision trigger and force of the wording.",
+      "sources": [
+        {
+          "source_id": "idsa-diarrhea-2017-fluid-table",
+          "passage_sha256": "6eae4e68764a9c672cdb36fc67c2d6f3d02e1cccd50348abc8b338d6ae069557"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "After severe dehydration, if the child cannot drink during maintenance, IDSA Table 7 lists NG or IV replacement. Choose within clinical scope according to gut function and airway safety.",
+      "outcome": "supported",
+      "reason": "IDSA Table 7, e70, replacement-of-losses column in severe dehydration. If unable to drink, NG and IV are alternatives. Merely drinking some fluid does not establish either that intake suffices or that one route is mandatory.",
+      "section": "S02",
+      "challenge": "P37. Compare the named issuing source, patient, decision trigger and force of the wording.",
+      "sources": [
+        {
+          "source_id": "idsa-diarrhea-2017-fluid-table",
+          "passage_sha256": "3cc542f8ccc1e2ec4bcc7dbb9881b6b6fd3e901aaf360dbe167810843b8dc8e6"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "After severe dehydration, if the child cannot drink during maintenance, IDSA Table 7 lists NG or IV replacement. Choose within clinical scope according to gut function and airway safety.",
+      "outcome": "supported",
+      "reason": "IDSA recommendations 40–42 give the enteral-safety context for choosing between the table routes. For example, inability to drink with ileus warrants IV rather than NG; inability to drink with functioning gut and protected airway allows route selection.",
+      "section": "S02",
+      "challenge": "P37. Compare the named issuing source, patient, decision trigger and force of the wording.",
+      "sources": [
+        {
+          "source_id": "idsa-infectious-diarrhea-2017-full",
+          "passage_sha256": "36ed00d07f56dad237434d31e847f5034612a4bd899fa7a00c21259111432fa8"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "After ascent, altered appetite, sleep, play or behavior can signal altitude illness in a preverbal child. Prefer gradual ascent.",
+      "outcome": "supported",
+      "reason": "CDC pediatric Yellow Book, Altitude illness. Behavioral, feeding, sleep and activity changes after ascent are nonspecific cues in a preverbal child; gradual ascent is preferable. An isolated irritable moment is not declared diagnostic.",
+      "section": "S02",
+      "challenge": "P06. Compare the named issuing source, patient, decision trigger and force of the wording.",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-infants-children",
+          "passage_sha256": "980726e2f17b8abd89d433cd9952e5ab659be5f00dd53a0deabdbf6d33e97810"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "With uncomplicated AMS, do not ascend to sleep higher. Descend if symptoms worsen despite rest or treatment at the same elevation. New neurologic or pulmonary findings need separate assessment.",
+      "outcome": "supported",
+      "reason": "CDC Yellow Book, Preventing severe altitude illness, and AMS treatment (1430–1431). Mild stable symptoms preclude a higher sleeping camp; deterioration despite rest or treatment at the same altitude calls for descent. Pulmonary or neurologic involvement is assessed on its own pathway.",
+      "section": "S02",
+      "challenge": "P14. Compare the named issuing source, patient, decision trigger and force of the wording.",
+      "sources": [
+        {
+          "source_id": "cdc-high-altitude-travel-2026",
+          "passage_sha256": "71112d9ea426f5a96003cb4df2392e5c13ff3df00f7378f5d813e471e90e12c8"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Suspect HACE after ascent when neurologic function or mental status deteriorates. In a remote setting, initiate descent as soon as safely feasible while summoning help and supporting vital functions.",
+      "outcome": "supported",
+      "reason": "CDC HACE diagnosis/treatment. Remote suspected HACE warrants initiating descent promptly while supporting vital functions. A new inability to walk or mental-status decline differs from stable uncomplicated AMS; treatment at altitude when descent is infeasible is addressed separately.",
+      "section": "S02",
+      "challenge": "P20. Compare the named issuing source, patient, decision trigger and force of the wording.",
+      "sources": [
+        {
+          "source_id": "cdc-high-altitude-travel-2026",
+          "passage_sha256": "0349b48c7bcbf51bc04c7fa16dd9337f7ca49ee3c923a2c7c3977da85756caec"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "With remote HACE, use available oxygen and dexamethasone during descent within scope. If descent is not feasible, give dexamethasone with either oxygen or portable hyperbaric treatment, as available.",
+      "outcome": "supported",
+      "reason": "CDC HACE Treatment and Table 3.5.2, including pediatric treatment and off-label footnote. Available dexamethasone plus oxygen accompanies remote descent. If descent is impossible, dexamethasone is paired with oxygen or chamber. No prophylactic, regulatory-approval, pediatric dose or efficacy-grade claim is made.",
+      "section": "S02",
+      "challenge": "P24. Compare the named issuing source, patient, decision trigger and force of the wording.",
+      "sources": [
+        {
+          "source_id": "cdc-high-altitude-travel-2026",
+          "passage_sha256": "30106715b70dc88a4918bfad63e636cdfe222ca3c6cf518cb58951d999666ea3"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "After ascent, disproportionate dyspnea, cough or reduced exercise capacity can suggest HAPE. In remote terrain, usually begin urgent descent, give available oxygen and minimize exertion.",
+      "outcome": "supported",
+      "reason": "CDC HAPE diagnosis/treatment. Disproportionate exertional dyspnea, cough or falling performance after ascent raises suspicion. In most situations urgently descend with available oxygen and minimal exertion; next clauses retain the mild oxygen-supported exception.",
+      "section": "S02",
+      "challenge": "P39. Compare the named issuing source, patient, decision trigger and force of the wording.",
+      "sources": [
+        {
+          "source_id": "cdc-high-altitude-travel-2026",
+          "passage_sha256": "378922a2704684d0636503e819944b722d04c91e06cbb3d55ddfee70bd27b356"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "When descent for suspected HAPE is indicated but cannot begin immediately, use available oxygen or portable hyperbaric treatment while arranging descent.",
+      "outcome": "supported",
+      "reason": "CDC HAPE treatment. A blocked descent when descent is indicated prompts oxygen or chamber now; an open safe route permits descent without waiting for the device.",
+      "section": "S02",
+      "challenge": "P40. Compare the named issuing source, patient, decision trigger and force of the wording.",
+      "sources": [
+        {
+          "source_id": "cdc-high-altitude-travel-2026",
+          "passage_sha256": "750e7ce639d7bcc1fefdab3287c5f6623aad6c9c21a28e872fe10632880848dd"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "In mild HAPE with access to sustained oxygen, CDC says some patients may recover at the same elevation with oxygen over 2–4 days and bed rest. An altitude clinic or hospital is an example.",
+      "outcome": "supported",
+      "reason": "CDC HAPE treatment. A mildly affected patient with sustained oxygen may remain with oxygen and bed rest for 2–4 days; a clinic is an example, not an exclusive venue. A short supply or worsening disease does not itself support the option. N06 is a possible treatment duration, not time to delay evacuation.",
+      "section": "S02",
+      "challenge": "P41. Compare the named issuing source, patient, decision trigger and force of the wording.",
+      "sources": [
+        {
+          "source_id": "cdc-high-altitude-travel-2026",
+          "passage_sha256": "5b21c390df047ed788c6f2ce019f8867b9966c0746f20abc5950ab648f2b5cef"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "When infants and toddlers are near water, keep an adult who can swim within arm’s reach. Supervise older swimmers closely without distraction.",
+      "outcome": "supported",
+      "reason": "CDC Water-related injuries. An infant beside water needs a swimming-capable adult within reach; an older swimmer still receives attentive supervision. No lifeguard or flotation substitute is suggested.",
+      "section": "S02",
+      "challenge": "P07. Compare the named issuing source, patient, decision trigger and force of the wording.",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-infants-children",
+          "passage_sha256": "f5e88c1f37da86d0af716f4b3ee3470f06feb1f29e012d6809b16366215cc28e"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Before departure review routine immunizations, including catch-up needs, and assess itinerary-specific vaccine indications with the child’s clinician.",
+      "outcome": "supported",
+      "reason": "CDC Box 6.3.1 covers routine vaccination status and travel-specific indications. A missing routine dose and an itinerary that creates a new indication are distinct pretravel questions.",
+      "section": "S03",
+      "challenge": "P28. Compare the named issuing source, patient, decision trigger and force of the wording.",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-infants-children",
+          "passage_sha256": "2b1fafd00d002f7a7bb8909a636997149431996f7bd2d0e1cacb435422a24ac5"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For children with specific chronic conditions, have an emergency plan for sudden deterioration. Ensure caregivers know the plan and have training in initial lifesaving procedures.",
+      "outcome": "supported",
+      "reason": "RCUK caregiver guidance. An individualized deterioration plan is directed at children with specific chronic conditions; caregivers should know the plan and have training. The chapter preserves this population limit.",
+      "section": "S03",
+      "challenge": "P19. Compare the named issuing source, patient, decision trigger and force of the wording.",
+      "sources": [
+        {
+          "source_id": "rcuk-paediatric-life-support-2025",
+          "passage_sha256": "e707dfb3b3ccbde974ddd3e97cbf2650cb4733e3681b4797d0014eaf7b2df36c"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Pack usual and prescribed emergency medicines for the child’s condition and suitable delivery supplies.",
+      "outcome": "supported",
+      "reason": "CDC Table 1.9.1 lists regular prescription drugs and condition-specific drugs, for instance an inhaler where indicated. Children’s measuring devices appear later in the same table. This is personalized packing, not a direction to prescribe to every child.",
+      "section": "S03",
+      "challenge": "P22. Compare the named issuing source, patient, decision trigger and force of the wording.",
+      "sources": [
+        {
+          "source_id": "cdc-travel-health-kits-2026",
+          "passage_sha256": "2ea95dce104e3c6402c10bafcd643cc5b05e940ddb1f30185004f9a1ff5bc6f2"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Pack usual and prescribed emergency medicines for the child’s condition and suitable delivery supplies.",
+      "outcome": "supported",
+      "reason": "CDC Table 1.9.1, Travel With Children, specifies age-appropriate products and measuring equipment. A prescribed liquid requires suitable measuring supplies; a generic adult kit is insufficient.",
+      "section": "S03",
+      "challenge": "P12. Compare the named issuing source, patient, decision trigger and force of the wording.",
+      "sources": [
+        {
+          "source_id": "cdc-travel-health-kits-2026",
+          "passage_sha256": "a00d18e3b127b150bc9838c5cec4123dda3bc8181fcf86cfa4590d26856b49a8"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Check a drug’s pediatric weight basis, maximum, formulation and local guidance. In high-BMI children RCUK generally uses ideal weight for most resuscitation drugs and individual exceptions matter.",
+      "outcome": "supported",
+      "reason": "RCUK Weight and drug dosing. A child with normal BMI usually uses actual weight, whereas high BMI generally favors ideal weight for most resuscitation drugs; the drug-specific chart and adult maximum still apply. The chapter preserves exceptions and does not give a dose.",
+      "section": "S04",
+      "challenge": "P13. Compare the named issuing source, patient, decision trigger and force of the wording.",
+      "sources": [
+        {
+          "source_id": "rcuk-paediatric-life-support-2025",
+          "passage_sha256": "829a0d6bccb0838e20974952c19713448e128432119e752721fb29e3a80735d5"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For a critically ill or severely injured child, check blood glucose during assessment of disability when measurement is available.",
+      "outcome": "supported",
+      "reason": "RCUK Disability includes checking blood glucose in the ABCDE assessment of a critically ill or severely injured child; the chapter conditions actual testing on availability and does not limit the check to known diabetes.",
+      "section": "S04",
+      "challenge": "P18. Compare the named issuing source, patient, decision trigger and force of the wording.",
+      "sources": [
+        {
+          "source_id": "rcuk-paediatric-life-support-2025",
+          "passage_sha256": "a3a4587b2c47a4e633dc6b267085afe96f4b09e2b2b916449e2a5aa1f76c29a7"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "At handover convey relevant history and examination findings, interventions already given, the plan and outstanding concerns.",
+      "outcome": "supported",
+      "reason": "WHO–ICRC Basic Emergency Care, slide 69. Record prior intervention as well as findings and response, plan and concerns. A medication volume alone cannot convey an amount without concentration. The chapter applies the handover framework without claiming that WHO specifies a pediatric drug regimen.",
+      "section": "S04",
+      "challenge": "P27. Compare the named issuing source, patient, decision trigger and force of the wording.",
+      "sources": [
+        {
+          "source_id": "who-bec-abcde",
+          "passage_sha256": "8837a321d9c0d19fabfdb6bd9884440c5d1629dd122ac7d8d50a0e349e3ba89b"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Mix oral rehydration salts with the amount of safe water specified on the packet.",
+      "outcome": "supported",
+      "reason": "CDC Fluid and nutrition management specifies clean water and the packet-specific volume. Two different packet strengths can require different water volumes; there is no universal recipe in the chapter.",
+      "section": "S05",
+      "challenge": "P21. Compare the named issuing source, patient, decision trigger and force of the wording.",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-infants-children",
+          "passage_sha256": "9e5e1e618540ec99153ec7f7dc36fa732fa7991ef8203a6a8ddc25f29df97a04"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Older infants and children already receiving semisolids or solid foods can continue their usual age-appropriate diet as tolerated during diarrhea. Avoid excess simple sugars that can worsen osmotic losses.",
+      "outcome": "supported",
+      "reason": "CDC Fluid and nutrition management supports usual solids/semisolids as tolerated and continued breastfeeding, with limits on high-simple-sugar foods. The osmotic explanation is in this same passage. An unsafe swallow is covered separately.",
+      "section": "S05",
+      "challenge": "P29. Compare the named issuing source, patient, decision trigger and force of the wording.",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-infants-children",
+          "passage_sha256": "dad0aef8604846566b78073106fe7419f560c29a5a11eafbe326cc0ac4a7a49d"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "In severe dehydration continue IV fluid until pulse, perfusion and mental status normalize and the child is awake without aspiration risk or ileus. ORS may then replace the remaining deficit.",
+      "outcome": "supported",
+      "reason": "IDSA rec 42. Improved pulse alone does not end severe-dehydration IV treatment if mental status, perfusion, aspiration safety or gut function has not recovered. Once all criteria hold, the remaining deficit may be given as ORS.",
+      "section": "S05",
+      "challenge": "P25. Compare the named issuing source, patient, decision trigger and force of the wording.",
+      "sources": [
+        {
+          "source_id": "idsa-infectious-diarrhea-2017-full",
+          "passage_sha256": "a13462dfcf7444210eaac4579f190226170c00f75caf0914955bd308ab2b2650"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "An adult should put repellent on their own hands before applying it to a child’s face. Avoid the child’s hands, eyes, mouth, cuts and irritated skin.",
+      "outcome": "supported",
+      "reason": "CDC Travelers’ Health Bug bites directs adult-hand application to the face and avoidance of eyes, mouth, hands, cuts and irritated skin. It does not advise spraying a child’s face directly.",
+      "section": "S06",
+      "challenge": "P31. Compare the named issuing source, patient, decision trigger and force of the wording.",
+      "sources": [
+        {
+          "source_id": "cdc-traveling-with-children-caregivers",
+          "passage_sha256": "220723a072dcbdb471ec1d12260e7d1238b670e665f5dc6636c14c71aca3b900"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Do not use oil of lemon eucalyptus or para-menthane-diol (PMD) on a child younger than 3 years.",
+      "outcome": "supported",
+      "reason": "CDC Bug bites. N03 prohibits OLE/PMD below, but not starting on, the third birthday. Label directions still govern older children. The chapter gives the same ingredient and population.",
+      "section": "S06",
+      "challenge": "P32. Compare the named issuing source, patient, decision trigger and force of the wording.",
+      "sources": [
+        {
+          "source_id": "cdc-traveling-with-children-caregivers",
+          "passage_sha256": "220723a072dcbdb471ec1d12260e7d1238b670e665f5dc6636c14c71aca3b900"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Use screened accommodation or mosquito netting, long clothing as conditions allow and correctly labeled repellent. Permethrin belongs on gear or fabric, never on skin.",
+      "outcome": "supported",
+      "reason": "CDC pediatric Yellow Book, Personal protective measures. Screening, clothing and netting reduce exposure; permethrin treats fabric, never skin. This is different from a product labeled for topical use.",
+      "section": "S06",
+      "challenge": "P11. Compare the named issuing source, patient, decision trigger and force of the wording.",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-infants-children",
+          "passage_sha256": "598127a8e9510ad66fac46642eb6d8511a97157bb232e536aec6d03632bae09a"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Fever or flu-like symptoms after travel in a malaria-risk area warrant prompt assessment and access to malaria testing. Select prophylaxis for the destination and the child’s age and weight.",
+      "outcome": "supported",
+      "reason": "CDC pediatric Yellow Book, Malaria and Antimalarial drugs. Fever or flu-like illness after relevant travel merits prompt diagnostically equipped care even if prophylaxis was used; age, weight and destination inform prophylaxis. No drug or dose is prescribed here.",
+      "section": "S06",
+      "challenge": "P08. Compare the named issuing source, patient, decision trigger and force of the wording.",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-infants-children",
+          "passage_sha256": "cde0742fbe0dce0626d8746afd925e7829aca3e9bbc95a95cedddb1170b51e8e"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Wash bite and scratch wounds as soon as possible with soap and water, or povidone-iodine if available, for at least 20 minutes.",
+      "outcome": "supported",
+      "reason": "CDC Rabies. Immediate washing of bites and scratches for at least twenty minutes with soap/water or available povidone-iodine. N02 is a minimum wash duration, not time to wait for care.",
+      "section": "S06",
+      "challenge": "P16. Compare the named issuing source, patient, decision trigger and force of the wording.",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-infants-children",
+          "passage_sha256": "26ce9c09b7a912075b5cd0fb77befc864bc9ee098e219cea695480fd81364c4e"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For mammal bites or scratches, obtain prompt medical assessment for rabies post-exposure prophylaxis, tetanus prevention and wound care.",
+      "outcome": "supported",
+      "reason": "CDC Rabies. Mammal bites and scratches independently merit prompt review for rabies PEP and tetanus; a well child still needs assessment, while not every contact necessarily requires immunization.",
+      "section": "S06",
+      "challenge": "P09. Compare the named issuing source, patient, decision trigger and force of the wording.",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-infants-children",
+          "passage_sha256": "26ce9c09b7a912075b5cd0fb77befc864bc9ee098e219cea695480fd81364c4e"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Children and weak swimmers should wear a lifejacket whenever boating. Consider bringing suitable devices if unavailable at the destination.",
+      "outcome": "supported",
+      "reason": "CDC Water-related injuries. Children and weak swimmers always wear a lifejacket when boating; bringing suitable gear is discretionary if local availability is uncertain.",
+      "section": "S06",
+      "challenge": "P17. Compare the named issuing source, patient, decision trigger and force of the wording.",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-infants-children",
+          "passage_sha256": "5937786bd88108509effe05585adc32591eb76da67bf498ced66283d307e7596"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For the road evacuation, check the compatible child restraint in advance.",
+      "outcome": "supported",
+      "reason": "CDC Motor vehicles calls for proper restraint by age, height and weight, which may require bringing a seat. An adult-only rescue vehicle may not suit a child. The travel kit table separately lists car seats.",
+      "section": "S06",
+      "challenge": "P10. Compare the named issuing source, patient, decision trigger and force of the wording.",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-infants-children",
+          "passage_sha256": "a9b788ff8066d78ea895587cd234ec313d9b87976dc148f40fae9aa6a9f281b9"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "A young child arrives at a higher camp tired and irritable, improves with rest, and resumes normal activity. Do not ascend to sleep at a higher elevation while symptoms suggest altitude illness. Repeat the assessment before committing to the next camp. A child at the same site who becomes increasingly difficult to rouse with slow irregular breathing needs immediate emergency help and trained support of airway and ventilation while evacuation is arranged.",
+      "outcome": "supported",
+      "reason": "RCUK caregiver critical illness box. New reduced consciousness and slow irregular breathing demand immediate help, alongside airway and breathing support within scope. A child who has returned to baseline still requires pre-ascent reassessment. CDC altitude prevention and HACE criteria are paired below.",
+      "section": "S07",
+      "challenge": "Does the original support this decision and its scope?",
+      "sources": [
+        {
+          "source_id": "rcuk-paediatric-life-support-2025",
+          "passage_sha256": "1388b21888c9657d29d9a4aaee54a3eeeae35b1e0dcfc9b115fa8e098186f88f"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "A young child arrives at a higher camp tired and irritable, improves with rest, and resumes normal activity. Do not ascend to sleep at a higher elevation while symptoms suggest altitude illness. Repeat the assessment before committing to the next camp.",
+      "outcome": "supported",
+      "reason": "CDC prevention rules. The apparently improving child does not ascend to sleep higher while symptoms persist; a return to baseline permits reassessment rather than a fixed extra waiting interval.",
+      "section": "S07",
+      "challenge": "Does the original support this decision and its scope?",
+      "sources": [
+        {
+          "source_id": "cdc-high-altitude-travel-2026",
+          "passage_sha256": "082dc5444a0d2f7e150ff8d3fb53a9cc3ffc0638936dac6f5225c80089867875"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "With remote HACE, use available oxygen and dexamethasone during descent within scope. If descent is not feasible, give dexamethasone with either oxygen or portable hyperbaric treatment, as available.",
+      "outcome": "supported",
+      "reason": "CDC HACE treatment applies when descent can proceed and when it cannot. In the latter case the chamber substitutes for oxygen, not dexamethasone. Nothing in the worked case requires equipment before initiating feasible descent.",
+      "section": "S07",
+      "challenge": "P24. Compare the named issuing source, patient, decision trigger and force of the wording.",
+      "sources": [
+        {
+          "source_id": "cdc-high-altitude-travel-2026",
+          "passage_sha256": "30106715b70dc88a4918bfad63e636cdfe222ca3c6cf518cb58951d999666ea3"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "- **idsa-infectious-diarrhea-2017-full** — 2017 IDSA Clinical Practice Guidelines for the Diagnosis and Management of Infectious Diarrhea, full society text",
+      "outcome": "supported",
+      "reason": "IDSA executive summary explicitly replaces its 2001 guidance; no cited authority in this corpus supersedes the 2017 recommendations. This local representation contains relevant text, with omitted spans identified; the separate journal Table 7 contains its footnotes and the exact maintenance column.",
+      "section": "S08",
+      "challenge": "Does the original support this decision and its scope?",
+      "sources": [
+        {
+          "source_id": "idsa-infectious-diarrhea-2017-full",
+          "passage_sha256": "7b2dbe922bbc3e8793fd4bd73a4fcd06f5488dff04c276e7fe1519a0f0770dc3"
+        }
+      ]
+    }
+  ],
+  "independent": [
+    {
+      "candidate_quote": "Look first at behavior, breathing and body color. Get immediate medical help for signs of critical illness. Assess airway, breathing, circulation, disability and exposure and treat threats as found.",
+      "outcome": "supported",
+      "reason": "For a child grunting with mottled skin, the caregiver calls immediately and the trained clinician assesses and treats ABCDE problems as they are found. RCUK permits either of two quick-look tools. The card describes one.",
+      "id": "P01",
+      "sources": [
+        {
+          "source_id": "rcuk-paediatric-life-support-2025",
+          "passage_sha256": "3ae4dddc746d7c375bf81876bbf36aa9a1db2799128ad5fa58b59ffc4bfb0ea5"
+        },
+        {
+          "source_id": "rcuk-paediatric-life-support-2025",
+          "passage_sha256": "bb270d532d5f61d98251286a1ea234682466434285188d88b7b93941ee53c6db"
+        },
+        {
+          "source_id": "rcuk-paediatric-life-support-2025",
+          "passage_sha256": "bdc10a48b58b9a71b5ca38f4ee837179da4da428b184b30fc993d3a6e2f351e0"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Ask the caregiver what is different from usual and, in an emergency, for the child’s weight. If unknown, use a length-based method, ideally adjusted for body habitus.",
+      "outcome": "supported",
+      "reason": "When a parent reports the child's recent measured weight, the team can use it and ask about changes from baseline. With no usable weight, the team can estimate from length, preferably adjusted for body habitus. The quoted instruction preserves that sequence.",
+      "id": "P02",
+      "sources": [
+        {
+          "source_id": "rcuk-paediatric-life-support-2025",
+          "passage_sha256": "b73ee996b4d9ecbb71c09b3168d8f4a1cd99b1bce3cc012a3adea0352ac764cb"
+        },
+        {
+          "source_id": "rcuk-paediatric-life-support-2025",
+          "passage_sha256": "b852fd454d00ab2283815d58f5cce6842a450654bfcaabd373b55a47d727772d"
+        },
+        {
+          "source_id": "rcuk-paediatric-life-support-2025",
+          "passage_sha256": "3638fed98cf6e34ca4fb884b86329269625c0bcec4564e62a34f7334fb618650"
+        },
+        {
+          "source_id": "rcuk-paediatric-life-support-2025",
+          "passage_sha256": "0d6a60633d0a4476760b2b6b3b2b677b09287c4a06db59746cf1239f64a51efa"
+        },
+        {
+          "source_id": "rcuk-paediatric-life-support-2025",
+          "passage_sha256": "1d630e830230344ac18ce8ec3a139165d368d793095740a40e45c6b626ec85d6"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Arrange urgent help for a child who is difficult to rouse, breathing ineffectively or poorly perfused. Reassess after intervention. A normal blood pressure can accompany compensated shock.",
+      "outcome": "supported",
+      "reason": "Poor distal pulses with a normal pressure can be compensated shock. Both accounts support urgent help and reassessment after intervention, without waiting for hypotension. Depression of consciousness and ineffective breathing are independently concerning.",
+      "id": "P03",
+      "sources": [
+        {
+          "source_id": "rcuk-paediatric-life-support-2025",
+          "passage_sha256": "f68108b05402cb72fa2f7992b5ebd2346f110e82e3d8bd98101690edb61107ef"
+        },
+        {
+          "source_id": "rcuk-paediatric-life-support-2025",
+          "passage_sha256": "35d8b654555bbce5b2e7b61ec8f03083ced561f9a6c12c858c78e1b74e5b74c5"
+        },
+        {
+          "source_id": "rcuk-paediatric-life-support-2025",
+          "passage_sha256": "e40521659486ac41b39e821869da9e8f7df8d714555f242f7db7041f573e8197"
+        },
+        {
+          "source_id": "rcuk-paediatric-life-support-2025",
+          "passage_sha256": "90eb7dafb62bdbd667ddff8511c6e16e3c58c767e081122195d1fc64c4b3840b"
+        },
+        {
+          "source_id": "rcuk-paediatric-life-support-2025",
+          "passage_sha256": "76b2c8bca6eb9eedd2c6488e21ba7e96628f71a666267552e6491a32c50207fa"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For mild or moderate diarrheal dehydration, use reduced-osmolarity ORS first when it can be taken safely and tolerated. Choose isotonic IV fluid for ileus. Continue breastfeeding when safe.",
+      "outcome": "supported",
+      "reason": "An alert moderately dehydrated infant who can tolerate enteral intake can receive reduced-osmolarity ORS and continue nursing. Ileus independently calls for isotonic IV fluid. Vomiting alone need not exclude ORS.",
+      "id": "P04",
+      "sources": [
+        {
+          "source_id": "idsa-infectious-diarrhea-2017-full",
+          "passage_sha256": "f53edc5f8fe8879d16191634d367a6f7efe7a0c8bb2d654af735a63a18700277"
+        },
+        {
+          "source_id": "idsa-infectious-diarrhea-2017-full",
+          "passage_sha256": "58eb28e5edf80ed9f7a032b88cbd401c65f6bc33c6507efee3d6929d2f882928"
+        },
+        {
+          "source_id": "idsa-infectious-diarrhea-2017-full",
+          "passage_sha256": "139f3583a1ac516a90f43abc22cce1031220c880373955160e462b0498a662f7"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Seek medical care for bloody diarrhea, moderate or severe dehydration, or vomiting that prevents oral hydration. Severe dehydration is an emergency.",
+      "outcome": "supported",
+      "reason": "Persistent vomiting preventing hydration or bloody stools alone warrant medical care for the traveling child. The Yellow Book explicitly calls severe dehydration a medical emergency.",
+      "id": "P05",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-infants-children",
+          "passage_sha256": "10a64408c7d35492a6a5a220f67610555ace2f96560a766b179288f750237dde"
+        },
+        {
+          "source_id": "cdc-yellow-book-infants-children",
+          "passage_sha256": "4395ec4dce8177d8ef244f62c2a4e9f4281cb35d4b08a139e0bc77133c6dfbe9"
+        },
+        {
+          "source_id": "cdc-yellow-book-infants-children",
+          "passage_sha256": "96c5ca34c15285448eebdb8f40224e06431ad1f3ea648ee53d0539eadaca3a29"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "After ascent, altered appetite, sleep, play or behavior can signal altitude illness in a preverbal child. Prefer gradual ascent.",
+      "outcome": "supported",
+      "reason": "After a rapid ascent, a toddler who stops playing and eating warrants assessment for altitude illness. These are nonspecific changes, and gradual ascent is the preferred preventive measure.",
+      "id": "P06",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-infants-children",
+          "passage_sha256": "842bc60cbf8dcdb1b5e1fa6d9cf701afc8c39741b6881c5c007f6f6e78853921"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "When infants and toddlers are near water, keep an adult who can swim within arm’s reach. Supervise older swimmers closely without distraction.",
+      "outcome": "supported",
+      "reason": "A toddler near a pool requires an adult swimmer within arm's reach. An older competent swimmer still requires focused supervision. Both age groups and the required proximity match.",
+      "id": "P07",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-infants-children",
+          "passage_sha256": "4272a7b56c2f2ca533ce66ca4e3a17ba62c5995e67ff8f1f4b280a4190b9c769"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Fever or flu-like symptoms after travel in a malaria-risk area warrant prompt assessment and access to malaria testing. Select prophylaxis for the destination and the child’s age and weight.",
+      "outcome": "supported",
+      "reason": "A febrile returning child warrants prompt evaluation where malaria can be diagnosed even if some prophylaxis was taken. Choice of preventive drug depends on itinerary and pediatric eligibility, including weight and age. Specific drugs can have additional eligibility requirements.",
+      "id": "P08",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-infants-children",
+          "passage_sha256": "1fe5c043f164ce9cbe322c29d9ff2ca03122d0f801ec8bb7cd572d8e31fb45dd"
+        },
+        {
+          "source_id": "cdc-yellow-book-infants-children",
+          "passage_sha256": "eb640ca9b49fa8e8f4cfec9506e7979c4589cd0493583916cab53e9788fc1cb4"
+        },
+        {
+          "source_id": "cdc-yellow-book-infants-children",
+          "passage_sha256": "b45b4f89227bb97a2ce1ba4769976d368d6310bf5eca26008dcc9b7d1c1a21d6"
+        },
+        {
+          "source_id": "cdc-yellow-book-infants-children",
+          "passage_sha256": "a50d0a90947e1683f520cc0b9f856b12b3444f35babcd544637a58953d31ef34"
+        },
+        {
+          "source_id": "cdc-travel-health-kits-2026",
+          "passage_sha256": "1f661aca404c5d4172461db34bf868135737c463638a989a27079181506a3d98"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For mammal bites or scratches, obtain prompt medical assessment for rabies post-exposure prophylaxis, tetanus prevention and wound care.",
+      "outcome": "supported",
+      "reason": "A well child with a mammal scratch still needs prompt assessment of the exposure, wound and need for rabies and tetanus prevention. Neither the chapter nor the clinician source prescribes prophylaxis for every exposure.",
+      "id": "P09",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-infants-children",
+          "passage_sha256": "45917f8bd4df1033fc65cc7c4bd6465727acd7b5d41d4d57001b89e756953ab2"
+        },
+        {
+          "source_id": "cdc-yellow-book-infants-children",
+          "passage_sha256": "8e03312f4755031801599ddb569e585f41db62ce9e56f09003f908ce67fbbd4f"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For the road evacuation, check the compatible child restraint in advance. An excellent walking safety plan can end with an unsafe emergency journey if the receiving vehicle is equipped only for adults.",
+      "outcome": "supported",
+      "reason": "For a road transfer, both approaches prompt arranging a usable restraint suited to the child and vehicle before transport.",
+      "id": "P10",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-infants-children",
+          "passage_sha256": "09aab8b5a1769991c28546945d090662aab7a3e25e60d15bb14e6fbfa55235c3"
+        },
+        {
+          "source_id": "cdc-yellow-book-infants-children",
+          "passage_sha256": "adbfd3b644204367409284db7494673d0fb57c05806c78c73c9ce9558a139bd3"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Use screened accommodation or mosquito netting, long clothing as conditions allow and correctly labeled repellent. Permethrin belongs on gear or fabric, never on skin.",
+      "outcome": "supported",
+      "reason": "A child can be protected with screening or netting, clothing and properly labeled repellent. The clinician guidance restricts permethrin to treated materials and excludes skin application.",
+      "id": "P11",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-infants-children",
+          "passage_sha256": "37ae8ac74bba924c4eb85cf8104c89e97c154fc789978a71605a93a880f237ef"
+        },
+        {
+          "source_id": "cdc-yellow-book-infants-children",
+          "passage_sha256": "b1eef13d27d632cd6c18008f9068a0f0db258b57b53c05c7d4cd8eacb3a01c32"
+        },
+        {
+          "source_id": "cdc-yellow-book-infants-children",
+          "passage_sha256": "4dc764c58d8f47f0736ec8de8fd45ffa941bcd19ab73977c951fb6d37b990b8b"
+        },
+        {
+          "source_id": "cdc-yellow-book-infants-children",
+          "passage_sha256": "00fd24d1cc58384d9ebd094992b80bb6db6d5a635abf09bb484721480ebf5657"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Pack usual and prescribed emergency medicines for the child’s condition and suitable delivery supplies.",
+      "outcome": "supported",
+      "reason": "A kit for a child using a liquid medicine needs a dose-measuring device or other appropriate delivery supplies. The source gives pediatric examples and says the kit should be individualized.",
+      "id": "P12",
+      "sources": [
+        {
+          "source_id": "cdc-travel-health-kits-2026",
+          "passage_sha256": "89d561ec2aee7a12c99045356cfcbfe3b2ff45d3e0b7b90603d2bd2573666b9d"
+        },
+        {
+          "source_id": "cdc-travel-health-kits-2026",
+          "passage_sha256": "cd071471f0b70cff0d454487c81b95c4cc22224291cb0a5fde7622a31c185b5e"
+        },
+        {
+          "source_id": "cdc-travel-health-kits-2026",
+          "passage_sha256": "5924e5f7dbdee32373d12a8839dd1feab80b30d34532e93b6a44e42933f38a7a"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Check a drug’s pediatric weight basis, maximum, formulation and local guidance. In high-BMI children RCUK generally uses ideal weight for most resuscitation drugs and individual exceptions matter.",
+      "outcome": "supported",
+      "reason": "For a high-BMI child, the clinician consults the drug-specific pediatric chart and maximum, and generally uses ideal weight in resuscitation. The clause about exceptions avoids imposing that basis on every drug. The formulation and measuring device matter for liquid products.",
+      "id": "P13",
+      "sources": [
+        {
+          "source_id": "rcuk-paediatric-life-support-2025",
+          "passage_sha256": "8edc15745892bfcd1ed8c28934ff04687393fe57d459e952a2a987965f7c36b6"
+        },
+        {
+          "source_id": "rcuk-paediatric-life-support-2025",
+          "passage_sha256": "03f8ffdf65943a066a6f213a9a9ea2c478186430b82794f014fc381b048c101d"
+        },
+        {
+          "source_id": "cdc-travel-health-kits-2026",
+          "passage_sha256": "159133f8768af6c9864329e557675ccef29fa85b076a205b18c8a477df133b3a"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "With uncomplicated AMS, do not ascend to sleep higher. Descend if symptoms worsen despite rest or treatment at the same elevation. New neurologic or pulmonary findings need separate assessment.",
+      "outcome": "supported",
+      "reason": "A child with isolated stable AMS may remain at the current elevation. A child worsening there despite rest or treatment should descend. New neurologic or respiratory findings need evaluation for more dangerous syndromes.",
+      "id": "P14",
+      "sources": [
+        {
+          "source_id": "cdc-high-altitude-travel-2026",
+          "passage_sha256": "8dec35d92fe6485a8b6c7b2598b2b04d5bc54300d79c6f2278f43c6d76700c21"
+        },
+        {
+          "source_id": "cdc-high-altitude-travel-2026",
+          "passage_sha256": "bdf70a6799e77047dbdf52ee1a03bc0073bc80186c1ed820bb9c8db6c78c530d"
+        },
+        {
+          "source_id": "cdc-high-altitude-travel-2026",
+          "passage_sha256": "0198994fe58d123938b0c7a4dcee5d4ad71daf1a9da62faad39c2e5622c06fbc"
+        },
+        {
+          "source_id": "cdc-high-altitude-travel-2026",
+          "passage_sha256": "255c09a97b0c284b8e6fcc24b208cede9137ab94ad847f4a12dddf6a327f8200"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For severe diarrheal dehydration or hypovolemic shock from diarrheal losses, trained clinicians give isotonic IV crystalloid. Activate emergency care. An oral trial is unnecessary.",
+      "outcome": "supported",
+      "reason": "Severe diarrheal volume depletion or hypovolemic shock warrants isotonic parenteral resuscitation and emergency help without an oral trial. Table 7 independently puts IV crystalloid in severe dehydration and distinguishes malnourished infants' bolus volumes. This instruction specifies no bolus size.",
+      "id": "P15",
+      "sources": [
+        {
+          "source_id": "idsa-infectious-diarrhea-2017-full",
+          "passage_sha256": "58eb28e5edf80ed9f7a032b88cbd401c65f6bc33c6507efee3d6929d2f882928"
+        },
+        {
+          "source_id": "idsa-diarrhea-2017-fluid-table",
+          "passage_sha256": "cf4745b8e8d1b80b22b80c16d0ef0e2a1f7632854df496dd479ed2b96d0c322b"
+        },
+        {
+          "source_id": "idsa-diarrhea-2017-fluid-table",
+          "passage_sha256": "27adc9b40c6f5189010c30bfcc9189cf88a601ac75063876ce1b0c3364367f1f"
+        },
+        {
+          "source_id": "cdc-yellow-book-infants-children",
+          "passage_sha256": "96c5ca34c15285448eebdb8f40224e06431ad1f3ea648ee53d0539eadaca3a29"
+        },
+        {
+          "source_id": "idsa-diarrhea-2017-fluid-table",
+          "passage_sha256": "d33b0b0bb36919a8d4e30441180c7029200faaba38765d1de2a94222d38307ff"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Wash bite and scratch wounds as soon as possible with soap and water, or povidone-iodine if available, for at least 20 minutes.",
+      "outcome": "supported",
+      "reason": "For an apparently small scratch, start cleaning promptly for at least 20 minutes, using soap and water or the stated alternative. The minimum duration and timing match the pediatric travel source.",
+      "id": "P16",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-infants-children",
+          "passage_sha256": "5c5f88d1d180aa9d9999a8441b2012bd45d2c97e65965d775a9060c755ce375c"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Children and weak swimmers should wear a lifejacket whenever boating. Consider bringing suitable devices if unavailable at the destination.",
+      "outcome": "supported",
+      "reason": "A strong child swimmer in a boat still needs a lifejacket. When suitable equipment may be unavailable, both texts suggest taking it along.",
+      "id": "P17",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-infants-children",
+          "passage_sha256": "5937786bd88108509effe05585adc32591eb76da67bf498ced66283d307e7596"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For a critically ill or severely injured child, check blood glucose during assessment of disability when measurement is available.",
+      "outcome": "supported",
+      "reason": "Check glucose during the disability assessment of a critically ill child even without a witnessed seizure when the equipment is available. RCUK includes this in the initial ABCDE assessment.",
+      "id": "P18",
+      "sources": [
+        {
+          "source_id": "rcuk-paediatric-life-support-2025",
+          "passage_sha256": "bdc10a48b58b9a71b5ca38f4ee837179da4da428b184b30fc993d3a6e2f351e0"
+        },
+        {
+          "source_id": "rcuk-paediatric-life-support-2025",
+          "passage_sha256": "503c49e38baf156bc6aa684bc599505e17f9ddd890e819ad12135b58224fbd70"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For children with specific chronic conditions, have an emergency plan for sudden deterioration. Ensure caregivers know the plan and have training in initial lifesaving procedures.",
+      "outcome": "supported",
+      "reason": "For a child with a condition prone to sudden deterioration, RCUK expects an available plan and caregivers trained to initiate it. The chapter conveys both requirements.",
+      "id": "P19",
+      "sources": [
+        {
+          "source_id": "rcuk-paediatric-life-support-2025",
+          "passage_sha256": "e707dfb3b3ccbde974ddd3e97cbf2650cb4733e3681b4797d0014eaf7b2df36c"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Suspect HACE after ascent when neurologic function or mental status deteriorates. In a remote setting, initiate descent as soon as safely feasible while summoning help and supporting vital functions.",
+      "outcome": "supported",
+      "reason": "New confusion or ataxia after ascent in remote terrain calls for prompt descent on suspicion, with help and vital support. The language leaves room for other neurologic diagnoses and does not require proof to act.",
+      "id": "P20",
+      "sources": [
+        {
+          "source_id": "cdc-high-altitude-travel-2026",
+          "passage_sha256": "d7e4bcb4527d63dce2612394067e627ea4227a54fd6631bb116b85b5a3882c3c"
+        },
+        {
+          "source_id": "cdc-high-altitude-travel-2026",
+          "passage_sha256": "d15d763558d138b5c58eda399bed39fcccd664d2814e70a168417a39ecdd8c9f"
+        },
+        {
+          "source_id": "rcuk-paediatric-life-support-2025",
+          "passage_sha256": "bdc10a48b58b9a71b5ca38f4ee837179da4da428b184b30fc993d3a6e2f351e0"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Mix oral rehydration salts with the amount of safe water specified on the packet.",
+      "outcome": "supported",
+      "reason": "A caregiver reconstituting packaged salts checks the stated volume and uses safe water. Guessing dilution could change the delivered electrolyte concentration.",
+      "id": "P21",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-infants-children",
+          "passage_sha256": "7be6df7583032b2c3a03e25ef40a07283867ce42816c1f0fa136242cdbe6f249"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Review chronic conditions and known emergency plans. Pack usual and prescribed emergency medicines for the child’s condition and suitable delivery supplies.",
+      "outcome": "supported",
+      "reason": "For a child using regular or prescribed rescue medication, the source supports carrying individualized supplies and suitable delivery equipment for continued treatment.",
+      "id": "P22",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-infants-children",
+          "passage_sha256": "d56155aac4a0c8f2120ce78a65771b0b105d4e32e92dc6235c653e131aeb3ee5"
+        },
+        {
+          "source_id": "cdc-travel-health-kits-2026",
+          "passage_sha256": "81006146d0b7e781ceaece9035c0f3170ff41c7ec6cf648444fd6ffdc1ed9254"
+        },
+        {
+          "source_id": "cdc-travel-health-kits-2026",
+          "passage_sha256": "159133f8768af6c9864329e557675ccef29fa85b076a205b18c8a477df133b3a"
+        },
+        {
+          "source_id": "rcuk-paediatric-life-support-2025",
+          "passage_sha256": "e707dfb3b3ccbde974ddd3e97cbf2650cb4733e3681b4797d0014eaf7b2df36c"
+        },
+        {
+          "source_id": "cdc-travel-health-kits-2026",
+          "passage_sha256": "cd071471f0b70cff0d454487c81b95c4cc22224291cb0a5fde7622a31c185b5e"
+        },
+        {
+          "source_id": "cdc-travel-health-kits-2026",
+          "passage_sha256": "5924e5f7dbdee32373d12a8839dd1feab80b30d34532e93b6a44e42933f38a7a"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "CDC advises caregivers to get immediate medical attention for a child with diarrhea and any fever, bloody stools or apparent dehydration.",
+      "outcome": "supported",
+      "reason": "A caregiver whose child with diarrhea has a low fever alone seeks medical attention immediately. The public CDC advice gives no numeric threshold and lists the triggers as alternatives.",
+      "id": "P23",
+      "sources": [
+        {
+          "source_id": "cdc-traveling-with-children-caregivers",
+          "passage_sha256": "e67743a912e7ddce6300aa0fa70df253fafc903921bc375a1867ff5a7aeb6f1b"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "With remote HACE, use available oxygen and dexamethasone during descent within scope. If descent is not feasible, give dexamethasone with either oxygen or portable hyperbaric treatment, as available.",
+      "outcome": "supported",
+      "reason": "In suspected remote HACE, give available oxygen and dexamethasone with descent. When descent is impossible, oxygen or portable hyperbaric treatment supplements dexamethasone. The chapter retains the alternatives and the role of available equipment.",
+      "id": "P24",
+      "sources": [
+        {
+          "source_id": "cdc-high-altitude-travel-2026",
+          "passage_sha256": "c10dfe36b4b57dca74c41593fb9fd4c4086e18f6d348045b0e2e6e249518a1f8"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "In severe dehydration continue IV fluid until pulse, perfusion and mental status normalize and the child is awake without aspiration risk or ileus. ORS may then replace the remaining deficit.",
+      "outcome": "supported",
+      "reason": "Improved pulse alone does not justify switching a still-obtunded or ileus-affected child to ORS after severe dehydration. All listed recovery and safety conditions apply. Using ORS for residual deficit is an option.",
+      "id": "P25",
+      "sources": [
+        {
+          "source_id": "idsa-infectious-diarrhea-2017-full",
+          "passage_sha256": "a13462dfcf7444210eaac4579f190226170c00f75caf0914955bd308ab2b2650"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Seek medical care for diarrhea with fever above 38.5°C. The clinician text is ambiguous at exactly 38.5°C. CDC separately advises caregivers to seek immediate care for any fever with diarrhea.",
+      "outcome": "supported",
+      "reason": "Above 38.5°C the units agree on referral. At exactly 38.5°C the literal Celsius value and strict Fahrenheit comparator differ. The card accurately flags the clinician threshold ambiguity and separately preserves the caregiver advice, which sends both a child at equality and one with a lower fever for immediate attention.",
+      "id": "P26",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-infants-children",
+          "passage_sha256": "b03cf78bda7a6579cff4b8465d860d99d81d8cf8af27a4a55675f5ef28037675"
+        },
+        {
+          "source_id": "cdc-traveling-with-children-caregivers",
+          "passage_sha256": "e67743a912e7ddce6300aa0fa70df253fafc903921bc375a1867ff5a7aeb6f1b"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "At handover convey relevant history and examination findings, interventions already given, the plan and outstanding concerns.",
+      "outcome": "supported",
+      "reason": "When transferring a treated child, report relevant history and examination findings, what was done, ongoing plans and concerns. These are the elements listed by WHO–ICRC.",
+      "id": "P27",
+      "sources": [
+        {
+          "source_id": "who-bec-abcde",
+          "passage_sha256": "6651d3f61a771a5d8a4f7fde88f0cfce0667a3288e57e2cec04b84a0080aba39"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Before departure review routine immunizations, including catch-up needs, and assess itinerary-specific vaccine indications with the child’s clinician.",
+      "outcome": "supported",
+      "reason": "The pretravel clinician checks routine vaccine status and assesses travel-related vaccine need. Catch-up and itinerary review are consistent with these distinct considerations.",
+      "id": "P28",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-infants-children",
+          "passage_sha256": "9f2b25f6cbd4dbd6dc6afb33ac27495929de352f9ca7c67de235037e6a6ba879"
+        },
+        {
+          "source_id": "cdc-yellow-book-infants-children",
+          "passage_sha256": "a8f0460340cac415944ba730dad448873ced70a8fac2db8d492584ae74089ce8"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Older infants and children already receiving semisolids or solid foods can continue their usual age-appropriate diet as tolerated during diarrhea. Avoid excess simple sugars that can worsen osmotic losses.",
+      "outcome": "supported",
+      "reason": "A child already eating solids can continue a tolerated usual diet, while excess sugary foods or drinks are limited. A nursing infant continues breast milk when safe.",
+      "id": "P29",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-infants-children",
+          "passage_sha256": "774a4e42b34283399d059bdd9a7c3c21e6ecbdf8550f9a0c5dd40c583c7ae28e"
+        },
+        {
+          "source_id": "cdc-yellow-book-infants-children",
+          "passage_sha256": "c0b1b73528045afea625f15d61ba09548429e53b8b9c7616b142db747e0a891a"
+        },
+        {
+          "source_id": "idsa-infectious-diarrhea-2017-full",
+          "passage_sha256": "139f3583a1ac516a90f43abc22cce1031220c880373955160e462b0498a662f7"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Severe diarrheal dehydration is an emergency that usually requires fluid by intravenous or intraosseous access. Arrange emergency care and use the route appropriate to provider training and equipment.",
+      "outcome": "supported",
+      "reason": "A severely dehydrated child requires emergency care and will usually require IV or IO fluids. This gives the CDC route options and leaves placement to trained, equipped responders.",
+      "id": "P30",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-infants-children",
+          "passage_sha256": "96c5ca34c15285448eebdb8f40224e06431ad1f3ea648ee53d0539eadaca3a29"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "An adult should put repellent on their own hands before applying it to a child’s face. Avoid the child’s hands, eyes, mouth, cuts and irritated skin.",
+      "outcome": "supported",
+      "reason": "For a child's face, the adult applies repellent via their own hands and avoids eyes, mouth, cuts and irritated skin as well as the child's hands. The CDC caregiver instructions give all those constraints.",
+      "id": "P31",
+      "sources": [
+        {
+          "source_id": "cdc-traveling-with-children-caregivers",
+          "passage_sha256": "a97d4051c749a0011e68866bce7fb086aeb743c937c9273221291626f533f539"
+        },
+        {
+          "source_id": "cdc-traveling-with-children-caregivers",
+          "passage_sha256": "963e9761ff51c4d800a4b3850672edf21c5ae3e7cf632c4ca3b8165b3c2edc54"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Do not use oil of lemon eucalyptus or para-menthane-diol (PMD) on a child younger than 3 years.",
+      "outcome": "supported",
+      "reason": "For a two-year-old, choose another suitable repellent. The explicit under-three restriction agrees with the caregiver source.",
+      "id": "P32",
+      "sources": [
+        {
+          "source_id": "cdc-traveling-with-children-caregivers",
+          "passage_sha256": "5c8dd2fead4c615416cd972e95a50da1a35e2b7512405e8e445ad345593c1e0b"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "If a child cannot protect the airway, withhold oral fluid and get emergency help. Trained clinicians use a safe parenteral route for dehydration. Do not try oral fluids in an obtunded child.",
+      "outcome": "supported",
+      "reason": "An obtunded child unable to protect the airway should not undergo an oral fluid trial. IDSA's aspiration safeguards when resuming enteral fluids and RCUK's critical-illness criteria support emergency help and safe parenteral rehydration in this situation.",
+      "id": "P33",
+      "sources": [
+        {
+          "source_id": "idsa-infectious-diarrhea-2017-full",
+          "passage_sha256": "8188bc01053b22bd61f0d83c9e3953d1d4a950a6e48b1b93bb3632ca6ea54146"
+        },
+        {
+          "source_id": "idsa-infectious-diarrhea-2017-full",
+          "passage_sha256": "58eb28e5edf80ed9f7a032b88cbd401c65f6bc33c6507efee3d6929d2f882928"
+        },
+        {
+          "source_id": "rcuk-paediatric-life-support-2025",
+          "passage_sha256": "f68108b05402cb72fa2f7992b5ebd2346f110e82e3d8bd98101690edb61107ef"
+        },
+        {
+          "source_id": "rcuk-paediatric-life-support-2025",
+          "passage_sha256": "35d8b654555bbce5b2e7b61ec8f03083ced561f9a6c12c858c78e1b74e5b74c5"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "In known hyponatremia with edema, the IDSA table’s general assurance about oral rehydration does not apply. Seek individualized clinical guidance.",
+      "outcome": "supported",
+      "reason": "For a hyponatremic child with edema, the table withholds its general safety assurance. It does not prescribe a universal alternative or forbid all ORS. The candidate directs individualized guidance.",
+      "id": "P34",
+      "sources": [
+        {
+          "source_id": "idsa-diarrhea-2017-fluid-table",
+          "passage_sha256": "32b8e304d465e2adbb66c874f40530c0434efdb7ae63521fc41fc0eb2fafa184"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "In shock, limit IV access efforts to 5 minutes or 2 attempts. Trained clinicians use IO rescue access if IV fails or the chance of successful IV access is minimal.",
+      "outcome": "supported",
+      "reason": "In shock the provider should change course after two failed IV attempts even if five minutes have not elapsed. When IV success is judged minimal, rescue IO can proceed without exhausting both limits.",
+      "id": "P35",
+      "sources": [
+        {
+          "source_id": "rcuk-paediatric-life-support-2025",
+          "passage_sha256": "34f29ef8a39f0623855b4267d4378f38a64a4ad8591834a735283247831d4c1d"
+        },
+        {
+          "source_id": "rcuk-paediatric-life-support-2025",
+          "passage_sha256": "ec1b7c5e1486abb67d96576f56419dd5369089e9bf8057a2b403dc410b3bcb61"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "After rehydration, resume maintenance fluids. Replace ongoing losses after each diarrheal stool or vomiting episode with ORS if the child can drink safely. Continue until losses stop.",
+      "outcome": "supported",
+      "reason": "A rehydrated child who can safely drink resumes maintenance and receives ORS for continuing stool or vomiting losses. IDSA prose names stool losses and Table 7 explicitly includes emesis and limits volumes by weight. The candidate gives no competing volume.",
+      "id": "P36",
+      "sources": [
+        {
+          "source_id": "idsa-infectious-diarrhea-2017-full",
+          "passage_sha256": "b0e14e16aae704235e132a0417e261b0860926556446e5caf63b16bd1e76c242"
+        },
+        {
+          "source_id": "idsa-diarrhea-2017-fluid-table",
+          "passage_sha256": "067f6465cae0cde30454450a41d1601d509ef05a7111bb60b33373a1a19c111d"
+        },
+        {
+          "source_id": "idsa-diarrhea-2017-fluid-table",
+          "passage_sha256": "58c096b183cd3ecad91ad99270b17cd17e652504cd4b29952b202613ee91b3a3"
+        },
+        {
+          "source_id": "idsa-diarrhea-2017-fluid-table",
+          "passage_sha256": "85c5d19931cdaac481ea1a83fb08bf83ceb74ad7dafb279a538504e4208f7ff4"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "After severe dehydration, if the child cannot drink during maintenance, IDSA Table 7 lists NG or IV replacement. Choose within clinical scope according to gut function and airway safety.",
+      "outcome": "supported",
+      "reason": "This is maintenance after severe dehydration. If unable to drink, NG and IV are alternatives. Aspiration risk or ileus makes enteral delivery inappropriate. The wording does not prioritize NG or require it before IV.",
+      "id": "P37",
+      "sources": [
+        {
+          "source_id": "idsa-diarrhea-2017-fluid-table",
+          "passage_sha256": "ae94e02c792ce0103aea400e0e1fc9bc704429f8ce0333f38a0bd64af114ad5f"
+        },
+        {
+          "source_id": "idsa-diarrhea-2017-fluid-table",
+          "passage_sha256": "419e0dbb9b6c1611ef6f6897bfa1f10d9d598be783b05a8e935b517354c6080f"
+        },
+        {
+          "source_id": "idsa-diarrhea-2017-fluid-table",
+          "passage_sha256": "fa98040e2320a153117ae3558ca8d3215a2e746042835ffb7e3941ed811e6b94"
+        },
+        {
+          "source_id": "idsa-infectious-diarrhea-2017-full",
+          "passage_sha256": "8188bc01053b22bd61f0d83c9e3953d1d4a950a6e48b1b93bb3632ca6ea54146"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Consider initial NG ORS for moderate dehydration with oral intolerance, or for a child with normal mental status too weak or unwilling to drink adequately. Enteral delivery must be safe.",
+      "outcome": "supported",
+      "reason": "A moderately dehydrated child with oral intolerance may receive NG ORS. A child with normal mentation too weak or unwilling to drink adequately is a separate eligible group. The chapter keeps the choice optional and requires a safe enteral route.",
+      "id": "P38",
+      "sources": [
+        {
+          "source_id": "idsa-infectious-diarrhea-2017-full",
+          "passage_sha256": "d12ac3ba5de4d89443d83d8e302c85d6e911813bcbab36cf17c9b374ee4720b6"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "After ascent, disproportionate dyspnea, cough or reduced exercise capacity can suggest HAPE. In remote terrain, usually begin urgent descent, give available oxygen and minimize exertion.",
+      "outcome": "supported",
+      "reason": "For a child developing disproportionate exertional dyspnea and cough after ascent, suspect HAPE and usually descend urgently with oxygen if available and minimal exertion. The usual-care language preserves CDC's mild-case exception.",
+      "id": "P39",
+      "sources": [
+        {
+          "source_id": "cdc-high-altitude-travel-2026",
+          "passage_sha256": "609f6c34cb9b5c8ee6a8b7c3f81a7db8524785d37054ae26801ffb303da48b18"
+        },
+        {
+          "source_id": "cdc-high-altitude-travel-2026",
+          "passage_sha256": "93e62d558b7b2bdacca76b3a457eb06ac201ae491f82a9f68b67d377f7bcfc36"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "When descent for suspected HAPE is indicated but cannot begin immediately, use available oxygen or portable hyperbaric treatment while arranging descent.",
+      "outcome": "supported",
+      "reason": "When weather delays indicated descent, oxygen or a portable hyperbaric chamber provides immediate treatment. Neither is made a requirement to start descent once feasible.",
+      "id": "P40",
+      "sources": [
+        {
+          "source_id": "cdc-high-altitude-travel-2026",
+          "passage_sha256": "9c30cd6dce731d41270423f1252142edf0899dbfdbe4d471bfdf408c0a069390"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "In mild HAPE with access to sustained oxygen, CDC says some patients may recover at the same elevation with oxygen over 2–4 days and bed rest. An altitude clinic or hospital is an example.",
+      "outcome": "supported",
+      "reason": "A mild, oxygen-supported case may receive oxygen for 2–4 days and bed rest at the current elevation. The example clinic or hospital is not a prerequisite. The option is discretionary and does not extend to severe disease or an unsustainable oxygen supply.",
+      "id": "P41",
+      "sources": [
+        {
+          "source_id": "cdc-high-altitude-travel-2026",
+          "passage_sha256": "2930cd2eb88333327d6087052e78fb21b8392878519d55c5d712628f94ce284c"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For altered mentation with failed ORS, give isotonic IV fluid within scope. Do not try ORS with an unsafe airway. Severe diarrheal dehydration, shock from fluid loss or ileus also warrants IV.",
+      "outcome": "supported",
+      "reason": "Altered mentation with failed ORS supports isotonic IV fluid. Severe dehydration, hypovolemic shock or ileus warrants IV independently. The candidate does not demand an unsafe oral challenge first or imply that mental status changes alone always establish the fluid route.",
+      "id": "P42",
+      "sources": [
+        {
+          "source_id": "idsa-infectious-diarrhea-2017-full",
+          "passage_sha256": "58eb28e5edf80ed9f7a032b88cbd401c65f6bc33c6507efee3d6929d2f882928"
+        },
+        {
+          "source_id": "idsa-infectious-diarrhea-2017-full",
+          "passage_sha256": "8188bc01053b22bd61f0d83c9e3953d1d4a950a6e48b1b93bb3632ca6ea54146"
+        },
+        {
+          "source_id": "idsa-diarrhea-2017-fluid-table",
+          "passage_sha256": "cf4745b8e8d1b80b22b80c16d0ef0e2a1f7632854df496dd479ed2b96d0c322b"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "In a child with ketonemia and poor ORS tolerance, initial IV hydration may help the child tolerate ORS. Reassess intake and hydration during treatment.",
+      "outcome": "supported",
+      "reason": "A child with ketonemia and poor ORS tolerance may benefit from an initial IV course to allow oral rehydration. Neither the chapter nor IDSA requires this for every ketonemic child.",
+      "id": "P43",
+      "sources": [
+        {
+          "source_id": "idsa-infectious-diarrhea-2017-full",
+          "passage_sha256": "4f596fdf6b17bee2426524ea424a37223624f638859bccc2b90ab3453a77bfba"
+        },
+        {
+          "source_id": "idsa-infectious-diarrhea-2017-full",
+          "passage_sha256": "92d532329dcb7bfb12e6fa8f7b617361db233dd26dad520a90ee2582d88e24cf"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Treat life threats as soon as they are recognized within the responder’s scope. Activate emergency help early and continue treatment and reassessment through transfer.",
+      "outcome": "supported",
+      "reason": "If ventilation fails while evacuation is being arranged, initiate trained support, activate resources promptly, reassess and continue care through handover. No transport step is a prerequisite for lifesaving intervention.",
+      "id": "P44",
+      "sources": [
+        {
+          "source_id": "rcuk-paediatric-life-support-2025",
+          "passage_sha256": "bdc10a48b58b9a71b5ca38f4ee837179da4da428b184b30fc993d3a6e2f351e0"
+        },
+        {
+          "source_id": "rcuk-paediatric-life-support-2025",
+          "passage_sha256": "a16e554e7c819124e68efbc76b4ccae9d8ac451ba9e7be2e31046c45328cfa5f"
+        },
+        {
+          "source_id": "rcuk-paediatric-life-support-2025",
+          "passage_sha256": "90eb7dafb62bdbd667ddff8511c6e16e3c58c767e081122195d1fc64c4b3840b"
+        },
+        {
+          "source_id": "who-bec-abcde",
+          "passage_sha256": "0877194e6ea1798044f11dd479b1a9e77819a89db2ccb960ac1ee40a57ba567d"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For a child who appears seriously ill or injured, call for help and start a structured assessment immediately. A trained clinician supports airway patency, effective oxygenation and ventilation, and perfusion within their scope. For a critically ill or severely injured child, check blood glucose during assessment of disability when measurement is available. [@rcuk-paediatric-life-support-2025] Assess neurologic status, look for injury or illness while limiting exposure, and repeat the examination after each intervention.",
+      "outcome": "supported",
+      "reason": "A severely injured child with poor ventilation is assessed and supported immediately, with glucose checked during disability and reassessment after intervention. RCUK directs early help and interventions as problems are found.",
+      "id": "triage-again",
+      "sources": [
+        {
+          "source_id": "rcuk-paediatric-life-support-2025",
+          "passage_sha256": "f68108b05402cb72fa2f7992b5ebd2346f110e82e3d8bd98101690edb61107ef"
+        },
+        {
+          "source_id": "rcuk-paediatric-life-support-2025",
+          "passage_sha256": "bdc10a48b58b9a71b5ca38f4ee837179da4da428b184b30fc993d3a6e2f351e0"
+        },
+        {
+          "source_id": "rcuk-paediatric-life-support-2025",
+          "passage_sha256": "90eb7dafb62bdbd667ddff8511c6e16e3c58c767e081122195d1fc64c4b3840b"
+        },
+        {
+          "source_id": "rcuk-paediatric-life-support-2025",
+          "passage_sha256": "503c49e38baf156bc6aa684bc599505e17f9ddd890e819ad12135b58224fbd70"
+        },
+        {
+          "source_id": "rcuk-paediatric-life-support-2025",
+          "passage_sha256": "ac3e0af72c2ed5e1d9935da8f7f4671c052ebb66400586fb9c8b1a5d0e6182f6"
+        },
+        {
+          "source_id": "rcuk-paediatric-life-support-2025",
+          "passage_sha256": "a2a58fc74543a3e0623d38f069b7e1a91e95a6d68290549f1e23550b78e2f78c"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "In compensated shock, tachycardia, weak peripheral pulses and poor peripheral perfusion can coexist with a normal blood pressure. Time, transport and access to rescue all matter. Waiting for hypotension before asking for evacuation can exhaust the available margin. Use age-specific reference values and interpret several findings together.",
+      "outcome": "supported",
+      "reason": "Poor peripheral perfusion can precede hypotension. These findings in an ill child warrant urgent action even when measured pressure remains normal. The texts favor serial, age-appropriate interpretation.",
+      "id": "shock-trends",
+      "sources": [
+        {
+          "source_id": "rcuk-paediatric-life-support-2025",
+          "passage_sha256": "76b2c8bca6eb9eedd2c6488e21ba7e96628f71a666267552e6491a32c50207fa"
+        },
+        {
+          "source_id": "rcuk-paediatric-life-support-2025",
+          "passage_sha256": "3008a5e5803a0018f99e282c1ffe2fc534652791761b70bfdca57402a128f5b2"
+        },
+        {
+          "source_id": "rcuk-paediatric-life-support-2025",
+          "passage_sha256": "268861cfb2a672485a593ef024192e82409c8d4952e9167b4b03f861a8b1ff40"
+        },
+        {
+          "source_id": "who-bec-abcde",
+          "passage_sha256": "d4fcc35679a95b447b66a07f6df6252500905f71d2290bf93ccf117f4b433fd1"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "In children with darker skin, the palms, soles and mucous membranes can help identify pallor or cyanosis. An unusually agitated child can be critically ill. An ill child who becomes quiet with decreasing chest movement and reduced responsiveness may be tiring. Look at respiratory rate and effort together. A falling rate with minimal air entry is different from a comfortable child whose breathing normalizes after treatment.",
+      "outcome": "supported",
+      "reason": "Diminishing chest movement and air entry with reduced responsiveness in a previously distressed child can signal decompensation. Color is assessed at the specified sites, and neither breathing rate nor apparent calm is interpreted in isolation.",
+      "id": "wob",
+      "sources": [
+        {
+          "source_id": "rcuk-paediatric-life-support-2025",
+          "passage_sha256": "fbd14c161edbb3a3b8bbcc4f8b952be40385cd2be444699227b7c68c0bbfd2de"
+        },
+        {
+          "source_id": "rcuk-paediatric-life-support-2025",
+          "passage_sha256": "23e06703ab4ed8961347084250c43266e1be61759cd2039bfaa474ecf3e1d9ee"
+        },
+        {
+          "source_id": "rcuk-paediatric-life-support-2025",
+          "passage_sha256": "0d45d513f4eba402404ef7e9fde636660071d609ddc263ad74b89d61e7ea6744"
+        },
+        {
+          "source_id": "rcuk-paediatric-life-support-2025",
+          "passage_sha256": "e5d61742801d7d567bf1966e2e8c94e0b13326def8e8ddb9f32ecf65fad1e36f"
+        },
+        {
+          "source_id": "rcuk-paediatric-life-support-2025",
+          "passage_sha256": "a274ea1b7dcf7acf4faf5e70faf6b4d3a482125ec0d76232d0c22d930d1c2c04"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Before administering a liquid, determine the required amount of active drug, confirm its concentration and use a suitable measuring device.",
+      "outcome": "supported",
+      "reason": "A parent with a concentration different from the one used previously should verify the active-drug dose and measure the matching volume with an appropriate device. A pediatric chart and the kit source's measuring device underpin that application.",
+      "id": "liquid-dose",
+      "sources": [
+        {
+          "source_id": "rcuk-paediatric-life-support-2025",
+          "passage_sha256": "03f8ffdf65943a066a6f213a9a9ea2c478186430b82794f014fc381b048c101d"
+        },
+        {
+          "source_id": "cdc-travel-health-kits-2026",
+          "passage_sha256": "159133f8768af6c9864329e557675ccef29fa85b076a205b18c8a477df133b3a"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "The weight used for an emergency medication must be established for that patient and drug.",
+      "outcome": "supported",
+      "reason": "The clinician needs a dosing weight appropriate to the patient and specific medicine. This does not demand weighing a child before urgent medication. RCUK explicitly accepts a parent estimate or length-based alternative.",
+      "id": "dose-weight",
+      "sources": [
+        {
+          "source_id": "rcuk-paediatric-life-support-2025",
+          "passage_sha256": "b73ee996b4d9ecbb71c09b3168d8f4a1cd99b1bce3cc012a3adea0352ac764cb"
+        },
+        {
+          "source_id": "rcuk-paediatric-life-support-2025",
+          "passage_sha256": "b852fd454d00ab2283815d58f5cce6842a450654bfcaabd373b55a47d727772d"
+        },
+        {
+          "source_id": "rcuk-paediatric-life-support-2025",
+          "passage_sha256": "8edc15745892bfcd1ed8c28934ff04687393fe57d459e952a2a987965f7c36b6"
+        },
+        {
+          "source_id": "rcuk-paediatric-life-support-2025",
+          "passage_sha256": "03f8ffdf65943a066a6f213a9a9ea2c478186430b82794f014fc381b048c101d"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Ask a caregiver how the child ordinarily interacts, walks, eats, sleeps and urinates, then ask what changed and when. Keep the child close to a familiar adult when circumstances permit.",
+      "outcome": "supported",
+      "reason": "In a nonverbal child the history of changed behavior helps establish baseline. RCUK includes caregivers and permits parental presence where safe. The examples of histories to elicit are applications of that assessment.",
+      "id": "caregiver-history",
+      "sources": [
+        {
+          "source_id": "rcuk-paediatric-life-support-2025",
+          "passage_sha256": "fe44c4024d5a6ab102d9f9ddb7f92e257b4e3f04142c647cc440f4a61178a765"
+        },
+        {
+          "source_id": "rcuk-paediatric-life-support-2025",
+          "passage_sha256": "367570a6b8a290edb09b9de44322e56024c877da9a8218351cad2cfddc999d4e"
+        },
+        {
+          "source_id": "rcuk-paediatric-life-support-2025",
+          "passage_sha256": "0d6a60633d0a4476760b2b6b3b2b677b09287c4a06db59746cf1239f64a51efa"
+        },
+        {
+          "source_id": "rcuk-paediatric-life-support-2025",
+          "passage_sha256": "1d630e830230344ac18ce8ec3a139165d368d793095740a40e45c6b626ec85d6"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "CDC advises caregivers to get immediate medical attention for a child with diarrhea and any fever, bloody stools or apparent dehydration. [@cdc-traveling-with-children-caregivers] The clinician-facing Yellow Book gives a more specific referral list. Seek medical care for bloody diarrhea, moderate or severe dehydration, or vomiting that prevents oral hydration. Severe dehydration is an emergency. [@cdc-yellow-book-infants-children] Seek medical care for diarrhea with fever above 38.5°C. The clinician text is ambiguous at exactly 38.5°C. CDC separately advises caregivers to seek immediate care for any fever with diarrhea. [@cdc-yellow-book-infants-children] [@cdc-traveling-with-children-caregivers]",
+      "outcome": "supported",
+      "reason": "In the prose comparison, 'more specific referral list' identifies the clinician document and gives its indications. It does not tell caregivers to disregard their own guidance. A caregiver observing diarrhea and low fever alone still seeks immediate attention. At exact Celsius equality the clinician source's two units are inconsistent.",
+      "id": "fever-context",
+      "sources": [
+        {
+          "source_id": "cdc-traveling-with-children-caregivers",
+          "passage_sha256": "e67743a912e7ddce6300aa0fa70df253fafc903921bc375a1867ff5a7aeb6f1b"
+        },
+        {
+          "source_id": "cdc-yellow-book-infants-children",
+          "passage_sha256": "10a64408c7d35492a6a5a220f67610555ace2f96560a766b179288f750237dde"
+        },
+        {
+          "source_id": "cdc-yellow-book-infants-children",
+          "passage_sha256": "4395ec4dce8177d8ef244f62c2a4e9f4281cb35d4b08a139e0bc77133c6dfbe9"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Assess illness severity and the exposure history independently. A febrile infant with abnormal behavior, difficulty breathing or poor circulation needs urgent care irrespective of apparent improvement after a drink.",
+      "outcome": "supported",
+      "reason": "A febrile infant who remains poorly perfused or abnormally responsive needs urgent assessment despite retaining fluids. Both the emergency signs and the caregiver diarrhea advice support escalation.",
+      "id": "febrile-infant",
+      "sources": [
+        {
+          "source_id": "rcuk-paediatric-life-support-2025",
+          "passage_sha256": "f68108b05402cb72fa2f7992b5ebd2346f110e82e3d8bd98101690edb61107ef"
+        },
+        {
+          "source_id": "rcuk-paediatric-life-support-2025",
+          "passage_sha256": "35d8b654555bbce5b2e7b61ec8f03083ced561f9a6c12c858c78e1b74e5b74c5"
+        },
+        {
+          "source_id": "rcuk-paediatric-life-support-2025",
+          "passage_sha256": "1d630e830230344ac18ce8ec3a139165d368d793095740a40e45c6b626ec85d6"
+        },
+        {
+          "source_id": "rcuk-paediatric-life-support-2025",
+          "passage_sha256": "e40521659486ac41b39e821869da9e8f7df8d714555f242f7db7041f573e8197"
+        },
+        {
+          "source_id": "rcuk-paediatric-life-support-2025",
+          "passage_sha256": "fbd14c161edbb3a3b8bbcc4f8b952be40385cd2be444699227b7c68c0bbfd2de"
+        },
+        {
+          "source_id": "rcuk-paediatric-life-support-2025",
+          "passage_sha256": "76b2c8bca6eb9eedd2c6488e21ba7e96628f71a666267552e6491a32c50207fa"
+        },
+        {
+          "source_id": "cdc-traveling-with-children-caregivers",
+          "passage_sha256": "e67743a912e7ddce6300aa0fa70df253fafc903921bc375a1867ff5a7aeb6f1b"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "If a child can drink some ORS, reassess the amount actually retained, continued losses and current signs of dehydration. The severe-dehydration table does not set a universal NG or IV threshold for partial intake.",
+      "outcome": "supported",
+      "reason": "During maintenance, a few sips with continued large losses require reassessment of hydration and adequacy. Table 7 gives an alternative for inability to drink, but no numeric cutoff or obligation to start a tube or IV for every partial drinker.",
+      "id": "fluid-partial",
+      "sources": [
+        {
+          "source_id": "idsa-diarrhea-2017-fluid-table",
+          "passage_sha256": "ae94e02c792ce0103aea400e0e1fc9bc704429f8ce0333f38a0bd64af114ad5f"
+        },
+        {
+          "source_id": "idsa-infectious-diarrhea-2017-full",
+          "passage_sha256": "b0e14e16aae704235e132a0417e261b0860926556446e5caf63b16bd1e76c242"
+        },
+        {
+          "source_id": "idsa-infectious-diarrhea-2017-full",
+          "passage_sha256": "92d532329dcb7bfb12e6fa8f7b617361db233dd26dad520a90ee2582d88e24cf"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Shock, ileus or unsafe airway protection changes the route decision.",
+      "outcome": "supported",
+      "reason": "A child with diarrheal losses and shock, ileus or unsafe swallowing needs a change from routine oral rehydration. IDSA distinguishes IV indications, optional NG therapy in appropriate patients and aspiration precautions.",
+      "id": "route-general",
+      "sources": [
+        {
+          "source_id": "idsa-infectious-diarrhea-2017-full",
+          "passage_sha256": "d12ac3ba5de4d89443d83d8e302c85d6e911813bcbab36cf17c9b374ee4720b6"
+        },
+        {
+          "source_id": "idsa-infectious-diarrhea-2017-full",
+          "passage_sha256": "58eb28e5edf80ed9f7a032b88cbd401c65f6bc33c6507efee3d6929d2f882928"
+        },
+        {
+          "source_id": "idsa-infectious-diarrhea-2017-full",
+          "passage_sha256": "8188bc01053b22bd61f0d83c9e3953d1d4a950a6e48b1b93bb3632ca6ea54146"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Have the child carried or assisted when possible to limit exertion during descent. In mild HAPE with access to sustained oxygen, CDC says some patients may recover at the same elevation with oxygen over 2–4 days and bed rest. An altitude clinic or hospital is an example. [@cdc-high-altitude-travel-2026] A short emergency oxygen supply does not support that plan. In remote terrain prioritize descent and minimize exertion.",
+      "outcome": "supported",
+      "reason": "For remote HAPE with one small emergency cylinder, prioritize assisted descent with minimal exertion. The preceding mild-case sentence explicitly preserves the possibility of remaining at altitude with sustained oxygen and bed rest, including at a suitably resourced remote site. 'Prioritize' conveys the usual course, rather than mandating descent solely because a site is remote.",
+      "id": "oxygen-context",
+      "sources": [
+        {
+          "source_id": "cdc-high-altitude-travel-2026",
+          "passage_sha256": "750e7ce639d7bcc1fefdab3287c5f6623aad6c9c21a28e872fe10632880848dd"
+        },
+        {
+          "source_id": "cdc-high-altitude-travel-2026",
+          "passage_sha256": "2930cd2eb88333327d6087052e78fb21b8392878519d55c5d712628f94ce284c"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "A young child arrives at a higher camp tired and irritable, improves with rest, and resumes normal activity. Do not ascend to sleep at a higher elevation while symptoms suggest altitude illness. Repeat the assessment before committing to the next camp. A child at the same site who becomes increasingly difficult to rouse with slow irregular breathing needs immediate emergency help and trained support of airway and ventilation while evacuation is arranged.",
+      "outcome": "supported",
+      "reason": "A previously symptomatic child warrants reassessment before sleeping higher. A second child with decreasing responsiveness and irregular breathing requires emergency help and ventilatory support during evacuation. The vignette supplies the findings that differentiate these decisions.",
+      "id": "alt-vignette",
+      "sources": [
+        {
+          "source_id": "cdc-high-altitude-travel-2026",
+          "passage_sha256": "8dec35d92fe6485a8b6c7b2598b2b04d5bc54300d79c6f2278f43c6d76700c21"
+        },
+        {
+          "source_id": "cdc-high-altitude-travel-2026",
+          "passage_sha256": "bdf70a6799e77047dbdf52ee1a03bc0073bc80186c1ed820bb9c8db6c78c530d"
+        },
+        {
+          "source_id": "rcuk-paediatric-life-support-2025",
+          "passage_sha256": "f68108b05402cb72fa2f7992b5ebd2346f110e82e3d8bd98101690edb61107ef"
+        },
+        {
+          "source_id": "rcuk-paediatric-life-support-2025",
+          "passage_sha256": "35d8b654555bbce5b2e7b61ec8f03083ced561f9a6c12c858c78e1b74e5b74c5"
+        },
+        {
+          "source_id": "rcuk-paediatric-life-support-2025",
+          "passage_sha256": "e40521659486ac41b39e821869da9e8f7df8d714555f242f7db7041f573e8197"
+        },
+        {
+          "source_id": "rcuk-paediatric-life-support-2025",
+          "passage_sha256": "bdc10a48b58b9a71b5ca38f4ee837179da4da428b184b30fc993d3a6e2f351e0"
+        },
+        {
+          "source_id": "rcuk-paediatric-life-support-2025",
+          "passage_sha256": "ac3e0af72c2ed5e1d9935da8f7f4671c052ebb66400586fb9c8b1a5d0e6182f6"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "In a medication handover, for example, the amount given and what happened afterward help the receiving clinician interpret the examination. A remembered household spoonful or the volume alone can be misleading when formulations differ.",
+      "outcome": "supported",
+      "reason": "Two liquids may have different concentrations. Communicating the drug amount and response during handover allows interpretation of what was actually given and its effect.",
+      "id": "handover-dose",
+      "sources": [
+        {
+          "source_id": "who-bec-abcde",
+          "passage_sha256": "7598415a362b8e42b924498988d67fe75ad5fdef206366bd52f87af10b05d549"
+        },
+        {
+          "source_id": "cdc-travel-health-kits-2026",
+          "passage_sha256": "159133f8768af6c9864329e557675ccef29fa85b076a205b18c8a477df133b3a"
+        },
+        {
+          "source_id": "rcuk-paediatric-life-support-2025",
+          "passage_sha256": "03f8ffdf65943a066a6f213a9a9ea2c478186430b82794f014fc381b048c101d"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For example, a caregiver may report a return to normal interaction and a wet diaper after the child kept down oral fluid. These are relevant observations to include in the handover.",
+      "outcome": "supported",
+      "reason": "A wet diaper and improved interaction after fluids are useful serial observations to communicate, and the chapter does not declare either sufficient evidence that dehydration has resolved.",
+      "id": "handover-history",
+      "sources": [
+        {
+          "source_id": "who-bec-abcde",
+          "passage_sha256": "7598415a362b8e42b924498988d67fe75ad5fdef206366bd52f87af10b05d549"
+        },
+        {
+          "source_id": "cdc-yellow-book-infants-children",
+          "passage_sha256": "6c17bd38f5cb7df4a879c3623a253e5b1156ecf842aa5752870c8ec07285b5fc"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Young children can present with nonspecific illness and can deteriorate rapidly. Tell the receiving service which malaria areas the family visited and which prevention medicines the child actually took.",
+      "outcome": "supported",
+      "reason": "After a malaria-risk trip, partial prophylaxis can affect presentation. The exposure and medication history are relevant for prompt assessment and handover even when early symptoms are nonspecific.",
+      "id": "vector-treatment",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-infants-children",
+          "passage_sha256": "6b86778492d81fb02f20bb1b93c150e40f0672d17e7891ba096b1bf51fd01427"
+        },
+        {
+          "source_id": "cdc-yellow-book-infants-children",
+          "passage_sha256": "1fe5c043f164ce9cbe322c29d9ff2ca03122d0f801ec8bb7cd572d8e31fb45dd"
+        },
+        {
+          "source_id": "who-bec-abcde",
+          "passage_sha256": "7598415a362b8e42b924498988d67fe75ad5fdef206366bd52f87af10b05d549"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Around a stream crossing, swimming hole or dock, assign an adult to supervision and make transfers of that duty explicit. A tired parent preparing meals cannot reliably observe an infant playing at the water’s edge.",
+      "outcome": "supported",
+      "reason": "When one adult leaves to prepare food, supervision must pass to someone who can attend to the child. Explicit handoff operationalizes the source's close, undistracted supervision, and does not replace the infant/toddler proximity rule.",
+      "id": "water-handoff",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-infants-children",
+          "passage_sha256": "c6b921c5e4c6128366b6f86fe6688a4b95bd4a04a59e81464a579e3edf8a2fe4"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "A preverbal child cannot reliably report progression of headache. The caregiver’s observation and the feasibility of prompt descent belong in the decision about that night’s sleeping location.",
+      "outcome": "supported",
+      "reason": "For unexplained behavior change after ascent, caregiver observations affect suspicion and descent planning. The surrounding AMS and case instructions explicitly preclude higher sleeping altitude during symptoms.",
+      "id": "unexplained-altitude",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-infants-children",
+          "passage_sha256": "d97196e48edf39458e47a7f2b403672ffbf6ba6e4a9c6e7c4326de3ca02d6cff"
+        },
+        {
+          "source_id": "cdc-high-altitude-travel-2026",
+          "passage_sha256": "8dec35d92fe6485a8b6c7b2598b2b04d5bc54300d79c6f2278f43c6d76700c21"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Ask about drinks actually retained, breastfeeding, ongoing stool or emesis, behavior and urine output. Dry mucosa, reduced turgor, delayed refill, cool extremities, marked reduction in urine, irritability or lethargy and a sunken fontanelle where present support concern.",
+      "outcome": "supported",
+      "reason": "An irritable infant who retains little fluid and has fewer wet diapers warrants assessment of continuing losses, intake and dehydration. The signs are clues, rather than an isolated staging or disposition rule.",
+      "id": "intake-assess",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-infants-children",
+          "passage_sha256": "210255e5890f2a24a6c062ef83a83f3a37d5c326a130c91758e8039be9ea6108"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "In the field, a recently measured weight reported by a parent is often more useful than a guess based on age. Record whether it was measured or estimated.",
+      "outcome": "supported",
+      "reason": "When age suggests a different weight from a reliable recent caregiver measurement, RCUK prefers the caregiver report. Recording whether the reported number was measured or estimated preserves the basis for subsequent dosing.",
+      "id": "liquid-origin",
+      "sources": [
+        {
+          "source_id": "rcuk-paediatric-life-support-2025",
+          "passage_sha256": "b73ee996b4d9ecbb71c09b3168d8f4a1cd99b1bce3cc012a3adea0352ac764cb"
+        },
+        {
+          "source_id": "rcuk-paediatric-life-support-2025",
+          "passage_sha256": "b852fd454d00ab2283815d58f5cce6842a450654bfcaabd373b55a47d727772d"
+        }
+      ]
+    }
+  ]
+}

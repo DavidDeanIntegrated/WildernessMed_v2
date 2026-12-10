@@ -1,0 +1,16 @@
+{
+  "topic_id": "peds-wilderness",
+  "accepted": true,
+  "blockers": [],
+  "advisories": [
+    "[semantic:modality_escalated] P31",
+    "[coverage_contract:not_applicable] the curriculum declares no mechanism contract for this topic, so no mechanistic coverage was promised",
+    "[numeric:manual_review] 38.5°C",
+    "[numeric:manual_review] 38.5°C",
+    "[numeric:manual_review] 38.5°C",
+    "[numeric:manual_review] 38.5°C",
+    "[numeric:manual_review] 3 years"
+  ],
+  "not_evaluated": [],
+  "derived_dimension_resolutions": []
+}

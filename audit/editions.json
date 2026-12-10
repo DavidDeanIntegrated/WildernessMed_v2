@@ -418,6 +418,17 @@
     "whole_chapter_comparisons": 38,
     "independent_comparisons": 29
   },
+  "peds-wilderness": {
+    "status": "needs_physician_review",
+    "manuscript_sha256": "aaaea2efa2d9a5ca19e2d64b88778f735e9569eb1a79ec48bb0086fe49096dfe",
+    "request": "42ec2185e39e29474d3f48232e31c0a94be158e7f52c3796324284f20b87be44",
+    "reading": "76dc27e08420ef9c34decee59126bcc02f248f7d20b0c4fdbbd69aa3e34c9cf6",
+    "packet_sha256": "e641da9af6487b3de4a67347a0b93bbc43e99f37c00e76b11fb02291a89550aa",
+    "comparisons_sha256": "053284ab4801b27ab6bbd5f42f37f25f4ecf786b65f7cfd8dac4bb4b4018c99f",
+    "eligibility_sha256": "f628fda3bfde8042327c695ea2d32eb60ad7d830aa3b51c2fdb477911cb739de",
+    "whole_chapter_comparisons": 52,
+    "independent_comparisons": 63
+  },
   "pregnancy-wilderness": {
     "status": "needs_physician_review",
     "manuscript_sha256": "6bfc2e34bbd193bda6e0dc299d22eddeac91b204e57411c694f56d7176c67bc5",

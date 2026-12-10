@@ -5037,6 +5037,14 @@
     "title": "Updated guidance for medical provision for wilderness medicine",
     "url": "https://fphc.rcsed.ac.uk/media/2780/updated-guidance-for-medical-provision-for-wilderness-medicine.pdf"
   },
+  "idsa-diarrhea-2017-fluid-table": {
+    "title": "IDSA infectious diarrhea guideline, Table 7, fluid and nutritional management of diarrhea (journal page e70)",
+    "url": "https://www.idsociety.org/globalassets/idsa/practice-guidelines/2017-infectious-diseases-society-of-america-clinical-practice-guidelines-for-the-diagnosis-and-management-of-infectious-diarrhea.pdf"
+  },
+  "idsa-infectious-diarrhea-2017-full": {
+    "title": "2017 IDSA Clinical Practice Guidelines for the Diagnosis and Management of Infectious Diarrhea, full society text",
+    "url": "https://www.idsociety.org/practice-guideline/infectious-diarrhea/"
+  },
   "idsa-infectious-diarrhea-2017-recommendations": {
     "title": "2017 Infectious Diseases Society of America Clinical Practice Guidelines for the Diagnosis and Management of Infectious Diarrhea — Executive Summary and abridged Recommendations (extracted from the society's own full-text page)",
     "url": "https://www.idsociety.org/practice-guideline/infectious-diarrhea/",
@@ -5581,6 +5589,10 @@
     "artifact": {
       "completeness": "full_text"
     }
+  },
+  "rcuk-paediatric-life-support-2025": {
+    "title": "Paediatric life support",
+    "url": "https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/paediatric-basic-life-support-guidelines"
   },
   "redcross-water-safety": {
     "title": "American Red Cross, Water Safety: Chain of Drowning Survival, step 1",
@@ -6532,6 +6544,10 @@
   },
   "wem-guide-v5-participant-assessment": {
     "title": "World Extreme Medicine, Expedition & Wilderness Medicine Guide v5 — Pre-existing medical conditions and participant assessment (pp. 40–44)"
+  },
+  "who-bec-abcde": {
+    "title": "WHO–ICRC Basic Emergency Care: ABCDE and SAMPLE history approach",
+    "url": "https://cdn.who.int/media/docs/default-source/integrated-health-services-(ihs)/csy/bec-slides/bec/bec-abcde-approach.pptx?sfvrsn=a37650c3_6"
   },
   "who-treatment-of-diarrhoea-manual-sections": {
     "title": "The Treatment of Diarrhoea: A manual for physicians and other senior health workers (World Health Organization, 4th revision) — sections 2-4 (definitions, assessment of dehydration, treatment plans A-C) and Annex 2 (ORS solution composition), extracted from the WHO IRIS PDF",
