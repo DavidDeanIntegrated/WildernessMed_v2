@@ -14,7 +14,7 @@ from wmed.curriculum.coverage import MechanismContract, load_contracts
 from wmed.curriculum.loader import load_curriculum
 from wmed.curriculum.plans import generate_plan, load_plan, scope_block
 from wmed.evidence.corpus_assembly import relevant_corpus
-from wmed.models.evidence import EvidencePacket
+from wmed.models.evidence import EvidencePacket, validate_packet
 from wmed.paths import RepoPaths, find_root
 from wmed.review import instruction_check
 from wmed.publication.identity import packet_digest, split_frontmatter
@@ -75,6 +75,13 @@ FILES = {"candidate.md", "packet.json", "corpus.txt", "instructions.md", "input.
          "response-schema.json", "review.json"}
 
 
+def check_packet_corpus(packet, corpus):
+    source_ids = set(re.findall(r'^<source id="([^"]+)"', corpus, re.M))
+    problems = validate_packet(packet, source_ids)
+    if problems:
+        raise ValueError("Evidence packet: " + " | ".join(problems))
+
+
 def prepare(paths, args):
     curr = load_curriculum(paths)
     if args.topic not in curr.topics:
@@ -118,6 +125,7 @@ def prepare(paths, args):
         if assembled.diagnostics.failures:
             raise ValueError("Evidence assembly: " + " | ".join(assembled.diagnostics.failures))
         corpus = assembled.text
+    check_packet_corpus(packet, corpus)
     if not corpus.strip():
         raise ValueError("Missing source corpus")
     included = set(re.findall(r'^<source id="([^"]+)"', corpus, re.M))

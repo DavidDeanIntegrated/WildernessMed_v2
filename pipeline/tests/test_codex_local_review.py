@@ -201,3 +201,15 @@ def test_independent_reader_can_check_renamed_handoff_with_open_findings(indepen
     (handoff / "candidate.md").write_text("changed")
     with pytest.raises(ValueError, match="material changed"):
         check_instruction(handoff, response)
+
+
+def test_packet_claim_collision_stops_the_local_review():
+    from wmed.models.evidence import EvidencePacket
+    from wmed.review.local import check_packet_corpus
+    claim = dict(id="V16", category="diagnosis", claim="An observation.",
+                 source_ids=["study"], evidence_strength="descriptive", confidence="moderate")
+    packet = EvidencePacket.model_validate(dict(topic_id="eye", generated_at="2026-01-01T00:00:00Z",
+        evidence_through="2026-01-01", sources=[dict(source_id="study", type="guideline", evidence_tier=1)],
+        claims=[claim, {**claim, "claim": "Another observation."}]))
+    with pytest.raises(ValueError, match="duplicate claim id: V16"):
+        check_packet_corpus(packet, '<source id="study">\nA source.\n</source>')

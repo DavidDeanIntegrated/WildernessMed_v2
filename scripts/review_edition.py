@@ -14,7 +14,7 @@ from wmed.publication.identity import candidate_digest, packet_digest, split_fro
 from wmed.publication.numeric import check_numeric_preservation
 from wmed.publication.semantics import check_semantic_preservation
 from wmed.publication.strict_gate import load_policy, strict_gate_reasons
-from wmed.review.local import FILES, finish, read_bundle
+from wmed.review.local import FILES, check_packet_corpus, finish, read_bundle
 from wmed.verification.acceptance import evaluate
 from wmed.verification.binding import binding_digest, resolve_binding
 from wmed.verification.units import contract_units
@@ -51,6 +51,7 @@ def eligibility(paths, topic, draft, packet_bytes, record, binding_file):
 
 def private_to_public(request, primary_path, independent_path, root, write):
     files = read_bundle(request, FILES)
+    check_packet_corpus(EvidencePacket.model_validate_json(files['packet.json']), files['corpus.txt'].decode())
     meta = json.loads(files['review.json'])
     if 'instruction_protocol' not in meta:
         raise ValueError('A new review edition requires a two-reader request.')
