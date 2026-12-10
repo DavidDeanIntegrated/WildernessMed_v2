@@ -1,0 +1,15 @@
+{
+  "binding_kind": "direct_evaluation",
+  "candidate_bytes_sha256": "bdd9f3db77c9505b4d2204c7b58c2e0fa9254cd57f9ea28ea67bb9c87253ab61",
+  "candidate_identity_sha256": "1791c05b003c2391478f894d11b33850c72252347a50db08db5f538275861588",
+  "evaluation_input_sha256": "ad4c07bff783d560c2a2715ef27878e3b14cc39af34087441ee4823811b220ec",
+  "evaluation_run": "codex-local/ac2cf81eadb6e25b2bf546f11d17542e29af5b4781f6ac346d55eb4b0bfa4bab/54f85cd78a2d280b669618ccdefceeff18bce2c209a1b91c413d1d8ec8206906/32a96a6dfee81e8fc54acd69ea985c29e116bdd74522f8bc6be3ffefd6c0aa7f",
+  "evidence_packet_sha256": "6a7ff756b87f0d192da9d47e6346c972cd1b56fc1194ff62db4cf0324c6aea76",
+  "record": "verification pair binding",
+  "schema_version": 2,
+  "source_binding_sha256": null,
+  "source_verification_sha256": null,
+  "topic_id": "cold-water-immersion",
+  "verification_context_id": null,
+  "verification_sha256": "652e43aff82eb8e043102cce83b0f49a47194d5bfb861dfc2e87ede7e2ec32e0"
+}

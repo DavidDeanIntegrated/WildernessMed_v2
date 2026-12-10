@@ -1,0 +1,13 @@
+{
+  "topic_id": "cold-water-immersion",
+  "accepted": true,
+  "blockers": [],
+  "advisories": [
+    "[coverage_contract:not_applicable] the curriculum declares no mechanism contract for this topic, so no mechanistic coverage was promised",
+    "[numeric:manual_review] 20 to 30 minutes",
+    "[numeric:manual_review] 30 minutes",
+    "[numeric:manual_review] 4 to 6 hours"
+  ],
+  "not_evaluated": [],
+  "derived_dimension_resolutions": []
+}

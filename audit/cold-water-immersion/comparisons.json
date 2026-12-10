@@ -1,0 +1,1597 @@
+{
+  "request": "ac2cf81eadb6e25b2bf546f11d17542e29af5b4781f6ac346d55eb4b0bfa4bab",
+  "reading": "7ef48414e987d2ff2ef56d38269cc8364a260873a67409ee778efa510257db90",
+  "primary_response_sha256": "54f85cd78a2d280b669618ccdefceeff18bce2c209a1b91c413d1d8ec8206906",
+  "instruction_response_sha256": "32a96a6dfee81e8fc54acd69ea985c29e116bdd74522f8bc6be3ffefd6c0aa7f",
+  "writer": "Codex author for second edition cold-water-immersion",
+  "primary_reader": "Codex independent primary · imm11_primary",
+  "independent_reader": "imm11-exact-dcce5b6d-4637-409f-b944-d5b008c401c7",
+  "frozen_file_sha256": {
+    "candidate.md": "bdd9f3db77c9505b4d2204c7b58c2e0fa9254cd57f9ea28ea67bb9c87253ab61",
+    "corpus.txt": "3294159a8fdbbfaa5c965a935a194bd110745b7aedf0252efa7ce7ad271f6a57",
+    "input.md": "ad4c07bff783d560c2a2715ef27878e3b14cc39af34087441ee4823811b220ec",
+    "instructions.md": "f474c168d22ca1400e1c4a9c581de09df99c8eb50bdbde70d2c17a8c4abb8494",
+    "packet.json": "6a7ff756b87f0d192da9d47e6346c972cd1b56fc1194ff62db4cf0324c6aea76",
+    "response-schema.json": "79f8d97f0ea286014ddb4ff8ef62629d897426da368fc5f9cde56098ec1718ad",
+    "review.json": "341bc2cef39408cffd708de12d881f7bce59b6e23cfd5f10816d8051ab6da951"
+  },
+  "sections_examined": [
+    "S01",
+    "S02",
+    "S03",
+    "S04",
+    "S05",
+    "S06",
+    "S07",
+    "S08",
+    "S09",
+    "S10"
+  ],
+  "primary": [
+    {
+      "candidate_quote": "    - text: Shout for help when you recognize someone in trouble in the water.",
+      "outcome": "supported",
+      "reason": "Frontmatter American Red Cross, Water Safety, Chain of Drowning Survival step 1. Recognition of distress triggers shouting, even before a diagnosis or water entry. C28's current status applies to lay witnesses.",
+      "section": "S01",
+      "challenge": "Who calls for help, and when?",
+      "sources": [
+        {
+          "source_id": "redcross-water-safety",
+          "passage_sha256": "dd48832b5e6cd6b52195a907d460b018cb410740c0015ad66db97b90fca34699"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Shout for help when you recognize someone in trouble in the water.",
+      "outcome": "supported",
+      "reason": "Standalone field card. American Red Cross, Water Safety, Chain of Drowning Survival step 1. Recognition of distress triggers shouting, even before a diagnosis or water entry. C28's current status applies to lay witnesses.",
+      "section": "S02",
+      "challenge": "Who calls for help, and when?",
+      "sources": [
+        {
+          "source_id": "redcross-water-safety",
+          "passage_sha256": "dd48832b5e6cd6b52195a907d460b018cb410740c0015ad66db97b90fca34699"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: Without formal rescue training, reach, throw a rope or float, or row from\n        a safe position. In-water rescue requires specific training, protective gear\n        and safe conditions.",
+      "outcome": "supported",
+      "reason": "Frontmatter WMS 2024, Reaching the Patient. A bystander reaches, throws or rows from safety. A trained rescuer can enter with suitable gear within their training and capacity. C01 accurately assigns the recommendation to WMS.",
+      "section": "S01",
+      "challenge": "Does the safe-position instruction apply to untrained bystanders?",
+      "sources": [
+        {
+          "source_id": "wms-drowning-2024",
+          "passage_sha256": "5a6bdb5d0ed7ed0b9bbb61f0414e2e72b08f6a97a573769ed1024fb463082c12"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Without formal rescue training, reach, throw a rope or float, or row from a safe position. In-water rescue requires specific training, protective gear and safe conditions.",
+      "outcome": "supported",
+      "reason": "Standalone field card. WMS 2024, Reaching the Patient. A bystander reaches, throws or rows from safety. A trained rescuer can enter with suitable gear within their training and capacity. C01 accurately assigns the recommendation to WMS.",
+      "section": "S02",
+      "challenge": "Does the safe-position instruction apply to untrained bystanders?",
+      "sources": [
+        {
+          "source_id": "wms-drowning-2024",
+          "passage_sha256": "5a6bdb5d0ed7ed0b9bbb61f0414e2e72b08f6a97a573769ed1024fb463082c12"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: During water rescue keep the hypothermic patient horizontal, handle gently\n        and minimize effort by the patient. Keep a conscious patient engaged through\n        extraction.",
+      "outcome": "supported",
+      "reason": "Frontmatter WMS 2019, Handling of a hypothermic patient during rescue, also Gentle handling, S54–55. Horizontal support and limited effort apply to hypothermia. Attention and focus apply to conscious patients. A cold swimmer without hypothermia is a different group. C02 is current.",
+      "section": "S01",
+      "challenge": "Is horizontal extraction for all swimmers or for a hypothermic patient?",
+      "sources": [
+        {
+          "source_id": "wms-hypothermia-2019-fulltext",
+          "passage_sha256": "ea66c5dcfe92cdc4055b6d5a8c6a95cfd4444f5e5579983b4ac4f60bb051c953"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "During water rescue keep the hypothermic patient horizontal, handle gently and minimize effort by the patient. Keep a conscious patient engaged through extraction.",
+      "outcome": "supported",
+      "reason": "Standalone field card. WMS 2019, Handling of a hypothermic patient during rescue, also Gentle handling, S54–55. Horizontal support and limited effort apply to hypothermia. Attention and focus apply to conscious patients. A cold swimmer without hypothermia is a different group. C02 is current.",
+      "section": "S02",
+      "challenge": "Is horizontal extraction for all swimmers or for a hypothermic patient?",
+      "sources": [
+        {
+          "source_id": "wms-hypothermia-2019-fulltext",
+          "passage_sha256": "ea66c5dcfe92cdc4055b6d5a8c6a95cfd4444f5e5579983b4ac4f60bb051c953"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: After extraction, if an adult or child is apneic with a definite pulse,\n        it is reasonable for a trained rescuer to provide rescue breaths promptly\n        by the first available means.",
+      "outcome": "supported",
+      "reason": "Frontmatter AHA 2025 Part 10, Prehospital Ventilation recommendation 1, 2a C-EO. A trained rescuer with no equipment can give immediate mouth-to-mouth for isolated respiratory arrest. Loss of circulation triggers the adjacent CPR branch. C26 preserves the recommendation's population, urgency and permissive strength.",
+      "section": "S01",
+      "challenge": "Does apnea with circulation call for compressions or prompt rescue breaths?",
+      "sources": [
+        {
+          "source_id": "aha-2025-part10-drowning-section",
+          "passage_sha256": "23c9c6b9a496b3ed6a192f89fe7511013dc6707de4c88b2da94c82cd5e03bacf"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "After extraction, if an adult or child is apneic with a definite pulse, it is reasonable for a trained rescuer to provide rescue breaths promptly by the first available means.",
+      "outcome": "supported",
+      "reason": "Standalone field card. AHA 2025 Part 10, Prehospital Ventilation recommendation 1, 2a C-EO. A trained rescuer with no equipment can give immediate mouth-to-mouth for isolated respiratory arrest. Loss of circulation triggers the adjacent CPR branch. C26 preserves the recommendation's population, urgency and permissive strength.",
+      "section": "S02",
+      "challenge": "Does apnea with circulation call for compressions or prompt rescue breaths?",
+      "sources": [
+        {
+          "source_id": "aha-2025-part10-drowning-section",
+          "passage_sha256": "23c9c6b9a496b3ed6a192f89fe7511013dc6707de4c88b2da94c82cd5e03bacf"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: After removal from the water, start CPR that includes breaths and compressions\n        before applying the AED to an adult or child in drowning cardiac arrest.",
+      "outcome": "supported",
+      "reason": "Frontmatter AHA 2025 Part 10, AED First Versus CPR First recommendation 1 and CPR recommendation 1. Once removed, an adult or child in drowning arrest receives compressions and breaths before AED application. C03 does not impose a minimum duration of CPR.",
+      "section": "S01",
+      "challenge": "Can AED application take priority over starting drowning CPR?",
+      "sources": [
+        {
+          "source_id": "aha-2025-part10-drowning-section",
+          "passage_sha256": "f0e24018ef8f1a175688aaef09bb4579703764f79ce4afdf7b70f7067a27dd71"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "After removal from the water, start CPR that includes breaths and compressions before applying the AED to an adult or child in drowning cardiac arrest.",
+      "outcome": "supported",
+      "reason": "Standalone field card. AHA 2025 Part 10, AED First Versus CPR First recommendation 1 and CPR recommendation 1. Once removed, an adult or child in drowning arrest receives compressions and breaths before AED application. C03 does not impose a minimum duration of CPR.",
+      "section": "S02",
+      "challenge": "Can AED application take priority over starting drowning CPR?",
+      "sources": [
+        {
+          "source_id": "aha-2025-part10-drowning-section",
+          "passage_sha256": "f0e24018ef8f1a175688aaef09bb4579703764f79ce4afdf7b70f7067a27dd71"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: After drowning arrest, when a rescuer is unable, unwilling or untrained\n        to give breaths, compressions alone are reasonable for adults and may be reasonable\n        for children until help arrives.",
+      "outcome": "supported",
+      "reason": "Frontmatter AHA 2025 Part 10, CPR recommendations 2 and 3. The three rescuer limitations are alternatives. For the same untrained rescuer the adult option is reasonable and the pediatric option may be reasonable until help arrives. C16 preserves the distinction.",
+      "section": "S01",
+      "challenge": "Would the exception work for a lone rescuer who cannot give breaths?",
+      "sources": [
+        {
+          "source_id": "aha-2025-part10-drowning-section",
+          "passage_sha256": "ffeba0e6a278f1e7e5d7ca865f2bee6035059faee7980ec704ca784e3f5cd784"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "After drowning arrest, when a rescuer is unable, unwilling or untrained to give breaths, compressions alone are reasonable for adults and may be reasonable for children until help arrives.",
+      "outcome": "supported",
+      "reason": "Standalone field card. AHA 2025 Part 10, CPR recommendations 2 and 3. The three rescuer limitations are alternatives. For the same untrained rescuer the adult option is reasonable and the pediatric option may be reasonable until help arrives. C16 preserves the distinction.",
+      "section": "S02",
+      "challenge": "Would the exception work for a lone rescuer who cannot give breaths?",
+      "sources": [
+        {
+          "source_id": "aha-2025-part10-drowning-section",
+          "passage_sha256": "ffeba0e6a278f1e7e5d7ca865f2bee6035059faee7980ec704ca784e3f5cd784"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: Evacuate immediately to advanced care for abnormal lung sounds, severe\n        cough, airway foam, frothy sputum, depressed mentation or hypotension unless\n        evacuation risks outweigh potential benefits.",
+      "outcome": "supported",
+      "reason": "Frontmatter WMS 2024, Disposition in the Wilderness recommendation 1. Severe cough alone warrants immediate advanced care when evacuation risks do not outweigh benefit. An unsafe evacuation retains the explicit exception. C04 is current.",
+      "section": "S01",
+      "challenge": "Does a single danger sign trigger immediate evacuation?",
+      "sources": [
+        {
+          "source_id": "wms-drowning-2024",
+          "passage_sha256": "c1f78fe26dafadf05f532b282bcba4a713ac5c09cc7719b0c7f325524013b129"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Evacuate immediately to advanced care for abnormal lung sounds, severe cough, airway foam, frothy sputum, depressed mentation or hypotension unless evacuation risks outweigh potential benefits.",
+      "outcome": "supported",
+      "reason": "Standalone field card. WMS 2024, Disposition in the Wilderness recommendation 1. Severe cough alone warrants immediate advanced care when evacuation risks do not outweigh benefit. An unsafe evacuation retains the explicit exception. C04 is current.",
+      "section": "S02",
+      "challenge": "Does a single danger sign trigger immediate evacuation?",
+      "sources": [
+        {
+          "source_id": "wms-drowning-2024",
+          "passage_sha256": "c1f78fe26dafadf05f532b282bcba4a713ac5c09cc7719b0c7f325524013b129"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Cold shock can impair breathing immediately. Swimming failure from peripheral cooling can occur while core temperature remains near normal.",
+      "outcome": "supported",
+      "reason": "Leuci et al., 2026 narrative review abstract. Early aspiration and peripheral motor failure may precede a significant core temperature decrease. C05 carries no society recommendation status or numerical prediction.",
+      "section": "S03",
+      "challenge": "Must core temperature already be low when the swimmer loses coordination?",
+      "sources": [
+        {
+          "source_id": "doi-10-1152-japplphysiol-00578-2026",
+          "passage_sha256": "1a1bd248a027cbed1621a28ebb4ed6183083629dcd0a09bc568f737ee2208c34"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "A person can aspirate water before becoming hypothermic, and can already be hypothermic when they enter the water. Obtain the history of both the immersion and the interval when breathing may have been impaired. These answer different questions at handover.",
+      "outcome": "supported",
+      "reason": "The review distinguishes sustained exposure and systemic cooling from earlier aspiration and hypoxic arrest. Asking about each interval is a clinical application. This text gives no time cutoff.",
+      "section": "S03",
+      "challenge": "Can duration of immersion stand in for time without an airway?",
+      "sources": [
+        {
+          "source_id": "doi-10-1152-japplphysiol-00578-2026",
+          "passage_sha256": "7846f86e2839f255db6fb68edca31685d98c9adb97e9370316001119a204e562"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Without formal rescue training, reach, throw a rope or float, or row from a safe position. In-water rescue requires specific training, protective gear and safe conditions.",
+      "outcome": "supported",
+      "reason": "WMS Reaching the Patient retains the limits of training and safety. The adjacent scenario communicates lost grip and airway support to trained rescuers.",
+      "section": "S04",
+      "challenge": "Could failed grip justify hazardous entry by a bystander?",
+      "sources": [
+        {
+          "source_id": "wms-drowning-2024",
+          "passage_sha256": "9f82ca291915bcc49fae81440387fac64faf217c2ca0e2920b85e4f9e8bb4503"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "AHA permits rescuers trained specifically in in-water ventilation to consider breaths for an unresponsive adult or child after drowning when safe for the rescuer. Consider equipment and distance to shore.",
+      "outcome": "supported",
+      "reason": "AHA 2025 In-Water Breaths, single recommendation 2b C-LD, and supportive text S595. A trained rescuer may consider them for unresponsiveness when safe. Equipment and distance inform individual judgment.",
+      "section": "S04",
+      "challenge": "Does AHA require in-water breaths, including near shore?",
+      "sources": [
+        {
+          "source_id": "aha-2025-part10-drowning-section",
+          "passage_sha256": "55873fecc0b6b188f36e792cac7e7d8c136dd516f09909420ef31aa0b2f30fbe"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "WMS permits considering in-water breaths only with adequate training, ability and equipment for safe, effective performance, sufficiently safe conditions and a point of extraction sufficiently far away to warrant the attempt. Stop if unsafe.",
+      "outcome": "supported",
+      "reason": "WMS 2024 In-Water Resuscitation. WMS specifically requires adequate training, ability, equipment, safe conditions and sufficient extraction distance. A qualified rescuer immediately beside a landing does not delay extraction under this WMS condition.",
+      "section": "S04",
+      "challenge": "Does WMS use the same distance and equipment test as the AHA table?",
+      "sources": [
+        {
+          "source_id": "wms-drowning-2024",
+          "passage_sha256": "ddce695afaffb39815169aa0041f695c53bb3a7982be09ff96f53e41ccb33a81"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "If in-water breaths are unsafe, extract rapidly without delaying for them. Do not attempt chest compressions in water; remove a pulseless patient as rapidly and safely as possible.",
+      "outcome": "supported",
+      "reason": "WMS's graded recommendation directs immediate safe extraction without waiting for in-water ventilation in hazardous conditions, and rules out in-water compressions. Safe boat CPR after removal remains possible.",
+      "section": "S04",
+      "challenge": "What happens if the water becomes unsafe or the patient has no pulse?",
+      "sources": [
+        {
+          "source_id": "wms-drowning-2024",
+          "passage_sha256": "56818d2c8f91a05372bf9ee3301a4424330b05aa3974d937b53d497407db5c84"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "After extraction, if an adult or child is apneic with a definite pulse, it is reasonable for a trained rescuer to provide rescue breaths promptly by the first available means.",
+      "outcome": "supported",
+      "reason": "AHA Prehospital Ventilation recommendation 1 applies to isolated respiratory arrest and cardiac arrest. First available means include mouth-to-mouth, pocket mask and bag-mask. For cardiac arrest the body also directs CPR.",
+      "section": "S04",
+      "challenge": "Does equipment have to be fetched for a patient with apnea and a definite pulse?",
+      "sources": [
+        {
+          "source_id": "aha-2025-part10-drowning-section",
+          "passage_sha256": "23c9c6b9a496b3ed6a192f89fe7511013dc6707de4c88b2da94c82cd5e03bacf"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "When resuscitating after drowning, give the highest oxygen concentration available initially. In respiratory distress or arrest favor positive-pressure ventilation over passive oxygen. If several methods are available, select the one that most effectively delivers the highest oxygen concentration. If a device fails, attempt mouth-to-mouth or bag-mask ventilation within the competency limits below.",
+      "outcome": "supported",
+      "reason": "WMS 2024 Oxygenation, graded recommendation. Highest available concentration initially, positive pressure in distress or arrest, and effective delivery govern choice. If the device fails, mouth-to-mouth or competent BVM use are alternatives. No numeric saturation target or wait for oxygen is introduced. C27 current.",
+      "section": "S04",
+      "challenge": "What oxygen concentration, ventilation modality and backup does WMS specify?",
+      "sources": [
+        {
+          "source_id": "wms-drowning-2024",
+          "passage_sha256": "886c614c2ac00928de818f77172eae0fe29b6160f1001909c6c2df2c891a3bdc"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Rescuers with a duty to act should use bag-mask ventilation only within a competency-based program with regular retraining and equipment maintenance. Otherwise, consider mouth-to-mouth or mouth-to-mask.",
+      "outcome": "supported",
+      "reason": "WMS 2024 Oxygenation, qualification immediately preceding graded recommendation. A responder in a regularly maintained competency program may use the BVM. Otherwise mouth-to-mouth or mouth-to-mask should be considered. C29 correctly attributes the qualification to WMS.",
+      "section": "S04",
+      "challenge": "Can any duty-to-act responder simply switch to a bag-mask?",
+      "sources": [
+        {
+          "source_id": "wms-drowning-2024",
+          "passage_sha256": "69a58fa38c20cd107348e50d0c5b6aba737a15709a5e94c2a03eea28907838cd"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Immersion exerts pressure on the dependent limbs. Removing that support can allow blood to pool in the legs as the patient is lifted upright, reducing venous return. A cold myocardium may compensate poorly. Warm central blood redistributes heat into cooler peripheral tissues, and cooler blood returning centrally can contribute to a continued fall in core temperature after extraction. This afterdrop is a change in temperature. Circumrescue collapse describes the clinical event around the time of rescue. An observer can report a collapse without knowing which mechanism produced it.",
+      "outcome": "supported",
+      "reason": "WMS 2019, Core temperature afterdrop and Circumrescue collapse, S54. Hydrostatic support, venous return and peripheral heat transfer support a possible pathway. The two terms refer respectively to a temperature trajectory and a clinical event.",
+      "section": "S05",
+      "challenge": "Does removal itself prove the cause of collapse and does afterdrop mean the same thing?",
+      "sources": [
+        {
+          "source_id": "wms-hypothermia-2019-fulltext",
+          "passage_sha256": "40c2a4eae7d8ca7c4db01fb5a63b8a00d77a563e11a27e3678e7edc73322a747"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "During water rescue keep the hypothermic patient horizontal, handle gently and minimize effort by the patient. Keep a conscious patient engaged through extraction.",
+      "outcome": "supported",
+      "reason": "WMS Handling and Gentle handling recommendations. Minimize effort and support the patient horizontally and gently. C02's authority includes mental engagement while conscious; it does not imply effort from an unconscious victim.",
+      "section": "S05",
+      "challenge": "Should the hypothermic patient climb out or be moved vigorously?",
+      "sources": [
+        {
+          "source_id": "wms-hypothermia-2019-fulltext",
+          "passage_sha256": "6d0897b4bff640a60f81b99befe4cab85ce0d49f331bdea81ab69b943ffa84af"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "A patient going quiet or limp during the lift needs immediate reassessment. Do not assume a sudden loss of responsiveness is simply relaxation or an expected part of rewarming. Reassess for impaired breathing, circulatory collapse, trauma and arrest.",
+      "outcome": "supported",
+      "reason": "WMS Circumrescue collapse lists dysrhythmia and hypotension and describes several possible presentations. Reassessment rather than assigning a benign mechanism is a supported application.",
+      "section": "S05",
+      "challenge": "Can a sudden collapse during rescue safely be assigned to relaxation?",
+      "sources": [
+        {
+          "source_id": "wms-hypothermia-2019-fulltext",
+          "passage_sha256": "3772c40abb6b462b9f31d40eae1f819b933be3bbb81e47f986a7a1913a2ed3df"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Respiratory impairment from immersion or submersion constitutes drowning even in a person who survives. A cold, wet patient who kept the airway above water throughout may need hypothermia care without a drowning injury.",
+      "outcome": "supported",
+      "reason": "WMS 2024 definition permits fatal and nonfatal outcomes. Respiratory impairment from immersion/submersion is the deciding feature. Hypothermia alone is a separate problem.",
+      "section": "S06",
+      "challenge": "Does survival exclude the diagnosis of drowning?",
+      "sources": [
+        {
+          "source_id": "wms-drowning-2024",
+          "passage_sha256": "80875e5819101a0471b99df98b29f99cceca25d6ac9ff9346a12a552927fa4d4"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Trained rescuers may begin drowning CPR with breaths first if this does not delay compressions. Do not wait for ventilation equipment to begin compressions.",
+      "outcome": "supported",
+      "reason": "AHA Part 10 CPR recommendation 4 and supportive text S598. A trained rescuer can start with available breaths. Waiting for equipment changes the case and cannot delay compressions.",
+      "section": "S06",
+      "challenge": "Is breaths-first obligatory, or allowed to delay compressions?",
+      "sources": [
+        {
+          "source_id": "aha-2025-part10-drowning-section",
+          "passage_sha256": "4861f01a9fefc7277066ea592579dae4bbd7fb0e05b82300675e80556c571f77"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "After removal from the water, start CPR that includes breaths and compressions before applying the AED to an adult or child in drowning cardiac arrest.",
+      "outcome": "supported",
+      "reason": "AHA AED recommendation 1 concerns application. Parallel retrieval while the first rescuer starts CPR preserves this order. It applies to drowning arrest.",
+      "section": "S06",
+      "challenge": "Does retrieval by a second rescuer contradict CPR before AED application?",
+      "sources": [
+        {
+          "source_id": "aha-2025-part10-drowning-section",
+          "passage_sha256": "9a0c99b94f6b0132a0388833724103d4f3087adf205a2458b48855af1839b9e9"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "If the rescuer cannot, will not, or does not know how to give breaths, compression-only CPR until help arrives is a fallback. AHA gives that option stronger support in adults than in children.",
+      "outcome": "supported",
+      "reason": "AHA CPR recommendations 2–3 make compressions alone a fallback when breaths cannot be provided. The field card states both grades and this passage preserves their order.",
+      "section": "S06",
+      "challenge": "Does prose collapse the adult and pediatric fallback?",
+      "sources": [
+        {
+          "source_id": "aha-2025-part10-drowning-section",
+          "passage_sha256": "ffeba0e6a278f1e7e5d7ca865f2bee6035059faee7980ec704ca784e3f5cd784"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "A collapse witnessed before entry into the water also raises the possibility of a primary cardiac event. Give the crew that history.",
+      "outcome": "supported",
+      "reason": "AHA AED versus CPR synopsis identifies primary cardiac causes in some cases. Communicating observed collapse does not assert that it is diagnostic or create a new AED-first rule.",
+      "section": "S06",
+      "challenge": "Does a possible primary cardiac event create a new protocol for all immersion arrests?",
+      "sources": [
+        {
+          "source_id": "aha-2025-part10-drowning-section",
+          "passage_sha256": "6300b7c6b838ce7ed925dd4b89bfda2371864892855d6806cbec440faaed2d96"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For an adult or child in hypothermic cardiac arrest with a shockable rhythm, AHA says it may be reasonable to give one shock and, if unsuccessful, to defer further shocks until core temperature is at least 30°C.",
+      "outcome": "supported",
+      "reason": "AHA 2025 Environmental Hypothermia adult table, recommendation 5, 2b C-LD. After an unsuccessful first shock below 30°C deferral is optional. Exactly 30°C satisfies the threshold. C20/N20a/N20b correctly report the AHA recommendation.",
+      "section": "S06",
+      "challenge": "What does AHA permit for a shockable adult at 29.9°C and exactly 30°C?",
+      "sources": [
+        {
+          "source_id": "aha-2025-environmental-hypothermia",
+          "passage_sha256": "ccb0948baaf28cc950157cc893435534d3ca8c9c01f98adfa3e53cfa890d0f01"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For an adult or child in hypothermic cardiac arrest with a shockable rhythm, AHA says it may be reasonable to give one shock and, if unsuccessful, to defer further shocks until core temperature is at least 30°C.",
+      "outcome": "supported",
+      "reason": "AHA 2025 Environmental Hypothermia pediatric recommendation 6, 2b C-EO. The same unsuccessful first attempt and inclusive threshold apply. The pediatric evidence grade is not exaggerated.",
+      "section": "S06",
+      "challenge": "Does AHA actually extend the one-shock option to children?",
+      "sources": [
+        {
+          "source_id": "aha-2025-environmental-hypothermia",
+          "passage_sha256": "ccbac93f66ea7e1efa30f28b869febe50f785d7f95551af15b448f39a353881a"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "ERC 2025 describes a different protocol: for persistent VF or pulseless VT after three shocks, delaying further attempts until core temperature is above 30°C is reasonable.",
+      "outcome": "supported",
+      "reason": "ERC 2025 Accidental hypothermia, detailed defibrillation guidance. Persistent VF/pulseless VT after three shocks permits delay until above 30°C. Exactly 30°C has not crossed this boundary. The separate Fig. 14 instruction to delay further attempts concerns a critically buried avalanche victim. C21/N21a/N21b do not present the avalanche caption as a universal mandate.",
+      "section": "S06",
+      "challenge": "What rhythm, shock count, discretion and strict temperature boundary does ERC specify?",
+      "sources": [
+        {
+          "source_id": "erc-2025-avalanche-hypothermia-section",
+          "passage_sha256": "c6d33539debc5de1eb976a6b0f7b6543bcc16c5744eeefdca9435c05e32514b4"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "These protocols use different numbers of attempts and temperature cutoffs. In profound hypothermia, apparent vital signs can be exceptionally slow and management can differ. The accidental hypothermia pathway addresses assessing for signs of life and directing hypothermic arrest to an appropriate center.",
+      "outcome": "supported",
+      "reason": "WMS 2019 Resuscitation of hypothermic patients notes potentially impalpable slow pulses and shallow breathing. The chapter explicitly sends this assessment and arrest destination to the accidental hypothermia pathway; it specifies no replacement between AHA and ERC.",
+      "section": "S06",
+      "challenge": "Could markedly slow vital signs be mistaken for cardiac arrest?",
+      "sources": [
+        {
+          "source_id": "wms-hypothermia-2019-fulltext",
+          "passage_sha256": "3874b9c962eccf0af8fe08ca8623ff0f036674aad3710086447b3f21ebd7ca3c"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "When safe shelter is available, remove wet clothing gently, cutting it away as needed. If removal would expose the patient, use a vapor barrier and insulation until protected.",
+      "outcome": "supported",
+      "reason": "WMS 2019 Prevention of further heat loss. On the exposed deck, protect and insulate the patient. In protection from the cold, remove wet clothing gently. Ground, head and neck insulation in the next sentences match the same recommendation.",
+      "section": "S07",
+      "challenge": "When may wet clothing be cut off?",
+      "sources": [
+        {
+          "source_id": "wms-hypothermia-2019-fulltext",
+          "passage_sha256": "e1e850cfb6b539c4e28799f57d14b0099b196a52debafdeea93e0f7dc8d82d10"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Apply suitable external heat to the upper trunk, especially axillae, chest and back. Protect the skin against burns and continue insulation during evacuation.",
+      "outcome": "supported",
+      "reason": "WMS 2019 Active external rewarming recommends axillae, chest and back. The directions specify upper-trunk heat and skin protection. They do not suggest heating exposed limbs for core rewarming.",
+      "section": "S07",
+      "challenge": "Where should suitable external heat be applied?",
+      "sources": [
+        {
+          "source_id": "wms-hypothermia-2019-fulltext",
+          "passage_sha256": "06c05c5ddf2e3cafa9ebfa7ed57deb81b72d4c7ee7bb922a7a07ed930e56c6a9"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Use forced-air warming during ground or air transport if available. Otherwise other heat sources can continue with appropriate burn protection.",
+      "outcome": "supported",
+      "reason": "WMS 2019 Methods of rewarming during transport recommends forced air if available in ground or air transport, and allows continued alternatives if unavailable. C23 preserves that condition.",
+      "section": "S07",
+      "challenge": "Is forced-air warming optional even when available during transport?",
+      "sources": [
+        {
+          "source_id": "wms-hypothermia-2019-fulltext",
+          "passage_sha256": "3fe2a574d61a4204f732dda3750e3dab7664ed37cff363192ca1f1f54c3fba76"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Never use a charcoal Heat Pac in aircraft. In a ground ambulance ignite it outside, wait until initial smoke subsides, ventilate the compartment and monitor carbon monoxide.",
+      "outcome": "supported",
+      "reason": "WMS 2019 Transport warning. Outdoor ignition and delayed entry until smoke subsides, ventilation and CO monitoring apply to ground ambulance use. In an aircraft the device should not be used. The card does not turn a ground precaution into air permission.",
+      "section": "S07",
+      "challenge": "Do ambulance precautions extend to use in an aircraft?",
+      "sources": [
+        {
+          "source_id": "wms-hypothermia-2019-fulltext",
+          "passage_sha256": "51ef4e99d368325051076a129373e580fbb7221011d6d782b0c3fce2c7118e17"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Follow heat-source instructions and use a skin barrier where indicated. Inspect heated skin every 20 to 30 minutes for excess redness or burns. Stop local heating if injury threatens.",
+      "outcome": "supported",
+      "reason": "WMS 2019 Protection of cold skin, graded recommendation. It is a repeated skin examination interval during active heating. Manufacturer-specific contact precautions and stopping local heat if injury threatens preserve the warning.",
+      "section": "S07",
+      "challenge": "Is 20–30 minutes a target warming duration or a skin-check interval?",
+      "sources": [
+        {
+          "source_id": "wms-hypothermia-2019-fulltext",
+          "passage_sha256": "8780996b710ffbfa423d0df0e5bc35d4544c0482973a45916fb95dbb8007f987"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Do not use small chemical heat packs for core rewarming. If CPR or chest injury precludes chest heat, the upper back or head may be used. Heat on the back requires regular access for skin checks.",
+      "outcome": "supported",
+      "reason": "WMS Active external rewarming permits either if the chest is unavailable. Use of the back requires observation for burns, including under pressure.",
+      "section": "S07",
+      "challenge": "Does CPR preventing chest heat also rule out back or head heat?",
+      "sources": [
+        {
+          "source_id": "wms-hypothermia-2019-fulltext",
+          "passage_sha256": "493173fbe559c31e806d5ae74ce4ddfe56afb03b7f6f97d0008f762b64b85321"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Do not use small chemical heat packs for core rewarming.",
+      "outcome": "supported",
+      "reason": "WMS 2019 Small chemical heat packs distinguishes core rewarming from hand or foot protection. Both draft and packet C13 retain the specific core indication.",
+      "section": "S07",
+      "challenge": "Does the pack restriction also prohibit appropriate local cold injury prevention?",
+      "sources": [
+        {
+          "source_id": "wms-hypothermia-2019-fulltext",
+          "passage_sha256": "53262fe12e0d2ec3739e506755428840d90c2c1acf257dc2dd8a2494a07cb985"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "If a mildly hypothermic patient is alert, shivering and can swallow safely, provide insulation and carbohydrate. Observe before attempting exercise.",
+      "outcome": "supported",
+      "reason": "WMS 2019 Shivering. Alertness, shivering and protection from aspiration govern oral carbohydrate. A drowsy patient is not asked to drink, and insulation is retained.",
+      "section": "S07",
+      "challenge": "Who can be given oral carbohydrate?",
+      "sources": [
+        {
+          "source_id": "wms-hypothermia-2019-fulltext",
+          "passage_sha256": "769c91981085339f2e62bed74edacd45c3ad51042da6c5f55c7a59fe7d694782"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For an alert, shivering patient with possible hypothermia, insulate and allow shivering before exercise. WMS describes about 30 minutes depending on circumstances; immediate movement for safety may be necessary, with close monitoring.",
+      "outcome": "supported",
+      "reason": "WMS 2019 Delay exercise, discussion. About 30 minutes depends on circumstances and is not the graded recommendation's fixed minimum. C14 is current for the qualified management plan. N14 appropriately lacks recommendation status for the number. Immediate movement to safety warrants close monitoring.",
+      "section": "S07",
+      "challenge": "Must the patient remain in a hazardous location for exactly 30 minutes?",
+      "sources": [
+        {
+          "source_id": "wms-hypothermia-2019-fulltext",
+          "passage_sha256": "0e0ac56a4f5c8ba2ca24c4fd03ea6f1a82fa8fc4bbca75d7cd53aac0a04de12a"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "If they can subsequently stand without difficulty, resume activity gradually, with monitoring, and stop if their condition worsens.",
+      "outcome": "supported",
+      "reason": "WMS Delay exercise, graded recommendation. Gradual activity follows uncomplicated standing. Stop on deterioration. Time elapsed by itself is insufficient.",
+      "section": "S07",
+      "challenge": "What if an alert patient cannot stand or deteriorates on the walk?",
+      "sources": [
+        {
+          "source_id": "wms-hypothermia-2019-fulltext",
+          "passage_sha256": "57874ce4995a4d6a06a4d12bc078bd22fdd219f84f53c200a155be5849efc969"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Evacuate immediately to advanced care for abnormal lung sounds, severe cough, airway foam, frothy sputum, depressed mentation or hypotension unless evacuation risks outweigh potential benefits.",
+      "outcome": "supported",
+      "reason": "WMS Wilderness disposition recommendation 1 treats the signs as alternatives. A patient with depressed mentation and clear lungs still meets the condition. Evacuation risk is considered.",
+      "section": "S08",
+      "challenge": "Does resolution of cough cancel another independently severe sign?",
+      "sources": [
+        {
+          "source_id": "wms-drowning-2024",
+          "passage_sha256": "c1f78fe26dafadf05f532b282bcba4a713ac5c09cc7719b0c7f325524013b129"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For a drowning patient with normal lung sounds and no symptoms except possibly a mild cough, WMS suggests considering release from the scene. Ideally a companion monitors for symptoms for 4 to 6 hours, or the patient is advised to seek care if symptoms appear.",
+      "outcome": "supported",
+      "reason": "WMS 2024 Disposition in the wilderness, second bullet. Normal lungs with at most a mild cough allow consideration of scene release. A companion ideally monitors the next 4–6 hours, or the patient receives return advice. C10/N10 correctly encode the options.",
+      "section": "S08",
+      "challenge": "Must every asymptomatic patient stay on scene under observation?",
+      "sources": [
+        {
+          "source_id": "wms-drowning-2024",
+          "passage_sha256": "0f0a2f605ea2a0335286887f6adc546dd79cab9a5b4624bdcf87d47c5f60990e"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "When evacuation is difficult or may compromise the expedition, WMS suggests observing mildly symptomatic drowning patients with normal mentation for 4 to 6 hours. Evacuate promptly for any decompensation unless evacuation risks outweigh potential benefit.",
+      "outcome": "supported",
+      "reason": "WMS third bullet. Mild symptoms plus normal mentation in a difficult or expedition-compromising evacuation allow observation. Deterioration at hour one prompts evacuation subject to the stated risk exception. C09/N09 are supported.",
+      "section": "S08",
+      "challenge": "Is a 4–6 hour field observation period routine or conditional?",
+      "sources": [
+        {
+          "source_id": "wms-drowning-2024",
+          "passage_sha256": "3339f9cb821f4e89b2204fe85539e65c55fd544a66a44961782d8eb2168d66fd"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "If evacuation of a mildly symptomatic drowning patient is underway and the patient becomes asymptomatic for 4 to 6 hours, WMS suggests canceling further evacuation and resuming previous activity.",
+      "outcome": "supported",
+      "reason": "WMS fourth bullet. The patient was mildly symptomatic at initial evacuation. If symptoms ceased only one hour ago after a four-hour transfer, the cancellation condition has not been met. Four to six asymptomatic hours allow the suggestion to cancel. C15/N15 supported.",
+      "section": "S08",
+      "challenge": "Is an elapsed transport time of four hours enough to cancel evacuation?",
+      "sources": [
+        {
+          "source_id": "wms-drowning-2024",
+          "passage_sha256": "bfea65d544de3e478a6fbcc6848bdeedfaf3a445a0cd8ad9e6e4d9fecf8e9c80"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "WMS recommends hospital observation for an asphyxiated hypothermic patient. A patient meeting trauma criteria should be transported to a trauma center.",
+      "outcome": "supported",
+      "reason": "WMS 2019, Hypothermic patients who are alert but have comorbidities. Hospital observation for asphyxia and a trauma center for qualifying injury remain indicated even when lungs clear. In isolation a mild post-drowning cough can qualify for the separate WMS 2024 scene-release option. C22's authority is a destination recommendation.",
+      "section": "S08",
+      "challenge": "Does a reassuring lung examination alone permit release after hypothermia with asphyxia or qualifying trauma?",
+      "sources": [
+        {
+          "source_id": "wms-hypothermia-2019-fulltext",
+          "passage_sha256": "18544c51def423f6a3aa2c032b89ceea0c288628873458f8d24006c6bdc63731"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "At handover distinguish estimated immersion time from the time the airway was submerged, and identify which intervals were witnessed.",
+      "outcome": "supported",
+      "reason": "WMS 2024 evaluation of submersion time notes that witness information can be incomplete and studies use particular time origins. The handover instruction asks for separate estimates and certainty, without a prognostic cutoff.",
+      "section": "S08",
+      "challenge": "Does reporting immersion time establish a known submersion duration?",
+      "sources": [
+        {
+          "source_id": "wms-drowning-2024",
+          "passage_sha256": "545b88d809ed698aa15a9418bdb9146d695da0c96a85124b6c9f84c76729c5ec"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Give measured temperature with its measurement site when available, since measurements from different sites and instruments do not carry the same clinical meaning in a cold patient.",
+      "outcome": "supported",
+      "reason": "WMS 2019 temperature assessment gives method-specific guidance, including a preferred esophageal reading when the airway is secured. Reporting the site is an application of that distinction.",
+      "section": "S08",
+      "challenge": "Can a peripheral reading be passed off as an interchangeable core measurement?",
+      "sources": [
+        {
+          "source_id": "wms-hypothermia-2019-fulltext",
+          "passage_sha256": "0deae0efa3ec8aca57f8412334b8e93818d48b0dde4a1f02aa4a1319cf47d534"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For boating and other water sports for which life jackets are recommended, use a properly fitted life jacket that meets local regulatory specifications and wear it. Its flotation matters when cold or fatigue impairs swimming.",
+      "outcome": "supported",
+      "reason": "WMS 2024 Personal Flotation Devices confines this recommendation to boating and sports for which life jackets are recommended and specifies fit, local standards and wear. C08 does not mandate the same device for all situations.",
+      "section": "S09",
+      "challenge": "Does this life-jacket advice cover every activity around water?",
+      "sources": [
+        {
+          "source_id": "wms-drowning-2024",
+          "passage_sha256": "23fe504846ab878c29a6d947f7a089f648703f7b322d06aaa976f3a3cf8fd794"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Check that the life jacket meets local regulatory specifications, fits and is worn, assign roles for calling rescue and getting insulation ready, and rehearse retrieval under controlled conditions with qualified instruction.",
+      "outcome": "supported",
+      "reason": "WMS Reaching the Patient requires trained designated rescue personnel and familiarity with equipment. Route-specific roles and rehearsing an incapacitated rescue are explicitly presented as practical planning applications; the clinical reason is peripheral motor failure.",
+      "section": "S09",
+      "challenge": "Does the chapter attribute its route-specific drills to a clinical trial?",
+      "sources": [
+        {
+          "source_id": "wms-drowning-2024",
+          "passage_sha256": "9f82ca291915bcc49fae81440387fac64faf217c2ca0e2920b85e4f9e8bb4503"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "- **wms-hypothermia-2019-fulltext** — Wilderness Medical Society Clinical Practice Guidelines for the Out-of-Hospital Evaluation and Treatment of Accidental Hypothermia: 2019 Update",
+      "outcome": "supported",
+      "reason": "The bibliography identifies the WMS 2019 society guideline used for those recommendations. Distinct 2025 AHA and ERC treatment passages are sourced separately. No formal replacement of the cited WMS field-handling guidance appears in the sealed originals. Reconciliation covered S01–S10, all seven named originals, all 29 C claims and nine numeric records (including the discussion-only N14), and all frontmatter/field-card entries. No drugs, doses, formal replacement assertions or unresolved decisions were identified. Source verification is limited to the supplied extracts, including the narrative review abstract and Red Cross step 1.",
+      "section": "S10",
+      "challenge": "Can the hypothermia handling, transport and warming authority be identified?",
+      "sources": [
+        {
+          "source_id": "wms-hypothermia-2019-fulltext",
+          "passage_sha256": "4ba59869833117226d6795b308594cf4acff65d67aa6c259dcff352191c1e037"
+        }
+      ]
+    }
+  ],
+  "independent": [
+    {
+      "candidate_quote": "**From shore.** Shout for help when you recognize someone in trouble in the water.",
+      "outcome": "supported",
+      "reason": "A bystander who recognizes distress alerts others immediately. The Red Cross makes recognition sufficient to shout for help.",
+      "id": "I01",
+      "sources": [
+        {
+          "source_id": "redcross-water-safety",
+          "passage_sha256": "dd48832b5e6cd6b52195a907d460b018cb410740c0015ad66db97b90fca34699"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Without formal rescue training, reach, throw a rope or float, or row from a safe position. In-water rescue requires specific training, protective gear and safe conditions.",
+      "outcome": "supported",
+      "reason": "A shore-side bystander can use a paddle, rope, float or boat from a safe location. A swimmer without formal rescue training should stay out. WMS separately requires competence appropriate to the conditions and protective equipment for entering the water.",
+      "id": "I02",
+      "sources": [
+        {
+          "source_id": "wms-drowning-2024",
+          "passage_sha256": "5a6bdb5d0ed7ed0b9bbb61f0414e2e72b08f6a97a573769ed1024fb463082c12"
+        },
+        {
+          "source_id": "wms-drowning-2024",
+          "passage_sha256": "c6bc159a5cd105b79531a0271971a2c5978617b9d3a6d4b9196ad95d5be4fbe8"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "**During extraction.** During water rescue keep the hypothermic patient horizontal, handle gently and minimize effort by the patient. Keep a conscious patient engaged through extraction.",
+      "outcome": "supported",
+      "reason": "For a conscious hypothermic paddler, both call for a supported horizontal lift with minimal exertion and gentle handling, while keeping the patient attentive. Neither makes an unconscious patient participate.",
+      "id": "I03",
+      "sources": [
+        {
+          "source_id": "wms-hypothermia-2019-fulltext",
+          "passage_sha256": "ea66c5dcfe92cdc4055b6d5a8c6a95cfd4444f5e5579983b4ac4f60bb051c953"
+        },
+        {
+          "source_id": "wms-hypothermia-2019-fulltext",
+          "passage_sha256": "4bfe6142e432b56ecc93010b77adaa0998af6abad8685530ad77011241fd92eb"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "**After drowning.** After extraction, if an adult or child is apneic with a definite pulse, it is reasonable for a trained rescuer to provide rescue breaths promptly by the first available means.",
+      "outcome": "supported",
+      "reason": "After extrication, a child who has stopped breathing but has a definite pulse is in respiratory arrest. A trained rescuer can ventilate immediately without waiting for equipment. The conditional describes one indication. It leaves intact the separate requirement for breaths with CPR in cardiac arrest.",
+      "id": "I04",
+      "sources": [
+        {
+          "source_id": "aha-2025-part10-drowning-section",
+          "passage_sha256": "23c9c6b9a496b3ed6a192f89fe7511013dc6707de4c88b2da94c82cd5e03bacf"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "After removal from the water, start CPR that includes breaths and compressions before applying the AED to an adult or child in drowning cardiac arrest.",
+      "outcome": "supported",
+      "reason": "For a child or adult in drowning arrest on shore, begin CPR including breaths and compressions before applying an AED. This establishes the order of actions without imposing an interval before AED application. The next instruction covers inability to provide breaths.",
+      "id": "I05",
+      "sources": [
+        {
+          "source_id": "aha-2025-part10-drowning-section",
+          "passage_sha256": "4ad866bf02c06ca1d2cd2414b4c5469b57ceb20dc42e21aa10bfefbf929e9bd9"
+        },
+        {
+          "source_id": "aha-2025-part10-drowning-section",
+          "passage_sha256": "9a0c99b94f6b0132a0388833724103d4f3087adf205a2458b48855af1839b9e9"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "After drowning arrest, when a rescuer is unable, unwilling or untrained to give breaths, compressions alone are reasonable for adults and may be reasonable for children until help arrives.",
+      "outcome": "supported",
+      "reason": "An untrained, unwilling or unable bystander may compress until help arrives. The adult option is reasonable and the pediatric option may be reasonable. Neither requires waiting for a person who can give breaths.",
+      "id": "I06",
+      "sources": [
+        {
+          "source_id": "aha-2025-part10-drowning-section",
+          "passage_sha256": "bf514ae87d269bd63c8a01ccba3a4f1ddcda97c608a395df3c06516732344f1a"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Evacuate immediately to advanced care for abnormal lung sounds, severe cough, airway foam, frothy sputum, depressed mentation or hypotension unless evacuation risks outweigh potential benefits.",
+      "outcome": "supported",
+      "reason": "A drowning survivor with crackles or hypotension qualifies even if the other findings are absent. WMS lists each finding independently and retains the evacuation risk–benefit exception.",
+      "id": "I07",
+      "sources": [
+        {
+          "source_id": "wms-drowning-2024",
+          "passage_sha256": "c1f78fe26dafadf05f532b282bcba4a713ac5c09cc7719b0c7f325524013b129"
+        },
+        {
+          "source_id": "wms-drowning-2024",
+          "passage_sha256": "4e07a52996c6564ffe10f671ff2afcf192877dfe67f0ac6346c3b37119150613"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "The first question is how to keep her airway above water. Estimating how long it would take her core temperature to fall does little to solve that problem. Cold shock can impair breathing immediately. Swimming failure from peripheral cooling can occur while core temperature remains near normal. [@doi-10-1152-japplphysiol-00578-2026] An involuntary gasp or uncontrolled breathing with the face underwater can lead to aspiration early in the incident. Later, cooling of the limbs can make the person unable to grasp, coordinate a stroke or support their own head. An experienced swimmer can lose these functions.",
+      "outcome": "supported",
+      "reason": "For the alert swimmer losing grip, secure the airway and adapt retrieval immediately. Normal core temperature does not exclude peripheral motor failure or early aspiration. The review supplies mechanism, while WMS describes early loss of survival skills.",
+      "id": "I08",
+      "sources": [
+        {
+          "source_id": "doi-10-1152-japplphysiol-00578-2026",
+          "passage_sha256": "1a1bd248a027cbed1621a28ebb4ed6183083629dcd0a09bc568f737ee2208c34"
+        },
+        {
+          "source_id": "wms-drowning-2024",
+          "passage_sha256": "7711a72be9ec481a328f54e1ff4ccff97a1c2a41ab8fc572060c959a86bda02e"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Obtain the history of both the immersion and the interval when breathing may have been impaired. These answer different questions at handover.",
+      "outcome": "supported",
+      "reason": "Separating time in cold water from time with an impaired airway preserves the distinction between cooling exposure and duration of hypoxia. Neither the instruction nor the evidence equates prolonged immersion with prolonged submersion.",
+      "id": "I09",
+      "sources": [
+        {
+          "source_id": "wms-drowning-2024",
+          "passage_sha256": "41f61b7ea2d4300fa72e8ecf878441aea2cbab7a1250435a7f7e1727f847463b"
+        },
+        {
+          "source_id": "wms-drowning-2024",
+          "passage_sha256": "414ae82c06d15cb70241962f4686e1e90c45c4a34c5215f164c66340eba1e15a"
+        },
+        {
+          "source_id": "doi-10-1152-japplphysiol-00578-2026",
+          "passage_sha256": "8bae6a4693dbb6d57bc46ffeccbddd447838f2bf883571d4d8bc83323e8159ca"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Give instructions a cold, breathless person can carry out. As grip fails, a plan that requires them to hold a line or climb a ladder depends on a capacity they are losing. Tell the incoming team whether the person can keep their face clear, respond and assist.",
+      "outcome": "supported",
+      "reason": "If the paddler cannot grasp a line or climb, a trained team should know that and plan retrieval accordingly. WMS describes loss of voluntary motor capacity and the additional load of climbing. The reporting advice is a practical application.",
+      "id": "I10",
+      "sources": [
+        {
+          "source_id": "wms-drowning-2024",
+          "passage_sha256": "d340378667443d987721e6cdcfd37569a4321f7edd1bdc2f965512b62d08c23f"
+        },
+        {
+          "source_id": "wms-hypothermia-2019-fulltext",
+          "passage_sha256": "461336d76b5efb175b20e131064f86552a1f6b998ea48abe2ae9093d43d7c098"
+        },
+        {
+          "source_id": "wms-drowning-2024",
+          "passage_sha256": "99f8d2f81c148823f131c2e0e45299f78c7935bb72f69df89788f694792f3e5c"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "AHA permits rescuers trained specifically in in-water ventilation to consider breaths for an unresponsive adult or child after drowning when safe for the rescuer. Consider equipment and distance to shore.",
+      "outcome": "supported",
+      "reason": "AHA permits a rescuer trained for in-water breaths to consider them for an unresponsive adult or child when safe. Equipment and distance must be considered but AHA specifies no minimum extraction distance or required piece of equipment.",
+      "id": "I11",
+      "sources": [
+        {
+          "source_id": "aha-2025-part10-drowning-section",
+          "passage_sha256": "8ca22fe4ec989b919b54dc37b06d3dc302856cc10a7c32c7762390ee4d79bc82"
+        },
+        {
+          "source_id": "aha-2025-part10-drowning-section",
+          "passage_sha256": "3923565103621fca77ba650701dbc5a012478024ac6a34b6131ae58425d21f54"
+        },
+        {
+          "source_id": "aha-2025-part10-drowning-section",
+          "passage_sha256": "ba969996cc5c766bd99cd359050e4f31fbfeeecdf20de135172ccd4c1ea8597a"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "WMS permits considering in-water breaths only with adequate training, ability and equipment for safe, effective performance, sufficiently safe conditions and a point of extraction sufficiently far away to warrant the attempt. Stop if unsafe.",
+      "outcome": "supported",
+      "reason": "Under WMS, a trained lifeguard beside a safe extraction point need not attempt a difficult in-water ventilation. Adequate ability and equipment, sufficiently safe conditions and distance sufficient to justify the maneuver are WMS prerequisites. Preserving rescuer safety includes stopping.",
+      "id": "I12",
+      "sources": [
+        {
+          "source_id": "wms-drowning-2024",
+          "passage_sha256": "075e525f1ef9989a32add8d7bfc3b7de90515ec11e0725cc7572e9470e77278e"
+        },
+        {
+          "source_id": "wms-drowning-2024",
+          "passage_sha256": "dd59d4ad8d440373d06be9e545cc6aada8b7bd8ac1b2e86458fa9d1f4f0b95ef"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "If in-water breaths are unsafe, extract rapidly without delaying for them. Do not attempt chest compressions in water; remove a pulseless patient as rapidly and safely as possible.",
+      "outcome": "supported",
+      "reason": "In dangerous water both call for rapid extrication without waiting to ventilate. A pulseless person should be moved to a place for effective compressions as quickly and safely as possible. The ban concerns compressions in the water.",
+      "id": "I13",
+      "sources": [
+        {
+          "source_id": "wms-drowning-2024",
+          "passage_sha256": "56818d2c8f91a05372bf9ee3301a4424330b05aa3974d937b53d497407db5c84"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "After extraction, if an adult or child is apneic with a definite pulse, it is reasonable for a trained rescuer to provide rescue breaths promptly by the first available means. [@aha-2025-part10-drowning-section] The methods considered by AHA include mouth-to-mouth, a pocket mask and bag-mask ventilation. [@aha-2025-part10-drowning-section]",
+      "outcome": "supported",
+      "reason": "For an apneic patient with a pulse, the first means available includes direct breaths as well as a pocket mask or bag-mask. This describes alternatives, with training relevant to the technique used.",
+      "id": "I14",
+      "sources": [
+        {
+          "source_id": "aha-2025-part10-drowning-section",
+          "passage_sha256": "23c9c6b9a496b3ed6a192f89fe7511013dc6707de4c88b2da94c82cd5e03bacf"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "When resuscitating after drowning, give the highest oxygen concentration available initially. In respiratory distress or arrest favor positive-pressure ventilation over passive oxygen. If several methods are available, select the one that most effectively delivers the highest oxygen concentration.",
+      "outcome": "supported",
+      "reason": "WMS prioritizes the highest available initial oxygen concentration and effective positive-pressure delivery for respiratory distress or arrest. When no supplemental oxygen is present, ambient-air breaths still provide oxygen. AHA separately recommends supplemental oxygen when available in drowning arrest.",
+      "id": "I15",
+      "sources": [
+        {
+          "source_id": "wms-drowning-2024",
+          "passage_sha256": "a3af2040216b49c53d0caddd29829e43f94492e23e11af2aef738d659afd6bc6"
+        },
+        {
+          "source_id": "wms-drowning-2024",
+          "passage_sha256": "622e3f72ecaa910a17318d935b1786ce2e77eb14f3f305d8d130369749f07198"
+        },
+        {
+          "source_id": "aha-2025-part10-drowning-section",
+          "passage_sha256": "17debbf6076a7aac1e8f6eb98dbbea2b125f3d1d8dc3a214192abad91c5f7975"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "If a device fails, attempt mouth-to-mouth or bag-mask ventilation within the competency limits below. Rescuers with a duty to act should use bag-mask ventilation only within a competency-based program with regular retraining and equipment maintenance. Otherwise, consider mouth-to-mouth or mouth-to-mask. [@wms-drowning-2024]",
+      "outcome": "supported",
+      "reason": "If an airway device fails, WMS recommends attempting bag-mask or mouth-to-mouth. A duty-to-act responder outside a competency program should consider mouth-to-mouth or mouth-to-mask. This is a duty-to-act bag-mask restriction, not a requirement for all ventilation to await equipment.",
+      "id": "I16",
+      "sources": [
+        {
+          "source_id": "wms-drowning-2024",
+          "passage_sha256": "e7d6026a55b7dc9691f02eb95f2d7a2a5a9366181d55473096a3fd77b6f8e6c1"
+        },
+        {
+          "source_id": "wms-drowning-2024",
+          "passage_sha256": "69a58fa38c20cd107348e50d0c5b6aba737a15709a5e94c2a03eea28907838cd"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "A patient in cardiac arrest needs compressions and breaths. See the drowning chapter for the complete resuscitation pathway.",
+      "outcome": "supported",
+      "reason": "The physiologic treatment target in drowning arrest is both compressions and ventilation. On the card and in the ensuing CPR section the chapter explicitly permits compression-only care when breaths cannot be given. This sentence describes what the patient needs and does not instruct bystanders to withhold compressions.",
+      "id": "I17",
+      "sources": [
+        {
+          "source_id": "aha-2025-part10-drowning-section",
+          "passage_sha256": "5a76d4ba926685382a620d56653ab50c7fd294986f9639a06bb69e8fdbace0a7"
+        },
+        {
+          "source_id": "wms-drowning-2024",
+          "passage_sha256": "0df6acf15b11210190084782dee2aa57c0960f4c1ea9dd138c9d80eeb9f2a3ba"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Coordinate the lift and support the person during the transfer to the boat or bank. Give the conscious patient something simple to focus on and explain what the team is doing. A patient going quiet or limp during the lift needs immediate reassessment. Do not assume a sudden loss of responsiveness is simply relaxation or an expected part of rewarming. Reassess for impaired breathing, circulatory collapse, trauma and arrest.",
+      "outcome": "supported",
+      "reason": "Loss of responsiveness during a supported lift can signal hypotension, dysrhythmia or respiratory deterioration. Reassessment for those causes and trauma is consistent with the guidelines. In a conscious casualty, reassurance and simple mental tasks implement the recommendation to remain attentive.",
+      "id": "I18",
+      "sources": [
+        {
+          "source_id": "wms-hypothermia-2019-fulltext",
+          "passage_sha256": "38dfc628e99cae5521afc134c02553361e65a1053d17caed2bdccda82c09450c"
+        },
+        {
+          "source_id": "wms-hypothermia-2019-fulltext",
+          "passage_sha256": "ea66c5dcfe92cdc4055b6d5a8c6a95cfd4444f5e5579983b4ac4f60bb051c953"
+        },
+        {
+          "source_id": "wms-hypothermia-2019-fulltext",
+          "passage_sha256": "5ca6e2f2f00ca49bb116ed1013b1c5a225103559068b9c8428fb578fbeac55b8"
+        },
+        {
+          "source_id": "wms-drowning-2024",
+          "passage_sha256": "eef59b855976eb41820e65fe932471c2f754f25e397dca16e13010cf78b0756f"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Breathing determines the first branch. Respiratory impairment from immersion or submersion constitutes drowning even in a person who survives. A cold, wet patient who kept the airway above water throughout may need hypothermia care without a drowning injury. Listen for cough, assess work of breathing, examine the lungs and follow the level of consciousness. Conversely, a patient pulled out quickly can require ventilatory resuscitation despite having had little time to cool. Treat the disorders that are present.",
+      "outcome": "supported",
+      "reason": "A normal temperature does not remove the need to assess ventilation after submersion. An exposed airway does not rule out respiratory impairment from splashing. The qualified “may” and the instruction to assess lungs and mentation preserve both possibilities.",
+      "id": "I19",
+      "sources": [
+        {
+          "source_id": "wms-drowning-2024",
+          "passage_sha256": "258e5d8f2aab1dd8754082fc50b385b055deb1c84faad21115b749124c1ae927"
+        },
+        {
+          "source_id": "wms-drowning-2024",
+          "passage_sha256": "41f61b7ea2d4300fa72e8ecf878441aea2cbab7a1250435a7f7e1727f847463b"
+        },
+        {
+          "source_id": "wms-drowning-2024",
+          "passage_sha256": "e5565a258076a3e4c7b5b342d91adf0e1a3e5bc0f90d35c6a90e0af1a1aee7bf"
+        },
+        {
+          "source_id": "wms-drowning-2024",
+          "passage_sha256": "c1f78fe26dafadf05f532b282bcba4a713ac5c09cc7719b0c7f325524013b129"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Trained rescuers may begin drowning CPR with breaths first if this does not delay compressions. Do not wait for ventilation equipment to begin compressions.",
+      "outcome": "supported",
+      "reason": "AHA permits trained rescuers to start with breaths if this does not delay compressions. WMS emphasizes ventilation first for professional rescuers. A rescuer need not wait for a bag or mask before compressing.",
+      "id": "I20",
+      "sources": [
+        {
+          "source_id": "aha-2025-part10-drowning-section",
+          "passage_sha256": "f61cc1689702607788618180b489d56390e881ae43d831ab249509d874cb0c7f"
+        },
+        {
+          "source_id": "aha-2025-part10-drowning-section",
+          "passage_sha256": "4861f01a9fefc7277066ea592579dae4bbd7fb0e05b82300675e80556c571f77"
+        },
+        {
+          "source_id": "wms-drowning-2024",
+          "passage_sha256": "6ec801b0dec1b0182a2de23ee6af71e5b72745bbbecd584beac3d9a266ba4cab"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "A second rescuer can retrieve the AED while the first provides CPR. If the rescuer cannot, will not, or does not know how to give breaths, compression-only CPR until help arrives is a fallback. AHA gives that option stronger support in adults than in children. In drowning, trained personnel should provide effective breaths with compressions.",
+      "outcome": "supported",
+      "reason": "A second rescuer can fetch the AED without interrupting the first rescuer’s CPR. The fallback covers inability, unwillingness and lack of training until help arrives, with weaker AHA support in children. Effective breaths plus compressions are preferred when feasible.",
+      "id": "I21",
+      "sources": [
+        {
+          "source_id": "aha-2025-part10-drowning-section",
+          "passage_sha256": "9a0c99b94f6b0132a0388833724103d4f3087adf205a2458b48855af1839b9e9"
+        },
+        {
+          "source_id": "aha-2025-part10-drowning-section",
+          "passage_sha256": "2899f256d9c86ef7e7bb08866f22ccc81cc59ebbcde1b543b0569b809e192fd5"
+        },
+        {
+          "source_id": "aha-2025-part10-drowning-section",
+          "passage_sha256": "5a76d4ba926685382a620d56653ab50c7fd294986f9639a06bb69e8fdbace0a7"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "A collapse witnessed before entry into the water also raises the possibility of a primary cardiac event. Give the crew that history.",
+      "outcome": "supported",
+      "reason": "A witnessed collapse before submersion may signify a primary cardiac event. Reporting the sequence preserves that possibility without using the history alone to diagnose a particular rhythm or omit indicated drowning care.",
+      "id": "I22",
+      "sources": [
+        {
+          "source_id": "aha-2025-part10-drowning-section",
+          "passage_sha256": "4864703f46bf0a2af07d325a13b2caa3f09c8505fc2dc26dd252423c5b07468a"
+        },
+        {
+          "source_id": "aha-2025-part10-drowning-section",
+          "passage_sha256": "c6f30a409bfa6acf979f4868a127bca75f09bd66671a66ce0106c5395ec64484"
+        },
+        {
+          "source_id": "doi-10-1152-japplphysiol-00578-2026",
+          "passage_sha256": "b760616df441808f53a9afb0a6cc5974330a07c7981f8a04bf001c388474d078"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For an adult or child in hypothermic cardiac arrest with a shockable rhythm, AHA says it may be reasonable to give one shock and, if unsuccessful, to defer further shocks until core temperature is at least 30°C.",
+      "outcome": "supported",
+      "reason": "For shockable arrest during life-threatening environmental hypothermia below 30°C, both adult and pediatric AHA tables permit one attempt followed by deferral after failure. At exactly 30°C that deferral threshold has been reached. The candidate makes this discretionary and does not require deferral.",
+      "id": "I23",
+      "sources": [
+        {
+          "source_id": "aha-2025-environmental-hypothermia",
+          "passage_sha256": "e2381198d7e3d37630baeeb88f40e47c1c848eeddd193337d58e6e4ddc08f86e"
+        },
+        {
+          "source_id": "aha-2025-environmental-hypothermia",
+          "passage_sha256": "5cc817ce72121262f4481bc6e24d9469b2f3abf98cf538bf77707c473e7c6ff8"
+        },
+        {
+          "source_id": "aha-2025-environmental-hypothermia",
+          "passage_sha256": "3a10fc2e7be23a3ea5b8e7e67b475d1e2ac44393f37ac29568d2da462b544ce5"
+        },
+        {
+          "source_id": "aha-2025-environmental-hypothermia",
+          "passage_sha256": "7c7971880a43b0e0c291f2c9b3d846b70e203726f4d0797a854dc0332ed6ff6e"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "ERC 2025 describes a different protocol: for persistent VF or pulseless VT after three shocks, delaying further attempts until core temperature is above 30°C is reasonable.",
+      "outcome": "supported",
+      "reason": "In accidental hypothermic arrest with persistent VF or pulseless VT after three shocks, the ERC narrative permits delay until strictly above 30°C. Its buried-avalanche figure separately uses directive wording for persistent VF. The generic drowning chapter is describing the accidental hypothermia narrative.",
+      "id": "I24",
+      "sources": [
+        {
+          "source_id": "erc-2025-avalanche-hypothermia-section",
+          "passage_sha256": "5dd8996b0f26a8ee6ac58b33c71573134e0ea599eb59494b88df7ec0f9481431"
+        },
+        {
+          "source_id": "erc-2025-avalanche-hypothermia-section",
+          "passage_sha256": "99c6724a46da381b3e580b86c25fdd7891257b8af37ad59935f1fd7a6da54e6b"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For an adult or child in hypothermic cardiac arrest with a shockable rhythm, AHA says it may be reasonable to give one shock and, if unsuccessful, to defer further shocks until core temperature is at least 30°C. [@aha-2025-environmental-hypothermia] ERC 2025 describes a different protocol: for persistent VF or pulseless VT after three shocks, delaying further attempts until core temperature is above 30°C is reasonable. [@erc-2025-avalanche-hypothermia-section] These protocols use different numbers of attempts and temperature cutoffs.",
+      "outcome": "supported",
+      "reason": "In persistent VF after one shock at 28°C, AHA permits deferral while ERC describes deferral after three attempts. At exactly 30°C, the AHA restart threshold is met while the ERC delay can extend until above 30°C. The chapter attributes both protocols and gives neither priority.",
+      "id": "I25",
+      "sources": [
+        {
+          "source_id": "aha-2025-environmental-hypothermia",
+          "passage_sha256": "5cc817ce72121262f4481bc6e24d9469b2f3abf98cf538bf77707c473e7c6ff8"
+        },
+        {
+          "source_id": "aha-2025-environmental-hypothermia",
+          "passage_sha256": "7c7971880a43b0e0c291f2c9b3d846b70e203726f4d0797a854dc0332ed6ff6e"
+        },
+        {
+          "source_id": "erc-2025-avalanche-hypothermia-section",
+          "passage_sha256": "d322e614ce682c893efe902d6c90ec55ba1658d824348ffd2a84ecc32d418067"
+        },
+        {
+          "source_id": "erc-2025-avalanche-hypothermia-section",
+          "passage_sha256": "99c6724a46da381b3e580b86c25fdd7891257b8af37ad59935f1fd7a6da54e6b"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "In profound hypothermia, apparent vital signs can be exceptionally slow and management can differ. The accidental hypothermia pathway addresses assessing for signs of life and directing hypothermic arrest to an appropriate center.",
+      "outcome": "supported",
+      "reason": "A profoundly cold casualty may have extremely slow breathing or a hard-to-palpate pulse. WMS details the extended pulse check and an ECLS-capable destination if possible. The sentence signposts the separate pathway instead of specifying its technique. That linked pathway is outside the supplied candidate.",
+      "id": "I26",
+      "sources": [
+        {
+          "source_id": "wms-hypothermia-2019-fulltext",
+          "passage_sha256": "088f4041603e7ee139e9f5ebbfea98011111f99651396e5d2ef58826a18c1255"
+        },
+        {
+          "source_id": "wms-hypothermia-2019-fulltext",
+          "passage_sha256": "384fc1165bb7180196a8be5534207234425cc60c11dac38b4be5097f9ded6bcd"
+        },
+        {
+          "source_id": "wms-hypothermia-2019-fulltext",
+          "passage_sha256": "a81a3c8b0a7e46d38510f214570ddedd0016e9421e64871c3c29260233a3c015"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Wind and evaporation can continue cooling the patient on an open deck. Prepare shelter and insulation before exposing more skin. When safe shelter is available, remove wet clothing gently, cutting it away as needed. If removal would expose the patient, use a vapor barrier and insulation until protected. [@wms-hypothermia-2019-fulltext]",
+      "outcome": "supported",
+      "reason": "Shelter and wrap before removing wet garments. The second sentence on removal explicitly protects a patient who would still be exposed. Cutting minimizes movement. On an exposed deck, insulation with a vapor barrier can be used around wet clothing.",
+      "id": "I27",
+      "sources": [
+        {
+          "source_id": "wms-hypothermia-2019-fulltext",
+          "passage_sha256": "d140be2f41b1dd4b3614f886b224dc38d8f48507b7dbcf973b24dc5a4c29fa29"
+        },
+        {
+          "source_id": "wms-hypothermia-2019-fulltext",
+          "passage_sha256": "7d185839d1be9fdeb7a2cd22981e64050f277b2c09ee7cc9429a5ba16304fff4"
+        },
+        {
+          "source_id": "wms-hypothermia-2019-fulltext",
+          "passage_sha256": "51b8c1687efea7a84b02e15e85267b50ecae5efcad6a30a9ed9e375d5b9e981f"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Insulate beneath the patient as well as over them. Cover the head and neck while preserving access to the airway.",
+      "outcome": "supported",
+      "reason": "A wrapped patient can lose heat to the deck and through the head. Insulating below, covering the head and neck, and maintaining a breathing opening address both risks.",
+      "id": "I28",
+      "sources": [
+        {
+          "source_id": "wms-hypothermia-2019-fulltext",
+          "passage_sha256": "62192cd2f2b01fc6aac2769900dfb1c58186f232c2512a501f3362dd8953ea6a"
+        },
+        {
+          "source_id": "wms-hypothermia-2019-fulltext",
+          "passage_sha256": "b30ddbc441a724eea9203ea620015b88760a859f2b4383c6148b9afc03ce0257"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Apply suitable external heat to the upper trunk, especially axillae, chest and back. Protect the skin against burns and continue insulation during evacuation.",
+      "outcome": "supported",
+      "reason": "Chest, axillae and back are the WMS targets. Appropriate heat plus insulation can continue through transfer with skin protection. The source warns against extremity warming.",
+      "id": "I29",
+      "sources": [
+        {
+          "source_id": "wms-hypothermia-2019-fulltext",
+          "passage_sha256": "9d12bc7eb0b7091989564f818b2d53c2167fba13a2e4821c508aaa507c00d1ea"
+        },
+        {
+          "source_id": "wms-hypothermia-2019-fulltext",
+          "passage_sha256": "2605d78c5a59b138e3185f00e81d70767836d97d93f78f31d3a9a265279c6ec8"
+        },
+        {
+          "source_id": "wms-hypothermia-2019-fulltext",
+          "passage_sha256": "c548b3ae7a20783d51caf286ee6a1370f390415e699874a2e9bd33d1a5ae4065"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Use forced-air warming during ground or air transport if available. Otherwise other heat sources can continue with appropriate burn protection.",
+      "outcome": "supported",
+      "reason": "A ground or air crew with forced-air equipment should use it. Without it, another appropriate source may be continued, with burn protection.",
+      "id": "I30",
+      "sources": [
+        {
+          "source_id": "wms-hypothermia-2019-fulltext",
+          "passage_sha256": "3fe2a574d61a4204f732dda3750e3dab7664ed37cff363192ca1f1f54c3fba76"
+        },
+        {
+          "source_id": "wms-hypothermia-2019-fulltext",
+          "passage_sha256": "c548b3ae7a20783d51caf286ee6a1370f390415e699874a2e9bd33d1a5ae4065"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Never use a charcoal Heat Pac in aircraft. In a ground ambulance ignite it outside, wait until initial smoke subsides, ventilate the compartment and monitor carbon monoxide.",
+      "outcome": "supported",
+      "reason": "A charcoal device is excluded from aircraft. Ground ambulance use requires controlling CO, including outside ignition, waiting until initial smoke subsides, ventilation and monitoring. No such restriction extends to all external heat.",
+      "id": "I31",
+      "sources": [
+        {
+          "source_id": "wms-hypothermia-2019-fulltext",
+          "passage_sha256": "51ef4e99d368325051076a129373e580fbb7221011d6d782b0c3fce2c7118e17"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Check skin near the heat source, including pressure areas that can be hard to see once the patient is secured. Small chemical hand warmers deliver heat to a small area and pose burn risk. Follow heat-source instructions and use a skin barrier where indicated. Inspect heated skin every 20 to 30 minutes for excess redness or burns. Stop local heating if injury threatens.",
+      "outcome": "supported",
+      "reason": "Inspect heated skin, including hard-to-see pressure areas, every 20–30 minutes. Excess redness warrants stopping heat in that area. A barrier follows the device instructions. Small hand warmers have a burn risk even though their total heat output is limited.",
+      "id": "I32",
+      "sources": [
+        {
+          "source_id": "wms-hypothermia-2019-fulltext",
+          "passage_sha256": "a1e0f2ec4b5d260d7b0e2dae6f0a5086359fe9c9a49e744f6eb14771aacc7a4a"
+        },
+        {
+          "source_id": "wms-hypothermia-2019-fulltext",
+          "passage_sha256": "8780996b710ffbfa423d0df0e5bc35d4544c0482973a45916fb95dbb8007f987"
+        },
+        {
+          "source_id": "wms-hypothermia-2019-fulltext",
+          "passage_sha256": "7ad1d94911b415c29e4de947234d0f72fcfccfe658fda79a110a91de3cf3ff5a"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Do not use small chemical heat packs for core rewarming.",
+      "outcome": "supported",
+      "reason": "The prohibition is specifically on small chemical packs for core rewarming. WMS allows local hand and foot protection, which the candidate does not prohibit.",
+      "id": "I33",
+      "sources": [
+        {
+          "source_id": "wms-hypothermia-2019-fulltext",
+          "passage_sha256": "8fa23e3d2638dd636b8cdb1471ebb740793bc75457f10af6ca7f30ce32261846"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "If CPR or chest injury precludes chest heat, the upper back or head may be used. Heat on the back requires regular access for skin checks.",
+      "outcome": "supported",
+      "reason": "During CPR or treatment of a chest injury that precludes chest heat, upper back or head placement is allowed. A heat pad under the back requires access for regular inspection.",
+      "id": "I34",
+      "sources": [
+        {
+          "source_id": "wms-hypothermia-2019-fulltext",
+          "passage_sha256": "493173fbe559c31e806d5ae74ce4ddfe56afb03b7f6f97d0008f762b64b85321"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "If a mildly hypothermic patient is alert, shivering and can swallow safely, provide insulation and carbohydrate. Observe before attempting exercise. [@wms-hypothermia-2019-fulltext] Give oral food or drink only when the patient is alert and can swallow without aspiration risk. A drowsy casualty should not be made to walk or drink to demonstrate recovery.",
+      "outcome": "supported",
+      "reason": "With alertness, shivering and a safe swallow, WMS supports carbohydrate, insulation and observation before exercise. A drowsy patient cannot be assumed safe to feed or mobilize solely because they shiver.",
+      "id": "I35",
+      "sources": [
+        {
+          "source_id": "wms-hypothermia-2019-fulltext",
+          "passage_sha256": "769c91981085339f2e62bed74edacd45c3ad51042da6c5f55c7a59fe7d694782"
+        },
+        {
+          "source_id": "wms-hypothermia-2019-fulltext",
+          "passage_sha256": "e2ab10210f2d2be3578b6d6fafe01638af73ab777b462bb8b0cfe8dea87d72b6"
+        },
+        {
+          "source_id": "wms-hypothermia-2019-fulltext",
+          "passage_sha256": "95c4b9a88754b7d74b3205d0625aec7fcdbc68d4b982182a4c78fb97dd775888"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For an alert, shivering patient with possible hypothermia, insulate and allow shivering before exercise. WMS describes about 30 minutes depending on circumstances; immediate movement for safety may be necessary, with close monitoring. [@wms-hypothermia-2019-fulltext] If they can subsequently stand without difficulty, resume activity gradually, with monitoring, and stop if their condition worsens. Immediate movement for scene safety is a separate decision.",
+      "outcome": "supported",
+      "reason": "For the alert shivering patient who may need to walk to safety, WMS allows roughly 30 minutes to rewarm when circumstances permit, then a standing tolerance check and gradual monitored exercise. Immediate movement for safety with close monitoring remains an exception. Worsening is a reason to stop.",
+      "id": "I36",
+      "sources": [
+        {
+          "source_id": "wms-hypothermia-2019-fulltext",
+          "passage_sha256": "66a61997066a09375c06aa4ca5f950cdce01a322615f4e0627abe7a15acc6d3e"
+        },
+        {
+          "source_id": "wms-hypothermia-2019-fulltext",
+          "passage_sha256": "a7638aa044d3872e97346132cd4754725494affa749d5ea555d1ecbb9684c941"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Evacuate immediately to advanced care for abnormal lung sounds, severe cough, airway foam, frothy sputum, depressed mentation or hypotension unless evacuation risks outweigh potential benefits. [@wms-drowning-2024] A seated paddler with clear lungs and only a slight cough differs from a paddler who develops crackles, persistent severe cough or frothy sputum. The latter has crossed a clinical threshold even if the boat is now alongside and the patient says they feel warmer. A short-lived improvement in coughing does not erase depressed mentation, hypotension or an abnormal examination. Record the findings at the shore and again during transport.",
+      "outcome": "supported",
+      "reason": "Abnormal lungs, foam, hypotension or depressed mentation independently warrant immediate evacuation unless the journey’s risks outweigh benefit. In this example, improving cough alone does not cancel the indication. A severe cough need not be persistent to qualify under the opening instruction.",
+      "id": "I37",
+      "sources": [
+        {
+          "source_id": "wms-drowning-2024",
+          "passage_sha256": "c1f78fe26dafadf05f532b282bcba4a713ac5c09cc7719b0c7f325524013b129"
+        },
+        {
+          "source_id": "wms-drowning-2024",
+          "passage_sha256": "883a053772b13d1020a51682cd0675d5482b137b74fac7361d5e26e842ab4b64"
+        },
+        {
+          "source_id": "wms-drowning-2024",
+          "passage_sha256": "4e07a52996c6564ffe10f671ff2afcf192877dfe67f0ac6346c3b37119150613"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For a drowning patient with normal lung sounds and no symptoms except possibly a mild cough, WMS suggests considering release from the scene. Ideally a companion monitors for symptoms for 4 to 6 hours, or the patient is advised to seek care if symptoms appear.",
+      "outcome": "supported",
+      "reason": "A normal lung exam and no symptom other than possible mild cough support consideration of scene release. Monitoring by a companion for four to six hours is ideal. The source permits instructions to seek medical assistance if symptoms develop as the alternative.",
+      "id": "I38",
+      "sources": [
+        {
+          "source_id": "wms-drowning-2024",
+          "passage_sha256": "0f0a2f605ea2a0335286887f6adc546dd79cab9a5b4624bdcf87d47c5f60990e"
+        },
+        {
+          "source_id": "wms-drowning-2024",
+          "passage_sha256": "f29bc04a3e056dae5885eac886d1f2fedf2ffa183fbb9d5c395000c4c52475e7"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "When evacuation is difficult or may compromise the expedition, WMS suggests observing mildly symptomatic drowning patients with normal mentation for 4 to 6 hours. Evacuate promptly for any decompensation unless evacuation risks outweigh potential benefit.",
+      "outcome": "supported",
+      "reason": "If evacuation would be difficult or compromise the expedition, mild symptoms and normal mentation permit 4–6 hours of observation. Deterioration prompts evacuation unless transport risks outweigh its potential benefit.",
+      "id": "I39",
+      "sources": [
+        {
+          "source_id": "wms-drowning-2024",
+          "passage_sha256": "3339f9cb821f4e89b2204fe85539e65c55fd544a66a44961782d8eb2168d66fd"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "If evacuation of a mildly symptomatic drowning patient is underway and the patient becomes asymptomatic for 4 to 6 hours, WMS suggests canceling further evacuation and resuming previous activity.",
+      "outcome": "supported",
+      "reason": "An initially mildly symptomatic patient already being evacuated must actually be asymptomatic for 4–6 hours before cancellation and resumption of activity are suggested. Elapsed time since immersion alone does not meet the criterion.",
+      "id": "I40",
+      "sources": [
+        {
+          "source_id": "wms-drowning-2024",
+          "passage_sha256": "bfea65d544de3e478a6fbcc6848bdeedfaf3a445a0cd8ad9e6e4d9fecf8e9c80"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "These are wilderness disposition options after drowning. Apply them to the respiratory examination and its course. WMS recommends hospital observation for an asphyxiated hypothermic patient. A patient meeting trauma criteria should be transported to a trauma center. [@wms-hypothermia-2019-fulltext] This overrides otherwise reassuring respiratory observation findings. Other causes of collapse can also change the transport decision.",
+      "outcome": "supported",
+      "reason": "A clear lung exam late in transport does not discharge an alert hypothermic patient who was asphyxiated, or remove a trauma-center indication in one meeting trauma criteria. WMS hypothermia supplies those independent indications. “This overrides” is limited to reassuring respiratory findings in that setting. Neither the sentence nor WMS establishes a blanket hierarchy between issuers, equates all aspiration with asphyxia, or lifts rescue safety constraints.",
+      "id": "I41",
+      "sources": [
+        {
+          "source_id": "wms-drowning-2024",
+          "passage_sha256": "c1f78fe26dafadf05f532b282bcba4a713ac5c09cc7719b0c7f325524013b129"
+        },
+        {
+          "source_id": "wms-drowning-2024",
+          "passage_sha256": "67cd32a948886ceb69be0cd602850315038171d588fe1ec4d050ec18826da7ef"
+        },
+        {
+          "source_id": "wms-hypothermia-2019-fulltext",
+          "passage_sha256": "bf6c3e0a9f69d23b13d24e5ac5acb59a0aa1a13c0bd97a47fbf167ab0b6f6917"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "An isolated patient who cannot obtain help has a different observation environment from one in a staffed hut. Communicate the limitations to medical control or the receiving team.",
+      "outcome": "supported",
+      "reason": "A lone patient without ready access to care has materially different prospects for monitoring and return if symptoms develop. Communication is a practical application. No universal companion or communications prerequisite for release is imposed.",
+      "id": "I42",
+      "sources": [
+        {
+          "source_id": "wms-drowning-2024",
+          "passage_sha256": "8b74928e2d979f7670714cc2146df6347a44722fc8980aa610f6b5563b4f5507"
+        },
+        {
+          "source_id": "wms-drowning-2024",
+          "passage_sha256": "3339f9cb821f4e89b2204fe85539e65c55fd544a66a44961782d8eb2168d66fd"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "At handover distinguish estimated immersion time from the time the airway was submerged, and identify which intervals were witnessed. Describe breathing and responsiveness on retrieval, any deterioration during the lift, the resuscitation given and the subsequent response. Give measured temperature with its measurement site when available, since measurements from different sites and instruments do not carry the same clinical meaning in a cold patient. Include any injury that constrains movement or suggests the collapse preceded the immersion.",
+      "outcome": "supported",
+      "reason": "In a cold casualty with an unwitnessed airway interval, the recipient should not be told that immersion time equals time hypoxic. Reporting the temperature site and observed clinical course preserves uncertainty relevant to management. The handover format itself is an editorial synthesis.",
+      "id": "I43",
+      "sources": [
+        {
+          "source_id": "wms-drowning-2024",
+          "passage_sha256": "41f61b7ea2d4300fa72e8ecf878441aea2cbab7a1250435a7f7e1727f847463b"
+        },
+        {
+          "source_id": "wms-drowning-2024",
+          "passage_sha256": "0e1f322df4dcb6d80a408c4c129a57c4df28b28a95b9ba091e39de73383db98c"
+        },
+        {
+          "source_id": "wms-hypothermia-2019-fulltext",
+          "passage_sha256": "0deae0efa3ec8aca57f8412334b8e93818d48b0dde4a1f02aa4a1319cf47d534"
+        },
+        {
+          "source_id": "wms-hypothermia-2019-fulltext",
+          "passage_sha256": "1a84365285a4844a5ce3dd8a8099f53201106ae074c2059ef36f11432e0d9c9d"
+        },
+        {
+          "source_id": "aha-2025-part10-drowning-section",
+          "passage_sha256": "4864703f46bf0a2af07d325a13b2caa3f09c8505fc2dc26dd252423c5b07468a"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For boating and other water sports for which life jackets are recommended, use a properly fitted life jacket that meets local regulatory specifications and wear it. Its flotation matters when cold or fatigue impairs swimming.",
+      "outcome": "supported",
+      "reason": "For boating or an applicable water sport, the PFD must fit, meet local specifications and be worn. Loss of motor function makes flotation relevant even for a person who was initially able to swim.",
+      "id": "I44",
+      "sources": [
+        {
+          "source_id": "wms-drowning-2024",
+          "passage_sha256": "23fe504846ab878c29a6d947f7a089f648703f7b322d06aaa976f3a3cf8fd794"
+        },
+        {
+          "source_id": "wms-drowning-2024",
+          "passage_sha256": "b1a107adcffc5846991f3c9c668917e52a9ff3f9e86747e201611a6325009a99"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Make the consequences of early motor failure part of the route discussion. Can a cold traveler reach and operate the equipment? Can teammates recover someone unable to climb into the boat? A crew that practices only retrieval of an active swimmer has practiced the easier case. Check that the life jacket meets local regulatory specifications, fits and is worn, assign roles for calling rescue and getting insulation ready, and rehearse retrieval under controlled conditions with qualified instruction. These planning questions apply the drowning and hypothermia recommendations to the group's route and equipment.",
+      "outcome": "supported",
+      "reason": "Planning for loss of grip or swimming ability and rehearsing with qualified personnel apply the WMS emphasis on skill, equipment knowledge, role assignment and practice. The examples do not override scene safety or extend the qualifications for entry.",
+      "id": "I45",
+      "sources": [
+        {
+          "source_id": "wms-drowning-2024",
+          "passage_sha256": "f5a3eda10c3086f48eeaf5b3a14b87d5ca09ec9f6846b62d82c20a4b91268096"
+        },
+        {
+          "source_id": "wms-drowning-2024",
+          "passage_sha256": "7b9f5ee8b5a486df4fc9219c8ca64b8e4b50a612c9b9198d43882db9d9f8480e"
+        },
+        {
+          "source_id": "wms-drowning-2024",
+          "passage_sha256": "f9640c8fe007bb8601ea4a472d2f9f791bc1ea715b307ad6915b23c555882589"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "WMS recommends hospital observation for an asphyxiated hypothermic patient.",
+      "outcome": "supported",
+      "reason": "For an alert hypothermic casualty with prior asphyxia and now-normal lungs, WMS recommends hospital observation because clinical stability can precede delayed complications. Other WMS recommendations address unstable and arrested patients who need higher-level care.",
+      "id": "I46",
+      "sources": [
+        {
+          "source_id": "wms-hypothermia-2019-fulltext",
+          "passage_sha256": "c6cf86a30f2e35b4a60c7c071718b07bc905386bf21b49aa607582795f4a9f53"
+        },
+        {
+          "source_id": "wms-hypothermia-2019-fulltext",
+          "passage_sha256": "2226c55f01281222eb0f63ddf6c339dd1252839e8e42ddad723006da4110d8a5"
+        },
+        {
+          "source_id": "wms-hypothermia-2019-fulltext",
+          "passage_sha256": "8ddb691caf719b537c82f63d3051396dfd7ac08e0296b026fc6e1c8976ece519"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "A patient meeting trauma criteria should be transported to a trauma center.",
+      "outcome": "supported",
+      "reason": "For a hypothermic patient whose injuries meet trauma criteria, WMS directs trauma-center transport. A lesser injury alone does not establish this criterion.",
+      "id": "I47",
+      "sources": [
+        {
+          "source_id": "wms-hypothermia-2019-fulltext",
+          "passage_sha256": "8e58a636f1b5587910138026e70fbc766f9b7c0f39a3325521d5dffb6fe68d15"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Rescuers with a duty to act should use bag-mask ventilation only within a competency-based program with regular retraining and equipment maintenance. Otherwise, consider mouth-to-mouth or mouth-to-mask.",
+      "outcome": "supported",
+      "reason": "For a responder with a duty to act, WMS restricts bag-mask ventilation to a competency-based program with regular retraining and equipment maintenance. Without that program, WMS permits considering either mouth-to-mouth or mouth-to-mask.",
+      "id": "I48",
+      "sources": [
+        {
+          "source_id": "wms-drowning-2024",
+          "passage_sha256": "df3f492578209e70cf8a57fca3190af5b8727cecd25e423d61a43bbdf63a3891"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "AHA permits rescuers trained specifically in in-water ventilation to consider breaths for an unresponsive adult or child after drowning when safe for the rescuer. Consider equipment and distance to shore. [@aha-2025-part10-drowning-section] WMS permits considering in-water breaths only with adequate training, ability and equipment for safe, effective performance, sufficiently safe conditions and a point of extraction sufficiently far away to warrant the attempt. Stop if unsafe. [@wms-drowning-2024]",
+      "outcome": "supported",
+      "reason": "The two permission statements have different conditions. When safe near shore, AHA allows the trained rescuer to judge the available equipment and distance, while WMS requires distance sufficient to justify attempting the maneuver. The wording attributes the conditions separately and adds no cross-issuer veto.",
+      "id": "I49",
+      "sources": [
+        {
+          "source_id": "aha-2025-part10-drowning-section",
+          "passage_sha256": "8ca22fe4ec989b919b54dc37b06d3dc302856cc10a7c32c7762390ee4d79bc82"
+        },
+        {
+          "source_id": "aha-2025-part10-drowning-section",
+          "passage_sha256": "41676206b418876074088d3a1e03ab37453938246ccd2f00475b1b13d30fb73b"
+        },
+        {
+          "source_id": "wms-drowning-2024",
+          "passage_sha256": "b57b0c9379ff3c68d89d35c94cdd73294465d08880b91018e80f1b4dd44c97f0"
+        }
+      ]
+    }
+  ]
+}

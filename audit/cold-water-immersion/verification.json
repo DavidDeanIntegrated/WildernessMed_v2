@@ -1,0 +1,56 @@
+{
+  "topic_id": "cold-water-immersion",
+  "verdict": "pass",
+  "critical_errors": [],
+  "major_errors": [],
+  "minor_errors": [],
+  "numeric_claims_verified": true,
+  "references_verified": true,
+  "guideline_currency_verified": true,
+  "publication_allowed": true,
+  "issues": [],
+  "verification_matrix": {
+    "schema_version": 2,
+    "units_sha256": "3d72856e8ef32f23a67f4ad85b87d003682ebafbfa173c5dcc92c7b7508de93a",
+    "expected_unit_ids": [
+      "preflight::numeric_unrepresented:N21a"
+    ],
+    "dispositions": [
+      {
+        "unit_id": "preflight::numeric_unrepresented:N21a",
+        "state": "pass",
+        "draft_sections": [
+          "On the bank or rescue boat"
+        ],
+        "claim_ids": [
+          "N21a",
+          "C21"
+        ],
+        "issue_ids": [],
+        "note": "The chapter spells out three shocks. ERC's detailed accidental hypothermia section explicitly uses that count for persistent VF or pulseless VT and permits deferral until above 30°C.",
+        "reused_from_verification": null,
+        "support_quote": "ERC 2025 describes a different protocol: for persistent VF or pulseless VT after three shocks, delaying further attempts until core temperature is above 30°C is reasonable."
+      }
+    ],
+    "completeness": {
+      "expected": 1,
+      "disposed": 1,
+      "missing_unit_ids": [],
+      "duplicate_unit_ids": [],
+      "unknown_unit_ids": [],
+      "failing_without_issue": [],
+      "pass_contradicted": [],
+      "malformed": []
+    },
+    "complete": true,
+    "blocking_unit_ids": []
+  },
+  "criteria_evaluation": null,
+  "provider": "codex-session",
+  "model": "session reviewer",
+  "request": "ac2cf81eadb6e25b2bf546f11d17542e29af5b4781f6ac346d55eb4b0bfa4bab",
+  "response_sha256": "54f85cd78a2d280b669618ccdefceeff18bce2c209a1b91c413d1d8ec8206906",
+  "reviewer": "Codex independent primary · imm11_primary",
+  "cost_usd": 0,
+  "deterministic_overrides": []
+}

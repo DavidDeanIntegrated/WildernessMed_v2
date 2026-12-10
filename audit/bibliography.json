@@ -6,6 +6,23 @@
       "completeness": "partial_text"
     }
   },
+  "aha-2025-environmental-hypothermia": {
+    "title": "2025 AHA CPR & ECC, Part 10 — Environmental hypothermia, selected original pages",
+    "url": "https://www.ahajournals.org/doi/pdf/10.1161/CIR.0000000000001380",
+    "doi": "10.1161/cir.0000000000001380",
+    "artifact": {
+      "completeness": "partial_text"
+    }
+  },
+  "aha-2025-part10-drowning-section": {
+    "title": "Part 10: Adult and Pediatric Special Circumstances of Resuscitation: 2025 AHA Guidelines for CPR and ECC — Drowning section (extracted from the official Circulation PDF)",
+    "url": "https://www.ahajournals.org/doi/pdf/10.1161/CIR.0000000000001380",
+    "doi": "10.1161/cir.0000000000001380",
+    "pmid": "41122889",
+    "artifact": {
+      "completeness": "full_text"
+    }
+  },
   "aha-heart-attack-warning-signs": {
     "title": "Warning Signs of a Heart Attack",
     "url": "https://www.heart.org/en/health-topics/heart-attack/warning-signs-of-a-heart-attack"
@@ -5442,6 +5459,13 @@
     "published": "1997-01-01",
     "artifact": {
       "completeness": "abstract"
+    }
+  },
+  "redcross-water-safety": {
+    "title": "American Red Cross, Water Safety: Chain of Drowning Survival, step 1",
+    "url": "https://www.redcross.org/get-help/how-to-prepare-for-emergencies/types-of-emergencies/water-safety.html",
+    "artifact": {
+      "completeness": "partial_text"
     }
   },
   "rural-trauma-hems-2017": {

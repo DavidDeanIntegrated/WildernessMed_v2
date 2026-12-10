@@ -135,6 +135,17 @@
     "whole_chapter_comparisons": 63,
     "independent_comparisons": 45
   },
+  "cold-water-immersion": {
+    "status": "needs_physician_review",
+    "manuscript_sha256": "bdd9f3db77c9505b4d2204c7b58c2e0fa9254cd57f9ea28ea67bb9c87253ab61",
+    "request": "ac2cf81eadb6e25b2bf546f11d17542e29af5b4781f6ac346d55eb4b0bfa4bab",
+    "reading": "7ef48414e987d2ff2ef56d38269cc8364a260873a67409ee778efa510257db90",
+    "packet_sha256": "6a7ff756b87f0d192da9d47e6346c972cd1b56fc1194ff62db4cf0324c6aea76",
+    "comparisons_sha256": "ace7bf73aa233ffca0c9833a44f18219d8cdd92b0389659c6c554fd561d5ad1f",
+    "eligibility_sha256": "95ef4e10f1c1cc90b9f11a49b3c5b0825bfcc7fe76b5f52aca008915550fbed1",
+    "whole_chapter_comparisons": 55,
+    "independent_comparisons": 49
+  },
   "diving-dcs": {
     "status": "original_publication",
     "manuscript_sha256": "90cfc09e994a8ce7aba852b8c90a830c558b03edbce0a260d5383619c0095fa7",

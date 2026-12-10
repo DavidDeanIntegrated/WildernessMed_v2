@@ -1,0 +1,640 @@
+{
+  "topic_id": "cold-water-immersion",
+  "generated_at": "2026-12-10T00:00:00-07:00",
+  "evidence_through": "2026-12-10",
+  "sources": [
+    {
+      "source_id": "wms-hypothermia-2019-fulltext",
+      "type": "Society clinical guideline",
+      "evidence_tier": 2,
+      "note": "Wilderness Medical Society Clinical Practice Guidelines for the Out-of-Hospital Evaluation and Treatment of Accidental Hypothermia: 2019 Update"
+    },
+    {
+      "source_id": "wms-drowning-2024",
+      "type": "Society clinical guideline",
+      "evidence_tier": 2,
+      "note": "Wilderness Medical Society Clinical Practice Guidelines for the Treatment and Prevention of Drowning: 2024 Update"
+    },
+    {
+      "source_id": "aha-2025-part10-drowning-section",
+      "type": "Society clinical guideline",
+      "evidence_tier": 2,
+      "note": "Part 10: Adult and Pediatric Special Circumstances of Resuscitation: 2025 AHA Guidelines for CPR and ECC — Drowning section (extracted from the official Circulation PDF)"
+    },
+    {
+      "source_id": "doi-10-1152-japplphysiol-00578-2026",
+      "type": "Narrative review, abstract only",
+      "evidence_tier": 4,
+      "note": "Beyond hypothermia: mechanisms of death, rescue, and prevention in cold water immersion"
+    },
+    {
+      "source_id": "aha-2025-environmental-hypothermia",
+      "type": "Society clinical guideline",
+      "evidence_tier": 2,
+      "note": "2025 AHA CPR & ECC, Part 10 — Environmental hypothermia, selected original pages"
+    },
+    {
+      "source_id": "erc-2025-avalanche-hypothermia-section",
+      "type": "Society clinical guideline",
+      "evidence_tier": 2,
+      "note": "European Resuscitation Council Guidelines 2025: Special Circumstances in Resuscitation — Accidental hypothermia and avalanche rescue section (extracted from the official ERC full text)"
+    },
+    {
+      "source_id": "redcross-water-safety",
+      "type": "American Red Cross public water safety guidance, selected original passage",
+      "evidence_tier": 2,
+      "note": "American Red Cross, Water Safety: Chain of Drowning Survival, step 1"
+    }
+  ],
+  "claims": [
+    {
+      "id": "C01",
+      "category": "prevention",
+      "claim": "Without formal rescue training, reach, throw a rope or float, or row from a safe position. In-water rescue requires specific training, protective gear and safe conditions.",
+      "source_ids": [
+        "wms-drowning-2024"
+      ],
+      "evidence_strength": "Reaching the Patient",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-drowning-2024"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "C02",
+      "category": "treatment",
+      "claim": "During water rescue keep the hypothermic patient horizontal, handle gently and minimize effort by the patient. Keep a conscious patient engaged through extraction.",
+      "source_ids": [
+        "wms-hypothermia-2019-fulltext"
+      ],
+      "evidence_strength": "Handling of a hypothermic patient during rescue",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-hypothermia-2019-fulltext"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "C03",
+      "category": "treatment",
+      "claim": "After removal from the water, start CPR that includes breaths and compressions before applying the AED to an adult or child in drowning cardiac arrest.",
+      "source_ids": [
+        "aha-2025-part10-drowning-section"
+      ],
+      "evidence_strength": "CPR following drowning and AED use",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "aha-2025-part10-drowning-section"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "C04",
+      "category": "evacuation",
+      "claim": "Evacuate immediately to advanced care for abnormal lung sounds, severe cough, airway foam, frothy sputum, depressed mentation or hypotension unless evacuation risks outweigh potential benefits.",
+      "source_ids": [
+        "wms-drowning-2024"
+      ],
+      "evidence_strength": "Disposition in the wilderness",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-drowning-2024"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "C05",
+      "category": "diagnosis",
+      "claim": "Cold shock can impair breathing immediately. Swimming failure from peripheral cooling can occur while core temperature remains near normal.",
+      "source_ids": [
+        "doi-10-1152-japplphysiol-00578-2026"
+      ],
+      "evidence_strength": "Abstract, stages of immersion",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "C06",
+      "category": "treatment",
+      "claim": "If a mildly hypothermic patient is alert, shivering and can swallow safely, provide insulation and carbohydrate. Observe before attempting exercise.",
+      "source_ids": [
+        "wms-hypothermia-2019-fulltext"
+      ],
+      "evidence_strength": "Shivering and delay exercise to protect against afterdrop",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-hypothermia-2019-fulltext"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "C07",
+      "category": "treatment",
+      "claim": "Apply suitable external heat to the upper trunk, especially axillae, chest and back. Protect the skin against burns and continue insulation during evacuation.",
+      "source_ids": [
+        "wms-hypothermia-2019-fulltext"
+      ],
+      "evidence_strength": "Active external rewarming; thermal burns",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-hypothermia-2019-fulltext"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "C08",
+      "category": "prevention",
+      "claim": "For boating and other water sports for which life jackets are recommended, use a properly fitted life jacket that meets local regulatory specifications and wear it. Its flotation matters when cold or fatigue impairs swimming.",
+      "source_ids": [
+        "wms-drowning-2024"
+      ],
+      "evidence_strength": "Prevention, personal flotation devices",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-drowning-2024"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "C09",
+      "category": "evacuation",
+      "claim": "When evacuation is difficult or may compromise the expedition, WMS suggests observing mildly symptomatic drowning patients with normal mentation for 4 to 6 hours. Evacuate promptly for any decompensation unless evacuation risks outweigh potential benefit.",
+      "source_ids": [
+        "wms-drowning-2024"
+      ],
+      "evidence_strength": "Disposition in the wilderness, third recommendation",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-drowning-2024"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "C10",
+      "category": "evacuation",
+      "claim": "For a drowning patient with normal lung sounds and no symptoms except possibly a mild cough, WMS suggests considering release from the scene. Ideally a companion monitors for symptoms for 4 to 6 hours, or the patient is advised to seek care if symptoms appear.",
+      "source_ids": [
+        "wms-drowning-2024"
+      ],
+      "evidence_strength": "Disposition in the wilderness, second recommendation",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-drowning-2024"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "C11",
+      "category": "treatment",
+      "claim": "WMS permits considering in-water breaths only with adequate training, ability and equipment for safe, effective performance, sufficiently safe conditions and a point of extraction sufficiently far away to warrant the attempt. Stop if unsafe.",
+      "source_ids": [
+        "wms-drowning-2024"
+      ],
+      "evidence_strength": "In-water resuscitation",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-drowning-2024"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "C12",
+      "category": "treatment",
+      "claim": "Follow heat-source instructions and use a skin barrier where indicated. Inspect heated skin every 20 to 30 minutes for excess redness or burns. Stop local heating if injury threatens.",
+      "source_ids": [
+        "wms-hypothermia-2019-fulltext"
+      ],
+      "evidence_strength": "Protection of cold skin, recommendations",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-hypothermia-2019-fulltext"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "C13",
+      "category": "treatment",
+      "claim": "Do not use small chemical heat packs for core rewarming. If CPR or chest injury precludes chest heat, the upper back or head may be used. Heat on the back requires regular access for skin checks.",
+      "source_ids": [
+        "wms-hypothermia-2019-fulltext"
+      ],
+      "evidence_strength": "Active external heat, thermal burns and small chemical heat packs",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-hypothermia-2019-fulltext"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "C14",
+      "category": "treatment",
+      "claim": "For an alert, shivering patient with possible hypothermia, insulate and allow shivering before exercise. WMS describes about 30 minutes depending on circumstances; immediate movement for safety may be necessary, with close monitoring.",
+      "source_ids": [
+        "wms-hypothermia-2019-fulltext"
+      ],
+      "evidence_strength": "Delay exercise to protect against afterdrop, discussion and graded recommendation",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-hypothermia-2019-fulltext"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "C15",
+      "category": "evacuation",
+      "claim": "If evacuation of a mildly symptomatic drowning patient is underway and the patient becomes asymptomatic for 4 to 6 hours, WMS suggests canceling further evacuation and resuming previous activity.",
+      "source_ids": [
+        "wms-drowning-2024"
+      ],
+      "evidence_strength": "Disposition in the wilderness, fourth recommendation",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-drowning-2024"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "C16",
+      "category": "treatment",
+      "claim": "After drowning arrest, when a rescuer is unable, unwilling or untrained to give breaths, compressions alone are reasonable for adults and may be reasonable for children until help arrives.",
+      "source_ids": [
+        "aha-2025-part10-drowning-section"
+      ],
+      "evidence_strength": "Compression-only CPR following drowning, adults and children",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "aha-2025-part10-drowning-section"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "C17",
+      "category": "treatment",
+      "claim": "When safe shelter is available, remove wet clothing gently, cutting it away as needed. If removal would expose the patient, use a vapor barrier and insulation until protected.",
+      "source_ids": [
+        "wms-hypothermia-2019-fulltext"
+      ],
+      "evidence_strength": "Prevention of further heat loss and vapor barriers",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-hypothermia-2019-fulltext"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "C18",
+      "category": "treatment",
+      "claim": "AHA permits rescuers trained specifically in in-water ventilation to consider breaths for an unresponsive adult or child after drowning when safe for the rescuer. Consider equipment and distance to shore.",
+      "source_ids": [
+        "aha-2025-part10-drowning-section"
+      ],
+      "evidence_strength": "In-water rescue breaths",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "aha-2025-part10-drowning-section"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "C19",
+      "category": "treatment",
+      "claim": "If in-water breaths are unsafe, extract rapidly without delaying for them. Do not attempt chest compressions in water; remove a pulseless patient as rapidly and safely as possible.",
+      "source_ids": [
+        "wms-drowning-2024"
+      ],
+      "evidence_strength": "In-water resuscitation, graded recommendations",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-drowning-2024"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "C20",
+      "category": "treatment",
+      "claim": "For an adult or child in hypothermic cardiac arrest with a shockable rhythm, AHA says it may be reasonable to give one shock and, if unsuccessful, to defer further shocks until core temperature is at least 30°C.",
+      "source_ids": [
+        "aha-2025-environmental-hypothermia"
+      ],
+      "evidence_strength": "2025 AHA environmental hypothermia, adults recommendation 5 and children recommendation 6",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "aha-2025-environmental-hypothermia"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "C21",
+      "category": "treatment",
+      "claim": "ERC 2025 describes a different protocol: for persistent VF or pulseless VT after three shocks, delaying further attempts until core temperature is above 30°C is reasonable.",
+      "source_ids": [
+        "erc-2025-avalanche-hypothermia-section"
+      ],
+      "evidence_strength": "Accidental hypothermia, defibrillation in persistent VF or pulseless VT",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "erc-2025-avalanche-hypothermia-section"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "C22",
+      "category": "evacuation",
+      "claim": "WMS recommends hospital observation for an asphyxiated hypothermic patient. A patient meeting trauma criteria should be transported to a trauma center.",
+      "source_ids": [
+        "wms-hypothermia-2019-fulltext"
+      ],
+      "evidence_strength": "Destination and transport, asphyxiated and trauma patients",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-hypothermia-2019-fulltext"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "C23",
+      "claim": "Use forced-air warming during ground or air transport if available. Otherwise other heat sources can continue with appropriate burn protection.",
+      "source_ids": [
+        "wms-hypothermia-2019-fulltext"
+      ],
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-hypothermia-2019-fulltext"
+      ],
+      "category": "treatment",
+      "confidence": "moderate",
+      "evidence_strength": "Methods of rewarming during transport",
+      "wilderness_specific": true
+    },
+    {
+      "id": "C24",
+      "claim": "Trained rescuers may begin drowning CPR with breaths first if this does not delay compressions. Do not wait for ventilation equipment to begin compressions.",
+      "source_ids": [
+        "aha-2025-part10-drowning-section"
+      ],
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "aha-2025-part10-drowning-section"
+      ],
+      "category": "treatment",
+      "confidence": "moderate",
+      "evidence_strength": "CPR after drowning, recommendation 4 and supportive text",
+      "wilderness_specific": false
+    },
+    {
+      "id": "C25",
+      "claim": "Never use a charcoal Heat Pac in aircraft. In a ground ambulance ignite it outside, wait until initial smoke subsides, ventilate the compartment and monitor carbon monoxide.",
+      "source_ids": [
+        "wms-hypothermia-2019-fulltext"
+      ],
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-hypothermia-2019-fulltext"
+      ],
+      "category": "treatment",
+      "confidence": "moderate",
+      "evidence_strength": "Methods of rewarming during transport",
+      "wilderness_specific": true
+    },
+    {
+      "id": "C26",
+      "category": "treatment",
+      "claim": "After extraction, if an adult or child is apneic with a definite pulse, it is reasonable for a trained rescuer to provide rescue breaths promptly by the first available means.",
+      "source_ids": [
+        "aha-2025-part10-drowning-section"
+      ],
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "aha-2025-part10-drowning-section"
+      ],
+      "confidence": "moderate",
+      "wilderness_specific": false,
+      "evidence_strength": "AHA Part 10 drowning, Prehospital ventilation with or without equipment, recommendation 1 (reasonable, 2a C-EO)"
+    },
+    {
+      "id": "C27",
+      "claim": "When resuscitating after drowning, give the highest oxygen concentration available initially. In respiratory distress or arrest favor positive-pressure ventilation over passive oxygen. If several methods are available, select the one that most effectively delivers the highest oxygen concentration. If a device fails, attempt mouth-to-mouth or bag-mask ventilation, subject to the WMS competency requirements for bag-mask use.",
+      "category": "treatment",
+      "source_ids": [
+        "wms-drowning-2024"
+      ],
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-drowning-2024"
+      ],
+      "evidence_strength": "Oxygen and positive pressure ventilation, strong recommendation based on low-quality evidence",
+      "confidence": "moderate",
+      "wilderness_specific": true
+    },
+    {
+      "id": "C28",
+      "category": "prevention",
+      "claim": "Shout for help when you recognize someone in trouble in the water.",
+      "source_ids": [
+        "redcross-water-safety"
+      ],
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "redcross-water-safety"
+      ],
+      "evidence_strength": "Chain of Drowning Survival, step 1",
+      "confidence": "moderate",
+      "wilderness_specific": false
+    },
+    {
+      "id": "C29",
+      "category": "treatment",
+      "claim": "Rescuers with a duty to act should use bag-mask ventilation only within a competency-based program with regular retraining and equipment maintenance. Otherwise, consider mouth-to-mouth or mouth-to-mask.",
+      "source_ids": [
+        "wms-drowning-2024"
+      ],
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-drowning-2024"
+      ],
+      "evidence_strength": "Oxygenation, qualification immediately preceding the graded recommendation",
+      "confidence": "moderate",
+      "wilderness_specific": true
+    }
+  ],
+  "numeric_claims": [
+    {
+      "claim_id": "N09",
+      "type": "duration",
+      "statement": "When evacuation is difficult or may compromise the expedition, WMS suggests observing mildly symptomatic drowning patients with normal mentation for 4 to 6 hours. Evacuate promptly for any decompensation unless evacuation risks outweigh potential benefit.",
+      "source_ids": [
+        "wms-drowning-2024"
+      ],
+      "source_location": "Disposition in the wilderness, third recommendation",
+      "value": "4 to 6",
+      "unit": "hours",
+      "indication": "field disposition after drowning",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-drowning-2024"
+      ],
+      "verified": false
+    },
+    {
+      "claim_id": "N10",
+      "type": "duration",
+      "statement": "For a drowning patient with normal lung sounds and no symptoms except possibly a mild cough, WMS suggests considering release from the scene. Ideally a companion monitors for symptoms for 4 to 6 hours, or the patient is advised to seek care if symptoms appear.",
+      "source_ids": [
+        "wms-drowning-2024"
+      ],
+      "source_location": "Disposition in the wilderness, second recommendation",
+      "value": "4 to 6",
+      "unit": "hours",
+      "indication": "field disposition after drowning",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-drowning-2024"
+      ],
+      "verified": false
+    },
+    {
+      "claim_id": "N12",
+      "type": "duration",
+      "statement": "Follow heat-source instructions and use a skin barrier where indicated. Inspect heated skin every 20 to 30 minutes for excess redness or burns. Stop local heating if injury threatens.",
+      "source_ids": [
+        "wms-hypothermia-2019-fulltext"
+      ],
+      "source_location": "Protection of cold skin, recommendations",
+      "value": "20 to 30",
+      "unit": "minutes",
+      "indication": "interval for checking skin during active external heating",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-hypothermia-2019-fulltext"
+      ],
+      "verified": false
+    },
+    {
+      "claim_id": "N14",
+      "type": "duration",
+      "statement": "For an alert, shivering patient with possible hypothermia, insulate and allow shivering before exercise. WMS describes about 30 minutes depending on circumstances; immediate movement for safety may be necessary, with close monitoring.",
+      "source_ids": [
+        "wms-hypothermia-2019-fulltext"
+      ],
+      "source_location": "Delay exercise to protect against afterdrop, discussion and graded recommendation",
+      "value": "30",
+      "unit": "minutes",
+      "indication": "approximate pre-exercise period in WMS discussion; depends on circumstances",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false
+    },
+    {
+      "claim_id": "N15",
+      "type": "duration",
+      "statement": "If evacuation of a mildly symptomatic drowning patient is underway and the patient becomes asymptomatic for 4 to 6 hours, WMS suggests canceling further evacuation and resuming previous activity.",
+      "source_ids": [
+        "wms-drowning-2024"
+      ],
+      "source_location": "Disposition in the wilderness, fourth recommendation",
+      "value": "4 to 6",
+      "unit": "hours",
+      "indication": "time asymptomatic during evacuation after initially mild symptoms",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-drowning-2024"
+      ],
+      "verified": false
+    },
+    {
+      "claim_id": "N20a",
+      "type": "resuscitation_criterion",
+      "statement": "For an adult or child in hypothermic cardiac arrest with a shockable rhythm, AHA says it may be reasonable to give one shock and, if unsuccessful, to defer further shocks until core temperature is at least 30°C.",
+      "source_ids": [
+        "aha-2025-environmental-hypothermia"
+      ],
+      "source_location": "2025 AHA environmental hypothermia, adults recommendation 5 and children recommendation 6",
+      "value": "1",
+      "unit": "shock",
+      "indication": "AHA suggested initial defibrillation attempt",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "aha-2025-environmental-hypothermia"
+      ],
+      "verified": false
+    },
+    {
+      "claim_id": "N20b",
+      "type": "resuscitation_criterion",
+      "statement": "For an adult or child in hypothermic cardiac arrest with a shockable rhythm, AHA says it may be reasonable to give one shock and, if unsuccessful, to defer further shocks until core temperature is at least 30°C.",
+      "source_ids": [
+        "aha-2025-environmental-hypothermia"
+      ],
+      "source_location": "2025 AHA environmental hypothermia, adults recommendation 5 and children recommendation 6",
+      "value": "30",
+      "unit": "°C",
+      "indication": "AHA at or above threshold to resume after unsuccessful first shock",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "aha-2025-environmental-hypothermia"
+      ],
+      "verified": false
+    },
+    {
+      "claim_id": "N21a",
+      "type": "resuscitation_criterion",
+      "statement": "ERC 2025 describes a different protocol: for persistent VF or pulseless VT after three shocks, delaying further attempts until core temperature is above 30°C is reasonable.",
+      "source_ids": [
+        "erc-2025-avalanche-hypothermia-section"
+      ],
+      "source_location": "Accidental hypothermia, defibrillation in persistent VF or pulseless VT",
+      "value": "3",
+      "unit": "shocks",
+      "indication": "ERC threshold before deferring repeat attempts",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "erc-2025-avalanche-hypothermia-section"
+      ],
+      "verified": false
+    },
+    {
+      "claim_id": "N21b",
+      "type": "resuscitation_criterion",
+      "statement": "ERC 2025 describes a different protocol: for persistent VF or pulseless VT after three shocks, delaying further attempts until core temperature is above 30°C is reasonable.",
+      "source_ids": [
+        "erc-2025-avalanche-hypothermia-section"
+      ],
+      "source_location": "Accidental hypothermia, defibrillation in persistent VF or pulseless VT",
+      "value": "30",
+      "unit": "°C",
+      "indication": "ERC strictly above threshold for subsequent attempts in persistent VF or pulseless VT",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "erc-2025-avalanche-hypothermia-section"
+      ],
+      "verified": false
+    }
+  ],
+  "knowledge_gaps": [
+    "Individual time to swimming failure or hypothermia cannot be predicted from water temperature alone. No trial establishes an ideal extraction position for every rescue scenario."
+  ]
+}

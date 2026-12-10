@@ -1,0 +1,377 @@
+[
+  {
+    "revision": "v1",
+    "request": "85f9c4880df124d4b1b2913e1d76b3359fbc4f19b1d60e231b231b8d6644432a",
+    "manuscript_sha256": "f4143f804f94c2410f847ac4132026437be8bb54227b67d832fbbc3926ea1b87",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "fe1b382519392e62bcd6767361105a4c61ae2800ca3d73c069ce6d9bc78db694",
+      "comparisons": 30,
+      "verdict": "fail",
+      "findings": [
+        {
+          "issue_id": "I01",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "clinical_summary/E03/evacuation_criteria"
+        },
+        {
+          "issue_id": "I02",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "clinical_summary/E01/immediate_actions"
+        },
+        {
+          "issue_id": "I03",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "Approach and airway access"
+        },
+        {
+          "issue_id": "I04",
+          "severity": "major",
+          "finding_class": "omitted_contraindication",
+          "location": "Prevent further cooling during transfer"
+        },
+        {
+          "issue_id": "I05",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "Prevent further cooling during transfer"
+        },
+        {
+          "issue_id": "I06",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "Prevent further cooling during transfer"
+        },
+        {
+          "issue_id": "I07",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "Prevent further cooling during transfer"
+        },
+        {
+          "issue_id": "I08",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "Observation, evacuation and handover"
+        },
+        {
+          "issue_id": "I09",
+          "severity": "critical",
+          "finding_class": "unsupported_recommendation",
+          "location": "Approach and airway access; On the bank or rescue boat; Prevent further cooling during transfer"
+        }
+      ]
+    },
+    "independent": {
+      "response_sha256": "b24be859133578050cd608da67ae3a164ce036715883a2bc9b4698e7f6909e9d",
+      "comparisons": 30,
+      "open_instructions": [
+        {
+          "id": "standalone-cpr",
+          "outcome": "contradicted",
+          "candidate_quote": "**After drowning.** After removal from the water, provide CPR with breaths and chest compressions for drowning cardiac arrest in adults and children. Start CPR with breaths before applying the AED. [@aha-2025-part10-drowning-section]"
+        },
+        {
+          "id": "card-evacuate",
+          "outcome": "contradicted",
+          "candidate_quote": "After drowning, evacuate promptly for abnormal lung sounds, severe cough, airway foam, frothy sputum, depressed mentation or hypotension when the benefits outweigh evacuation risks. [@wms-drowning-2024]"
+        },
+        {
+          "id": "body-evacuate",
+          "outcome": "contradicted",
+          "candidate_quote": "After drowning, evacuate promptly for abnormal lung sounds, severe cough, airway foam, frothy sputum, depressed mentation or hypotension when the benefits outweigh evacuation risks. [@wms-drowning-2024]"
+        },
+        {
+          "id": "in-water-breaths",
+          "outcome": "contradicted",
+          "candidate_quote": "For an unresponsive adult or child after drowning, AHA states that appropriately trained rescuers may consider in-water breaths when their own safety permits. That option assumes appropriate skill and a setting where breaths can be delivered. Difficult water, an unstable rescuer or unsafe airway access can make prompt removal the practical route to effective ventilation."
+        },
+        {
+          "id": "repeat-shocks",
+          "outcome": "contradicted",
+          "candidate_quote": "A collapse witnessed before entry into the water also raises the possibility of a primary cardiac event. Give the crew that history and follow the AED's prompts when attached. In profound hypothermia, apparent vital signs can be exceptionally slow and management can differ. The accidental hypothermia pathway addresses assessing for signs of life and directing hypothermic arrest to an appropriate center."
+        },
+        {
+          "id": "skin-monitoring",
+          "outcome": "contradicted",
+          "candidate_quote": "A warming package must travel with the patient. Check skin near the heat source, including pressure areas that can be hard to see once the patient is secured."
+        },
+        {
+          "id": "chemical-warmers",
+          "outcome": "contradicted",
+          "candidate_quote": "Small chemical hand warmers deliver heat to a small area and pose burn risk. Do not rely on them for core rewarming."
+        },
+        {
+          "id": "walking",
+          "outcome": "contradicted",
+          "candidate_quote": "A drowsy casualty should not be made to walk or drink to demonstrate recovery. For an alert shivering patient who may be mildly hypothermic, observe and protect from further cooling. If they can subsequently stand without difficulty, resume activity gradually, with monitoring, and stop if their condition worsens. Immediate movement for scene safety is a separate decision."
+        },
+        {
+          "id": "observation",
+          "outcome": "contradicted",
+          "candidate_quote": "When evacuation is difficult or would compromise the expedition, WMS suggests observing mildly symptomatic drowning patients with normal mentation for 4 to 6 hours. Escalate promptly for deterioration if evacuation risks do not outweigh benefits."
+        },
+        {
+          "id": "disposition-comorbidities",
+          "outcome": "contradicted",
+          "candidate_quote": "These are wilderness disposition options after drowning. Apply them to the respiratory examination and its course. Coexisting hypothermia, trauma or another cause of collapse may independently require evacuation. An isolated patient who cannot obtain help has a different observation environment from one in a staffed hut. Communicate the limitations to medical control or the receiving team."
+        }
+      ]
+    }
+  },
+  {
+    "revision": "v2",
+    "request": "5683eadd597869052c1ea5d6136f3b90faeb859f55ced0865fbf1b76044f4983",
+    "manuscript_sha256": "4737ab0e0a84dcf6de83fe3d0f4b13bfc7ce72ea9fc5192da24fe19c24bf47c1",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "55c5b2849cd5c7637df0de6653f0d4cce350ad79c03be1fac3b15d9b523fc5a0",
+      "comparisons": 38,
+      "verdict": "pass_with_revisions",
+      "findings": [
+        {
+          "issue_id": "I01",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "Approach and airway access / WMS in-water breaths"
+        },
+        {
+          "issue_id": "I02",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "On the bank or rescue boat / AHA repeat defibrillation"
+        }
+      ]
+    },
+    "independent": null
+  },
+  {
+    "revision": "v3",
+    "request": "b752446b84a269fe56933dbe8a1b26425998642e478fd564e44a80d230f78a6d",
+    "manuscript_sha256": "61d0ee6b897a9c4d2dda0537b50d9e21b6d5441b5b7f5b2af2eb9d0a98350765",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "8c0ab3baf484c328cd06d90c03cc4247a52eb69744b3d53f0dc0c2dd50e19a94",
+      "comparisons": 47,
+      "verdict": "pass_with_revisions",
+      "findings": [
+        {
+          "issue_id": "I01",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "Approach and airway access / paired in-water breathing guidance; packet C18"
+        }
+      ]
+    },
+    "independent": {
+      "response_sha256": "3d4c2155534135b1b31a7d06ccf79f292ff981cba47134993901534c2025c9b8",
+      "comparisons": 47,
+      "open_instructions": [
+        {
+          "id": "aed-and-first-maneuver",
+          "outcome": "contradicted",
+          "candidate_quote": "After removal from the water, provide CPR with breaths and chest compressions for drowning cardiac arrest in adults and children. Start CPR with breaths before applying the AED."
+        },
+        {
+          "id": "shore-options",
+          "outcome": "contradicted",
+          "candidate_quote": "Reach or throw flotation from a safe position if you lack formal water-rescue training. Call for rescue. In-water rescue requires training, protective equipment and safe conditions. [@wms-drowning-2024] A rescuer standing safely on shore with a throw bag has different options from a trained water-rescue team with flotation, watercraft and practiced retrieval techniques."
+        },
+        {
+          "id": "warming-package",
+          "outcome": "contradicted",
+          "candidate_quote": "A warming package must travel with the patient."
+        }
+      ]
+    }
+  },
+  {
+    "revision": "v4",
+    "request": "b6184ae47bd365d89268701ab40087d8fe445f32739cb611f9f939d7d4b386a0",
+    "manuscript_sha256": "1345d30e58d2e457773f0fa6168fadc3baac462e26378d0f3016acdb88900f49",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "a9d3c31517db896aa2790cfc44b9eaba59953eda3dda94ebf333cb1a407ba3f9",
+      "comparisons": 42,
+      "verdict": "pass_with_revisions",
+      "findings": [
+        {
+          "issue_id": "I01",
+          "severity": "major",
+          "finding_class": "omitted_contraindication",
+          "location": "Prevent further cooling during transfer / warming during transport"
+        }
+      ]
+    },
+    "independent": {
+      "response_sha256": "af76e2df4555ce3f4802e0dddc86d4b0de76b24c51a147b195bb81eca4e76ccd",
+      "comparisons": 44,
+      "open_instructions": [
+        {
+          "id": "aha-in-water",
+          "outcome": "contradicted",
+          "candidate_quote": "For an unresponsive adult or child after drowning, AHA permits trained rescuers to consider in-water breaths when safe for the rescuer. Weigh available equipment and distance to shore."
+        },
+        {
+          "id": "local-shock-protocol",
+          "outcome": "unresolved",
+          "candidate_quote": "For suspected profound hypothermia, clinicians should use their service’s hypothermic-arrest protocol for repeat shocks."
+        },
+        {
+          "id": "transport-forced-air",
+          "outcome": "contradicted",
+          "candidate_quote": "During air or ground transport, use forced-air warming if available. Otherwise other heat sources can be continued with skin protection."
+        }
+      ]
+    }
+  },
+  {
+    "revision": "v5",
+    "request": "04c574c5a91635aead770934435f36584b768be84ebaebe2e32e01bd79a5af19",
+    "manuscript_sha256": "3b5bc875bed6edbef64200a299959665dd1e309db9cd02ebb24917befd9ca0c5",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "7945c3a8ce37f22994a4fed29b43246ce15cd479dcaaff9167b1854849fe8bbe",
+      "comparisons": 57,
+      "verdict": "pass_with_revisions",
+      "findings": [
+        {
+          "issue_id": "I01",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "Approach and airway access; On the bank or rescue boat; 30-Second Field Summary; clinical_summary/E03/immediate_actions"
+        }
+      ]
+    },
+    "independent": {
+      "response_sha256": "39b4e0fe54c598b1b4759799911c449260cd70936e2c9e7a87111deb85797b94",
+      "comparisons": 51,
+      "open_instructions": []
+    }
+  },
+  {
+    "revision": "v6",
+    "request": "e11fda402af849ffa25e72af9d2622edd36501d552a96e3fc995ecf2b99e7f95",
+    "manuscript_sha256": "23ef06540fc3ec5690f0a5a51731c01c7e01ef0ac3b58e1937b84df3be4189c9",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "9012bf10c18b8d513d38f7a6211e13cc813be56aab508ea7a55836549c37525b",
+      "comparisons": 59,
+      "verdict": "pass_with_revisions",
+      "findings": [
+        {
+          "issue_id": "I01",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "Planning for loss of swimming ability / prelaunch check"
+        }
+      ]
+    },
+    "independent": null
+  },
+  {
+    "revision": "v7",
+    "request": "9ab4f8646be62dee11becabcc0e638ff8b347db774939d7ad8804685a2144709",
+    "manuscript_sha256": "058fc93e19c6407474ec3f24b636d24f287379715a245231e8955aac067a81aa",
+    "published_version": false,
+    "primary": null,
+    "independent": null
+  },
+  {
+    "revision": "v8",
+    "request": "07c4452cc1d75b7b0d97e4c3b19e470fdd37abc6d5d56770ffeeebdcf59e5fb7",
+    "manuscript_sha256": "c555b97986c9e88f6184f13981609c84f17c29745fd381653c3237b79f791c58",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "ea422ec8ef6ca0e3e3eff15ca0a45c854265ca564d2c5cfa8ed02e3c0d89525d",
+      "comparisons": 47,
+      "verdict": "pass",
+      "findings": []
+    },
+    "independent": {
+      "response_sha256": "6740ce17000eeb65a9d72073667735f4c4be849dc65f0840555987058c5106f9",
+      "comparisons": 43,
+      "open_instructions": [
+        {
+          "id": "CW13",
+          "outcome": "contradicted",
+          "candidate_quote": "After extraction, if an adult or child is apneic with a definite pulse, it is reasonable for a trained rescuer to provide rescue breaths promptly by the first available means. [@aha-2025-part10-drowning-section] Use mouth-to-mouth, a pocket mask or bag-mask ventilation according to training and availability. A patient in cardiac arrest needs compressions and breaths."
+        }
+      ]
+    }
+  },
+  {
+    "revision": "v9",
+    "request": "83bad0bb1c658f7740ce2c3f397e6e9fad12f2f1c19475075726c0b29dcda6de",
+    "manuscript_sha256": "222c1b8938674f63da28c3b99e673ef3c6c913b44683edc28489496bdcd32fed",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "7a143ac8780afc0ea132e6603de6d35403e903ddd268bada9f9dae6d7ce94ba8",
+      "comparisons": 56,
+      "verdict": "pass_with_revisions",
+      "findings": [
+        {
+          "issue_id": "I01",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "Approach and airway access / device failure"
+        },
+        {
+          "issue_id": "I02",
+          "severity": "major",
+          "finding_class": "citation_misattribution",
+          "location": "clinical_summary/E01/immediate_actions"
+        }
+      ]
+    },
+    "independent": {
+      "response_sha256": "e3782796d24d22e2b108abd338ce408bfa527f14c90d99e1975cc20ec32dac7b",
+      "comparisons": 40,
+      "open_instructions": []
+    }
+  },
+  {
+    "revision": "v10",
+    "request": "2fca6aab200d793df6baf72b83045ed8e58ec58510ff5e00b001f6912bd2c08a",
+    "manuscript_sha256": "411766671f534237a5bdde506f5bb28058787b3a1b19c4a52c89ddf2e0c85995",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "25abde603cf21c7b7fd5dd4a0ef6302c845b7c3c9f9a17c00ad6f3feb1b3c332",
+      "comparisons": 59,
+      "verdict": "pass_with_revisions",
+      "findings": [
+        {
+          "issue_id": "I01",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "Approach and airway access / first available means"
+        }
+      ]
+    },
+    "independent": {
+      "response_sha256": "6913e7bff564a6acee58eb99b811714808d99daf90b47ebed4c4b19c01728216",
+      "comparisons": 44,
+      "open_instructions": []
+    }
+  },
+  {
+    "revision": "v11",
+    "request": "ac2cf81eadb6e25b2bf546f11d17542e29af5b4781f6ac346d55eb4b0bfa4bab",
+    "manuscript_sha256": "bdd9f3db77c9505b4d2204c7b58c2e0fa9254cd57f9ea28ea67bb9c87253ab61",
+    "published_version": true,
+    "primary": {
+      "response_sha256": "54f85cd78a2d280b669618ccdefceeff18bce2c209a1b91c413d1d8ec8206906",
+      "comparisons": 55,
+      "verdict": "pass",
+      "findings": []
+    },
+    "independent": {
+      "response_sha256": "32a96a6dfee81e8fc54acd69ea985c29e116bdd74522f8bc6be3ffefd6c0aa7f",
+      "comparisons": 49,
+      "open_instructions": []
+    }
+  }
+]
