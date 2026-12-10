@@ -1,0 +1,15 @@
+{
+  "binding_kind": "direct_evaluation",
+  "candidate_bytes_sha256": "7600f0d79f1d10a488da2c8e81e0534fdcf63e4cdf27c8dcc7435c8bd72e99f4",
+  "candidate_identity_sha256": "209db679910778bf5798a1d04ebe5c1d21e2b056f8e0a9cfa19352bde8d2c5ec",
+  "evaluation_input_sha256": "2b9b04e0651a8bb92c11b1d99f1153ed01fbab7aeb3d0cf13f2a06d0719fd56b",
+  "evaluation_run": "codex-local/64927e9c44e728d3e5bf0bd0e3c2086587cb9811c4e52ac9b4a6b1ab2d426897/1e9ff443cfd2e18821b08832a18e5472e188e4ebe17fb6315e1a73dbd4e8cf59/1fe47b72d85925d0c6af58c3e4949a960a5ffa57c8c294ea3db8ef5cb9d1400c",
+  "evidence_packet_sha256": "c6fe958cbf0ebc27de4243567b23586f447b6bfb1b4c21eeb6193838f613743d",
+  "record": "verification pair binding",
+  "schema_version": 2,
+  "source_binding_sha256": null,
+  "source_verification_sha256": null,
+  "topic_id": "sar-operations",
+  "verification_context_id": null,
+  "verification_sha256": "503b7221ceea628d0877cb32a89994fecc6a407815019fdff02f39d2c566d006"
+}

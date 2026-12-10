@@ -1,0 +1,202 @@
+{
+  "topic_id": "sar-operations",
+  "generated_at": "2026-12-10T00:00:00-07:00",
+  "evidence_through": "2026-12-10",
+  "sources": [
+    {
+      "source_id": "doi-10-1177-10806032241249126",
+      "type": "WMS clinical practice guideline",
+      "evidence_tier": 1,
+      "note": "Wilderness Medical Society Clinical Practice Guidelines for Medical Direction of Search and Rescue Teams - Christopher A. Davis, Cassie Lowry, Aaron Billin, Linda Laskowski-Jones, Alison Sheets, David Fifer, Seth C. Hawkins, 2024"
+    },
+    {
+      "source_id": "fema-ics-foundations-functions",
+      "type": "FEMA incident management guidance",
+      "evidence_tier": 2,
+      "note": "FEMA ICS Training Reference Guide, incident command structure and functions (PDF pp. 17–25)"
+    },
+    {
+      "source_id": "wem-guide-v5-comms",
+      "type": "Expedition medicine textbook",
+      "evidence_tier": 3,
+      "note": "World Extreme Medicine, Expedition & Wilderness Medicine Guide v5 — Communications (pp. 153–157)"
+    },
+    {
+      "source_id": "fphc-wilderness-medical-provision-2019",
+      "type": "Faculty of Pre-Hospital Care guidance",
+      "evidence_tier": 2,
+      "note": "Updated guidance for medical provision for wilderness medicine"
+    }
+  ],
+  "claims": [
+    {
+      "id": "S01",
+      "category": "prevention",
+      "claim": "Use the assigned operational chain for resource requests. Incident Command sets objectives and Operations directs field resources. Identify your supervisor and task before deploying.",
+      "source_ids": [
+        "fema-ics-foundations-functions"
+      ],
+      "evidence_strength": "Incident Command and Operations functions, PDF pp. 17–19",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "fema-ics-foundations-functions"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "S02",
+      "category": "prevention",
+      "claim": "EMS providers work within their education, certification, licensure and credentialing. Operationally specific protocols require medical director and regulatory approval.",
+      "source_ids": [
+        "doi-10-1177-10806032241249126"
+      ],
+      "evidence_strength": "Provider scopes of practice",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "doi-10-1177-10806032241249126"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "S03",
+      "category": "prevention",
+      "claim": "Account separately for care of people being rescued and care of responders. Under US ICS, Logistics supports the responders. Operational services for affected people fall to Operations.",
+      "source_ids": [
+        "fema-ics-foundations-functions"
+      ],
+      "evidence_strength": "Logistics function, PDF pp. 20–21",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "fema-ics-foundations-functions"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "S04",
+      "category": "prevention",
+      "claim": "The SAR team should have clear policies for real-time, two-way access to its medical director or designee. Use approved local protocols when direct communication is unavailable.",
+      "source_ids": [
+        "doi-10-1177-10806032241249126"
+      ],
+      "evidence_strength": "Treatment protocols and Online medical control",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "doi-10-1177-10806032241249126"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "S05",
+      "category": "prevention",
+      "claim": "For a planned expedition, test external medical support links before departure where possible. Plan for a split party and brief teams on applicable emergency protocols.",
+      "source_ids": [
+        "fphc-wilderness-medical-provision-2019"
+      ],
+      "evidence_strength": "Medical planning, pp. 8–9",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "fphc-wilderness-medical-provision-2019"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "S06",
+      "category": "prevention",
+      "claim": "The WEM guide gives ATMIST as one trauma handover option: age, time, mechanism, injuries, signs and treatment.",
+      "source_ids": [
+        "wem-guide-v5-comms"
+      ],
+      "evidence_strength": "Handover, p. 157; clinical application of ATMIST",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wem-guide-v5-comms"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "S07",
+      "category": "prevention",
+      "claim": "Document care for medical director review. Notify the medical director of critical incidents and use defined measures for routine and special review.",
+      "source_ids": [
+        "doi-10-1177-10806032241249126"
+      ],
+      "evidence_strength": "Quality management",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "doi-10-1177-10806032241249126"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "S08",
+      "category": "prevention",
+      "claim": "The medical director should set locally appropriate minimum training and oversee recurring SAR-specific medical training.",
+      "source_ids": [
+        "doi-10-1177-10806032241249126"
+      ],
+      "evidence_strength": "Medical training for SAR teams and Ongoing team medical training",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "doi-10-1177-10806032241249126"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "S09",
+      "category": "prevention",
+      "claim": "Independently licensed clinicians may work within state-defined scope. Coordinate with the SAR physician medical director and adhere to the team medical director’s guidelines.",
+      "source_ids": [
+        "doi-10-1177-10806032241249126"
+      ],
+      "evidence_strength": "Provider scopes, independently licensed clinicians",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "doi-10-1177-10806032241249126"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "S10",
+      "category": "prevention",
+      "claim": "The SAR medical director should be a physician licensed in the state where the team operates, trained in out-of-hospital medicine and current in operational education. The director or qualified assistant should participate actively in field operations and training.",
+      "source_ids": [
+        "doi-10-1177-10806032241249126"
+      ],
+      "evidence_strength": "Qualifications of medical directors",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "doi-10-1177-10806032241249126"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "S11",
+      "category": "prevention",
+      "claim": "EMS personnel acting as such need a physician-directed EMS team sanctioned by the state having jurisdiction, or a formal individual medical direction arrangement with a physician.",
+      "source_ids": [
+        "doi-10-1177-10806032241249126"
+      ],
+      "evidence_strength": "Provider scopes of practice, recognized prehospital EMS providers",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "doi-10-1177-10806032241249126"
+      ],
+      "wilderness_specific": true
+    }
+  ],
+  "numeric_claims": [],
+  "knowledge_gaps": [
+    "The WMS medical direction recommendations are generally supported by low-quality evidence and North American organizational experience. Specific agency jurisdiction, staffing, credentialing and dispatch pathways require local confirmation."
+  ]
+}

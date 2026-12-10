@@ -4944,6 +4944,10 @@
       "completeness": "partial_text"
     }
   },
+  "fema-ics-foundations-functions": {
+    "title": "FEMA ICS Training Reference Guide, incident command structure and functions (PDF pp. 17–25)",
+    "url": "https://training.fema.gov/emiweb/is/icsresource/assets/ics_training_reference_guide.pdf"
+  },
   "fphc-wilderness-medical-provision-2019": {
     "title": "Updated guidance for medical provision for wilderness medicine",
     "url": "https://fphc.rcsed.ac.uk/media/2780/updated-guidance-for-medical-provision-for-wilderness-medicine.pdf"
@@ -6414,6 +6418,9 @@
     "artifact": {
       "completeness": "partial_text"
     }
+  },
+  "wem-guide-v5-comms": {
+    "title": "World Extreme Medicine, Expedition & Wilderness Medicine Guide v5 — Communications (pp. 153–157)"
   },
   "wem-guide-v5-expedition-planning": {
     "title": "World Extreme Medicine, Expedition & Wilderness Medicine Guide v5 — Expedition planning (pp. 6–17)"

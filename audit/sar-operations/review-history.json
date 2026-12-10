@@ -1,0 +1,190 @@
+[
+  {
+    "revision": "v1",
+    "request": "22361d5a77d81268706299a42bfb836fd72621c788ae669f4e717986884f5624",
+    "manuscript_sha256": "05bd39742ea1ddbc3d24b75ee3cf4f00511943481e7ddb56d0b6031a1e8299f4",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "f2e1800f760d092f75d7e8af9e18e7af653d494796885ffaae6afb3cd0d556ec",
+      "comparisons": 26,
+      "verdict": "fail",
+      "findings": [
+        {
+          "issue_id": "I01",
+          "severity": "critical",
+          "finding_class": "citation_misattribution",
+          "location": "clinical_summary/E03/immediate_actions"
+        },
+        {
+          "issue_id": "I02",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "clinical_summary/E02/immediate_actions"
+        },
+        {
+          "issue_id": "I03",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "Medical direction before contact"
+        },
+        {
+          "issue_id": "I04",
+          "severity": "critical",
+          "finding_class": "unsupported_recommendation",
+          "location": "Decisions under changing conditions / A location arrives"
+        },
+        {
+          "issue_id": "I05",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "Learn from the actual response"
+        }
+      ]
+    },
+    "independent": {
+      "response_sha256": "1b7d219a143da304729a5c0b1c2661b8bea265cb067580bf5ed5c2b9b2caad96",
+      "comparisons": 22,
+      "open_instructions": [
+        {
+          "id": "SAR-01",
+          "outcome": "unresolved",
+          "candidate_quote": "**Joining the incident.** Report clinical priorities through the assigned chain. Incident Command sets objectives and Operations directs field resources. Identify your supervisor and task before deploying."
+        },
+        {
+          "id": "SAR-02",
+          "outcome": "contradicted",
+          "candidate_quote": "Work within the scope established by education, certification, licensure and local medical director credentialing. Operationally specific protocols require medical director and regulatory approval."
+        },
+        {
+          "id": "SAR-06",
+          "outcome": "unresolved",
+          "candidate_quote": "Record the clinical course and give a structured handoff, including time, mechanism, injuries or illness, findings, treatment and response."
+        },
+        {
+          "id": "SAR-07",
+          "outcome": "unresolved",
+          "candidate_quote": "A report from a hiking companion about an overdue participant with insulin-treated diabetes may justify preparing clinical supplies, asking dispatch for more history and considering earlier medical support. It does not tell the team that hypoglycemia caused the disappearance. Keep reported facts, the time last seen well, current observations and working hypotheses separate when briefing Command."
+        },
+        {
+          "id": "SAR-16",
+          "outcome": "unresolved",
+          "candidate_quote": "Report the location of actual patient contact. Correct an earlier estimated location even if the patient appears stable."
+        },
+        {
+          "id": "SAR-18",
+          "outcome": "unresolved",
+          "candidate_quote": "Define who is responsible for ongoing assessment each time the carrying party, environment or transport service changes. Arrange access to the patient and a way to request a safe stop if reassessment or intervention becomes urgent. Agree where the next clinical handoff will occur and what the receiving agency can actually do."
+        },
+        {
+          "id": "SAR-19",
+          "outcome": "unresolved",
+          "candidate_quote": "Distinguish the time of injury or illness from the time of location and first medical contact. A brief spoken handoff should be backed by the available written record, especially after a prolonged carry with multiple teams."
+        },
+        {
+          "id": "SAR-20",
+          "outcome": "unresolved",
+          "candidate_quote": "**A location arrives; the patient is still unseen.** A distressed text supplies a map point without current clinical findings. Pass the time and source of that point through Operations, ask for updated contact and prepare the medical response around the uncertainty. When a team member reaches the person and finds a stable patient capable of walking with assistance, report that directly and reassess the need for advanced equipment. A message from the patient reporting deterioration would justify a different request. Command needs both the changing clinical picture and the confidence behind it."
+        },
+        {
+          "id": "SAR-22",
+          "outcome": "unresolved",
+          "candidate_quote": "Document patient care for medical director review. Flag critical incidents and use defined quality measures for routine and special review."
+        }
+      ]
+    }
+  },
+  {
+    "revision": "v2",
+    "request": "cd98a4bef7d94986a1d9be86bd6f857064d3f9f3125045f1625f2817fb86b95f",
+    "manuscript_sha256": "ca6de4280d16e14e082bb406c94367afa15e4864c7187c61e1fbb9452639158c",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "d8c6881bbb22416354d41a7d15af39f303f76316f6522551532ce030e257fa9f",
+      "comparisons": 29,
+      "verdict": "pass_with_revisions",
+      "findings": [
+        {
+          "issue_id": "I01",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "clinical_summary/E01/immediate_actions (EMS providers); 30-Second Field Summary/Joining the incident"
+        },
+        {
+          "issue_id": "I02",
+          "severity": "major",
+          "finding_class": "missing_contract_concept",
+          "location": "Patient contact and movement; provisional decision_criteria"
+        },
+        {
+          "issue_id": "I03",
+          "severity": "minor",
+          "finding_class": "stylistic_preference",
+          "location": "A patient can need rescue before anyone has reached them/second paragraph"
+        }
+      ]
+    },
+    "independent": {
+      "response_sha256": "bd1019eabd1de40c27982308549827fe01f552fa09a790650c783b3f84f049dc",
+      "comparisons": 23,
+      "open_instructions": [
+        {
+          "id": "unseen-patient-report",
+          "outcome": "unresolved",
+          "candidate_quote": "Record what the companion actually reported and avoid diagnosing the missing person from that account. An estimated map position may help direct the search but is different from confirmed patient contact."
+        }
+      ]
+    }
+  },
+  {
+    "revision": "v3",
+    "request": "0ab79654e7932d387601a22532390855173d1667a725c75e25f2de5303ba3c4e",
+    "manuscript_sha256": "52dc64ed813bd1dc09068e206cd7d4fac07f041a197f8afde00cd97adcdda571",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "4c3f0005c4ef90687cd3f31308f8b1abc06b03ff0add15a57f3cf1d30ee45ca7",
+      "comparisons": 39,
+      "verdict": "fail",
+      "findings": [
+        {
+          "issue_id": "I01",
+          "severity": "critical",
+          "finding_class": "unsupported_recommendation",
+          "location": "Patient contact and movement / destination selection"
+        }
+      ]
+    },
+    "independent": {
+      "response_sha256": "793f41052efa41c6be3ae488ff8beaf30ff21d57847ade178a7cc071510016d3",
+      "comparisons": 25,
+      "open_instructions": [
+        {
+          "id": "SAR-04",
+          "outcome": "contradicted",
+          "candidate_quote": "Recognized EMS personnel acting in that role in SAR must belong to a state-sanctioned EMS team with physician direction or have a formal individual medical direction arrangement with a physician."
+        },
+        {
+          "id": "SAR-13",
+          "outcome": "contradicted",
+          "candidate_quote": "The SAR medical director should be trained in out-of-hospital medicine, licensed in the team jurisdiction and maintain operational continuing education. The director or qualified assistant should engage actively in field operations and training."
+        }
+      ]
+    }
+  },
+  {
+    "revision": "v4",
+    "request": "64927e9c44e728d3e5bf0bd0e3c2086587cb9811c4e52ac9b4a6b1ab2d426897",
+    "manuscript_sha256": "7600f0d79f1d10a488da2c8e81e0534fdcf63e4cdf27c8dcc7435c8bd72e99f4",
+    "published_version": true,
+    "primary": {
+      "response_sha256": "1e9ff443cfd2e18821b08832a18e5472e188e4ebe17fb6315e1a73dbd4e8cf59",
+      "comparisons": 26,
+      "verdict": "pass",
+      "findings": []
+    },
+    "independent": {
+      "response_sha256": "1fe47b72d85925d0c6af58c3e4949a960a5ffa57c8c294ea3db8ef5cb9d1400c",
+      "comparisons": 24,
+      "open_instructions": []
+    }
+  }
+]

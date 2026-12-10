@@ -1,0 +1,21 @@
+{
+  "cost_usd": 0,
+  "criteria_evaluation": null,
+  "critical_errors": [],
+  "deterministic_overrides": [],
+  "guideline_currency_verified": true,
+  "issues": [],
+  "major_errors": [],
+  "minor_errors": [],
+  "model": "session reviewer",
+  "numeric_claims_verified": true,
+  "provider": "codex-session",
+  "publication_allowed": true,
+  "references_verified": true,
+  "request": "64927e9c44e728d3e5bf0bd0e3c2086587cb9811c4e52ac9b4a6b1ab2d426897",
+  "response_sha256": "1e9ff443cfd2e18821b08832a18e5472e188e4ebe17fb6315e1a73dbd4e8cf59",
+  "reviewer": "codex-sar4-primary-independent-20261210",
+  "topic_id": "sar-operations",
+  "verdict": "pass",
+  "verification_matrix": null
+}

@@ -1,0 +1,819 @@
+{
+  "request": "64927e9c44e728d3e5bf0bd0e3c2086587cb9811c4e52ac9b4a6b1ab2d426897",
+  "reading": "df63d4af5dd615358c73f147cbd34582fecd9e8b835110268e7e9b2e6c57343c",
+  "primary_response_sha256": "1e9ff443cfd2e18821b08832a18e5472e188e4ebe17fb6315e1a73dbd4e8cf59",
+  "instruction_response_sha256": "1fe47b72d85925d0c6af58c3e4949a960a5ffa57c8c294ea3db8ef5cb9d1400c",
+  "writer": "Codex author for second edition sar-operations",
+  "primary_reader": "codex-sar4-primary-independent-20261210",
+  "independent_reader": "sar4_exact-independent-6eafc71a",
+  "frozen_file_sha256": {
+    "candidate.md": "7600f0d79f1d10a488da2c8e81e0534fdcf63e4cdf27c8dcc7435c8bd72e99f4",
+    "corpus.txt": "cf7d48a7389fc19e614efe0bd486b0768bcb78233d0e74165c7e8f127eaf777e",
+    "input.md": "2b9b04e0651a8bb92c11b1d99f1153ed01fbab7aeb3d0cf13f2a06d0719fd56b",
+    "instructions.md": "112c47c7dce967d2a5387ba153cde3c2bc5b1e054bc1328f2c2e91d40ed99b0b",
+    "packet.json": "c6fe958cbf0ebc27de4243567b23586f447b6bfb1b4c21eeb6193838f613743d",
+    "response-schema.json": "33014aec539dd53b86af397c0c8c48aec38449ea9bb06bc2b98dd289c0351c65",
+    "review.json": "7f0a0d606f3d5c83fda06984afafa09e5c7f3eca501da1d9d23c8cd83bb7d4fb"
+  },
+  "sections_examined": [
+    "S01",
+    "S02",
+    "S03",
+    "S04",
+    "S05",
+    "S06",
+    "S07",
+    "S08",
+    "S09"
+  ],
+  "primary": [
+    {
+      "candidate_quote": "    - text: Use the assigned operational chain for resource requests. Incident Command\n        sets objectives and Operations directs field resources. Identify your supervisor\n        and task before deploying.",
+      "outcome": "supported",
+      "reason": "FEMA ICS Reference Guide, PDF p. 19. Operations is a function that the incident commander can retain. Identifying the designated supervisor implements assignment within either structure. Packet S01 describes incident management, not medical orders.",
+      "section": "S01",
+      "challenge": "Who directs an assigned resource if the incident is too small for an Operations Section Chief?",
+      "sources": [
+        {
+          "source_id": "fema-ics-foundations-functions",
+          "passage_sha256": "69c9523fc522ed8a1175147053f48ad060d7d8d541fad200dfc0d6dee4754805"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: EMS providers work within their education, certification, licensure and\n        credentialing. Operationally specific protocols require medical director and\n        regulatory approval.",
+      "outcome": "supported",
+      "reason": "WMS, operationally specific scope of practice. Education, certification, licensure and local credentialing together determine scope. Both the local director and the appropriate EMS regulator approve the protocols. S02 accurately conveys that authority.",
+      "section": "S01",
+      "challenge": "Can the remote setting alone authorize an intervention beyond approved EMS scope?",
+      "sources": [
+        {
+          "source_id": "doi-10-1177-10806032241249126",
+          "passage_sha256": "96fbd5bfc665af353617402015981c3d3ca14ae4f6b74b2d9f27d666a5cefb65"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: Independently licensed clinicians may work within state-defined scope.\n        Coordinate with the SAR physician medical director and adhere to the team\n        medical director’s guidelines.",
+      "outcome": "supported",
+      "reason": "WMS, Provider scopes of practice. State scope and coordination with the SAR physician director apply to independently licensed practice. The next item separately addresses personnel acting as EMS providers. S09 preserves that difference.",
+      "section": "S01",
+      "challenge": "Would an independently licensed physician need to secure an individual EMS arrangement to exercise independent scope?",
+      "sources": [
+        {
+          "source_id": "doi-10-1177-10806032241249126",
+          "passage_sha256": "ee73af11fb7999c1b88082c621063f69d8f7fab7dc6cebe48ca6fb7dea62fcf7"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: EMS personnel acting as such need a physician-directed EMS team sanctioned\n        by the state having jurisdiction, or a formal individual medical direction\n        arrangement with a physician.",
+      "outcome": "supported",
+      "reason": "WMS, Provider scopes of practice. State-sanctioned team membership including physician direction suffices. An EMS provider without membership may instead have a formal individual arrangement with a physician. Certification alone is insufficient. Packet S11 preserves both routes.",
+      "section": "S01",
+      "challenge": "Does the card allow each of the two EMS medical-direction arrangements?",
+      "sources": [
+        {
+          "source_id": "doi-10-1177-10806032241249126",
+          "passage_sha256": "d7c6b1fe75776f65e4ebf211fdf7e1166f6cb6abdffc5259299fc3b0413ed2b7"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: Account separately for care of people being rescued and care of responders.\n        Under US ICS, Logistics supports the responders. Operational services for\n        affected people fall to Operations.",
+      "outcome": "supported",
+      "reason": "FEMA, Logistics Function, PDF p. 20. Incident personnel receive Logistics support. A non-incident person affected by the incident falls to Operations. Card and S03 retain US ICS scope.",
+      "section": "S01",
+      "challenge": "Would a rescuer and a search subject be routed to the same ICS function for medical support?",
+      "sources": [
+        {
+          "source_id": "fema-ics-foundations-functions",
+          "passage_sha256": "824a3d7641552b085e0e60ae4ec8df8e4504ac327ceedcb363270f4258b05b37"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: For a planned expedition, test external medical support links before departure\n        where possible. Plan for a split party and brief teams on applicable emergency\n        protocols.",
+      "outcome": "supported",
+      "reason": "FPHC expedition planning, pp. 8–9. Test links where possible. Prepare for the lead medic’s absence and brief separated teams on emergency treatments. The card and S05 preserve feasibility and the planned-expedition setting.",
+      "section": "S01",
+      "challenge": "Must a split expedition depend on contacting its absent lead clinician?",
+      "sources": [
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "667cf6aa896ba2ef8aa22658bc9860f195f4440ce1408af50346c44c0a2324d5"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: The SAR team should have clear policies for real-time, two-way access\n        to its medical director or designee. Use approved local protocols when direct\n        communication is unavailable.",
+      "outcome": "supported",
+      "reason": "WMS, Online medical control and Treatment protocols. The source anticipates failed links and separately requires locally developed protocols with SAR exceptions. S04 and the card direct use of approved care when remote direction is unavailable. They do not authorize an action that its protocol reserves for direct orders.",
+      "section": "S01",
+      "challenge": "Does loss of a link suspend all care, or grant extra authority?",
+      "sources": [
+        {
+          "source_id": "doi-10-1177-10806032241249126",
+          "passage_sha256": "812e47502a4d1b9e05cde8292baa9c2440917759151d4b48d71d4f5ae4508226"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: 'The WEM guide gives ATMIST as one trauma handover option: age, time,\n        mechanism, injuries, signs and treatment.'",
+      "outcome": "supported",
+      "reason": "WEM Communications p. 157 supplies one option. Mechanism of Injury and Injury justify the trauma application. The card and S06 give all six components without a mandatory mnemonic or fixed interpretation of Time.",
+      "section": "S01",
+      "challenge": "Is the handoff mnemonic mandatory or restricted to a specific instrument?",
+      "sources": [
+        {
+          "source_id": "wem-guide-v5-comms",
+          "passage_sha256": "f97c02badb1f14c2e88562bfb63b9efa227a91f82a3dce39a81bf24a43a9049d"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "**Joining the incident.** Use the assigned operational chain for resource requests. Incident Command sets objectives and Operations directs field resources. Identify your supervisor and task before deploying. [@fema-ics-foundations-functions] EMS providers work within their education, certification, licensure and credentialing. Operationally specific protocols require medical director and regulatory approval. [@doi-10-1177-10806032241249126] Independently licensed clinicians may work within state-defined scope. Coordinate with the SAR physician medical director and adhere to the team medical director’s guidelines. [@doi-10-1177-10806032241249126] EMS personnel acting as such need a physician-directed EMS team sanctioned by the state having jurisdiction, or a formal individual medical direction arrangement with a physician. [@doi-10-1177-10806032241249126]",
+      "outcome": "supported",
+      "reason": "WMS, Provider scopes of practice, pp. 318–319. All three are distinguished. A physician practicing independently coordinates within state scope. An EMS provider on a sanctioned team need not obtain a separate individual agreement. An independently acting EMT still needs one of the two EMS arrangements.",
+      "section": "S02",
+      "challenge": "Does the standalone field summary preserve independent practice, team-sanctioned EMS practice and the individual EMS alternative?",
+      "sources": [
+        {
+          "source_id": "doi-10-1177-10806032241249126",
+          "passage_sha256": "54ac31812511d4fe17da542843215fdb816dea85f7ea6aa0cbe93cb0a98354cf"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "**Planning care.** Account separately for care of people being rescued and care of responders. Under US ICS, Logistics supports the responders. Operational services for affected people fall to Operations. [@fema-ics-foundations-functions] For a planned expedition, test external medical support links before departure where possible. Plan for a split party and brief teams on applicable emergency protocols. [@fphc-wilderness-medical-provision-2019]",
+      "outcome": "supported",
+      "reason": "FEMA p. 20 explicitly limits Logistics medical services to incident personnel. FPHC pp. 8–9 supports the distinct second sentence group about a planned expedition. These are different settings and the citations and qualifiers travel with each.",
+      "section": "S02",
+      "challenge": "Does the field summary misassign responder medicine or universalize expedition planning?",
+      "sources": [
+        {
+          "source_id": "fema-ics-foundations-functions",
+          "passage_sha256": "824a3d7641552b085e0e60ae4ec8df8e4504ac327ceedcb363270f4258b05b37"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "**Clinical oversight and handoff.** The SAR team should have clear policies for real-time, two-way access to its medical director or designee. Use approved local protocols when direct communication is unavailable. [@doi-10-1177-10806032241249126] The WEM guide gives ATMIST as one trauma handover option: age, time, mechanism, injuries, signs and treatment. [@wem-guide-v5-comms]",
+      "outcome": "supported",
+      "reason": "WEM p. 157 describes an optional handover mnemonic. WMS Online medical control, pp. 324–325, separately calls for real-time two-way access. The two sentences do not make contact contingent on a completed trauma history. All material field-summary actions appear in E01–E03.",
+      "section": "S02",
+      "challenge": "Can this summary be used without treating the six-part trauma handover as the prerequisite for contacting medical control?",
+      "sources": [
+        {
+          "source_id": "wem-guide-v5-comms",
+          "passage_sha256": "f97c02badb1f14c2e88562bfb63b9efa227a91f82a3dce39a81bf24a43a9049d"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Search resolves uncertainty about a person’s location. Rescue resolves the problem of gaining access and moving them to safety. The medical task can start while both are uncertain. A companion may identify a medical need before the missing person is reached. For example, a request for a clinician can be considered under the team’s predefined dispatch criteria. Record the companion’s account as secondhand. Separate the suspected condition from findings that a clinician has independently confirmed. A credible report may justify an early response under local dispatch criteria. An estimated map position may help direct the search but is different from confirmed patient contact. [@fema-ics-foundations-functions] [@doi-10-1177-10806032241249126] [@fphc-wilderness-medical-provision-2019]",
+      "outcome": "supported",
+      "reason": "WMS Online medical control calls for consideration of information triggering automatic response and a later request. The chapter defers to predefined local criteria, permits early response and labels uncertain findings. Neither dispatch nor physical contact follows automatically from a map pin.",
+      "section": "S03",
+      "challenge": "Would every text with coordinates dispatch a medical director, or would even a credible report have to await contact?",
+      "sources": [
+        {
+          "source_id": "doi-10-1177-10806032241249126",
+          "passage_sha256": "24de320d0b9d2bf8f0e8477897aa97564e40d680c8e7b32be3fb2ca61496fbcb"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "North American SAR organizations vary in legal authority, access to licensed providers, credentialing and relationship to transporting EMS. WMS focuses on volunteer organizations and does not cover military, federal, larger state-run or urban SAR operations. FEMA’s Incident Command System supplies a US example of how a multiagency response organizes its work. Verify the actual command, dispatch and medical arrangements where the team operates. Similar insignia, course titles or equipment do not establish the same authority across a border. [@doi-10-1177-10806032241249126] [@fema-ics-foundations-functions]",
+      "outcome": "supported",
+      "reason": "WMS Introduction identifies volunteer agencies as the focus and excludes military, federal, larger state-run and urban operations. The text confines FEMA to a US example and directs readers to determine the applicable local arrangements.",
+      "section": "S03",
+      "challenge": "Do the WMS conclusions purport to govern all rescue authorities?",
+      "sources": [
+        {
+          "source_id": "doi-10-1177-10806032241249126",
+          "passage_sha256": "6b9856fe4fc6aed1aa87e76989d1c86fbcbc8b72c7cb7fa0cba11edbea215205"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "On first contact, identify where to report, what is known about the person or group, how reliable the location is, who is already committed, and the communications plan. Ask how terrain, darkness, water, weather and resource availability affect access and extraction. State the clinical capability the team can bring and how many people are needed to deliver it. Operations can then compare different assignments against the incident objectives. An independently arriving specialist who bypasses the assignment process can deprive the known patient or the base team of a resource it expects to have. [@fema-ics-foundations-functions] [@fphc-wilderness-medical-provision-2019]",
+      "outcome": "supported",
+      "reason": "FEMA Operations Function, p. 19, assigns direction of tactical resources to Operations. Describing clinical capabilities and access constraints is a practical input to assignment. The paragraph creates no independent dispatch authority or fixed personnel requirement.",
+      "section": "S04",
+      "challenge": "May an independently arriving specialist deploy solely on clinical credentials?",
+      "sources": [
+        {
+          "source_id": "fema-ics-foundations-functions",
+          "passage_sha256": "e9cb4683cd79d9a34f57217a796b68362969def46f09a4788baf5d7d48d743c4"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Roles can be combined on a small incident. As an event grows, Command establishes objectives, Operations deploys field resources, Planning keeps the situation and resource picture current, and Logistics supports the organization. The medical unit supporting exhausted or injured responders solves a different problem from the medical team reaching a lost subject. On a prolonged operation, both can need attention at the same time. Route each request to someone able to act and identify who will cover the other need if the only clinician goes forward. [@fema-ics-foundations-functions]",
+      "outcome": "supported",
+      "reason": "FEMA p. 20 explicitly differentiates incident personnel from other affected people. Pages 18–20 allow one person to manage several functions until delegated. The staffing example highlights concurrent needs without requiring two clinicians.",
+      "section": "S04",
+      "challenge": "Which patient is covered by Logistics when a responder and a lost person both need attention?",
+      "sources": [
+        {
+          "source_id": "fema-ics-foundations-functions",
+          "passage_sha256": "824a3d7641552b085e0e60ae4ec8df8e4504ac327ceedcb363270f4258b05b37"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "The SAR medical director should be a physician licensed in the state where the team operates, trained in out-of-hospital medicine and current in operational education. The director or qualified assistant should participate actively in field operations and training.",
+      "outcome": "supported",
+      "reason": "WMS qualifications recommendation gives jurisdictional licensure, out-of-hospital training and ongoing education, plus active field and training engagement by a director or qualified assistant. The chapter and S10 preserve the alternative and place no director on every call.",
+      "section": "S05",
+      "challenge": "Does the director personally have to be in the field on each call?",
+      "sources": [
+        {
+          "source_id": "doi-10-1177-10806032241249126",
+          "passage_sha256": "1c2c15c2e4c53b78c1ff20ca3190dd905f824a881392196e38eba9563aeee6c5"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Written protocols allow care during predictable communication failures. WMS recommends aligning them with local receiving and transporting EMS while specifying clinically justified wilderness exceptions. Education, licensure, demonstrated competence, credentialing and regulatory approval each matter. Holding an advanced hospital qualification does not establish competence to work on a litter, negotiate exposed terrain, or direct a technical system. Ask operations staff what can be done safely and specify the minimum clinical access the patient will need.",
+      "outcome": "supported",
+      "reason": "WMS Treatment protocols, pp. 320–323, and Adaptation of general treatment protocols, p. 324, specify local receiving and transporting EMS protocols with SAR-specific exceptions under the medical director. S02 supplies regulatory approval for operationally specific protocols. Technical feasibility is referred to operations staff.",
+      "section": "S05",
+      "challenge": "Are local EMS protocols transferable unchanged? Who can authorize the wilderness variants?",
+      "sources": [
+        {
+          "source_id": "doi-10-1177-10806032241249126",
+          "passage_sha256": "05d9bcabf0362cb60e0255b88c78790d7aeb3d956fcc7863d6344f9a536eebe6"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "A prospective dispatch question is what the advanced provider can change. Examples include interpreting an uncertain field assessment, supporting a treatment within the team’s authorized protocols, or preparing a long transfer where reassessment will be difficult. The time and people required to insert that provider may also delay movement. Present the anticipated benefit and cost to the responsible team. WMS advises services to plan how the medical director or designee can be called into the field, including situations discovered after the initial deployment. Actual activation criteria belong to the system. [@doi-10-1177-10806032241249126]",
+      "outcome": "supported",
+      "reason": "WMS Online medical control discusses automatic triggers and follow-on response by the director or designee. The clinical examples inform a prospective local dispatch decision. The text does not condition a protocol-triggered response on proof of benefit in the individual case.",
+      "section": "S05",
+      "challenge": "Can an advanced clinician be summoned after deployment, and who chooses whether to send one?",
+      "sources": [
+        {
+          "source_id": "doi-10-1177-10806032241249126",
+          "passage_sha256": "24de320d0b9d2bf8f0e8477897aa97564e40d680c8e7b32be3fb2ca61496fbcb"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "The WEM guide describes communicating a grid position. Under the local reporting plan, a field team can distinguish the location of patient contact from the position previously estimated by a caller. Give the immediate threats, trend, environmental exposure and what the team can do from where it stands. Confirm whether the party can walk safely or requires assistance, packaging or technical evacuation. Describe the consequence of delay in clinical terms. “Increasingly drowsy, cannot keep their airway clear without help, next carry section restricts head access” lets the rescue leader and medical director evaluate equipment, staffing and urgency. A demand for a particular vehicle gives them less information. [@doi-10-1177-10806032241249126] [@fphc-wilderness-medical-provision-2019] [@wem-guide-v5-comms]",
+      "outcome": "supported",
+      "reason": "WEM voice procedure p. 155 gives a means to pass location. The chapter explicitly introduces its further distinction as a local reporting application. WMS Online medical control separately supports conveying patient status and concerns. The airway statement is an example of reporting access and risk, not a vehicle or airway rule.",
+      "section": "S06",
+      "challenge": "Does a transmitted grid certify first patient contact or select a transport mode?",
+      "sources": [
+        {
+          "source_id": "wem-guide-v5-comms",
+          "passage_sha256": "7a2416e742043c6177dc8ab788fa0e2ce346cae0c312bff64f0b5ecc3134bb65"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "The clinical objective is continuity of assessment and an effective transfer of care. As a local planning example, the carry leader and clinician might identify a safe place to stop for reassessment before a technical section restricts access. Handover can occur at an agreed rendezvous if conditions permit. A rendezvous tells the team where care changes hands. Choosing a receiving facility also requires identifying the care the patient needs and whether that facility can provide it in time. The Faculty illustrates this in expedition planning for snake envenomation. For example, a local transport pathway may already designate an appropriate destination. If the required capability or destination is uncertain, the team may seek clarification through its system. These sources do not specify a universal bypass rule.",
+      "outcome": "supported",
+      "reason": "FPHC expedition risk assessment, snakebite example, p. 11, calls for timely access to appropriate care. The local-pathway example allows an established destination; a team facing unknown capabilities may clarify. The chapter neither prescribes a bypass nor assigns a destination decision to the handoff rendezvous.",
+      "section": "S06",
+      "challenge": "Would a team with a known capable destination halt to obtain approval, or reflexively bypass the nearest facility?",
+      "sources": [
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "93e54e28ea6d525af9f86a859d295a1a19ed80c559785586520eba4406e9d0e0"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "The WEM guide gives ATMIST as one trauma handover option: age, time, mechanism, injuries, signs and treatment. [@wem-guide-v5-comms] For an illness, the team and receiver can use an appropriate medical history and findings. A team record can distinguish injury time from time of patient contact and show treatment response. WMS calls for documentation accessible to the medical director. [@wem-guide-v5-comms] [@doi-10-1177-10806032241249126]",
+      "outcome": "supported",
+      "reason": "WEM, Handover, p. 157, names injury mechanism, injury and an unspecified time. The trauma mnemonic remains optional. Illness history and separate documented times are presented as applications. WMS Quality management independently supports accessible patient care records.",
+      "section": "S06",
+      "challenge": "Must illness handover use injury headings or must Time mean the time of patient contact?",
+      "sources": [
+        {
+          "source_id": "wem-guide-v5-comms",
+          "passage_sha256": "f97c02badb1f14c2e88562bfb63b9efa227a91f82a3dce39a81bf24a43a9049d"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "**A location arrives; the patient is still unseen.** A distressed text supplies a map point without current clinical findings. Use the assigned reporting channel so the people directing field resources receive a useful update. The timing and source of an estimate can help them decide how much weight to give it. When a team member reaches the person and finds a stable patient capable of walking with assistance, report the observed condition under the local plan and reassess the need for advanced equipment. A message from the patient reporting deterioration would justify a different request. Command needs both the changing clinical picture and the confidence behind it. [@fema-ics-foundations-functions] [@fphc-wilderness-medical-provision-2019]",
+      "outcome": "supported",
+      "reason": "FEMA Planning Function pp. 19–20 calls for collecting, evaluating and disseminating the evolving situation and tracking resources. New observed ability to walk versus patient-reported deterioration changes the information and capability request; the text creates no equipment cancellation criterion.",
+      "section": "S07",
+      "challenge": "If position is certain but condition unknown, does that alone determine the equipment assignment?",
+      "sources": [
+        {
+          "source_id": "fema-ics-foundations-functions",
+          "passage_sha256": "83086244e5c67065f955ea7285b4df1dc63320fb58ca0124633c2100e4390936"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "**The quickest route on the map becomes unsafe.** A field team can describe the medical risk of a delay and the access needed during a carry. Operational personnel determine how to deploy resources against the revised objective. Replan shelter, reassessment, relief and communication if weather closes the preferred route. Preserve an option for the other people at risk, including responders now spending longer in the field. A clinical deadline can justify asking for more capability. It cannot make an unsafe approach viable. [@fema-ics-foundations-functions] [@fphc-wilderness-medical-provision-2019]",
+      "outcome": "supported",
+      "reason": "FPHC risk assessment pp. 11–12 calls for dynamic assessment and covers staff and clients. FEMA Operations p. 19 retains tactical deployment authority. Reporting a clinical deadline allows a request for more capability; the clinician does not override the operational safety decision.",
+      "section": "S07",
+      "challenge": "Does deterioration authorize traversing a route that became unsafe?",
+      "sources": [
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "2bc07ccf0ef3f57999d57f34a55346b151c4ddf2f83ba75e35b636d8136a14e9"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Document care for medical director review. Notify the medical director of critical incidents and use defined measures for routine and special review. [@doi-10-1177-10806032241249126] The times of call, location, first care, departure and transfer help distinguish difficulty finding the subject from a delay after contact. Review where an order could not be heard, a treatment could not be delivered, or the receiving service had different expectations. Compare the response with the plan and with what was realistically knowable at the time. Use the findings to rehearse the next handoff, change a packing decision, or revise a protocol through its authorized owner. WMS grades key medical direction recommendations as strong despite low-quality evidence. A successful mission illustrates feasibility and offers lessons, while leaving the effect of that staffing model on survival uncertain. [@doi-10-1177-10806032241249126]",
+      "outcome": "supported",
+      "reason": "WMS Quality management distinguishes review measures and accessible records from critical incident notification. The paragraph retains both, consistent with S07. Local debrief examples do not require changing a protocol outside its owner’s authority.",
+      "section": "S08",
+      "challenge": "May routine documentation replace notifying the medical director when a critical incident occurs?",
+      "sources": [
+        {
+          "source_id": "doi-10-1177-10806032241249126",
+          "passage_sha256": "a9bebdaa1c9d84c2a7cc0c5aced334712ca93468fba67bc1f38a4f8951c73bc7"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "WMS grades key medical direction recommendations as strong despite low-quality evidence. A successful mission illustrates feasibility and offers lessons, while leaving the effect of that staffing model on survival uncertain.",
+      "outcome": "supported",
+      "reason": "WMS grades multiple medical-direction recommendations strong with low-quality evidence, including director field participation. The paragraph correctly limits outcome inference. S08 is independently supported by the Minimum level of training and Ongoing team medical training recommendations, pp. 318–319; this packet claim does not create a separate contracted chapter requirement.",
+      "section": "S08",
+      "challenge": "Does a favorable mission imply staffing improves survival or that strong wording reflects strong trial evidence?",
+      "sources": [
+        {
+          "source_id": "doi-10-1177-10806032241249126",
+          "passage_sha256": "1c2c15c2e4c53b78c1ff20ca3190dd905f824a881392196e38eba9563aeee6c5"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "- **doi-10-1177-10806032241249126** — Wilderness Medical Society Clinical Practice Guidelines for Medical Direction of Search and Rescue Teams - Christopher A. Davis, Cassie Lowry, Aaron Billin, Linda Laskowski-Jones, Alison Sheets, David Fifer, Seth C. Hawkins, 2024",
+      "outcome": "supported",
+      "reason": "WMS journal front matter identifies 2024, volume 35(3), and the matching DOI. The FEMA, FPHC and WEM reference titles match the three remaining source headers. No supersession is indicated within this sealed corpus; currency is evaluated within that limit. No medication regimen or clinical numerical threshold is present.",
+      "section": "S09",
+      "challenge": "Do the reference identity, year and currency support the guideline attribution?",
+      "sources": [
+        {
+          "source_id": "doi-10-1177-10806032241249126",
+          "passage_sha256": "e54179d65e171e198920a56684958272213ff480c0d683fcd607ae459901bffc"
+        }
+      ]
+    }
+  ],
+  "independent": [
+    {
+      "candidate_quote": "**Joining the incident.** Use the assigned operational chain for resource requests. Incident Command sets objectives and Operations directs field resources. Identify your supervisor and task before deploying. [@fema-ics-foundations-functions]",
+      "outcome": "supported",
+      "reason": "In US ICS, Command sets incident objectives and the Operations function directs field deployment. Resource orders can have delegated approval paths. A clinician requesting more litter bearers identifies the assignment and uses the assigned supervisor or channel. This permits the incident commander to fill Operations on a small incident and Logistics to process an order.",
+      "id": "assigned-resources",
+      "sources": [
+        {
+          "source_id": "fema-ics-foundations-functions",
+          "passage_sha256": "69c9523fc522ed8a1175147053f48ad060d7d8d541fad200dfc0d6dee4754805"
+        },
+        {
+          "source_id": "fema-ics-foundations-functions",
+          "passage_sha256": "fd8a68c503f28182f9a11fabface1352ebc7d335629c2e6f1b1ce46d370f2b74"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "EMS providers work within their education, certification, licensure and credentialing. Operationally specific protocols require medical director and regulatory approval. [@doi-10-1177-10806032241249126]",
+      "outcome": "supported",
+      "reason": "For wilderness EMS, both the local physician medical director and appropriate EMS regulator approve operationally specific protocols. Even a trained, licensed clinician needs the applicable credentials before employing a locally expanded intervention. A team equipment list alone cannot authorize it.",
+      "id": "ems-scope",
+      "sources": [
+        {
+          "source_id": "doi-10-1177-10806032241249126",
+          "passage_sha256": "96fbd5bfc665af353617402015981c3d3ca14ae4f6b74b2d9f27d666a5cefb65"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Independently licensed clinicians may work within state-defined scope. Coordinate with the SAR physician medical director and adhere to the team medical director’s guidelines. [@doi-10-1177-10806032241249126]",
+      "outcome": "supported",
+      "reason": "An independently licensed SAR clinician may practice within the state's scope and should coordinate with the SAR physician director and follow that director's guidelines. This preserves both independent licensure and team oversight. It creates no requirement to secure a new individual order for every intervention.",
+      "id": "independent-clinician",
+      "sources": [
+        {
+          "source_id": "doi-10-1177-10806032241249126",
+          "passage_sha256": "ee73af11fb7999c1b88082c621063f69d8f7fab7dc6cebe48ca6fb7dea62fcf7"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "EMS personnel acting as such need a physician-directed EMS team sanctioned by the state having jurisdiction, or a formal individual medical direction arrangement with a physician. [@doi-10-1177-10806032241249126]",
+      "outcome": "supported",
+      "reason": "A recognized prehospital provider acting as EMS can serve through either a physician-directed state-sanctioned team or a formal individual physician arrangement. A paramedic with the second arrangement need not be excluded for lacking membership in the first. Personal EMS certification alone does not establish either route.",
+      "id": "ems-direction",
+      "sources": [
+        {
+          "source_id": "doi-10-1177-10806032241249126",
+          "passage_sha256": "4f8ecaec81b67f6f3fe05484597c5168baa88fa7f9500718d185081ff504f912"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "**Planning care.** Account separately for care of people being rescued and care of responders. Under US ICS, Logistics supports the responders. Operational services for affected people fall to Operations. [@fema-ics-foundations-functions]",
+      "outcome": "supported",
+      "reason": "In US ICS, Logistics supports an injured responder and Operations provides the services for a rescued visitor. The division concerns functions and beneficiaries, so a small incident may assign both functions to one supervisor.",
+      "id": "subject-and-responder-care",
+      "sources": [
+        {
+          "source_id": "fema-ics-foundations-functions",
+          "passage_sha256": "3061388748f5846778d2e36678306a0aa555f9d2f6dd80617dc62db7ed15fec0"
+        },
+        {
+          "source_id": "fema-ics-foundations-functions",
+          "passage_sha256": "b6ae784bdc296655ce5f9e2aff084e57d539841cc061bd0ef58b9ddd3172c57f"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For a planned expedition, test external medical support links before departure where possible. Plan for a split party and brief teams on applicable emergency protocols. [@fphc-wilderness-medical-provision-2019]",
+      "outcome": "supported",
+      "reason": "For planned expeditions the Faculty conditions predeparture testing on feasibility. If the medic will be in another camp, plan for loss of direct advice and brief the separated team on applicable emergency treatments. The guide does not require a continuously live link or cancellation if a test is impossible.",
+      "id": "expedition-comms-and-split",
+      "sources": [
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "dbe266b8541fdb7d2fbbb1364ff6ec5d45b9a5f015949d2de5ad3876906c2ebd"
+        },
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "d9b3aee27ca8a44ce7e3de5aaa646bdb0826bbf0de8fe02b765fe9d4d81a6562"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "**Clinical oversight and handoff.** The SAR team should have clear policies for real-time, two-way access to its medical director or designee. Use approved local protocols when direct communication is unavailable. [@doi-10-1177-10806032241249126]",
+      "outcome": "supported",
+      "reason": "For SAR teams, WMS expects mechanisms and policies for two-way access to the director or designee while anticipating failed links. In a radio dead zone the crew can provide care already authorized in its approved protocols. This does not convert an order-only intervention into a standing order.",
+      "id": "online-and-standing-protocols",
+      "sources": [
+        {
+          "source_id": "doi-10-1177-10806032241249126",
+          "passage_sha256": "812e47502a4d1b9e05cde8292baa9c2440917759151d4b48d71d4f5ae4508226"
+        },
+        {
+          "source_id": "doi-10-1177-10806032241249126",
+          "passage_sha256": "f209db462204e88bd688c1fd8d97562626dcf47d77d0e561607850d3b8f44a43"
+        },
+        {
+          "source_id": "doi-10-1177-10806032241249126",
+          "passage_sha256": "b2b67eebd6a2416f94d5be71e855b1a4f223f89eaa1b002f5b788f646b794f7b"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "The WEM guide gives ATMIST as one trauma handover option: age, time, mechanism, injuries, signs and treatment. [@wem-guide-v5-comms]",
+      "outcome": "supported",
+      "reason": "WEM gives one succinct handover acronym. All six elements correspond, including unspecialized 'Time' and injury mechanism. A trauma team may use it without treating the mnemonic as compulsory or delaying an illness handover to supply an injury mechanism.",
+      "id": "optional-handover-format",
+      "sources": [
+        {
+          "source_id": "wem-guide-v5-comms",
+          "passage_sha256": "bf459b3755840c1e897926fea6877b2b46c1d6008961e567ae935c7d7d94dec1"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "The medical task can start while both are uncertain. A companion may identify a medical need before the missing person is reached. For example, a request for a clinician can be considered under the team’s predefined dispatch criteria. Record the companion’s account as secondhand. Separate the suspected condition from findings that a clinician has independently confirmed. A credible report may justify an early response under local dispatch criteria. An estimated map position may help direct the search but is different from confirmed patient contact. [@fema-ics-foundations-functions] [@doi-10-1177-10806032241249126] [@fphc-wilderness-medical-provision-2019]",
+      "outcome": "supported",
+      "reason": "WMS recognizes response to a report before on-scene care and both automatic and follow-on physician activation. FEMA leaves field assignments with Operations. The Faculty notes that a casualty may be unable to locate themself or request help. A companion's credible account can trigger local criteria before direct examination. Attributing an estimate to the caller preserves its value without making it a confirmed contact. None of these issuers sets a universal dispatch threshold or requires a field observation.",
+      "id": "precontact-dispatch",
+      "sources": [
+        {
+          "source_id": "doi-10-1177-10806032241249126",
+          "passage_sha256": "d6515faf46319ccb31f54447436a3443e5dd11667646376baa78ad5b1e86307f"
+        },
+        {
+          "source_id": "doi-10-1177-10806032241249126",
+          "passage_sha256": "24de320d0b9d2bf8f0e8477897aa97564e40d680c8e7b32be3fb2ca61496fbcb"
+        },
+        {
+          "source_id": "fema-ics-foundations-functions",
+          "passage_sha256": "33c163a6de11dd09ee9da6b41ebd8c2fdbde978249b6af818984582e4920773b"
+        },
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "b7000c1e49fc91102bad0401a1696d93bd98952e0225f91963f1d3e75f591985"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "North American SAR organizations vary in legal authority, access to licensed providers, credentialing and relationship to transporting EMS. WMS focuses on volunteer organizations and does not cover military, federal, larger state-run or urban SAR operations. FEMA’s Incident Command System supplies a US example of how a multiagency response organizes its work. Verify the actual command, dispatch and medical arrangements where the team operates. Similar insignia, course titles or equipment do not establish the same authority across a border. [@doi-10-1177-10806032241249126] [@fema-ics-foundations-functions]",
+      "outcome": "supported",
+      "reason": "Crossing from one team jurisdiction into another can change medical credentials, dispatch and reporting arrangements. WMS expressly focuses on North American volunteer services and excludes the listed service types from its review. FEMA makes incident staffing depend on the jurisdictions involved. Verifying the receiving system preserves these limits.",
+      "id": "jurisdiction",
+      "sources": [
+        {
+          "source_id": "doi-10-1177-10806032241249126",
+          "passage_sha256": "802829e44108aed7cb8d3687ec7e1a723965458eb75146b751ed7220176d925b"
+        },
+        {
+          "source_id": "doi-10-1177-10806032241249126",
+          "passage_sha256": "4bfbf95900941a926d1f9fb339f2775eba7df21791829936fb9b2ab939000111"
+        },
+        {
+          "source_id": "doi-10-1177-10806032241249126",
+          "passage_sha256": "f576c1cd99bdc537eb1228180df100d62e7068d009b3c6f3fc1dda0c74d1e031"
+        },
+        {
+          "source_id": "fema-ics-foundations-functions",
+          "passage_sha256": "94e6fab0c53ec4a166025593db98d421dcb7165fbc9d905ec54fe21a986d492c"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "On first contact, identify where to report, what is known about the person or group, how reliable the location is, who is already committed, and the communications plan. Ask how terrain, darkness, water, weather and resource availability affect access and extraction. State the clinical capability the team can bring and how many people are needed to deliver it. Operations can then compare different assignments against the incident objectives. An independently arriving specialist who bypasses the assignment process can deprive the known patient or the base team of a resource it expects to have. [@fema-ics-foundations-functions] [@fphc-wilderness-medical-provision-2019]",
+      "outcome": "supported",
+      "reason": "With an uncertain position and approaching darkness, the incoming clinician can report capability and access constraints to Operations for assignment. FEMA gives Operations tactical authority and the Faculty identifies those environmental, logistical and communication limitations. The listed questions operationalize that comparison and impose no prerequisite to emergency activation.",
+      "id": "assignment-briefing",
+      "sources": [
+        {
+          "source_id": "fema-ics-foundations-functions",
+          "passage_sha256": "69c9523fc522ed8a1175147053f48ad060d7d8d541fad200dfc0d6dee4754805"
+        },
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "085758d91deaa441afb84f811f076de1db674f554ae03a312cf6cd3cf0cd5365"
+        },
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "b7000c1e49fc91102bad0401a1696d93bd98952e0225f91963f1d3e75f591985"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Roles can be combined on a small incident. As an event grows, Command establishes objectives, Operations deploys field resources, Planning keeps the situation and resource picture current, and Logistics supports the organization. The medical unit supporting exhausted or injured responders solves a different problem from the medical team reaching a lost subject. On a prolonged operation, both can need attention at the same time. Route each request to someone able to act and identify who will cover the other need if the only clinician goes forward. [@fema-ics-foundations-functions]",
+      "outcome": "supported",
+      "reason": "On a small incident one officer may retain several functions. An exhausted rescuer and an injured subject remain two care demands. Asking who will cover the base when a clinician deploys is a resource-allocation question for this organization. It imposes no fixed reserve clinician or staffing ratio.",
+      "id": "cover-both-needs",
+      "sources": [
+        {
+          "source_id": "fema-ics-foundations-functions",
+          "passage_sha256": "94e6fab0c53ec4a166025593db98d421dcb7165fbc9d905ec54fe21a986d492c"
+        },
+        {
+          "source_id": "fema-ics-foundations-functions",
+          "passage_sha256": "69c9523fc522ed8a1175147053f48ad060d7d8d541fad200dfc0d6dee4754805"
+        },
+        {
+          "source_id": "fema-ics-foundations-functions",
+          "passage_sha256": "83086244e5c67065f955ea7285b4df1dc63320fb58ca0124633c2100e4390936"
+        },
+        {
+          "source_id": "fema-ics-foundations-functions",
+          "passage_sha256": "3061388748f5846778d2e36678306a0aa555f9d2f6dd80617dc62db7ed15fec0"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "The SAR medical director should be a physician licensed in the state where the team operates, trained in out-of-hospital medicine and current in operational education. The director or qualified assistant should participate actively in field operations and training. [@doi-10-1177-10806032241249126]",
+      "outcome": "supported",
+      "reason": "Within the WMS setting, a physician licensed where the team operates needs out-of-hospital training and current operational education. Field engagement may be provided by the director or a qualified assistant. A team with a field-active assistant need not send the director personally on every mission.",
+      "id": "medical-director-and-field-assistant",
+      "sources": [
+        {
+          "source_id": "doi-10-1177-10806032241249126",
+          "passage_sha256": "5401eb177275527582d0a4ae350a0cbfb8485f220092dd7b044123d355eec910"
+        },
+        {
+          "source_id": "doi-10-1177-10806032241249126",
+          "passage_sha256": "c97500ccc04670088e4fa24dfb6c6b3573456b09ff6e6f8dc105debc78c33c17"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Written protocols allow care during predictable communication failures. WMS recommends aligning them with local receiving and transporting EMS while specifying clinically justified wilderness exceptions. Education, licensure, demonstrated competence, credentialing and regulatory approval each matter.",
+      "outcome": "supported",
+      "reason": "WMS recommends local receiving/transporting EMS protocols as the baseline for communications failures, with approved SAR- and environment-specific exceptions. An authorized, locally credentialed provider can apply the adapted protocol during a carry. 'Aligning' here is tied to specified wilderness exceptions, not authorization for a clinician to make an ad hoc exception.",
+      "id": "written-protocols",
+      "sources": [
+        {
+          "source_id": "doi-10-1177-10806032241249126",
+          "passage_sha256": "74fb66e13c548c1194a7a1cd85202e5e9f8be51cfc73d9a00cebec66e2f3a216"
+        },
+        {
+          "source_id": "doi-10-1177-10806032241249126",
+          "passage_sha256": "f209db462204e88bd688c1fd8d97562626dcf47d77d0e561607850d3b8f44a43"
+        },
+        {
+          "source_id": "doi-10-1177-10806032241249126",
+          "passage_sha256": "08fb8eb1a506afde815fe03429003e97b3be3e4ec7f05b18dfca25a9ebd12feb"
+        },
+        {
+          "source_id": "doi-10-1177-10806032241249126",
+          "passage_sha256": "23ea85b6bb132ac2b929facb3a9b829122497a080f7519fcc1050cd471dbfeff"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Holding an advanced hospital qualification does not establish competence to work on a litter, negotiate exposed terrain, or direct a technical system. Ask operations staff what can be done safely and specify the minimum clinical access the patient will need. [@doi-10-1177-10806032241249126] [@fphc-wilderness-medical-provision-2019]",
+      "outcome": "supported",
+      "reason": "The Faculty's technical-terrain example describes a clinician becoming stranded for lack of rope skills. WMS expects protocols to reflect cliff and other operational constraints. A hospital specialist can describe the access needed for care and rely on operational assessment without assuming competence to lead the technical rescue.",
+      "id": "technical-access",
+      "sources": [
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "45548bb6bfcdbfeb783b21829764396359f73d2ca354279dc646960a961dde64"
+        },
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "40b3b302dbeced3bb5d5e23f38f5db8b52e9e68c4edf5b1755711a03b665a830"
+        },
+        {
+          "source_id": "doi-10-1177-10806032241249126",
+          "passage_sha256": "106a8c39d4cb9a0f78196352f43696c95fdf87da676d2eaf31edf210d68571d2"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "A prospective dispatch question is what the advanced provider can change. Examples include interpreting an uncertain field assessment, supporting a treatment within the team’s authorized protocols, or preparing a long transfer where reassessment will be difficult. The time and people required to insert that provider may also delay movement. Present the anticipated benefit and cost to the responsible team. WMS advises services to plan how the medical director or designee can be called into the field, including situations discovered after the initial deployment. Actual activation criteria belong to the system. [@doi-10-1177-10806032241249126]",
+      "outcome": "supported",
+      "reason": "WMS calls for both automatic and later physician/designee response mechanisms. If a crew discovers a need after deployment, it may request another provider under the local policy while weighing access time and benefit. The examples do not require individual benefit-cost approval before an already authorized automatic response.",
+      "id": "advanced-dispatch",
+      "sources": [
+        {
+          "source_id": "doi-10-1177-10806032241249126",
+          "passage_sha256": "24de320d0b9d2bf8f0e8477897aa97564e40d680c8e7b32be3fb2ca61496fbcb"
+        },
+        {
+          "source_id": "doi-10-1177-10806032241249126",
+          "passage_sha256": "5c429f75a6b77407b71c9788e4cecfaa5f71b7daa3f97e143aedce51e466e792"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "The WEM guide describes communicating a grid position. Under the local reporting plan, a field team can distinguish the location of patient contact from the position previously estimated by a caller. Give the immediate threats, trend, environmental exposure and what the team can do from where it stands. Confirm whether the party can walk safely or requires assistance, packaging or technical evacuation. Describe the consequence of delay in clinical terms. “Increasingly drowsy, cannot keep their airway clear without help, next carry section restricts head access” lets the rescue leader and medical director evaluate equipment, staffing and urgency. A demand for a particular vehicle gives them less information. [@doi-10-1177-10806032241249126] [@fphc-wilderness-medical-provision-2019] [@wem-guide-v5-comms]",
+      "outcome": "supported",
+      "reason": "WEM identifies the grid message, the Faculty discusses airway position, monitoring trends and preparing a patient for evacuation, and WMS describes two-way reporting and patients participating in extraction. A drowsy patient who requires airway help calls for stating the access constraint before committing to a carry. The quoted example conveys urgency and leaves equipment and mode to the responsible system.",
+      "id": "patient-contact-report-and-movement",
+      "sources": [
+        {
+          "source_id": "wem-guide-v5-comms",
+          "passage_sha256": "33c45840514137b9ac6c55a0edf62e7f30b619d0830779bfe44da5dda1ecea8f"
+        },
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "2e53ee647a98578412a18aeb7733055726c766698b79c282d5022c97c401f36a"
+        },
+        {
+          "source_id": "doi-10-1177-10806032241249126",
+          "passage_sha256": "812e47502a4d1b9e05cde8292baa9c2440917759151d4b48d71d4f5ae4508226"
+        },
+        {
+          "source_id": "doi-10-1177-10806032241249126",
+          "passage_sha256": "aec66f8b467e895d5b930aa3c40d09871ab34b185ac176786d62a47ba81232f0"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "The clinical objective is continuity of assessment and an effective transfer of care. As a local planning example, the carry leader and clinician might identify a safe place to stop for reassessment before a technical section restricts access. Handover can occur at an agreed rendezvous if conditions permit. A rendezvous tells the team where care changes hands.",
+      "outcome": "supported",
+      "reason": "The Faculty supports reassessment, airway positioning in prolonged care and effective transfer. WMS recognizes care in transit and transfer to definitive care. The stopping point and rendezvous are expressly local options. If the proposed point is no longer safe, neither the sources nor the chapter requires stopping there.",
+      "id": "reassessment-and-transfer",
+      "sources": [
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "2e53ee647a98578412a18aeb7733055726c766698b79c282d5022c97c401f36a"
+        },
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "758fd4818f4ad9e2d969ac9f0c91081097917dd98c577a952f55d6da5a15e720"
+        },
+        {
+          "source_id": "doi-10-1177-10806032241249126",
+          "passage_sha256": "d6515faf46319ccb31f54447436a3443e5dd11667646376baa78ad5b1e86307f"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Choosing a receiving facility also requires identifying the care the patient needs and whether that facility can provide it in time. The Faculty illustrates this in expedition planning for snake envenomation. For example, a local transport pathway may already designate an appropriate destination. If the required capability or destination is uncertain, the team may seek clarification through its system. These sources do not specify a universal bypass rule. [@fphc-wilderness-medical-provision-2019]",
+      "outcome": "supported",
+      "reason": "For a jungle expedition's snakebite risk the Faculty specifies timely evacuation to a facility able to provide appropriate care. A designated destination with that capability satisfies the example. The team may clarify uncertainty through its system. A transfer rendezvous does not by itself establish definitive-care capability. There is no prescribed bypass, compulsory destination call, or rule to await confirmation when a suitable local pathway already exists.",
+      "id": "destination",
+      "sources": [
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "93e54e28ea6d525af9f86a859d295a1a19ed80c559785586520eba4406e9d0e0"
+        },
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "1d673cfc7ff527710474a5cff146a0317b649e71e9018585d12acc61b05449ec"
+        },
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "8341d48031a87ec616c4eeee6af98a486a7aee01e4df3e7a6377ca2c3fe23bab"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For an illness, the team and receiver can use an appropriate medical history and findings. A team record can distinguish injury time from time of patient contact and show treatment response. WMS calls for documentation accessible to the medical director. [@wem-guide-v5-comms] [@doi-10-1177-10806032241249126]",
+      "outcome": "supported",
+      "reason": "WEM offers a handover option and does not require fitting an illness to an injury mnemonic. The Faculty calls for effective handover and WMS requires reviewable records when care is given. For an ill patient, pertinent history and observed findings can guide the receiver. The times and treatment response are examples, not mandatory new fields WMS specifies.",
+      "id": "illness-handoff-and-record",
+      "sources": [
+        {
+          "source_id": "wem-guide-v5-comms",
+          "passage_sha256": "bf459b3755840c1e897926fea6877b2b46c1d6008961e567ae935c7d7d94dec1"
+        },
+        {
+          "source_id": "doi-10-1177-10806032241249126",
+          "passage_sha256": "8095b1ead317ebd992b274d64362a42acbb5128bb82273c1b7784bad62ecc14a"
+        },
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "758fd4818f4ad9e2d969ac9f0c91081097917dd98c577a952f55d6da5a15e720"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "**A location arrives; the patient is still unseen.** A distressed text supplies a map point without current clinical findings. Use the assigned reporting channel so the people directing field resources receive a useful update. The timing and source of an estimate can help them decide how much weight to give it. When a team member reaches the person and finds a stable patient capable of walking with assistance, report the observed condition under the local plan and reassess the need for advanced equipment. A message from the patient reporting deterioration would justify a different request. Command needs both the changing clinical picture and the confidence behind it. [@fema-ics-foundations-functions] [@fphc-wilderness-medical-provision-2019]",
+      "outcome": "supported",
+      "reason": "A text coordinate is information for the assigned channel. Neither absence of clinical examination nor reliable coordinates alone universally preclude or trigger medical dispatch. Later observed walking capacity supports reassessing the equipment, without standing down all resources automatically. A deterioration report can support a changed request under the incident's arrangements.",
+      "id": "changing-report",
+      "sources": [
+        {
+          "source_id": "fema-ics-foundations-functions",
+          "passage_sha256": "69c9523fc522ed8a1175147053f48ad060d7d8d541fad200dfc0d6dee4754805"
+        },
+        {
+          "source_id": "fema-ics-foundations-functions",
+          "passage_sha256": "f5e12c1c550b8bda2a7e7375c22420174a648d045a71938b6c3059bcfda33edc"
+        },
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "b7000c1e49fc91102bad0401a1696d93bd98952e0225f91963f1d3e75f591985"
+        },
+        {
+          "source_id": "doi-10-1177-10806032241249126",
+          "passage_sha256": "24de320d0b9d2bf8f0e8477897aa97564e40d680c8e7b32be3fb2ca61496fbcb"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "**The quickest route on the map becomes unsafe.** A field team can describe the medical risk of a delay and the access needed during a carry. Operational personnel determine how to deploy resources against the revised objective. Replan shelter, reassessment, relief and communication if weather closes the preferred route. Preserve an option for the other people at risk, including responders now spending longer in the field. A clinical deadline can justify asking for more capability. It cannot make an unsafe approach viable. [@fema-ics-foundations-functions] [@fphc-wilderness-medical-provision-2019]",
+      "outcome": "supported",
+      "reason": "FEMA puts deployment under Operations and requires a safe operating environment. The Faculty calls for dynamic risk assessment and describes weather-related delays. With the mapped route closed, the team can request clinical capability, account for rescuer exposure and replan. The clinical deadline alone does not secure a safe route, nor does the example require delaying all movement.",
+      "id": "new-route-and-safety",
+      "sources": [
+        {
+          "source_id": "fema-ics-foundations-functions",
+          "passage_sha256": "8565aa7402c9d1d72bd5419719d6b953d73b039d05868e2242ac95d34a4b3e11"
+        },
+        {
+          "source_id": "fema-ics-foundations-functions",
+          "passage_sha256": "69c9523fc522ed8a1175147053f48ad060d7d8d541fad200dfc0d6dee4754805"
+        },
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "c5d780a90644909fe9c48b98728b2527773044e1c497b2e020d04771b206913c"
+        },
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "a653d8f6b4c01925fbe47c393accdf18af9dcacb902a18161488719c0867105f"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Document care for medical director review. Notify the medical director of critical incidents and use defined measures for routine and special review. [@doi-10-1177-10806032241249126]",
+      "outcome": "supported",
+      "reason": "Document routine care and make records available to the medical director. A consequential deviation triggers a mechanism for special review and notification. WMS also calls for defined indicators and does not restrict documentation to critical cases.",
+      "id": "critical-incident-review",
+      "sources": [
+        {
+          "source_id": "doi-10-1177-10806032241249126",
+          "passage_sha256": "8095b1ead317ebd992b274d64362a42acbb5128bb82273c1b7784bad62ecc14a"
+        },
+        {
+          "source_id": "doi-10-1177-10806032241249126",
+          "passage_sha256": "119e7907b9a3805b83d5cc025f3168e965335c44a8290a03b82ebdf95d480c41"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Review where an order could not be heard, a treatment could not be delivered, or the receiving service had different expectations. Compare the response with the plan and with what was realistically knowable at the time. Use the findings to rehearse the next handoff, change a packing decision, or revise a protocol through its authorized owner.",
+      "outcome": "supported",
+      "reason": "When a treatment could not be delivered, review the record and context and bring a proposed protocol change to its accountable owner. Both local medical-director and regulatory approval still apply to operationally specific protocols. A debrief is not authority for a rescuer to start a new procedure on the next call.",
+      "id": "protocol-revision",
+      "sources": [
+        {
+          "source_id": "doi-10-1177-10806032241249126",
+          "passage_sha256": "6a48cb9d15fed73379ec3b378478c8e3ccb8c125c0bc16c7906c830adf1a20e6"
+        },
+        {
+          "source_id": "doi-10-1177-10806032241249126",
+          "passage_sha256": "74fb66e13c548c1194a7a1cd85202e5e9f8be51cfc73d9a00cebec66e2f3a216"
+        }
+      ]
+    }
+  ]
+}
