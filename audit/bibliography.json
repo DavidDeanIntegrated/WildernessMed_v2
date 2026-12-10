@@ -212,6 +212,10 @@
     "title": "Clinical Screening for Rabies PEP",
     "url": "https://www.cdc.gov/rabies/hcp/diagnosis/index.html"
   },
+  "cdc-restricted-medications-2026": {
+    "title": "Traveling with Prohibited or Restricted Medications",
+    "url": "https://www.cdc.gov/yellow-book/hcp/travelers-with-additional-considerations/traveling-with-prohibited-or-restricted-medications.html"
+  },
   "cdc-schistosomiasis": {
     "title": "Schistosomiasis, CDC Yellow Book",
     "url": "https://www.cdc.gov/yellow-book/hcp/travel-associated-infections-diseases/schistosomiasis.html"
@@ -5002,6 +5006,10 @@
     "title": "Chilblains",
     "url": "https://www.nhs.uk/conditions/chilblains/",
     "published": "2026-04-22"
+  },
+  "nhs-sps-temperature-excursions": {
+    "title": "NHS Specialist Pharmacy Service, Managing temperature excursions",
+    "url": "https://sps.nhs.uk/articles/managing-temperature-excursions/"
   },
   "nice-ng184-bites": {
     "title": "Human and animal bites: antimicrobial prescribing",

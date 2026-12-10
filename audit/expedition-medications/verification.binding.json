@@ -1,0 +1,15 @@
+{
+  "binding_kind": "direct_evaluation",
+  "candidate_bytes_sha256": "66018a23445c04e0224c79f02d84a78e2651dbd88712b11f804ac10ef7a93255",
+  "candidate_identity_sha256": "7d3f79a0cb88af9cce3c80a16fd4a54fb80f74c25f006fb466a4d1bb8ced71a7",
+  "evaluation_input_sha256": "fa61c45e6906bc680006e6cf143e648a2771cf84741b7c8e663ddafa087fb829",
+  "evaluation_run": "codex-local/6028db29b680e4f13571f274c3f444e1e6d2550db1d6ccff676c9478b626def0/db61f2f63d8eda4eb0c7acd389281f9de5ab062b53108e5867af012f99c50c16/c5904b7fb299b6798fcd88d570fb66b78c9d5bd538fcc2301207079ba73ad223",
+  "evidence_packet_sha256": "62e7db32eb8076f53d51d966d2e5afb5a577c1d3598b1c2da1b0c989d17ccf4c",
+  "record": "verification pair binding",
+  "schema_version": 2,
+  "source_binding_sha256": null,
+  "source_verification_sha256": null,
+  "topic_id": "expedition-medications",
+  "verification_context_id": null,
+  "verification_sha256": "5af2e4cecdd5dbf6e2c92640e624b0c3723229e9bc5ea7aab514c7cf3ef4b758"
+}

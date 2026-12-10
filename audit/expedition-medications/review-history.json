@@ -1,0 +1,403 @@
+[
+  {
+    "revision": "v1",
+    "request": "5eafe820c3b87710ecabf57eae78c32b6b066c97e83d2108c71ffdab8e664558",
+    "manuscript_sha256": "5fe72cb8bc9047e13ee9164058f3b8d43e02133f9e4f0815bb5778f814583908",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "09b27831b5e17a140b1ce10aad06881dd01a8a6c787f76d96918402c49d15c02",
+      "comparisons": 33,
+      "verdict": "fail",
+      "findings": [
+        {
+          "issue_id": "I01",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "clinical_summary/E03/immediate_actions; S02; packet M06"
+        },
+        {
+          "issue_id": "I02",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "clinical_summary/E03/immediate_actions; S02; packet M07"
+        },
+        {
+          "issue_id": "I03",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "S05 / The personal prescription and the group formulary, first paragraph"
+        },
+        {
+          "issue_id": "I04",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "S05 / The personal prescription and the group formulary, second paragraph"
+        },
+        {
+          "issue_id": "I05",
+          "severity": "critical",
+          "finding_class": "unsupported_recommendation",
+          "location": "S06 / Access, storage and interruption, first paragraph"
+        },
+        {
+          "issue_id": "I06",
+          "severity": "critical",
+          "finding_class": "unsupported_recommendation",
+          "location": "S06 / Access, storage and interruption, second paragraph"
+        }
+      ]
+    },
+    "independent": {
+      "response_sha256": "dece1626351ad6f7cfdbd3f508b1c8d59daa5fa6ae7bf870ce240fa0b90e96d9",
+      "comparisons": 27,
+      "open_instructions": [
+        {
+          "id": "MED-02",
+          "outcome": "contradicted",
+          "candidate_quote": "For personal treatment, carry medicines in original labeled containers in hand luggage. Request a prescriber letter listing the generic names, doses and indications. [@cdc-restricted-medications-2026]"
+        },
+        {
+          "id": "MED-06",
+          "outcome": "contradicted",
+          "candidate_quote": "**During the journey.** Review participants’ regular medicines and allergies against the formulary. The provider must understand indications, adverse effects and complications and have the proper administration supplies. [@fphc-wilderness-medical-provision-2019]"
+        },
+        {
+          "id": "MED-07",
+          "outcome": "contradicted",
+          "candidate_quote": "If a refill is needed abroad, seek advice about a reliable local pharmacy. Take the original label and prescription so the pharmacist can compare the available preparation. [@cdc-restricted-medications-2026]"
+        },
+        {
+          "id": "MED-15",
+          "outcome": "contradicted",
+          "candidate_quote": "Mailing medicine ahead or asking another traveler to bring it can itself constitute importation. [@cdc-adventure-travel-2026] [@cdc-restricted-medications-2026] [@fphc-wilderness-medical-provision-2019]"
+        },
+        {
+          "id": "MED-17",
+          "outcome": "contradicted",
+          "candidate_quote": "For an injectable product, inventory the exact preparation and its matching diluent, supplies, instructions and reference."
+        },
+        {
+          "id": "MED-20",
+          "outcome": "contradicted",
+          "candidate_quote": "Map who has access to essential treatment during transfers, separates from the main party, or spends an unplanned night away from a base cache."
+        },
+        {
+          "id": "MED-21",
+          "outcome": "unresolved",
+          "candidate_quote": "Check the storage directions for the actual product before assigning it to a pack or vehicle. An insulated bag alone says little about its temperature over a long carry. If storage conditions become uncertain, identify the product, time and exposure and obtain product-specific advice from a pharmacist or manufacturer. This is a logistics decision requiring product information. The kit guidance does not provide a universal temperature excursion limit. [@cdc-travel-health-kits-2026] [@fphc-wilderness-medical-provision-2019]"
+        },
+        {
+          "id": "MED-23",
+          "outcome": "contradicted",
+          "candidate_quote": "Use the prescriber, local clinician and pharmacist to arrange reliable treatment in time. Foreign products can have different names or formulations, and an apparent commercial match may be substandard."
+        }
+      ]
+    }
+  },
+  {
+    "revision": "v2",
+    "request": "a5cd84fbaeefa200390681cda7fff41998cd30e811815e92d05f73fbd07e3497",
+    "manuscript_sha256": "60c796962b6a64327fcac6fc46eb7aeb2190c048b1158cc7083171c9fe5a8f5a",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "1bce0ef74d615855ed31ad9afba022b882a9674e577697b057a20f291cdbe6fb",
+      "comparisons": 39,
+      "verdict": "pass_with_revisions",
+      "findings": [
+        {
+          "issue_id": "I01",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "clinical_summary/E02/immediate_actions and 30-Second Field Summary/Group medicines before departure"
+        },
+        {
+          "issue_id": "I02",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "Access, storage and interruption/temperature excursion"
+        }
+      ]
+    },
+    "independent": {
+      "response_sha256": "42e2766e0f680f11f8a370c45187599e3e9818aae15576e6bc10d1e0cd95e534",
+      "comparisons": 28,
+      "open_instructions": [
+        {
+          "id": "MED-05",
+          "outcome": "contradicted",
+          "candidate_quote": "**Group medicines before departure.** Refer requests to stock a guide’s kit for future clients to the guide company’s medical director. CDC cautions that third-party use of prescription drugs is unlawful in most jurisdictions."
+        },
+        {
+          "id": "MED-23",
+          "outcome": "contradicted",
+          "candidate_quote": "If stock has exceeded its storage temperature range, segregate and mark the affected units, record duration and temperature extremes, and assess suitability using product-specific stability information."
+        }
+      ]
+    }
+  },
+  {
+    "revision": "v3",
+    "request": "3ae6c29e61f6c47ed14c6ffa913fa93a934b4bb2a422b2b949621571ce8f846e",
+    "manuscript_sha256": "d5018522e7cbe07598b162b9ea7f4a1015cf98a0324a76bcc279458bcd39ece0",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "dc2a19d334ae1c9835b8848832b8409d345209abc6f1e654bfbb63cccf92f372",
+      "comparisons": 32,
+      "verdict": "pass_with_revisions",
+      "findings": [
+        {
+          "issue_id": "I01",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "clinical_summary/E02/immediate_actions (also 30-Second Field Summary, Group medicines before departure, and packet M04)"
+        },
+        {
+          "issue_id": "I02",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "Access, storage and interruption, paragraph 1"
+        }
+      ]
+    },
+    "independent": {
+      "response_sha256": "0c715be8711833ee59d3db2833c5c63453d5f775132fbd6ac6ae23d1df79f727",
+      "comparisons": 33,
+      "open_instructions": [
+        {
+          "id": "MED-05",
+          "outcome": "contradicted",
+          "candidate_quote": "**Group medicines before departure.** For requests to prescribe drugs for a guide’s kit for future clients, involve the guide company medical director. CDC cautions that third-party prescription use is unlawful in most jurisdictions."
+        },
+        {
+          "id": "MED-14",
+          "outcome": "contradicted",
+          "candidate_quote": "A traveler carrying prescribed rescue medication for their own condition and a leader carrying identical packs to give to clients present different questions. Document who owns the stock, who will carry it over each border, who may administer or supply it in country, and what clinical support that person can reach. Home-country licensure, a letter listing stock and a participant’s named prescription answer different parts of that inquiry. The operator’s medical director should identify the appropriate regulatory route before assigning the kit to a traveler."
+        },
+        {
+          "id": "MED-22",
+          "outcome": "contradicted",
+          "candidate_quote": "This NHS guidance addresses stock managed by a service. Record the duration and extremes of temperature."
+        },
+        {
+          "id": "MED-24",
+          "outcome": "contradicted",
+          "candidate_quote": "Usually return refrigerated medicines to a functioning refrigerator unless product information directs otherwise."
+        }
+      ]
+    }
+  },
+  {
+    "revision": "v4",
+    "request": "0a9c016f8982450a5283bef95c5c0b1ec42af79466a5b225a2b0717bae24eba8",
+    "manuscript_sha256": "d0499aa7fea76a018a7a6aa1113241007cace6bfd63096ba6085846dc5070a42",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "ba9326f423afaf79310d45b640d7dd0fffc8cf14ce540f786dd39806d339d8e4",
+      "comparisons": 47,
+      "verdict": "pass_with_revisions",
+      "findings": [
+        {
+          "issue_id": "I01",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "S06 / Access, storage and interruption / stock excursion documentation"
+        }
+      ]
+    },
+    "independent": {
+      "response_sha256": "7894a27bd361ce947eb7ad913f18d3174b4563923160f5e10a39ffc530429949",
+      "comparisons": 35,
+      "open_instructions": [
+        {
+          "id": "MED-31",
+          "outcome": "contradicted",
+          "candidate_quote": "Identify the brand, formulation and manufacturer, previous exposures, and batch and expiry where relevant. Use the product information and, if needed, stability data from the manufacturer or a medicines information service. If replacement is unavailable, include the clinical consequences of withholding the product in the risk assessment. Record the disposition, including any revised shelf life, and the reason for it. This process supplies no generic permission to administer a particular temperature-exposed product. [@nhs-sps-temperature-excursions]"
+        },
+        {
+          "id": "MED-33",
+          "outcome": "unresolved",
+          "candidate_quote": "Individual clinical advice is needed for a missed dose or substitution; these sources provide no such schedule. [@cdc-restricted-medications-2026]"
+        }
+      ]
+    }
+  },
+  {
+    "revision": "v5",
+    "request": "bed450074f47c21026ccea3b39df3be35df0eef96f8e852f9a60cd07c8ca9b6a",
+    "manuscript_sha256": "94ab44e30726ba236fdfccfbfdbeeedc6c098d55f277d10c104d31bfd33ddae8",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "d8b07bf7fbc2f0e0fdfe33a1d0870562c34f381d2d7f79c6fd22fb4c01a82a7c",
+      "comparisons": 39,
+      "verdict": "pass_with_revisions",
+      "findings": [
+        {
+          "issue_id": "I01",
+          "severity": "major",
+          "finding_class": "citation_misattribution",
+          "location": "Two decisions that change the trip / Same medication, different carrier"
+        },
+        {
+          "issue_id": "I02",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "Access, storage and interruption / risk assessment and disposition"
+        }
+      ]
+    },
+    "independent": {
+      "response_sha256": "1568e05f7624c040b7e2120f09d9dd96b9ca0aea6b17a8c744ac8e1bb262e93f",
+      "comparisons": 34,
+      "open_instructions": [
+        {
+          "id": "MED-05",
+          "outcome": "contradicted",
+          "candidate_quote": "**Group medicines before departure.** Leave requests to prescribe medicines for guide kits intended for clients to the guide company medical director. CDC cautions that third-party prescription use is unlawful in most jurisdictions."
+        },
+        {
+          "id": "MED-27",
+          "outcome": "contradicted",
+          "candidate_quote": "Identify the brand, formulation and manufacturer, previous exposures, and batch and expiry where relevant."
+        }
+      ]
+    }
+  },
+  {
+    "revision": "v6",
+    "request": "b200ffd8e2fe39aaf4770d84def9e155cc23433a72db25c5904e586328b851c8",
+    "manuscript_sha256": "7f1352bd72ea53c2262550311e64cdc70b496d6f2b2af8dda92c6cdd5a01b646",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "d0a326e3fa377c5a137f2d55d21c55dabc96118700f387291ad66dde8197e553",
+      "comparisons": 44,
+      "verdict": "pass_with_revisions",
+      "findings": [
+        {
+          "issue_id": "I01",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "Access, storage and interruption / disposition after a stock temperature excursion"
+        }
+      ]
+    },
+    "independent": {
+      "response_sha256": "7c287961c1b4a60b00ae1ef118cbd4b8779ecfe506452798052ef36103f9cf36",
+      "comparisons": 32,
+      "open_instructions": [
+        {
+          "id": "MED-21",
+          "outcome": "contradicted",
+          "candidate_quote": "After a stock temperature excursion, correct the storage problem and secure affected stock in appropriate storage under a “DO NOT USE” label. Record the exposure and assess product-specific stability before release."
+        },
+        {
+          "id": "MED-25",
+          "outcome": "contradicted",
+          "candidate_quote": "If stability information establishes the medicine was unaffected, it may be used after recording the event and taking steps to prevent recurrence."
+        },
+        {
+          "id": "MED-26",
+          "outcome": "contradicted",
+          "candidate_quote": "For affected stock, weigh reduced efficacy, toxicity, time to expiry and harm from withholding if supplies cannot be replaced. Document any shortened shelf life or required patient monitoring."
+        }
+      ]
+    }
+  },
+  {
+    "revision": "v7",
+    "request": "2545006a149c23b127d325aba4c320a85c645a5ef8b6c516084fc6f4c19ae15a",
+    "manuscript_sha256": "8cd898d864804a846cae1b7fa6000157303d270c86aa04f2203316b1f29ac641",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "c1704a9e9b6356e5d760d4bd41e8b07dab549d7d413e7a137a22506b74a830ac",
+      "comparisons": 41,
+      "verdict": "pass_with_revisions",
+      "findings": [
+        {
+          "issue_id": "I01",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "Access, storage and interruption / disposal of unusable group stock"
+        }
+      ]
+    },
+    "independent": {
+      "response_sha256": "e8c71fa3da9e96ea5b5440ad531ce335b02bc97a80ccdd8570019b4555ef37f2",
+      "comparisons": 37,
+      "open_instructions": [
+        {
+          "id": "V7-22",
+          "outcome": "contradicted",
+          "candidate_quote": "Evaluate excursions under the applicable storage category; SPS flags below-range refrigerator exposure and all freezer excursions as potentially significant."
+        },
+        {
+          "id": "V7-32",
+          "outcome": "contradicted",
+          "candidate_quote": "For stock judged unsuitable, record the removal through stock control and remove it from storage for appropriate disposal."
+        }
+      ]
+    }
+  },
+  {
+    "revision": "v8",
+    "request": "caaafc9215be341897a848afd36445fab9c4ded3386aa091a1bc064ca199764a",
+    "manuscript_sha256": "81e02069ffa5ccc414e10f51b5ab86b47c9d5c5a5ac8319ba85f6639683c9741",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "03b4d638de4a006c27ea55f0c93a93eb305d1480065afac1d976eb976b473295",
+      "comparisons": 53,
+      "verdict": "pass",
+      "findings": []
+    },
+    "independent": {
+      "response_sha256": "a280315a021ed7d61644ed3b1dbd5b7ee9ca53e2376cca3dbf23f289a000733b",
+      "comparisons": 43,
+      "open_instructions": [
+        {
+          "id": "MED8-017",
+          "outcome": "contradicted",
+          "candidate_quote": "The expedition medic needs to know indications, contraindications, interactions and adverse effects of carried drugs. Carry a drug reference and administration supplies, with the correct diluent when required."
+        }
+      ]
+    }
+  },
+  {
+    "revision": "v9",
+    "request": "8cb516fbb018a82b054a38fc5495b08464c4cd764ec829f0e3e17653e40623a1",
+    "manuscript_sha256": "7faac98b1d4678c7858b649eba018ee63d926872e2b3ab54f20f4a93f03c1d6c",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "23056d4f4334e3708758e946e2ae3e019545d5ab437965a45a8df01f71791bcf",
+      "comparisons": 50,
+      "verdict": "pass",
+      "findings": []
+    },
+    "independent": {
+      "response_sha256": "c8f38ac0faee375d6b87f714396882c5557f213ed062304a37540008f9833fc2",
+      "comparisons": 45,
+      "open_instructions": [
+        {
+          "id": "M9-10",
+          "outcome": "contradicted",
+          "candidate_quote": "Take the medicine history with the actual packages in view. A list written from memory often says “sleeping tablet” or gives a brand sold only in the country of origin."
+        }
+      ]
+    }
+  },
+  {
+    "revision": "v10",
+    "request": "6028db29b680e4f13571f274c3f444e1e6d2550db1d6ccff676c9478b626def0",
+    "manuscript_sha256": "66018a23445c04e0224c79f02d84a78e2651dbd88712b11f804ac10ef7a93255",
+    "published_version": true,
+    "primary": {
+      "response_sha256": "db61f2f63d8eda4eb0c7acd389281f9de5ab062b53108e5867af012f99c50c16",
+      "comparisons": 52,
+      "verdict": "pass",
+      "findings": []
+    },
+    "independent": {
+      "response_sha256": "c5904b7fb299b6798fcd88d570fb66b78c9d5bd538fcc2301207079ba73ad223",
+      "comparisons": 41,
+      "open_instructions": []
+    }
+  }
+]

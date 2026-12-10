@@ -1,0 +1,301 @@
+{
+  "topic_id": "expedition-medications",
+  "generated_at": "2026-12-10T00:00:00-07:00",
+  "evidence_through": "2026-12-10",
+  "sources": [
+    {
+      "source_id": "cdc-restricted-medications-2026",
+      "type": "CDC Yellow Book",
+      "evidence_tier": 2,
+      "note": "Traveling with Prohibited or Restricted Medications"
+    },
+    {
+      "source_id": "cdc-adventure-travel-2026",
+      "type": "CDC Yellow Book",
+      "evidence_tier": 2,
+      "note": "Adventure Travel"
+    },
+    {
+      "source_id": "fphc-wilderness-medical-provision-2019",
+      "type": "Faculty of Pre-Hospital Care guidance",
+      "evidence_tier": 2,
+      "note": "Updated guidance for medical provision for wilderness medicine"
+    },
+    {
+      "source_id": "cdc-travel-health-kits-2026",
+      "type": "CDC Yellow Book",
+      "evidence_tier": 2,
+      "note": "Travel Health Kits"
+    },
+    {
+      "source_id": "nhs-sps-temperature-excursions",
+      "type": "NHS Specialist Pharmacy Service guidance on handling stock excursions",
+      "evidence_tier": 2,
+      "note": "NHS Specialist Pharmacy Service, Managing temperature excursions"
+    }
+  ],
+  "claims": [
+    {
+      "id": "M01",
+      "category": "prevention",
+      "claim": "Map the full journey. Check the destination and each transit country where the traveler will pass through customs. Verify the exact drug, preparation, quantity and required permissions.",
+      "source_ids": [
+        "cdc-restricted-medications-2026"
+      ],
+      "evidence_strength": "Introduction, Informational resources and Medical travel tips",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-restricted-medications-2026"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "M02",
+      "category": "prevention",
+      "claim": "Carry personal medicines in original labeled containers in hand luggage. A prescriber can provide a letter listing generic names, doses and indications when useful or required.",
+      "source_ids": [
+        "cdc-restricted-medications-2026"
+      ],
+      "evidence_strength": "Introduction and Table 2.6.2",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-restricted-medications-2026"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "M03",
+      "category": "prevention",
+      "claim": "If an essential medicine is prohibited and permission cannot be obtained, reconsider travel to that destination.",
+      "source_ids": [
+        "cdc-restricted-medications-2026"
+      ],
+      "evidence_strength": "Medical travel tips",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-restricted-medications-2026"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "M04",
+      "category": "prevention",
+      "claim": "CDC advises that prescribing for guide kits intended for clients is best left to the guide company medical director. Third-party prescription use is unlawful in most jurisdictions.",
+      "source_ids": [
+        "cdc-adventure-travel-2026"
+      ],
+      "evidence_strength": "Emergency kits",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-adventure-travel-2026"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "M05",
+      "category": "prevention",
+      "claim": "Check import and export restrictions, assign custody, secure group stock and keep a labeled inventory. Regularly check stock levels, damage and expiry throughout the expedition.",
+      "source_ids": [
+        "fphc-wilderness-medical-provision-2019"
+      ],
+      "evidence_strength": "Medical Kit, pp. 13–15",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "fphc-wilderness-medical-provision-2019"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "M06",
+      "category": "prevention",
+      "claim": "Before departure the expedition medic reviews medicines and allergies against proposed stock. Providers must be competent to give each drug and recognize and treat complications promptly.",
+      "source_ids": [
+        "fphc-wilderness-medical-provision-2019"
+      ],
+      "evidence_strength": "Medical Kit, pp. 14–15",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "fphc-wilderness-medical-provision-2019"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "M07",
+      "category": "prevention",
+      "claim": "For a refill abroad, seek a reliable pharmacy. Bring the original labeled medication container and prescription when available to help the pharmacist match the preparation.",
+      "source_ids": [
+        "cdc-restricted-medications-2026"
+      ],
+      "evidence_strength": "Medical travel tips",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-restricted-medications-2026"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "M08",
+      "category": "prevention",
+      "claim": "Protect personal medicines and first aid supplies in an accessible, durable, water-resistant container.",
+      "source_ids": [
+        "cdc-travel-health-kits-2026"
+      ],
+      "evidence_strength": "Personal travel health kit",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-travel-health-kits-2026"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "M09",
+      "category": "prevention",
+      "claim": "Avoid mailing personal medicines to the destination or transporting them for people other than accompanying family members. These actions are often illegal and may require an import or export license.",
+      "source_ids": [
+        "cdc-restricted-medications-2026"
+      ],
+      "evidence_strength": "Travel with medications, Table 2.6.2 and discussion",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-restricted-medications-2026"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "M10",
+      "category": "prevention",
+      "claim": "Each participant carries a personal kit including regular medicines. Plan carriage and access for everyone if the group divides.",
+      "source_ids": [
+        "fphc-wilderness-medical-provision-2019"
+      ],
+      "evidence_strength": "Personal kit and Appendix D",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "fphc-wilderness-medical-provision-2019"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "M11",
+      "category": "prevention",
+      "claim": "Correct the storage problem. Quarantine affected stock in appropriate storage with a “DO NOT USE” label. Assess excursion significance under the applicable storage and regulatory conditions.",
+      "source_ids": [
+        "nhs-sps-temperature-excursions"
+      ],
+      "evidence_strength": "Quarantine, record temperature and product details, assess risk",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "nhs-sps-temperature-excursions"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "M12",
+      "category": "prevention",
+      "claim": "The medic needs to know indications, contraindications, interactions and adverse effects. Ensure access to a drug reference and carry supplies for administration, including correct diluent when required.",
+      "source_ids": [
+        "fphc-wilderness-medical-provision-2019"
+      ],
+      "evidence_strength": "Drug knowledge, administration and kit management",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "fphc-wilderness-medical-provision-2019"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "M13",
+      "category": "prevention",
+      "claim": "When exposure details are unknown, use a worst-case estimate. For a min/max recorder assume the excursion began just after its last reset unless evidence indicates otherwise.",
+      "source_ids": [
+        "nhs-sps-temperature-excursions"
+      ],
+      "evidence_strength": "Gather excursion information; min/max temperature recorder",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "nhs-sps-temperature-excursions"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "M14",
+      "category": "prevention",
+      "claim": "Document every stock excursion locally. Record your identity, timing and extent, affected medicines and batch numbers, advice and who gave it, and preventive actions. Follow the local adverse incident reporting procedure.",
+      "source_ids": [
+        "nhs-sps-temperature-excursions"
+      ],
+      "evidence_strength": "Record the outcome, minimum incident record",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "nhs-sps-temperature-excursions"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "M15",
+      "category": "prevention",
+      "claim": "Assess affected stock for reduced efficacy, toxicity, remaining shelf life and harm from withholding. If shortening expiry, follow local policy, obscure the original expiry and keep the batch number visible.",
+      "source_ids": [
+        "nhs-sps-temperature-excursions"
+      ],
+      "evidence_strength": "Confirm if affected medicines can be used; risk assessment and options",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "nhs-sps-temperature-excursions"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "M16",
+      "category": "prevention",
+      "claim": "Fully investigate every refrigerator excursion below 2°C. All freezer excursions are potentially significant; seek expert advice if necessary.",
+      "source_ids": [
+        "nhs-sps-temperature-excursions"
+      ],
+      "evidence_strength": "Assess significance of the excursion: Fridge and Freezer",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "nhs-sps-temperature-excursions"
+      ],
+      "wilderness_specific": false
+    }
+  ],
+  "numeric_claims": [
+    {
+      "claim_id": "N01",
+      "type": "temperature",
+      "statement": "Fully investigate every refrigerator excursion below 2°C. All freezer excursions are potentially significant; seek expert advice if necessary.",
+      "source_ids": [
+        "nhs-sps-temperature-excursions"
+      ],
+      "source_location": "Assess significance of the excursion: Fridge and Freezer",
+      "value": "2",
+      "unit": "°C",
+      "indication": "refrigerator excursion below this temperature is always potentially significant and should be fully explored",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "nhs-sps-temperature-excursions"
+      ],
+      "verified": false
+    }
+  ],
+  "knowledge_gaps": [
+    "A travel-medicine text cannot grant import, prescribing or dispensing authority. The drug, jurisdiction, carrier, named patient and intended use determine which permissions need confirmation."
+  ]
+}

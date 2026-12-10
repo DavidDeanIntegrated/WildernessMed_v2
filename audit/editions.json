@@ -221,6 +221,17 @@
       "knowledge/published/exercise-physiology/verification.json": "7f58b2a8101faec2f65f9f0b237a2b32f803ce6b177afadbaa66bf0970a19a57"
     }
   },
+  "expedition-medications": {
+    "status": "needs_physician_review",
+    "manuscript_sha256": "66018a23445c04e0224c79f02d84a78e2651dbd88712b11f804ac10ef7a93255",
+    "request": "6028db29b680e4f13571f274c3f444e1e6d2550db1d6ccff676c9478b626def0",
+    "reading": "5b03e2b1cce520e936ee237af51cfcdf9be98924b7426674c59b0243670a53eb",
+    "packet_sha256": "62e7db32eb8076f53d51d966d2e5afb5a577c1d3598b1c2da1b0c989d17ccf4c",
+    "comparisons_sha256": "1fa25330541f8d889966c8d200d1e567ab3b5d6931de4ca45b5e8355f7574811",
+    "eligibility_sha256": "7c6a06647f56c4b9ab98c3b2fff0ce14bf8be7dc215f889194d0cf4f395f1ddb",
+    "whole_chapter_comparisons": 52,
+    "independent_comparisons": 41
+  },
   "expedition-planning": {
     "status": "needs_physician_review",
     "manuscript_sha256": "cb7201653f50bc0a97a94bdb8de8a24b1590f6420fc3c5c2ee805f428f9798c1",

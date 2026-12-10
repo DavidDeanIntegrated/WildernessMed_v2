@@ -1,0 +1,1512 @@
+{
+  "request": "6028db29b680e4f13571f274c3f444e1e6d2550db1d6ccff676c9478b626def0",
+  "reading": "5b03e2b1cce520e936ee237af51cfcdf9be98924b7426674c59b0243670a53eb",
+  "primary_response_sha256": "db61f2f63d8eda4eb0c7acd389281f9de5ab062b53108e5867af012f99c50c16",
+  "instruction_response_sha256": "c5904b7fb299b6798fcd88d570fb66b78c9d5bd538fcc2301207079ba73ad223",
+  "writer": "Codex author for second edition expedition-medications",
+  "primary_reader": "codex-meds10-primary-independent-6028db29",
+  "independent_reader": "codex-independent-meds10_exact-e22222a8",
+  "frozen_file_sha256": {
+    "candidate.md": "66018a23445c04e0224c79f02d84a78e2651dbd88712b11f804ac10ef7a93255",
+    "corpus.txt": "3db1a5317ff87d12f5b57914a7a2adb5956d204ad6c204676f7358e16e37a396",
+    "input.md": "fa61c45e6906bc680006e6cf143e648a2771cf84741b7c8e663ddafa087fb829",
+    "instructions.md": "43dbdc1a9ae6c172463b26ad310489b915e4de9f8fe52da3d4da24cca1ad0a3a",
+    "packet.json": "62e7db32eb8076f53d51d966d2e5afb5a577c1d3598b1c2da1b0c989d17ccf4c",
+    "response-schema.json": "33014aec539dd53b86af397c0c8c48aec38449ea9bb06bc2b98dd289c0351c65",
+    "review.json": "48ce75eef9d5d9ff5c3ae7d609f6184771d3452cec68e8bf305f5a57342440d8"
+  },
+  "sections_examined": [
+    "S01",
+    "S02",
+    "S03",
+    "S04",
+    "S05",
+    "S06",
+    "S07",
+    "S08"
+  ],
+  "primary": [
+    {
+      "candidate_quote": "- text: Map the full journey. Check the destination and each transit country where\n        the traveler will pass through customs. Verify the exact drug, preparation,\n        quantity and required permissions.",
+      "outcome": "supported",
+      "reason": "CDC Restricted Medications, Medical travel tips and Introduction. The same medicine on a direct route and on a route through another customs post requires different checks. CDC also identifies limits on amounts and dosage forms. Current recommendation provenance for M01 follows this issuer; the field-card wording preserves its scope.",
+      "section": "S01",
+      "challenge": "Does an onward connection add another jurisdiction?",
+      "sources": [
+        {
+          "source_id": "cdc-restricted-medications-2026",
+          "passage_sha256": "bb7f934fd2e4a9e291865f6e2b9cceb96757df0bd692e9a7d535182f479c31ae"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Map the full journey. Check the destination and each transit country where the traveler will pass through customs. Verify the exact drug, preparation, quantity and required permissions.",
+      "outcome": "supported",
+      "reason": "CDC Restricted Medications, Medical travel tips and Introduction. The same medicine on a direct route and on a route through another customs post requires different checks. CDC also identifies limits on amounts and dosage forms. The separate structured summary carries the same action and citation.",
+      "section": "S02",
+      "challenge": "Does an onward connection add another jurisdiction?",
+      "sources": [
+        {
+          "source_id": "cdc-restricted-medications-2026",
+          "passage_sha256": "bb7f934fd2e4a9e291865f6e2b9cceb96757df0bd692e9a7d535182f479c31ae"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "- text: Carry personal medicines in original labeled containers in hand luggage.\n        A prescriber can provide a letter listing generic names, doses and indications\n        when useful or required.",
+      "outcome": "supported",
+      "reason": "CDC Introduction and Table 2.6.2 support an optional clinician letter with generic name, dose and indication, and original labeled containers in carry-on. A letter identifies therapy but cannot substitute for a required permit. Current recommendation provenance for M02 follows this issuer; the field-card wording preserves its scope.",
+      "section": "S01",
+      "challenge": "Is a supporting letter mandatory or sufficient for import?",
+      "sources": [
+        {
+          "source_id": "cdc-restricted-medications-2026",
+          "passage_sha256": "95433109171a9ac3250f87e44dc6406687af4ff9e5a1ad5b407817e6198d6586"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Carry personal medicines in original labeled containers in hand luggage. A prescriber can provide a letter listing generic names, doses and indications when useful or required.",
+      "outcome": "supported",
+      "reason": "CDC Introduction and Table 2.6.2 support an optional clinician letter with generic name, dose and indication, and original labeled containers in carry-on. A letter identifies therapy but cannot substitute for a required permit. The separate structured summary carries the same action and citation.",
+      "section": "S02",
+      "challenge": "Is a supporting letter mandatory or sufficient for import?",
+      "sources": [
+        {
+          "source_id": "cdc-restricted-medications-2026",
+          "passage_sha256": "95433109171a9ac3250f87e44dc6406687af4ff9e5a1ad5b407817e6198d6586"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "- text: If an essential medicine is prohibited and permission cannot be obtained,\n        reconsider travel to that destination.",
+      "outcome": "supported",
+      "reason": "CDC Medical travel tips. With permission a traveler can continue planning. Without it reconsider the destination. Neither source nor summary orders automatic cancellation or interrupted treatment. Current recommendation provenance for M03 follows this issuer; the field-card wording preserves its scope.",
+      "section": "S01",
+      "challenge": "Does reconsideration depend on prohibition and failure to obtain permission?",
+      "sources": [
+        {
+          "source_id": "cdc-restricted-medications-2026",
+          "passage_sha256": "c2c1ca6816d6fb82e174bad37ae881fa823b44dac82d0210f4e72407bf7dab53"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "If an essential medicine is prohibited and permission cannot be obtained, reconsider travel to that destination.",
+      "outcome": "supported",
+      "reason": "CDC Medical travel tips. With permission a traveler can continue planning. Without it reconsider the destination. Neither source nor summary orders automatic cancellation or interrupted treatment. The separate structured summary carries the same action and citation.",
+      "section": "S02",
+      "challenge": "Does reconsideration depend on prohibition and failure to obtain permission?",
+      "sources": [
+        {
+          "source_id": "cdc-restricted-medications-2026",
+          "passage_sha256": "c2c1ca6816d6fb82e174bad37ae881fa823b44dac82d0210f4e72407bf7dab53"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "- text: Avoid mailing personal medicines to the destination or transporting them\n        for people other than accompanying family members. These actions are often\n        illegal and may require an import or export license.",
+      "outcome": "supported",
+      "reason": "CDC Medical travel tips and Table 2.6.2. Mailing remains discouraged regardless of recipient. A co-traveling family member falls outside the specific third-party transport warning, while other applicable border rules remain in force. Current recommendation provenance for M09 follows this issuer; the field-card wording preserves its scope.",
+      "section": "S01",
+      "challenge": "Does an accompaniment exception authorize distribution or mailing?",
+      "sources": [
+        {
+          "source_id": "cdc-restricted-medications-2026",
+          "passage_sha256": "7ea61014b647ab06c6efebef13f993729aff56e4b031f504a5402048f6998095"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Avoid mailing personal medicines to the destination or transporting them for people other than accompanying family members. These actions are often illegal and may require an import or export license.",
+      "outcome": "supported",
+      "reason": "CDC Medical travel tips and Table 2.6.2. Mailing remains discouraged regardless of recipient. A co-traveling family member falls outside the specific third-party transport warning, while other applicable border rules remain in force. The separate structured summary carries the same action and citation.",
+      "section": "S02",
+      "challenge": "Does an accompaniment exception authorize distribution or mailing?",
+      "sources": [
+        {
+          "source_id": "cdc-restricted-medications-2026",
+          "passage_sha256": "7ea61014b647ab06c6efebef13f993729aff56e4b031f504a5402048f6998095"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "- text: CDC advises that prescribing for guide kits intended for clients is best\n        left to the guide company medical director. Third-party prescription use is\n        unlawful in most jurisdictions.",
+      "outcome": "supported",
+      "reason": "CDC Adventure Travel, Emergency kits. A named patient’s regular prescription and a guide’s client stock pose different questions. The latter prompts caution and preference for the guide company medical director. CDC makes a qualified statement about most jurisdictions and supplies no exemption or customs authority. Current recommendation provenance for M04 follows this issuer; the field-card wording preserves its scope.",
+      "section": "S01",
+      "challenge": "Who should deal with a request to prescribe for clients of a guide?",
+      "sources": [
+        {
+          "source_id": "cdc-adventure-travel-2026",
+          "passage_sha256": "3a6e1d8027e81a42781feb5b37e46e33c462f9f6c24d0e4b7e71b027c9e851ec"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "CDC advises that prescribing for guide kits intended for clients is best left to the guide company medical director. Third-party prescription use is unlawful in most jurisdictions.",
+      "outcome": "supported",
+      "reason": "CDC Adventure Travel, Emergency kits. A named patient’s regular prescription and a guide’s client stock pose different questions. The latter prompts caution and preference for the guide company medical director. CDC makes a qualified statement about most jurisdictions and supplies no exemption or customs authority. The separate structured summary carries the same action and citation.",
+      "section": "S02",
+      "challenge": "Who should deal with a request to prescribe for clients of a guide?",
+      "sources": [
+        {
+          "source_id": "cdc-adventure-travel-2026",
+          "passage_sha256": "3a6e1d8027e81a42781feb5b37e46e33c462f9f6c24d0e4b7e71b027c9e851ec"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "- text: Check import and export restrictions, assign custody, secure group stock\n        and keep a labeled inventory. Regularly check stock levels, damage and expiry\n        throughout the expedition.",
+      "outcome": "supported",
+      "reason": "FPHC Medical Kit pp. 13–14 and Appendix D §3: responsibility, secure storage, labeling and recurrent inspections are distinct from demonstrating lawful import/export. A stock count at departure alone cannot detect later damage or expiry. Current recommendation provenance for M05 follows this issuer; the field-card wording preserves its scope.",
+      "section": "S01",
+      "challenge": "Does assigned custody and repeated inspection follow Faculty kit guidance?",
+      "sources": [
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "6a57bf488e98f4996761b2a756371b7f42d66e538ec39a4f02633b9adf3c2ef3"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Check import and export restrictions, assign custody, secure group stock and keep a labeled inventory. Regularly check stock levels, damage and expiry throughout the expedition.",
+      "outcome": "supported",
+      "reason": "FPHC Medical Kit pp. 13–14 and Appendix D §3: responsibility, secure storage, labeling and recurrent inspections are distinct from demonstrating lawful import/export. A stock count at departure alone cannot detect later damage or expiry. The separate structured summary carries the same action and citation.",
+      "section": "S02",
+      "challenge": "Does assigned custody and repeated inspection follow Faculty kit guidance?",
+      "sources": [
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "6a57bf488e98f4996761b2a756371b7f42d66e538ec39a4f02633b9adf3c2ef3"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "- text: Before departure the expedition medic reviews medicines and allergies\n        against proposed stock. Providers must be competent to give each drug and\n        recognize and treat complications promptly.",
+      "outcome": "supported",
+      "reason": "FPHC Medical Kit p. 14, including point 5 and Appendix D §5. Check individual allergies and potential interactions while planning. A provider who can give a preparation but cannot manage a foreseeable complication falls outside the stated competence standard. Current recommendation provenance for M06 follows this issuer; the field-card wording preserves its scope.",
+      "section": "S01",
+      "challenge": "Does the clinical competence requirement reach recognition and management of complications?",
+      "sources": [
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "2f927d16423e6c0e1e176fed5cda21bb143faf057c7e4a1dde57029c5f4f83b7"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Before departure the expedition medic reviews medicines and allergies against proposed stock. Providers must be competent to give each drug and recognize and treat complications promptly.",
+      "outcome": "supported",
+      "reason": "FPHC Medical Kit p. 14, including point 5 and Appendix D §5. Check individual allergies and potential interactions while planning. A provider who can give a preparation but cannot manage a foreseeable complication falls outside the stated competence standard. The separate structured summary carries the same action and citation.",
+      "section": "S02",
+      "challenge": "Does the clinical competence requirement reach recognition and management of complications?",
+      "sources": [
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "2f927d16423e6c0e1e176fed5cda21bb143faf057c7e4a1dde57029c5f4f83b7"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "- text: For a refill abroad, seek a reliable pharmacy. Bring the original labeled\n        medication container and prescription when available to help the pharmacist\n        match the preparation.",
+      "outcome": "supported",
+      "reason": "CDC Medical travel tips. Original container and prescription improve product matching when available. With packaging lost, a reliable pharmacy or clinician can still help using other information. A familiar brand alone does not establish equivalence. Current recommendation provenance for M07 follows this issuer; the field-card wording preserves its scope.",
+      "section": "S01",
+      "challenge": "Does a lost label prevent assessment abroad?",
+      "sources": [
+        {
+          "source_id": "cdc-restricted-medications-2026",
+          "passage_sha256": "4bb500f56691217448986f05738a42f764f9bf09360e4a661d26377b4bbd3ec7"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For a refill abroad, seek a reliable pharmacy. Bring the original labeled medication container and prescription when available to help the pharmacist match the preparation.",
+      "outcome": "supported",
+      "reason": "CDC Medical travel tips. Original container and prescription improve product matching when available. With packaging lost, a reliable pharmacy or clinician can still help using other information. A familiar brand alone does not establish equivalence. The separate structured summary carries the same action and citation.",
+      "section": "S02",
+      "challenge": "Does a lost label prevent assessment abroad?",
+      "sources": [
+        {
+          "source_id": "cdc-restricted-medications-2026",
+          "passage_sha256": "4bb500f56691217448986f05738a42f764f9bf09360e4a661d26377b4bbd3ec7"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "- text: Each participant carries a personal kit including regular medicines. Plan\n        carriage and access for everyone if the group divides.",
+      "outcome": "supported",
+      "reason": "FPHC Medical Kit point 8, Appendix D §7 and Medical Planning discussion of separate camps. Individuals carry their own personal kits. When teams split, continued access must be planned for everyone. Current recommendation provenance for M10 follows this issuer; the field-card wording preserves its scope.",
+      "section": "S01",
+      "challenge": "Do personal regular medicines and access planning apply when the group splits?",
+      "sources": [
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "8f377c82a3771db5146b367efd83266c331078df281846920f69e17e0a60f8e8"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Each participant carries a personal kit including regular medicines. Plan carriage and access for everyone if the group divides.",
+      "outcome": "supported",
+      "reason": "FPHC Medical Kit point 8, Appendix D §7 and Medical Planning discussion of separate camps. Individuals carry their own personal kits. When teams split, continued access must be planned for everyone. The separate structured summary carries the same action and citation.",
+      "section": "S02",
+      "challenge": "Do personal regular medicines and access planning apply when the group splits?",
+      "sources": [
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "8f377c82a3771db5146b367efd83266c331078df281846920f69e17e0a60f8e8"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "When taking the medicine history, ask to see the packages if available. When they are missing, a reliable medication list can help establish what the traveler takes.",
+      "outcome": "supported",
+      "reason": "CDC Medical travel tips favors a list for unexpected care and original containers for identification. Inspecting a package when available is a practical identification method. Loss of the packaging leaves the list and clinical consultation available.",
+      "section": "S03",
+      "challenge": "Does the cited issuer support this decision, including its trigger and exceptions?",
+      "sources": [
+        {
+          "source_id": "cdc-restricted-medications-2026",
+          "passage_sha256": "d6be7cae1e8e084f81e0f5e2997fbf84e38e94c0e088512c14afbbf7dc63598d"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Record the active ingredient, route, preparation, strength, current directions, indication and prescriber. Include products taken intermittently and those bought without a prescription. A commonplace decongestant, sedative, stimulant or cannabinoid may create a customs problem even when prescribed or sold lawfully at home. Needles, syringes and injection devices deserve their own line on the list. A note explaining their medical use may help at screening.",
+      "outcome": "supported",
+      "reason": "CDC Introduction, Commonly prohibited or restricted medications, Table 2.6.1. The inventory applies the source’s dose, indication and preparation identification to destination-specific screening. Over-the-counter status at home offers no assurance. A note for sharps remains discretionary.",
+      "section": "S03",
+      "challenge": "Does the cited issuer support this decision, including its trigger and exceptions?",
+      "sources": [
+        {
+          "source_id": "cdc-restricted-medications-2026",
+          "passage_sha256": "c5e4512981c3ae26fb21671c5183832329946dc7a38f8b72132bc87780369eee"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Put the inventory beside the itinerary. An overnight connection that involves collecting bags and entering a country adds a jurisdiction to the plan. Separate the questions that a border official and a clinician have to answer. The traveler needs lawful authority to possess and carry a particular preparation in the proposed quantity. The clinician needs a way to sustain effective treatment over the whole trip, including foreseeable delays. More medication can protect against a missed connection while taking the traveler over a permitted personal allowance. Resolve both questions before buying a larger supply.",
+      "outcome": "supported",
+      "reason": "CDC Introduction and Medical travel tips. A delay can increase supply needs while a larger quantity can exceed the allowance. Rechecking both respects the jurisdiction and therapy without instructing the patient to exceed a limit.",
+      "section": "S03",
+      "challenge": "Does the cited issuer support this decision, including its trigger and exceptions?",
+      "sources": [
+        {
+          "source_id": "cdc-restricted-medications-2026",
+          "passage_sha256": "582e98363fd1340a199053449ff33dd00f2fb82bea1d2de1d9ef41436bb886f2"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "The clinician needs a way to sustain effective treatment over the whole trip, including foreseeable delays. More medication can protect against a missed connection while taking the traveler over a permitted personal allowance. Resolve both questions before buying a larger supply.",
+      "outcome": "supported",
+      "reason": "CDC Travel Health Kits, Personal travel health kit and Table 1.9.1: a sufficient supply of regular medicines sustains therapy. This rationale does not set a fixed extra amount or create an exception to import rules.",
+      "section": "S03",
+      "challenge": "Does the cited issuer support this decision, including its trigger and exceptions?",
+      "sources": [
+        {
+          "source_id": "cdc-travel-health-kits-2026",
+          "passage_sha256": "31b20dae865d6ef3d98bbf63f14b6e7ddf01af2223562692a09d5ac6197ea302"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "The International Narcotics Control Board collects information on personal carriage of narcotic and psychotropic medicines. Its coverage depends on country submissions, which may be out of date. Use it to identify requirements and the competent authority. Confirm uncertain cases with the destination’s embassy, consulate or relevant medicines authority. Ask about the particular active ingredient and dosage form, how much is allowed, whether authorization must precede arrival, and who issues or endorses the document. Keep the reply with the itinerary. A national list confined to controlled substances cannot settle the status of every medicine.",
+      "outcome": "supported",
+      "reason": "CDC Informational resources describes narcotics/psychotropics, multiple sources, destination officials and varying certificate issuers. An absent or stale entry warrants confirmation, rather than treating it as permission. Keeping the response is an operational record.",
+      "section": "S04",
+      "challenge": "Does the cited issuer support this decision, including its trigger and exceptions?",
+      "sources": [
+        {
+          "source_id": "cdc-restricted-medications-2026",
+          "passage_sha256": "cfb68244c231c0a0b24afae55f8b5ee3a64bf8f8371a08213800af9c5d5d712e"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Three documents do different jobs. A pharmacy label identifies the product and its intended patient. A prescriber’s letter explains why that patient needs it. A permit records permission from the authority responsible when the jurisdiction requires one. A traveler presenting the first two can still lack the third. If the itinerary or amount changes, revisit the answer. A reasonable planning decision is to reroute, postpone, or discuss a clinically appropriate alternative with the treating prescriber when lawful continuity cannot be arranged. A border officer or an expedition guide should not be put in the position of choosing a replacement treatment.",
+      "outcome": "supported",
+      "reason": "CDC Informational resources, Medical travel tips and Fig. 2.6.1 text. A label and clinician letter can describe a lawful home prescription that still needs destination permission. If treatment cannot be maintained lawfully, postponement, rerouting or discussion with the prescriber are planning choices, not authority for substitution.",
+      "section": "S04",
+      "challenge": "Does the cited issuer support this decision, including its trigger and exceptions?",
+      "sources": [
+        {
+          "source_id": "cdc-restricted-medications-2026",
+          "passage_sha256": "aa43ae31e9f1b40125356addb41f0bd2bf4489cf752bdff27311f45dcb407d57"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "A traveler carrying prescribed rescue medication for their own condition and a leader carrying identical packs to give to clients present different questions. Document who owns the stock, who will carry it over each border, who may administer or supply it in country, and what clinical support that person can reach. Home-country licensure, a letter listing stock and a participant’s named prescription answer different parts of that inquiry. The expedition medic and organizers should establish lawful carriage, custody and supply arrangements for the group stock.",
+      "outcome": "supported",
+      "reason": "FPHC Clinical governance and Appendix D §3 allocate kit responsibility to medic and organizers and direct attention to national import rules. Checking who may carry or supply controlled stock is an application to a particular itinerary. The Faculty cannot grant permission in a foreign jurisdiction.",
+      "section": "S05",
+      "challenge": "Does the cited issuer support this decision, including its trigger and exceptions?",
+      "sources": [
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "60819af2c36f5485bbddae63bf61e6244a81d4450460a05073b655ae5d79ba9e"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "CDC advises that prescribing for guide kits intended for clients is best left to the guide company medical director. Third-party prescription use is unlawful in most jurisdictions.",
+      "outcome": "supported",
+      "reason": "CDC Emergency kits concerns the prescribing request and third-party use, not routing all stock logistics or legally empowered expedition physicians through the guide company.",
+      "section": "S05",
+      "challenge": "Does the cited issuer support this decision, including its trigger and exceptions?",
+      "sources": [
+        {
+          "source_id": "cdc-adventure-travel-2026",
+          "passage_sha256": "3a6e1d8027e81a42781feb5b37e46e33c462f9f6c24d0e4b7e71b027c9e851ec"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Avoid mailing personal medicines to the destination or transporting them for people other than accompanying family members. These actions are often illegal and may require an import or export license. [@cdc-restricted-medications-2026] The accompanying-family wording describes CDC’s transport warning. It does not confer a personal allowance or override the laws of a transit or destination country.",
+      "outcome": "supported",
+      "reason": "CDC Medical travel tips. Mailing and carriage of client stock warrant the warning even when a traveler carries identical personal therapy. Co-traveling family status changes applicability of this specific warning, not local import law.",
+      "section": "S05",
+      "challenge": "Does the cited issuer support this decision, including its trigger and exceptions?",
+      "sources": [
+        {
+          "source_id": "cdc-restricted-medications-2026",
+          "passage_sha256": "7a793f85a8e6ef936b9923c9e4ee3c9b12189f5ed7e7c035534775c310da791b"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Build the formulary against the route, illness patterns, provider skills and time to care. A drug the team cannot prepare, monitor or use within its authority adds weight without delivering its intended capability. Before departure the expedition medic reviews medicines and allergies against proposed stock. Providers must be competent to give each drug and recognize and treat complications promptly.",
+      "outcome": "supported",
+      "reason": "FPHC Medical Kit pp. 13–14 and Medical Planning: destination, expected illness, time to care, participant needs and available skill shape kit selection; individual screening and ability to deliver treatment safely are separate checks.",
+      "section": "S05",
+      "challenge": "Does the cited issuer support this decision, including its trigger and exceptions?",
+      "sources": [
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "99dce6a1d9eab0cf756f30d60aa25b8d43fec86226f20421a907d7feae33d66a"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "The medic needs to know indications, contraindications, interactions and adverse effects. Ensure access to a drug reference and carry supplies for administration, including correct diluent when required. [@fphc-wilderness-medical-provision-2019] For an injectable, distinguish a ready-to-use preparation from one that needs reconstitution.",
+      "outcome": "supported",
+      "reason": "FPHC Appendix D §§5,8 and Medical Kit pp. 13–14. Preparation and interaction review, reference access, correct diluent and provider competence are all supported. A ready-to-use product does not acquire a reconstitution requirement. M12 current, directly supported.",
+      "section": "S05",
+      "challenge": "Does the cited issuer support this decision, including its trigger and exceptions?",
+      "sources": [
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "9dbaa469608ccd96493d45e6e975647ca03cf185257582f81e457f081c4fd9a4"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Check import and export restrictions, assign custody, secure group stock and keep a labeled inventory. Regularly check stock levels, damage and expiry throughout the expedition. [@fphc-wilderness-medical-provision-2019] Keep stock accessible to its authorized provider. Keep personal medication identifiable when several participants use the same product. Document issues and handovers so a relief medic can reconcile what remains against the list. These are applications of the Faculty’s guidance on governance and kit management.",
+      "outcome": "supported",
+      "reason": "FPHC Medical Kit and Clinical governance: ongoing quality inventory, security, audit and handover. Local documentation methods are expressly identified as applications. A handover assigns accountability and does not authorize unlicensed supply.",
+      "section": "S05",
+      "challenge": "Does the cited issuer support this decision, including its trigger and exceptions?",
+      "sources": [
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "6a57bf488e98f4996761b2a756371b7f42d66e538ec39a4f02633b9adf3c2ef3"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Protect personal medicines and first aid supplies in an accessible, durable, water-resistant container.",
+      "outcome": "supported",
+      "reason": "CDC Personal travel health kit explicitly specifies accessibility, durability and water resistance. M08 current. The container’s water resistance does not establish thermal stability.",
+      "section": "S06",
+      "challenge": "Does the cited issuer support this decision, including its trigger and exceptions?",
+      "sources": [
+        {
+          "source_id": "cdc-travel-health-kits-2026",
+          "passage_sha256": "6871d90a6e09d024062f85cef25d13773c66a5c7e684e49f770814b902d7ddf6"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Each participant carries a personal kit including regular medicines. Plan carriage and access for everyone if the group divides. [@fphc-wilderness-medical-provision-2019] Identify who will have access to essential treatment during a transfer, a planned split or an unplanned night away from the base cache.",
+      "outcome": "supported",
+      "reason": "FPHC Medical Planning and Appendix D §7. A participant separated from the medic retains their personal medicine and a means of access to planned care. This does not confer group prescribing authority.",
+      "section": "S06",
+      "challenge": "Does the cited issuer support this decision, including its trigger and exceptions?",
+      "sources": [
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "917070ddfe21bcd1633de662951d4b2f47bd048a5a81ac26917e5603dbeebcbf"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Check the storage directions for the actual product before assigning it to a pack or vehicle. An insulated bag alone says little about its temperature over a long carry.",
+      "outcome": "supported",
+      "reason": "NHS SPS, Find stability information. Product and brand determine storage. Insulation does not provide measured temperatures or substitute for correct product information.",
+      "section": "S06",
+      "challenge": "Does the cited issuer support this decision, including its trigger and exceptions?",
+      "sources": [
+        {
+          "source_id": "nhs-sps-temperature-excursions",
+          "passage_sha256": "1f3f7b9cc9a941324524a553c5d61d4663edec54bfd3e5e17b6cd341cdea06f2"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Correct the storage problem. Quarantine affected stock in appropriate storage with a “DO NOT USE” label. Assess excursion significance under the applicable storage and regulatory conditions.",
+      "outcome": "supported",
+      "reason": "NHS SPS, Take immediate remedial action and Quarantine affected medicines. Remove questionable stock from use immediately while maintaining its correct storage category. Correction of the equipment problem alone does not release stock. M11 current for service stock.",
+      "section": "S06",
+      "challenge": "Does the cited issuer support this decision, including its trigger and exceptions?",
+      "sources": [
+        {
+          "source_id": "nhs-sps-temperature-excursions",
+          "passage_sha256": "26b581e26ed5331f7062ab384b7396120b2a2012efc9d6e6cc983d5e7d909d4c"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "This NHS guidance addresses stock managed by a service. Record duration and temperature extremes. NHS SPS gives an ambient-storage example in which a brief peak can be disregarded after assessment of the mean kinetic temperature. That example concerns assessment of significance and does not waive applicable regulatory or local reporting requirements. A routine arithmetic average is not a mean kinetic temperature. Evaluate excursions under the applicable storage category.",
+      "outcome": "supported",
+      "reason": "NHS SPS, Assess the significance, Ambient temperature and Record the outcome. The source’s example uses a calculated period MKT for a brief ambient peak. A persistent excess, ordinary average or refrigerated product does not qualify on this basis. Wholesaler and local reporting obligations continue, even when the peak is insignificant.",
+      "section": "S06",
+      "challenge": "Does the cited issuer support this decision, including its trigger and exceptions?",
+      "sources": [
+        {
+          "source_id": "nhs-sps-temperature-excursions",
+          "passage_sha256": "71337a544b39670090129c61c64011d0b234bf844d92b719b7344c4b9861adb2"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Fully investigate every refrigerator excursion below 2°C. All freezer excursions are potentially significant; seek expert advice if necessary.",
+      "outcome": "supported",
+      "reason": "NHS SPS, Assess the significance, Fridge and Freezer. At 1.9°C the refrigerator rule requires full exploration; exactly 2°C alone does not trigger the below-2°C rule. Any freezer excursion can matter. Expert input is conditional. M16 and numeric N01 correctly identify a temperature threshold, independent of an excursion duration or stock disposition.",
+      "section": "S06",
+      "challenge": "Does the cited issuer support this decision, including its trigger and exceptions?",
+      "sources": [
+        {
+          "source_id": "nhs-sps-temperature-excursions",
+          "passage_sha256": "ca74849c1d60bcc1d26eaf76ffca3ef5d6d41f3ce02667f705cc902d1573d982"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "When exposure details are unknown, use a worst-case estimate. For a min/max recorder assume the excursion began just after its last reset unless evidence indicates otherwise.",
+      "outcome": "supported",
+      "reason": "NHS SPS, Gather excursion information. With only min/max observations use the last-reset assumption. Independent timing evidence can narrow the interval. This is an exposure estimate and does not establish actual duration, temperature inside a vial or disposition. M13 current.",
+      "section": "S06",
+      "challenge": "Does the cited issuer support this decision, including its trigger and exceptions?",
+      "sources": [
+        {
+          "source_id": "nhs-sps-temperature-excursions",
+          "passage_sha256": "5bcd2f690f49a8696463a0a445e5507458b964000251cb70c2385bc04bcbe0fb"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For ambient stock transfer to a more suitable location if possible. Usually return refrigerated medicines to a functioning refrigerator unless specific information, including advice for the product from its manufacturer, directs otherwise. Keep frozen stock frozen; if the only freezer fails, keep it closed to conserve cold while the incident is managed. Do not automatically refrigerate medicines labeled for room temperature.",
+      "outcome": "supported",
+      "reason": "NHS SPS, Quarantine affected medicines. Ambient, refrigerated and frozen stock follow separate paths. Selected ambient preparations may be refrigerated on pharmacist advice. Specific product information can override the usual return to refrigeration. The sole failed freezer remains closed.",
+      "section": "S06",
+      "challenge": "Does the cited issuer support this decision, including its trigger and exceptions?",
+      "sources": [
+        {
+          "source_id": "nhs-sps-temperature-excursions",
+          "passage_sha256": "b39212e93df2df9053f321841e4fdf12e25ddfd6821949e30fa4799a2ae7c5d8"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Record the generic and brand names, formulation, manufacturer, quantity, prior excursions and, where needed for the assessment, batch and expiry. Use the product information and, if needed, stability data from the manufacturer or a medicines information service.",
+      "outcome": "supported",
+      "reason": "NHS SPS, Collect product details and Find stability information. Confirm the specific brand and prior excursions. Batch/expiry may be needed at this assessment stage. The local incident record separately includes the affected batch numbers. Additional stability data can resolve a case the label leaves open.",
+      "section": "S06",
+      "challenge": "Does the cited issuer support this decision, including its trigger and exceptions?",
+      "sources": [
+        {
+          "source_id": "nhs-sps-temperature-excursions",
+          "passage_sha256": "266c5975ee60eb494396d1451c4cbdcc48d319774c4c4db514f146c11de800d5"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Stock assessed as unaffected may be used. Document the incident and take steps to prevent recurrence.",
+      "outcome": "supported",
+      "reason": "NHS SPS, Decide whether the medicine has been affected. Assessed unaffected stock can be used; documentation and recurrence prevention still apply.",
+      "section": "S06",
+      "challenge": "Does the cited issuer support this decision, including its trigger and exceptions?",
+      "sources": [
+        {
+          "source_id": "nhs-sps-temperature-excursions",
+          "passage_sha256": "3adf30159b1ff45f7353207c47ac998a744790439e27201e9ba18af7377e285b"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Assess affected stock for reduced efficacy, toxicity, remaining shelf life and harm from withholding. If shortening expiry, follow local policy, obscure the original expiry and keep the batch number visible.",
+      "outcome": "supported",
+      "reason": "NHS SPS, Confirm if affected medicines can be used and Take action. Affected stock may still be usable with a shorter expiry or monitoring. Loss of efficacy, toxicity, residual life and harm from withholding determine disposition. Local policy, obscured original expiry and visible batch ensure traceability. M15 current.",
+      "section": "S06",
+      "challenge": "Does the cited issuer support this decision, including its trigger and exceptions?",
+      "sources": [
+        {
+          "source_id": "nhs-sps-temperature-excursions",
+          "passage_sha256": "4f450b0e56784f737fbca137cd9fea6ea31f54fea023134a0e4f3d51d2e04b9b"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "With affected stock, communicate any monitoring needed to the treating clinician and receiving team. For stock judged unsuitable, record the removal through stock control and remove it from storage for appropriate disposal. Order replacement stock if necessary.",
+      "outcome": "supported",
+      "reason": "NHS SPS, Confirm if affected medicines can be used and Destroy the medicine. Communicate monitoring if the risk assessment calls for it. After a determination of unsuitability, record and remove the stock, dispose appropriately and replenish as needed. Mere exposure does not trigger destruction.",
+      "section": "S06",
+      "challenge": "Does the cited issuer support this decision, including its trigger and exceptions?",
+      "sources": [
+        {
+          "source_id": "nhs-sps-temperature-excursions",
+          "passage_sha256": "7805b00ad9bd3037541e78ccb10900cd0803ad5748c75e41d8176da504d9712e"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Seek additional advice when the evidence is insufficient to decide. Document every stock excursion locally. Record your identity, timing and extent, affected medicines and batch numbers, advice and who gave it, and preventive actions. Follow the local adverse incident reporting procedure.",
+      "outcome": "supported",
+      "reason": "NHS SPS, Consider the need for further advice and Record the outcome. Insufficient stability evidence calls for help. Local reporting includes even minor excursions, with identity, affected batches and adviser recorded. M14 current. There is no release exemption for absence of a formal regulatory reporting trigger.",
+      "section": "S06",
+      "challenge": "Does the cited issuer support this decision, including its trigger and exceptions?",
+      "sources": [
+        {
+          "source_id": "nhs-sps-temperature-excursions",
+          "passage_sha256": "6e6cae7128643438b54a7a0ed86849aec64ad92892ec28cf307cd09f3e10a7ea"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Record the disposition, including any revised shelf life, and the reason for it. This process supplies no generic permission to administer a particular temperature-exposed product.",
+      "outcome": "supported",
+      "reason": "NHS SPS, Confirm if affected medicines can be used and Record the outcome. Record a case-specific decision. A favorable assessment for one product does not release another after nominally similar exposure.",
+      "section": "S06",
+      "challenge": "Does the cited issuer support this decision, including its trigger and exceptions?",
+      "sources": [
+        {
+          "source_id": "nhs-sps-temperature-excursions",
+          "passage_sha256": "e6f69103d159fc569471ebe79f8b3352d32bad66170a978eb747f319bc16045c"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "If a personal supply is lost, the refill pathway starts with the actual drug and formulation. For a refill abroad, seek a reliable pharmacy. Bring the original labeled medication container and prescription when available to help the pharmacist match the preparation. [@cdc-restricted-medications-2026] CDC identifies a trusted local doctor, the US Embassy for US travelers, or the International Society of Travel Medicine directory as possible sources of reliable pharmacy information. An apparently matching brand abroad can contain a different preparation, and substandard products can reach pharmacies. The medicines list can help the treating clinician identify the intended regimen when the packaging was lost with the medicine. These travel sources provide no product-specific missed-dose or substitution schedule.",
+      "outcome": "supported",
+      "reason": "CDC Restricted Medications, Medical travel tips. With or without the packaging, seek a reputable pharmacy and identify the intended regimen. An unfamiliar formulation or brand requires reconciliation. The chapter offers neither a product substitution nor a missed-dose instruction.",
+      "section": "S06",
+      "challenge": "Does the cited issuer support this decision, including its trigger and exceptions?",
+      "sources": [
+        {
+          "source_id": "cdc-restricted-medications-2026",
+          "passage_sha256": "86c4f77e4a0afdf33e577ad23b1427ef7179857ccd1b29c5f46c245e21511637"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "**Same medication, different carrier.** A participant asks for a letter for a prescription they use regularly. Reconcile the product and directions, check transit and destination rules, and obtain any permit. The operator then asks that participant to carry a box of the same medicine for unidentified clients. CDC advises avoiding carriage for other people outside its accompanying-family exception. The participant can decline.",
+      "outcome": "supported",
+      "reason": "CDC Medical travel tips. The carrier’s own prescription documents personal use. Changing only the intended recipient to unrelated clients triggers a distinct warning. Declining is consistent with “should be avoided.”",
+      "section": "S07",
+      "challenge": "Does the cited issuer support this decision, including its trigger and exceptions?",
+      "sources": [
+        {
+          "source_id": "cdc-restricted-medications-2026",
+          "passage_sha256": "7ea61014b647ab06c6efebef13f993729aff56e4b031f504a5402048f6998095"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "If the operator needs group stock, the expedition medic and organizers can check import and export permissions for a lawful way to transport it.",
+      "outcome": "supported",
+      "reason": "FPHC Appendix D §3. Organizers and medic check applicable rules; obtaining a lawful route for bulk carriage does not determine who may write prescriptions.",
+      "section": "S07",
+      "challenge": "Does the cited issuer support this decision, including its trigger and exceptions?",
+      "sources": [
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "3d4f9bbf3b37c6559022c753ca355fe3b348f08613fbe5e14e9ee4359b664400"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "A request to prescribe those medicines for the guide kit is a separate question. CDC advises that prescribing for guide kits intended for clients is best left to the guide company medical director. Third-party prescription use is unlawful in most jurisdictions.",
+      "outcome": "supported",
+      "reason": "CDC Emergency kits. Medical director preference is tied to prescribing for clients, not a general authorization to carry, distribute or dispense. No absolute prohibition or requirement for director control of ordinary logistics is added.",
+      "section": "S07",
+      "challenge": "Does the cited issuer support this decision, including its trigger and exceptions?",
+      "sources": [
+        {
+          "source_id": "cdc-adventure-travel-2026",
+          "passage_sha256": "3a6e1d8027e81a42781feb5b37e46e33c462f9f6c24d0e4b7e71b027c9e851ec"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "The first patient’s documentation describes personal therapy. It supplies no authority for distributing the box.",
+      "outcome": "supported",
+      "reason": "CDC Medical travel tips, including import/export license discussion. Individual medical documentation is not a third-party stock license.",
+      "section": "S07",
+      "challenge": "Does the cited issuer support this decision, including its trigger and exceptions?",
+      "sources": [
+        {
+          "source_id": "cdc-restricted-medications-2026",
+          "passage_sha256": "7ea61014b647ab06c6efebef13f993729aff56e4b031f504a5402048f6998095"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "**Same participant, different itinerary.** A traveler has written confirmation for a direct route, then a cancellation forces an overnight layover with passage through customs. Recheck the new jurisdiction before accepting the connection where practicable. If access to an essential medicine is already threatened, seek clinical assistance as well as regulatory advice.",
+      "outcome": "supported",
+      "reason": "CDC Medical travel tips and Informational resources. A new customs crossing reopens regulatory inquiry. An essential treatment gap warrants clinical help in addition to legal clarification. Neither issue is resolved by an earlier route’s approval.",
+      "section": "S07",
+      "challenge": "Does the cited issuer support this decision, including its trigger and exceptions?",
+      "sources": [
+        {
+          "source_id": "cdc-restricted-medications-2026",
+          "passage_sha256": "bb7f934fd2e4a9e291865f6e2b9cceb96757df0bd692e9a7d535182f479c31ae"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "At handoff, document what the patient actually received, the remaining supply, the next decision and who is responsible. Preserve the authority’s written response with the date and itinerary so a future expedition can verify it afresh.",
+      "outcome": "supported",
+      "reason": "FPHC Clinical governance sets the expectation of precise documentation and effective handover. CDC describes reporting delays in regulatory information. The dated record permits a future recheck, not reliance on a permanent permit.",
+      "section": "S07",
+      "challenge": "Does the cited issuer support this decision, including its trigger and exceptions?",
+      "sources": [
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "488c1163e23f26dfe7f322b1fea57de115d6e47157e02d06f95ef573480c0ec4"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "- **nhs-sps-temperature-excursions** — NHS Specialist Pharmacy Service, Managing temperature excursions",
+      "outcome": "supported",
+      "reason": "Bibliography reconciled with the five named originals: three CDC Yellow Book 2026 chapters (2025 publication), the 2019 revised Faculty guidance, and the 2024-updated SPS service guidance. No source claims replacement of a jurisdiction’s law. All eight sections, nine card actions, 16 current claims, one numeric claim and the relevant figures/tables were checked. No unresolved decision, regimen, mechanism claim, urgency tag or undisposed contract unit.",
+      "section": "S08",
+      "challenge": "Does the cited issuer support this decision, including its trigger and exceptions?",
+      "sources": [
+        {
+          "source_id": "nhs-sps-temperature-excursions",
+          "passage_sha256": "264c381e2b33758f1abae4a0bc8cf0e94eeccee76c43cd3461af83e07645df30"
+        }
+      ]
+    }
+  ],
+  "independent": [
+    {
+      "candidate_quote": "**Before crossing a border.** Map the full journey. Check the destination and each transit country where the traveler will pass through customs. Verify the exact drug, preparation, quantity and required permissions. [@cdc-restricted-medications-2026]",
+      "outcome": "supported",
+      "reason": "For a traveler clearing customs on a connecting flight with a restricted formulation, both CDC and the card call for checking that transit jurisdiction as well as the destination. Quantity, dosage form and any advance authorization can change the result.",
+      "id": "R01",
+      "sources": [
+        {
+          "source_id": "cdc-restricted-medications-2026",
+          "passage_sha256": "bb7f934fd2e4a9e291865f6e2b9cceb96757df0bd692e9a7d535182f479c31ae"
+        },
+        {
+          "source_id": "cdc-restricted-medications-2026",
+          "passage_sha256": "582e98363fd1340a199053449ff33dd00f2fb82bea1d2de1d9ef41436bb886f2"
+        },
+        {
+          "source_id": "cdc-restricted-medications-2026",
+          "passage_sha256": "aa43ae31e9f1b40125356addb41f0bd2bf4489cf752bdff27311f45dcb407d57"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Carry personal medicines in original labeled containers in hand luggage. A prescriber can provide a letter listing generic names, doses and indications when useful or required. [@cdc-restricted-medications-2026]",
+      "outcome": "supported",
+      "reason": "A traveler taking several drugs keeps the original labeled containers in carry-on luggage. A clinician can add generic names, directions and indications in a letter. CDC presents the letter as an aid, consistent with the card's conditional wording.",
+      "id": "R02",
+      "sources": [
+        {
+          "source_id": "cdc-restricted-medications-2026",
+          "passage_sha256": "a142e0699f0aa05f4d837b710b61e548295d60e098b664e04cae508043dc4668"
+        },
+        {
+          "source_id": "cdc-restricted-medications-2026",
+          "passage_sha256": "95433109171a9ac3250f87e44dc6406687af4ff9e5a1ad5b407817e6198d6586"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "If an essential medicine is prohibited and permission cannot be obtained, reconsider travel to that destination. [@cdc-restricted-medications-2026]",
+      "outcome": "supported",
+      "reason": "If an essential drug is prohibited and permission is unavailable, both prompt reconsideration of the destination while leaving the ultimate travel decision open.",
+      "id": "R03",
+      "sources": [
+        {
+          "source_id": "cdc-restricted-medications-2026",
+          "passage_sha256": "c2c1ca6816d6fb82e174bad37ae881fa823b44dac82d0210f4e72407bf7dab53"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Avoid mailing personal medicines to the destination or transporting them for people other than accompanying family members. These actions are often illegal and may require an import or export license. [@cdc-restricted-medications-2026]",
+      "outcome": "supported",
+      "reason": "Someone asked to mail a replacement prescription or carry it for an unrelated teammate should avoid doing so. CDC qualifies the law by jurisdiction, notes the licensing issue, and expressly distinguishes accompanying family for personal transport.",
+      "id": "R04",
+      "sources": [
+        {
+          "source_id": "cdc-restricted-medications-2026",
+          "passage_sha256": "7ea61014b647ab06c6efebef13f993729aff56e4b031f504a5402048f6998095"
+        },
+        {
+          "source_id": "cdc-restricted-medications-2026",
+          "passage_sha256": "3fc2b7bbbd727161a02ba8c8a7aa7869de54b4d0669df851f61133871659839d"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "**Group medicines before departure.** CDC advises that prescribing for guide kits intended for clients is best left to the guide company medical director. Third-party prescription use is unlawful in most jurisdictions. [@cdc-adventure-travel-2026]",
+      "outcome": "supported",
+      "reason": "A travel prescriber asked to supply medication for a guide to give unnamed clients is directed toward the guide company's medical director. Both texts retain the qualified recommendation and the most-jurisdictions caveat. Neither supplies a license for third-party use.",
+      "id": "R05",
+      "sources": [
+        {
+          "source_id": "cdc-adventure-travel-2026",
+          "passage_sha256": "3a6e1d8027e81a42781feb5b37e46e33c462f9f6c24d0e4b7e71b027c9e851ec"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Check import and export restrictions, assign custody, secure group stock and keep a labeled inventory. Regularly check stock levels, damage and expiry throughout the expedition. [@fphc-wilderness-medical-provision-2019]",
+      "outcome": "supported",
+      "reason": "A group kit going abroad needs accountable provision, country-specific import/export checks, secure storage, labels and ongoing stock, expiry and damage checks. A relief medic finding expired or damaged supplies would identify them under either text.",
+      "id": "R06",
+      "sources": [
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "6a57bf488e98f4996761b2a756371b7f42d66e538ec39a4f02633b9adf3c2ef3"
+        },
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "21a9086350f7feefba3d2638f34a18c96292abaee88aac63ce87d555d06ecf6d"
+        },
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "c5529246e3314a5d0bc71b2148c88048bcb9a8d1cb59d30e13f1431cc76be94d"
+        },
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "ed6d20e88e1ab1f1ec35bdca37b7549c1e73eb2fb926240e65eb96e2ae73f752"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Before departure the expedition medic reviews medicines and allergies against proposed stock. Providers must be competent to give each drug and recognize and treat complications promptly. [@fphc-wilderness-medical-provision-2019]",
+      "outcome": "supported",
+      "reason": "For a participant taking an interacting medicine, the medic reviews personal medicines and allergies while selecting stock. The provider responsible for a drug must be able to give it appropriately and recognize and manage complications in time.",
+      "id": "R07",
+      "sources": [
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "2f927d16423e6c0e1e176fed5cda21bb143faf057c7e4a1dde57029c5f4f83b7"
+        },
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "090f1506b5fa126a0f5df563ec8bb510f8bb18f2cb7319205c2f9a140baf4e5b"
+        },
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "d15808f569653fb2815c4a463f0820d9e496b836e06d6486315ae0b3539de0c2"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "**During the journey.** For a refill abroad, seek a reliable pharmacy. Bring the original labeled medication container and prescription when available to help the pharmacist match the preparation. [@cdc-restricted-medications-2026]",
+      "outcome": "supported",
+      "reason": "A traveler who loses the package can still seek a reliable pharmacy. CDC describes the container and prescription as aids to matching the preparation. Neither text makes possession of both a prerequisite to seeking a refill.",
+      "id": "R08",
+      "sources": [
+        {
+          "source_id": "cdc-restricted-medications-2026",
+          "passage_sha256": "f6ae5e77d1a4c383e62b9e05f07ac9972df47feda08fee526f4cfcd242c209d5"
+        },
+        {
+          "source_id": "cdc-restricted-medications-2026",
+          "passage_sha256": "86c4f77e4a0afdf33e577ad23b1427ef7179857ccd1b29c5f46c245e21511637"
+        },
+        {
+          "source_id": "cdc-restricted-medications-2026",
+          "passage_sha256": "4bb500f56691217448986f05738a42f764f9bf09360e4a661d26377b4bbd3ec7"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Each participant carries a personal kit including regular medicines. Plan carriage and access for everyone if the group divides. [@fphc-wilderness-medical-provision-2019]",
+      "outcome": "supported",
+      "reason": "A climber leaving base camp with a different party carries their regular medicines and has planned access to care and supplies away from the medic. The Faculty specifies a personal kit on the individual and planning for split groups.",
+      "id": "R09",
+      "sources": [
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "bce85309d0c094f469c9fe4626d12b0065b5973dc3f395fd1d97d2a5e5b75299"
+        },
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "8f377c82a3771db5146b367efd83266c331078df281846920f69e17e0a60f8e8"
+        },
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "d96d8c7890b1ea710494e56f0deee07c15b2eb405952a73c903c055cfabaf727"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "When taking the medicine history, ask to see the packages if available. When they are missing, a reliable medication list can help establish what the traveler takes. [@cdc-restricted-medications-2026]",
+      "outcome": "supported",
+      "reason": "A patient who arrives without packaging can have their regimen reconciled from a reliable list. CDC supports access to a medical summary and the identifying value of original containers. Asking to see available packaging is a practical aid and does not make it a prerequisite for care.",
+      "id": "R10",
+      "sources": [
+        {
+          "source_id": "cdc-restricted-medications-2026",
+          "passage_sha256": "c16c9b363b21d316193af91109a1bc30b23fabcdfb0df74faaa4b98e8b81ab10"
+        },
+        {
+          "source_id": "cdc-restricted-medications-2026",
+          "passage_sha256": "4bb500f56691217448986f05738a42f764f9bf09360e4a661d26377b4bbd3ec7"
+        },
+        {
+          "source_id": "cdc-travel-health-kits-2026",
+          "passage_sha256": "b1f4607e467cb645ea167950cfae921e32f564be8ad2f53596fed2dd285ea52f"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Record the active ingredient, route, preparation, strength, current directions, indication and prescriber. Include products taken intermittently and those bought without a prescription. A commonplace decongestant, sedative, stimulant or cannabinoid may create a customs problem even when prescribed or sold lawfully at home. Needles, syringes and injection devices deserve their own line on the list. A note explaining their medical use may help at screening. [@cdc-restricted-medications-2026]",
+      "outcome": "supported",
+      "reason": "For an injectable or an intermittently used OTC decongestant, identifying the actual drug, preparation and devices can change clearance and continuity planning. A medical-use note is optional advice in CDC. The expanded inventory fields implement identification and do not grant transport permission.",
+      "id": "R11",
+      "sources": [
+        {
+          "source_id": "cdc-restricted-medications-2026",
+          "passage_sha256": "95433109171a9ac3250f87e44dc6406687af4ff9e5a1ad5b407817e6198d6586"
+        },
+        {
+          "source_id": "cdc-restricted-medications-2026",
+          "passage_sha256": "e3387c10ea6fb56221679468c34a6e3adad5db044fba3da5884d928da6d34898"
+        },
+        {
+          "source_id": "cdc-restricted-medications-2026",
+          "passage_sha256": "4ac06e00c1fb70ca15c00afcd064ad0627ba74acb62b6daebe886d60f1ca9364"
+        },
+        {
+          "source_id": "cdc-restricted-medications-2026",
+          "passage_sha256": "47b4c652f08da06ab9203a7c3f1badb4a2e1feb4c633c627f4c910af7315c574"
+        },
+        {
+          "source_id": "cdc-travel-health-kits-2026",
+          "passage_sha256": "b1f4607e467cb645ea167950cfae921e32f564be8ad2f53596fed2dd285ea52f"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Put the inventory beside the itinerary. An overnight connection that involves collecting bags and entering a country adds a jurisdiction to the plan. Separate the questions that a border official and a clinician have to answer. The traveler needs lawful authority to possess and carry a particular preparation in the proposed quantity. The clinician needs a way to sustain effective treatment over the whole trip, including foreseeable delays. More medication can protect against a missed connection while taking the traveler over a permitted personal allowance. Resolve both questions before buying a larger supply. [@cdc-restricted-medications-2026] [@cdc-travel-health-kits-2026]",
+      "outcome": "supported",
+      "reason": "A delay may justify a reserve of regular treatment, but a larger supply may exceed an allowance. CDC supports maintaining chronic therapy and checking legal quantities in every relevant jurisdiction. No fixed reserve or universal quantity is prescribed here.",
+      "id": "R12",
+      "sources": [
+        {
+          "source_id": "cdc-restricted-medications-2026",
+          "passage_sha256": "bb7f934fd2e4a9e291865f6e2b9cceb96757df0bd692e9a7d535182f479c31ae"
+        },
+        {
+          "source_id": "cdc-restricted-medications-2026",
+          "passage_sha256": "582e98363fd1340a199053449ff33dd00f2fb82bea1d2de1d9ef41436bb886f2"
+        },
+        {
+          "source_id": "cdc-travel-health-kits-2026",
+          "passage_sha256": "31b20dae865d6ef3d98bbf63f14b6e7ddf01af2223562692a09d5ac6197ea302"
+        },
+        {
+          "source_id": "cdc-travel-health-kits-2026",
+          "passage_sha256": "c1a3ad693e1c1fb457612ba927875a81d06f795d0a31af947358c44a6be46cae"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "The International Narcotics Control Board collects information on personal carriage of narcotic and psychotropic medicines. Its coverage depends on country submissions, which may be out of date. Use it to identify requirements and the competent authority. Confirm uncertain cases with the destination’s embassy, consulate or relevant medicines authority. Ask about the particular active ingredient and dosage form, how much is allowed, whether authorization must precede arrival, and who issues or endorses the document. Keep the reply with the itinerary. A national list confined to controlled substances cannot settle the status of every medicine. [@cdc-restricted-medications-2026]",
+      "outcome": "supported",
+      "reason": "For a medicine missing from the INCB list, the traveler checks the appropriate national authority for the particular formulation, quantity and paperwork. CDC describes incomplete subject coverage, delays in national submissions and multiple official sources. Retaining a reply does not convert it into permission.",
+      "id": "R13",
+      "sources": [
+        {
+          "source_id": "cdc-restricted-medications-2026",
+          "passage_sha256": "034741eb98fdb63ceb77600f83b077834d3c56067d8f91ab10702a8d5364da87"
+        },
+        {
+          "source_id": "cdc-restricted-medications-2026",
+          "passage_sha256": "e3b96f24b6c576a97d53ca7f3f0974ec53da0c41aa302252877bd309210b1370"
+        },
+        {
+          "source_id": "cdc-restricted-medications-2026",
+          "passage_sha256": "5ade256a90bf3e08ccd5281e648a070d0514c994335444c74dc6bf82a47ab55a"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Three documents do different jobs. A pharmacy label identifies the product and its intended patient. A prescriber’s letter explains why that patient needs it. A permit records permission from the authority responsible when the jurisdiction requires one. A traveler presenting the first two can still lack the third. If the itinerary or amount changes, revisit the answer. A reasonable planning decision is to reroute, postpone, or discuss a clinically appropriate alternative with the treating prescriber when lawful continuity cannot be arranged. A border officer or an expedition guide should not be put in the position of choosing a replacement treatment. [@cdc-restricted-medications-2026]",
+      "outcome": "supported",
+      "reason": "A labeled drug and explanatory letter may be insufficient when a destination requires its own certificate. If authorization cannot be obtained, rerouting, postponing, or discussing a clinically appropriate alternative are planning options that preserve CDC's discretion to reconsider travel.",
+      "id": "R14",
+      "sources": [
+        {
+          "source_id": "cdc-restricted-medications-2026",
+          "passage_sha256": "95433109171a9ac3250f87e44dc6406687af4ff9e5a1ad5b407817e6198d6586"
+        },
+        {
+          "source_id": "cdc-restricted-medications-2026",
+          "passage_sha256": "800daabc12d2ee1b31f4c85faaa880ffb9376ec73d3f3df92825f9cdb7e85ebf"
+        },
+        {
+          "source_id": "cdc-restricted-medications-2026",
+          "passage_sha256": "c2c1ca6816d6fb82e174bad37ae881fa823b44dac82d0210f4e72407bf7dab53"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "A traveler carrying prescribed rescue medication for their own condition and a leader carrying identical packs to give to clients present different questions. Document who owns the stock, who will carry it over each border, who may administer or supply it in country, and what clinical support that person can reach. Home-country licensure, a letter listing stock and a participant’s named prescription answer different parts of that inquiry. The expedition medic and organizers should establish lawful carriage, custody and supply arrangements for the group stock. CDC advises that prescribing for guide kits intended for clients is best left to the guide company medical director. Third-party prescription use is unlawful in most jurisdictions. [@cdc-adventure-travel-2026]",
+      "outcome": "supported",
+      "reason": "For a leader carrying rescue drugs for clients, the Faculty supports organizing kit provision and checking movement restrictions, CDC Travel distinguishes personal transport, and CDC Adventure separately directs guide-kit prescribing toward the company's medical director. No authority is selected to override another.",
+      "id": "R15",
+      "sources": [
+        {
+          "source_id": "cdc-adventure-travel-2026",
+          "passage_sha256": "3a6e1d8027e81a42781feb5b37e46e33c462f9f6c24d0e4b7e71b027c9e851ec"
+        },
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "3d4f9bbf3b37c6559022c753ca355fe3b348f08613fbe5e14e9ee4359b664400"
+        },
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "564a429f2832a5ee586da8d12f48a7ae6d85edeb2de3508eb4acb1c526ea416e"
+        },
+        {
+          "source_id": "cdc-restricted-medications-2026",
+          "passage_sha256": "7ea61014b647ab06c6efebef13f993729aff56e4b031f504a5402048f6998095"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Avoid mailing personal medicines to the destination or transporting them for people other than accompanying family members. These actions are often illegal and may require an import or export license. [@cdc-restricted-medications-2026] The accompanying-family wording describes CDC’s transport warning. It does not confer a personal allowance or override the laws of a transit or destination country. [@cdc-adventure-travel-2026] [@cdc-restricted-medications-2026] [@fphc-wilderness-medical-provision-2019]",
+      "outcome": "supported",
+      "reason": "An accompanying family member falls outside CDC's warning against carrying for other people but remains subject to applicable national rules. A co-traveler's prescription does not establish permission to carry whatever quantity is proposed or to mail it.",
+      "id": "R16",
+      "sources": [
+        {
+          "source_id": "cdc-restricted-medications-2026",
+          "passage_sha256": "7a793f85a8e6ef936b9923c9e4ee3c9b12189f5ed7e7c035534775c310da791b"
+        },
+        {
+          "source_id": "cdc-restricted-medications-2026",
+          "passage_sha256": "3fc2b7bbbd727161a02ba8c8a7aa7869de54b4d0669df851f61133871659839d"
+        },
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "3d4f9bbf3b37c6559022c753ca355fe3b348f08613fbe5e14e9ee4359b664400"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Build the formulary against the route, illness patterns, provider skills and time to care. A drug the team cannot prepare, monitor or use within its authority adds weight without delivering its intended capability.",
+      "outcome": "supported",
+      "reason": "A group days from care chooses a kit for local hazards, time to assistance and actual provider capabilities. The Faculty and CDC both support adapting contents to the team and itinerary, without granting authorization to use any particular drug.",
+      "id": "R17",
+      "sources": [
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "99dce6a1d9eab0cf756f30d60aa25b8d43fec86226f20421a907d7feae33d66a"
+        },
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "085758d91deaa441afb84f811f076de1db674f554ae03a312cf6cd3cf0cd5365"
+        },
+        {
+          "source_id": "cdc-travel-health-kits-2026",
+          "passage_sha256": "ae827bc877b5015455aca3a44a52ad0676b3865bd9068dc5e481ea07b36c26b5"
+        },
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "2f927d16423e6c0e1e176fed5cda21bb143faf057c7e4a1dde57029c5f4f83b7"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "The medic needs to know indications, contraindications, interactions and adverse effects. Ensure access to a drug reference and carry supplies for administration, including correct diluent when required. [@fphc-wilderness-medical-provision-2019] For an injectable, distinguish a ready-to-use preparation from one that needs reconstitution.",
+      "outcome": "supported",
+      "reason": "A medic considering a preparation requiring reconstitution checks a drug reference and brings the appropriate diluent and administration supplies. The Faculty requires knowledge of effects, ability to administer safely, recognition of complications and interaction checks. Its example is route-specific, so the chapter correctly avoids a universal diluent rule.",
+      "id": "R18",
+      "sources": [
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "2f927d16423e6c0e1e176fed5cda21bb143faf057c7e4a1dde57029c5f4f83b7"
+        },
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "ec9f3262bf8545a420dc5c486e444eacb48b1dc11a9aa95a6c6f5ef1d9e8106c"
+        },
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "9dbaa469608ccd96493d45e6e975647ca03cf185257582f81e457f081c4fd9a4"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Check import and export restrictions, assign custody, secure group stock and keep a labeled inventory. Regularly check stock levels, damage and expiry throughout the expedition. [@fphc-wilderness-medical-provision-2019] Keep stock accessible to its authorized provider. Keep personal medication identifiable when several participants use the same product. Document issues and handovers so a relief medic can reconcile what remains against the list. These are applications of the Faculty’s guidance on governance and kit management. [@fphc-wilderness-medical-provision-2019]",
+      "outcome": "supported",
+      "reason": "A handover of similarly labeled personal and group supplies requires an intelligible inventory and a record of stock issued. The Faculty supports secure custody, regular inspection and records. CDC's original-container advice supports identifying personal supplies. The chapter explicitly labels the detailed handover practice as an application.",
+      "id": "R19",
+      "sources": [
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "6a57bf488e98f4996761b2a756371b7f42d66e538ec39a4f02633b9adf3c2ef3"
+        },
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "21a9086350f7feefba3d2638f34a18c96292abaee88aac63ce87d555d06ecf6d"
+        },
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "c5529246e3314a5d0bc71b2148c88048bcb9a8d1cb59d30e13f1431cc76be94d"
+        },
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "a7fd3912965cb7e661546bc063df122870fcaba317040d4bbdbbeaa1efd8dd23"
+        },
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "eccad2591c38d094c464629e64539f2bb552af12bd70f3183981a403e722a185"
+        },
+        {
+          "source_id": "cdc-restricted-medications-2026",
+          "passage_sha256": "af88611b0d0e0263f40ea32b144c105d881a0b16e4a13743e8fd735495290c37"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Protect personal medicines and first aid supplies in an accessible, durable, water-resistant container. [@cdc-travel-health-kits-2026] Each participant carries a personal kit including regular medicines. Plan carriage and access for everyone if the group divides. [@fphc-wilderness-medical-provision-2019] Identify who will have access to essential treatment during a transfer, a planned split or an unplanned night away from the base cache.",
+      "outcome": "supported",
+      "reason": "When a party splits overnight, each person retains regular treatment in an accessible personal kit. CDC supports durable water-resistant storage. The Faculty separately calls for personal carriage and planning for teams separated from the lead medic.",
+      "id": "R20",
+      "sources": [
+        {
+          "source_id": "cdc-travel-health-kits-2026",
+          "passage_sha256": "6871d90a6e09d024062f85cef25d13773c66a5c7e684e49f770814b902d7ddf6"
+        },
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "bce85309d0c094f469c9fe4626d12b0065b5973dc3f395fd1d97d2a5e5b75299"
+        },
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "8f377c82a3771db5146b367efd83266c331078df281846920f69e17e0a60f8e8"
+        },
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "d96d8c7890b1ea710494e56f0deee07c15b2eb405952a73c903c055cfabaf727"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Check the storage directions for the actual product before assigning it to a pack or vehicle. An insulated bag alone says little about its temperature over a long carry.",
+      "outcome": "supported",
+      "reason": "A medic assigning a temperature-sensitive brand to an insulated pack checks its specific storage directions. An insulated container by itself does not establish the temperatures reached. SPS bases assessment on the correct brand and exposure history.",
+      "id": "R21",
+      "sources": [
+        {
+          "source_id": "nhs-sps-temperature-excursions",
+          "passage_sha256": "2d1a2cbe65e9f838cdaa549e1c33951c28db51a6f9840bb10fadcb3fe9ad7800"
+        },
+        {
+          "source_id": "nhs-sps-temperature-excursions",
+          "passage_sha256": "8254bf22030c2dc9563c974a101c0ee544197099adde3bcf77f081ea398fd5f7"
+        },
+        {
+          "source_id": "nhs-sps-temperature-excursions",
+          "passage_sha256": "173390a01aa9a04fe19afbe9c8707681a0e0e9e25644087472e0bdf7ff00cd0d"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Correct the storage problem. Quarantine affected stock in appropriate storage with a “DO NOT USE” label. Assess excursion significance under the applicable storage and regulatory conditions. [@nhs-sps-temperature-excursions] This NHS guidance addresses stock managed by a service.",
+      "outcome": "supported",
+      "reason": "For service stock exposed in a faulty refrigerator, rectify the cause, segregate stock with a DO NOT USE label and assess it under its proper category and regulatory conditions. SPS permits labeling the door if the whole unit is quarantined. The chapter does not demand individual stickers or automatic disposal.",
+      "id": "R22",
+      "sources": [
+        {
+          "source_id": "nhs-sps-temperature-excursions",
+          "passage_sha256": "30ed73c98920dd5f67542df368db9b32a3b828dc21e71a361c60ab12a23e8bf5"
+        },
+        {
+          "source_id": "nhs-sps-temperature-excursions",
+          "passage_sha256": "dbfab67d5c43cbad5e63f0e077276a3f9c277e3b5ee2d64f187b791b97872d20"
+        },
+        {
+          "source_id": "nhs-sps-temperature-excursions",
+          "passage_sha256": "26b581e26ed5331f7062ab384b7396120b2a2012efc9d6e6cc983d5e7d909d4c"
+        },
+        {
+          "source_id": "nhs-sps-temperature-excursions",
+          "passage_sha256": "f8a8fc66b7880057d633545b571512dd5308bb0040c47f31934f0a34481f4bf0"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Record duration and temperature extremes. NHS SPS gives an ambient-storage example in which a brief peak can be disregarded after assessment of the mean kinetic temperature. That example concerns assessment of significance and does not waive applicable regulatory or local reporting requirements. A routine arithmetic average is not a mean kinetic temperature. Evaluate excursions under the applicable storage category.",
+      "outcome": "supported",
+      "reason": "For an ambient-area afternoon peak, SPS illustrates how an acceptable whole-day MKT can establish that the excursion is insignificant. The chapter limits this to an ambient example, distinguishes MKT from an ordinary average, and preserves applicable regulatory duties and local incident documentation. It gives no automatic clearance from a brief peak alone.",
+      "id": "R23",
+      "sources": [
+        {
+          "source_id": "nhs-sps-temperature-excursions",
+          "passage_sha256": "fd66c04e8d9249bf6b28791f5ae37c754a30e0e352ec0f4be9988965ca1d975b"
+        },
+        {
+          "source_id": "nhs-sps-temperature-excursions",
+          "passage_sha256": "f8a8fc66b7880057d633545b571512dd5308bb0040c47f31934f0a34481f4bf0"
+        },
+        {
+          "source_id": "nhs-sps-temperature-excursions",
+          "passage_sha256": "71337a544b39670090129c61c64011d0b234bf844d92b719b7344c4b9861adb2"
+        },
+        {
+          "source_id": "nhs-sps-temperature-excursions",
+          "passage_sha256": "c9275ab2552657c4b3f5585a13f9928af2ae2cf879154c942f035c5973caf6f2"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Evaluate excursions under the applicable storage category. Fully investigate every refrigerator excursion below 2°C.",
+      "outcome": "supported",
+      "reason": "A brief refrigerator reading below 2°C triggers full investigation under both texts. SPS's separate short-duration discussion for warming above 8°C cannot clear a below-2°C event.",
+      "id": "R24",
+      "sources": [
+        {
+          "source_id": "nhs-sps-temperature-excursions",
+          "passage_sha256": "123cf5bddaca73e36409ca85bfad1ea89e4aae974e948673c72b57478d5a5d5a"
+        },
+        {
+          "source_id": "nhs-sps-temperature-excursions",
+          "passage_sha256": "60c21585d9bfd3b4801879e4b14b722b0f840b41140ef74b5b28470ca7b3cec1"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Evaluate excursions under the applicable storage category. Fully investigate every refrigerator excursion below 2°C. All freezer excursions are potentially significant; seek expert advice if necessary. [@nhs-sps-temperature-excursions]",
+      "outcome": "supported",
+      "reason": "For a freezer excursion, both treat all events as potentially significant and leave the need for expert advice to the circumstances. The distinct refrigerator threshold does not apply to freezer stock.",
+      "id": "R25",
+      "sources": [
+        {
+          "source_id": "nhs-sps-temperature-excursions",
+          "passage_sha256": "55a3ebd6eafb49c1de8d8ef247b0fdaaeacd61c1d88513aa33a0281da25e3ba4"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "When exposure details are unknown, use a worst-case estimate. For a min/max recorder assume the excursion began just after its last reset unless evidence indicates otherwise. [@nhs-sps-temperature-excursions]",
+      "outcome": "supported",
+      "reason": "If a min/max recorder was reset yesterday, assume the excursion began just after yesterday's reset unless contrary evidence narrows the period. A continuous logger can provide that evidence. Neither text equates the moment of discovery with onset.",
+      "id": "R26",
+      "sources": [
+        {
+          "source_id": "nhs-sps-temperature-excursions",
+          "passage_sha256": "c5aee583f669c394cf58ea39a66fa553c9a8322d9ed1b09af15991546f422c26"
+        },
+        {
+          "source_id": "nhs-sps-temperature-excursions",
+          "passage_sha256": "3a8c32ac5ae0547a577d90d5da47759eaa4cf0cbe6f99652c4b2c87d971d331f"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For ambient stock transfer to a more suitable location if possible.",
+      "outcome": "supported",
+      "reason": "For stock normally held at ambient temperature in an overheated room, transfer to a better area if possible. SPS leaves open pharmacist-advised refrigeration of selected products, which the chapter's later instruction against automatic refrigeration also permits.",
+      "id": "R27",
+      "sources": [
+        {
+          "source_id": "nhs-sps-temperature-excursions",
+          "passage_sha256": "663ba8c35e237df1caf8eaeec32d227de73be2a24e35285afd0e068c202194f0"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Usually return refrigerated medicines to a functioning refrigerator unless specific information, including advice for the product from its manufacturer, directs otherwise.",
+      "outcome": "supported",
+      "reason": "A refrigerator failure usually calls for transfer to working refrigerated storage. Both retain the exception for specific contrary information. The chapter's wording includes manufacturer advice without making it the exclusive source or requiring the failed unit to be reused.",
+      "id": "R28",
+      "sources": [
+        {
+          "source_id": "nhs-sps-temperature-excursions",
+          "passage_sha256": "d068a5db0425bb0488994cf239f29f363bf014f7dfae3e514b05bbdc21369bcc"
+        },
+        {
+          "source_id": "nhs-sps-temperature-excursions",
+          "passage_sha256": "51c41e5b4b0aad145ccfbc994e0919c9879401872bf3c6b3a21a14dd0991a378"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Keep frozen stock frozen; if the only freezer fails, keep it closed to conserve cold while the incident is managed.",
+      "outcome": "supported",
+      "reason": "When the only freezer fails, leave stock inside and keep the door shut to conserve cold while managing the incident. The appropriate response changes if another working freezer is available.",
+      "id": "R29",
+      "sources": [
+        {
+          "source_id": "nhs-sps-temperature-excursions",
+          "passage_sha256": "68a2431ddcd70fee97659d581163950bc91e99c0c3650219c7158976f59fba4c"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Do not automatically refrigerate medicines labeled for room temperature.",
+      "outcome": "supported",
+      "reason": "A traveler managing ambient stock should not move every room-temperature product into the refrigerator. SPS allows pharmacist-advised refrigeration of selected products when no cool area exists. The word ‘automatically’ preserves that option.",
+      "id": "R30",
+      "sources": [
+        {
+          "source_id": "nhs-sps-temperature-excursions",
+          "passage_sha256": "663ba8c35e237df1caf8eaeec32d227de73be2a24e35285afd0e068c202194f0"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Record the generic and brand names, formulation, manufacturer, quantity, prior excursions and, where needed for the assessment, batch and expiry. Use the product information and, if needed, stability data from the manufacturer or a medicines information service.",
+      "outcome": "supported",
+      "reason": "For deciding stability, identify the brand, form, manufacturer, amount, prior exposure and, when needed at this stage, batch and expiry. Consult brand-specific information and further stability expertise as needed. Conditional collection for stability assessment is distinct from later local incident documentation of affected batch numbers.",
+      "id": "R31",
+      "sources": [
+        {
+          "source_id": "nhs-sps-temperature-excursions",
+          "passage_sha256": "266c5975ee60eb494396d1451c4cbdcc48d319774c4c4db514f146c11de800d5"
+        },
+        {
+          "source_id": "nhs-sps-temperature-excursions",
+          "passage_sha256": "8254bf22030c2dc9563c974a101c0ee544197099adde3bcf77f081ea398fd5f7"
+        },
+        {
+          "source_id": "nhs-sps-temperature-excursions",
+          "passage_sha256": "3bf94c11d08300167bba1c1a32dc6c5465e95c717fac06849f4954222387002d"
+        },
+        {
+          "source_id": "nhs-sps-temperature-excursions",
+          "passage_sha256": "ee9541d39356079132f1eff5bf87e401b3b5dffc0da1ec76757933e39f612bb0"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Stock assessed as unaffected may be used. Document the incident and take steps to prevent recurrence.",
+      "outcome": "supported",
+      "reason": "The service can release stock judged unaffected after assessment while documenting the incident and taking steps to prevent recurrence. An unaffected finding authorizes this disposition for that stock only.",
+      "id": "R32",
+      "sources": [
+        {
+          "source_id": "nhs-sps-temperature-excursions",
+          "passage_sha256": "382da638863bb5249defb6db0a20034adf2c44c7121a23fdda02c6359179df23"
+        },
+        {
+          "source_id": "nhs-sps-temperature-excursions",
+          "passage_sha256": "c9275ab2552657c4b3f5585a13f9928af2ae2cf879154c942f035c5973caf6f2"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Assess affected stock for reduced efficacy, toxicity, remaining shelf life and harm from withholding. If shortening expiry, follow local policy, obscure the original expiry and keep the batch number visible. [@nhs-sps-temperature-excursions]",
+      "outcome": "supported",
+      "reason": "If exposed stock is the only available supply, include the effect of withholding alongside reduced efficacy, toxicity and remaining shelf life. Shortened expiry is one possible mitigation. When chosen, local policy applies, the original expiry is obscured and the batch remains visible.",
+      "id": "R33",
+      "sources": [
+        {
+          "source_id": "nhs-sps-temperature-excursions",
+          "passage_sha256": "69790a81f6dcffa4ec2506969261873ae3b65fa4cfa8ef77423514ca256f2e01"
+        },
+        {
+          "source_id": "nhs-sps-temperature-excursions",
+          "passage_sha256": "c223a677a3b03af798b880acc08edb954cf861486edc218b230d647d81b833fb"
+        },
+        {
+          "source_id": "nhs-sps-temperature-excursions",
+          "passage_sha256": "7a7590acb1c593c861915b5da461c5f3fec70751bd0d7bb51e84b9f6211c7ff9"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "With affected stock, communicate any monitoring needed to the treating clinician and receiving team.",
+      "outcome": "supported",
+      "reason": "If affected stock remains usable subject to additional monitoring, that condition must reach those treating the patient. SPS identifies the monitoring option and the Faculty supports effective clinical handover. The wording calls for only such monitoring as the individual assessment identifies.",
+      "id": "R34",
+      "sources": [
+        {
+          "source_id": "nhs-sps-temperature-excursions",
+          "passage_sha256": "e4021fb34dd43a477ef28369dd4f721bc035d345cb7086cffba6df60fb2c1937"
+        },
+        {
+          "source_id": "nhs-sps-temperature-excursions",
+          "passage_sha256": "c223a677a3b03af798b880acc08edb954cf861486edc218b230d647d81b833fb"
+        },
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "eccad2591c38d094c464629e64539f2bb552af12bd70f3183981a403e722a185"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For stock judged unsuitable, record the removal through stock control and remove it from storage for appropriate disposal. Order replacement stock if necessary.",
+      "outcome": "supported",
+      "reason": "An unsuitable product is recorded out of pharmacy stock and removed for appropriate disposal, with replacement ordered when necessary. Both tie destruction to a decision of unsuitability.",
+      "id": "R35",
+      "sources": [
+        {
+          "source_id": "nhs-sps-temperature-excursions",
+          "passage_sha256": "7805b00ad9bd3037541e78ccb10900cd0803ad5748c75e41d8176da504d9712e"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Seek additional advice when the evidence is insufficient to decide.",
+      "outcome": "supported",
+      "reason": "If stability data cannot answer whether a product can be used, SPS's information-gathering guidance directs the service to medicines advice and its decision section allows a range of expert and clinical contacts. No obligatory named approver is introduced.",
+      "id": "R36",
+      "sources": [
+        {
+          "source_id": "nhs-sps-temperature-excursions",
+          "passage_sha256": "ee9541d39356079132f1eff5bf87e401b3b5dffc0da1ec76757933e39f612bb0"
+        },
+        {
+          "source_id": "nhs-sps-temperature-excursions",
+          "passage_sha256": "057709be3a503a6e18581004758711984a173dc5d6bedf0cb7a2f7f2aab30f20"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Document every stock excursion locally. Record your identity, timing and extent, affected medicines and batch numbers, advice and who gave it, and preventive actions. Follow the local adverse incident reporting procedure. [@nhs-sps-temperature-excursions]",
+      "outcome": "supported",
+      "reason": "Even a minor event judged insignificant for product stability is documented locally. Identity, time and extent, affected drugs and batches, advice and adviser, and prevention measures match SPS's minimum record. Local adverse incident procedure applies. Requirements for NHS immunisation programme incidents are additional and the text preserves applicable reporting duties.",
+      "id": "R37",
+      "sources": [
+        {
+          "source_id": "nhs-sps-temperature-excursions",
+          "passage_sha256": "6e6cae7128643438b54a7a0ed86849aec64ad92892ec28cf307cd09f3e10a7ea"
+        },
+        {
+          "source_id": "nhs-sps-temperature-excursions",
+          "passage_sha256": "616d606a1c9781f05476c13561e4c169f0e2902075c897a0018f8205695e9530"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Record the disposition, including any revised shelf life, and the reason for it. This process supplies no generic permission to administer a particular temperature-exposed product. [@nhs-sps-temperature-excursions]",
+      "outcome": "supported",
+      "reason": "The recorded decision can be release, revised shelf life, use subject to monitoring or discard. Product-specific findings govern, so recording one release does not authorize administering a different exposed medicine.",
+      "id": "R38",
+      "sources": [
+        {
+          "source_id": "nhs-sps-temperature-excursions",
+          "passage_sha256": "349289d34e158c36faaebcb98d01e6450fdf6c5ccf28ac8ca7fc06b8199ee96f"
+        },
+        {
+          "source_id": "nhs-sps-temperature-excursions",
+          "passage_sha256": "845f8208cd02e18eb6910a1d566ce6a61220acbbf15d3a6ac0e571259bf54591"
+        },
+        {
+          "source_id": "nhs-sps-temperature-excursions",
+          "passage_sha256": "7a7590acb1c593c861915b5da461c5f3fec70751bd0d7bb51e84b9f6211c7ff9"
+        },
+        {
+          "source_id": "nhs-sps-temperature-excursions",
+          "passage_sha256": "ba94b138562c6bf4d432b8c10cfd53cdf25e82d569e08419a8764c523c67ae1d"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "If a personal supply is lost, the refill pathway starts with the actual drug and formulation. For a refill abroad, seek a reliable pharmacy. Bring the original labeled medication container and prescription when available to help the pharmacist match the preparation. [@cdc-restricted-medications-2026] CDC identifies a trusted local doctor, the US Embassy for US travelers, or the International Society of Travel Medicine directory as possible sources of reliable pharmacy information. An apparently matching brand abroad can contain a different preparation, and substandard products can reach pharmacies. The medicines list can help the treating clinician identify the intended regimen when the packaging was lost with the medicine. These travel sources provide no product-specific missed-dose or substitution schedule. [@cdc-restricted-medications-2026]",
+      "outcome": "supported",
+      "reason": "A traveler whose packaging was lost can use a reliable medication list and contact a trusted source for local pharmacy advice. CDC treats original documents as matching aids, warns about differing preparations and counterfeit products, and gives no missed-dose or substitution regimen.",
+      "id": "R39",
+      "sources": [
+        {
+          "source_id": "cdc-restricted-medications-2026",
+          "passage_sha256": "c16c9b363b21d316193af91109a1bc30b23fabcdfb0df74faaa4b98e8b81ab10"
+        },
+        {
+          "source_id": "cdc-restricted-medications-2026",
+          "passage_sha256": "f6ae5e77d1a4c383e62b9e05f07ac9972df47feda08fee526f4cfcd242c209d5"
+        },
+        {
+          "source_id": "cdc-restricted-medications-2026",
+          "passage_sha256": "86c4f77e4a0afdf33e577ad23b1427ef7179857ccd1b29c5f46c245e21511637"
+        },
+        {
+          "source_id": "cdc-restricted-medications-2026",
+          "passage_sha256": "f6096e98288c1ac881fdd0105956ad8d0204b22a2319f918d7482547d9aa9a9f"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "**Same medication, different carrier.** A participant asks for a letter for a prescription they use regularly. Reconcile the product and directions, check transit and destination rules, and obtain any permit. The operator then asks that participant to carry a box of the same medicine for unidentified clients. CDC advises avoiding carriage for other people outside its accompanying-family exception. The participant can decline. If the operator needs group stock, the expedition medic and organizers can check import and export permissions for a lawful way to transport it. A request to prescribe those medicines for the guide kit is a separate question. CDC advises that prescribing for guide kits intended for clients is best left to the guide company medical director. Third-party prescription use is unlawful in most jurisdictions. [@cdc-adventure-travel-2026] [@fphc-wilderness-medical-provision-2019] The first patient’s documentation describes personal therapy. It supplies no authority for distributing the box. [@cdc-restricted-medications-2026] [@cdc-adventure-travel-2026]",
+      "outcome": "supported",
+      "reason": "A participant's personal permit or letter does not cover an operator's box for unnamed clients. CDC Travel advises against third-party carriage outside co-traveling family. The Faculty addresses lawful kit movement and CDC Adventure gives separate prescribing advice. The chapter permits an appropriately arranged supply route without transferring the individual's authority.",
+      "id": "R40",
+      "sources": [
+        {
+          "source_id": "cdc-restricted-medications-2026",
+          "passage_sha256": "7a793f85a8e6ef936b9923c9e4ee3c9b12189f5ed7e7c035534775c310da791b"
+        },
+        {
+          "source_id": "cdc-restricted-medications-2026",
+          "passage_sha256": "800daabc12d2ee1b31f4c85faaa880ffb9376ec73d3f3df92825f9cdb7e85ebf"
+        },
+        {
+          "source_id": "cdc-adventure-travel-2026",
+          "passage_sha256": "3a6e1d8027e81a42781feb5b37e46e33c462f9f6c24d0e4b7e71b027c9e851ec"
+        },
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "3d4f9bbf3b37c6559022c753ca355fe3b348f08613fbe5e14e9ee4359b664400"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "**Same participant, different itinerary.** A traveler has written confirmation for a direct route, then a cancellation forces an overnight layover with passage through customs. Recheck the new jurisdiction before accepting the connection where practicable. If access to an essential medicine is already threatened, seek clinical assistance as well as regulatory advice. At handoff, document what the patient actually received, the remaining supply, the next decision and who is responsible. Preserve the authority’s written response with the date and itinerary so a future expedition can verify it afresh. [@cdc-restricted-medications-2026] [@fphc-wilderness-medical-provision-2019]",
+      "outcome": "supported",
+      "reason": "An itinerary change adding customs calls for checking the new country's rules. Threatened continuity warrants clinical help, and the receiving team needs the current regimen and remaining supply. CDC supports jurisdiction checks, updatable information and available medical records. The Faculty supports clinical handover. Keeping a dated reply is a practical means of tracing the prior advice, not a continuing permit.",
+      "id": "R41",
+      "sources": [
+        {
+          "source_id": "cdc-restricted-medications-2026",
+          "passage_sha256": "bb7f934fd2e4a9e291865f6e2b9cceb96757df0bd692e9a7d535182f479c31ae"
+        },
+        {
+          "source_id": "cdc-restricted-medications-2026",
+          "passage_sha256": "c16c9b363b21d316193af91109a1bc30b23fabcdfb0df74faaa4b98e8b81ab10"
+        },
+        {
+          "source_id": "cdc-restricted-medications-2026",
+          "passage_sha256": "9a287df6f1f98fea6d5fd403e93f619d5ec2cf0a8701f35072e3876aaaadb474"
+        },
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "a7fd3912965cb7e661546bc063df122870fcaba317040d4bbdbbeaa1efd8dd23"
+        },
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "eccad2591c38d094c464629e64539f2bb552af12bd70f3183981a403e722a185"
+        }
+      ]
+    }
+  ]
+}

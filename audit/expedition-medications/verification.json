@@ -1,0 +1,21 @@
+{
+  "cost_usd": 0,
+  "criteria_evaluation": null,
+  "critical_errors": [],
+  "deterministic_overrides": [],
+  "guideline_currency_verified": true,
+  "issues": [],
+  "major_errors": [],
+  "minor_errors": [],
+  "model": "session reviewer",
+  "numeric_claims_verified": true,
+  "provider": "codex-session",
+  "publication_allowed": true,
+  "references_verified": true,
+  "request": "6028db29b680e4f13571f274c3f444e1e6d2550db1d6ccff676c9478b626def0",
+  "response_sha256": "db61f2f63d8eda4eb0c7acd389281f9de5ab062b53108e5867af012f99c50c16",
+  "reviewer": "codex-meds10-primary-independent-6028db29",
+  "topic_id": "expedition-medications",
+  "verdict": "pass",
+  "verification_matrix": null
+}
