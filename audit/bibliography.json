@@ -56,6 +56,14 @@
     "title": "Rabies, CDC Yellow Book",
     "url": "https://www.cdc.gov/yellow-book/hcp/travel-associated-infections-diseases/rabies.html"
   },
+  "dailymed-amitriptyline-c66e": {
+    "title": "Amitriptyline hydrochloride tablets, US prescribing information (selected label passages)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c66e9088-4f34-4b97-971e-5272b45cfc97"
+  },
+  "dailymed-neurontin-9793": {
+    "title": "Neurontin, US prescribing information (selected label passages)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=97935fd9-1d4a-43b6-a5d9-de994591187b"
+  },
   "doi-10-1001-jamadermatol-2018-3465": {
     "title": "Evaluation of Prevention Interventions for Taxane-Induced Dermatologic Adverse Events: A Systematic Review",
     "url": "https://pubmed.ncbi.nlm.nih.gov/30383138",
@@ -4476,6 +4484,11 @@
       "completeness": "full_text"
     }
   },
+  "nhs-chilblains-2026": {
+    "title": "Chilblains",
+    "url": "https://www.nhs.uk/conditions/chilblains/",
+    "published": "2026-04-22"
+  },
   "nice-ng184-bites": {
     "title": "Human and animal bites: antimicrobial prescribing",
     "url": "https://www.nice.org.uk/guidance/ng184/chapter/Recommendations"
@@ -5797,6 +5810,14 @@
     "url": "https://doi.org/10.1016/j.wem.2014.08.011",
     "doi": "10.1016/j.wem.2014.08.011",
     "pmid": "25498265",
+    "artifact": {
+      "completeness": "full_text"
+    }
+  },
+  "wms-nfci-2023-full": {
+    "title": "Prevention and Treatment of Nonfreezing Cold Injuries and Warm Water Immersion Tissue Injuries",
+    "url": "https://blog.wildmedcenter.com/uploads/5/9/8/2/5982510/prevention-and-treatment-of-nonfreezing-cold-injur.pdf",
+    "doi": "10.1016/j.wem.2023.02.006",
     "artifact": {
       "completeness": "full_text"
     }

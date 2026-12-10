@@ -1,0 +1,285 @@
+[
+  {
+    "revision": "v1",
+    "request": "a11ed50d899f77aabfb2c8d32102019723992cac424ded60576a4aa5047ead0a",
+    "manuscript_sha256": "4c17e708917ed45574aaf2cc31deb6c6d7bcb289e35ecf521f26cffcf8acf7d9",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "3533b86c9a454f1143d5a8117af92399019e06ee28a2b5f6963b3a2dfb5b65ac",
+      "comparisons": 58,
+      "verdict": "fail",
+      "findings": [
+        {
+          "issue_id": "I01",
+          "severity": "critical",
+          "finding_class": "lost_qualification",
+          "location": "clinical_summary/E01/immediate_actions"
+        },
+        {
+          "issue_id": "I02",
+          "severity": "critical",
+          "finding_class": "lost_qualification",
+          "location": "clinical_summary/E03/evacuation_criteria"
+        },
+        {
+          "issue_id": "I03",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "clinical_summary/E01/diagnostic_clues"
+        },
+        {
+          "issue_id": "I04",
+          "severity": "critical",
+          "finding_class": "unsupported_recommendation",
+          "location": "Shelter, analgesia and evacuation / At definitive care and on follow-up / Preventing another injury"
+        },
+        {
+          "issue_id": "I05",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "Shelter, analgesia and evacuation / imaging"
+        },
+        {
+          "issue_id": "I06",
+          "severity": "major",
+          "finding_class": "missing_contract_concept",
+          "location": "At definitive care and on follow-up / medication details"
+        },
+        {
+          "issue_id": "I07",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "At definitive care and on follow-up / specialist follow-up"
+        },
+        {
+          "issue_id": "I08",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "Preventing another injury / strength of sock-change advice"
+        },
+        {
+          "issue_id": "I09",
+          "severity": "major",
+          "finding_class": "citation_misattribution",
+          "location": "Preventing another injury / return to cold"
+        },
+        {
+          "issue_id": "I10",
+          "severity": "major",
+          "finding_class": "missing_contract_concept",
+          "location": "A cold numb limb, a frozen toe, or chilblains / pathophysiology"
+        },
+        {
+          "issue_id": "I11",
+          "severity": "major",
+          "finding_class": "missing_contract_concept",
+          "location": "Exposure history at the shelter door / delayed evaluation"
+        }
+      ]
+    },
+    "independent": {
+      "response_sha256": "7081f486accbc5a1fbcdb4117b117c27fc25fef3a4a81c54dd84a359ea7e3fc2",
+      "comparisons": 33,
+      "open_instructions": [
+        {
+          "id": "suspect",
+          "outcome": "contradicted",
+          "candidate_quote": "**A numb wet foot.** Suspect nonfreezing cold injury when a wet, persistently cold extremity becomes numb and remains abnormal after shelter and rewarming."
+        },
+        {
+          "id": "warming",
+          "outcome": "contradicted",
+          "candidate_quote": "Treat hypothermia and associated frostbite first. Elevate the nonfreezing injury and let it warm passively at room temperature. Avoid water baths, forced hot air and heating pads."
+        },
+        {
+          "id": "gp-triggers",
+          "outcome": "contradicted",
+          "candidate_quote": "Arrange clinical review for chilblains that recur or fail to improve after 2 to 3 weeks, or when there is pus, fever or shivering, or the patient has diabetes."
+        },
+        {
+          "id": "imaging",
+          "outcome": "contradicted",
+          "candidate_quote": "An associated fracture can require imaging even though there is no imaging test specific for trench foot."
+        },
+        {
+          "id": "surgery-hospital",
+          "outcome": "contradicted",
+          "candidate_quote": "Patients with suspected necrosis need a surgical assessment alongside management of any infection."
+        },
+        {
+          "id": "pain-referral",
+          "outcome": "contradicted",
+          "candidate_quote": "Persistent neuropathy or disabling pain warrants specialist follow-up."
+        },
+        {
+          "id": "return-exposure",
+          "outcome": "contradicted",
+          "candidate_quote": "For a traveler with residual cold sensitivity or sensory loss, defer further cold exposure and arrange follow-up. The WMS describes a graded return for people who are asymptomatic and have a normal examination and normal responses to cold. A brief pain-free walk indoors does not establish that the patient can safely undertake a multiday wet expedition."
+        }
+      ]
+    }
+  },
+  {
+    "revision": "v2",
+    "request": "07d3c35894dca18ae52c2b2916df972071d0a321e14c02a1f335b2ef5676bc25",
+    "manuscript_sha256": "3b5786820979be4a3f85ded7f2ddfe069cd1b72e613fdcf33cd89eed13cb2dee",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "ffafa2839879774b30113a0f4008a8bd3d7806e68348cff8fccd604678e6eb71",
+      "comparisons": 33,
+      "verdict": "pass_with_revisions",
+      "findings": [
+        {
+          "issue_id": "I01",
+          "severity": "major",
+          "finding_class": "omitted_contraindication",
+          "location": "At definitive care and on follow-up / amitriptyline"
+        },
+        {
+          "issue_id": "I02",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "At definitive care and on follow-up / gabapentin safety"
+        },
+        {
+          "issue_id": "I03",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "At definitive care and on follow-up / labeled indications"
+        },
+        {
+          "issue_id": "I04",
+          "severity": "minor",
+          "finding_class": "evidence_inadequate",
+          "location": "At definitive care and on follow-up / acute MI caution"
+        },
+        {
+          "issue_id": "I05",
+          "severity": "major",
+          "finding_class": "citation_misattribution",
+          "location": "packet / C23 and C24 / recommendation authority"
+        }
+      ]
+    },
+    "independent": null
+  },
+  {
+    "revision": "v3",
+    "request": "3a33887367e2b9fc26696b729decc5d46c07664302da733150826d8a67d52c9e",
+    "manuscript_sha256": "5b130ed500332369455e4ad6f1628b07f9678ef88b2c3e07412fbddd89cabde7",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "1dc141b49e6935a24efe28e79a1144b434278d8f35d185ac07fa0a3026b97793",
+      "comparisons": 52,
+      "verdict": "pass_with_revisions",
+      "findings": [
+        {
+          "issue_id": "I01",
+          "severity": "major",
+          "finding_class": "omitted_contraindication",
+          "location": "At definitive care and on follow-up / amitriptyline"
+        },
+        {
+          "issue_id": "I02",
+          "severity": "major",
+          "finding_class": "omitted_contraindication",
+          "location": "At definitive care and on follow-up / gabapentin"
+        },
+        {
+          "issue_id": "I03",
+          "severity": "major",
+          "finding_class": "omitted_contraindication",
+          "location": "At definitive care and on follow-up / gabapentin respiratory depression"
+        },
+        {
+          "issue_id": "I04",
+          "severity": "major",
+          "finding_class": "factual_error",
+          "location": "Evidence packet / N23 and N24 recommendation provenance"
+        },
+        {
+          "issue_id": "I05",
+          "severity": "major",
+          "finding_class": "factual_error",
+          "location": "Evidence packet / C22 recommendation provenance"
+        }
+      ]
+    },
+    "independent": {
+      "response_sha256": "7f6b352a1f7eb889ace3768fc793571b9be6563256c02862b4dd50bc032c0c9e",
+      "comparisons": 43,
+      "open_instructions": []
+    }
+  },
+  {
+    "revision": "v4",
+    "request": "1725396f610c57024215b2821a52790ec0ee0b58530077374a8a61a2dc7ec66c",
+    "manuscript_sha256": "50dc3a0566d3e84912866a626064ae290c936590b1859d342fafef2ab9debcd6",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "b737a4ad6c31e95532b4b8401913939f23eb8250b6036293d6f85f3e08aa6f01",
+      "comparisons": 61,
+      "verdict": "pass_with_revisions",
+      "findings": [
+        {
+          "issue_id": "I01",
+          "severity": "major",
+          "finding_class": "missing_contract_concept",
+          "location": "S07/At definitive care and on follow-up; packet C16"
+        },
+        {
+          "issue_id": "I02",
+          "severity": "major",
+          "finding_class": "citation_misattribution",
+          "location": "packet/C19/recommendation_source_ids (S08 clinical prose is accurate)"
+        }
+      ]
+    },
+    "independent": null
+  },
+  {
+    "revision": "v5",
+    "request": "b8534c7924c29edf61f190dfde0be55ab6155ff93c396b5051145ca1b71e5c3a",
+    "manuscript_sha256": "65415ef52d6be9acf72d891360945dd8e3338c2b37b04c06b3d6767790905600",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "fcbaf722987aae7b9791068dbecb9e3978014113dedaf8d34538444fe5aac3c7",
+      "comparisons": 60,
+      "verdict": "pass",
+      "findings": []
+    },
+    "independent": {
+      "response_sha256": "c1fe88697e1b347fa2a2a50f977977a6c27388d753f1cf95dc190fb3e4cab528",
+      "comparisons": 60,
+      "open_instructions": [
+        {
+          "id": "maoi-switch",
+          "outcome": "contradicted",
+          "candidate_quote": "Avoid concomitant monoamine oxidase inhibitors or cisapride. Allow at least 14 days after stopping a monoamine oxidase inhibitor before starting amitriptyline cautiously."
+        },
+        {
+          "id": "renal-dosing",
+          "outcome": "contradicted",
+          "candidate_quote": "Review renal function for dosing."
+        }
+      ]
+    }
+  },
+  {
+    "revision": "v6",
+    "request": "09031a1728aef2048f1b5680cd7fa7401d8c6a731d93e68b0247f3cbe0132938",
+    "manuscript_sha256": "b3b4ce48b3ef93af15c5006a5ff066450f9d6e613100124ef4512a32006d5c39",
+    "published_version": true,
+    "primary": {
+      "response_sha256": "465d840a4c45dd1a6e0135d88390d02de21ad3e7b0733a0f3b5d91f2e7066b15",
+      "comparisons": 63,
+      "verdict": "pass",
+      "findings": []
+    },
+    "independent": {
+      "response_sha256": "441dea089cd10421a934ab5b58ff867b0dcbec77bb16b82f2d4cdcfaf0e7e0ac",
+      "comparisons": 45,
+      "open_instructions": []
+    }
+  }
+]

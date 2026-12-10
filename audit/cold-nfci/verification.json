@@ -1,0 +1,21 @@
+{
+  "cost_usd": 0,
+  "criteria_evaluation": null,
+  "critical_errors": [],
+  "deterministic_overrides": [],
+  "guideline_currency_verified": true,
+  "issues": [],
+  "major_errors": [],
+  "minor_errors": [],
+  "model": "session reviewer",
+  "numeric_claims_verified": true,
+  "provider": "codex-session",
+  "publication_allowed": true,
+  "references_verified": true,
+  "request": "09031a1728aef2048f1b5680cd7fa7401d8c6a731d93e68b0247f3cbe0132938",
+  "response_sha256": "465d840a4c45dd1a6e0135d88390d02de21ad3e7b0733a0f3b5d91f2e7066b15",
+  "reviewer": "blinded-nfci-primary-v6-4c46",
+  "topic_id": "cold-nfci",
+  "verdict": "pass",
+  "verification_matrix": null
+}

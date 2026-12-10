@@ -1,0 +1,1532 @@
+{
+  "request": "09031a1728aef2048f1b5680cd7fa7401d8c6a731d93e68b0247f3cbe0132938",
+  "reading": "97a01f4cc0b4db1e3dd27238e6b13323a9fcba7957ffaf1ac02cb9cf57608d25",
+  "primary_response_sha256": "465d840a4c45dd1a6e0135d88390d02de21ad3e7b0733a0f3b5d91f2e7066b15",
+  "instruction_response_sha256": "441dea089cd10421a934ab5b58ff867b0dcbec77bb16b82f2d4cdcfaf0e7e0ac",
+  "writer": "Codex author for second edition cold-nfci",
+  "primary_reader": "blinded-nfci-primary-v6-4c46",
+  "independent_reader": "nfci6_exact-fa430e16-4d15-44cf-bdf2-a12add96c502",
+  "frozen_file_sha256": {
+    "candidate.md": "b3b4ce48b3ef93af15c5006a5ff066450f9d6e613100124ef4512a32006d5c39",
+    "corpus.txt": "53e186b3561f23997f6b01fc481ddb50a91bda4f97f14fdc33890ef808cc7fe6",
+    "input.md": "2a09fb94aa6a0ce811a2a76794f93082f1816dfeeb0baa012aa057d6270b22f7",
+    "instructions.md": "fcc15fd222ec781d54326ad78d9f8ac5d6b498c8ab21c8e516c5f23d5a79728b",
+    "packet.json": "a61308574f87dd21aab7ff6baed1c1fa3222e3f6eec1ca5518f351848db76d8d",
+    "response-schema.json": "33014aec539dd53b86af397c0c8c48aec38449ea9bb06bc2b98dd289c0351c65",
+    "review.json": "b7e71cd35d1fb3f70f79dfaedd38bfd754eb3fa7e1324e0938d3bdf9a2b9f9a0"
+  },
+  "sections_examined": [
+    "S01",
+    "S02",
+    "S03",
+    "S04",
+    "S05",
+    "S06",
+    "S07",
+    "S08",
+    "S09"
+  ],
+  "primary": [
+    {
+      "candidate_quote": "- text: Suspect nonfreezing cold injury when an extremity stays cold and numb\n        for hours to days, particularly in wet conditions. Protect it during evacuation\n        and reassess after passive rewarming.",
+      "outcome": "supported",
+      "reason": "C01 is a current WMS diagnostic suspicion criterion (p175), not proof. Reassessment follows the postwarming exam rule on pp174–175 and protection follows the swollen-foot transport guidance.",
+      "section": "S01",
+      "challenge": "Does the card require a precise exposure time?",
+      "sources": [
+        {
+          "source_id": "wms-nfci-2023-full",
+          "passage_sha256": "91fcce8e102812ab89c0e495c250d78e65c182a619d7f5b00fb413adc7e1aada"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "- text: Treat hypothermia and associated frostbite first. Elevate the nonfreezing\n        injury and let it warm passively at room temperature. Avoid water baths, forced\n        air and heating pads.",
+      "outcome": "supported",
+      "reason": "C02 matches the WMS prehospital recommendations on p176. Prioritize associated hypothermia and frostbite, then elevate and passively warm NFCI.",
+      "section": "S01",
+      "challenge": "Does local passive warming override systemic or freezing injury care?",
+      "sources": [
+        {
+          "source_id": "wms-nfci-2023-full",
+          "passage_sha256": "d3c784d229157463b7e92e229e47033a5f944e24b204a7c58414f105d5146775"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "- text: Arrange transport that avoids walking on swollen feet. If walking is necessary\n        for evacuation, use thick padding socks in roomy footwear if available.",
+      "outcome": "supported",
+      "reason": "C03 preserves the WMS p176 transport exception. A person who can be carried avoids walking, while necessary walking calls for padding and roomy footwear if possible.",
+      "section": "S01",
+      "challenge": "Is protected walking an option if extraction requires it?",
+      "sources": [
+        {
+          "source_id": "wms-nfci-2023-full",
+          "passage_sha256": "7b626413673534f88ee03d978bd33123239e1cffcb4ecad03b9ed8e9b7303d47"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "- text: Suspected tissue necrosis warrants emergency surgical consultation.",
+      "outcome": "supported",
+      "reason": "C04 reflects the WMS infection recommendation on p177. Suspicion alone warrants emergent consultation.",
+      "section": "S01",
+      "challenge": "Is the time-critical action supported by the named claim?",
+      "sources": [
+        {
+          "source_id": "wms-nfci-2023-full",
+          "passage_sha256": "cfc092faccceba469d4fd48b48afb874c09525adedc58566f54067f0f965b07f"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "- text: Dry and gradually warm skin affected by chilblains. Protect it from further\n        cold and damp and avoid hot water or direct heat.",
+      "outcome": "supported",
+      "reason": "C05 is current NHS advice under Things you can do. Warm slowly and avoid direct heat or hot water.",
+      "section": "S01",
+      "challenge": "Is this self-care for chilblains supported by its named issuer?",
+      "sources": [
+        {
+          "source_id": "nhs-chilblains-2026",
+          "passage_sha256": "f10ea08c7846717b4a86261442099b36910babfd15150935da5233da577db589"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "- text: Seek GP review for chilblains with pus, a very high temperature, feeling\n        hot, cold or shivery, diabetes, recurrence, or no improvement after 2 to 3\n        weeks.",
+      "outcome": "supported",
+      "reason": "Current NHS See a GP if supports C10/N10. Diabetes or pus alone merits review even with recent lesions. Otherwise lack of improvement at 2 to 3 weeks warrants review. These card entries reproduce all material actions and triggers in S02.",
+      "section": "S01",
+      "challenge": "Are the GP triggers independent, and is the wait limited to persistent lesions?",
+      "sources": [
+        {
+          "source_id": "nhs-chilblains-2026",
+          "passage_sha256": "6f1dd2fa4a2ff6dcf30b66c7014e146b1f586c5de36f5fba79ab897387438050"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "**A numb wet foot.** Suspect nonfreezing cold injury when an extremity stays cold and numb for hours to days, particularly in wet conditions. Protect it during evacuation and reassess after passive rewarming. [@wms-nfci-2023-full]",
+      "outcome": "supported",
+      "reason": "WMS diagnosis p175. Prolonged cold and numbness in wet conditions support suspicion and a postwarming examination; mere exposure does not diagnose NFCI.",
+      "section": "S02",
+      "challenge": "Does this wording confuse suspicion with confirmation?",
+      "sources": [
+        {
+          "source_id": "wms-nfci-2023-full",
+          "passage_sha256": "4f2e9c76aa8e3b7f3188d19f336fe832fc94d315b441cd5b6945e7a596ec13c2"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Treat hypothermia and associated frostbite first. Elevate the nonfreezing injury and let it warm passively at room temperature. Avoid water baths, forced air and heating pads. [@wms-nfci-2023-full]",
+      "outcome": "supported",
+      "reason": "WMS p176 prioritizes associated frostbite and hypothermia, then elevates and passively rewarms an NFCI limb. Bath, heating pad and forced air are excluded.",
+      "section": "S02",
+      "challenge": "Could the card direct use of a water bath for a wet, numb foot?",
+      "sources": [
+        {
+          "source_id": "wms-nfci-2023-full",
+          "passage_sha256": "d3c784d229157463b7e92e229e47033a5f944e24b204a7c58414f105d5146775"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Arrange transport that avoids walking on swollen feet. If walking is necessary for evacuation, use thick padding socks in roomy footwear if available. [@wms-nfci-2023-full]",
+      "outcome": "supported",
+      "reason": "WMS prehospital care p176. Swelling alone favors transport off the feet. A necessary walk is permitted with nonconstricting footwear and padding if possible.",
+      "section": "S02",
+      "challenge": "Can a patient with swollen feet walk to escape if necessary?",
+      "sources": [
+        {
+          "source_id": "wms-nfci-2023-full",
+          "passage_sha256": "7b626413673534f88ee03d978bd33123239e1cffcb4ecad03b9ed8e9b7303d47"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "**Threatened tissue.** Suspected tissue necrosis warrants emergency surgical consultation. [@wms-nfci-2023-full]",
+      "outcome": "supported",
+      "reason": "WMS p177 Infection directs emergent consultation on suspicion. The field summary uses this same trigger.",
+      "section": "S02",
+      "challenge": "Must necrosis be confirmed before calling?",
+      "sources": [
+        {
+          "source_id": "wms-nfci-2023-full",
+          "passage_sha256": "cfc092faccceba469d4fd48b48afb874c09525adedc58566f54067f0f965b07f"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "**Itchy acral patches.** Dry and gradually warm skin affected by chilblains. Protect it from further cold and damp and avoid hot water or direct heat. [@nhs-chilblains-2026]",
+      "outcome": "supported",
+      "reason": "NHS self-care tells patients to dry and slowly warm skin and avoid radiator or hot water. The field instruction reflects that authority.",
+      "section": "S02",
+      "challenge": "Is direct heat acceptable for pernio?",
+      "sources": [
+        {
+          "source_id": "nhs-chilblains-2026",
+          "passage_sha256": "f10ea08c7846717b4a86261442099b36910babfd15150935da5233da577db589"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Seek GP review for chilblains with pus, a very high temperature, feeling hot, cold or shivery, diabetes, recurrence, or no improvement after 2 to 3 weeks. [@nhs-chilblains-2026]",
+      "outcome": "supported",
+      "reason": "NHS See a GP if lists each as an independent non-urgent indication. The week range only modifies failure to improve, with no wait for the other triggers.",
+      "section": "S02",
+      "challenge": "Can a newly symptomatic diabetic patient or a shivering patient seek GP review immediately?",
+      "sources": [
+        {
+          "source_id": "nhs-chilblains-2026",
+          "passage_sha256": "6f1dd2fa4a2ff6dcf30b66c7014e146b1f586c5de36f5fba79ab897387438050"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Ask when the person last had normal sensation, whether the skin and socks stayed wet, whether the boots became tight, and whether the limb could have frozen during a later part of the journey. Record what changes when the footwear comes off and as the limb warms. A history of feeling cold, on its own, cannot establish a tissue injury. An asymptomatic patient with a normal examination and no persistent neurologic symptoms after rewarming does not have nonfreezing cold injury. [@wms-nfci-2023-full] [@wms-nfci-2023-full]",
+      "outcome": "supported",
+      "reason": "WMS p175 requires asymptomatic status, normal examination and absence of persistent neurological symptoms after rewarming. A person with residual sensory loss falls outside this exclusion.",
+      "section": "S03",
+      "challenge": "Could apparent recovery alone terminate assessment?",
+      "sources": [
+        {
+          "source_id": "wms-nfci-2023-full",
+          "passage_sha256": "4f2e9c76aa8e3b7f3188d19f336fe832fc94d315b441cd5b6945e7a596ec13c2"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Trench foot and cold immersion foot belong to the nonfreezing cold injury spectrum. Duration, moisture, immobility and local cooling all matter. There is no measured air temperature or elapsed time that reliably separates a cold foot from an injured one.",
+      "outcome": "supported",
+      "reason": "WMS p174 explicitly identifies the temperature-duration boundary as unknown. Descriptive exposure histories do not establish a cutoff.",
+      "section": "S03",
+      "challenge": "Does the exposure range create a hard diagnostic threshold?",
+      "sources": [
+        {
+          "source_id": "wms-nfci-2023-full",
+          "passage_sha256": "be7347694ba72f17ec580b4b9e64cbe1ff7dc42aee6462992d87cfed6c034dbf"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Compare both feet for swelling, texture, temperature, color, pressure marks and sensory change. Assess gait from the history if the feet are swollen. Making the patient demonstrate that they can walk exposes an insensate foot to needless load. [@wms-nfci-2023-full]",
+      "outcome": "supported",
+      "reason": "WMS p176 limits walking on swollen feet to necessary evacuation. Gait history avoids provoking a needless walk.",
+      "section": "S03",
+      "challenge": "Does assessment require walking on swollen feet?",
+      "sources": [
+        {
+          "source_id": "wms-nfci-2023-full",
+          "passage_sha256": "7b626413673534f88ee03d978bd33123239e1cffcb4ecad03b9ed8e9b7303d47"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Cold initially narrows cutaneous vessels and reduces distal blood flow. Sustained exposure can damage the microcirculation and peripheral nerves. Pressure adds another mechanism: as the foot swells inside a fixed boot, tissue can become ischemic even when the underlying cold injury alone would have spared it.",
+      "outcome": "supported",
+      "reason": "WMS p174 describes microvascular damage and possible direct or microvascular nerve damage. The chapter uses can and does not assign a demonstrated direct mechanism.",
+      "section": "S04",
+      "challenge": "Does the mechanism assert proof of a particular pathway in isolated human NFCI?",
+      "sources": [
+        {
+          "source_id": "wms-nfci-2023-full",
+          "passage_sha256": "0357a9f9e48b60e5e4ecd8dc1e5ebd939f9f4efb55e02244eb7f5e85159413a0"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Pressure adds another mechanism: as the foot swells inside a fixed boot, tissue can become ischemic even when the underlying cold injury alone would have spared it. This explains why a large blister under a bootlace and pain over a focal pressure point change the assessment. Wet footwear may have hidden both problems. [@wms-nfci-2023-full]",
+      "outcome": "supported",
+      "reason": "WMS p174 describes pressure-related necrosis in swollen feet inside tight footwear. The bootlace example appropriately increases suspicion without claiming a definitive diagnosis.",
+      "section": "S04",
+      "challenge": "Can focal tissue loss be attributed to the original cold exposure alone?",
+      "sources": [
+        {
+          "source_id": "wms-nfci-2023-full",
+          "passage_sha256": "a3180a92dddb86aed2479487cfa6e5415dd69597704bca744ea2b1e1a2e01b20"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "During exposure the person may lose sensation and balance with little pain. After rescue the foot can remain cold, numb and mottled while pulses return. Later it may become hot, red, swollen and exceptionally painful. Capillary refill can remain slow even when the pulse is strong. Skin color changes may be subtle on dark skin. Look at warmth, swelling, sensation and the trajectory together. The stages describe an evolving examination. Waiting for a red, painful foot before protecting it loses the opportunity to prevent a second injury during evacuation. [@wms-nfci-2023-full]",
+      "outcome": "supported",
+      "reason": "WMS pp174–175 describes insensate mottled skin, later bounding pulses with delayed refill, severe pain and possible subtle color changes. Protection is appropriate before hyperemia.",
+      "section": "S04",
+      "challenge": "Can a strong pulse exclude a microvascular injury, or must the foot be red?",
+      "sources": [
+        {
+          "source_id": "wms-nfci-2023-full",
+          "passage_sha256": "6191fea2e58fc16c360600961b692eb0cf58985808fa0e70d0d0b640999f0be3"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "In recovery an apparently ordinary foot can remain cold-sensitive, excessively sweaty or painful. A normal appearance therefore has different implications immediately after an uncomplicated exposure and in a patient whose earlier swelling and sensory loss were documented. Ask specifically about pain on renewed cold exposure, numb patches and how footwear affects function. [@wms-nfci-2023-full]",
+      "outcome": "supported",
+      "reason": "WMS p175 describes apparent normalization with persistent altered sensation, pain, sweating and cold sensitivity. History distinguishes this examination from an uneventful exposure.",
+      "section": "S04",
+      "challenge": "Can a normal-looking foot rule out sequelae in a known survivor?",
+      "sources": [
+        {
+          "source_id": "wms-nfci-2023-full",
+          "passage_sha256": "2638c21a402ea9bd7cf8857cfa95fd0790e8202bdb57d11e695dfc72e92e8de8"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "A still-frozen frostbitten area is firm or hard and waxy. Wet cold above freezing can produce a soft, insensate limb. The patient who spent the day wading and the night exposed below freezing may have both injuries. Treat systemic hypothermia first, then address actual frostbite using the frostbite pathway. Applying that pathway's water-bath treatment to an isolated nonfreezing injury can increase pain and swelling. Previous thawing makes consistency less helpful, so ask about earlier findings before assigning the diagnosis. [@wms-nfci-2023-full]",
+      "outcome": "supported",
+      "reason": "WMS differential p175 restricts the hard/waxy sign to tissue still frozen. The draft preserves that qualifier and recognizes sequential freezing of a nonfreezing injury.",
+      "section": "S05",
+      "challenge": "Does soft texture after thaw exclude frostbite?",
+      "sources": [
+        {
+          "source_id": "wms-nfci-2023-full",
+          "passage_sha256": "52c09801cb05870b147b99a90c2d13624f2113d0a3755730a1b26fc759b8dcae"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Treat systemic hypothermia first, then address actual frostbite using the frostbite pathway. Applying that pathway's water-bath treatment to an isolated nonfreezing injury can increase pain and swelling. Previous thawing makes consistency less helpful, so ask about earlier findings before assigning the diagnosis. [@wms-nfci-2023-full]",
+      "outcome": "supported",
+      "reason": "WMS p176 gives systemic hypothermia priority and describes the adverse effects of warm-water immersion for NFCI. The chapter directs coexistent frostbite to its own pathway.",
+      "section": "S05",
+      "challenge": "Can passive local warming delay treatment for systemic hypothermia?",
+      "sources": [
+        {
+          "source_id": "wms-nfci-2023-full",
+          "passage_sha256": "8210dd8efe0b45bfc4dc150121d3078e0cfa9d2c0d59f78ef8f5d9038c12d26e"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Chilblains, also called pernio, more often present as discrete itchy or burning patches on fingers and toes after exposure to cold. The lesions may look red or purple and can be difficult to see on dark skin. A hiker with small itchy toe lesions, preserved sensation elsewhere and no history of sustained numbness has a different problem from the paddler whose entire forefoot is numb and swollen. Ask the hiker about recurrence, diabetes and whether the lesions are improving.",
+      "outcome": "supported",
+      "reason": "NHS Symptoms describes localized itch/burning and potentially less visible redness in darker skin. The example also uses exposure, sensory findings and distribution.",
+      "section": "S05",
+      "challenge": "Could color alone decide pernio versus NFCI?",
+      "sources": [
+        {
+          "source_id": "nhs-chilblains-2026",
+          "passage_sha256": "600887a6e8a6eacacb2783477ef48fe76a7b0fd046f8d1a67aa66aaef132d9d7"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "The WMS supplement excludes chilblains from its treatment recommendations. The advice here for uncomplicated chilblains follows NHS guidance. [@nhs-chilblains-2026] [@wms-nfci-2023-full]",
+      "outcome": "supported",
+      "reason": "WMS definitions p173 expressly excludes chilblains. The chapter assigns self-care and review to NHS. No claim of replacement or competing wilderness recommendation is made.",
+      "section": "S05",
+      "challenge": "Does WMS actually issue the pernio recommendations?",
+      "sources": [
+        {
+          "source_id": "wms-nfci-2023-full",
+          "passage_sha256": "acc3b57a4c8673fb9bc24d0458adbc08c6be61e72f28f3ea8ea702f68e23ef62"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "During rewarming in chilblains, deeper skin vessels can remain narrowed as more superficial vessels dilate, with pain, itch and visible changes in the skin. [@nhs-chilblains-2026]",
+      "outcome": "supported",
+      "reason": "NHS Causes describes persistent constriction in deeper vessels with superficial dilation on warming. The prose gives a possible mechanism without adding a treatment.",
+      "section": "S05",
+      "challenge": "Does the vascular account have source support?",
+      "sources": [
+        {
+          "source_id": "nhs-chilblains-2026",
+          "passage_sha256": "68c64748398e0105ce8914620ca986ce753dc175f59a2465ae711560e385fd4b"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "When neurologic signs or symptoms last more than one week after extremity exposure to cold, NFCI is likely once other explanations for peripheral neuropathy have been excluded. [@wms-nfci-2023-full]",
+      "outcome": "supported",
+      "reason": "WMS diagnosis p175 C21/N21 uses beyond one week, symptoms or signs, and exclusion of other causes. Day seven does not meet the duration rule and isolated signs on day eight can qualify.",
+      "section": "S05",
+      "challenge": "Is exactly one week sufficient, and must both symptoms and signs persist?",
+      "sources": [
+        {
+          "source_id": "wms-nfci-2023-full",
+          "passage_sha256": "05a04b99c23a2f9b70dd4c86598d20cd9ef9829094f127993d92cca177ba1c35"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Other alternatives include a transient, sharply demarcated Raynaud episode that resolves completely on warming, trauma inside the boot, and infection. Compare the clinical sequence with the exposure. A unilateral area of progressive inflammation accompanied by systemic illness should reopen the differential.",
+      "outcome": "supported",
+      "reason": "WMS differential p175 describes unilateral redness/swelling and systemic findings with infection; Raynaud blanching resolves after warming. These remain alternatives or coexisting conditions.",
+      "section": "S05",
+      "challenge": "Are infectious and vasospastic explanations considered in the right patient?",
+      "sources": [
+        {
+          "source_id": "wms-nfci-2023-full",
+          "passage_sha256": "d9b627957247c485f53ad790690cecbd8a9eeac91e0276945ca3f00ef165306e"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Prolonged soaking in warm water can also cause painful, macerated feet through a different immersion injury. Wetness alone cannot distinguish it from trench foot. [@wms-nfci-2023-full]",
+      "outcome": "supported",
+      "reason": "WMS warm-water diagnosis p178 describes painful wrinkled soles following warm immersion. Exposure temperature changes the differential.",
+      "section": "S05",
+      "challenge": "Does soaking alone diagnose trench foot?",
+      "sources": [
+        {
+          "source_id": "wms-nfci-2023-full",
+          "passage_sha256": "ad91a3c711600d4e5b96060608902c34955246a87938f9f3d545ade920a5864e"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Treat hypothermia and associated frostbite first. Elevate the nonfreezing injury and let it warm passively at room temperature. Avoid water baths, forced air and heating pads. [@wms-nfci-2023-full]",
+      "outcome": "supported",
+      "reason": "WMS prehospital p176 distinguishes associated illness and passive local rewarming, with elevation. Treat whole-body hypothermia first.",
+      "section": "S06",
+      "challenge": "Is active heating of an NFCI limb warranted for a cold patient?",
+      "sources": [
+        {
+          "source_id": "wms-nfci-2023-full",
+          "passage_sha256": "e9b796346ad0afd0d4fc9c935435714dcb9951037a7302d019702a8c32807917"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Remove constriction, dry the affected limb gently and provide shelter for the whole patient. Protect the injured limb from compression. Leave the skin open to air when feasible or use a light, loose dressing. [@wms-nfci-2023-full]",
+      "outcome": "supported",
+      "reason": "WMS pain relief p176 allows air exposure or a light loose dressing and requires protection from constriction; p176 also describes air drying.",
+      "section": "S06",
+      "challenge": "Does dressing introduce constriction?",
+      "sources": [
+        {
+          "source_id": "wms-nfci-2023-full",
+          "passage_sha256": "4e80ccdd82a99cfdac7cb9eb33da140b1971a7d0c9c52c896d2860140b41c297"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Use clinically appropriate analgesia and reassess the skin and sensation. Pain may intensify as sensation returns. Heating an insensate foot to make it comfortable, or applying ice to suppress burning pain, can inflict a second injury. Effective warming of the hypothermic patient and passive local care of the injured foot are compatible. [@wms-nfci-2023-full]",
+      "outcome": "supported",
+      "reason": "WMS p176 calls for analgesia as needed and contraindicates an ice bag because of frostbite risk, even when wrapped.",
+      "section": "S06",
+      "challenge": "Should ice be used when pain intensifies?",
+      "sources": [
+        {
+          "source_id": "wms-nfci-2023-full",
+          "passage_sha256": "0757ac931b3d0e3ccfedc387cc71fe2b889be54d68630a698f79c1fbe6d93291"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Arrange transport that avoids walking on swollen feet. If walking is necessary for evacuation, use thick padding socks in roomy footwear if available. [@wms-nfci-2023-full] If the group can carry the patient without compromising rescue, protect the elevated limb from pressure and repeated cold. If immediate danger makes a walk unavoidable, plan the shortest safe extraction and check padding and boot fit as swelling evolves. Thick socks in an already tight boot defeat the purpose. Communicate what the patient could feel before and after shelter, whether walking was unavoidable, and which areas were compressed. These are field applications of the WMS transport guidance. [@wms-nfci-2023-full]",
+      "outcome": "supported",
+      "reason": "WMS prehospital p176 limits walking to necessity. First two sentences permit any necessary evacuation; immediate danger illustrates one such circumstance. Fit checks and handover are explicitly field applications.",
+      "section": "S06",
+      "challenge": "Does the extraction example cancel a necessary walking evacuation?",
+      "sources": [
+        {
+          "source_id": "wms-nfci-2023-full",
+          "passage_sha256": "7b626413673534f88ee03d978bd33123239e1cffcb4ecad03b9ed8e9b7303d47"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Suspected tissue necrosis warrants emergency surgical consultation. [@wms-nfci-2023-full] A foot that is becoming increasingly tense or has focal tissue breakdown deserves assessment for pressure injury, including compartment syndrome, rather than reassurance based on the original exposure.",
+      "outcome": "supported",
+      "reason": "WMS Infection p177 calls for emergent surgical consultation on suspicion. A worsening pressure lesion prompts assessment and is not a reason to postpone consultation.",
+      "section": "S06",
+      "challenge": "Should the clinician await imaging of suspected necrosis?",
+      "sources": [
+        {
+          "source_id": "wms-nfci-2023-full",
+          "passage_sha256": "f5ba3e803597d8104164f7b3250ba71629e10b1adb2a37682b6097f0929b7499"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "A foot that is becoming increasingly tense or has focal tissue breakdown deserves assessment for pressure injury, including compartment syndrome, rather than reassurance based on the original exposure. Obtain radiographs of an affected extremity if trauma is known or suspected. Evaluate constricting footwear and swelling as potential causes of pressure necrosis or compartment syndrome. [@wms-nfci-2023-full]",
+      "outcome": "supported",
+      "reason": "WMS differential pp175–176 identifies pressure ischemia, tissue loss and compartment syndrome in constricting footwear. Focal breakdown warrants assessment.",
+      "section": "S06",
+      "challenge": "Is there a dangerous alternative to uncomplicated NFCI in a progressively tense foot?",
+      "sources": [
+        {
+          "source_id": "wms-nfci-2023-full",
+          "passage_sha256": "ff5df22a47a74be2a09ca6678bf3a6d69bedb2b7e36955de2609c6f45d95ff37"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Obtain radiographs of an affected extremity if trauma is known or suspected. Evaluate constricting footwear and swelling as potential causes of pressure necrosis or compartment syndrome. [@wms-nfci-2023-full] There is no imaging test specific for trench foot.",
+      "outcome": "supported",
+      "reason": "WMS imaging p177 recommends radiographs for known or suspected trauma; its preceding discussion identifies no specific study for NFCI. The trigger remains trauma.",
+      "section": "S06",
+      "challenge": "Should every patient receive radiographs?",
+      "sources": [
+        {
+          "source_id": "wms-nfci-2023-full",
+          "passage_sha256": "ca8ba817ba4ba656d8727e1b089a27e44084d8c6837dd718e2606989e5fc5636"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Worsening symptoms after the first 2 to 3 days should trigger evaluation for another cause. [@wms-nfci-2023-full] A new decline must be reconciled with the earlier findings. [@wms-nfci-2023-full]",
+      "outcome": "supported",
+      "reason": "WMS diagnosis p175 C09/N09 uses the first 2 to 3 days after injury. The chapter uses the initial course of injury and directs evaluation of alternative causes, with independent early pressure and necrosis warnings.",
+      "section": "S06",
+      "challenge": "From when is the 2–3 day warning counted?",
+      "sources": [
+        {
+          "source_id": "wms-nfci-2023-full",
+          "passage_sha256": "e554854c77eb58de89abd851568402a9cfdbd555c133247709ca0ed6384c023f"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "An isolated low-grade fever after nonfreezing cold injury does not by itself justify antibiotics. Treat clinical infection and avoid routine antibiotic prophylaxis. [@wms-nfci-2023-full]",
+      "outcome": "supported",
+      "reason": "WMS Infection p177 says isolated low-grade fever without further clinical signs and prophylaxis do not warrant antibiotics. Cellulitis changes that decision.",
+      "section": "S07",
+      "challenge": "Is fever alone adequate evidence to prescribe an antibiotic?",
+      "sources": [
+        {
+          "source_id": "wms-nfci-2023-full",
+          "passage_sha256": "5a74dd29e780733467d1dc1362381b8ffd573578bc5c256dcb259ee9f37c8f47"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Examine for cellulitis, infected traumatic blisters and wounds that warrant tetanus prophylaxis.",
+      "outcome": "supported",
+      "reason": "WMS hospital care p176 applies standard tetanus indications for associated wounds and frostbite. The draft prompts wound assessment and retains the indication qualifier.",
+      "section": "S07",
+      "challenge": "Does every NFCI require tetanus prophylaxis?",
+      "sources": [
+        {
+          "source_id": "wms-nfci-2023-full",
+          "passage_sha256": "238b895d4919406cccee7535524aeb1d9c1ebe1ec40d847d4da35a29c42051e6"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "If cellulitis complicates nonfreezing cold injury, WMS advises covering staphylococci, streptococci and Pseudomonas. Choice of regimen depends on the patient, infection severity and local guidance. Patients with suspected necrosis need emergency surgical consultation alongside management of any infection. [@wms-nfci-2023-full]",
+      "outcome": "supported",
+      "reason": "WMS p177 covers staphylococci, streptococci and pseudomonas for cellulitis, and requires emergent surgical consultation for suspected necrosis. Selection of a specific antimicrobial is left open.",
+      "section": "S07",
+      "challenge": "Which organisms and escalation are required when infection complicates NFCI?",
+      "sources": [
+        {
+          "source_id": "wms-nfci-2023-full",
+          "passage_sha256": "e860d5bfa2257d97da884bb327e402c12a4ddf2d9d41c5e42a3de83a8d1bab6c"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Conventional analgesia may give little relief from the neuropathic pain of the hyperemic phase. In its hospital guidance WMS recommends amitriptyline when anti-inflammatory and opioid analgesia are ineffective and suggests considering gabapentin for inadequate relief on amitriptyline. These recommendations have limited evidence.",
+      "outcome": "supported",
+      "reason": "WMS graded hospital pain recommendations pp176–177 direct amitriptyline if NSAIDs and opioids are ineffective, then consideration of gabapentin for inadequate control. Both grade 1C. Discretion for the trial is preserved.",
+      "section": "S07",
+      "challenge": "Does the guideline mandate gabapentin after amitriptyline or as initial therapy?",
+      "sources": [
+        {
+          "source_id": "wms-nfci-2023-full",
+          "passage_sha256": "d5515fad678379c9c587804eaf851856eff6be75ce7342a9e5547a840b337496"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "In hospital care of hyperemic NFCI, WMS describes amitriptyline 50–100 mg daily at bedtime as potentially effective, especially when begun as pain develops. This range does not define an initial field dose or a maximum. [@wms-nfci-2023-full] WMS gives no NFCI-specific route, starting dose, titration schedule or maximum for either drug, and no gabapentin regimen.",
+      "outcome": "supported",
+      "reason": "WMS hospital pain discussion p176 describes a potentially effective daily bedtime range, particularly at onset of hyperemic pain. N25/C25 correctly carry no recommendation status. No route, titration, separate initial dose, maximum or gabapentin dosing regimen is specified.",
+      "section": "S07",
+      "challenge": "Is 50–100 mg a prescribed field starting dose, ceiling, or bedtime range?",
+      "sources": [
+        {
+          "source_id": "wms-nfci-2023-full",
+          "passage_sha256": "17373748e3158a3fd953ad373f13a65162cae8a9de48f503420be17e85873633"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Neither drug has a US indication for NFCI pain. The US amitriptyline tablet label is for depression. Prior hypersensitivity is a contraindication.",
+      "outcome": "supported",
+      "reason": "US tablet indications and contraindications concern relief of depressive symptoms and prior hypersensitivity. The NFCI recommendation is separately attributed to WMS, with no false approval.",
+      "section": "S07",
+      "challenge": "Is NFCI pain a labeled amitriptyline indication and is allergy material?",
+      "sources": [
+        {
+          "source_id": "dailymed-amitriptyline-c66e",
+          "passage_sha256": "11417349eef10537a3e4468c03e968739ed2987161f8afedd25ba9b69dec1015"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Observe patients with cardiovascular disorders closely.",
+      "outcome": "supported",
+      "reason": "The amitriptyline label calls for close observation with cardiovascular disorders. This is separate from the acute post-MI precaution.",
+      "section": "S07",
+      "challenge": "Does cardiovascular disease always preclude treatment?",
+      "sources": [
+        {
+          "source_id": "dailymed-amitriptyline-c66e",
+          "passage_sha256": "688bc5b75d76a6c45705dec192ecadc8126c2d3652d6f039f209de112d9cb552"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Avoid concomitant monoamine oxidase inhibitors or cisapride. Allow at least 14 days after stopping a monoamine oxidase inhibitor before cautiously starting amitriptyline, then increase the dose gradually to optimal response.",
+      "outcome": "supported",
+      "reason": "US amitriptyline contraindications give at least 14 days after discontinuation when switching from an MAOI, followed by cautious initiation and gradual increase. Day 13 is too soon and day 14 does not remove the need for caution.",
+      "section": "S07",
+      "challenge": "Does the interval begin before or after the MAOI is stopped?",
+      "sources": [
+        {
+          "source_id": "dailymed-amitriptyline-c66e",
+          "passage_sha256": "3a5ef672e57de84e94d98398d500edc7dc13d0e5d356e29309fb4978492601c3"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Avoid concomitant monoamine oxidase inhibitors or cisapride.",
+      "outcome": "supported",
+      "reason": "US amitriptyline labeling advises against concomitant cisapride for QT/arrhythmia risk. This safety statement, C23, is label information and has no WMS recommendation status.",
+      "section": "S07",
+      "challenge": "Can this prescription accompany cisapride?",
+      "sources": [
+        {
+          "source_id": "dailymed-amitriptyline-c66e",
+          "passage_sha256": "f6a3255c6ffca389ff00352b3f5b5d9a0eb62a03466e1bc076f5e2f4fc1c572c"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "The label advises against use during acute recovery from myocardial infarction. [@dailymed-amitriptyline-c66e]",
+      "outcome": "supported",
+      "reason": "The US label advises against use in the acute recovery phase. The chapter retains that time qualification and separates it from monitoring in other cardiovascular disease.",
+      "section": "S07",
+      "challenge": "Is the post-MI warning limited to acute recovery?",
+      "sources": [
+        {
+          "source_id": "dailymed-amitriptyline-c66e",
+          "passage_sha256": "1ef1638b217f5bc9ab58ed990d1c2eb8f28a75d3b1b6129f9989b4d31c78b011"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "US-labeled Neurontin indications include adult postherpetic neuralgia and adjunctive treatment of partial-onset seizures in patients with epilepsy aged 3 years and older.",
+      "outcome": "supported",
+      "reason": "US Neurontin Indications lists adult postherpetic neuralgia and adjunctive partial-onset seizure therapy for epilepsy age 3 and older. A child of 3 meets only the latter age criterion. Neither indication covers NFCI.",
+      "section": "S07",
+      "challenge": "Are all ages labeled for postherpetic neuralgia or is seizure monotherapy approved?",
+      "sources": [
+        {
+          "source_id": "dailymed-neurontin-9793",
+          "passage_sha256": "325412056e04034daf68806a87e50f5cff3d9e5febb609675584c81d5c134be4"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Known hypersensitivity to gabapentin or its ingredients is a contraindication.",
+      "outcome": "supported",
+      "reason": "Neurontin contraindications explicitly include the drug and its ingredients. C24 reflects label provenance.",
+      "section": "S07",
+      "challenge": "Is hypersensitivity to an inactive ingredient covered?",
+      "sources": [
+        {
+          "source_id": "dailymed-neurontin-9793",
+          "passage_sha256": "212cd3715e84a99e1367a9c13f710ed361bd646382f23239c8285f984218b2d3"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "The label recommends adjusting dosage for patients aged 12 years or older with renal impairment or on hemodialysis.",
+      "outcome": "supported",
+      "reason": "Neurontin dosage adjustment applies to renal impairment or hemodialysis at 12 years and older. C24/N26 exclude age 11 from this specific recommendation and include age 12.",
+      "section": "S07",
+      "challenge": "Does the stated renal adjustment recommendation extend to age 11?",
+      "sources": [
+        {
+          "source_id": "dailymed-neurontin-9793",
+          "passage_sha256": "cd545a1b71730ed254d06d9d54dc0146f366cc131b1ef77b39771f0f210d2dea"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Monitor for sedation and respiratory depression when prescribing with other central nervous system depressants, including opioids, or to patients with underlying respiratory impairment. Consider a low starting dose in these settings.",
+      "outcome": "supported",
+      "reason": "Neurontin section 5.8 includes either a concomitant CNS depressant or underlying respiratory impairment. Both trigger monitoring for sedation and respiratory depression; low starting dose remains discretionary.",
+      "section": "S07",
+      "challenge": "Is an opioid required for respiratory monitoring or cautious dose selection?",
+      "sources": [
+        {
+          "source_id": "dailymed-neurontin-9793",
+          "passage_sha256": "cecd80728dc8eab500080b966fa1f4067bafc2dc83d62b3be97c21c5e2d5d603"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Teach patients how to recognize respiratory depression and to seek immediate medical attention if it occurs. [@dailymed-neurontin-9793] The dosing schedules for depression or postherpetic neuralgia do not establish a starting dose for a cold-injured traveler. They are decisions for a clinician who can assess suitability and monitor the patient's response.",
+      "outcome": "supported",
+      "reason": "Neurontin counseling advises immediate medical attention after recognition. The chapter keeps clinician monitoring and patient education distinct and does not import a labeled pain regimen into NFCI.",
+      "section": "S07",
+      "challenge": "Does a patient need to wait for a routine visit if breathing becomes depressed?",
+      "sources": [
+        {
+          "source_id": "dailymed-neurontin-9793",
+          "passage_sha256": "8e97e86d4d7c87733815878a48a3d2845ff3bec991b0d1988f845ec9f4fa24ec"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Evaluate neuropathy after NFCI, including intraepidermal nerve fiber density in specialist evaluation. Refer patients with chronic neuropathic pain or complex regional pain syndrome to a pain specialist. [@wms-nfci-2023-full] [@wms-nfci-2023-full]",
+      "outcome": "supported",
+      "reason": "WMS long-term management p177 directs fiber-density assessment in people with neuropathy and specialist referral for chronic neuropathic pain/CRPS. The narrative on pp176–177 describes referral for persistent pain generally; coexisting CRPS is not required.",
+      "section": "S07",
+      "challenge": "Who receives nerve fiber assessment and pain-specialist referral?",
+      "sources": [
+        {
+          "source_id": "wms-nfci-2023-full",
+          "passage_sha256": "b9c12e905085a8e77465f4bc59091d4e2139d193a7486e6f701ce19e6b6e1d9d"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Dry and gradually warm skin affected by chilblains. Protect it from further cold and damp and avoid hot water or direct heat. [@nhs-chilblains-2026] Avoid scratching or picking at chilblains. [@nhs-chilblains-2026]",
+      "outcome": "supported",
+      "reason": "NHS instructions advise slow warming, avoiding cold/damp or direct heat, and avoiding picking or scratching. These are NHS recommendations for chilblains.",
+      "section": "S07",
+      "challenge": "Does home care permit scratching or rapid heating?",
+      "sources": [
+        {
+          "source_id": "nhs-chilblains-2026",
+          "passage_sha256": "4f6cbdfbe92a1c0193c3e447283db93c8ba77cf63277443f3ec26a976dd614f0"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Seek GP review for chilblains with pus, a very high temperature, feeling hot, cold or shivery, diabetes, recurrence, or no improvement after 2 to 3 weeks. [@nhs-chilblains-2026] The usual course gives a patient a reason to seek reassessment if lesions persist. Pus, a very high temperature, feeling hot, cold or shivery, or diabetes are reasons for GP review without waiting for the lesions to persist. Someone with recurrent lesions may need investigation for the cause, even if the lesions settle each time the person leaves the cold. [@nhs-chilblains-2026]",
+      "outcome": "supported",
+      "reason": "NHS GP advice separates recurrence, diabetes, pus, systemic symptoms and failure to improve after 2–3 weeks. It allows investigations when the cause is uncertain.",
+      "section": "S07",
+      "challenge": "Do recurrent lesions have to persist weeks to warrant review?",
+      "sources": [
+        {
+          "source_id": "nhs-chilblains-2026",
+          "passage_sha256": "700382cec43c179e9cb9858cacecbd641781681ae3788f6fac60d0f0c1e1517b"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Limit exposure to cold and wet, rotate duties to allow drying and use insulating footwear that allows room for the foot and its socks. [@wms-nfci-2023-full] A dry pair of socks buried in a pack helps only if the itinerary allows the person to stop, remove boots and dry the feet. Dry sleeping socks and a sheltered opportunity to change matter on a route with repeated wet crossings.",
+      "outcome": "supported",
+      "reason": "WMS p178 recommends limiting exposure, regular rotation and insulating nonconstricting clothing. A sheltered stop to dry feet is an application of these measures.",
+      "section": "S08",
+      "challenge": "Are rotation and footwear recommendations specific to reducing wet-cold exposure?",
+      "sources": [
+        {
+          "source_id": "wms-nfci-2023-full",
+          "passage_sha256": "00185d6b05ec51c0912afe50941ddddd09b3daf7840739724d589dbfae90c018"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "In wet conditions WMS recommends changing into dry socks 2 or 3 times daily. [@wms-nfci-2023-full] The immediate aim is keeping feet dry and unconstricted. This strong recommendation rests on low-quality evidence. Pack enough dry socks and allow time to use them. Change conditions as well as clothing when the team cannot keep feet warm or dry. [@wms-nfci-2023-full]",
+      "outcome": "supported",
+      "reason": "WMS Prevention p178 C11/N11 specifies 2 or 3 changes per day in wet conditions, grade 1C. The chapter retains the setting, count and low evidence quality.",
+      "section": "S08",
+      "challenge": "Is the sock-change number a prescribed interval or a daily count?",
+      "sources": [
+        {
+          "source_id": "wms-nfci-2023-full",
+          "passage_sha256": "049d8a2e522e19b0c0dffcf736cba295d4ed02b8f6410ae93b51124221d0b136"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "WMS advises avoiding cold re-exposure after previous NFCI. In the postdischarge setting WMS permits normal activity in asymptomatic patients with a normal examination and normal response to cold. [@wms-nfci-2023-full]",
+      "outcome": "supported",
+      "reason": "WMS Prevention pp177–178 gives grade 1A advice against re-exposing prior NFCI victims to cold. The chapter reports it separately from WMS postdischarge guidance; neither is claimed to supersede the other.",
+      "section": "S08",
+      "challenge": "Is avoidance of cold re-exposure general WMS prevention advice?",
+      "sources": [
+        {
+          "source_id": "wms-nfci-2023-full",
+          "passage_sha256": "c19dc0beb77d13ae0f12197fa2f11e66564e4173ad390813278b6b7499062ed5"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "WMS advises avoiding cold re-exposure after previous NFCI. In the postdischarge setting WMS permits normal activity in asymptomatic patients with a normal examination and normal response to cold. [@wms-nfci-2023-full]",
+      "outcome": "supported",
+      "reason": "WMS p177 postdischarge recommendation requires asymptomatic status, normal examination and normal response to cold. Persistent cold response abnormality fails this criterion even with normal resting examination.",
+      "section": "S08",
+      "challenge": "Is return to normal activities universally permitted after symptoms disappear?",
+      "sources": [
+        {
+          "source_id": "wms-nfci-2023-full",
+          "passage_sha256": "6038ed1d0cf94864cc9affd15f81c50a762b5c795fa852208bcda93678f17c85"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "The UK military regimen allows graded re-exposure in asymptomatic patients with a normal examination. Normal responses to cold allow full duties. With minimal symptoms, outdoor work is permitted if the limb can stay warm enough to avoid numbness. [@wms-nfci-2023-full] The UK outdoor-work provision assumes the person can keep the feet warm enough to prevent numbness, a condition an exposed wet trek may not satisfy.",
+      "outcome": "supported",
+      "reason": "WMS p177 describes the UK military protocol. Asymptomatic soldiers with normal exam undergo graded exposure; normal cold responses allow full duty. Minimal symptoms allow outdoor work if warm enough to prevent numbness. C19 appropriately lacks society recommendation metadata. This is not unconditional clearance for a wet trek.",
+      "section": "S08",
+      "challenge": "Who authorizes graded exposure and outdoor work with minimal symptoms?",
+      "sources": [
+        {
+          "source_id": "wms-nfci-2023-full",
+          "passage_sha256": "81ea93629cc5f9c04d67cfad9e20c8de0269d6670da431e1b28519786f349d0c"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For recurrent chilblains, protect exposed skin from damp and cold and warm gradually after activity. [@wms-nfci-2023-full] [@nhs-chilblains-2026]",
+      "outcome": "supported",
+      "reason": "NHS prevention and self-care recommend protection from cold and damp, drying and gradual warming. UK military NFCI duty criteria are separate.",
+      "section": "S08",
+      "challenge": "Who provides the return-to-cold advice for recurrent pernio?",
+      "sources": [
+        {
+          "source_id": "nhs-chilblains-2026",
+          "passage_sha256": "d6101f201e8978ff42f554359dfc0a68e79511151bd6ddeee33b456805f40e28"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "- **wms-nfci-2023-full** — Prevention and Treatment of Nonfreezing Cold Injuries and Warm Water Immersion Tissue Injuries",
+      "outcome": "supported",
+      "reason": "The WMS guideline supplement is the original society source and its remit is NFCI and warm-water injury.",
+      "section": "S09",
+      "challenge": "Does the reference identify the applicable original authority?",
+      "sources": [
+        {
+          "source_id": "wms-nfci-2023-full",
+          "passage_sha256": "f599094fc68e61ab57bd604aaabf06b5a619129e9a44179da818195744fda28d"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "- **nhs-chilblains-2026** — Chilblains",
+      "outcome": "supported",
+      "reason": "NHS Chilblains was reviewed April 2026; the supplied page gives its next review in 2029.",
+      "section": "S09",
+      "challenge": "Does the reference identify the applicable original authority?",
+      "sources": [
+        {
+          "source_id": "nhs-chilblains-2026",
+          "passage_sha256": "fe0122350d8ecc878977611e0433183e62d6b62eec028dfaf670df6a75a7181c"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "- **dailymed-amitriptyline-c66e** — Amitriptyline hydrochloride tablets, US prescribing information (selected label passages)",
+      "outcome": "supported",
+      "reason": "The named US amitriptyline tablet label is represented by selected passages, adequate for the specific claims.",
+      "section": "S09",
+      "challenge": "Does the reference identify the applicable original authority?",
+      "sources": [
+        {
+          "source_id": "dailymed-amitriptyline-c66e",
+          "passage_sha256": "a455ae18f481c5e3c312c25e636d385f49d73a7d600d6966b21c8e7550fae6c5"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "- **dailymed-neurontin-9793** — Neurontin, US prescribing information (selected label passages)",
+      "outcome": "supported",
+      "reason": "The named Neurontin prescribing information is represented by selected passages. References and numeric claims are supported across all nine sections and no supplied document evidences supersession. No contract units were listed. External currency and unprovided label sections were outside this frozen review.",
+      "section": "S09",
+      "challenge": "Does the reference identify the applicable original authority?",
+      "sources": [
+        {
+          "source_id": "dailymed-neurontin-9793",
+          "passage_sha256": "325412056e04034daf68806a87e50f5cff3d9e5febb609675584c81d5c134be4"
+        }
+      ]
+    }
+  ],
+  "independent": [
+    {
+      "candidate_quote": "**A numb wet foot.** Suspect nonfreezing cold injury when an extremity stays cold and numb for hours to days, particularly in wet conditions. Protect it during evacuation and reassess after passive rewarming.",
+      "outcome": "supported",
+      "reason": "For a wet-boot patient still numb after hours, both prompt suspicion, protection, passive warming and reassessment. Neither declares NFCI at a fixed exposure duration.",
+      "id": "01-field-suspicion",
+      "sources": [
+        {
+          "source_id": "wms-nfci-2023-full",
+          "passage_sha256": "4f2e9c76aa8e3b7f3188d19f336fe832fc94d315b441cd5b6945e7a596ec13c2"
+        },
+        {
+          "source_id": "wms-nfci-2023-full",
+          "passage_sha256": "249ecc06ae434cacd4577beabf962a8a02085a3b3c2e887cf1664b8d53c95086"
+        },
+        {
+          "source_id": "wms-nfci-2023-full",
+          "passage_sha256": "7a00bec260bcc34288072b6b73b3d4dd974b4e3e1860d2a83ce1f6b38f8d3cda"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Treat hypothermia and associated frostbite first. Elevate the nonfreezing injury and let it warm passively at room temperature. Avoid water baths, forced air and heating pads.",
+      "outcome": "supported",
+      "reason": "In the field card “first” sets associated hypothermia and frostbite ahead of treatment of the nonfreezing injury. This matches the graded field recommendation. In a patient with all three conditions, detailed WMS guidance and the chapter below put systemic hypothermia first, then frostbite. The regional active-heat prohibition applies to the NFCI limb.",
+      "id": "02-field-warming",
+      "sources": [
+        {
+          "source_id": "wms-nfci-2023-full",
+          "passage_sha256": "ead2ff2a0ecc4f3921c3256c250ab1c1f27c677f7ea656fcadc6aee37bf0894f"
+        },
+        {
+          "source_id": "wms-nfci-2023-full",
+          "passage_sha256": "d3c784d229157463b7e92e229e47033a5f944e24b204a7c58414f105d5146775"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Arrange transport that avoids walking on swollen feet. If walking is necessary\n        for evacuation, use thick padding socks in roomy footwear if available.",
+      "outcome": "supported",
+      "reason": "For swollen feet, both prefer nonwalking transport. If walking is necessary for evacuation, even without an immediate threat, both permit it and advise padding in unconstricting footwear if possible.",
+      "id": "03-evacuation",
+      "sources": [
+        {
+          "source_id": "wms-nfci-2023-full",
+          "passage_sha256": "7b626413673534f88ee03d978bd33123239e1cffcb4ecad03b9ed8e9b7303d47"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "**Threatened tissue.** Suspected tissue necrosis warrants emergency surgical consultation.",
+      "outcome": "supported",
+      "reason": "Suspicion alone triggers emergency surgical input in both. Waiting for demarcation or proof of infection would delay the indicated consultation.",
+      "id": "04-necrosis",
+      "sources": [
+        {
+          "source_id": "wms-nfci-2023-full",
+          "passage_sha256": "cfc092faccceba469d4fd48b48afb874c09525adedc58566f54067f0f965b07f"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "**Itchy acral patches.** Dry and gradually warm skin affected by chilblains. Protect it from further cold and damp and avoid hot water or direct heat.",
+      "outcome": "supported",
+      "reason": "For itchy chilblains after cold exposure, both direct gradual drying/warming and protection from further damp cold. Neither would advise a hot bath or radiator.",
+      "id": "05-chilblain-rewarming",
+      "sources": [
+        {
+          "source_id": "nhs-chilblains-2026",
+          "passage_sha256": "ef264b68b3df58445637828b350c589acdf445c48669e13c1e9f1d47c5507adf"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Seek GP review for chilblains with pus, a very high temperature, feeling hot, cold or shivery, diabetes, recurrence, or no improvement after 2 to 3 weeks.",
+      "outcome": "supported",
+      "reason": "Each item is an independent, nonurgent GP referral indication. A patient with pus, diabetes, recurrence or the specified systemic symptoms qualifies before two weeks. The interval applies to lack of improvement.",
+      "id": "06-chilblain-triage",
+      "sources": [
+        {
+          "source_id": "nhs-chilblains-2026",
+          "passage_sha256": "6f1dd2fa4a2ff6dcf30b66c7014e146b1f586c5de36f5fba79ab897387438050"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "An asymptomatic patient with a normal examination and no persistent neurologic symptoms after rewarming does not have nonfreezing cold injury.",
+      "outcome": "supported",
+      "reason": "Both exclude NFCI after an uncomplicated exposure when asymptomatic with a normal exam and no persisting neurologic symptoms after warming. A later normal-looking foot in someone with prior injury and persisting cold sensitivity does not meet this rule.",
+      "id": "07-clinical-exclusion",
+      "sources": [
+        {
+          "source_id": "wms-nfci-2023-full",
+          "passage_sha256": "5ddf7d7964d1ca29a55eb6ae1137d6b74dcc259a2f766b8756e1eda1d4eaebd9"
+        },
+        {
+          "source_id": "wms-nfci-2023-full",
+          "passage_sha256": "ddfe33c242bf68cf77217a25688c43905900e05c3e37dbf18d0130ab335181f7"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Assess gait from the history if the feet are swollen. Making the patient demonstrate that they can walk exposes an insensate foot to needless load.",
+      "outcome": "supported",
+      "reason": "For a swollen insensate foot, a test walk is unnecessary for evacuation and conflicts with WMS advice to avoid walking. History avoids loading the foot.",
+      "id": "08-swollen-gait",
+      "sources": [
+        {
+          "source_id": "wms-nfci-2023-full",
+          "passage_sha256": "7b626413673534f88ee03d978bd33123239e1cffcb4ecad03b9ed8e9b7303d47"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "A still-frozen frostbitten area is firm or hard and waxy. Wet cold above freezing can produce a soft, insensate limb. The patient who spent the day wading and the night exposed below freezing may have both injuries. Treat systemic hypothermia first, then address actual frostbite using the frostbite pathway. Applying that pathway's water-bath treatment to an isolated nonfreezing injury can increase pain and swelling. Previous thawing makes consistency less helpful, so ask about earlier findings before assigning the diagnosis.",
+      "outcome": "supported",
+      "reason": "For a cold wet foot with a subsequently frozen toe plus hypothermia, both distinguish frozen tissue, prioritize systemic hypothermia, then treat frostbite before NFCI. Neither applies active water rewarming to an isolated NFCI. This chapter does not supply the separate frostbite protocol.",
+      "id": "09-frozen-tissue",
+      "sources": [
+        {
+          "source_id": "wms-nfci-2023-full",
+          "passage_sha256": "52c09801cb05870b147b99a90c2d13624f2113d0a3755730a1b26fc759b8dcae"
+        },
+        {
+          "source_id": "wms-nfci-2023-full",
+          "passage_sha256": "81e96b12c76e24009fd0cec5081dab54b155ed5189845b861180692d237c1c6a"
+        },
+        {
+          "source_id": "wms-nfci-2023-full",
+          "passage_sha256": "d3c784d229157463b7e92e229e47033a5f944e24b204a7c58414f105d5146775"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "The WMS supplement excludes chilblains from its treatment recommendations. The advice here for uncomplicated chilblains follows NHS guidance.",
+      "outcome": "supported",
+      "reason": "WMS excludes pernio and the NHS supplies separate public self-care guidance. For isolated chilblains the latter applies; this introduces no rule for preferring one authority over another in an overlapping population.",
+      "id": "10-pernio-scope",
+      "sources": [
+        {
+          "source_id": "wms-nfci-2023-full",
+          "passage_sha256": "a7329264ddc8c75961d65ae7a7b59120cad8c77d1244621461caa827efe02bb9"
+        },
+        {
+          "source_id": "nhs-chilblains-2026",
+          "passage_sha256": "1602fe75258d48313b558057728058139a453a6c4b8cd7c410236fef2be9b91e"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "When neurologic signs or symptoms last more than one week after extremity exposure to cold, NFCI is likely once other explanations for peripheral neuropathy have been excluded.",
+      "outcome": "supported",
+      "reason": "After eight days of neurologic symptoms in a cold-exposed extremity, the likelihood statement applies only after other neuropathy causes are excluded in both. The week is not a required waiting period to suspect or protect an injury.",
+      "id": "11-persistent-neurology",
+      "sources": [
+        {
+          "source_id": "wms-nfci-2023-full",
+          "passage_sha256": "05a04b99c23a2f9b70dd4c86598d20cd9ef9829094f127993d92cca177ba1c35"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "A unilateral area of progressive inflammation accompanied by systemic illness should reopen the differential.",
+      "outcome": "supported",
+      "reason": "In a systemically unwell patient with unilateral inflammation both prompt evaluation for infection or other diagnoses, without requiring all infections to present this way.",
+      "id": "12-infectious-differential",
+      "sources": [
+        {
+          "source_id": "wms-nfci-2023-full",
+          "passage_sha256": "f7ebd2534f82851f679d4257d95ed6783836bd323f81d9bb23ae2488533d4ad5"
+        },
+        {
+          "source_id": "wms-nfci-2023-full",
+          "passage_sha256": "9d54177129fec4b9f3c01c4ccc5d7125abb758d9b12122b55f3da26261d63913"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Remove constriction, dry the affected limb gently and provide shelter for the whole patient. Protect the injured limb from compression. Leave the skin open to air when feasible or use a light, loose dressing.",
+      "outcome": "supported",
+      "reason": "For an edematous foot in tight, wet footwear, relieving compression, drying and preventing further cooling agree with WMS. Either air exposure or a loose, light dressing is allowed.",
+      "id": "13-dressing",
+      "sources": [
+        {
+          "source_id": "wms-nfci-2023-full",
+          "passage_sha256": "753f422e04731f8a46e9449e4bcc419f1b4016d3f9520b70c92e0825b2e90652"
+        },
+        {
+          "source_id": "wms-nfci-2023-full",
+          "passage_sha256": "2e95c0402ab640e46a95cfd1deab540df56d97af57e2a0ffc8392e0f91230700"
+        },
+        {
+          "source_id": "wms-nfci-2023-full",
+          "passage_sha256": "4e80ccdd82a99cfdac7cb9eb33da140b1971a7d0c9c52c896d2860140b41c297"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Use clinically appropriate analgesia and reassess the skin and sensation. Pain may intensify as sensation returns. Heating an insensate foot to make it comfortable, or applying ice to suppress burning pain, can inflict a second injury. Effective warming of the hypothermic patient and passive local care of the injured foot are compatible.",
+      "outcome": "supported",
+      "reason": "For escalating pain during warming, both offer analgesia and avoid ice and active heat to the insensate foot. The restriction on local rewarming leaves systemic hypothermia treatment available.",
+      "id": "14-analgesia-ice",
+      "sources": [
+        {
+          "source_id": "wms-nfci-2023-full",
+          "passage_sha256": "b02b7251768a819fb2ed679e00085d2dcbc3801a7866073787ef27150826a55f"
+        },
+        {
+          "source_id": "wms-nfci-2023-full",
+          "passage_sha256": "26b46624b755eb2b96d03cf53074fe56561c573b71a37c7af1ebe435143d6c7c"
+        },
+        {
+          "source_id": "wms-nfci-2023-full",
+          "passage_sha256": "03b1cb24f37fda85e770d81c6fa54f7c6a153bad02aad9cdf4cf22c564868640"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Arrange transport that avoids walking on swollen feet. If walking is necessary for evacuation, use thick padding socks in roomy footwear if available. [@wms-nfci-2023-full] If the group can carry the patient without compromising rescue, protect the elevated limb from pressure and repeated cold. If immediate danger makes a walk unavoidable, plan the shortest safe extraction and check padding and boot fit as swelling evolves. Thick socks in an already tight boot defeat the purpose. Communicate what the patient could feel before and after shelter, whether walking was unavoidable, and which areas were compressed. These are field applications of the WMS transport guidance.",
+      "outcome": "supported",
+      "reason": "The opening condition is necessity for evacuation. Immediate danger is subsequently one example, with safe distance, boot-fit checks and handover offered as field applications. In a stable patient who must walk because transport cannot reach the site, the initial conditional still permits walking. WMS does not prescribe a distance or require immediate danger.",
+      "id": "15-evacuation-necessity",
+      "sources": [
+        {
+          "source_id": "wms-nfci-2023-full",
+          "passage_sha256": "753f422e04731f8a46e9449e4bcc419f1b4016d3f9520b70c92e0825b2e90652"
+        },
+        {
+          "source_id": "wms-nfci-2023-full",
+          "passage_sha256": "386b64e8475a1c254354f2a1683e7897ea053438e47f5ef489f45a11f9377d42"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "A foot that is becoming increasingly tense or has focal tissue breakdown deserves assessment for pressure injury, including compartment syndrome, rather than reassurance based on the original exposure.",
+      "outcome": "supported",
+      "reason": "An increasingly tense limb in constricting footwear or focal breakdown requires assessment for pressure injury and potential compartment syndrome, consistent with the original even in a patient with established NFCI.",
+      "id": "16-pressure",
+      "sources": [
+        {
+          "source_id": "wms-nfci-2023-full",
+          "passage_sha256": "ff5df22a47a74be2a09ca6678bf3a6d69bedb2b7e36955de2609c6f45d95ff37"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Obtain radiographs of an affected extremity if trauma is known or suspected.",
+      "outcome": "supported",
+      "reason": "In a fall with suspected foot trauma both direct x-rays. Neither uses radiographs to diagnose uncomplicated NFCI.",
+      "id": "17-radiographs",
+      "sources": [
+        {
+          "source_id": "wms-nfci-2023-full",
+          "passage_sha256": "8fce6d1e1f71aa112c11f0f12456cb0489e53c014c9ff4c4b18127a740969ffc"
+        },
+        {
+          "source_id": "wms-nfci-2023-full",
+          "passage_sha256": "ca8ba817ba4ba656d8727e1b089a27e44084d8c6837dd718e2606989e5fc5636"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Worsening symptoms after the first 2 to 3 days should trigger evaluation for another cause.",
+      "outcome": "supported",
+      "reason": "New deterioration on day four prompts a search for another cause in both. This condition is a positive trigger and does not defer earlier evaluation of an infection or pressure emergency.",
+      "id": "18-late-worsening",
+      "sources": [
+        {
+          "source_id": "wms-nfci-2023-full",
+          "passage_sha256": "bddfe16770788fb35576c6cd3c431b18e91fb97750326070f1e378c1b4be363a"
+        },
+        {
+          "source_id": "wms-nfci-2023-full",
+          "passage_sha256": "e554854c77eb58de89abd851568402a9cfdbd555c133247709ca0ed6384c023f"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "An isolated low-grade fever after nonfreezing cold injury does not by itself justify antibiotics. Treat clinical infection and avoid routine antibiotic prophylaxis.",
+      "outcome": "supported",
+      "reason": "Both withhold antibiotics for an isolated low-grade fever and for uncomplicated NFCI prophylaxis, and treat clinical infection when present. The original does not require positive cultures.",
+      "id": "19-fever",
+      "sources": [
+        {
+          "source_id": "wms-nfci-2023-full",
+          "passage_sha256": "2039056d4732d999c7f4e40ecaa34ff51b72f43240dc6e937df77fac31b9d0b8"
+        },
+        {
+          "source_id": "wms-nfci-2023-full",
+          "passage_sha256": "a8ce88cab675e8691346c85868663ea9500403e6b3fbef902c4b99aafe8e65c5"
+        },
+        {
+          "source_id": "wms-nfci-2023-full",
+          "passage_sha256": "5a74dd29e780733467d1dc1362381b8ffd573578bc5c256dcb259ee9f37c8f47"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Examine for cellulitis, infected traumatic blisters and wounds that warrant tetanus prophylaxis.",
+      "outcome": "supported",
+      "reason": "A coexisting wound prompts assessment for standard tetanus prophylaxis, with treatment when indicated. WMS also names associated frostbite. The chapter sends frostbite to its own pathway and does not require prophylaxis for intact isolated NFCI.",
+      "id": "20-tetanus",
+      "sources": [
+        {
+          "source_id": "wms-nfci-2023-full",
+          "passage_sha256": "5807bd0997169f2c40b58212a980ba93acb689f85f845b5ed5ad80bc487e68f6"
+        },
+        {
+          "source_id": "wms-nfci-2023-full",
+          "passage_sha256": "cfe81dce7f0a8a0c4f993e4585ef9b6294e9753c7a0f8c2a65435e3f9e74d71c"
+        },
+        {
+          "source_id": "wms-nfci-2023-full",
+          "passage_sha256": "6a61c7796baaab727bf971219e372bb2992ff5310ff4c74b2372c0a05ed134e9"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "If cellulitis complicates nonfreezing cold injury, WMS advises covering staphylococci, streptococci and Pseudomonas. Choice of regimen depends on the patient, infection severity and local guidance.",
+      "outcome": "supported",
+      "reason": "For clinical cellulitis, both cover all three organism groups. WMS does not prescribe a particular antibiotic in this passage. Individual regimen selection is compatible with the specified coverage.",
+      "id": "21-cellulitis",
+      "sources": [
+        {
+          "source_id": "wms-nfci-2023-full",
+          "passage_sha256": "e860d5bfa2257d97da884bb327e402c12a4ddf2d9d41c5e42a3de83a8d1bab6c"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Patients with suspected necrosis need emergency surgical consultation alongside management of any infection.",
+      "outcome": "supported",
+      "reason": "Both require emergency surgical input for suspected necrosis, including when concomitant cellulitis is already being treated.",
+      "id": "22-consult-with-infection",
+      "sources": [
+        {
+          "source_id": "wms-nfci-2023-full",
+          "passage_sha256": "a8ce88cab675e8691346c85868663ea9500403e6b3fbef902c4b99aafe8e65c5"
+        },
+        {
+          "source_id": "wms-nfci-2023-full",
+          "passage_sha256": "e860d5bfa2257d97da884bb327e402c12a4ddf2d9d41c5e42a3de83a8d1bab6c"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Conventional analgesia may give little relief from the neuropathic pain of the hyperemic phase. In its hospital guidance WMS recommends amitriptyline when anti-inflammatory and opioid analgesia are ineffective and suggests considering gabapentin for inadequate relief on amitriptyline. These recommendations have limited evidence.",
+      "outcome": "supported",
+      "reason": "In hospital the original specifies NSAIDs and opioids as the anti-inflammatory and opioid analgesics at issue, then recommends amitriptyline when ineffective. Inadequate relief on amitriptyline permits a gabapentin trial. The chapter preserves the different strengths of the two actions and acknowledges limited evidence.",
+      "id": "23-hospital-analgesia",
+      "sources": [
+        {
+          "source_id": "wms-nfci-2023-full",
+          "passage_sha256": "17373748e3158a3fd953ad373f13a65162cae8a9de48f503420be17e85873633"
+        },
+        {
+          "source_id": "wms-nfci-2023-full",
+          "passage_sha256": "d5515fad678379c9c587804eaf851856eff6be75ce7342a9e5547a840b337496"
+        },
+        {
+          "source_id": "wms-nfci-2023-full",
+          "passage_sha256": "b8588adfcf37584645b7739c55437a6343b7b8d0b91bfd308cd93b227199ab5e"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "In hospital care of hyperemic NFCI, WMS describes amitriptyline 50–100 mg daily at bedtime as potentially effective, especially when begun as pain develops. This range does not define an initial field dose or a maximum.",
+      "outcome": "supported",
+      "reason": "In the hospital pain discussion 50–100 mg daily at bedtime may be effective, especially when started as pain develops. Both texts distinguish this observation from a universal starting dose, field protocol or formal maximum.",
+      "id": "24-amitriptyline-range",
+      "sources": [
+        {
+          "source_id": "wms-nfci-2023-full",
+          "passage_sha256": "17373748e3158a3fd953ad373f13a65162cae8a9de48f503420be17e85873633"
+        },
+        {
+          "source_id": "wms-nfci-2023-full",
+          "passage_sha256": "d5515fad678379c9c587804eaf851856eff6be75ce7342a9e5547a840b337496"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "WMS gives no NFCI-specific route, starting dose, titration schedule or maximum for either drug, and no gabapentin regimen.",
+      "outcome": "supported",
+      "reason": "WMS describes an amitriptyline dose range and timing. It supplies no distinct initial dose, route, titration or ceiling for either agent and no numeric gabapentin schedule. A new prescription cannot fill these gaps from that passage alone.",
+      "id": "25-nfci-regimens",
+      "sources": [
+        {
+          "source_id": "wms-nfci-2023-full",
+          "passage_sha256": "7d5f05ec7035fa9934aab51fe67e351d6b16de88e795c64a7740ae13b9f69766"
+        },
+        {
+          "source_id": "wms-nfci-2023-full",
+          "passage_sha256": "d5515fad678379c9c587804eaf851856eff6be75ce7342a9e5547a840b337496"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Neither drug has a US indication for NFCI pain. The US amitriptyline tablet label is for depression.",
+      "outcome": "supported",
+      "reason": "The supplied US tablet label indicates depression. The gabapentin label lists adult postherpetic neuralgia and adjunctive treatment of partial-onset seizures in epilepsy from age three. Neither identifies NFCI pain, so using either for NFCI is off-label.",
+      "id": "26-label-indications",
+      "sources": [
+        {
+          "source_id": "dailymed-amitriptyline-c66e",
+          "passage_sha256": "a455ae18f481c5e3c312c25e636d385f49d73a7d600d6966b21c8e7550fae6c5"
+        },
+        {
+          "source_id": "dailymed-neurontin-9793",
+          "passage_sha256": "325412056e04034daf68806a87e50f5cff3d9e5febb609675584c81d5c134be4"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "The US amitriptyline tablet label is for depression. Prior hypersensitivity is a contraindication.",
+      "outcome": "supported",
+      "reason": "A previous hypersensitivity reaction to amitriptyline precludes its use under the US label and the chapter.",
+      "id": "27-amitriptyline-allergy",
+      "sources": [
+        {
+          "source_id": "dailymed-amitriptyline-c66e",
+          "passage_sha256": "11417349eef10537a3e4468c03e968739ed2987161f8afedd25ba9b69dec1015"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Observe patients with cardiovascular disorders closely.",
+      "outcome": "supported",
+      "reason": "For stable cardiovascular disease, the label and chapter call for close observation. This is not a blanket prohibition in all cardiovascular disorders.",
+      "id": "28-amitriptyline-cardiovascular",
+      "sources": [
+        {
+          "source_id": "dailymed-amitriptyline-c66e",
+          "passage_sha256": "688bc5b75d76a6c45705dec192ecadc8126c2d3652d6f039f209de112d9cb552"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Avoid concomitant monoamine oxidase inhibitors or cisapride.",
+      "outcome": "supported",
+      "reason": "A patient taking either interacting drug should not receive concurrent amitriptyline under either the label or this instruction.",
+      "id": "29-amitriptyline-interactions",
+      "sources": [
+        {
+          "source_id": "dailymed-amitriptyline-c66e",
+          "passage_sha256": "3a5ef672e57de84e94d98398d500edc7dc13d0e5d356e29309fb4978492601c3"
+        },
+        {
+          "source_id": "dailymed-amitriptyline-c66e",
+          "passage_sha256": "f6a3255c6ffca389ff00352b3f5b5d9a0eb62a03466e1bc076f5e2f4fc1c572c"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Allow at least 14 days after stopping a monoamine oxidase inhibitor before cautiously starting amitriptyline, then increase the dose gradually to optimal response.",
+      "outcome": "supported",
+      "reason": "After stopping an MAOI ten days ago, both wait until at least day 14 before a cautious start and gradual increase. The elapsed time is directional and the dose is not defined here.",
+      "id": "30-maoi-switch",
+      "sources": [
+        {
+          "source_id": "dailymed-amitriptyline-c66e",
+          "passage_sha256": "3a5ef672e57de84e94d98398d500edc7dc13d0e5d356e29309fb4978492601c3"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "The label advises against use during acute recovery from myocardial infarction.",
+      "outcome": "supported",
+      "reason": "In acute recovery following MI, both advise against use. Neither creates a lifetime contraindication after any MI.",
+      "id": "31-mi",
+      "sources": [
+        {
+          "source_id": "dailymed-amitriptyline-c66e",
+          "passage_sha256": "1ef1638b217f5bc9ab58ed990d1c2eb8f28a75d3b1b6129f9989b4d31c78b011"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "US-labeled Neurontin indications include adult postherpetic neuralgia and adjunctive treatment of partial-onset seizures in patients with epilepsy aged 3 years and older.",
+      "outcome": "supported",
+      "reason": "Age three applies to adjunctive seizure treatment in epilepsy; the postherpetic neuralgia indication is adult. Neither authorizes an NFCI regimen for a three-year-old.",
+      "id": "32-neurontin-licensed",
+      "sources": [
+        {
+          "source_id": "dailymed-neurontin-9793",
+          "passage_sha256": "325412056e04034daf68806a87e50f5cff3d9e5febb609675584c81d5c134be4"
+        },
+        {
+          "source_id": "dailymed-neurontin-9793",
+          "passage_sha256": "954b8b613a9d2fa7c3163c952cbdf309208fffddfcf8d819e908ade0d4ff4ade"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Known hypersensitivity to gabapentin or its ingredients is a contraindication.",
+      "outcome": "supported",
+      "reason": "Known hypersensitivity to an ingredient as well as to gabapentin precludes Neurontin under both texts.",
+      "id": "33-neurontin-allergy",
+      "sources": [
+        {
+          "source_id": "dailymed-neurontin-9793",
+          "passage_sha256": "212cd3715e84a99e1367a9c13f710ed361bd646382f23239c8285f984218b2d3"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "The label recommends adjusting dosage for patients aged 12 years or older with renal impairment or on hemodialysis.",
+      "outcome": "supported",
+      "reason": "For a 12-year-old with renal impairment or undergoing hemodialysis the label recommends dosage adjustment. This identifies the scope of the cited recommendation and does not assert normal dosing below age 12.",
+      "id": "34-renal",
+      "sources": [
+        {
+          "source_id": "dailymed-neurontin-9793",
+          "passage_sha256": "cd545a1b71730ed254d06d9d54dc0146f366cc131b1ef77b39771f0f210d2dea"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Monitor for sedation and respiratory depression when prescribing with other central nervous system depressants, including opioids, or to patients with underlying respiratory impairment. Consider a low starting dose in these settings.",
+      "outcome": "supported",
+      "reason": "For a patient with underlying respiratory impairment even without opioid use, or one co-prescribed another CNS depressant, both monitor for respiratory depression and sedation and consider a low initial dose. This is clinician discretion, not a required starting dose.",
+      "id": "35-breathing-monitor",
+      "sources": [
+        {
+          "source_id": "dailymed-neurontin-9793",
+          "passage_sha256": "461c59bd78365736064d48f6a5287fb025c673ec9b44b52f90011c11ea3885c8"
+        },
+        {
+          "source_id": "dailymed-neurontin-9793",
+          "passage_sha256": "cecd80728dc8eab500080b966fa1f4067bafc2dc83d62b3be97c21c5e2d5d603"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Teach patients how to recognize respiratory depression and to seek immediate medical attention if it occurs.",
+      "outcome": "supported",
+      "reason": "Patient education is general; respiratory depression warrants immediate medical attention regardless of exposure to another depressant.",
+      "id": "36-breathing-escalation",
+      "sources": [
+        {
+          "source_id": "dailymed-neurontin-9793",
+          "passage_sha256": "8e97e86d4d7c87733815878a48a3d2845ff3bec991b0d1988f845ec9f4fa24ec"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "The dosing schedules for depression or postherpetic neuralgia do not establish a starting dose for a cold-injured traveler. They are decisions for a clinician who can assess suitability and monitor the patient's response.",
+      "outcome": "supported",
+      "reason": "A field clinician cannot take a depression or postherpetic-neuralgia starting dose as a validated NFCI starting dose. WMS offers no such extrapolation. The separate indications belong to the US labels.",
+      "id": "37-do-not-extrapolate",
+      "sources": [
+        {
+          "source_id": "wms-nfci-2023-full",
+          "passage_sha256": "7d5f05ec7035fa9934aab51fe67e351d6b16de88e795c64a7740ae13b9f69766"
+        },
+        {
+          "source_id": "dailymed-amitriptyline-c66e",
+          "passage_sha256": "a455ae18f481c5e3c312c25e636d385f49d73a7d600d6966b21c8e7550fae6c5"
+        },
+        {
+          "source_id": "dailymed-neurontin-9793",
+          "passage_sha256": "643f441dae8c0a4155e067a77975d264480c1f221650c82dacda42ee98fd64d0"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Evaluate neuropathy after NFCI, including intraepidermal nerve fiber density in specialist evaluation.",
+      "outcome": "supported",
+      "reason": "Postdischarge patients with neuropathy undergo assessment including intraepidermal nerve fiber density. Neither instructs biopsy of every asymptomatic cold-exposed person.",
+      "id": "38-neuropathy-assessment",
+      "sources": [
+        {
+          "source_id": "wms-nfci-2023-full",
+          "passage_sha256": "86d27f8e8684b0af36eff155d214aa6263ac2550e31e4e22bab7252b4a40565d"
+        },
+        {
+          "source_id": "wms-nfci-2023-full",
+          "passage_sha256": "ea1230649a9c3e2640060bea06eb2fd8c7837c8ca09f382fa62a00f8b08eeb07"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Refer patients with chronic neuropathic pain or complex regional pain syndrome to a pain specialist.",
+      "outcome": "supported",
+      "reason": "For persistent neuropathic pain after NFCI, including CRPS, the graded guidance and UK description support pain-specialist referral. The UK description refers persistent pain independent of a CRPS diagnosis.",
+      "id": "39-pain-referral",
+      "sources": [
+        {
+          "source_id": "wms-nfci-2023-full",
+          "passage_sha256": "104bba9d7f611efdf58867e4798ea2c634cad852060e099c3894c4ffe78be269"
+        },
+        {
+          "source_id": "wms-nfci-2023-full",
+          "passage_sha256": "6fb35a06b9a139c4daa8d014cb6e08459d10ce8d4f86c73885b4016160046735"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Pus, a very high temperature, feeling hot, cold or shivery, or diabetes are reasons for GP review without waiting for the lesions to persist. Someone with recurrent lesions may need investigation for the cause, even if the lesions settle each time the person leaves the cold.",
+      "outcome": "supported",
+      "reason": "In a patient with new pus or diabetes or recurrent resolving lesions neither text requires waiting two to three weeks. NHS describes specialist testing as conditional on uncertainty about cause; the chapter also leaves investigation discretionary.",
+      "id": "40-followup-pernio",
+      "sources": [
+        {
+          "source_id": "nhs-chilblains-2026",
+          "passage_sha256": "700382cec43c179e9cb9858cacecbd641781681ae3788f6fac60d0f0c1e1517b"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Limit exposure to cold and wet, rotate duties to allow drying and use insulating footwear that allows room for the foot and its socks.",
+      "outcome": "supported",
+      "reason": "For workers in wet boots both reduce exposure, rotate personnel and use nonconstricting insulation to keep extremities dry and warm.",
+      "id": "41-rotation",
+      "sources": [
+        {
+          "source_id": "wms-nfci-2023-full",
+          "passage_sha256": "dfd6d321043bf42067ad3bf936b7c02e5ad6e96ad43fffffe7516e6be42ed2d2"
+        },
+        {
+          "source_id": "wms-nfci-2023-full",
+          "passage_sha256": "00185d6b05ec51c0912afe50941ddddd09b3daf7840739724d589dbfae90c018"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "In wet conditions WMS recommends changing into dry socks 2 or 3 times daily. [@wms-nfci-2023-full] The immediate aim is keeping feet dry and unconstricted. This strong recommendation rests on low-quality evidence.",
+      "outcome": "supported",
+      "reason": "For repeated wet exposure, both specify changing into dry socks two or three times daily and keeping feet as dry as possible. The quoted grade for change frequency is 1C.",
+      "id": "42-sock-changes",
+      "sources": [
+        {
+          "source_id": "wms-nfci-2023-full",
+          "passage_sha256": "d99e4d4957d835e87c16e3b40031de11337b42c1324a0cedcb0e7d19bcb87cb4"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "WMS advises avoiding cold re-exposure after previous NFCI. In the postdischarge setting WMS permits normal activity in asymptomatic patients with a normal examination and normal response to cold.",
+      "outcome": "supported",
+      "reason": "Two WMS passages have distinct contexts. General prevention advises avoiding cold re-exposure after previous NFCI. The postdischarge regimen allows normal activities when asymptomatic with normal exam and normal cold responses. Neither passage explicitly defines normal activity as unrestricted future cold exposure; the chapter does not add such an assurance.",
+      "id": "43-wms-reexposure",
+      "sources": [
+        {
+          "source_id": "wms-nfci-2023-full",
+          "passage_sha256": "3210dbbe660b54cc5987192db574bd4ccbe470f7224fe314f143679ca1ec8cbf"
+        },
+        {
+          "source_id": "wms-nfci-2023-full",
+          "passage_sha256": "6038ed1d0cf94864cc9affd15f81c50a762b5c795fa852208bcda93678f17c85"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "The UK military regimen allows graded re-exposure in asymptomatic patients with a normal examination. Normal responses to cold allow full duties. With minimal symptoms, outdoor work is permitted if the limb can stay warm enough to avoid numbness.",
+      "outcome": "supported",
+      "reason": "UK military postdischarge care grades cold exposure with no symptoms and normal exam, returns soldiers to full duties after normal cold responses, and permits outdoor work with minimal symptoms if warmth prevents numbness. The chapter preserves these distinct thresholds and specifies the regimen.",
+      "id": "44-uk-duty",
+      "sources": [
+        {
+          "source_id": "wms-nfci-2023-full",
+          "passage_sha256": "81ea93629cc5f9c04d67cfad9e20c8de0269d6670da431e1b28519786f349d0c"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "The UK outdoor-work provision assumes the person can keep the feet warm enough to prevent numbness, a condition an exposed wet trek may not satisfy.",
+      "outcome": "supported",
+      "reason": "For a minimally symptomatic individual whose feet can stay warm on an outdoor duty, UK practice permits that work. A trek where warmth cannot be maintained fails that prerequisite. The chapter says “may,” so it does not declare that all civilian or wilderness activities are ineligible or give either recommendation precedence.",
+      "id": "45-uk-implementation",
+      "sources": [
+        {
+          "source_id": "wms-nfci-2023-full",
+          "passage_sha256": "e33078f4760b1f2922d851583fc770a38ef5696fb3126bd1ac809fd26cd8a8ce"
+        },
+        {
+          "source_id": "wms-nfci-2023-full",
+          "passage_sha256": "3210dbbe660b54cc5987192db574bd4ccbe470f7224fe314f143679ca1ec8cbf"
+        }
+      ]
+    }
+  ]
+}

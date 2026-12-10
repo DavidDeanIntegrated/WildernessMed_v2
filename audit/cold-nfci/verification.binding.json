@@ -1,0 +1,15 @@
+{
+  "binding_kind": "direct_evaluation",
+  "candidate_bytes_sha256": "b3b4ce48b3ef93af15c5006a5ff066450f9d6e613100124ef4512a32006d5c39",
+  "candidate_identity_sha256": "e9fe50b444cbcd8b9964c1856dc0d2c6d3a9c1ad2b18495746d002ea617473fa",
+  "evaluation_input_sha256": "2a09fb94aa6a0ce811a2a76794f93082f1816dfeeb0baa012aa057d6270b22f7",
+  "evaluation_run": "codex-local/09031a1728aef2048f1b5680cd7fa7401d8c6a731d93e68b0247f3cbe0132938/465d840a4c45dd1a6e0135d88390d02de21ad3e7b0733a0f3b5d91f2e7066b15/441dea089cd10421a934ab5b58ff867b0dcbec77bb16b82f2d4cdcfaf0e7e0ac",
+  "evidence_packet_sha256": "a61308574f87dd21aab7ff6baed1c1fa3222e3f6eec1ca5518f351848db76d8d",
+  "record": "verification pair binding",
+  "schema_version": 2,
+  "source_binding_sha256": null,
+  "source_verification_sha256": null,
+  "topic_id": "cold-nfci",
+  "verification_context_id": null,
+  "verification_sha256": "43f8e56d9962bdc18cbd324e932db05731c42ca614f7739e6a7ed80eb387a983"
+}

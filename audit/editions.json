@@ -124,6 +124,17 @@
       "knowledge/published/cold-hypothermia/verification.json": "e208880a4d76375deb5d2680592d88b93ed0b31687cd640dc489c30721f7ff46"
     }
   },
+  "cold-nfci": {
+    "status": "needs_physician_review",
+    "manuscript_sha256": "b3b4ce48b3ef93af15c5006a5ff066450f9d6e613100124ef4512a32006d5c39",
+    "request": "09031a1728aef2048f1b5680cd7fa7401d8c6a731d93e68b0247f3cbe0132938",
+    "reading": "97a01f4cc0b4db1e3dd27238e6b13323a9fcba7957ffaf1ac02cb9cf57608d25",
+    "packet_sha256": "a61308574f87dd21aab7ff6baed1c1fa3222e3f6eec1ca5518f351848db76d8d",
+    "comparisons_sha256": "2431e068eb7ef985e31d78b16ff1284898834b437d78d8a098dcccb9eae675fa",
+    "eligibility_sha256": "38f556862356ff23f9d109c7cb91625a0e67b9d07719249cadb0adf059cda000",
+    "whole_chapter_comparisons": 63,
+    "independent_comparisons": 45
+  },
   "diving-dcs": {
     "status": "original_publication",
     "manuscript_sha256": "90cfc09e994a8ce7aba852b8c90a830c558b03edbce0a260d5383619c0095fa7",

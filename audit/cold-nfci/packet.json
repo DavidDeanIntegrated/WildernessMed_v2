@@ -1,0 +1,531 @@
+{
+  "topic_id": "cold-nfci",
+  "generated_at": "2026-12-10T00:00:00-07:00",
+  "evidence_through": "2026-12-10",
+  "sources": [
+    {
+      "source_id": "wms-nfci-2023-full",
+      "type": "WMS clinical practice guideline supplement",
+      "evidence_tier": 2,
+      "note": "Prevention and Treatment of Nonfreezing Cold Injuries and Warm Water Immersion Tissue Injuries"
+    },
+    {
+      "source_id": "nhs-chilblains-2026",
+      "type": "National Health Service clinical guidance",
+      "evidence_tier": 2,
+      "note": "Chilblains"
+    },
+    {
+      "source_id": "dailymed-amitriptyline-c66e",
+      "type": "US prescribing information",
+      "evidence_tier": 2,
+      "note": "Amitriptyline hydrochloride tablets, US prescribing information (selected label passages)"
+    },
+    {
+      "source_id": "dailymed-neurontin-9793",
+      "type": "US prescribing information",
+      "evidence_tier": 2,
+      "note": "Neurontin, US prescribing information (selected label passages)"
+    }
+  ],
+  "claims": [
+    {
+      "id": "C01",
+      "category": "diagnosis",
+      "claim": "Suspect nonfreezing cold injury when an extremity stays cold and numb for hours to days, particularly in wet conditions. Protect it during evacuation and reassess after passive rewarming.",
+      "source_ids": [
+        "wms-nfci-2023-full"
+      ],
+      "confidence": "moderate",
+      "evidence_strength": "pp. 174–175, diagnosis and clinical course",
+      "wilderness_specific": true,
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-nfci-2023-full"
+      ]
+    },
+    {
+      "id": "C02",
+      "category": "treatment",
+      "claim": "Treat hypothermia and associated frostbite first. Elevate the nonfreezing injury and let it warm passively at room temperature. Avoid water baths, forced air and heating pads.",
+      "source_ids": [
+        "wms-nfci-2023-full"
+      ],
+      "confidence": "moderate",
+      "evidence_strength": "p. 176, prehospital care",
+      "wilderness_specific": true,
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-nfci-2023-full"
+      ]
+    },
+    {
+      "id": "C03",
+      "category": "evacuation",
+      "claim": "Arrange transport that avoids walking on swollen feet. If walking is necessary for evacuation, use thick padding socks in roomy footwear if available.",
+      "source_ids": [
+        "wms-nfci-2023-full"
+      ],
+      "confidence": "moderate",
+      "evidence_strength": "p. 176, prehospital care",
+      "wilderness_specific": true,
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-nfci-2023-full"
+      ]
+    },
+    {
+      "id": "C04",
+      "category": "evacuation",
+      "claim": "Suspected tissue necrosis warrants emergency surgical consultation.",
+      "source_ids": [
+        "wms-nfci-2023-full"
+      ],
+      "confidence": "moderate",
+      "evidence_strength": "p. 177, infection",
+      "wilderness_specific": true,
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-nfci-2023-full"
+      ]
+    },
+    {
+      "id": "C05",
+      "category": "treatment",
+      "claim": "Dry and gradually warm skin affected by chilblains. Protect it from further cold and damp and avoid hot water or direct heat.",
+      "source_ids": [
+        "nhs-chilblains-2026"
+      ],
+      "confidence": "moderate",
+      "evidence_strength": "Things you can do to ease chilblains",
+      "wilderness_specific": false,
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "nhs-chilblains-2026"
+      ]
+    },
+    {
+      "id": "C06",
+      "category": "diagnosis",
+      "claim": "An asymptomatic patient with a normal examination and no persistent neurologic symptoms after rewarming does not have nonfreezing cold injury.",
+      "source_ids": [
+        "wms-nfci-2023-full"
+      ],
+      "confidence": "moderate",
+      "evidence_strength": "p. 175, diagnosis and clinical course",
+      "wilderness_specific": true,
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-nfci-2023-full"
+      ]
+    },
+    {
+      "id": "C07",
+      "category": "prevention",
+      "claim": "Limit exposure to cold and wet, rotate duties to allow drying and use insulating footwear that allows room for the foot and its socks.",
+      "source_ids": [
+        "wms-nfci-2023-full"
+      ],
+      "confidence": "moderate",
+      "evidence_strength": "p. 178, prevention",
+      "wilderness_specific": true,
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-nfci-2023-full"
+      ]
+    },
+    {
+      "id": "C08",
+      "category": "treatment",
+      "claim": "An isolated low-grade fever after nonfreezing cold injury does not by itself justify antibiotics. Treat clinical infection and avoid routine antibiotic prophylaxis.",
+      "source_ids": [
+        "wms-nfci-2023-full"
+      ],
+      "confidence": "moderate",
+      "evidence_strength": "p. 177, infection",
+      "wilderness_specific": true,
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-nfci-2023-full"
+      ]
+    },
+    {
+      "id": "C09",
+      "category": "diagnosis",
+      "claim": "Worsening symptoms after the first 2 to 3 days should trigger evaluation for another cause.",
+      "source_ids": [
+        "wms-nfci-2023-full"
+      ],
+      "confidence": "moderate",
+      "evidence_strength": "p. 175, diagnosis and clinical course",
+      "wilderness_specific": true,
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-nfci-2023-full"
+      ]
+    },
+    {
+      "id": "C10",
+      "category": "evacuation",
+      "claim": "Seek GP review for chilblains with pus, a very high temperature, feeling hot, cold or shivery, diabetes, recurrence, or no improvement after 2 to 3 weeks.",
+      "source_ids": [
+        "nhs-chilblains-2026"
+      ],
+      "confidence": "moderate",
+      "evidence_strength": "See a GP if",
+      "wilderness_specific": false,
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "nhs-chilblains-2026"
+      ]
+    },
+    {
+      "id": "C11",
+      "category": "prevention",
+      "claim": "In wet conditions WMS recommends changing into dry socks 2 or 3 times daily.",
+      "source_ids": [
+        "wms-nfci-2023-full"
+      ],
+      "confidence": "moderate",
+      "evidence_strength": "p. 178, prevention, grade 1C",
+      "wilderness_specific": true,
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-nfci-2023-full"
+      ]
+    },
+    {
+      "id": "C12",
+      "category": "treatment",
+      "claim": "Protect the injured limb from compression. Leave the skin open to air when feasible or use a light, loose dressing.",
+      "source_ids": [
+        "wms-nfci-2023-full"
+      ],
+      "confidence": "moderate",
+      "evidence_strength": "p. 176, pain relief",
+      "wilderness_specific": true,
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-nfci-2023-full"
+      ]
+    },
+    {
+      "id": "C13",
+      "category": "treatment",
+      "claim": "Provide analgesia as needed. Do not cool painful feet with ice bags because they can cause frostbite.",
+      "source_ids": [
+        "wms-nfci-2023-full"
+      ],
+      "confidence": "moderate",
+      "evidence_strength": "p. 176, pain relief",
+      "wilderness_specific": true,
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-nfci-2023-full"
+      ]
+    },
+    {
+      "id": "C14",
+      "category": "diagnosis",
+      "claim": "Obtain radiographs of an affected extremity if trauma is known or suspected. Evaluate constricting footwear and swelling as potential causes of pressure necrosis or compartment syndrome.",
+      "source_ids": [
+        "wms-nfci-2023-full"
+      ],
+      "confidence": "moderate",
+      "evidence_strength": "pp. 175–177, differential diagnosis and imaging",
+      "wilderness_specific": true,
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-nfci-2023-full"
+      ]
+    },
+    {
+      "id": "C15",
+      "category": "treatment",
+      "claim": "Give tetanus prophylaxis when indicated for a coexisting wound or other associated injury. If cellulitis complicates NFCI, cover staphylococci, streptococci and Pseudomonas.",
+      "source_ids": [
+        "wms-nfci-2023-full"
+      ],
+      "confidence": "moderate",
+      "evidence_strength": "pp. 176–177, hospital care and infection",
+      "wilderness_specific": true,
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-nfci-2023-full"
+      ]
+    },
+    {
+      "id": "C16",
+      "category": "treatment",
+      "claim": "If NSAIDs and opioids do not relieve pain, WMS recommends amitriptyline. If pain control remains inadequate with amitriptyline, consider a trial of gabapentin.",
+      "source_ids": [
+        "wms-nfci-2023-full"
+      ],
+      "confidence": "moderate",
+      "evidence_strength": "pp. 176–177, pain relief, grade 1C",
+      "wilderness_specific": true,
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-nfci-2023-full"
+      ]
+    },
+    {
+      "id": "C17",
+      "category": "evacuation",
+      "claim": "Evaluate neuropathy after NFCI, including intraepidermal nerve fiber density in specialist evaluation. Refer patients with chronic neuropathic pain or complex regional pain syndrome to a pain specialist.",
+      "source_ids": [
+        "wms-nfci-2023-full"
+      ],
+      "confidence": "moderate",
+      "evidence_strength": "pp. 177–178, long-term management",
+      "wilderness_specific": true,
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-nfci-2023-full"
+      ]
+    },
+    {
+      "id": "C18",
+      "category": "prevention",
+      "claim": "Avoid scratching or picking at chilblains.",
+      "source_ids": [
+        "nhs-chilblains-2026"
+      ],
+      "confidence": "moderate",
+      "evidence_strength": "Things you can do to ease chilblains",
+      "wilderness_specific": false,
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "nhs-chilblains-2026"
+      ]
+    },
+    {
+      "id": "C19",
+      "category": "prognosis",
+      "claim": "The UK military regimen allows graded re-exposure in asymptomatic patients with a normal examination. Normal responses to cold allow full duties. With minimal symptoms, outdoor work is permitted if the limb can stay warm enough to avoid numbness.",
+      "source_ids": [
+        "wms-nfci-2023-full"
+      ],
+      "confidence": "moderate",
+      "evidence_strength": "p. 177, postdischarge regimen",
+      "wilderness_specific": true,
+      "recommendation": null,
+      "recommendation_source_ids": []
+    },
+    {
+      "id": "C20",
+      "category": "prevention",
+      "claim": "WMS advises avoiding cold re-exposure after previous NFCI. In the postdischarge setting WMS permits normal activity in asymptomatic patients with a normal examination and normal response to cold.",
+      "source_ids": [
+        "wms-nfci-2023-full"
+      ],
+      "confidence": "moderate",
+      "evidence_strength": "pp. 177–178, prognosis and prevention",
+      "wilderness_specific": true,
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-nfci-2023-full"
+      ]
+    },
+    {
+      "id": "C21",
+      "category": "diagnosis",
+      "claim": "When neurologic signs or symptoms last more than one week after extremity exposure to cold, NFCI is likely once other explanations for peripheral neuropathy have been excluded.",
+      "source_ids": [
+        "wms-nfci-2023-full"
+      ],
+      "confidence": "moderate",
+      "evidence_strength": "p. 175, diagnosis and clinical course",
+      "wilderness_specific": true,
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-nfci-2023-full"
+      ]
+    },
+    {
+      "id": "C22",
+      "category": "pathophysiology",
+      "claim": "During rewarming in chilblains, deeper skin vessels can remain narrowed as more superficial vessels dilate, with pain, itch and visible changes in the skin.",
+      "source_ids": [
+        "nhs-chilblains-2026"
+      ],
+      "confidence": "moderate",
+      "evidence_strength": "Causes of chilblains",
+      "wilderness_specific": false,
+      "recommendation": null,
+      "recommendation_source_ids": []
+    },
+    {
+      "id": "C23",
+      "category": "treatment",
+      "claim": "The US amitriptyline tablet label is for depression. Prior hypersensitivity is a contraindication. Observe patients with cardiovascular disorders closely. Avoid concomitant monoamine oxidase inhibitors or cisapride. Allow at least 14 days after stopping a monoamine oxidase inhibitor before cautiously starting amitriptyline, then increase the dose gradually to optimal response. The label advises against use during acute recovery from myocardial infarction.",
+      "source_ids": [
+        "dailymed-amitriptyline-c66e"
+      ],
+      "confidence": "moderate",
+      "evidence_strength": "US prescribing information, indications and contraindications",
+      "wilderness_specific": false,
+      "recommendation": null,
+      "recommendation_source_ids": []
+    },
+    {
+      "id": "C24",
+      "category": "treatment",
+      "claim": "US-labeled Neurontin indications include adult postherpetic neuralgia and adjunctive treatment of partial-onset seizures in patients with epilepsy aged 3 years and older. Known hypersensitivity to gabapentin or its ingredients is a contraindication. The label recommends adjusting dosage for patients aged 12 years or older with renal impairment or on hemodialysis. Monitor for sedation and respiratory depression when prescribing with other central nervous system depressants, including opioids, or to patients with underlying respiratory impairment. Consider a low starting dose in these settings. Teach patients how to recognize respiratory depression and to seek immediate medical attention if it occurs.",
+      "source_ids": [
+        "dailymed-neurontin-9793"
+      ],
+      "confidence": "moderate",
+      "evidence_strength": "US prescribing information, Indications, Renal Impairment and Respiratory Depression",
+      "wilderness_specific": false,
+      "recommendation": null,
+      "recommendation_source_ids": []
+    },
+    {
+      "id": "C25",
+      "category": "treatment",
+      "claim": "In hospital care of hyperemic NFCI, WMS describes amitriptyline 50–100 mg daily at bedtime as potentially effective, especially when begun as pain develops. This range does not define an initial field dose or a maximum.",
+      "source_ids": [
+        "wms-nfci-2023-full"
+      ],
+      "confidence": "moderate",
+      "evidence_strength": "p. 176, Pain relief, explanatory paragraph preceding the graded recommendations",
+      "wilderness_specific": true,
+      "recommendation": null,
+      "recommendation_source_ids": []
+    }
+  ],
+  "numeric_claims": [
+    {
+      "claim_id": "N25",
+      "type": "medication_dose",
+      "statement": "In hospital care of hyperemic NFCI, WMS describes amitriptyline 50–100 mg daily at bedtime as potentially effective, especially when begun as pain develops. This range does not define an initial field dose or a maximum.",
+      "source_ids": [
+        "wms-nfci-2023-full"
+      ],
+      "source_location": "p. 176, Pain relief, explanatory paragraph preceding the graded recommendations",
+      "value": "50–100",
+      "unit": "mg",
+      "indication": "WMS hospital discussion of painful hyperemic NFCI; reported daily bedtime range",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false,
+      "drug": "amitriptyline",
+      "frequency": "daily at bedtime"
+    },
+    {
+      "claim_id": "N23",
+      "type": "other",
+      "statement": "The US amitriptyline tablet label is for depression. Prior hypersensitivity is a contraindication. Observe patients with cardiovascular disorders closely. Avoid concomitant monoamine oxidase inhibitors or cisapride. Allow at least 14 days after stopping a monoamine oxidase inhibitor before cautiously starting amitriptyline, then increase the dose gradually to optimal response. The label advises against use during acute recovery from myocardial infarction.",
+      "source_ids": [
+        "dailymed-amitriptyline-c66e"
+      ],
+      "source_location": "US prescribing information, indications and contraindications",
+      "value": "14",
+      "unit": "days",
+      "indication": "minimum interval after stopping an MAOI before starting amitriptyline",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false
+    },
+    {
+      "claim_id": "N24",
+      "type": "other",
+      "statement": "US-labeled Neurontin indications include adult postherpetic neuralgia and adjunctive treatment of partial-onset seizures in patients with epilepsy aged 3 years and older. Known hypersensitivity to gabapentin or its ingredients is a contraindication. The label recommends adjusting dosage for patients aged 12 years or older with renal impairment or on hemodialysis. Monitor for sedation and respiratory depression when prescribing with other central nervous system depressants, including opioids, or to patients with underlying respiratory impairment. Consider a low starting dose in these settings. Teach patients how to recognize respiratory depression and to seek immediate medical attention if it occurs.",
+      "source_ids": [
+        "dailymed-neurontin-9793"
+      ],
+      "source_location": "US prescribing information, Indications, Renal Impairment and Respiratory Depression",
+      "value": "3",
+      "unit": "years",
+      "indication": "minimum labeled age for adjunctive treatment of partial-onset seizures in epilepsy",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false
+    },
+    {
+      "claim_id": "N21",
+      "type": "other",
+      "statement": "When neurologic signs or symptoms last more than one week after extremity exposure to cold, NFCI is likely once other explanations for peripheral neuropathy have been excluded.",
+      "source_ids": [
+        "wms-nfci-2023-full"
+      ],
+      "source_location": "p. 175, diagnosis and clinical course",
+      "value": "more than one",
+      "unit": "week",
+      "indication": "persistent neurologic findings after cold exposure; other causes excluded",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-nfci-2023-full"
+      ],
+      "verified": false
+    },
+    {
+      "claim_id": "N09",
+      "type": "other",
+      "statement": "Worsening symptoms after the first 2 to 3 days should trigger evaluation for another cause.",
+      "source_ids": [
+        "wms-nfci-2023-full"
+      ],
+      "source_location": "p. 175, diagnosis and clinical course",
+      "value": "2 to 3",
+      "unit": "days",
+      "indication": "worsening after cold injury",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-nfci-2023-full"
+      ],
+      "verified": false
+    },
+    {
+      "claim_id": "N10",
+      "type": "other",
+      "statement": "Seek GP review for chilblains with pus, a very high temperature, feeling hot, cold or shivery, diabetes, recurrence, or no improvement after 2 to 3 weeks.",
+      "source_ids": [
+        "nhs-chilblains-2026"
+      ],
+      "source_location": "See a GP if",
+      "value": "2 to 3",
+      "unit": "weeks",
+      "indication": "uncomplicated chilblains failing to improve",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "nhs-chilblains-2026"
+      ],
+      "verified": false
+    },
+    {
+      "claim_id": "N11",
+      "type": "other",
+      "statement": "In wet conditions WMS recommends changing into dry socks 2 or 3 times daily.",
+      "source_ids": [
+        "wms-nfci-2023-full"
+      ],
+      "source_location": "p. 178, prevention, grade 1C",
+      "value": "2 or 3",
+      "unit": "sock changes daily",
+      "indication": "prevention during wet exposure",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-nfci-2023-full"
+      ],
+      "verified": false
+    },
+    {
+      "claim_id": "N26",
+      "type": "other",
+      "statement": "US-labeled Neurontin indications include adult postherpetic neuralgia and adjunctive treatment of partial-onset seizures in patients with epilepsy aged 3 years and older. Known hypersensitivity to gabapentin or its ingredients is a contraindication. The label recommends adjusting dosage for patients aged 12 years or older with renal impairment or on hemodialysis. Monitor for sedation and respiratory depression when prescribing with other central nervous system depressants, including opioids, or to patients with underlying respiratory impairment. Consider a low starting dose in these settings. Teach patients how to recognize respiratory depression and to seek immediate medical attention if it occurs.",
+      "source_ids": [
+        "dailymed-neurontin-9793"
+      ],
+      "source_location": "US prescribing information, renal impairment dosage adjustment",
+      "value": "12",
+      "unit": "years",
+      "indication": "minimum age for the cited renal impairment or hemodialysis dosing adjustment",
+      "verified": false
+    }
+  ],
+  "knowledge_gaps": [
+    "There is no definitive diagnostic test or validated injury cutoff for the combination of time and temperature. Much of the management evidence comes from military patients, retrospective experience and consensus."
+  ]
+}
