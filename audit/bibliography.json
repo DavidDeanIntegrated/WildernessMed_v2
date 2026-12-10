@@ -1,7 +1,141 @@
 {
+  "ada-county-2025-swo-g05-landing-zones": {
+    "title": "Ada County-City Emergency Services System, Standing Written Orders of Ada County (combined, effective 1 January 2025), Protocol G-05 Air Medical Response — Landing Zones and Safety through Landing Zone Safety (verbatim section extract of the county's PDF)",
+    "url": "https://adacounty.id.gov/paramedics/wp-content/uploads/sites/62/00-SWOsCombined-01Jan25.pdf",
+    "artifact": {
+      "completeness": "partial_text"
+    }
+  },
   "aha-heart-attack-warning-signs": {
     "title": "Warning Signs of a Heart Attack",
     "url": "https://www.heart.org/en/health-topics/heart-attack/warning-signs-of-a-heart-attack"
+  },
+  "air-medical-joint-position-2021-full": {
+    "title": "Appropriate Air Medical Services Utilization and Recommendations for Integration of Air Medical Services Resources into the EMS System of Care",
+    "url": "https://www.sfvems.com/-/media/sfvems/pdfs/appropriate-air-medical-services-utilization-and-recommendations-for-integration-of-air-medical-serv.pdf",
+    "doi": "10.1080/10903127.2021.1967534",
+    "artifact": {
+      "completeness": "full_text"
+    }
+  },
+  "air-medical-joint-position-2021-scenes": {
+    "title": "Appropriate Air Medical Services Utilization and Recommendations for Integration of Air Medical Services Resources into the EMS System of Care",
+    "url": "https://www.sfvems.com/-/media/sfvems/pdfs/appropriate-air-medical-services-utilization-and-recommendations-for-integration-of-air-medical-serv.pdf",
+    "doi": "10.1080/10903127.2021.1967534",
+    "artifact": {
+      "completeness": "partial_text"
+    }
+  },
+  "air-medical-joint-prenotification": {
+    "title": "Appropriate Air Medical Services Utilization and Recommendations for Integration of Air Medical Services Resources into the EMS System of Care — Joint position statement, PDF p. 14, receiving hospital notification",
+    "url": "https://www.sfvems.com/-/media/sfvems/pdfs/appropriate-air-medical-services-utilization-and-recommendations-for-integration-of-air-medical-serv.pdf",
+    "doi": "10.1080/10903127.2021.1967534",
+    "artifact": {
+      "completeness": "partial_text"
+    }
+  },
+  "auerbach-2017-ch58-section-crew-oversight-missions": {
+    "title": "Auerbach's Wilderness Medicine 7e (2017) ch. 58 Helicopter Rescue and Air Medical Transport — section extract: crew models, physician oversight and mission types (verbatim cut from the stored PDF rendition)",
+    "url": "https://doi.org/10.1016/B978-0-323-35942-9.00058-9",
+    "doi": "10.1016/b978-0-323-35942-9.00058-9",
+    "artifact": {
+      "completeness": "partial_text"
+    }
+  },
+  "auerbach-2017-ch58-section-disaster-fixed-wing-runways-government-assets": {
+    "title": "Auerbach's Wilderness Medicine 7e (2017) ch. 58 Helicopter Rescue and Air Medical Transport — section extracts: government-sponsored and military air transport services; military and civilian long-distance airplanes in disasters and their runway requirements (verbatim cuts from the stored PDF rendition)",
+    "url": "https://doi.org/10.1016/B978-0-323-35942-9.00058-9",
+    "doi": "10.1016/b978-0-323-35942-9.00058-9",
+    "artifact": {
+      "completeness": "partial_text"
+    }
+  },
+  "auerbach-2017-ch58-section-high-altitude-backup-oxygen": {
+    "title": "Auerbach's Wilderness Medicine 7e (2017) ch. 58 Helicopter Rescue and Air Medical Transport — section extract: helicopter program safety at high altitude, airborne backup, and pilot and rescuer oxygen (verbatim cut from the stored PDF rendition, page 33 column continuation)",
+    "url": "https://doi.org/10.1016/B978-0-323-35942-9.00058-9",
+    "doi": "10.1016/b978-0-323-35942-9.00058-9",
+    "artifact": {
+      "completeness": "partial_text"
+    }
+  },
+  "auerbach-2017-ch58-section-ifr-vfr-engines-pilots": {
+    "title": "Auerbach's Wilderness Medicine 7e (2017) ch. 58 Helicopter Rescue and Air Medical Transport — section extract: instrument versus visual flight rules, pilot numbers and single- versus twin-engine helicopters (verbatim cut from the stored PDF rendition, two ranges around Table 58-2 which is excluded)",
+    "url": "https://doi.org/10.1016/B978-0-323-35942-9.00058-9",
+    "doi": "10.1016/b978-0-323-35942-9.00058-9",
+    "artifact": {
+      "completeness": "partial_text"
+    }
+  },
+  "auerbach-2017-ch58-section-logistics-safety-altitude-cabin-lz": {
+    "title": "Auerbach's Wilderness Medicine 7e (2017) ch. 58 Helicopter Rescue and Air Medical Transport — section extract: aircraft factors, vehicle selection, logistics and triage, aviation safety, effects of altitude, in-flight care, communications and landing zone (verbatim cut from the stored PDF rendition)",
+    "url": "https://doi.org/10.1016/B978-0-323-35942-9.00058-9",
+    "doi": "10.1016/b978-0-323-35942-9.00058-9",
+    "artifact": {
+      "completeness": "partial_text"
+    }
+  },
+  "auerbach-2017-ch58-section-mission-types": {
+    "title": "Auerbach's Wilderness Medicine 7e (2017) ch. 58 Helicopter Rescue and Air Medical Transport — section extract: types of air medical transport missions (scene, modified scene, interfacility) (verbatim cut from the stored PDF rendition)",
+    "url": "https://doi.org/10.1016/B978-0-323-35942-9.00058-9",
+    "doi": "10.1016/b978-0-323-35942-9.00058-9",
+    "artifact": {
+      "completeness": "partial_text"
+    }
+  },
+  "auerbach-2017-ch58-section-populations-outcomes-sar-alpine-hoist": {
+    "title": "Auerbach's Wilderness Medicine 7e (2017) ch. 58 Helicopter Rescue and Air Medical Transport — section extract: patient populations, outcomes literature, cost-effectiveness, disaster, search and rescue, avalanche, hoist and high-altitude operations (verbatim cut from the stored PDF rendition)",
+    "url": "https://doi.org/10.1016/B978-0-323-35942-9.00058-9",
+    "doi": "10.1016/b978-0-323-35942-9.00058-9",
+    "artifact": {
+      "completeness": "full_text"
+    }
+  },
+  "auerbach-ch58-booking-readback": {
+    "title": "Auerbach's Wilderness Medicine 7e (2017) ch. 58 Helicopter Rescue and Air Medical Transport — section extract: aircraft factors, vehicle selection, logistics and triage, aviation safety, effects of altitude, in-flight care, communications and landing zone (verbatim cut from the stored PDF rendition) — Initial contact, repeating back critical information",
+    "url": "https://doi.org/10.1016/B978-0-323-35942-9.00058-9",
+    "doi": "10.1016/b978-0-323-35942-9.00058-9",
+    "artifact": {
+      "completeness": "partial_text"
+    }
+  },
+  "auerbach-ch58-cabin-alarms": {
+    "title": "Auerbach's Wilderness Medicine 7e (2017) ch. 58 Helicopter Rescue and Air Medical Transport — section extract: aircraft factors, vehicle selection, logistics and triage, aviation safety, effects of altitude, in-flight care, communications and landing zone (verbatim cut from the stored PDF rendition) — Cabin noise, printed p. 1314",
+    "url": "https://doi.org/10.1016/B978-0-323-35942-9.00058-9",
+    "doi": "10.1016/b978-0-323-35942-9.00058-9",
+    "artifact": {
+      "completeness": "partial_text"
+    }
+  },
+  "auerbach-ch58-extreme-altitude-lower-site": {
+    "title": "Auerbach's Wilderness Medicine 7e (2017) ch. 58 Helicopter Rescue and Air Medical Transport — section extract: patient populations, outcomes literature, cost-effectiveness, disaster, search and rescue, avalanche, hoist and high-altitude operations (verbatim cut from the stored PDF rendition) — Long-line operations at extreme altitude, lower landing zone sequence",
+    "url": "https://doi.org/10.1016/B978-0-323-35942-9.00058-9",
+    "doi": "10.1016/b978-0-323-35942-9.00058-9",
+    "artifact": {
+      "completeness": "partial_text"
+    }
+  },
+  "auerbach-ch58-henry": {
+    "title": "Auerbach's Wilderness Medicine 7e (2017) ch. 58 Helicopter Rescue and Air Medical Transport — section extract: aircraft factors, vehicle selection, logistics and triage, aviation safety, effects of altitude, in-flight care, communications and landing zone (verbatim cut from the stored PDF rendition) — Henry’s law: altitude and dissolved gases",
+    "url": "https://doi.org/10.1016/B978-0-323-35942-9.00058-9",
+    "doi": "10.1016/b978-0-323-35942-9.00058-9",
+    "artifact": {
+      "completeness": "partial_text"
+    }
+  },
+  "auerbach-ch58-posttransport-followup": {
+    "title": "Auerbach's Wilderness Medicine 7e (2017) ch. 58 Helicopter Rescue and Air Medical Transport — section extract: aircraft factors, vehicle selection, logistics and triage, aviation safety, effects of altitude, in-flight care, communications and landing zone (verbatim cut from the stored PDF rendition) — Communications after transport to the receiving center",
+    "url": "https://doi.org/10.1016/B978-0-323-35942-9.00058-9",
+    "doi": "10.1016/b978-0-323-35942-9.00058-9",
+    "artifact": {
+      "completeness": "partial_text"
+    }
+  },
+  "az-aac-r9-25-802-air-ambulance-minimum-standards": {
+    "title": "Arizona Administrative Code Title 9, Chapter 25, Article 8, R9-25-802 Minimum Standards for an Air Ambulance — verbatim section extract of the Arizona Department of Health Services Bureau of EMS and Trauma System statutes-and-rules compilation",
+    "url": "https://www.azdhs.gov/documents/preparedness/emergency-medical-services-trauma-system/statutes-rule-book.pdf",
+    "artifact": {
+      "completeness": "partial_text"
+    }
   },
   "boston-marathon-eah": {
     "title": "Hyponatremia among Runners in the Boston Marathon",
@@ -84,6 +218,13 @@
   "cdc-yellow-book-travelers-diarrhea": {
     "title": "Travelers’ Diarrhea",
     "url": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/travelers-diarrhea.html"
+  },
+  "cochrane-2015-hems-major-trauma-fulltext-abstract-and-discussion": {
+    "title": "Helicopter emergency medical services for adults with major trauma (Cochrane Review 2015, CD009228.pub3; open-access repository copy) — abstract, plain-language summary and discussion (section extract)",
+    "url": "https://researchonline.lshtm.ac.uk/id/eprint/2530996/1/Helicopter%20emergency%20medical%20services_GREEN%20VoR.pdf",
+    "artifact": {
+      "completeness": "full_text"
+    }
   },
   "dailymed-amitriptyline-c66e": {
     "title": "Amitriptyline hydrochloride tablets, US prescribing information (selected label passages)",
@@ -640,6 +781,20 @@
       "completeness": "abstract"
     }
   },
+  "doi-10-1016-j-ajem-2020-02-021": {
+    "title": "The impact of helicopter emergency medical service on acute ischemic stroke patients: A systematic review",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/32089368",
+    "doi": "10.1016/j.ajem.2020.02.021",
+    "pmid": "32089368",
+    "published": "2021 Apr",
+    "crossref": {
+      "container": "The American Journal of Emergency Medicine",
+      "year": 2021
+    },
+    "artifact": {
+      "completeness": "abstract"
+    }
+  },
   "doi-10-1016-j-ajem-2020-11-044": {
     "title": "Use of both Fab and F(ab')(2) fragment antivenom in a pediatric patient for treatment of a North American Crotalidae envenomation",
     "url": "https://pubmed.ncbi.nlm.nih.gov/33293188",
@@ -680,6 +835,43 @@
     },
     "artifact": {
       "completeness": "abstract"
+    }
+  },
+  "doi-10-1016-j-amj-2014-04-009": {
+    "title": "Air transport of patients with pneumothorax: is tube thoracostomy required before flight?",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/25049185",
+    "doi": "10.1016/j.amj.2014.04.009",
+    "pmid": "25049185",
+    "published": "2014 Jul-Aug",
+    "crossref": {
+      "container": "Air Medical Journal",
+      "year": 2014
+    },
+    "artifact": {
+      "completeness": "abstract"
+    }
+  },
+  "doi-10-1016-j-amj-2017-01-003": {
+    "title": "Endotracheal Cuff Pressure Changes During Helicopter Transport: A Systematic Review",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/28336019",
+    "doi": "10.1016/j.amj.2017.01.003",
+    "pmid": "28336019",
+    "published": "2017 Mar-Apr",
+    "crossref": {
+      "container": "Air Medical Journal",
+      "year": 2017
+    },
+    "artifact": {
+      "completeness": "abstract"
+    }
+  },
+  "doi-10-1016-j-annemergmed-2013-02-025-abstract-discussion": {
+    "title": "Cost-effectiveness of helicopter versus ground emergency medical services for trauma scene transport in the United States (Ann Emerg Med 2013) — abstract and discussion (section extract)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/23582619",
+    "doi": "10.1016/j.annemergmed.2013.02.025",
+    "pmid": "23582619",
+    "artifact": {
+      "completeness": "full_text"
     }
   },
   "doi-10-1016-j-annemergmed-2013-03-002": {
@@ -880,6 +1072,20 @@
       "year": 2014
     }
   },
+  "doi-10-1016-j-injury-2009-09-030": {
+    "title": "A systematic review of the costs and benefits of helicopter emergency medical services",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/19853251",
+    "doi": "10.1016/j.injury.2009.09.030",
+    "pmid": "19853251",
+    "published": "2010 Jan",
+    "crossref": {
+      "container": "Injury",
+      "year": 2010
+    },
+    "artifact": {
+      "completeness": "abstract"
+    }
+  },
   "doi-10-1016-j-injury-2022-08-024": {
     "title": "A shocking injury: A clinical review of lightning injuries highlighting pitfalls and a treatment protocol",
     "url": "https://pubmed.ncbi.nlm.nih.gov/36038387",
@@ -902,6 +1108,20 @@
     "crossref": {
       "container": "Journal of the Academy of Nutrition and Dietetics",
       "year": 2016
+    },
+    "artifact": {
+      "completeness": "abstract"
+    }
+  },
+  "doi-10-1016-j-jemermed-2013-05-054": {
+    "title": "Mass aeromedical evacuation of patients in an emergency: experience following the 2010 Yushu earthquake",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/23993933",
+    "doi": "10.1016/j.jemermed.2013.05.054",
+    "pmid": "23993933",
+    "published": "2013 Dec",
+    "crossref": {
+      "container": "The Journal of Emergency Medicine",
+      "year": 2013
     },
     "artifact": {
       "completeness": "abstract"
@@ -1550,6 +1770,20 @@
       "year": 2018
     }
   },
+  "doi-10-1016-j-wem-2018-03-010": {
+    "title": "Static Rope Evacuation by Helicopter Emergency Medical Services in Rescue Operations in Southeast Norway",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29908723",
+    "doi": "10.1016/j.wem.2018.03.010",
+    "pmid": "29908723",
+    "published": "2018 Sep",
+    "crossref": {
+      "container": "Wilderness &amp; Environmental Medicine",
+      "year": 2018
+    },
+    "artifact": {
+      "completeness": "abstract"
+    }
+  },
   "doi-10-1016-j-wem-2018-10-004": {
     "title": "Wilderness Medical Society Clinical Practice Guidelines for the Prevention and Treatment of Heat Illness: 2019 Update",
     "url": "https://pubmed.ncbi.nlm.nih.gov/31221601",
@@ -1580,6 +1814,20 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/31326282",
     "doi": "10.1016/j.wem.2019.05.002",
     "pmid": "31326282",
+    "published": "2019 Dec",
+    "crossref": {
+      "container": "Wilderness &amp; Environmental Medicine",
+      "year": 2019
+    },
+    "artifact": {
+      "completeness": "abstract"
+    }
+  },
+  "doi-10-1016-j-wem-2019-06-004": {
+    "title": "Time Course of Hoist Operations by the Search and Rescue Helicopter Service in Southeast Norway",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31653552",
+    "doi": "10.1016/j.wem.2019.06.004",
+    "pmid": "31653552",
     "published": "2019 Dec",
     "crossref": {
       "container": "Wilderness &amp; Environmental Medicine",
@@ -1690,6 +1938,20 @@
     "crossref": {
       "container": "Wilderness &amp; Environmental Medicine",
       "year": 2022
+    }
+  },
+  "doi-10-1016-j-wem-2022-08-001": {
+    "title": "Rescue Activity of a Civilian Helicopter Emergency Medical Service in the Western Cape, South Africa: A 5-Year Retrospective Review",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36229384",
+    "doi": "10.1016/j.wem.2022.08.001",
+    "pmid": "36229384",
+    "published": "2022 Dec",
+    "crossref": {
+      "container": "Wilderness &amp; Environmental Medicine",
+      "year": 2022
+    },
+    "artifact": {
+      "completeness": "abstract"
     }
   },
   "doi-10-1016-j-wem-2022-08-006": {
@@ -2050,6 +2312,15 @@
       "year": 2012
     }
   },
+  "doi-10-1089-ham-2017-0143-mountain-specific-principles": {
+    "title": "Management of Multi-Casualty Incidents in Mountain Rescue: Evidence-Based Guidelines of ICAR MEDCOM (High Alt Med Biol 2018) — specific principles in mountain areas through conclusions, including the helicopter section (section extract)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29446647",
+    "doi": "10.1089/ham.2017.0143",
+    "pmid": "29446647",
+    "artifact": {
+      "completeness": "partial_text"
+    }
+  },
   "doi-10-1089-ham-2022-0037": {
     "title": "Is Smoking Associated with the Risk of Acute Mountain Sickness? A Systematic Review and Meta-Analysis",
     "url": "https://pubmed.ncbi.nlm.nih.gov/38847053",
@@ -2265,6 +2536,17 @@
       "completeness": "abstract"
     }
   },
+  "doi-10-1097-01-ta-0000196489-19928-c0": {
+    "title": "Helicopter Scene Transport of Trauma Patients with Nonlife-Threatening Injuries: A Meta-Analysis",
+    "doi": "10.1097/01.ta.0000196489.19928.c0",
+    "crossref": {
+      "container": "The Journal of Trauma: Injury, Infection, and Critical Care",
+      "year": 2006
+    },
+    "artifact": {
+      "completeness": "partial_text"
+    }
+  },
   "doi-10-1097-ccm-0000000000003079": {
     "title": "Comparison of Antivenom Dosing Strategies for Rattlesnake Envenomation",
     "url": "https://pubmed.ncbi.nlm.nih.gov/29521714",
@@ -2385,6 +2667,45 @@
       "completeness": "abstract"
     }
   },
+  "doi-10-1097-ta-0000000000000339": {
+    "title": "Managing endotracheal tube cuff pressure at altitude: a comparison of four methods",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/25159361",
+    "doi": "10.1097/ta.0000000000000339",
+    "pmid": "25159361",
+    "published": "2014 Sep",
+    "crossref": {
+      "container": "Journal of Trauma and Acute Care Surgery",
+      "year": 2014
+    },
+    "artifact": {
+      "completeness": "abstract"
+    }
+  },
+  "doi-10-1097-ta-0000000000001769": {
+    "title": "Speed is not everything: Identifying patients who may benefit from helicopter transport despite faster ground transport",
+    "doi": "10.1097/ta.0000000000001769",
+    "crossref": {
+      "container": "Journal of Trauma and Acute Care Surgery",
+      "year": 2018
+    },
+    "artifact": {
+      "completeness": "partial_text"
+    }
+  },
+  "doi-10-1097-ta-0000000000002444": {
+    "title": "Influence of prehospital physician presence on survival after severe trauma: Systematic review and meta-analysis",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31335754",
+    "doi": "10.1097/ta.0000000000002444",
+    "pmid": "31335754",
+    "published": "2019 Oct",
+    "crossref": {
+      "container": "Journal of Trauma and Acute Care Surgery",
+      "year": 2019
+    },
+    "artifact": {
+      "completeness": "abstract"
+    }
+  },
   "doi-10-1111-1556-4029-70036": {
     "title": "Negative histopathology of Lichtenberg figures in lightning deaths supports physiologic phenomena as the cause",
     "url": "https://pubmed.ncbi.nlm.nih.gov/40169362",
@@ -2411,6 +2732,13 @@
     },
     "artifact": {
       "completeness": "abstract"
+    }
+  },
+  "doi-10-1111-anae-15812-body": {
+    "title": "Transport of the patient with trauma: a narrative review (Anaesthesia 2022) — body without references (section extract)",
+    "doi": "10.1111/anae.15812",
+    "artifact": {
+      "completeness": "full_text"
     }
   },
   "doi-10-1111-cen-70150": {
@@ -3219,6 +3547,20 @@
       "year": 2024
     }
   },
+  "doi-10-1177-10806032241282963": {
+    "title": "Emergency Medical Care Provided by North Shore Rescue Advanced Medical Providers",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39328073",
+    "doi": "10.1177/10806032241282963",
+    "pmid": "39328073",
+    "published": "2024 Dec",
+    "crossref": {
+      "container": "Wilderness &amp; Environmental Medicine",
+      "year": 2024
+    },
+    "artifact": {
+      "completeness": "abstract"
+    }
+  },
   "doi-10-1177-10806032251320081": {
     "title": "Establishment of Ultrasound Evaluation of Bubble Load in Rabbit Model with Decompression Sickness",
     "url": "https://pubmed.ncbi.nlm.nih.gov/40091417",
@@ -3329,6 +3671,20 @@
     },
     "artifact": {
       "completeness": "full_text"
+    }
+  },
+  "doi-10-1177-15578682251375408": {
+    "title": "Helicopter Rescue at Very High Altitude: Recommendations of the International Commission for Mountain Emergency Medicine (ICAR MedCom) 2025",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40931781",
+    "doi": "10.1177/15578682251375408",
+    "pmid": "40931781",
+    "published": "2026 Jun",
+    "crossref": {
+      "container": "High Altitude Medicine &amp; Biology",
+      "year": 2025
+    },
+    "artifact": {
+      "completeness": "abstract"
     }
   },
   "doi-10-1177-1558944718800731": {
@@ -3531,6 +3887,20 @@
       "completeness": "full_text"
     }
   },
+  "doi-10-1186-s13049-018-0490-5-body": {
+    "title": "Advanced airway management in hoist and longline operations in mountain HEMS — considerations in austere environments: a narrative review (Scand J Trauma Resusc Emerg Med 2018) — body without references (section extract)",
+    "doi": "10.1186/s13049-018-0490-5",
+    "artifact": {
+      "completeness": "full_text"
+    }
+  },
+  "doi-10-1186-s13049-019-0598-2-abstract-discussion": {
+    "title": "Challenges of helicopter mountain rescue missions by human external cargo: need for physicians onsite and comprehensive training (Scand J Trauma Resusc Emerg Med 2019) — abstract, discussion and conclusions (section extract)",
+    "doi": "10.1186/s13049-019-0598-2",
+    "artifact": {
+      "completeness": "full_text"
+    }
+  },
   "doi-10-1186-s13049-020-00790-1": {
     "title": "Multiple trauma management in mountain environments - a scoping review : Evidence based guidelines of the International Commission for Mountain Emergency Medicine (ICAR MedCom). Intended for physicians and other advanced life support personnel",
     "url": "https://pubmed.ncbi.nlm.nih.gov/33317595",
@@ -3541,6 +3911,15 @@
       "container": "Scandinavian Journal of Trauma, Resuscitation and Emergency Medicine",
       "year": 2020
     },
+    "artifact": {
+      "completeness": "full_text"
+    }
+  },
+  "doi-10-1186-s13049-020-00790-1-abstract-recommendations": {
+    "title": "Multiple trauma management in mountain environments — a scoping review: evidence based guidelines of ICAR MedCom (Scand J Trauma Resusc Emerg Med 2020) — abstract and recommendations (section extract)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/33317595",
+    "doi": "10.1186/s13049-020-00790-1",
+    "pmid": "33317595",
     "artifact": {
       "completeness": "full_text"
     }
@@ -3570,6 +3949,13 @@
       "completeness": "full_text"
     }
   },
+  "doi-10-1186-s13049-024-01238-6-abstract-discussion": {
+    "title": "Effect of oxygen supplementation on cognitive performance among HEMS providers after acute exposure to altitude: the HEMS-O2 randomised trial (Scand J Trauma Resusc Emerg Med 2024) — abstract, discussion and conclusions (section extract)",
+    "doi": "10.1186/s13049-024-01238-6",
+    "artifact": {
+      "completeness": "full_text"
+    }
+  },
   "doi-10-1186-s13049-025-01469-1": {
     "title": "Characteristics and outcomes of out-of-hospital cardiac arrest due to drowning - a nationwide registry-based study",
     "url": "https://pubmed.ncbi.nlm.nih.gov/41039435",
@@ -3580,6 +3966,15 @@
       "container": "Scandinavian Journal of Trauma, Resuscitation and Emergency Medicine",
       "year": 2025
     },
+    "artifact": {
+      "completeness": "full_text"
+    }
+  },
+  "doi-10-1186-s13049-025-01478-0-abstract-results-discussion": {
+    "title": "Survival and cost-effectiveness of helicopter versus ground emergency medical services: a systematic review and meta-analysis with meta-regression (Scand J Trauma Resusc Emerg Med 2025) — abstract, results and discussion (section extract)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/41044612",
+    "doi": "10.1186/s13049-025-01478-0",
+    "pmid": "41044612",
     "artifact": {
       "completeness": "full_text"
     }
@@ -3754,6 +4149,15 @@
     "crossref": {
       "container": "PLOS ONE",
       "year": 2024
+    }
+  },
+  "doi-10-1371-journal-pone-0335665-abstract-findings-discussion": {
+    "title": "Association of ambulance and helicopter response times with patient survival: a systematic literature review and meta-analysis (PLoS One 2025) — abstract, findings, discussion and conclusion (section extract)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/41248153",
+    "doi": "10.1371/journal.pone.0335665",
+    "pmid": "41248153",
+    "artifact": {
+      "completeness": "full_text"
     }
   },
   "doi-10-1371-journal-pone-0345346": {
@@ -4495,6 +4899,34 @@
       "completeness": "full_text"
     }
   },
+  "faa-ac-00-59-communications-relay": {
+    "title": "FAA AC 00-59, Integrating Helicopter and Tiltrotor Assets Into Disaster Relief Planning — PDF page 15, emergency communications, complete paragraph",
+    "url": "https://www.faa.gov/documentLibrary/media/Advisory_Circular/AC_00-59.pdf",
+    "published": "1998-11-13",
+    "artifact": {
+      "completeness": "partial_text"
+    }
+  },
+  "faa-ac-00-59-damage-survey": {
+    "title": "FAA AC 00-59, Integrating Helicopter and Tiltrotor Assets Into Disaster Relief Planning — PDF page 13, damage survey, complete paragraph",
+    "url": "https://www.faa.gov/documentLibrary/media/Advisory_Circular/AC_00-59.pdf",
+    "published": "1998-11-13",
+    "artifact": {
+      "completeness": "partial_text"
+    }
+  },
+  "faa-ac-00-59-disaster-roles": {
+    "title": "FAA AC 00-59, Integrating Helicopter and Tiltrotor Assets Into Disaster Relief Planning",
+    "url": "https://www.faa.gov/documentLibrary/media/Advisory_Circular/AC_00-59.pdf",
+    "published": "1998-11-13"
+  },
+  "faa-aim-10-2-3-landing-zone-safety": {
+    "title": "FAA Aeronautical Information Manual, Chapter 10 Helicopter Operations, Section 2 Special Operations — paragraph 10-2-3 Landing Zone Safety (verbatim section extract of the faa.gov page)",
+    "url": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap10_section_2.html",
+    "artifact": {
+      "completeness": "partial_text"
+    }
+  },
   "fphc-wilderness-medical-provision-2019": {
     "title": "Updated guidance for medical provision for wilderness medicine",
     "url": "https://fphc.rcsed.ac.uk/media/2780/updated-guidance-for-medical-provision-for-wilderness-medicine.pdf"
@@ -4545,6 +4977,13 @@
   "nps-olympic-sanitation": {
     "title": "Wilderness Sanitation and Water Treatment",
     "url": "https://www.nps.gov/olym/planyourvisit/wilderness-sanitation.htm"
+  },
+  "ntsb-2006-sir-06-01-ems-operations-summary-findings-recommendations": {
+    "title": "Special Investigation Report on Emergency Medical Services Operations, NTSB/SIR-06/01 (National Transportation Safety Board, 2006) — executive summary, conclusions, findings and recommendations (section extract)",
+    "url": "https://www.ntsb.gov/safety/safety-studies/Documents/SIR0601.pdf",
+    "artifact": {
+      "completeness": "full_text"
+    }
   },
   "philhealth-leptospirosis": {
     "title": "Philippine clinical guidance on leptospirosis",
@@ -4696,17 +5135,50 @@
       "completeness": "abstract"
     }
   },
+  "pmid-21034233": {
+    "title": "Communication errors in dispatch of air medical transport",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/21034233",
+    "pmid": "21034233",
+    "published": "2026-08-21",
+    "artifact": {
+      "completeness": "abstract"
+    }
+  },
   "pmid-22943270": {
     "title": "Acetazolamide for the prevention of acute mountain sickness",
     "url": "https://pubmed.ncbi.nlm.nih.gov/22943270",
     "pmid": "22943270",
     "published": "2026-03-14"
   },
+  "pmid-23632222": {
+    "title": "Pneumothorax volume expansion in helicopter emergency medical services transport",
+    "doi": "10.1016/j.amj.2012.10.014",
+    "pmid": "23632222",
+    "crossref": {
+      "container": "Air Medical Journal",
+      "year": 2013
+    },
+    "artifact": {
+      "completeness": "abstract"
+    }
+  },
   "pmid-24061112": {
     "title": "Phospholipases A2 from viperidae snake venoms: how do they induce skeletal muscle damage? - PubMed",
     "url": "https://pubmed.ncbi.nlm.nih.gov/24061112",
     "pmid": "24061112",
     "published": "2011-12-20",
+    "artifact": {
+      "completeness": "abstract"
+    }
+  },
+  "pmid-24412668": {
+    "title": "Critical events during land-based interfacility transport",
+    "doi": "10.1016/j.annemergmed.2013.12.009",
+    "pmid": "24412668",
+    "crossref": {
+      "container": "Annals of Emergency Medicine",
+      "year": 2014
+    },
     "artifact": {
       "completeness": "abstract"
     }
@@ -4793,11 +5265,32 @@
       "completeness": "abstract"
     }
   },
+  "pmid-34172227": {
+    "title": "Endotracheal Tube Intracuff Pressure Changes in Patients Transported by a Helicopter Emergency Medical Service: A Prospective Observational Study - PubMed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34172227",
+    "pmid": "34172227",
+    "published": "2021-04-01",
+    "artifact": {
+      "completeness": "abstract"
+    }
+  },
   "pmid-35280892": {
     "title": "Physiological Changes in Subjects Exposed to Accidental Hypothermia: An Update - PubMed",
     "url": "https://pubmed.ncbi.nlm.nih.gov/35280892",
     "pmid": "35280892",
     "published": "2022-02-23"
+  },
+  "pmid-36037589": {
+    "title": "Helicopter versus ground ambulance transport for interfacility transfer of critically ill children",
+    "doi": "10.1016/j.ajem.2022.08.032",
+    "pmid": "36037589",
+    "crossref": {
+      "container": "The American Journal of Emergency Medicine",
+      "year": 2022
+    },
+    "artifact": {
+      "completeness": "abstract"
+    }
   },
   "pmid-37045447": {
     "title": "American Burn Association Clinical Practice Guidelines on ...",
@@ -4817,6 +5310,18 @@
       "completeness": "full_text"
     }
   },
+  "pmid-37406174": {
+    "title": "Survival Benefit of Helicopter Scene Response for Patients with an Injury Severity Score of at Least Nine: A Systematic Review and Meta-Analysis",
+    "doi": "10.1080/10903127.2023.2232453",
+    "pmid": "37406174",
+    "crossref": {
+      "container": "Prehospital Emergency Care",
+      "year": 2023
+    },
+    "artifact": {
+      "completeness": "abstract"
+    }
+  },
   "pmid-38350100": {
     "title": "Emergency department management of North American snake envenomations",
     "url": "https://pubmed.ncbi.nlm.nih.gov/38350100",
@@ -4826,10 +5331,40 @@
       "completeness": "abstract"
     }
   },
+  "pmid-38490775": {
+    "title": "Natural Experiment Outcomes Studies in Rotor Wing Air Medical Transport: Systematic Review and Meta-Analysis of Before-and-After and Helicopter-Unavailable Publications From 1970 to 2022 - PubMed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38490775",
+    "pmid": "38490775",
+    "published": "2023-11-01",
+    "artifact": {
+      "completeness": "abstract"
+    }
+  },
   "pmid-38710506": {
     "title": "Wilderness Medical Society Clinical Practice Guidelines for ...",
     "url": "https://pubmed.ncbi.nlm.nih.gov/38710506",
     "pmid": "38710506",
+    "artifact": {
+      "completeness": "abstract"
+    }
+  },
+  "pmid-39278027": {
+    "title": "Systematic review and meta-analysis",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39278027",
+    "pmid": "39278027",
+    "published": "2024-11-19",
+    "artifact": {
+      "completeness": "abstract"
+    }
+  },
+  "pmid-39499620": {
+    "title": "Prehospital Trauma Compendium: Traumatic Pneumothorax Care: Position Statement and Resource Document of NAEMSP",
+    "doi": "10.1080/10903127.2024.2416978",
+    "pmid": "39499620",
+    "crossref": {
+      "container": "Prehospital Emergency Care",
+      "year": 2024
+    },
     "artifact": {
       "completeness": "abstract"
     }
@@ -4879,6 +5414,18 @@
       "completeness": "abstract"
     }
   },
+  "pmid-8037383": {
+    "title": "Adverse effect of helicopter flight on the ability to palpate carotid pulses",
+    "doi": "10.1016/s0196-0644(94)70129-6",
+    "pmid": "8037383",
+    "crossref": {
+      "container": "Annals of Emergency Medicine",
+      "year": 1994
+    },
+    "artifact": {
+      "completeness": "abstract"
+    }
+  },
   "pmid-9213088": {
     "title": "Thermoregulation at rest and during exercise in healthy older adults",
     "url": "https://pubmed.ncbi.nlm.nih.gov/9213088",
@@ -4895,6 +5442,24 @@
     "published": "1997-01-01",
     "artifact": {
       "completeness": "abstract"
+    }
+  },
+  "rural-trauma-hems-2017": {
+    "title": "Improved Survival for Rural Trauma Patients Transported by Helicopter to a Verified Trauma Center",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5813265/"
+  },
+  "rural-trauma-hems-cohort-results": {
+    "title": "Improved Survival for Rural Trauma Patients Transported by Helicopter to a Verified Trauma Center — Study abstract, Results, crude and adjusted analyses",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5813265/",
+    "artifact": {
+      "completeness": "partial_text"
+    }
+  },
+  "saa-2022-clinical-protocols-t6-pneumothorax-chest-tubes-pleural-drains": {
+    "title": "Saskatchewan Air Ambulance Clinical Protocols (November 2022), Trauma Protocol T6: Management of Pneumothorax, Chest Tubes and Pleural Drains — verbatim section extract",
+    "url": "https://collegeofparamedics.sk.ca/wp-content/uploads/2023/03/SAA-Clinical-Protocols-November-2022.pdf",
+    "artifact": {
+      "completeness": "partial_text"
     }
   },
   "sccm-heatstroke-2025-summary": {
@@ -5141,6 +5706,13 @@
     "url": "https://www.ncbi.nlm.nih.gov/books/NBK232852",
     "published": "2026-08-20"
   },
+  "web-1ed81a6aceb4": {
+    "title": "Helicopter Flying Handbook (FAA-H-8083-21B), Chapter 7: Helicopter Performance",
+    "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/helicopter_flying_handbook/hfh_ch07.pdf",
+    "artifact": {
+      "completeness": "partial_text"
+    }
+  },
   "web-1f2feb648890": {
     "title": "[PDF] Evacuation Considerations - Center for Wilderness Safety",
     "url": "https://wildsafe.org/wp-content/uploads/Article-Evacuation-Guidelines-Evacuation-Potentials.pdf",
@@ -5380,6 +5952,14 @@
     "published": "2024-03-22",
     "artifact": {
       "completeness": "full_text"
+    }
+  },
+  "web-7670be4fa9d0": {
+    "title": "[PDF] Safe Handoff of Care in Air/Ground Medical Transport",
+    "url": "https://www.ampa.org/assets/docs/positionpapers/Safe-Handoff-of-Care-in-Air2.pdf",
+    "published": "2025-12-12",
+    "artifact": {
+      "completeness": "partial_text"
     }
   },
   "web-78276f556530": {

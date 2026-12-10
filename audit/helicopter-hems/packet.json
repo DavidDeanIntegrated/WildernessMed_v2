@@ -1,0 +1,3199 @@
+{
+  "topic_id": "helicopter-hems",
+  "sources": [
+    {
+      "source_id": "doi-10-1177-15578682251375408",
+      "type": "official ICAR MEDCOM recommendation",
+      "evidence_tier": 1,
+      "note": "2025 recommendations specifically for helicopter rescue at very high altitude, approved by ICAR MedCom and endorsed by the ICAR Air Rescue Commission. Only the abstract is available, so detailed recommendations cannot be extracted.",
+      "evidence_roles": [],
+      "directness": null
+    },
+    {
+      "source_id": "doi-10-1080-10903127-2021-1967534",
+      "type": "joint position statement and resource document",
+      "evidence_tier": 1,
+      "note": "Current joint NAEMSP/ACEP/AMPA position statement; explicitly updates the 2013 joint statement. Only the provided abstract is available.",
+      "evidence_roles": [],
+      "directness": null
+    },
+    {
+      "source_id": "doi-10-1186-s13049-020-00790-1-abstract-recommendations",
+      "type": "ICAR MEDCOM evidence-based guideline section extract",
+      "evidence_tier": 1,
+      "note": "Mountain multiple-trauma guideline with recommendations and ACCP evidence grades provided verbatim.",
+      "evidence_roles": [],
+      "directness": null
+    },
+    {
+      "source_id": "doi-10-1089-ham-2017-0143-mountain-specific-principles",
+      "type": "ICAR MEDCOM evidence-based guideline section extract",
+      "evidence_tier": 1,
+      "note": "Mountain multi-casualty incident guideline; helicopter recommendation is explicitly graded 1B.",
+      "evidence_roles": [],
+      "directness": null
+    },
+    {
+      "source_id": "pmid-39499620",
+      "type": "NAEMSP position statement and resource document",
+      "evidence_tier": 1,
+      "note": "Current prehospital traumatic pneumothorax position statement. Only the abstract and plain-language recommendations are available.",
+      "evidence_roles": [],
+      "directness": null
+    },
+    {
+      "source_id": "faa-2015-ac-135-14b-chapters-6-and-8-occ-and-safety",
+      "type": "official FAA advisory circular",
+      "evidence_tier": 1,
+      "note": "Official aviation guidance and description of regulatory requirements for helicopter air-ambulance operations control and safety.",
+      "evidence_roles": [],
+      "directness": null
+    },
+    {
+      "source_id": "faa-2024-human-factors-helicopter-air-ambulance-summary-findings",
+      "type": "official FAA technical report",
+      "evidence_tier": 2,
+      "note": "Analysis of U.S. HAA accident, incident, and safety reports from 2013 through 2023.",
+      "evidence_roles": [],
+      "directness": null
+    },
+    {
+      "source_id": "cochrane-2015-hems-major-trauma-fulltext-abstract-and-discussion",
+      "type": "systematic review",
+      "evidence_tier": 1,
+      "note": "Cochrane review of HEMS versus GEMS for adults with major trauma; all included studies were nonrandomized and overall GRADE certainty was very low.",
+      "evidence_roles": [],
+      "directness": null
+    },
+    {
+      "source_id": "doi-10-1186-s13049-025-01478-0-abstract-results-discussion",
+      "type": "systematic review and meta-analysis",
+      "evidence_tier": 1,
+      "note": "2025 HEMS-versus-GEMS meta-analysis; authors rate the evidence very low quality because of heterogeneity, confounding, and possible overlap of registry populations.",
+      "evidence_roles": [],
+      "directness": null
+    },
+    {
+      "source_id": "doi-10-1371-journal-pone-0335665-abstract-findings-discussion",
+      "type": "systematic review and meta-analysis",
+      "evidence_tier": 1,
+      "note": "2025 review of EMS response time and survival; certainty was very low and the authors state that no actionable conclusion can be made.",
+      "evidence_roles": [],
+      "directness": null
+    },
+    {
+      "source_id": "doi-10-1186-s13049-024-01238-6-abstract-discussion",
+      "type": "randomized controlled crossover trial",
+      "evidence_tier": 2,
+      "note": "Simulation-chamber trial of supplemental oxygen for HEMS and SAR providers acutely exposed to simulated altitude.",
+      "evidence_roles": [],
+      "directness": null
+    },
+    {
+      "source_id": "pmid-34172227",
+      "type": "prospective observational study",
+      "evidence_tier": 2,
+      "note": "Prospective study of endotracheal tube cuff pressure during helicopter transport; only the abstract is available.",
+      "evidence_roles": [],
+      "directness": null
+    },
+    {
+      "source_id": "doi-10-1186-s13049-018-0490-5-body",
+      "type": "ICAR MEDCOM-endorsed narrative review",
+      "evidence_tier": 2,
+      "note": "Full section extract addressing advanced airway management during hoist and longline evacuation; authors emphasize sparse evidence and identify older ICAR airway/helicopter recommendations as weak and outdated.",
+      "evidence_roles": [],
+      "directness": null
+    },
+    {
+      "source_id": "doi-10-1186-s13049-019-0598-2-abstract-discussion",
+      "type": "retrospective cohort study",
+      "evidence_tier": 3,
+      "note": "Single-center Air Zermatt study of human external cargo rescue missions.",
+      "evidence_roles": [],
+      "directness": null
+    },
+    {
+      "source_id": "auerbach-2017-ch58-section-mission-types",
+      "type": "wilderness medicine textbook chapter section (Auerbach's Wilderness Medicine 7e, 2017)",
+      "evidence_tier": 4,
+      "note": "Scope-map textbook; definitions of scene (primary), modified scene and interfacility (secondary) missions.",
+      "evidence_roles": [],
+      "directness": null
+    },
+    {
+      "source_id": "auerbach-2017-ch58-section-logistics-safety-altitude-cabin-lz",
+      "type": "wilderness medicine textbook chapter section (Auerbach's Wilderness Medicine 7e, 2017)",
+      "evidence_tier": 4,
+      "note": "Scope-map textbook; aircraft factors, vehicle selection, logistics and triage, aviation safety, effects of altitude, in-flight care, communications and landing-zone operations. Concept-level operational teaching; landing-zone dimensions are the textbook's typical values, not a standard.",
+      "evidence_roles": [],
+      "directness": null
+    },
+    {
+      "source_id": "auerbach-2017-ch58-section-ifr-vfr-engines-pilots",
+      "type": "wilderness medicine textbook chapter section (Auerbach's Wilderness Medicine 7e, 2017)",
+      "evidence_tier": 4,
+      "note": "Scope-map textbook; instrument versus visual flight rules, pilot numbers, single- versus twin-engine helicopters. Its fleet proportions are dated and are not carried.",
+      "evidence_roles": [],
+      "directness": null
+    },
+    {
+      "source_id": "auerbach-2017-ch58-section-populations-outcomes-sar-alpine-hoist",
+      "type": "wilderness medicine textbook chapter section (Auerbach's Wilderness Medicine 7e, 2017)",
+      "evidence_tier": 4,
+      "note": "Scope-map textbook; disaster, SAR, avalanche, hoist and high-altitude operations. Its outcome statistics are the book's 2017 reading of older literature and are not carried.",
+      "evidence_roles": [],
+      "directness": null
+    },
+    {
+      "source_id": "pmid-23632222",
+      "type": "prospective experimental model study (pneumothorax model flown in a helicopter)",
+      "evidence_tier": 3,
+      "note": "Abstract only. Measured pneumothorax volume expansion per 500 feet of altitude gain at HEMS altitudes.",
+      "evidence_roles": [],
+      "directness": null
+    },
+    {
+      "source_id": "doi-10-1016-j-amj-2014-04-009",
+      "type": "retrospective case series",
+      "evidence_tier": 3,
+      "note": "Rotor-wing transport of patients with pneumothorax without tube thoracostomy; only the abstract is available.",
+      "evidence_roles": [],
+      "directness": null
+    },
+    {
+      "source_id": "doi-10-1111-anae-15812-body",
+      "type": "narrative review (Anaesthesia 2022), transport of the patient with trauma",
+      "evidence_tier": 4,
+      "note": "Current review of pre-hospital trauma transport: resuscitate-before-intubate, handover, on-scene time, mode of transport, monitoring, comfort, analgesia, motion sickness, noise.",
+      "evidence_roles": [],
+      "directness": null
+    },
+    {
+      "source_id": "pmid-8037383",
+      "type": "prospective simulation study in flight (flight nurses, carotid-pulse model)",
+      "evidence_tier": 3,
+      "note": "Abstract only. In-flight helicopter environment impaired detection of simulated carotid pulses.",
+      "evidence_roles": [],
+      "directness": null
+    },
+    {
+      "source_id": "pmid-21034233",
+      "type": "prospective observational study of communication errors at air medical dispatch",
+      "evidence_tier": 3,
+      "note": "Abstract only. Interfacility air medical transfer requests contained frequent communication errors at call booking, some major.",
+      "evidence_roles": [],
+      "directness": null
+    },
+    {
+      "source_id": "web-7670be4fa9d0",
+      "type": "position statement of the Air Medical Physician Association (Safe Handoff of Care in Air/Ground Medical Transport, 2012)",
+      "evidence_tier": 1,
+      "note": "Issuing organisation's own PDF. Defines handoff and calls for a systematic approach to transition-of-care communication in medical transport.",
+      "evidence_roles": [],
+      "directness": null
+    },
+    {
+      "source_id": "auerbach-2017-ch58-section-crew-oversight-missions",
+      "type": "wilderness medicine textbook chapter section (Auerbach's Wilderness Medicine 7e, 2017)",
+      "evidence_tier": 4,
+      "note": "Scope-map textbook; crew models, physician oversight and mission-type overview. Concept-level operational teaching only; its statistics are dated to 2014-2017 and are not carried.",
+      "evidence_roles": [],
+      "directness": null
+    },
+    {
+      "source_id": "doi-10-1016-j-jemermed-2013-05-054",
+      "type": "retrospective observational investigation (mass aeromedical evacuation after the 2010 Yushu earthquake)",
+      "evidence_tier": 3,
+      "note": "Abstract only.",
+      "evidence_roles": [],
+      "directness": null
+    },
+    {
+      "source_id": "auerbach-2017-ch58-section-high-altitude-backup-oxygen",
+      "type": "wilderness medicine textbook chapter section (Auerbach's Wilderness Medicine 7e, 2017)",
+      "evidence_tier": 4,
+      "note": "Scope-map textbook; high-altitude program safety, absence of airborne backup, pilot and rescuer oxygen and altitude-illness prophylaxis.",
+      "evidence_roles": [],
+      "directness": null
+    },
+    {
+      "source_id": "doi-10-1097-ta-0000000000000339",
+      "type": "experimental model study (four methods of endotracheal cuff pressure management during flight to 8,000-ft cabin altitude)",
+      "evidence_tier": 3,
+      "note": "Abstract only. Tracheal model on a Critical Care Air Transport Team training flight.",
+      "evidence_roles": [],
+      "directness": null
+    },
+    {
+      "source_id": "doi-10-1016-j-amj-2017-01-003",
+      "type": "systematic review (endotracheal cuff pressure changes during helicopter transport)",
+      "evidence_tier": 2,
+      "note": "Abstract only. Two prospective observational studies in ventilated patients.",
+      "evidence_roles": [],
+      "directness": null
+    },
+    {
+      "source_id": "pmid-39278027",
+      "type": "systematic review and meta-analysis of observational studies (pediatric trauma, HEMS vs ground)",
+      "evidence_tier": 2,
+      "note": "Abstract only. Seven observational studies, all trauma; no RCT.",
+      "evidence_roles": [],
+      "directness": null
+    },
+    {
+      "source_id": "doi-10-1016-j-ajem-2020-02-021",
+      "type": "systematic review (HEMS and acute ischemic stroke)",
+      "evidence_tier": 2,
+      "note": "Abstract only. Thirty studies; no significant outcome benefit found; process impact ambiguous.",
+      "evidence_roles": [],
+      "directness": null
+    },
+    {
+      "source_id": "doi-10-1097-ta-0000000000002444",
+      "type": "systematic review and meta-analysis (prehospital physician presence and mortality after severe trauma)",
+      "evidence_tier": 2,
+      "note": "Abstract only. Helicopter transport treated as a confounder in subgroup analyses.",
+      "evidence_roles": [],
+      "directness": null
+    },
+    {
+      "source_id": "pmid-37406174",
+      "type": "systematic review and meta-analysis (HEMS scene response, ISS > 8)",
+      "evidence_tier": 2,
+      "note": "Abstract only. Nine observational studies; moderate to low risk of bias by ROBINS-I.",
+      "evidence_roles": [],
+      "directness": null
+    },
+    {
+      "source_id": "pmid-38490775",
+      "type": "systematic review and meta-analysis of natural-experiment (before-and-after and helicopter-unavailable) studies",
+      "evidence_tier": 2,
+      "note": "Abstract only. Sixteen natural-experiment publications; four trauma studies pooled.",
+      "evidence_roles": [],
+      "directness": null
+    },
+    {
+      "source_id": "doi-10-1097-ta-0000000000001769",
+      "type": "retrospective registry cohort with propensity matching (HEMS benefit despite longer prehospital time)",
+      "evidence_tier": 3,
+      "note": "Publisher abstract page. Pennsylvania trauma registry; identifies patients who benefit from HEMS care rather than speed.",
+      "evidence_roles": [],
+      "directness": null
+    },
+    {
+      "source_id": "pmid-36037589",
+      "type": "retrospective cohort study (helicopter versus ground interfacility transfer of critically ill children by a specialty team)",
+      "evidence_tier": 3,
+      "note": "Abstract only. Designed to reduce indication bias by analysing only patients for whom a helicopter was initially requested.",
+      "evidence_roles": [],
+      "directness": null
+    },
+    {
+      "source_id": "pmid-24412668",
+      "type": "retrospective cohort study (critical events during land-based interfacility critical care transport)",
+      "evidence_tier": 3,
+      "note": "Abstract only. Ground transports by a dedicated critical care transport provider; the interfacility risk profile the chapter can state.",
+      "evidence_roles": [],
+      "directness": null
+    },
+    {
+      "source_id": "doi-10-1177-10806032241282963",
+      "type": "retrospective review of a wilderness search-and-rescue team's advanced medical provider program",
+      "evidence_tier": 3,
+      "note": "Abstract only. Wilderness rescue population, British Columbia.",
+      "evidence_roles": [],
+      "directness": null
+    },
+    {
+      "source_id": "doi-10-1016-j-wem-2022-08-001",
+      "type": "retrospective review of a civilian helicopter rescue service (Western Cape, South Africa)",
+      "evidence_tier": 3,
+      "note": "Abstract only. Terrestrial and aquatic helicopter rescue; hoisting in a harness the commonest technique.",
+      "evidence_roles": [],
+      "directness": null
+    },
+    {
+      "source_id": "doi-10-1016-j-wem-2019-06-004",
+      "type": "retrospective review with a simulation study (hoist operations by a search-and-rescue helicopter service, Norway)",
+      "evidence_tier": 3,
+      "note": "Abstract only. Time intervals of hoist rescue.",
+      "evidence_roles": [],
+      "directness": null
+    },
+    {
+      "source_id": "doi-10-1016-j-wem-2018-03-010",
+      "type": "retrospective review (static rope evacuation by physician-staffed HEMS, Norway)",
+      "evidence_tier": 3,
+      "note": "Abstract only.",
+      "evidence_roles": [],
+      "directness": null
+    },
+    {
+      "source_id": "doi-10-1097-01-ta-0000196489-19928-c0",
+      "type": "meta-analysis of helicopter scene-transport series (proportion with nonlife-threatening injuries)",
+      "evidence_tier": 2,
+      "note": "Publisher abstract page. Twenty-two studies; the overtriage evidence base.",
+      "evidence_roles": [],
+      "directness": null
+    },
+    {
+      "source_id": "doi-10-1016-j-injury-2009-09-030",
+      "type": "systematic review of economic evaluations of HEMS",
+      "evidence_tier": 2,
+      "note": "Abstract only. Fifteen economic evaluations; cost and effectiveness varied too much for a general cost-effectiveness verdict.",
+      "evidence_roles": [],
+      "directness": null
+    },
+    {
+      "source_id": "doi-10-1016-j-annemergmed-2013-02-025-abstract-discussion",
+      "type": "cost-effectiveness modeling study",
+      "evidence_tier": 2,
+      "note": "U.S. societal-perspective model defining the mortality benefit required for helicopter trauma transport to meet specified cost-effectiveness thresholds.",
+      "evidence_roles": [],
+      "directness": null
+    },
+    {
+      "source_id": "ntsb-2006-sir-06-01-ems-operations-summary-findings-recommendations",
+      "type": "NTSB special investigation report (United States aviation accident investigation authority), executive summary, findings and recommendations",
+      "evidence_tier": 3,
+      "note": "Aviation-safety authority for EMS helicopter accident patterns (weather, night, unfamiliar landing sites, wires, controlled flight into terrain) and for the safety recommendations that preceded the 2014 helicopter air ambulance rule.",
+      "evidence_roles": [],
+      "directness": null
+    },
+    {
+      "source_id": "web-1ed81a6aceb4",
+      "type": "FAA Helicopter Flying Handbook (FAA-H-8083-21B), Chapter 7 Helicopter Performance — official government aviation handbook",
+      "evidence_tier": 2,
+      "note": "Government aviation authority's own handbook, retrieved from faa.gov. Operational performance principles only (hover in and out of ground effect, density altitude, gross weight, hovering ceiling, fuel and payload). Its sample problems and charts are aircraft-specific illustrations and are not carried.",
+      "evidence_roles": [],
+      "directness": null
+    },
+    {
+      "source_id": "faa-aim-10-2-3-landing-zone-safety",
+      "type": "FAA Aeronautical Information Manual, paragraph 10-2-3 Landing Zone Safety — official government guidance for HEMS pilots and ground responders (section extract)",
+      "evidence_tier": 2,
+      "note": "Non-regulatory FAA guidance, itself based on the NEMSPA landing-zone booklet and a hospital program's guidance, retrieved from faa.gov and cut to paragraph 10-2-3. Its landing-zone dimension figures are images and are not carried; its spectator and vehicle distances are carried as numeric claims.",
+      "evidence_roles": [],
+      "directness": null
+    },
+    {
+      "source_id": "faa-2015-ac-135-14b-flat-light-whiteout-brownout",
+      "type": "FAA Advisory Circular AC 135-14B Helicopter Air Ambulance Operations (2015), paragraph 3-9d Flat Light, Whiteout and Brownout (section extract)",
+      "evidence_tier": 2,
+      "note": "Government aviation authority advisory circular already in the store; the paragraph defining flat light and self-induced whiteout/brownout for helicopter air ambulance operators.",
+      "evidence_roles": [],
+      "directness": null
+    },
+    {
+      "source_id": "ada-county-2025-swo-g05-landing-zones",
+      "type": "county EMS system standing written orders (Ada County-City Emergency Services System, Idaho; Protocol G-05 Air Medical Response, landing-zone section) — local governmental operational protocol adopting Idaho air ambulance agencies' basic landing-zone and safety guidelines",
+      "evidence_tier": 3,
+      "note": "LOCAL POLICY: a county medical-directorate protocol, current (combined orders effective 1 January 2025), not a national standard or a clinical guideline; carried only for the landing-zone hazard concepts the FAA sources do not name (fences, animals, antennas, towers, unstable ground) and the pilot's final say. Its dimensions, slope limit and radio frequency are not carried.",
+      "evidence_roles": [],
+      "directness": null
+    },
+    {
+      "source_id": "az-aac-r9-25-802-air-ambulance-minimum-standards",
+      "type": "state regulation — Arizona Administrative Code R9-25-802 Minimum Standards for an Air Ambulance, in the Arizona Department of Health Services official statutes-and-rules compilation (section extract)",
+      "evidence_tier": 2,
+      "note": "Current Arizona air-ambulance registration rule (ambulance rules effective 2022; compilation dated 2026). REGULATORY/LOCAL: binding in Arizona, illustrative elsewhere. Carried only for the readiness concepts the contract names: electrical power and backup power for medical equipment, loading without compromising monitoring, intravenous lines or ventilation, equipment and supplies secured and maintained, vascular-access and infusion-pump equipment, and authorized agents aboard for each mission. Its equipment lists, sizes and angles are not carried.",
+      "evidence_roles": [],
+      "directness": null
+    },
+    {
+      "source_id": "saa-2022-clinical-protocols-t6-pneumothorax-chest-tubes-pleural-drains",
+      "type": "provincial air-ambulance service clinical protocol — Saskatchewan Air Ambulance Clinical Protocols (November 2022), Trauma Protocol T6 Management of Pneumothorax, Chest Tubes and Pleural Drains (section extract)",
+      "evidence_tier": 3,
+      "note": "LOCAL POLICY: a provincial critical-care flight service's protocol, hosted by the provincial paramedic regulatory college; carried only for the transport handling of chest tubes and pleural drains (connections taped, collection system position, clamps available, drainage sets secured in the aircraft). Its indication for pre-transport pleural drainage and its post-removal flight-delay intervals are not carried.",
+      "evidence_roles": [],
+      "directness": null
+    },
+    {
+      "source_id": "auerbach-2017-ch58-section-disaster-fixed-wing-runways-government-assets",
+      "type": "wilderness medicine textbook chapter section (Auerbach's Wilderness Medicine 7e, 2017)",
+      "evidence_tier": 4,
+      "note": "Scope-map textbook; government-sponsored and military air transport services, and military/civilian long-distance airplanes in disasters with their runway requirements (verbatim cuts).",
+      "evidence_roles": [],
+      "directness": null
+    },
+    {
+      "source_id": "air-medical-joint-position-2021-scenes",
+      "type": "joint position statement and resource document",
+      "evidence_tier": 1,
+      "note": "Full 2021 publication obtained from regional EMS repository. Frozen extract contains PDF pages 3, 10, 11 and 12, including the named safety sections."
+    },
+    {
+      "source_id": "rural-trauma-hems-2017",
+      "type": "Rural trauma cohort",
+      "evidence_tier": 3,
+      "note": "Full original report of an observational propensity analysis in a single trauma system."
+    },
+    {
+      "source_id": "auerbach-ch58-cabin-alarms",
+      "type": "Original passage from auerbach-2017-ch58-section-logistics-safety-altitude-cabin-lz",
+      "evidence_tier": 3,
+      "note": "Cabin noise, printed p. 1314"
+    },
+    {
+      "source_id": "auerbach-ch58-booking-readback",
+      "type": "Original passage from auerbach-2017-ch58-section-logistics-safety-altitude-cabin-lz",
+      "evidence_tier": 3,
+      "note": "Initial contact, repeating back critical information"
+    },
+    {
+      "source_id": "auerbach-ch58-henry",
+      "type": "Original passage from auerbach-2017-ch58-section-logistics-safety-altitude-cabin-lz",
+      "evidence_tier": 3,
+      "note": "Henry’s law: altitude and dissolved gases"
+    },
+    {
+      "source_id": "auerbach-ch58-posttransport-followup",
+      "type": "Original passage from auerbach-2017-ch58-section-logistics-safety-altitude-cabin-lz",
+      "evidence_tier": 3,
+      "note": "Communications after transport to the receiving center"
+    },
+    {
+      "source_id": "air-medical-joint-prenotification",
+      "type": "Original passage from air-medical-joint-position-2021-full",
+      "evidence_tier": 3,
+      "note": "Joint position statement, PDF p. 14, receiving hospital notification"
+    },
+    {
+      "source_id": "rural-trauma-hems-cohort-results",
+      "type": "Original passage from rural-trauma-hems-2017",
+      "evidence_tier": 3,
+      "note": "Study abstract, Results, crude and adjusted analyses"
+    },
+    {
+      "source_id": "faa-ac-00-59-disaster-roles",
+      "type": "FAA advisory circular, active",
+      "evidence_tier": 1,
+      "note": "Disaster relief planners. PDF pp. 13–15, damage survey and limited emergency communications."
+    },
+    {
+      "source_id": "faa-ac-00-59-damage-survey",
+      "type": "Original passage from faa-ac-00-59-disaster-roles",
+      "evidence_tier": 3,
+      "note": "PDF page 13, damage survey, complete paragraph"
+    },
+    {
+      "source_id": "faa-ac-00-59-communications-relay",
+      "type": "Original passage from faa-ac-00-59-disaster-roles",
+      "evidence_tier": 3,
+      "note": "PDF page 15, emergency communications, complete paragraph"
+    },
+    {
+      "source_id": "auerbach-ch58-extreme-altitude-lower-site",
+      "type": "Original passage from auerbach-2017-ch58-section-populations-outcomes-sar-alpine-hoist",
+      "evidence_tier": 3,
+      "note": "Long-line operations at extreme altitude, lower landing zone sequence"
+    },
+    {
+      "source_id": "air-medical-joint-position-2021-full",
+      "type": "EMS society joint position statement",
+      "evidence_tier": 2,
+      "note": "Appropriate Air Medical Services Utilization and Recommendations for Integration of Air Medical Services Resources into the EMS System of Care"
+    }
+  ],
+  "generated_at": "2026-12-07T23:00:00-07:00",
+  "evidence_through": "2026-09-15",
+  "claims": [
+    {
+      "id": "c4",
+      "category": "other",
+      "claim": "The 2025 ICAR MEDCOM recommendation is the current authoritative corpus guidance specifically for helicopter rescue at very high altitude, rather than a comprehensive replacement for all mountain HEMS standards.",
+      "source_ids": [
+        "doi-10-1177-15578682251375408"
+      ],
+      "evidence_strength": "narrative review supplemented by expert opinion; approved by ICAR MedCom and endorsed by the ICAR Air Rescue Commission",
+      "confidence": "high",
+      "wilderness_specific": true,
+      "label_native": null,
+      "recommendation": null,
+      "recommendation_source_ids": []
+    },
+    {
+      "id": "c5",
+      "category": "evacuation",
+      "claim": "Air medical services should achieve at least one patient-centered goal: provide locally unavailable advanced or specialty care, expedite definitive care for a time-sensitive intervention, or extract a patient from a location that prevents timely access to necessary care.",
+      "source_ids": [
+        "doi-10-1080-10903127-2021-1967534"
+      ],
+      "evidence_strength": "no formal grade stated in the provided abstract",
+      "confidence": "high",
+      "wilderness_specific": false,
+      "label_native": null,
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "doi-10-1080-10903127-2021-1967534"
+      ]
+    },
+    {
+      "id": "c6",
+      "category": "evacuation",
+      "claim": "Ground EMS is preferred when it can provide the necessary level of care and timely transport to definitive care.",
+      "source_ids": [
+        "doi-10-1080-10903127-2021-1967534"
+      ],
+      "evidence_strength": "no formal grade stated in the provided abstract",
+      "confidence": "high",
+      "wilderness_specific": false,
+      "label_native": null,
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "doi-10-1080-10903127-2021-1967534"
+      ]
+    },
+    {
+      "id": "c7",
+      "category": "prevention",
+      "claim": "The anticipated medical benefit of air transport should be balanced uniformly against identified risks to the patient and crew.",
+      "source_ids": [
+        "doi-10-1080-10903127-2021-1967534"
+      ],
+      "evidence_strength": "no formal grade stated in the provided abstract",
+      "confidence": "high",
+      "wilderness_specific": false,
+      "label_native": null,
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "doi-10-1080-10903127-2021-1967534"
+      ]
+    },
+    {
+      "id": "c8",
+      "category": "prevention",
+      "claim": "Auto-ready and auto-launch practices require rigorous review because they may increase access but also risk air-medical overuse.",
+      "source_ids": [
+        "doi-10-1080-10903127-2021-1967534"
+      ],
+      "evidence_strength": "no formal grade stated in the provided abstract",
+      "confidence": "high",
+      "wilderness_specific": false,
+      "label_native": null,
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "doi-10-1080-10903127-2021-1967534"
+      ]
+    },
+    {
+      "id": "c10",
+      "category": "evacuation",
+      "claim": "Regional EMS systems should integrate air-medical resources and route requests through centralized coordinating centers supported by EMS physicians, using locally adapted indications and limitations.",
+      "source_ids": [
+        "doi-10-1080-10903127-2021-1967534"
+      ],
+      "evidence_strength": "no formal grade stated in the provided abstract",
+      "confidence": "high",
+      "wilderness_specific": false,
+      "label_native": null,
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "doi-10-1080-10903127-2021-1967534"
+      ]
+    },
+    {
+      "id": "c11",
+      "category": "evacuation",
+      "claim": "Ground EMS clinicians on scene can cancel an air response for undue risk to the air crew or aircraft, undue risk to ground crews, or failure to meet any patient-centered air transport goal.",
+      "source_ids": [
+        "air-medical-joint-position-2021-full"
+      ],
+      "evidence_strength": "Joint position statement, Risk identification and safety",
+      "confidence": "high",
+      "wilderness_specific": false,
+      "label_native": null,
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "air-medical-joint-position-2021-full"
+      ]
+    },
+    {
+      "id": "c12",
+      "category": "evacuation",
+      "claim": "With concurrent physician oversight consultation, field air clinicians can redirect to ground EMS when air transport meets none of its three primary goals, regardless of financial consequences to the air service.",
+      "source_ids": [
+        "air-medical-joint-position-2021-full"
+      ],
+      "evidence_strength": "Joint position statement, System integration and quality assurance",
+      "confidence": "high",
+      "wilderness_specific": false,
+      "label_native": null,
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "air-medical-joint-position-2021-full"
+      ]
+    },
+    {
+      "id": "c13",
+      "category": "evacuation",
+      "claim": "Except in extremely remote locations far from definitive care, avoid using air transport solely to keep ground EMS in its primary service area.",
+      "source_ids": [
+        "air-medical-joint-position-2021-full"
+      ],
+      "evidence_strength": "Joint position statement, System integration and quality assurance",
+      "confidence": "high",
+      "wilderness_specific": false,
+      "label_native": null,
+      "recommendation": "against",
+      "recommendation_source_ids": [
+        "air-medical-joint-position-2021-full"
+      ]
+    },
+    {
+      "id": "c18",
+      "category": "evacuation",
+      "claim": "Mountain multiple-trauma transport should be expedited.",
+      "source_ids": [
+        "doi-10-1186-s13049-020-00790-1-abstract-recommendations"
+      ],
+      "evidence_strength": "1C",
+      "confidence": "high",
+      "wilderness_specific": true,
+      "label_native": null,
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "doi-10-1186-s13049-020-00790-1-abstract-recommendations"
+      ]
+    },
+    {
+      "id": "c19",
+      "category": "evacuation",
+      "claim": "For mountain multiple trauma, helicopter transport should be used for a patient with spinal injury or haemodynamic instability.",
+      "source_ids": [
+        "doi-10-1186-s13049-020-00790-1-abstract-recommendations"
+      ],
+      "evidence_strength": "1C",
+      "confidence": "high",
+      "wilderness_specific": true,
+      "label_native": null,
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "doi-10-1186-s13049-020-00790-1-abstract-recommendations"
+      ]
+    },
+    {
+      "id": "c20",
+      "category": "evacuation",
+      "claim": "A patient with traumatic brain injury should be transported by air when this saves time to definitive treatment.",
+      "source_ids": [
+        "doi-10-1186-s13049-020-00790-1-abstract-recommendations"
+      ],
+      "evidence_strength": "1B",
+      "confidence": "high",
+      "wilderness_specific": true,
+      "label_native": null,
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "doi-10-1186-s13049-020-00790-1-abstract-recommendations"
+      ]
+    },
+    {
+      "id": "c21",
+      "category": "evacuation",
+      "claim": "A helicopter should be used to reach a distant high-level trauma center while bypassing smaller local hospitals when appropriate.",
+      "source_ids": [
+        "doi-10-1186-s13049-020-00790-1-abstract-recommendations"
+      ],
+      "evidence_strength": "1B",
+      "confidence": "high",
+      "wilderness_specific": true,
+      "label_native": null,
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "doi-10-1186-s13049-020-00790-1-abstract-recommendations"
+      ]
+    },
+    {
+      "id": "c22",
+      "category": "prevention",
+      "claim": "For mountain multiple trauma, the benefits of air rescue must be balanced against its inherent risks.",
+      "source_ids": [
+        "doi-10-1186-s13049-020-00790-1-abstract-recommendations"
+      ],
+      "evidence_strength": "1C",
+      "confidence": "high",
+      "wilderness_specific": true,
+      "label_native": null,
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "doi-10-1186-s13049-020-00790-1-abstract-recommendations"
+      ]
+    },
+    {
+      "id": "c23",
+      "category": "evacuation",
+      "claim": "Helicopters with appropriate mountain-rescue capabilities are often useful in mountain multi-casualty incidents.",
+      "source_ids": [
+        "doi-10-1089-ham-2017-0143-mountain-specific-principles"
+      ],
+      "evidence_strength": "1B",
+      "confidence": "high",
+      "wilderness_specific": true,
+      "label_native": null,
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "doi-10-1089-ham-2017-0143-mountain-specific-principles"
+      ]
+    },
+    {
+      "id": "c24",
+      "category": "prevention",
+      "claim": "Coordination of helicopter operations is critical during mountain multi-casualty incidents.",
+      "source_ids": [
+        "doi-10-1089-ham-2017-0143-mountain-specific-principles"
+      ],
+      "evidence_strength": "1B",
+      "confidence": "high",
+      "wilderness_specific": true,
+      "label_native": null,
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "doi-10-1089-ham-2017-0143-mountain-specific-principles"
+      ]
+    },
+    {
+      "id": "c25",
+      "category": "treatment",
+      "claim": "EMS clinicians should not perform pleural decompression for a simple pneumothorax.",
+      "source_ids": [
+        "pmid-39499620"
+      ],
+      "evidence_strength": "evidence grade not stated in the provided abstract",
+      "confidence": "high",
+      "wilderness_specific": false,
+      "label_native": null,
+      "recommendation": "against",
+      "recommendation_source_ids": [
+        "pmid-39499620"
+      ]
+    },
+    {
+      "id": "c26",
+      "category": "treatment",
+      "claim": "EMS clinicians should perform pleural decompression for tension pneumothorax when the procedure is within their scope of practice.",
+      "source_ids": [
+        "pmid-39499620"
+      ],
+      "evidence_strength": "evidence grade not stated in the provided abstract",
+      "confidence": "high",
+      "wilderness_specific": false,
+      "label_native": null,
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "pmid-39499620"
+      ]
+    },
+    {
+      "id": "c27",
+      "category": "treatment",
+      "claim": "Needle thoracostomy should be the primary prehospital pleural-decompression strategy for tension pneumothorax in most cases when it is within scope of practice.",
+      "source_ids": [
+        "pmid-39499620"
+      ],
+      "evidence_strength": "evidence grade not stated in the provided abstract",
+      "confidence": "high",
+      "wilderness_specific": false,
+      "label_native": null,
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "pmid-39499620"
+      ]
+    },
+    {
+      "id": "c28",
+      "category": "treatment",
+      "claim": "Suspected or confirmed simple pneumothorax should not routinely be decompressed solely in preparation for air-medical transport in most situations.",
+      "source_ids": [
+        "pmid-39499620"
+      ],
+      "evidence_strength": "evidence grade not stated in the provided abstract",
+      "confidence": "high",
+      "wilderness_specific": false,
+      "label_native": null,
+      "recommendation": "against",
+      "recommendation_source_ids": [
+        "pmid-39499620"
+      ]
+    },
+    {
+      "id": "c31",
+      "category": "prevention",
+      "claim": "Helicopter air-ambulance operators should use an effective safety management system and designate a safety officer familiar with helicopter-specific risks.",
+      "source_ids": [
+        "faa-2015-ac-135-14b-chapters-6-and-8-occ-and-safety"
+      ],
+      "evidence_strength": "FAA advisory circular recommendation and best practice",
+      "confidence": "high",
+      "wilderness_specific": false,
+      "label_native": null,
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "faa-2015-ac-135-14b-chapters-6-and-8-occ-and-safety"
+      ]
+    },
+    {
+      "id": "c32",
+      "category": "prevention",
+      "claim": "Effective operations control should combine joint flight-safety responsibility, written standard operating procedures, and technology-supported communication and situational awareness.",
+      "source_ids": [
+        "faa-2015-ac-135-14b-chapters-6-and-8-occ-and-safety"
+      ],
+      "evidence_strength": "FAA advisory circular core concepts and best practices",
+      "confidence": "high",
+      "wilderness_specific": false,
+      "label_native": null,
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "faa-2015-ac-135-14b-chapters-6-and-8-occ-and-safety"
+      ]
+    },
+    {
+      "id": "c33",
+      "category": "prevention",
+      "claim": "Recent U.S. HAA safety data identify situation awareness, judgment and decision-making, procedural adherence, experience, training, communication, safety culture, and operator policies as recurring human or organizational risk domains.",
+      "source_ids": [
+        "faa-2024-human-factors-helicopter-air-ambulance-summary-findings"
+      ],
+      "evidence_strength": "descriptive analysis of ASRS and NTSB reports",
+      "confidence": "high",
+      "wilderness_specific": false,
+      "label_native": null,
+      "recommendation": null,
+      "recommendation_source_ids": []
+    },
+    {
+      "id": "c34",
+      "category": "prognosis",
+      "claim": "The comparative survival benefit of HEMS over ground EMS remains uncertain because systematic reviews find marked heterogeneity, residual confounding, and very low-certainty evidence.",
+      "source_ids": [
+        "cochrane-2015-hems-major-trauma-fulltext-abstract-and-discussion",
+        "doi-10-1186-s13049-025-01478-0-abstract-results-discussion"
+      ],
+      "evidence_strength": "Cochrane: very low according to the GRADE Working Group criteria; 2025 meta-analysis: ⊕⊝⊝⊝ very low",
+      "confidence": "high",
+      "wilderness_specific": false,
+      "label_native": null,
+      "recommendation": null,
+      "recommendation_source_ids": []
+    },
+    {
+      "id": "c35",
+      "category": "prognosis",
+      "claim": "Current evidence does not support response time alone as a reliable predictor of survival across heterogeneous EMS populations.",
+      "source_ids": [
+        "doi-10-1371-journal-pone-0335665-abstract-findings-discussion"
+      ],
+      "evidence_strength": "⊕OOO Very low",
+      "confidence": "high",
+      "wilderness_specific": false,
+      "label_native": null,
+      "recommendation": null,
+      "recommendation_source_ids": []
+    },
+    {
+      "id": "c36",
+      "category": "prevention",
+      "claim": "Supplemental oxygen improved sustained attention and reaction time among HEMS and SAR providers during acute simulated high-altitude exposure, but real-world effectiveness remains unproven.",
+      "source_ids": [
+        "doi-10-1186-s13049-024-01238-6-abstract-discussion"
+      ],
+      "evidence_strength": "randomized, controlled, double-blind, crossover clinical trial in a simulated altitude chamber",
+      "confidence": "high",
+      "wilderness_specific": true,
+      "label_native": null,
+      "recommendation": null,
+      "recommendation_source_ids": []
+    },
+    {
+      "id": "c37",
+      "category": "prevention",
+      "claim": "Endotracheal tube cuff pressure commonly rises during unpressurized helicopter transport, supporting routine in-flight cuff-pressure monitoring.",
+      "source_ids": [
+        "pmid-34172227"
+      ],
+      "evidence_strength": "prospective observational study",
+      "confidence": "high",
+      "wilderness_specific": false,
+      "label_native": null,
+      "recommendation": null,
+      "recommendation_source_ids": []
+    },
+    {
+      "id": "c38",
+      "category": "treatment",
+      "claim": "Before advanced airway management preceding hoist or longline extraction, the rescue team should perform a careful risk-benefit analysis and follow a predefined standard operating procedure.",
+      "source_ids": [
+        "doi-10-1186-s13049-018-0490-5-body"
+      ],
+      "evidence_strength": "narrative review; existing evidence consists mainly of case reports and small observational series",
+      "confidence": "high",
+      "wilderness_specific": true,
+      "label_native": null,
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "doi-10-1186-s13049-018-0490-5-body"
+      ]
+    },
+    {
+      "id": "c39",
+      "category": "prevention",
+      "claim": "Hoist and longline teams should undergo continuous interprofessional simulation training addressing both technical and nontechnical rescue skills.",
+      "source_ids": [
+        "doi-10-1186-s13049-018-0490-5-body",
+        "doi-10-1186-s13049-019-0598-2-abstract-discussion"
+      ],
+      "evidence_strength": "narrative review and single-center retrospective cohort",
+      "confidence": "high",
+      "wilderness_specific": true,
+      "label_native": null,
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "doi-10-1186-s13049-018-0490-5-body",
+        "doi-10-1186-s13049-019-0598-2-abstract-discussion"
+      ]
+    },
+    {
+      "id": "cx1",
+      "category": "other",
+      "claim": "A scene or primary mission is a flight to assist a patient at the scene of injury or illness; most primary missions use helicopters because of the logistics of arranging, deploying and landing an aircraft and getting to the patient, and a fixed-wing aircraft is the initial mode of air transport mainly for a patient already stabilized by a ground EMS crew in a rural or remote setting beyond the range of helicopter units.",
+      "source_ids": [
+        "auerbach-2017-ch58-section-mission-types"
+      ],
+      "evidence_strength": "stated as operational practice by the cited source; no grade given",
+      "confidence": "high",
+      "wilderness_specific": false,
+      "label_native": null,
+      "recommendation": null,
+      "recommendation_source_ids": []
+    },
+    {
+      "id": "cx2",
+      "category": "other",
+      "claim": "An interfacility or secondary mission is activated by providers at a hospital to move a patient to a facility with a higher level of care, whereas in a modified scene mission ground EMS providers have the flight team meet the ground ambulance at a point other than the initial scene, such as along the road toward the receiving facility or at a community hospital helipad.",
+      "source_ids": [
+        "auerbach-2017-ch58-section-mission-types"
+      ],
+      "evidence_strength": "stated as operational practice by the cited source; no grade given",
+      "confidence": "high",
+      "wilderness_specific": false,
+      "label_native": null,
+      "recommendation": null,
+      "recommendation_source_ids": []
+    },
+    {
+      "id": "cx3",
+      "category": "evacuation",
+      "claim": "For scene calls, inaccessibility or landing-zone safety issues may preclude a helicopter response directly to the patient, so ground personnel may move the patient to a safer landing zone some distance away for a modified scene call, often at a location prespecified by regional outreach or mission planning.",
+      "source_ids": [
+        "auerbach-2017-ch58-section-logistics-safety-altitude-cabin-lz"
+      ],
+      "evidence_strength": "stated as operational practice by the cited source; no grade given",
+      "confidence": "high",
+      "wilderness_specific": false,
+      "label_native": null,
+      "recommendation": null,
+      "recommendation_source_ids": []
+    },
+    {
+      "id": "cx4",
+      "category": "other",
+      "claim": "Weather is an important factor in selecting an airplane over a helicopter: airplanes can generally operate in worse weather and can often fly over or around weather systems that would ground helicopters, although in particularly bad weather even an airplane is grounded.",
+      "source_ids": [
+        "auerbach-2017-ch58-section-logistics-safety-altitude-cabin-lz"
+      ],
+      "evidence_strength": "stated as operational practice by the cited source; no grade given",
+      "confidence": "high",
+      "wilderness_specific": false,
+      "label_native": null,
+      "recommendation": null,
+      "recommendation_source_ids": []
+    },
+    {
+      "id": "cx5",
+      "category": "prevention",
+      "claim": "Weather minimums are non-negotiable even when a patient is in critical condition, pilot and flight-crew recommendations about safe execution should not be questioned by medical providers, and a pilot should not be privy to information about the seriousness of a patient's condition while assessing whether a mission can go forward safely.",
+      "source_ids": [
+        "auerbach-2017-ch58-section-logistics-safety-altitude-cabin-lz"
+      ],
+      "evidence_strength": "stated as operational practice by the cited source; no grade given",
+      "confidence": "high",
+      "wilderness_specific": false,
+      "label_native": null,
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "auerbach-2017-ch58-section-logistics-safety-altitude-cabin-lz"
+      ]
+    },
+    {
+      "id": "cx6",
+      "category": "other",
+      "claim": "Most helicopter EMS missions are conducted under visual flight rules, many EMS helicopters are not capable of instrument flight rules, and an IFR-capable aircraft still requires an appropriately certified pilot; IFR capability increases the likelihood that a helicopter can accept a mission and adds a safety margin when weather deteriorates, at significant cost in equipment, training and often a second pilot.",
+      "source_ids": [
+        "auerbach-2017-ch58-section-ifr-vfr-engines-pilots"
+      ],
+      "evidence_strength": "stated as operational practice by the cited source; no grade given",
+      "confidence": "high",
+      "wilderness_specific": false,
+      "label_native": null,
+      "recommendation": null,
+      "recommendation_source_ids": []
+    },
+    {
+      "id": "cx7",
+      "category": "other",
+      "claim": "Twin-engine helicopters tend to be larger, longer-ranged and more likely to be capable of IFR operations, while single-engine aircraft tend to be lighter and potentially more suitable for use at high altitude and are less expensive to purchase and operate; some helicopters are flown by one pilot and others by two, which matters as an aviation safety consideration.",
+      "source_ids": [
+        "auerbach-2017-ch58-section-ifr-vfr-engines-pilots"
+      ],
+      "evidence_strength": "stated as operational practice by the cited source; no grade given",
+      "confidence": "high",
+      "wilderness_specific": false,
+      "label_native": null,
+      "recommendation": null,
+      "recommendation_source_ids": []
+    },
+    {
+      "id": "cx8",
+      "category": "other",
+      "claim": "Adding equipment adds weight as well as capability; in some mountainous regions EMS helicopters carry no deicing equipment because its weight would offset the safety advantage, and they simply do not fly in icing conditions.",
+      "source_ids": [
+        "auerbach-2017-ch58-section-logistics-safety-altitude-cabin-lz"
+      ],
+      "evidence_strength": "stated as operational practice by the cited source; no grade given",
+      "confidence": "high",
+      "wilderness_specific": false,
+      "label_native": null,
+      "recommendation": null,
+      "recommendation_source_ids": []
+    },
+    {
+      "id": "cx10",
+      "category": "other",
+      "claim": "Vertical takeoff and hovering place large demands on a helicopter's engine power, especially for a single-engine aircraft, and the ability to lift and carry a heavy patient can be a restricting factor at high altitude or in hot weather because less-dense air decreases lifting capacity; in hot or high conditions runway requirements lengthen even for fixed-wing transport.",
+      "source_ids": [
+        "auerbach-2017-ch58-section-logistics-safety-altitude-cabin-lz"
+      ],
+      "evidence_strength": "stated as operational practice by the cited source; no grade given",
+      "confidence": "high",
+      "wilderness_specific": false,
+      "label_native": null,
+      "recommendation": null,
+      "recommendation_source_ids": []
+    },
+    {
+      "id": "cx11",
+      "category": "prevention",
+      "claim": "Balancing weight in the aircraft is a major contributor to safety: in smaller aircraft the center of gravity can change substantially when even light equipment is added or repositioned, so any repositioning of the patient or of equipment in the cabin should occur only after the pilot has confirmed awareness of and agreement with it.",
+      "source_ids": [
+        "auerbach-2017-ch58-section-logistics-safety-altitude-cabin-lz"
+      ],
+      "evidence_strength": "stated as operational practice by the cited source; no grade given",
+      "confidence": "high",
+      "wilderness_specific": false,
+      "label_native": null,
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "auerbach-2017-ch58-section-logistics-safety-altitude-cabin-lz"
+      ]
+    },
+    {
+      "id": "cx12",
+      "category": "other",
+      "claim": "At extreme altitude the weight and power of the helicopter must be adapted to the rescue, doors may be removed to reduce weight and make room for a cabin backup system for the cargo hook, and because of those weight limits the crew usually consists of the pilot and one rescuer only.",
+      "source_ids": [
+        "auerbach-2017-ch58-section-populations-outcomes-sar-alpine-hoist"
+      ],
+      "evidence_strength": "stated as operational practice by the cited source; no grade given",
+      "confidence": "high",
+      "wilderness_specific": true,
+      "label_native": null,
+      "recommendation": null,
+      "recommendation_source_ids": []
+    },
+    {
+      "id": "cx13",
+      "category": "other",
+      "claim": "In an experimental pneumothorax model flown at typical HEMS altitudes, pneumothorax volume increased predictably and linearly with altitude gain, and the authors intended the measured expansion to inform, rather than mandate, decisions about preflight thoracostomy.",
+      "source_ids": [
+        "pmid-23632222"
+      ],
+      "evidence_strength": "experimental model study; abstract only",
+      "confidence": "high",
+      "wilderness_specific": false,
+      "label_native": null,
+      "recommendation": null,
+      "recommendation_source_ids": []
+    },
+    {
+      "id": "cx14",
+      "category": "prognosis",
+      "claim": "In a single-center series of trauma patients with confirmed pneumothorax flown by rotor-wing aircraft without a chest tube, a small minority may have deteriorated during transport as a result of the pneumothorax and all of them were managed successfully with needle thoracostomy, so the authors concluded that routine chest-tube placement before rotor-wing air transport may not be necessary and that prospective evaluation is warranted.",
+      "source_ids": [
+        "doi-10-1016-j-amj-2014-04-009"
+      ],
+      "evidence_strength": "retrospective single-center case series; abstract only",
+      "confidence": "high",
+      "wilderness_specific": false,
+      "label_native": null,
+      "recommendation": null,
+      "recommendation_source_ids": []
+    },
+    {
+      "id": "cx15",
+      "category": "other",
+      "claim": "Rigid application of Boyle's law to chest decompression has led to unnecessary thoracostomies, which carry their own morbidity; the textbook states that for pneumothorax patients undergoing fixed-wing transport at cabin altitude and for any patient receiving positive-pressure ventilation preflight decompression with thoracostomy is the rule, whereas a stable patient with an early-diagnosed small pneumothorax may be flown by helicopter without thoracostomy under close monitoring that can include in-flight ultrasound, and a patient facing a long transport with a minimally trained crew should have pretransport thoracostomy.",
+      "source_ids": [
+        "auerbach-2017-ch58-section-logistics-safety-altitude-cabin-lz"
+      ],
+      "evidence_strength": "stated as operational practice by the cited source; no grade given",
+      "confidence": "high",
+      "wilderness_specific": false,
+      "label_native": null,
+      "recommendation": null,
+      "recommendation_source_ids": []
+    },
+    {
+      "id": "cx17",
+      "category": "treatment",
+      "claim": "Before handoff to a flight crew, intravenous lines should be stabilized, ordered medications given, fractures splinted and airways secured, and hospitals using helicopter EMS should work with regional services on protocols that streamline patient stabilization and handoff.",
+      "source_ids": [
+        "auerbach-2017-ch58-section-logistics-safety-altitude-cabin-lz"
+      ],
+      "evidence_strength": "stated as operational practice by the cited source; no grade given",
+      "confidence": "high",
+      "wilderness_specific": false,
+      "label_native": null,
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "auerbach-2017-ch58-section-logistics-safety-altitude-cabin-lz"
+      ]
+    },
+    {
+      "id": "cx18",
+      "category": "treatment",
+      "claim": "Care in an aircraft is time-limited and access-limited: if the flight is lengthy and patient access limited, the crew may start an additional intravenous line, and if the patient faces extra transfers such as ground legs, extra padding and securing of lines and tubes may be needed.",
+      "source_ids": [
+        "auerbach-2017-ch58-section-logistics-safety-altitude-cabin-lz"
+      ],
+      "evidence_strength": "stated as operational practice by the cited source; no grade given",
+      "confidence": "high",
+      "wilderness_specific": false,
+      "label_native": null,
+      "recommendation": null,
+      "recommendation_source_ids": []
+    },
+    {
+      "id": "cx19",
+      "category": "treatment",
+      "claim": "For safety the patient must be absolutely secured before flight because an aircraft cabin is no place for a combative, thrashing patient, and antiemetic therapy is often useful in windy situations or when vomiting would be particularly risky, such as in a patient wearing a cervical collar.",
+      "source_ids": [
+        "auerbach-2017-ch58-section-logistics-safety-altitude-cabin-lz"
+      ],
+      "evidence_strength": "stated as operational practice by the cited source; no grade given",
+      "confidence": "high",
+      "wilderness_specific": false,
+      "label_native": null,
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "auerbach-2017-ch58-section-logistics-safety-altitude-cabin-lz"
+      ]
+    },
+    {
+      "id": "cx20",
+      "category": "treatment",
+      "claim": "Injured patients who do not need ventilatory or inotropic support still require close observation and aggressive pain management during transport; most EMS protocols follow the WHO analgesic ladder, the vibration, bouncing and noise of a moving helicopter may worsen pain, and providing comfort also means active warming for patients who become cold and anticipating motion sickness.",
+      "source_ids": [
+        "doi-10-1111-anae-15812-body"
+      ],
+      "evidence_strength": "narrative review",
+      "confidence": "high",
+      "wilderness_specific": false,
+      "label_native": null,
+      "recommendation": null,
+      "recommendation_source_ids": []
+    },
+    {
+      "id": "cx21",
+      "category": "treatment",
+      "claim": "Pre-hospital trauma treatment is directed at damage control, optimising oxygen transport, monitoring and controlling haemodynamics, correcting coagulopathy and preventing and treating hypothermia, and the rigid ABCDE sequence has shifted towards resuscitating before intubating, optimising haemodynamic status and oxygenation before advanced airway management because the transition from spontaneous to positive-pressure ventilation increases intrathoracic pressure, leading to hypotension through decreased venous return and cardiac output, which in combination with inadequate pre-oxygenation, loss of sympathetic tone and multiple intubation attempts may lead to peri-intubation cardiac arrest.",
+      "source_ids": [
+        "doi-10-1111-anae-15812-body"
+      ],
+      "evidence_strength": "narrative review",
+      "confidence": "high",
+      "wilderness_specific": false,
+      "label_native": null,
+      "recommendation": null,
+      "recommendation_source_ids": []
+    },
+    {
+      "id": "cx22",
+      "category": "treatment",
+      "claim": "Before the patient is loaded onto the helicopter the patient should be provided with hearing and eye protection and clothing and belongings secured against flying object debris, and whether the patient is likely to require supplemental oxygen during the flight should be communicated at the initial request so that the crew can calculate the oxygen and equipment needed from the flow rate and projected time and distance.",
+      "source_ids": [
+        "auerbach-2017-ch58-section-logistics-safety-altitude-cabin-lz"
+      ],
+      "evidence_strength": "stated as operational practice by the cited source; no grade given",
+      "confidence": "high",
+      "wilderness_specific": false,
+      "label_native": null,
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "auerbach-2017-ch58-section-logistics-safety-altitude-cabin-lz"
+      ]
+    },
+    {
+      "id": "cx23",
+      "category": "other",
+      "claim": "Space in the helicopter cabin has clinical relevance: available data consistently indicate that in-flight care, from chest compressions to airway management, is easier in larger cabins; for safety the medical crew should remain restrained and in position, and a crew member should inform the pilot before shifting out of restraints or changing position.",
+      "source_ids": [
+        "auerbach-2017-ch58-section-logistics-safety-altitude-cabin-lz"
+      ],
+      "evidence_strength": "stated as operational practice by the cited source; no grade given",
+      "confidence": "high",
+      "wilderness_specific": false,
+      "label_native": null,
+      "recommendation": null,
+      "recommendation_source_ids": []
+    },
+    {
+      "id": "cx24",
+      "category": "other",
+      "claim": "Helicopter noise makes auscultation of breath sounds unreliable and flight crews cannot rely on aural cues, so critical alarms such as ventilator alarms must be monitored visually and the usual workarounds are monitoring chest excursion and ventilator data or using in-flight ultrasound; vibration may make pulses difficult to palpate.",
+      "source_ids": [
+        "auerbach-2017-ch58-section-logistics-safety-altitude-cabin-lz"
+      ],
+      "evidence_strength": "stated as operational practice by the cited source; no grade given",
+      "confidence": "high",
+      "wilderness_specific": false,
+      "label_native": null,
+      "recommendation": null,
+      "recommendation_source_ids": []
+    },
+    {
+      "id": "cx25",
+      "category": "other",
+      "claim": "In a simulated carotid-pulse model, flight nurses detected the presence or absence of a carotid pulse less reliably during helicopter flight than on the ground, at both normal and low simulated blood pressures.",
+      "source_ids": [
+        "pmid-8037383"
+      ],
+      "evidence_strength": "in-flight simulation study; abstract only",
+      "confidence": "high",
+      "wilderness_specific": false,
+      "label_native": null,
+      "recommendation": null,
+      "recommendation_source_ids": []
+    },
+    {
+      "id": "cx26",
+      "category": "other",
+      "claim": "On night flights the dimmed, often red, cabin lighting needed to preserve the pilot's night vision limits the crew's ability to perform color-dependent tasks such as reading red medication labels or interpreting color-coded end-tidal carbon dioxide detectors; cold weather often means a cold cabin, and high winds can alter in-flight care.",
+      "source_ids": [
+        "auerbach-2017-ch58-section-logistics-safety-altitude-cabin-lz"
+      ],
+      "evidence_strength": "stated as operational practice by the cited source; no grade given",
+      "confidence": "high",
+      "wilderness_specific": false,
+      "label_native": null,
+      "recommendation": null,
+      "recommendation_source_ids": []
+    },
+    {
+      "id": "cx27",
+      "category": "treatment",
+      "claim": "Because cabin space and flight conditions constrain procedures, a flight crew may execute tasks at different times, such as preflight rather than in-flight airway management; a helicopter can land to serve as an immobile, stable platform for interventions such as endotracheal intubation, much as an ambulance pulls over, and can divert to a facility along the way if the patient's situation changes.",
+      "source_ids": [
+        "auerbach-2017-ch58-section-logistics-safety-altitude-cabin-lz"
+      ],
+      "evidence_strength": "stated as operational practice by the cited source; no grade given",
+      "confidence": "high",
+      "wilderness_specific": false,
+      "label_native": null,
+      "recommendation": null,
+      "recommendation_source_ids": []
+    },
+    {
+      "id": "cx28",
+      "category": "other",
+      "claim": "Motion sickness is a nontrivial complication for a patient in a cervical collar who is at risk of aspiration, acceleration at fixed-wing take-off can cause venous pooling sufficient to induce hypotension that positioning the patient feet-forward may eliminate, and although vibration is a real source of fatigue, outcome data in post-thrombolysis cardiac and stroke patients have shown no increase in bleeding risk.",
+      "source_ids": [
+        "auerbach-2017-ch58-section-logistics-safety-altitude-cabin-lz"
+      ],
+      "evidence_strength": "stated as operational practice by the cited source; no grade given",
+      "confidence": "high",
+      "wilderness_specific": false,
+      "label_native": null,
+      "recommendation": null,
+      "recommendation_source_ids": []
+    },
+    {
+      "id": "cx29",
+      "category": "prevention",
+      "claim": "Power lines can be nearly invisible at night, so ground personnel setting up a landing zone must look for hazards that are not obvious to a nonaviator, especially wires, and mark them clearly, for example by parking a vehicle underneath and parallel to power lines.",
+      "source_ids": [
+        "auerbach-2017-ch58-section-logistics-safety-altitude-cabin-lz"
+      ],
+      "evidence_strength": "stated as operational practice by the cited source; no grade given",
+      "confidence": "high",
+      "wilderness_specific": false,
+      "label_native": null,
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "auerbach-2017-ch58-section-logistics-safety-altitude-cabin-lz"
+      ]
+    },
+    {
+      "id": "cx30",
+      "category": "prevention",
+      "claim": "A landing zone should be close to the patient but not so close as to cause problems from rotor wash or noise, with clear aircraft access because the helicopter approaches and takes off against the wind, wind indicators such as smoke, flags or a secured wind sock, and the aircraft should be brought in so as to avoid flying directly over the patient or the incident scene; at night no light should ever be aimed toward the aircraft and spotlights should be aimed downward and secured.",
+      "source_ids": [
+        "auerbach-2017-ch58-section-logistics-safety-altitude-cabin-lz"
+      ],
+      "evidence_strength": "stated as operational practice by the cited source; no grade given",
+      "confidence": "high",
+      "wilderness_specific": false,
+      "label_native": null,
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "auerbach-2017-ch58-section-logistics-safety-altitude-cabin-lz"
+      ]
+    },
+    {
+      "id": "cx31",
+      "category": "prevention",
+      "claim": "Material scattered by rotor wash can break windshields, injure eyes and cause significant trauma, so policing the landing zone for anything that can become flying object debris, including gravel, road cones, perimeter tape, ropes, garments and equipment, is a critical step, and the patient and ground personnel must have no clothing or equipment that can be blown away.",
+      "source_ids": [
+        "auerbach-2017-ch58-section-logistics-safety-altitude-cabin-lz"
+      ],
+      "evidence_strength": "stated as operational practice by the cited source; no grade given",
+      "confidence": "high",
+      "wilderness_specific": false,
+      "label_native": null,
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "auerbach-2017-ch58-section-logistics-safety-altitude-cabin-lz"
+      ]
+    },
+    {
+      "id": "cx32",
+      "category": "prevention",
+      "claim": "Ground personnel should approach the helicopter only after the pilot or flight crew gives permission, from the direction the crew indicates, which is the downhill side if there is one and usually the sides or front rather than the rear, in a head-down crouching position, and should leave by retracing the same path.",
+      "source_ids": [
+        "auerbach-2017-ch58-section-logistics-safety-altitude-cabin-lz"
+      ],
+      "evidence_strength": "stated as operational practice by the cited source; no grade given",
+      "confidence": "high",
+      "wilderness_specific": false,
+      "label_native": null,
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "auerbach-2017-ch58-section-logistics-safety-altitude-cabin-lz"
+      ]
+    },
+    {
+      "id": "cx34",
+      "category": "prevention",
+      "claim": "Ground personnel who approach the aircraft should have been trained in a landing-zone class, should explicitly follow the flight crew's directions and let the crew open and close doors, move equipment and position the stretcher, and should wear eye and ear protection; loading with the rotors turning (hot loading) saves time but patients must often be cold loaded with the engines shut down when the ground crew is inexperienced or the slope is too steep, a decision made by the flight crew with the pilot.",
+      "source_ids": [
+        "auerbach-2017-ch58-section-logistics-safety-altitude-cabin-lz"
+      ],
+      "evidence_strength": "stated as operational practice by the cited source; no grade given",
+      "confidence": "high",
+      "wilderness_specific": false,
+      "label_native": null,
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "auerbach-2017-ch58-section-logistics-safety-altitude-cabin-lz"
+      ]
+    },
+    {
+      "id": "cx36",
+      "category": "prevention",
+      "claim": "The initial request for an air medical response should give the patient's location, using GPS coordinates, roads and landmarks, the landing area setup and how the flight crew will reach the patient, and the same medical information as for any transport, with critical information repeated back, because errors in exchanging demographic, medical and logistics information at the initial request are common.",
+      "source_ids": [
+        "auerbach-2017-ch58-section-logistics-safety-altitude-cabin-lz"
+      ],
+      "evidence_strength": "stated as operational practice by the cited source; no grade given",
+      "confidence": "high",
+      "wilderness_specific": false,
+      "label_native": null,
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "auerbach-2017-ch58-section-logistics-safety-altitude-cabin-lz"
+      ]
+    },
+    {
+      "id": "cx37",
+      "category": "other",
+      "claim": "In a prospective study of urgent interfacility air medical transfer requests, communication errors at call booking were common and included major errors such as recording no drug allergies when a drug allergy was present, an incorrect diagnosis, and failure to record that the patient was intubated or mechanically ventilated.",
+      "source_ids": [
+        "pmid-21034233"
+      ],
+      "evidence_strength": "prospective observational study; abstract only",
+      "confidence": "high",
+      "wilderness_specific": false,
+      "label_native": null,
+      "recommendation": null,
+      "recommendation_source_ids": []
+    },
+    {
+      "id": "cx38",
+      "category": "prevention",
+      "claim": "As the aircraft approaches the landing zone, direct communication between the flight crew and ground personnel is critical but can be problematic; standard radio frequencies should be used, and narrowbanding of public-safety radios has created interoperability problems between ground units and a helicopter overhead.",
+      "source_ids": [
+        "auerbach-2017-ch58-section-logistics-safety-altitude-cabin-lz"
+      ],
+      "evidence_strength": "stated as operational practice by the cited source; no grade given",
+      "confidence": "high",
+      "wilderness_specific": false,
+      "label_native": null,
+      "recommendation": null,
+      "recommendation_source_ids": []
+    },
+    {
+      "id": "cx39",
+      "category": "prevention",
+      "claim": "A handoff is the contemporaneous, interactive process of passing patient-specific information from one caregiver to another to ensure continuity and safety of care; transport crews operate under pressures of time, acuity and distraction that degrade handoff accuracy, so the Air Medical Physician Association calls for a systematic approach to communication at every transition of care.",
+      "source_ids": [
+        "web-7670be4fa9d0"
+      ],
+      "evidence_strength": "AMPA position statement",
+      "confidence": "high",
+      "wilderness_specific": false,
+      "label_native": null,
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "web-7670be4fa9d0"
+      ]
+    },
+    {
+      "id": "cx40",
+      "category": "prevention",
+      "claim": "After a transport the flight crew should close the loop with the ground personnel who requested the helicopter, reporting intratransport developments and the receiving center's initial impressions and plans, and utilization review of helicopter missions against regional guidelines should feed back to the agencies that call for the aircraft.",
+      "source_ids": [
+        "auerbach-2017-ch58-section-logistics-safety-altitude-cabin-lz",
+        "auerbach-2017-ch58-section-populations-outcomes-sar-alpine-hoist"
+      ],
+      "evidence_strength": "stated as operational practice by the cited source; no grade given",
+      "confidence": "high",
+      "wilderness_specific": false,
+      "label_native": null,
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "auerbach-2017-ch58-section-logistics-safety-altitude-cabin-lz"
+      ]
+    },
+    {
+      "id": "cx42",
+      "category": "pathophysiology",
+      "claim": "As altitude increases ambient pressure decreases, so there is less resistance to the natural tendency of gas to expand: the volume of a given number of gas molecules increases with ascent and contracts with descent, which is Boyle's law, and the same law makes gas inside closed spaces in the body expand, so that a pneumothorax can enlarge on ascent and a pneumocephalus can worsen during air transport.",
+      "source_ids": [
+        "auerbach-2017-ch58-section-logistics-safety-altitude-cabin-lz"
+      ],
+      "evidence_strength": "stated as operational practice by the cited source; no grade given",
+      "confidence": "high",
+      "wilderness_specific": false,
+      "label_native": null,
+      "recommendation": null,
+      "recommendation_source_ids": []
+    },
+    {
+      "id": "cx43",
+      "category": "pathophysiology",
+      "claim": "Fewer gas molecules per unit volume at altitude, combined with Dalton's law of partial pressures, produce altitudinal hypoxemia because a given inspired volume of air contains fewer oxygen molecules; water vapor is likewise more dispersed, so secretions can dry and occlude endotracheal tubes and insensible water loss increases.",
+      "source_ids": [
+        "auerbach-2017-ch58-section-logistics-safety-altitude-cabin-lz"
+      ],
+      "evidence_strength": "stated as operational practice by the cited source; no grade given",
+      "confidence": "high",
+      "wilderness_specific": false,
+      "label_native": null,
+      "recommendation": null,
+      "recommendation_source_ids": []
+    },
+    {
+      "id": "cx44",
+      "category": "evacuation",
+      "claim": "Time is lost in ways that a vehicle's speed does not show: a dispatched air or ground vehicle can take longer than expected to get moving even from a referring facility, a fixed-wing mission adds the legs between airport and patient at both ends, and even a helicopter that can respond directly to the patient needs a landing zone identified and prepared, so consideration of transport options must be comprehensive about time.",
+      "source_ids": [
+        "auerbach-2017-ch58-section-logistics-safety-altitude-cabin-lz"
+      ],
+      "evidence_strength": "stated as operational practice by the cited source; no grade given",
+      "confidence": "high",
+      "wilderness_specific": false,
+      "label_native": null,
+      "recommendation": null,
+      "recommendation_source_ids": []
+    },
+    {
+      "id": "cx45",
+      "category": "evacuation",
+      "claim": "A helicopter can deliver a patient directly to the receiving facility, so no additional ground transport between an airport and a hospital is needed, and NAEMSP's position is that even a short ground transport from a hospital landing zone to the hospital's patient-care area is not in the patient's best interests; a helicopter can also divert en route to land at a local hospital helipad, which fixed-wing aircraft usually cannot do.",
+      "source_ids": [
+        "auerbach-2017-ch58-section-logistics-safety-altitude-cabin-lz"
+      ],
+      "evidence_strength": "stated as operational practice by the cited source; no grade given",
+      "confidence": "high",
+      "wilderness_specific": false,
+      "label_native": null,
+      "recommendation": null,
+      "recommendation_source_ids": []
+    },
+    {
+      "id": "cx46",
+      "category": "evacuation",
+      "claim": "Evidence does not support a concrete demarcation line of time or distance for choosing a helicopter over an airplane, nor a precise transport distance or time beyond which a helicopter is preferable to surface transport; there is no universal threshold at which to use a helicopter rather than a ground vehicle, and the NAEMSP air medical dispatch guidance treats wilderness situations as exceptions to any set of logistics parameters because of factors such as limited ground ambulance availability.",
+      "source_ids": [
+        "auerbach-2017-ch58-section-logistics-safety-altitude-cabin-lz"
+      ],
+      "evidence_strength": "stated as operational practice by the cited source; no grade given",
+      "confidence": "high",
+      "wilderness_specific": true,
+      "label_native": null,
+      "recommendation": null,
+      "recommendation_source_ids": []
+    },
+    {
+      "id": "cx51",
+      "category": "other",
+      "claim": "Physician direction of air medical transport is categorized as indirect (off-line: protocol development, quality assurance, crew hiring and training) and direct (on-line: advice or orders during a transport); indirect medical oversight is a key component of a successful program, and the medical director knows the crews, aircraft and service capabilities and belongs on the pre-mission contact list for an operation in unfamiliar territory.",
+      "source_ids": [
+        "auerbach-2017-ch58-section-crew-oversight-missions"
+      ],
+      "evidence_strength": "stated as operational practice by the cited source; no grade given",
+      "confidence": "high",
+      "wilderness_specific": false,
+      "label_native": null,
+      "recommendation": null,
+      "recommendation_source_ids": []
+    },
+    {
+      "id": "cx52",
+      "category": "other",
+      "claim": "Mission profiles differ in the skills they require: scene responses, interfacility transports, search-and-rescue missions, hoist operations and wilderness or disaster evacuations differ from each other and from fixed-wing operations such as transcontinental repatriation, so accurate assessment of aircraft and crew capability for the mission should inform planning, and specific crew capabilities such as winch rescue training can matter far more than medical credentials; a crew that cannot get to the patient cannot help, and sometimes a crew with lesser medical training is the only one that can fly.",
+      "source_ids": [
+        "auerbach-2017-ch58-section-crew-oversight-missions"
+      ],
+      "evidence_strength": "stated as operational practice by the cited source; no grade given",
+      "confidence": "high",
+      "wilderness_specific": false,
+      "label_native": null,
+      "recommendation": null,
+      "recommendation_source_ids": []
+    },
+    {
+      "id": "cx53",
+      "category": "other",
+      "claim": "Some interfacility missions are specialty transports flown with a different crew configuration, such as neonatal transports with neonatal specialists or critical-care missions with specialist physicians, respiratory therapists or perfusionists; they entail different crews, additional transport segments to collect them, and sometimes leaving the crew at the referring hospital to stabilize the patient for hours before returning by another flight or by ground.",
+      "source_ids": [
+        "auerbach-2017-ch58-section-crew-oversight-missions"
+      ],
+      "evidence_strength": "stated as operational practice by the cited source; no grade given",
+      "confidence": "high",
+      "wilderness_specific": false,
+      "label_native": null,
+      "recommendation": null,
+      "recommendation_source_ids": []
+    },
+    {
+      "id": "cx54",
+      "category": "other",
+      "claim": "A helicopter service accustomed to one mission type may not be suited to another: a pediatric or cardiac specialty program that has never done a scene response may be the closest asset to a wilderness incident, and planners may prefer a service with the appropriate training even if it is further away.",
+      "source_ids": [
+        "auerbach-2017-ch58-section-crew-oversight-missions"
+      ],
+      "evidence_strength": "stated as operational practice by the cited source; no grade given",
+      "confidence": "high",
+      "wilderness_specific": false,
+      "label_native": null,
+      "recommendation": null,
+      "recommendation_source_ids": []
+    },
+    {
+      "id": "cx60",
+      "category": "other",
+      "claim": "When a natural disaster destroys local or regional health-care capability, a role of air medical transport is long-range response, including transporting medical responders over long distances to re-establish basic care, as after the 2011 earthquake in Japan, where a fleet of physician-staffed helicopters was judged vital to medical assistance and rescue, and after the 2010 Yushu earthquake, where both rotor-wing and fixed-wing assets were used.",
+      "source_ids": [
+        "auerbach-2017-ch58-section-populations-outcomes-sar-alpine-hoist"
+      ],
+      "evidence_strength": "stated as operational practice by the cited source; no grade given",
+      "confidence": "high",
+      "wilderness_specific": false,
+      "label_native": null,
+      "recommendation": null,
+      "recommendation_source_ids": []
+    },
+    {
+      "id": "cx61",
+      "category": "other",
+      "claim": "After the 2010 Yushu earthquake a large number of patients were evacuated by air from a remote high region using military transport aircraft, civil airliners and army helicopters; no accident or medical error was reported, but the investigation revealed a lack of suitable aircraft and medical equipment for aeromedical evacuation and insufficient professional training, and most patients carried earthquake trauma while some had non-traumatic illness including acute mountain sickness.",
+      "source_ids": [
+        "doi-10-1016-j-jemermed-2013-05-054"
+      ],
+      "evidence_strength": "retrospective observational investigation; abstract only",
+      "confidence": "high",
+      "wilderness_specific": false,
+      "label_native": null,
+      "recommendation": null,
+      "recommendation_source_ids": []
+    },
+    {
+      "id": "cx62",
+      "category": "other",
+      "claim": "Lifting a patient onto a hovering helicopter is a hoist or winch operation; hoist operations may be limited to lowering one or more rescuers to the patient, after which the patient may go by surface vehicle, but more commonly the rescuer is lowered to stabilize the patient and both are then lifted into the hovering aircraft in a basket or harness, whereas in a short-haul the patient, rescuer, or both are flown a very short distance while still suspended beneath the aircraft; a program may choose a short haul because it needs less equipment and one fewer crew member, and the preference can relate to pilot experience and comfort.",
+      "source_ids": [
+        "auerbach-2017-ch58-section-populations-outcomes-sar-alpine-hoist"
+      ],
+      "evidence_strength": "stated as operational practice by the cited source; no grade given",
+      "confidence": "high",
+      "wilderness_specific": false,
+      "label_native": null,
+      "recommendation": null,
+      "recommendation_source_ids": []
+    },
+    {
+      "id": "cx63",
+      "category": "other",
+      "claim": "Because starting a helicopter and hovering are nearly impossible at extreme altitude, most mountain-rescue evacuations at high elevation are long-line operations: the aircraft repositions to a lower landing zone, a static line is hooked to the cargo hook, the rescuer is flown to the patient on the line and unhooks, the helicopter waits at the lower zone while the rescuer prepares the victim, and patient and rescuer are then flown out beneath the aircraft to the lower zone before the patient is placed inside.",
+      "source_ids": [
+        "auerbach-2017-ch58-section-populations-outcomes-sar-alpine-hoist",
+        "auerbach-ch58-extreme-altitude-lower-site"
+      ],
+      "evidence_strength": "stated as operational practice by the cited source; no grade given",
+      "confidence": "high",
+      "wilderness_specific": true,
+      "label_native": null,
+      "recommendation": null,
+      "recommendation_source_ids": []
+    },
+    {
+      "id": "cx64",
+      "category": "treatment",
+      "claim": "For hoist extraction, equipment must be as light and small as possible; whenever possible a victim is hoisted in his or her own harness after it is checked for its ability to hold the victim's weight, which is feasible for less severe injuries or medical problems without a need for spinal immobilization, while a patient who must be evacuated horizontally is packaged in a horizontal net or in a rescue basket or litter that maintains spinal immobilization; training must be hands-on, repetitive and cover multiple techniques because such operations may be too infrequent to maintain skills.",
+      "source_ids": [
+        "auerbach-2017-ch58-section-populations-outcomes-sar-alpine-hoist"
+      ],
+      "evidence_strength": "stated as operational practice by the cited source; no grade given",
+      "confidence": "high",
+      "wilderness_specific": false,
+      "label_native": null,
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "auerbach-2017-ch58-section-populations-outcomes-sar-alpine-hoist"
+      ]
+    },
+    {
+      "id": "cx66",
+      "category": "other",
+      "claim": "Most civilian helicopter EMS programs do not provide search-and-rescue or hoist expertise because their resources are directed toward transport rather than rescue; hoist operations are practised by some civilian units and are within the capabilities of most military and governmental rotor-wing services, and helicopter units in mountainous regions have been advised to aim for hoist capability because a hoist rescue would have saved valuable prehospital time in a substantial share of wilderness evacuations studied.",
+      "source_ids": [
+        "auerbach-2017-ch58-section-populations-outcomes-sar-alpine-hoist"
+      ],
+      "evidence_strength": "stated as operational practice by the cited source; no grade given",
+      "confidence": "high",
+      "wilderness_specific": false,
+      "label_native": null,
+      "recommendation": null,
+      "recommendation_source_ids": []
+    },
+    {
+      "id": "cx67",
+      "category": "other",
+      "claim": "High altitude poses unique problems for helicopter operations: rapidly changing weather, strong winds, low temperatures and thin, hypoxic air endanger pilots and crew; the choice of helicopter and of technical and medical equipment must take high-altitude parameters into account, and the higher the altitude the less forgiving the terrain is of poor planning or execution.",
+      "source_ids": [
+        "auerbach-2017-ch58-section-populations-outcomes-sar-alpine-hoist"
+      ],
+      "evidence_strength": "stated as operational practice by the cited source; no grade given",
+      "confidence": "high",
+      "wilderness_specific": true,
+      "label_native": null,
+      "recommendation": null,
+      "recommendation_source_ids": []
+    },
+    {
+      "id": "cx68",
+      "category": "other",
+      "claim": "In remote mountain regions the safety calculus for helicopter deployment can be more conservative than elsewhere, because if something happens to the aircraft there may be few or no options for rescuing the rescuers and airborne backup may not exist; in one national park helicopters are not deployed unless there is risk to life, limb or eyesight.",
+      "source_ids": [
+        "auerbach-2017-ch58-section-populations-outcomes-sar-alpine-hoist",
+        "auerbach-2017-ch58-section-high-altitude-backup-oxygen"
+      ],
+      "evidence_strength": "stated as operational practice by the cited source; no grade given",
+      "confidence": "high",
+      "wilderness_specific": true,
+      "label_native": null,
+      "recommendation": null,
+      "recommendation_source_ids": []
+    },
+    {
+      "id": "cx69",
+      "category": "prevention",
+      "claim": "Pilots flying to extreme altitude are obliged by regulation to use supplemental oxygen, which can interfere with the helicopter's communication system; supplemental oxygen is only rarely available to rescuers once they leave the aircraft, so acute hypoxia is a risk, rescuers deployed long enough may become vulnerable to high-altitude illness, and unless the mission is certain to be very short rescuers may be instructed to take medications intended to reduce high-altitude complications.",
+      "source_ids": [
+        "auerbach-2017-ch58-section-high-altitude-backup-oxygen"
+      ],
+      "evidence_strength": "stated as operational practice by the cited source; no grade given",
+      "confidence": "high",
+      "wilderness_specific": true,
+      "label_native": null,
+      "recommendation": null,
+      "recommendation_source_ids": []
+    },
+    {
+      "id": "cx70",
+      "category": "treatment",
+      "claim": "When a rescue must occur at very high altitude and an acclimatized medical crew is on scene, the patient may be extricated with the acclimatized crew and flown down to a safer altitude where the unacclimatized regular flight crew takes over, a practice unusual outside wilderness medicine.",
+      "source_ids": [
+        "auerbach-2017-ch58-section-logistics-safety-altitude-cabin-lz"
+      ],
+      "evidence_strength": "stated as operational practice by the cited source; no grade given",
+      "confidence": "high",
+      "wilderness_specific": true,
+      "label_native": null,
+      "recommendation": null,
+      "recommendation_source_ids": []
+    },
+    {
+      "id": "cx71",
+      "category": "other",
+      "claim": "In the world's highest ranges, search-and-rescue structures are often absent or government-controlled, helicopter crews' experience of challenging high-altitude rescue is often limited, pilots are rarely experienced in hoist and long-line operations, and high-altitude landings and take-offs are challenging, so operations are often delegated to mountain-experienced services from elsewhere; one light single-engine helicopter type modified for high-altitude work has performed long-line rescues above 7000 m and a summit landing on Everest.",
+      "source_ids": [
+        "auerbach-2017-ch58-section-populations-outcomes-sar-alpine-hoist"
+      ],
+      "evidence_strength": "stated as operational practice by the cited source; no grade given",
+      "confidence": "high",
+      "wilderness_specific": true,
+      "label_native": null,
+      "recommendation": null,
+      "recommendation_source_ids": []
+    },
+    {
+      "id": "cx72",
+      "category": "other",
+      "claim": "Even for fixed-wing flights in pressurized cabins the interior pressure is not brought down to sea-level pressure, because that would risk long-term fuselage integrity; helicopter flights tend to occur within a few thousand feet of ground level while fixed-wing flights occur miles above it, so the magnitude and clinical relevance of altitude change tend to be greater for airplane transport.",
+      "source_ids": [
+        "auerbach-2017-ch58-section-logistics-safety-altitude-cabin-lz"
+      ],
+      "evidence_strength": "stated as operational practice by the cited source; no grade given",
+      "confidence": "high",
+      "wilderness_specific": false,
+      "label_native": null,
+      "recommendation": null,
+      "recommendation_source_ids": []
+    },
+    {
+      "id": "cx73",
+      "category": "other",
+      "claim": "In a tracheal model flown to cabin altitude, an unmanaged air-filled endotracheal tube cuff reached pressures far above those associated with tracheal damage, manual manometry corrected pressure at altitude but left the cuff underinflated after landing, and saline inflation minimized altitude-related change but created excessive pressure at sea level; none of the air-inflation methods kept the cuff within safe limits throughout the flight, so no tested method is a generally safe substitute for repeated manometry and new techniques are needed.",
+      "source_ids": [
+        "doi-10-1097-ta-0000000000000339"
+      ],
+      "evidence_strength": "experimental model study on a training flight; abstract only",
+      "confidence": "high",
+      "wilderness_specific": false,
+      "label_native": null,
+      "recommendation": null,
+      "recommendation_source_ids": []
+    },
+    {
+      "id": "cx74",
+      "category": "other",
+      "claim": "A systematic review of ventilated patients during helicopter transport found only two prospective observational studies; both reported that endotracheal tube cuff pressure frequently exceeded the critical perfusion pressure of the tracheal mucosa in flight, and longitudinal follow-up is still needed to determine whether transient increases are clinically significant.",
+      "source_ids": [
+        "doi-10-1016-j-amj-2017-01-003"
+      ],
+      "evidence_strength": "systematic review of two observational studies; abstract only",
+      "confidence": "high",
+      "wilderness_specific": false,
+      "label_native": null,
+      "recommendation": null,
+      "recommendation_source_ids": []
+    },
+    {
+      "id": "cx75",
+      "category": "prognosis",
+      "claim": "In a systematic review and meta-analysis limited to pediatric trauma, seven observational studies and no randomized trial compared helicopter with ground EMS; helicopter transport was associated with lower mortality with low heterogeneity, no difference was found between crews with and without physicians, and the authors call for further research on the applicability of HEMS to pediatric emergencies.",
+      "source_ids": [
+        "pmid-39278027"
+      ],
+      "evidence_strength": "systematic review and meta-analysis of observational studies; abstract only",
+      "confidence": "high",
+      "wilderness_specific": false,
+      "label_native": null,
+      "recommendation": null,
+      "recommendation_source_ids": []
+    },
+    {
+      "id": "cx76",
+      "category": "prognosis",
+      "claim": "A systematic review of helicopter EMS for acute ischemic stroke found thirty studies, mostly of process measures; HEMS showed no significant outcome benefit compared with ground EMS, the impact on process measures was ambiguous, and the appropriate use of HEMS in stroke remains undefined.",
+      "source_ids": [
+        "doi-10-1016-j-ajem-2020-02-021"
+      ],
+      "evidence_strength": "systematic review; abstract only",
+      "confidence": "high",
+      "wilderness_specific": false,
+      "label_native": null,
+      "recommendation": null,
+      "recommendation_source_ids": []
+    },
+    {
+      "id": "cx77",
+      "category": "prognosis",
+      "claim": "A systematic review and meta-analysis found that prehospital management of severely injured patients by EMS teams that include a physician was associated with lower mortality, but when helicopter transport was accounted for as a confounder the trend towards lower mortality was no longer statistically significant, so the benefit of the physician cannot be separated from the benefit of the aircraft and its crew.",
+      "source_ids": [
+        "doi-10-1097-ta-0000000000002444"
+      ],
+      "evidence_strength": "systematic review and meta-analysis, level III; abstract only",
+      "confidence": "high",
+      "wilderness_specific": false,
+      "label_native": null,
+      "recommendation": null,
+      "recommendation_source_ids": []
+    },
+    {
+      "id": "cx78",
+      "category": "prognosis",
+      "claim": "A meta-analysis of helicopter scene response for injured patients with an Injury Severity Score above eight found a statistically significant survival benefit in every included observational study, with moderate to low risk of bias, and concluded that restricting HEMS to patients with ISS above fifteen likely misses a survival benefit for seriously but less severely injured patients, while suggesting that more inclusive triage criteria may be needed.",
+      "source_ids": [
+        "pmid-37406174"
+      ],
+      "evidence_strength": "systematic review and meta-analysis of observational studies; abstract only",
+      "confidence": "high",
+      "wilderness_specific": false,
+      "label_native": null,
+      "recommendation": null,
+      "recommendation_source_ids": []
+    },
+    {
+      "id": "cx79",
+      "category": "prognosis",
+      "claim": "Natural-experiment (before-and-after and helicopter-unavailable) studies, the observational design closest to a trial, found HEMS associated with outcome improvement in most of the cohorts examined across a variety of patient types, and a meta-analysis of the trauma natural experiments favoured HEMS use; the disparity of case mix and end points precluded a pooled adjusted mortality estimate across all cohorts.",
+      "source_ids": [
+        "pmid-38490775"
+      ],
+      "evidence_strength": "systematic review and meta-analysis of natural-experiment studies; abstract only",
+      "confidence": "high",
+      "wilderness_specific": false,
+      "label_native": null,
+      "recommendation": null,
+      "recommendation_source_ids": []
+    },
+    {
+      "id": "cx80",
+      "category": "prognosis",
+      "claim": "In a propensity-matched trauma-registry analysis restricted to pairs in which the helicopter patient had a longer total prehospital time than the matched ground patient, patients with an abnormal respiratory rate, a Glasgow Coma Scale score of eight or less, or hemothorax or pneumothorax still had a survival advantage with helicopter transport, whereas patients without these factors did not; the authors interpret this as a benefit of HEMS care such as advanced airway and chest-trauma management rather than of speed.",
+      "source_ids": [
+        "doi-10-1097-ta-0000000000001769"
+      ],
+      "evidence_strength": "retrospective propensity-matched registry cohort, level III; abstract only",
+      "confidence": "high",
+      "wilderness_specific": false,
+      "label_native": null,
+      "recommendation": null,
+      "recommendation_source_ids": []
+    },
+    {
+      "id": "cx81",
+      "category": "prognosis",
+      "claim": "Among critically ill children without traumatic injuries transferred by a specialty pediatric transport team, those for whom a helicopter was requested but who travelled by ground for non-clinical reasons reached definitive care considerably later; helicopter transport was not associated with in-hospital mortality but was potentially associated with a shorter hospital stay, and adjusted analyses showed no statistically significant association.",
+      "source_ids": [
+        "pmid-36037589"
+      ],
+      "evidence_strength": "retrospective cohort with an indication-bias-limiting design; abstract only",
+      "confidence": "high",
+      "wilderness_specific": false,
+      "label_native": null,
+      "recommendation": null,
+      "recommendation_source_ids": []
+    },
+    {
+      "id": "cx82",
+      "category": "prognosis",
+      "claim": "During urgent ground interfacility transport of critically ill adults by a dedicated critical care transport provider, in-transit critical events occurred in roughly one in fifteen transports, most often new hypotension or new vasopressor need, and were associated with mechanical ventilation, baseline haemodynamic instability and out-of-hospital duration; the finding that hypotension is common and predicted by pretransport instability has implications for how this group is prepared before transport.",
+      "source_ids": [
+        "pmid-24412668"
+      ],
+      "evidence_strength": "retrospective cohort; abstract only",
+      "confidence": "high",
+      "wilderness_specific": false,
+      "label_native": null,
+      "recommendation": null,
+      "recommendation_source_ids": []
+    },
+    {
+      "id": "cx83",
+      "category": "other",
+      "claim": "In a wilderness search-and-rescue team with an advanced medical provider program of physicians and nurses, roughly a third of callouts were medical, the advanced providers attended the higher-acuity ones, mostly trauma, gave medications and performed procedures in a substantial share, and over-triage occurred more often than under-triage; the program coordinates the medical response and transport to definitive care.",
+      "source_ids": [
+        "doi-10-1177-10806032241282963"
+      ],
+      "evidence_strength": "retrospective review; abstract only",
+      "confidence": "high",
+      "wilderness_specific": false,
+      "label_native": null,
+      "recommendation": null,
+      "recommendation_source_ids": []
+    },
+    {
+      "id": "cx84",
+      "category": "other",
+      "claim": "In a five-year review of a civilian helicopter rescue service performing terrestrial and aquatic rescue, hoisting in a rescue harness was the most common technique, patients with no or minor injuries were the large majority, lower-limb trauma was the commonest injury, and the commonest interventions were intravenous access, spinal immobilization, splinting and analgesia.",
+      "source_ids": [
+        "doi-10-1016-j-wem-2022-08-001"
+      ],
+      "evidence_strength": "retrospective review; abstract only",
+      "confidence": "high",
+      "wilderness_specific": false,
+      "label_native": null,
+      "recommendation": null,
+      "recommendation_source_ids": []
+    },
+    {
+      "id": "cx85",
+      "category": "other",
+      "claim": "In a five-year review of a search-and-rescue helicopter service, hoist rescue was performed in a tenth of operations, about half the patients were injured and a quarter had potentially or actually life-threatening conditions, medical interventions were performed on fewer than half the patients, few were intubated, and the authors measured hoist time intervals in simulation to improve dispatch accuracy.",
+      "source_ids": [
+        "doi-10-1016-j-wem-2019-06-004"
+      ],
+      "evidence_strength": "retrospective review with simulation; abstract only",
+      "confidence": "high",
+      "wilderness_specific": false,
+      "label_native": null,
+      "recommendation": null,
+      "recommendation_source_ids": []
+    },
+    {
+      "id": "cx86",
+      "category": "other",
+      "claim": "Static rope (human external cargo) evacuations by a physician-staffed HEMS were rarely performed, mostly for trauma with lower-limb injuries predominant; the main interventions were intravenous lines, analgesia and oxygen, a few patients were intubated, and the service's main benefit appeared to be evacuation and maintenance of readiness before rapid transport of the physician to the scene or the patient to hospital.",
+      "source_ids": [
+        "doi-10-1016-j-wem-2018-03-010"
+      ],
+      "evidence_strength": "retrospective review; abstract only",
+      "confidence": "high",
+      "wilderness_specific": false,
+      "label_native": null,
+      "recommendation": null,
+      "recommendation_source_ids": []
+    },
+    {
+      "id": "cx87",
+      "category": "other",
+      "claim": "A meta-analysis of helicopter scene transports of trauma patients found that the majority had nonlife-threatening injuries by injury severity, trauma score and probability-of-survival methods, and that a quarter were discharged within a day of arrival at the trauma center; efforts to identify the patients who benefit most are needed to reduce helicopter overutilization.",
+      "source_ids": [
+        "doi-10-1097-01-ta-0000196489-19928-c0"
+      ],
+      "evidence_strength": "meta-analysis of observational series; abstract only",
+      "confidence": "high",
+      "wilderness_specific": false,
+      "label_native": null,
+      "recommendation": null,
+      "recommendation_source_ids": []
+    },
+    {
+      "id": "cx88",
+      "category": "other",
+      "claim": "A systematic review of economic evaluations found that the cost and effectiveness of helicopter EMS varied considerably between studies; HEMS is generally more expensive than ground transport, several studies found it cost-effective while others found added cost without benefit, and the variation in intervention design, context and methods made it impossible to assess the cost-effectiveness of HEMS in general or to extrapolate findings across health systems.",
+      "source_ids": [
+        "doi-10-1016-j-injury-2009-09-030"
+      ],
+      "evidence_strength": "systematic review of economic evaluations; abstract only",
+      "confidence": "high",
+      "wilderness_specific": false,
+      "label_native": null,
+      "recommendation": null,
+      "recommendation_source_ids": []
+    },
+    {
+      "id": "cx89",
+      "category": "other",
+      "claim": "In a US societal-perspective decision model, helicopter scene transport of seriously injured trauma patients is cost-effective only if it reduces the relative risk of death by a minimum amount or measurably improves long-term disability; it is not clear that current practice meets that threshold, reducing overtriage of minor injury is the most promising way to improve cost-effectiveness, and current helicopter crash rates do not affect cost-effectiveness except when clinical benefit is very small.",
+      "source_ids": [
+        "doi-10-1016-j-annemergmed-2013-02-025-abstract-discussion"
+      ],
+      "evidence_strength": "decision-analytic cost-effectiveness model",
+      "confidence": "high",
+      "wilderness_specific": false,
+      "label_native": null,
+      "recommendation": null,
+      "recommendation_source_ids": []
+    },
+    {
+      "id": "cx94",
+      "category": "prevention",
+      "claim": "Safety in air medical transport begins before any specific transport, with a program philosophy and training; blinding of pilots to medical issues and crew resource management form a significant part of accreditation, checklists, premission risk analyses and encouraging the crew to share concerns without fear of censure improve safety, helicopter crews operating in wilderness or marine settings may add wilderness survival and underwater-egress training, and the medical crew must be trained to assist with communications and with searching for and reporting hazards as the aircraft approaches and leaves the landing zone.",
+      "source_ids": [
+        "auerbach-2017-ch58-section-logistics-safety-altitude-cabin-lz"
+      ],
+      "evidence_strength": "stated as operational practice by the cited source; no grade given",
+      "confidence": "high",
+      "wilderness_specific": false,
+      "label_native": null,
+      "recommendation": null,
+      "recommendation_source_ids": []
+    },
+    {
+      "id": "cx95",
+      "category": "prevention",
+      "claim": "When a mission must be declined for weather at the helicopter's base or along its route, a helicopter from a different base with a different flight path might have a safe routing, but communication must be extremely clear when more than one service is consulted about the same mission to avoid the dangerous practice of helicopter shopping; the NTSB has emphasized that wires were the most common obstacles struck by EMS helicopters and that night-vision goggle use, night operations and unfamiliar sites carry particular risk.",
+      "source_ids": [
+        "auerbach-2017-ch58-section-logistics-safety-altitude-cabin-lz",
+        "ntsb-2006-sir-06-01-ems-operations-summary-findings-recommendations"
+      ],
+      "evidence_strength": "stated as operational practice by the cited source; no grade given",
+      "confidence": "high",
+      "wilderness_specific": false,
+      "label_native": null,
+      "recommendation": null,
+      "recommendation_source_ids": []
+    },
+    {
+      "id": "cx96",
+      "category": "other",
+      "claim": "Rotor-wing assets have long been used to respond to avalanche situations and contribute to successful outcomes even when patients are in cardiac arrest; close collaboration between ground and air EMS wilderness providers has streamlined operations and elucidated lessons such as the utility of mechanical compression devices for avalanche victims in arrest, which wilderness medicine personnel judged necessary because of the prolonged hands-off time associated with helicopter loading from a steep-slope setting.",
+      "source_ids": [
+        "auerbach-2017-ch58-section-populations-outcomes-sar-alpine-hoist"
+      ],
+      "evidence_strength": "stated as operational practice by the cited source; no grade given",
+      "confidence": "high",
+      "wilderness_specific": true,
+      "label_native": null,
+      "recommendation": null,
+      "recommendation_source_ids": []
+    },
+    {
+      "id": "cx97",
+      "category": "prevention",
+      "claim": "When helicopters may be employed in the wilderness, the flight crew and referring ground providers should discuss how to best execute the particular mission type.",
+      "source_ids": [
+        "auerbach-2017-ch58-section-populations-outcomes-sar-alpine-hoist"
+      ],
+      "evidence_strength": "stated as operational practice by the cited source; no grade given",
+      "confidence": "high",
+      "wilderness_specific": true,
+      "label_native": null,
+      "recommendation": null,
+      "recommendation_source_ids": []
+    },
+    {
+      "id": "cx98",
+      "category": "other",
+      "claim": "How to power medical equipment is a nonmedical matter pertinent to in-flight care: most aircraft systems operate using direct current electricity, but medical instruments tend to require alternating current, which requires the use of power inverters.",
+      "source_ids": [
+        "auerbach-2017-ch58-section-logistics-safety-altitude-cabin-lz"
+      ],
+      "evidence_strength": "stated as operational practice by the cited source; no grade given",
+      "confidence": "high",
+      "wilderness_specific": false,
+      "label_native": null,
+      "recommendation": null,
+      "recommendation_source_ids": []
+    },
+    {
+      "id": "cx99",
+      "category": "other",
+      "claim": "Helicopter performance depends on engine power output and the lift produced by the main and tail rotors, so any factor that affects engine and rotor efficiency affects performance; the three major factors that affect performance are density altitude, weight and wind, and humidity alone is usually not considered an important factor in calculating density altitude and helicopter performance, although it does contribute.",
+      "source_ids": [
+        "web-1ed81a6aceb4"
+      ],
+      "evidence_strength": "stated as operational practice by the cited source; no grade given",
+      "confidence": "high",
+      "wilderness_specific": false,
+      "label_native": null,
+      "recommendation": null,
+      "recommendation_source_ids": []
+    },
+    {
+      "id": "cx100",
+      "category": "other",
+      "claim": "More power is required during the hover than in any other flight regime, and, obstructions aside, if a hover can be maintained a takeoff can be made; hover charts are provided for in-ground-effect (IGE) and out-of-ground-effect (OGE) hover under various conditions of gross weight, altitude, temperature and power, the IGE hover ceiling is usually higher than the OGE hover ceiling because of the added lift benefit produced by ground effect, and a pilot should always plan an OGE hover when landing in an area that is uncertain or unverified.",
+      "source_ids": [
+        "web-1ed81a6aceb4"
+      ],
+      "evidence_strength": "stated as operational practice by the cited source; no grade given",
+      "confidence": "high",
+      "wilderness_specific": false,
+      "label_native": null,
+      "recommendation": null,
+      "recommendation_source_ids": []
+    },
+    {
+      "id": "cx101",
+      "category": "other",
+      "claim": "As density altitude increases more power is required to hover, and at some point the power required equals the power available, which establishes the hovering ceiling under the existing conditions; any adjustment to the gross weight by varying fuel, payload or both affects the hovering ceiling, the heavier the gross weight the lower the hovering ceiling, and as gross weight is decreased the hover ceiling increases.",
+      "source_ids": [
+        "web-1ed81a6aceb4"
+      ],
+      "evidence_strength": "stated as operational practice by the cited source; no grade given",
+      "confidence": "high",
+      "wilderness_specific": false,
+      "label_native": null,
+      "recommendation": null,
+      "recommendation_source_ids": []
+    },
+    {
+      "id": "cx102",
+      "category": "prevention",
+      "claim": "By reducing the weight of the helicopter a pilot may be able to take off or land safely at a location that otherwise would be impossible, but if ever in doubt about whether a takeoff or landing can be performed safely, takeoff should be delayed until more favorable density altitude conditions exist or, if airborne, a landing made at a location with more favorable conditions or one that does not require a hover; at higher gross weights the increased power required to hover produces more torque, and in some helicopters during high-altitude operations the maximum antitorque produced by the tail rotor during a hover may not be sufficient to overcome torque even if the gross weight is within limits.",
+      "source_ids": [
+        "web-1ed81a6aceb4"
+      ],
+      "evidence_strength": "stated as operational practice by the cited source; no grade given",
+      "confidence": "high",
+      "wilderness_specific": false,
+      "label_native": null,
+      "recommendation": null,
+      "recommendation_source_ids": []
+    },
+    {
+      "id": "cx103",
+      "category": "prevention",
+      "claim": "FAA landing-zone guidance for HEMS pilots, medical, law enforcement, fire and rescue personnel states that a scene landing zone should be level, firm and free of loose debris that could blow up into the rotor system, and clear of people, vehicles and obstructions such as trees, poles and wires, remembering that wires are difficult to see from the air; the landing zone must also be free of stumps, brush, posts and large rocks.",
+      "source_ids": [
+        "faa-aim-10-2-3-landing-zone-safety"
+      ],
+      "evidence_strength": "stated as operational practice by the cited source; no grade given",
+      "confidence": "high",
+      "wilderness_specific": false,
+      "label_native": null,
+      "recommendation": null,
+      "recommendation_source_ids": []
+    },
+    {
+      "id": "cx104",
+      "category": "prevention",
+      "claim": "Spectators should be kept back and emergency vehicles kept away, with fire equipment, if available, standing by; ground personnel should wear eye protection, if available, during landing and takeoff, hats should be removed and helmet chin straps securely fastened so that loose objects are not blown around the landing zone, and fire fighters, if available, should wet down the landing zone if it is extremely dusty.",
+      "source_ids": [
+        "faa-aim-10-2-3-landing-zone-safety"
+      ],
+      "evidence_strength": "stated as operational practice by the cited source; no grade given",
+      "confidence": "high",
+      "wilderness_specific": false,
+      "label_native": null,
+      "recommendation": null,
+      "recommendation_source_ids": []
+    },
+    {
+      "id": "cx105",
+      "category": "prevention",
+      "claim": "If any obstacles exist, their description, position and approximate height should be communicated to the pilot on the initial radio call; the helicopter will normally orbit at least once as the flight crew observes wind direction and obstacles that could interfere with landing (the high reconnaissance), helicopters normally land and take off into the wind, and common natural sources of wind direction information are smoke, dust, vegetation movement, water streaks and waves, with flags, pennants and streamers also usable.",
+      "source_ids": [
+        "faa-aim-10-2-3-landing-zone-safety"
+      ],
+      "evidence_strength": "stated as operational practice by the cited source; no grade given",
+      "confidence": "high",
+      "wilderness_specific": false,
+      "label_native": null,
+      "recommendation": null,
+      "recommendation_source_ids": []
+    },
+    {
+      "id": "cx106",
+      "category": "prevention",
+      "claim": "At night, road flares are an intense source of ignition that may be unsuitable or dangerous, must be closely managed with firefighting equipment present when used, and other light sources are preferred if available; chemical light sticks should be secured against being dislodged by rotor wash; spotlights, flood lights and hand lights used to define the landing zone are not to be pointed at the helicopter but are helpful when pointed toward utility poles, trees or other hazards, and white lights ruin the pilot's night vision whereas red lights do not affect it as significantly.",
+      "source_ids": [
+        "faa-aim-10-2-3-landing-zone-safety"
+      ],
+      "evidence_strength": "stated as operational practice by the cited source; no grade given",
+      "confidence": "high",
+      "wilderness_specific": false,
+      "label_native": null,
+      "recommendation": null,
+      "recommendation_source_ids": []
+    },
+    {
+      "id": "cx107",
+      "category": "prevention",
+      "claim": "The landing-zone coordinator should, if possible, be someone other than a medical responder; the ground guide wears eye protection, stands with back to the wind and arms raised overhead, moves out of the landing zone once the pilot has identified it, and uses the unsafe signal to wave off the helicopter if the landing zone is not safe; after the helicopter has landed ground personnel do not approach it, the crew approaches them, and the crew opens the doors and guides the loading of the patient.",
+      "source_ids": [
+        "faa-aim-10-2-3-landing-zone-safety"
+      ],
+      "evidence_strength": "stated as operational practice by the cited source; no grade given",
+      "confidence": "high",
+      "wilderness_specific": false,
+      "label_native": null,
+      "recommendation": null,
+      "recommendation_source_ids": []
+    },
+    {
+      "id": "cx110",
+      "category": "prevention",
+      "claim": "Self-induced whiteout or brownout typically occurs when a helicopter takes off or lands on a dusty or snow-covered area: the rotor downwash picks up particles and recirculates them through the rotor system, and there can be a complete loss of visual cues, with disastrous results if the pilot has not prepared for the immediate loss of visibility; helicopter air ambulance operators are susceptible to flat light, whiteout and brownout because of off-airport landings and remote environments, and, in accordance with the requirements of 14 CFR section 135.293(h), all rotorcraft pilots must be tested on procedures for aircraft handling in these conditions, including methods for recognizing and avoiding them.",
+      "source_ids": [
+        "faa-2015-ac-135-14b-flat-light-whiteout-brownout"
+      ],
+      "evidence_strength": "stated as operational practice by the cited source; no grade given",
+      "confidence": "high",
+      "wilderness_specific": false,
+      "label_native": null,
+      "recommendation": null,
+      "recommendation_source_ids": []
+    },
+    {
+      "id": "cx111",
+      "category": "other",
+      "claim": "Flat light, also known as sector or partial whiteout, causes pilots to lose depth of field and vertical orientation; it usually results from overcast skies over snow or ice fields but can also occur in dust, sand, mud flats or on glassy water, and can give the illusion of ascending or descending when actually flying level.",
+      "source_ids": [
+        "faa-2015-ac-135-14b-flat-light-whiteout-brownout"
+      ],
+      "evidence_strength": "stated as operational practice by the cited source; no grade given",
+      "confidence": "high",
+      "wilderness_specific": false,
+      "label_native": null,
+      "recommendation": null,
+      "recommendation_source_ids": []
+    },
+    {
+      "id": "cx112",
+      "category": "prevention",
+      "claim": "Under a county EMS protocol that adopts Idaho air ambulance agencies' landing-zone and safety guidelines, poles, wires, fences, towers, trees and unstable ground are all hazards to report to the pilot, and the presence of hazardous materials must be relayed before the aircraft approaches the scene.",
+      "source_ids": [
+        "ada-county-2025-swo-g05-landing-zones"
+      ],
+      "evidence_strength": "stated as operational practice by the cited source; no grade given",
+      "confidence": "high",
+      "wilderness_specific": false,
+      "label_native": null,
+      "recommendation": null,
+      "recommendation_source_ids": []
+    },
+    {
+      "id": "cx115",
+      "category": "prevention",
+      "claim": "The protocol's landing-zone criteria are described as generally ideal: if local conditions necessitate deviation the pilot should be consulted as soon as possible, and the pilot always has the final say regarding landing zones and may request an alternate site; the landing-zone officer responsible for aircraft safety, set-up and ground-to-air communication should be someone not directly involved in patient care.",
+      "source_ids": [
+        "ada-county-2025-swo-g05-landing-zones"
+      ],
+      "evidence_strength": "stated as operational practice by the cited source; no grade given",
+      "confidence": "high",
+      "wilderness_specific": false,
+      "label_native": null,
+      "recommendation": null,
+      "recommendation_source_ids": []
+    },
+    {
+      "id": "cx116",
+      "category": "prevention",
+      "claim": "Arizona's air-ambulance minimum standards require, for each place where a patient may be positioned, at least one electrical power outlet or other power source capable of operating all electrically powered medical equipment without compromising the operation of any electrical aircraft equipment, and a back-up source of electrical power or batteries capable of operating all electrically powered life-support equipment for at least one hour.",
+      "source_ids": [
+        "az-aac-r9-25-802-air-ambulance-minimum-standards"
+      ],
+      "evidence_strength": "stated as operational practice by the cited source; no grade given",
+      "confidence": "high",
+      "wilderness_specific": false,
+      "label_native": null,
+      "recommendation": null,
+      "recommendation_source_ids": []
+    },
+    {
+      "id": "cx118",
+      "category": "prevention",
+      "claim": "The same standards require each air ambulance to have the equipment and supplies required for each mission for which it is used, and the equipment and supplies on an air ambulance to be secured, stored and maintained in a manner that prevents hazards to personnel and patients.",
+      "source_ids": [
+        "az-aac-r9-25-802-air-ambulance-minimum-standards"
+      ],
+      "evidence_strength": "stated as operational practice by the cited source; no grade given",
+      "confidence": "high",
+      "wilderness_specific": false,
+      "label_native": null,
+      "recommendation": null,
+      "recommendation_source_ids": []
+    },
+    {
+      "id": "cx120",
+      "category": "prevention",
+      "claim": "The same standards specify battery-dependent medical equipment: a portable, battery-operated monitor/defibrillator, a laryngoscope handle with extra batteries and bulbs where applicable, a flashlight with extra batteries or a recharger, and, for interfacility neonatal transport, a transport incubator with battery and inverter capabilities.",
+      "source_ids": [
+        "az-aac-r9-25-802-air-ambulance-minimum-standards"
+      ],
+      "evidence_strength": "stated as operational practice by the cited source; no grade given",
+      "confidence": "high",
+      "wilderness_specific": false,
+      "label_native": null,
+      "recommendation": null,
+      "recommendation_source_ids": []
+    },
+    {
+      "id": "cx121",
+      "category": "treatment",
+      "claim": "Under the Saskatchewan Air Ambulance protocol, a pleural drain includes a pleural chest tube or drain attached to a collection bag, underwater seal or Heimlich valve, and when transporting a patient with chest tubes the flight nurse or paramedic must ensure that all connections are securely taped to prevent accidental dislodging, the drainage collection system is kept below the level of the chest tube as much as possible, two Kelly clamps per chest tube are readily visible and available, and all drainage sets are secured within the aircraft.",
+      "source_ids": [
+        "saa-2022-clinical-protocols-t6-pneumothorax-chest-tubes-pleural-drains"
+      ],
+      "evidence_strength": "stated as operational practice by the cited source; no grade given",
+      "confidence": "high",
+      "wilderness_specific": false,
+      "label_native": null,
+      "recommendation": null,
+      "recommendation_source_ids": []
+    },
+    {
+      "id": "cx122",
+      "category": "prognosis",
+      "claim": "In a 2025 systematic review and meta-analysis comparing HEMS with ground EMS, there was no significant difference in mortality risk ratio between HEMS and GEMS for the subgroup of patients with acute coronary syndrome (RR 0.77; 95% CI 0.57-1.05; I2 = 5%), within an overall body of evidence the review graded as very low quality.",
+      "source_ids": [
+        "doi-10-1186-s13049-025-01478-0-abstract-results-discussion"
+      ],
+      "evidence_strength": "systematic review and meta-analysis of observational studies; subgroup analysis; GRADE very low for the overall mortality outcome",
+      "confidence": "low",
+      "wilderness_specific": false,
+      "label_native": null,
+      "recommendation": null,
+      "recommendation_source_ids": []
+    },
+    {
+      "id": "cx123",
+      "category": "other",
+      "claim": "For mass casualty incidents and environmental disasters such as earthquakes or tsunamis, civilian airplanes used ad hoc for medical evacuation are those that usually operate in regional scheduled commercial service; civilian airliners are not designed for short runways in austere settings, so their ready availability is offset by their need for a paved runway of sufficient length.",
+      "source_ids": [
+        "auerbach-2017-ch58-section-disaster-fixed-wing-runways-government-assets"
+      ],
+      "evidence_strength": "textbook synthesis; no grade",
+      "confidence": "moderate",
+      "wilderness_specific": true,
+      "label_native": null,
+      "recommendation": null,
+      "recommendation_source_ids": []
+    },
+    {
+      "id": "cx124",
+      "category": "other",
+      "claim": "After the 2010 Yushu earthquake, civilian commercial aircraft were used to complement military aircraft for medical evacuations; the Airbus A-319 was well suited because of its shorter runway length requirement combined with long range, and many evacuations were executed by a military long-range transport (the Ilyushin Il-76).",
+      "source_ids": [
+        "auerbach-2017-ch58-section-disaster-fixed-wing-runways-government-assets"
+      ],
+      "evidence_strength": "textbook synthesis of one disaster report; no grade",
+      "confidence": "moderate",
+      "wilderness_specific": true,
+      "label_native": null,
+      "recommendation": null,
+      "recommendation_source_ids": []
+    },
+    {
+      "id": "cx125",
+      "category": "other",
+      "claim": "The military C-130 can use austere-setting runways, even simple strips of dirt or gravel, of short distance (peacetime minimum approximately 2000 to 2500 feet by 60 feet); this capability of serving runways in lesser-developed regions, including areas at high altitude, renders it particularly useful in natural disasters or other mass casualty incidents in remote areas.",
+      "source_ids": [
+        "auerbach-2017-ch58-section-disaster-fixed-wing-runways-government-assets"
+      ],
+      "evidence_strength": "textbook description; no grade",
+      "confidence": "moderate",
+      "wilderness_specific": true,
+      "label_native": null,
+      "recommendation": null,
+      "recommendation_source_ids": []
+    },
+    {
+      "id": "cx126",
+      "category": "other",
+      "claim": "Air medical transport may be provided by governmental organizations; government aircraft operated by police or military agencies bring additional mission capabilities, particularly search and rescue, and aircraft of agencies with primarily nonmedical missions can be used for civilian air medical transport on an as-available basis, as in the U.S. Military Assistance to Safety and Traffic (MAST) program, whose units serve as backup options rather than competing with civilian helicopter operations; military aircraft also provide ad hoc assistance in many international settings, particularly where civilian helicopter EMS is not well developed.",
+      "source_ids": [
+        "auerbach-2017-ch58-section-disaster-fixed-wing-runways-government-assets"
+      ],
+      "evidence_strength": "textbook description; no grade",
+      "confidence": "moderate",
+      "wilderness_specific": true,
+      "label_native": null,
+      "recommendation": null,
+      "recommendation_source_ids": []
+    },
+    {
+      "id": "cx129",
+      "category": "other",
+      "claim": "Decisions as to the clinical relevance of Boyle's law are made as part of each transport: in mission planning the medical crew must take into account the planned flight altitude, the in-cabin altitude for pressurized fixed-wing flights, patient considerations and devices in place, and the flight crew can also determine whether a given transport can be executed at a low altitude.",
+      "source_ids": [
+        "auerbach-2017-ch58-section-logistics-safety-altitude-cabin-lz"
+      ],
+      "evidence_strength": "textbook synthesis; no grade",
+      "confidence": "moderate",
+      "wilderness_specific": false,
+      "label_native": null,
+      "recommendation": null,
+      "recommendation_source_ids": []
+    },
+    {
+      "id": "v2a",
+      "claim": "After a safety refusal, avoid calling successive programs in search of an acceptance. An air service should also avoid monitoring for declined missions and offering to fly them unsolicited.",
+      "category": "prevention",
+      "source_ids": [
+        "air-medical-joint-position-2021-scenes"
+      ],
+      "evidence_strength": "Joint position statement, Helicopter shopping and Reverse helicopter shopping",
+      "confidence": "moderate",
+      "wilderness_specific": true,
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "air-medical-joint-position-2021-scenes"
+      ]
+    },
+    {
+      "id": "v2b",
+      "claim": "When a subsequent agency is legitimately consulted, the requester must disclose all prior refusal information. The subsequent agency should ask about refusals and conduct its own complete safety evaluation.",
+      "category": "prevention",
+      "source_ids": [
+        "air-medical-joint-position-2021-scenes"
+      ],
+      "evidence_strength": "Joint position statement, Helicopter shopping",
+      "confidence": "moderate",
+      "wilderness_specific": true,
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "air-medical-joint-position-2021-scenes"
+      ]
+    },
+    {
+      "id": "H01",
+      "claim": "Consider flight for difficult or remote access delaying care, faster delivery for time-sensitive treatment, or locally unavailable advanced care. Weigh the benefit against risks to patient and crew.",
+      "category": "evacuation",
+      "source_ids": [
+        "doi-10-1080-10903127-2021-1967534"
+      ],
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "doi-10-1080-10903127-2021-1967534"
+      ],
+      "evidence_strength": "Source-qualified summary of c5",
+      "confidence": "moderate",
+      "wilderness_specific": true
+    },
+    {
+      "id": "H02",
+      "claim": "Prefer ground EMS when it can deliver the necessary level of care and timely transport to definitive care.",
+      "category": "evacuation",
+      "source_ids": [
+        "doi-10-1080-10903127-2021-1967534"
+      ],
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "doi-10-1080-10903127-2021-1967534"
+      ],
+      "evidence_strength": "Source-qualified summary of c6",
+      "confidence": "moderate",
+      "wilderness_specific": true
+    },
+    {
+      "id": "H03",
+      "claim": "Use coordinated dispatch. Give clinical needs to medical dispatch and the receiving team. Shield the pilot from clinical details until flight safety is decided. Weather minima are nonnegotiable.",
+      "category": "prevention",
+      "source_ids": [
+        "doi-10-1080-10903127-2021-1967534",
+        "auerbach-2017-ch58-section-logistics-safety-altitude-cabin-lz"
+      ],
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "doi-10-1080-10903127-2021-1967534",
+        "auerbach-2017-ch58-section-logistics-safety-altitude-cabin-lz"
+      ],
+      "evidence_strength": "Source-qualified summary of c10, cx5",
+      "confidence": "moderate",
+      "wilderness_specific": true
+    },
+    {
+      "id": "H04",
+      "claim": "Ground EMS clinicians on scene can cancel an air response for undue risk to the air crew or aircraft, undue risk to ground crews, or failure to meet any patient-centered air transport goal.",
+      "category": "evacuation",
+      "source_ids": [
+        "air-medical-joint-position-2021-full"
+      ],
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "air-medical-joint-position-2021-full"
+      ],
+      "evidence_strength": "Joint position statement, Risk identification and safety (c11)",
+      "confidence": "moderate",
+      "wilderness_specific": true
+    },
+    {
+      "id": "H05",
+      "claim": "After a safety refusal, continue a safe alternative. Avoid calling successive programs seeking acceptance or offering unsolicited transport for a mission another program declined for safety.",
+      "category": "prevention",
+      "source_ids": [
+        "air-medical-joint-position-2021-scenes",
+        "doi-10-1080-10903127-2021-1967534"
+      ],
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "air-medical-joint-position-2021-scenes",
+        "doi-10-1080-10903127-2021-1967534"
+      ],
+      "evidence_strength": "Source-qualified summary of v2a, c7",
+      "confidence": "moderate",
+      "wilderness_specific": true
+    },
+    {
+      "id": "H06",
+      "claim": "If another program is legitimately consulted, disclose earlier refusals and reasons. That program should ask about prior refusals and conduct its own safety evaluation.",
+      "category": "prevention",
+      "source_ids": [
+        "air-medical-joint-position-2021-scenes"
+      ],
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "air-medical-joint-position-2021-scenes"
+      ],
+      "evidence_strength": "Source-qualified summary of v2b",
+      "confidence": "moderate",
+      "wilderness_specific": true
+    },
+    {
+      "id": "H07",
+      "claim": "Only trained ground personnel should approach, wearing eye and ear protection, after crew permission and by the designated route.",
+      "category": "prevention",
+      "source_ids": [
+        "auerbach-2017-ch58-section-logistics-safety-altitude-cabin-lz"
+      ],
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "auerbach-2017-ch58-section-logistics-safety-altitude-cabin-lz"
+      ],
+      "evidence_strength": "Source-qualified summary of cx32, cx34",
+      "confidence": "moderate",
+      "wilderness_specific": true
+    },
+    {
+      "id": "H08",
+      "claim": "Communicate anticipated oxygen needs at the initial request so the crew can size supply and equipment for the expected flow and duration.",
+      "category": "prevention",
+      "source_ids": [
+        "auerbach-2017-ch58-section-logistics-safety-altitude-cabin-lz"
+      ],
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "auerbach-2017-ch58-section-logistics-safety-altitude-cabin-lz"
+      ],
+      "evidence_strength": "Source-qualified summary of cx22",
+      "confidence": "moderate",
+      "wilderness_specific": true
+    },
+    {
+      "id": "H09",
+      "claim": "Assess airway patency and ventilation. Treat an airway problem when indicated. Stabilize existing devices and lines for transfer. Secure the patient in the aircraft before takeoff.",
+      "category": "prevention",
+      "source_ids": [
+        "auerbach-2017-ch58-section-logistics-safety-altitude-cabin-lz",
+        "air-medical-joint-position-2021-full"
+      ],
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "auerbach-2017-ch58-section-logistics-safety-altitude-cabin-lz",
+        "air-medical-joint-position-2021-full"
+      ],
+      "evidence_strength": "Auerbach ch. 58, cabin safety and preflight preparation; joint position statement, time to load and secure patients.",
+      "confidence": "moderate",
+      "wilderness_specific": true
+    },
+    {
+      "id": "H10",
+      "claim": "In prehospital trauma, NAEMSP advises against routine decompression of simple pneumothorax solely in preparation for air transport in most situations.",
+      "category": "treatment",
+      "source_ids": [
+        "pmid-39499620"
+      ],
+      "recommendation": "against",
+      "recommendation_source_ids": [
+        "pmid-39499620"
+      ],
+      "evidence_strength": "Source-qualified summary of c28",
+      "confidence": "moderate",
+      "wilderness_specific": true
+    },
+    {
+      "id": "H11",
+      "claim": "For traumatic tension pneumothorax, EMS clinicians should perform pleural decompression within their scope of practice.",
+      "category": "treatment",
+      "source_ids": [
+        "pmid-39499620"
+      ],
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "pmid-39499620"
+      ],
+      "evidence_strength": "Source-qualified summary of c26",
+      "confidence": "moderate",
+      "wilderness_specific": true
+    },
+    {
+      "id": "H12",
+      "claim": "For pneumothorax, Auerbach calls preflight thoracostomy the rule for fixed-wing cabin exposure or positive-pressure ventilation.",
+      "category": "treatment",
+      "source_ids": [
+        "auerbach-2017-ch58-section-logistics-safety-altitude-cabin-lz"
+      ],
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "auerbach-2017-ch58-section-logistics-safety-altitude-cabin-lz"
+      ],
+      "evidence_strength": "Source-qualified summary of cx15",
+      "confidence": "moderate",
+      "wilderness_specific": true
+    },
+    {
+      "id": "H13",
+      "claim": "For an early, small, stable pneumothorax without positive-pressure ventilation, Auerbach allows helicopter transfer with close monitoring and a skilled crew able to intervene.",
+      "category": "treatment",
+      "source_ids": [
+        "auerbach-2017-ch58-section-logistics-safety-altitude-cabin-lz"
+      ],
+      "evidence_strength": "Auerbach ch. 58, pneumothorax: expectant management applies to selected other cases after fixed-wing and positive-pressure ventilation exclusions.",
+      "confidence": "moderate",
+      "wilderness_specific": true,
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "auerbach-2017-ch58-section-logistics-safety-altitude-cabin-lz"
+      ]
+    },
+    {
+      "id": "H14",
+      "claim": "Saskatchewan directs the sending or transport physician to insert a pleural drain before flight if possible for a pneumothorax or hemothorax causing clinically significant compromise.",
+      "category": "treatment",
+      "source_ids": [
+        "saa-2022-clinical-protocols-t6-pneumothorax-chest-tubes-pleural-drains"
+      ],
+      "evidence_strength": "Saskatchewan Air Ambulance T6, indications",
+      "confidence": "moderate",
+      "wilderness_specific": true,
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "saa-2022-clinical-protocols-t6-pneumothorax-chest-tubes-pleural-drains"
+      ]
+    },
+    {
+      "id": "H15",
+      "claim": "A patient study recommends routine in-flight cuff-pressure monitoring. The measured excursions support manometry, but the study does not establish the injury risk of each brief elevation.",
+      "category": "treatment",
+      "source_ids": [
+        "pmid-34172227"
+      ],
+      "evidence_strength": "Prospective helicopter transport study, interpretation",
+      "confidence": "moderate",
+      "wilderness_specific": true
+    },
+    {
+      "id": "H16",
+      "claim": "Propose a level, firm, clear site. Mark and light it under the local plan, consider ignition hazards, and never aim lights at the aircraft. The pilot has final authority to accept the site.",
+      "category": "prevention",
+      "source_ids": [
+        "faa-aim-10-2-3-landing-zone-safety",
+        "auerbach-2017-ch58-section-logistics-safety-altitude-cabin-lz",
+        "ada-county-2025-swo-g05-landing-zones"
+      ],
+      "evidence_strength": "FAA AIM landing-zone guidance and Auerbach, night scene lighting",
+      "confidence": "moderate",
+      "wilderness_specific": true,
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "faa-aim-10-2-3-landing-zone-safety",
+        "auerbach-2017-ch58-section-logistics-safety-altitude-cabin-lz",
+        "ada-county-2025-swo-g05-landing-zones"
+      ]
+    },
+    {
+      "id": "H17",
+      "claim": "The helicopter can develop a static electric charge. Contact with hoist equipment before it is grounded can shock rescue personnel. The trained rescue crew manages that hazard.",
+      "category": "other",
+      "source_ids": [
+        "auerbach-2017-ch58-section-populations-outcomes-sar-alpine-hoist"
+      ],
+      "evidence_strength": "Auerbach, helicopter hoisting hazards",
+      "confidence": "moderate",
+      "wilderness_specific": true
+    },
+    {
+      "id": "H18",
+      "claim": "Premission risk checklists give the crew an opportunity to identify a condition that requires declining, delaying or changing a flight. Communication errors at booking were common in a prospective interfacility study.",
+      "category": "other",
+      "source_ids": [
+        "faa-2015-ac-135-14b-chapters-6-and-8-occ-and-safety",
+        "pmid-21034233"
+      ],
+      "evidence_strength": "Aviation safety and prospective booking-error study",
+      "confidence": "moderate",
+      "wilderness_specific": true
+    },
+    {
+      "id": "H19",
+      "claim": "Compare mission decisions with regional indications and limitations. Use individual case review to refine dispatch practice.",
+      "category": "prevention",
+      "source_ids": [
+        "doi-10-1080-10903127-2021-1967534",
+        "auerbach-2017-ch58-section-populations-outcomes-sar-alpine-hoist"
+      ],
+      "evidence_strength": "Joint position statement and Auerbach, utilization review",
+      "confidence": "moderate",
+      "wilderness_specific": true,
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "doi-10-1080-10903127-2021-1967534",
+        "auerbach-2017-ch58-section-populations-outcomes-sar-alpine-hoist"
+      ]
+    },
+    {
+      "id": "H20",
+      "claim": "In a rural trauma cohort, helicopter and ground patients had similar unadjusted mortality. After propensity matching and adjustment, helicopter transport was associated with better survival. Selection, measured differences and regional access limit generalization. [@rural-trauma-hems-cohort-results]",
+      "category": "other",
+      "source_ids": [
+        "rural-trauma-hems-2017",
+        "rural-trauma-hems-cohort-results"
+      ],
+      "evidence_strength": "Abstract, results and discussion",
+      "confidence": "moderate",
+      "wilderness_specific": true
+    },
+    {
+      "id": "H25",
+      "claim": "For a suspected pneumothorax on a long evacuation with minimally trained crew, Auerbach advises thoracostomy before transport.",
+      "source_ids": [
+        "auerbach-2017-ch58-section-logistics-safety-altitude-cabin-lz"
+      ],
+      "evidence_strength": "Auerbach, prolonged field extraction example",
+      "category": "treatment",
+      "confidence": "moderate",
+      "wilderness_specific": true,
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "auerbach-2017-ch58-section-logistics-safety-altitude-cabin-lz"
+      ]
+    },
+    {
+      "id": "H26",
+      "claim": "At initial contact between requesters and providers, repeat back critical information.",
+      "source_ids": [
+        "auerbach-ch58-booking-readback"
+      ],
+      "evidence_strength": "Original passage identified in bibliography",
+      "category": "prevention",
+      "confidence": "high",
+      "wilderness_specific": true,
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "auerbach-ch58-booking-readback"
+      ]
+    },
+    {
+      "id": "H24",
+      "claim": "With decreasing ambient pressure after diving, dissolved gas may come out of solution as bubbles and cause decompression sickness.",
+      "source_ids": [
+        "auerbach-ch58-henry"
+      ],
+      "evidence_strength": "Original passage identified in bibliography",
+      "category": "diagnosis",
+      "confidence": "high",
+      "wilderness_specific": true
+    },
+    {
+      "id": "H21",
+      "claim": "The joint statement prefers notifying the receiving hospital before landing if the patient’s situation allows.",
+      "source_ids": [
+        "air-medical-joint-prenotification"
+      ],
+      "evidence_strength": "Original passage identified in bibliography",
+      "category": "prevention",
+      "confidence": "high",
+      "wilderness_specific": true,
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "air-medical-joint-prenotification"
+      ]
+    },
+    {
+      "id": "H22",
+      "claim": "Critical audible alarms require visual monitoring; use headsets or hand signals as applicable for cabin communication.",
+      "source_ids": [
+        "auerbach-ch58-cabin-alarms"
+      ],
+      "evidence_strength": "Original passage identified in bibliography",
+      "category": "prevention",
+      "confidence": "high",
+      "wilderness_specific": true,
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "auerbach-ch58-cabin-alarms"
+      ]
+    },
+    {
+      "id": "H23",
+      "claim": "After transport provide feedback on en-route developments and the receiving center’s initial impressions and plans.",
+      "source_ids": [
+        "auerbach-ch58-posttransport-followup"
+      ],
+      "evidence_strength": "Original passage identified in bibliography",
+      "category": "prevention",
+      "confidence": "high",
+      "wilderness_specific": true,
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "auerbach-ch58-posttransport-followup"
+      ]
+    },
+    {
+      "id": "H27",
+      "claim": "In disaster response, helicopters can survey damage from the air and provide limited emergency communications such as radio relay.",
+      "category": "other",
+      "source_ids": [
+        "faa-ac-00-59-disaster-roles",
+        "faa-ac-00-59-damage-survey",
+        "faa-ac-00-59-communications-relay"
+      ],
+      "confidence": "high",
+      "evidence_strength": "FAA AC 00-59, disaster relief roles, PDF pp. 13–15",
+      "wilderness_specific": true
+    },
+    {
+      "id": "H28",
+      "claim": "For mountain multiple trauma, avoid moving the patient in an upright position because it may cause hypotension, particularly with significant hemorrhage. A horizontal litter can still be lifted vertically.",
+      "category": "prevention",
+      "source_ids": [
+        "doi-10-1186-s13049-020-00790-1-abstract-recommendations"
+      ],
+      "evidence_strength": "ICAR, mountain multiple trauma, transport recommendations",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "doi-10-1186-s13049-020-00790-1-abstract-recommendations"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "H29",
+      "claim": "Tell the crew about hazardous materials. FAA specifies reporting hazardous gases on initial radio contact. Ada County requires reporting all hazardous materials before approach.",
+      "category": "prevention",
+      "confidence": "high",
+      "source_ids": [
+        "faa-aim-10-2-3-landing-zone-safety",
+        "ada-county-2025-swo-g05-landing-zones"
+      ],
+      "evidence_strength": "FAA AIM 10-2-3, Hazardous Chemicals and Gases; Ada County G-05, Hazards/Obstructions",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "faa-aim-10-2-3-landing-zone-safety",
+        "ada-county-2025-swo-g05-landing-zones"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "H31",
+      "claim": "Under FAA guidance, ensure patients exposed to poisonous or irritating gases are decontaminated before helicopter loading. Gas can remain on clothing unnoticed. For other hazardous materials, consult the crew about packaging precautions or alternative transport.",
+      "category": "prevention",
+      "confidence": "high",
+      "source_ids": [
+        "faa-aim-10-2-3-landing-zone-safety"
+      ],
+      "evidence_strength": "FAA AIM 10-2-3, Hazardous Chemicals and Gases",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "faa-aim-10-2-3-landing-zone-safety"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "H32",
+      "claim": "On the initial radio call, describe each known obstacle to the pilot, including its position and approximate height.",
+      "category": "prevention",
+      "confidence": "high",
+      "source_ids": [
+        "faa-aim-10-2-3-landing-zone-safety"
+      ],
+      "evidence_strength": "FAA AIM 10-2-3, obstacles near the landing zone",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "faa-aim-10-2-3-landing-zone-safety"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "H30",
+      "claim": "ICAR distinguishes necessary extrication from subsequent transport. For nonhorizontal extrication, ICAR recommends considering a Kendrick Extrication Device or similar device for spinal stabilization. A narrow crevasse where horizontal extrication is impossible is one example.",
+      "category": "prevention",
+      "source_ids": [
+        "doi-10-1186-s13049-020-00790-1-abstract-recommendations"
+      ],
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "doi-10-1186-s13049-020-00790-1-abstract-recommendations"
+      ],
+      "confidence": "moderate",
+      "evidence_strength": "ICAR, spinal motion restriction and recommendations for nonhorizontal extrication",
+      "wilderness_specific": true
+    },
+    {
+      "id": "H33",
+      "claim": "All crew members must agree to launch without coercion. Any crew member can request an abort if the mission becomes potentially unsafe.",
+      "source_ids": [
+        "air-medical-joint-position-2021-scenes"
+      ],
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "air-medical-joint-position-2021-scenes"
+      ],
+      "confidence": "high",
+      "evidence_strength": "Joint position statement, go/no-go decision",
+      "category": "prevention",
+      "wilderness_specific": true
+    },
+    {
+      "id": "H34",
+      "claim": "On the initial request, give the patient location, landing-zone setup and how the flight crew will reach the patient. Repeat back critical details.",
+      "category": "prevention",
+      "source_ids": [
+        "auerbach-2017-ch58-section-logistics-safety-altitude-cabin-lz"
+      ],
+      "evidence_strength": "Auerbach ch. 58, initial request, ground-to-air medical communications (cx36)",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "auerbach-2017-ch58-section-logistics-safety-altitude-cabin-lz"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "H35",
+      "claim": "With concurrent physician oversight consultation, field air clinicians can redirect to ground EMS if no primary air transport goal is met, regardless of financial impact on the air service.",
+      "source_ids": [
+        "air-medical-joint-position-2021-full"
+      ],
+      "category": "evacuation",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "air-medical-joint-position-2021-full"
+      ],
+      "evidence_strength": "Joint position statement, System integration (c12)",
+      "confidence": "moderate",
+      "wilderness_specific": true
+    },
+    {
+      "id": "H36",
+      "category": "evacuation",
+      "claim": "In a mountain mass-casualty incident, consider time, terrain and weather. In some situations rapid extrication and evacuation take priority over medical treatment. Continue treatment at a safer site when necessary.",
+      "source_ids": [
+        "doi-10-1089-ham-2017-0143-mountain-specific-principles"
+      ],
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "doi-10-1089-ham-2017-0143-mountain-specific-principles"
+      ],
+      "confidence": "moderate",
+      "evidence_strength": "ICAR mountain MCI recommendations, treatment and triage, grade 1C",
+      "wilderness_specific": true
+    },
+    {
+      "id": "H37",
+      "category": "evacuation",
+      "claim": "In field practice, crew arrival and changing weather are useful points to reassess the choice.",
+      "source_ids": [
+        "air-medical-joint-position-2021-full"
+      ],
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "evidence_strength": "Field application of joint statement sections on transport mode safety, ground cancellation and air clinician redirection after field assessment.",
+      "confidence": "moderate",
+      "wilderness_specific": true
+    },
+    {
+      "id": "H38",
+      "category": "treatment",
+      "claim": "In mountain multiple trauma, first control life-threatening bleeding as scene safety permits. Assess airway patency and ventilation and provide lifesaving airway or breathing support before other preparation.",
+      "source_ids": [
+        "doi-10-1186-s13049-020-00790-1-abstract-recommendations"
+      ],
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "doi-10-1186-s13049-020-00790-1-abstract-recommendations"
+      ],
+      "confidence": "moderate",
+      "evidence_strength": "ICAR, mountain multiple-trauma summary and crABCDE approach; lifesaving treatment precedes other care and safety of rescuers and patient takes priority.",
+      "wilderness_specific": true
+    },
+    {
+      "id": "H39",
+      "category": "evacuation",
+      "claim": "Persistent dangerous agitation can make flight unsafe despite securing the patient. Reassess transportability and consider ground transport if safer.",
+      "source_ids": [
+        "air-medical-joint-position-2021-full",
+        "auerbach-2017-ch58-section-logistics-safety-altitude-cabin-lz"
+      ],
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "air-medical-joint-position-2021-full",
+        "auerbach-2017-ch58-section-logistics-safety-altitude-cabin-lz"
+      ],
+      "evidence_strength": "Joint statement, safety and transport mode for patients exhibiting aggressive or agitated behavior; Auerbach ch. 58, securing the patient.",
+      "confidence": "moderate",
+      "wilderness_specific": true
+    },
+    {
+      "id": "H40",
+      "category": "treatment",
+      "claim": "For mountain multiple trauma requiring fluid administration, ICAR recommends at least one large-bore IV. If IV access remains impossible after three attempts and fluid and drug administration are required, establish intraosseous access.",
+      "source_ids": [
+        "doi-10-1186-s13049-020-00790-1-abstract-recommendations"
+      ],
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "doi-10-1186-s13049-020-00790-1-abstract-recommendations"
+      ],
+      "confidence": "moderate",
+      "evidence_strength": "ICAR, IV access, volume replacement, and vasopressors, both recommendations grade 1C",
+      "wilderness_specific": true
+    },
+    {
+      "id": "H41",
+      "category": "treatment",
+      "claim": "For a long flight with limited in-cabin access, the crew may choose an additional IV line.",
+      "source_ids": [
+        "auerbach-2017-ch58-section-logistics-safety-altitude-cabin-lz"
+      ],
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "auerbach-2017-ch58-section-logistics-safety-altitude-cabin-lz"
+      ],
+      "confidence": "moderate",
+      "evidence_strength": "Auerbach, ch. 58, clinical implications of lengthy transport and restricted cabin access",
+      "wilderness_specific": true
+    },
+    {
+      "id": "H42",
+      "category": "treatment",
+      "claim": "For an ordinary mountain trauma MCI, establish command and triage. Limit initial care to rapid life- or limb-saving actions until the whole scene is assessed and all casualties triaged.",
+      "source_ids": [
+        "doi-10-1089-ham-2017-0143-mountain-specific-principles"
+      ],
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "doi-10-1089-ham-2017-0143-mountain-specific-principles"
+      ],
+      "confidence": "moderate",
+      "wilderness_specific": true,
+      "evidence_strength": "ICAR mountain MCI, Initial response, recommendation grade 1C"
+    },
+    {
+      "id": "H43",
+      "category": "prevention",
+      "claim": "Regardless of aircraft size, a medical crew member should inform the pilot before leaving restraints or changing position.",
+      "source_ids": [
+        "auerbach-2017-ch58-section-logistics-safety-altitude-cabin-lz"
+      ],
+      "confidence": "moderate",
+      "evidence_strength": "Auerbach ch. 58, medical crew restraints and change in position",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "auerbach-2017-ch58-section-logistics-safety-altitude-cabin-lz"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "H44",
+      "category": "epidemiology",
+      "claim": "A systematic review of severe trauma found lower mortality overall in groups managed by EMS teams with a physician. The association was not statistically significant when the analysis was restricted to comparable modes of transport. This result cannot establish that adding a physician to a particular flight causes better survival.",
+      "source_ids": [
+        "doi-10-1097-ta-0000000000002444"
+      ],
+      "confidence": "moderate",
+      "evidence_strength": "Knapp et al, results and conclusion of meta-analysis, injury severity and transport modality",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "H45",
+      "category": "treatment",
+      "claim": "For multiple lightning casualties, ICAR prioritizes resuscitation of apneic victims without obvious lethal injuries over treatment of victims with vital signs.",
+      "source_ids": [
+        "doi-10-1089-ham-2017-0143-mountain-specific-principles"
+      ],
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "doi-10-1089-ham-2017-0143-mountain-specific-principles"
+      ],
+      "wilderness_specific": true,
+      "confidence": "moderate",
+      "evidence_strength": "ICAR mountain MCI, Lightning injuries, grade 1B"
+    }
+  ],
+  "numeric_claims": [
+    {
+      "claim_id": "nx1",
+      "type": "other",
+      "statement": "In an experimental study flying an artificial pneumothorax model (a 40 mL pneumothorax) and two spherical balloons in a helicopter, measured at 500-foot increments from 1000 to 5000 feet above ground level, the 3 models exhibited volume increases of 12.7%-16.2% at 5000 feet compared with ground level, and linear regression yielded similar increases of 1.27%-1.52% in volume per 500-foot altitude increase.",
+      "drug": null,
+      "population": "experimental artificial pneumothorax model and balloon models flown at HEMS altitudes (no patients)",
+      "value": "12.7%-16.2% at 5000 feet; 1.27%-1.52% per 500 feet",
+      "unit": "%; feet",
+      "route": null,
+      "frequency": null,
+      "indication": "expected pneumothorax expansion with altitude gain during helicopter transport",
+      "source_ids": [
+        "pmid-23632222"
+      ],
+      "source_location": "Abstract, Methods and Results",
+      "verified": false,
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "label_native": null
+    },
+    {
+      "claim_id": "nx10",
+      "type": "evacuation_threshold",
+      "statement": "A one-way distance of 200 to 300 miles is commonly used to define the point at which an airplane becomes clearly more desirable than a helicopter; the textbook presents such cutoffs as typical of many settings rather than as definitive.",
+      "drug": null,
+      "population": "air medical transports choosing between helicopter and fixed-wing aircraft",
+      "value": "200 to 300 miles",
+      "unit": "miles",
+      "route": null,
+      "frequency": null,
+      "indication": "logistics-dependent heuristic for the helicopter-to-fixed-wing transition, not a rule",
+      "source_ids": [
+        "auerbach-2017-ch58-section-logistics-safety-altitude-cabin-lz"
+      ],
+      "source_location": "Selection of an airplane versus a helicopter for transport",
+      "verified": false,
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "label_native": null
+    },
+    {
+      "claim_id": "N40a",
+      "type": "other",
+      "statement": "For mountain multiple trauma requiring fluid administration, ICAR recommends at least one large-bore IV. If IV access remains impossible after three attempts and fluid and drug administration are required, establish intraosseous access.",
+      "value": "1",
+      "unit": "large-bore IV line",
+      "indication": "minimum vascular access for administration of fluid in mountain polytrauma",
+      "population": "mountain multiple trauma",
+      "source_ids": [
+        "doi-10-1186-s13049-020-00790-1-abstract-recommendations"
+      ],
+      "source_location": "ICAR, IV access, volume replacement, and vasopressors",
+      "verified": false,
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "doi-10-1186-s13049-020-00790-1-abstract-recommendations"
+      ]
+    },
+    {
+      "claim_id": "N40b",
+      "type": "other",
+      "statement": "For mountain multiple trauma requiring fluid administration, ICAR recommends at least one large-bore IV. If IV access remains impossible after three attempts and fluid and drug administration are required, establish intraosseous access.",
+      "value": "3",
+      "unit": "failed IV attempts",
+      "indication": "when IV access is impossible and fluid and drug administration are required, establish IO access",
+      "population": "mountain multiple trauma",
+      "source_ids": [
+        "doi-10-1186-s13049-020-00790-1-abstract-recommendations"
+      ],
+      "source_location": "ICAR, IV access, volume replacement, and vasopressors",
+      "verified": false,
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "doi-10-1186-s13049-020-00790-1-abstract-recommendations"
+      ]
+    }
+  ],
+  "controversies": [
+    "Clinical urgency and expected patient benefit are distinct from the aviation decision. Outcome evidence is largely observational and system dependent."
+  ],
+  "knowledge_gaps": [
+    "The earlier broad search is dated September 15. The later targeted check covers the joint air-medical statement, FAA guidance and the ICAR high-altitude citation. Some authority documents are represented by their abstracts or excerpts."
+  ]
+}

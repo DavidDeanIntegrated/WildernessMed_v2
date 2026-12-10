@@ -257,6 +257,17 @@
       "knowledge/published/heat-illness/verification.json": "24c9da1399d010f263f91d04d14eefafd6b06e513d8a1958345e62a299c2a94d"
     }
   },
+  "helicopter-hems": {
+    "status": "needs_physician_review",
+    "manuscript_sha256": "ba01b4fbc660d596ac88380235aff3fa11fb0f439ba2a980b690a3b6e87aab49",
+    "request": "423d13bc9cdc1e1da943147e1dc913cd688081c8cb0ae05aa38185b94f3f4cff",
+    "reading": "ce910fcdd0926e306f3b4c788c5e2e4cb8323953322807e2bf4c17859600728d",
+    "packet_sha256": "b723ae1175d27d772387f6f9d68cbfe4b9dec1d09a3359c43f5403eaba99b054",
+    "comparisons_sha256": "3a7da6729cef534b80803b1dd0758f174ed2705a6094e5c8e1dd25c02028adeb",
+    "eligibility_sha256": "085cee53c661182df3c4988d64127e6bbf49d8b7326ea26f5ef7c54c313d3ed3",
+    "whole_chapter_comparisons": 112,
+    "independent_comparisons": 108
+  },
   "human-factors": {
     "status": "original_publication",
     "manuscript_sha256": "e3b073946c79792fde8a5387ab977cdd9b540a232e96f61af28972d22058714b",

@@ -1,0 +1,15 @@
+{
+  "binding_kind": "direct_evaluation",
+  "candidate_bytes_sha256": "ba01b4fbc660d596ac88380235aff3fa11fb0f439ba2a980b690a3b6e87aab49",
+  "candidate_identity_sha256": "4e6f6a524f8e3c48f2f74095355a36482e18adc4a01709bdd29ae2d27412e3a6",
+  "evaluation_input_sha256": "cbf76322b5a90c3de75660a3b8daa30ff2499ed57fb79445da569b7b41d59ad6",
+  "evaluation_run": "codex-local/423d13bc9cdc1e1da943147e1dc913cd688081c8cb0ae05aa38185b94f3f4cff/418c1c5c3fb7319592d32c6fde9f255614c9b144818fc12ff1b6d3faf3e48d97/1b572a5dd0bd1de82dde73afb32071e729dbbdb948b26fcc76d095218ced4eae",
+  "evidence_packet_sha256": "b723ae1175d27d772387f6f9d68cbfe4b9dec1d09a3359c43f5403eaba99b054",
+  "record": "verification pair binding",
+  "schema_version": 2,
+  "source_binding_sha256": null,
+  "source_verification_sha256": null,
+  "topic_id": "helicopter-hems",
+  "verification_context_id": null,
+  "verification_sha256": "ff824cc794ca6005ff305f5cea6d465f1e6adf91a853dacfe8e686c19eb55528"
+}

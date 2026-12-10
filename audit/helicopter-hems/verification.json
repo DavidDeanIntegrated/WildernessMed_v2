@@ -1,0 +1,4055 @@
+{
+  "topic_id": "helicopter-hems",
+  "verdict": "pass",
+  "critical_errors": [],
+  "major_errors": [],
+  "minor_errors": [],
+  "numeric_claims_verified": true,
+  "references_verified": true,
+  "guideline_currency_verified": true,
+  "publication_allowed": true,
+  "issues": [],
+  "verification_matrix": {
+    "schema_version": 2,
+    "units_sha256": "cf112763218dc971f4a0826c1b6d430c234c786ffd8df86183a99c4a557c27a2",
+    "expected_unit_ids": [
+      "hems-role-and-benefit-types::g:access_where_ground_cannot",
+      "hems-role-and-benefit-types::g:time_as_a_benefit",
+      "hems-role-and-benefit-types::g:advanced_care_as_a_benefit",
+      "hems-role-and-benefit-types::g:rescue_stabilisation_evacuation_definitive_transport",
+      "hems-role-and-benefit-types::f01",
+      "hems-role-and-benefit-types::f02",
+      "hems-role-and-benefit-types::f03",
+      "hems-mission-types::g:scene_and_modified_scene",
+      "hems-mission-types::g:interfacility_and_specialty_transport",
+      "hems-mission-types::g:sar_and_external_load_missions",
+      "hems-mission-types::g:disaster_and_fixed_wing_missions",
+      "hems-mission-types::f01",
+      "hems-mission-types::f02",
+      "hems-mission-types::f03",
+      "hems-mission-types::f04",
+      "hems-mission-types::f05",
+      "hems-mission-types::f06",
+      "hems-mission-types::f07",
+      "hems-mission-types::f08",
+      "hems-mission-types::f09",
+      "hems-transport-mode-selection::g:total_mission_time_not_vehicle_speed",
+      "hems-transport-mode-selection::g:helicopter_versus_fixed_wing",
+      "hems-transport-mode-selection::g:weather_and_environmental_limits",
+      "hems-transport-mode-selection::g:when_air_is_impossible_or_inappropriate",
+      "hems-transport-mode-selection::f01",
+      "hems-transport-mode-selection::f02",
+      "hems-transport-mode-selection::f03",
+      "hems-transport-mode-selection::f04",
+      "hems-transport-mode-selection::f05",
+      "hems-transport-mode-selection::f06",
+      "hems-transport-mode-selection::f07",
+      "hems-transport-mode-selection::f08",
+      "hems-transport-mode-selection::f09",
+      "hems-transport-mode-selection::f10",
+      "hems-transport-mode-selection::f11",
+      "hems-transport-mode-selection::f12",
+      "hems-transport-mode-selection::f13",
+      "hems-transport-mode-selection::f14",
+      "hems-transport-mode-selection::f15",
+      "hems-transport-mode-selection::f16",
+      "hems-helicopter-performance-principles::g:lift_altitude_and_temperature",
+      "hems-helicopter-performance-principles::g:payload_fuel_and_weight",
+      "hems-helicopter-performance-principles::g:specifications_are_not_capability",
+      "hems-helicopter-performance-principles::g:engines_instrument_capability_and_pilots",
+      "hems-helicopter-performance-principles::f01",
+      "hems-helicopter-performance-principles::f02",
+      "hems-helicopter-performance-principles::f03",
+      "hems-helicopter-performance-principles::f04",
+      "hems-helicopter-performance-principles::f05",
+      "hems-helicopter-performance-principles::f06",
+      "hems-helicopter-performance-principles::f07",
+      "hems-helicopter-performance-principles::f08",
+      "hems-crew-capability-and-oversight::g:crew_configurations",
+      "hems-crew-capability-and-oversight::g:capability_over_title",
+      "hems-crew-capability-and-oversight::g:medical_oversight",
+      "hems-crew-capability-and-oversight::g:physician_staffing_evidence",
+      "hems-crew-capability-and-oversight::f01",
+      "hems-crew-capability-and-oversight::f02",
+      "hems-crew-capability-and-oversight::f03",
+      "hems-crew-capability-and-oversight::f04",
+      "hems-crew-capability-and-oversight::f05",
+      "hems-crew-capability-and-oversight::f06",
+      "hems-crew-capability-and-oversight::f07",
+      "hems-crew-capability-and-oversight::f08",
+      "hems-crew-capability-and-oversight::f09",
+      "hems-crew-capability-and-oversight::f10",
+      "hems-crew-capability-and-oversight::f11",
+      "hems-crew-capability-and-oversight::f12",
+      "hems-crew-capability-and-oversight::f13",
+      "hems-crew-capability-and-oversight::f14",
+      "hems-crew-capability-and-oversight::f15",
+      "hems-crew-capability-and-oversight::f16",
+      "hems-flight-physiology::g:barometric_pressure_and_hypoxia",
+      "hems-flight-physiology::g:boyles_law_and_gas_expansion",
+      "hems-flight-physiology::g:devices_cuffs_and_equipment",
+      "hems-flight-physiology::g:pressurised_versus_unpressurised_cabin",
+      "hems-flight-physiology::g:temperature_humidity_and_dissolved_gas",
+      "hems-flight-physiology::f01",
+      "hems-flight-physiology::f02",
+      "hems-flight-physiology::f03",
+      "hems-flight-physiology::f04",
+      "hems-flight-physiology::f05",
+      "hems-flight-physiology::f06",
+      "hems-pneumothorax-before-flight::g:expansion_magnitude_at_flight_altitude",
+      "hems-pneumothorax-before-flight::g:decompression_before_flight_and_its_conditions",
+      "hems-pneumothorax-before-flight::g:monitored_transport_alternative",
+      "hems-pneumothorax-before-flight::f01",
+      "hems-pneumothorax-before-flight::f02",
+      "hems-pneumothorax-before-flight::f03",
+      "hems-pneumothorax-before-flight::f04",
+      "hems-pneumothorax-before-flight::f05",
+      "hems-pneumothorax-before-flight::f06",
+      "hems-preflight-preparation::g:airway_ventilation_and_oxygen_reserve",
+      "hems-preflight-preparation::g:haemorrhage_access_analgesia_and_sedation",
+      "hems-preflight-preparation::g:packaging_lines_temperature_and_power",
+      "hems-preflight-preparation::g:do_it_before_loading",
+      "hems-preflight-preparation::f01",
+      "hems-preflight-preparation::f02",
+      "hems-preflight-preparation::f03",
+      "hems-preflight-preparation::f04",
+      "hems-preflight-preparation::f05",
+      "hems-preflight-preparation::f06",
+      "hems-preflight-preparation::f07",
+      "hems-preflight-preparation::f08",
+      "hems-preflight-preparation::f09",
+      "hems-preflight-preparation::f10",
+      "hems-preflight-preparation::f11",
+      "hems-preflight-preparation::f12",
+      "hems-preflight-preparation::f13",
+      "hems-preflight-preparation::f14",
+      "hems-preflight-preparation::f15",
+      "hems-cabin-constraints::g:space_restraint_and_access",
+      "hems-cabin-constraints::g:noise_vibration_and_motion",
+      "hems-cabin-constraints::g:lighting_communication_and_monitoring",
+      "hems-cabin-constraints::g:intervene_before_takeoff_or_land_to_intervene",
+      "hems-cabin-constraints::f01",
+      "hems-cabin-constraints::f02",
+      "hems-cabin-constraints::f03",
+      "hems-cabin-constraints::f04",
+      "hems-cabin-constraints::f05",
+      "hems-cabin-constraints::f06",
+      "hems-cabin-constraints::f07",
+      "hems-cabin-constraints::f08",
+      "hems-cabin-constraints::f09",
+      "hems-cabin-constraints::f10",
+      "hems-cabin-constraints::f11",
+      "hems-landing-zone-operations::g:site_selection_surface_and_slope",
+      "hems-landing-zone-operations::g:wires_and_overhead_hazards",
+      "hems-landing-zone-operations::g:marking_and_communicating_hazards_to_the_pilot",
+      "hems-landing-zone-operations::g:approaching_the_aircraft_safely",
+      "hems-landing-zone-operations::f01",
+      "hems-landing-zone-operations::f02",
+      "hems-landing-zone-operations::f03",
+      "hems-landing-zone-operations::f04",
+      "hems-landing-zone-operations::f05",
+      "hems-landing-zone-operations::f06",
+      "hems-landing-zone-operations::f07",
+      "hems-landing-zone-operations::f08",
+      "hems-landing-zone-operations::f09",
+      "hems-landing-zone-operations::f10",
+      "hems-landing-zone-operations::f11",
+      "hems-landing-zone-operations::f12",
+      "hems-landing-zone-operations::f13",
+      "hems-landing-zone-operations::f14",
+      "hems-landing-zone-operations::f15",
+      "hems-landing-zone-operations::f16",
+      "hems-landing-zone-operations::f17",
+      "hems-landing-zone-operations::f18",
+      "hems-landing-zone-operations::f19",
+      "hems-landing-zone-operations::f20",
+      "hems-landing-zone-operations::f21",
+      "hems-landing-zone-operations::f22",
+      "hems-landing-zone-operations::f23",
+      "hems-landing-zone-operations::f24",
+      "hems-air-ground-communication::g:request_and_dispatch_information",
+      "hems-air-ground-communication::g:inbound_landing_and_handoff",
+      "hems-air-ground-communication::g:receiving_centre_and_feedback",
+      "hems-air-ground-communication::f01",
+      "hems-air-ground-communication::f02",
+      "hems-air-ground-communication::f03",
+      "hems-air-ground-communication::f04",
+      "hems-air-ground-communication::f05",
+      "hems-air-ground-communication::f06",
+      "hems-air-ground-communication::f07",
+      "hems-air-ground-communication::f08",
+      "hems-air-ground-communication::f09",
+      "hems-hoist-and-external-load-rescue::g:techniques_distinguished",
+      "hems-hoist-and-external-load-rescue::g:risks_and_limitations",
+      "hems-hoist-and-external-load-rescue::g:packaging_and_intervention_timing",
+      "hems-hoist-and-external-load-rescue::f01",
+      "hems-hoist-and-external-load-rescue::f02",
+      "hems-hoist-and-external-load-rescue::f03",
+      "hems-hoist-and-external-load-rescue::f04",
+      "hems-hoist-and-external-load-rescue::f05",
+      "hems-hoist-and-external-load-rescue::f06",
+      "hems-hoist-and-external-load-rescue::f07",
+      "hems-hoist-and-external-load-rescue::f08",
+      "hems-hoist-and-external-load-rescue::f09",
+      "hems-hoist-and-external-load-rescue::f10",
+      "hems-hoist-and-external-load-rescue::f11",
+      "hems-alpine-high-altitude-operations::g:aircraft_performance_at_altitude",
+      "hems-alpine-high-altitude-operations::g:crew_and_patient_hypoxia",
+      "hems-alpine-high-altitude-operations::g:environment_landing_options_and_backup",
+      "hems-alpine-high-altitude-operations::f01",
+      "hems-alpine-high-altitude-operations::f02",
+      "hems-alpine-high-altitude-operations::f03",
+      "hems-alpine-high-altitude-operations::f04",
+      "hems-alpine-high-altitude-operations::f05",
+      "hems-alpine-high-altitude-operations::f06",
+      "hems-alpine-high-altitude-operations::f07",
+      "hems-alpine-high-altitude-operations::f08",
+      "hems-alpine-high-altitude-operations::f09",
+      "hems-alpine-high-altitude-operations::f10",
+      "hems-alpine-high-altitude-operations::f11",
+      "hems-alpine-high-altitude-operations::f12",
+      "hems-alpine-high-altitude-operations::f13",
+      "hems-sar-avalanche-and-disaster-roles::g:search_insertion_and_extraction",
+      "hems-sar-avalanche-and-disaster-roles::g:avalanche_and_mountain_rescue_role",
+      "hems-sar-avalanche-and-disaster-roles::g:disaster_and_mass_casualty_operations",
+      "hems-sar-avalanche-and-disaster-roles::f01",
+      "hems-sar-avalanche-and-disaster-roles::f02",
+      "hems-sar-avalanche-and-disaster-roles::f03",
+      "hems-sar-avalanche-and-disaster-roles::f04",
+      "hems-sar-avalanche-and-disaster-roles::f05",
+      "hems-sar-avalanche-and-disaster-roles::f06",
+      "hems-sar-avalanche-and-disaster-roles::f07",
+      "hems-sar-avalanche-and-disaster-roles::f08",
+      "hems-sar-avalanche-and-disaster-roles::f09",
+      "hems-sar-avalanche-and-disaster-roles::f10",
+      "hems-sar-avalanche-and-disaster-roles::f11",
+      "hems-sar-avalanche-and-disaster-roles::f12",
+      "hems-sar-avalanche-and-disaster-roles::f13",
+      "hems-sar-avalanche-and-disaster-roles::f14",
+      "hems-sar-avalanche-and-disaster-roles::f15",
+      "hems-patient-selection-and-outcomes::g:trauma_outcome_evidence",
+      "hems-patient-selection-and-outcomes::g:non_trauma_and_special_populations",
+      "hems-patient-selection-and-outcomes::g:confounding_and_evidence_limits",
+      "hems-patient-selection-and-outcomes::f01",
+      "hems-patient-selection-and-outcomes::f02",
+      "hems-patient-selection-and-outcomes::f03",
+      "hems-patient-selection-and-outcomes::f04",
+      "hems-patient-selection-and-outcomes::f05",
+      "hems-patient-selection-and-outcomes::f06",
+      "hems-patient-selection-and-outcomes::f07",
+      "hems-patient-selection-and-outcomes::f08",
+      "hems-patient-selection-and-outcomes::f09",
+      "hems-patient-selection-and-outcomes::f10",
+      "hems-cost-risk-and-overtriage::g:overtriage_and_undertriage",
+      "hems-cost-risk-and-overtriage::g:aviation_risk_to_patient_and_crew",
+      "hems-cost-risk-and-overtriage::g:cost_resources_and_regional_criteria",
+      "hems-cost-risk-and-overtriage::f01",
+      "hems-cost-risk-and-overtriage::f02",
+      "hems-cost-risk-and-overtriage::f03",
+      "hems-cost-risk-and-overtriage::f04",
+      "hems-cost-risk-and-overtriage::f05",
+      "hems-cost-risk-and-overtriage::f06",
+      "hems-aviation-safety-culture::g:weather_minimums_and_pilot_isolation",
+      "hems-aviation-safety-culture::g:helicopter_shopping_and_declined_missions",
+      "hems-aviation-safety-culture::g:safety_systems_and_regulation",
+      "hems-aviation-safety-culture::f01",
+      "hems-aviation-safety-culture::f02",
+      "hems-aviation-safety-culture::f03",
+      "hems-aviation-safety-culture::f04",
+      "hems-aviation-safety-culture::f05",
+      "hems-aviation-safety-culture::f06",
+      "hems-aviation-safety-culture::f07",
+      "hems-aviation-safety-culture::f08",
+      "hems-aviation-safety-culture::f09",
+      "hems-aviation-safety-culture::f10"
+    ],
+    "dispositions": [
+      {
+        "unit_id": "hems-role-and-benefit-types::g:access_where_ground_cannot",
+        "state": "pass",
+        "draft_sections": [
+          "30-Second Field Summary"
+        ],
+        "claim_ids": [
+          "H01"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "**What will the aircraft change?** Consider flight for difficult or remote access delaying care, faster delivery for time-sensitive treatment, or locally unavailable advanced care."
+      },
+      {
+        "unit_id": "hems-role-and-benefit-types::g:time_as_a_benefit",
+        "state": "pass",
+        "draft_sections": [
+          "30-Second Field Summary"
+        ],
+        "claim_ids": [
+          "H01"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "**What will the aircraft change?** Consider flight for difficult or remote access delaying care, faster delivery for time-sensitive treatment, or locally unavailable advanced care."
+      },
+      {
+        "unit_id": "hems-role-and-benefit-types::g:advanced_care_as_a_benefit",
+        "state": "pass",
+        "draft_sections": [
+          "30-Second Field Summary"
+        ],
+        "claim_ids": [
+          "H01"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "**What will the aircraft change?** Consider flight for difficult or remote access delaying care, faster delivery for time-sensitive treatment, or locally unavailable advanced care."
+      },
+      {
+        "unit_id": "hems-role-and-benefit-types::g:rescue_stabilisation_evacuation_definitive_transport",
+        "state": "pass",
+        "draft_sections": [
+          "Choosing the mission and the destination",
+          "Flight physiology and preparation"
+        ],
+        "claim_ids": [
+          "cx52",
+          "H38",
+          "c20"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "A search, a technical extraction and a hospital transfer are separate tasks. … In mountain multiple trauma, first control life-threatening bleeding as scene safety permits. … In mountain multiple trauma, ICAR recommends transporting the patient with traumatic brain injury by air if doing so saves time to definitive treatment."
+      },
+      {
+        "unit_id": "hems-role-and-benefit-types::f01",
+        "state": "pass",
+        "draft_sections": [
+          "30-Second Field Summary"
+        ],
+        "claim_ids": [
+          "H01"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "**What will the aircraft change?** Consider flight for difficult or remote access delaying care, faster delivery for time-sensitive treatment, or locally unavailable advanced care."
+      },
+      {
+        "unit_id": "hems-role-and-benefit-types::f02",
+        "state": "pass",
+        "draft_sections": [
+          "30-Second Field Summary",
+          "Outcomes, costs and limits of inference"
+        ],
+        "claim_ids": [
+          "H01",
+          "c34",
+          "c35"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "**What will the aircraft change?** Consider flight for difficult or remote access delaying care, faster delivery for time-sensitive treatment, or locally unavailable advanced care. … They cannot establish a universal survival advantage for air transport. Faster response alone also cannot establish a survival effect."
+      },
+      {
+        "unit_id": "hems-role-and-benefit-types::f03",
+        "state": "pass",
+        "draft_sections": [
+          "External loads, alpine rescue and multiple casualties",
+          "Flight physiology and preparation",
+          "Choosing the mission and the destination"
+        ],
+        "claim_ids": [
+          "cx52",
+          "H38",
+          "c20"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "In avalanche or water rescue the aircraft may search, deliver a specialist team, carry equipment or evacuate a casualty. … In mountain multiple trauma, first control life-threatening bleeding as scene safety permits. … In mountain multiple trauma, ICAR recommends transporting the patient with traumatic brain injury by air if doing so saves time to definitive treatment."
+      },
+      {
+        "unit_id": "hems-mission-types::g:scene_and_modified_scene",
+        "state": "pass",
+        "draft_sections": [
+          "Choosing the mission and the destination"
+        ],
+        "claim_ids": [
+          "cx1",
+          "cx2"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "A scene response brings a team to the casualty. A modified scene response may meet a ground unit at an accessible rendezvous."
+      },
+      {
+        "unit_id": "hems-mission-types::g:interfacility_and_specialty_transport",
+        "state": "pass",
+        "draft_sections": [
+          "Choosing the mission and the destination"
+        ],
+        "claim_ids": [
+          "cx2",
+          "cx53"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "An interfacility transfer starts with a patient already under care and, when the purpose is acute escalation, seeks a capability the referring site lacks. Some transfers instead return a stable patient closer to home for continuity or family support. Specialty critical-care transport may be necessary even for a short trip."
+      },
+      {
+        "unit_id": "hems-mission-types::g:sar_and_external_load_missions",
+        "state": "pass",
+        "draft_sections": [
+          "External loads, alpine rescue and multiple casualties"
+        ],
+        "claim_ids": [
+          "cx62"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "A hoist lifts a person or litter to a hovering aircraft. A fixed line can carry a rescuer or patient externally to a transfer site. Short haul carries a patient, a rescuer, or both externally over a short distance."
+      },
+      {
+        "unit_id": "hems-mission-types::g:disaster_and_fixed_wing_missions",
+        "state": "pass",
+        "draft_sections": [
+          "External loads, alpine rescue and multiple casualties"
+        ],
+        "claim_ids": [
+          "cx60",
+          "cx123"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "Destruction of transport infrastructure changes the rescue plan in a disaster. Rotor-wing aircraft can reach places cut off by damaged roads. Fixed-wing aircraft can distribute casualties over longer distances if airports have usable runways and teams can transfer the patients at each end."
+      },
+      {
+        "unit_id": "hems-mission-types::f01",
+        "state": "pass",
+        "draft_sections": [
+          "Choosing the mission and the destination"
+        ],
+        "claim_ids": [
+          "cx1",
+          "cx2"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "A scene response brings a team to the casualty. A modified scene response may meet a ground unit at an accessible rendezvous."
+      },
+      {
+        "unit_id": "hems-mission-types::f02",
+        "state": "pass",
+        "draft_sections": [
+          "Choosing the mission and the destination"
+        ],
+        "claim_ids": [
+          "cx1",
+          "cx2"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "A scene response brings a team to the casualty. A modified scene response may meet a ground unit at an accessible rendezvous."
+      },
+      {
+        "unit_id": "hems-mission-types::f03",
+        "state": "pass",
+        "draft_sections": [
+          "Choosing the mission and the destination"
+        ],
+        "claim_ids": [
+          "cx2",
+          "cx53"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "An interfacility transfer starts with a patient already under care and, when the purpose is acute escalation, seeks a capability the referring site lacks. Some transfers instead return a stable patient closer to home for continuity or family support. Specialty critical-care transport may be necessary even for a short trip."
+      },
+      {
+        "unit_id": "hems-mission-types::f04",
+        "state": "pass",
+        "draft_sections": [
+          "External loads, alpine rescue and multiple casualties"
+        ],
+        "claim_ids": [
+          "cx66",
+          "cx84"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "In avalanche or water rescue the aircraft may search, deliver a specialist team, carry equipment or evacuate a casualty. … Distinguish the request for search capability from the request for a medical transport."
+      },
+      {
+        "unit_id": "hems-mission-types::f05",
+        "state": "pass",
+        "draft_sections": [
+          "External loads, alpine rescue and multiple casualties"
+        ],
+        "claim_ids": [
+          "cx62"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "A hoist lifts a person or litter to a hovering aircraft. A fixed line can carry a rescuer or patient externally to a transfer site. Short haul carries a patient, a rescuer, or both externally over a short distance."
+      },
+      {
+        "unit_id": "hems-mission-types::f06",
+        "state": "pass",
+        "draft_sections": [
+          "External loads, alpine rescue and multiple casualties"
+        ],
+        "claim_ids": [
+          "cx60",
+          "cx123"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "Destruction of transport infrastructure changes the rescue plan in a disaster. Rotor-wing aircraft can reach places cut off by damaged roads. Fixed-wing aircraft can distribute casualties over longer distances if airports have usable runways and teams can transfer the patients at each end."
+      },
+      {
+        "unit_id": "hems-mission-types::f07",
+        "state": "pass",
+        "draft_sections": [
+          "Choosing the mission and the destination"
+        ],
+        "claim_ids": [
+          "cx52",
+          "cx44"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "Fixed-wing transport can cover greater distances, including repatriation, and requires suitable landing facilities. … Determine the actual transfer at each end, including ground vehicles where necessary."
+      },
+      {
+        "unit_id": "hems-mission-types::f08",
+        "state": "pass",
+        "draft_sections": [
+          "Choosing the mission and the destination"
+        ],
+        "claim_ids": [
+          "cx2",
+          "cx53"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "An interfacility transfer starts with a patient already under care and, when the purpose is acute escalation, seeks a capability the referring site lacks. Some transfers instead return a stable patient closer to home for continuity or family support. Specialty critical-care transport may be necessary even for a short trip."
+      },
+      {
+        "unit_id": "hems-mission-types::f09",
+        "state": "pass",
+        "draft_sections": [
+          "Choosing the mission and the destination",
+          "External loads, alpine rescue and multiple casualties"
+        ],
+        "claim_ids": [
+          "cx1",
+          "cx2",
+          "cx52",
+          "cx62",
+          "cx123"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "A scene response brings a team to the casualty. A modified scene response may meet a ground unit at an accessible rendezvous. … An interfacility transfer starts with a patient already under care and, when the purpose is acute escalation, seeks a capability the referring site lacks. … A hoist lifts a person or litter to a hovering aircraft."
+      },
+      {
+        "unit_id": "hems-transport-mode-selection::g:total_mission_time_not_vehicle_speed",
+        "state": "pass",
+        "draft_sections": [
+          "Choosing the mission and the destination"
+        ],
+        "claim_ids": [
+          "cx44"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "Compare the interval to the treatment that matters. Count dispatch, availability, launch, approach to a usable landing site, packaging, ground transfers and destination acceptance. Fast aircraft over a slow chain of transfers can lose to a direct ground trip."
+      },
+      {
+        "unit_id": "hems-transport-mode-selection::g:helicopter_versus_fixed_wing",
+        "state": "pass",
+        "draft_sections": [
+          "Choosing the mission and the destination"
+        ],
+        "claim_ids": [
+          "nx10",
+          "cx46"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "Auerbach describes 200 to 300 miles as an approximate transition between helicopter and fixed-wing transport that depends on local logistics. There is no universal cutoff. Fixed-wing transport can cover greater distances, including repatriation, and requires suitable landing facilities."
+      },
+      {
+        "unit_id": "hems-transport-mode-selection::g:weather_and_environmental_limits",
+        "state": "pass",
+        "draft_sections": [
+          "Aircraft, crew and weather"
+        ],
+        "claim_ids": [
+          "cx6",
+          "cx95"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "A twin-engine helicopter is not thereby an instrument-capable service. Aircraft equipment, pilot qualifications, weather minima, terrain and local authorization determine the operation. Night-vision equipment does not remove terrain or weather limits. A rescue that can reach the patient in daylight may have no safe way out after conditions change."
+      },
+      {
+        "unit_id": "hems-transport-mode-selection::g:when_air_is_impossible_or_inappropriate",
+        "state": "pass",
+        "draft_sections": [
+          "30-Second Field Summary"
+        ],
+        "claim_ids": [
+          "H02",
+          "H04"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "Prefer ground EMS when it can provide the necessary care and timely transport to definitive care. … Ground EMS clinicians on scene can cancel an air response for undue risk to the air crew or aircraft, undue risk to ground crews, or failure to meet any patient-centered air transport goal."
+      },
+      {
+        "unit_id": "hems-transport-mode-selection::f01",
+        "state": "pass",
+        "draft_sections": [
+          "Choosing the mission and the destination"
+        ],
+        "claim_ids": [
+          "cx44"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "Compare the interval to the treatment that matters. Count dispatch, availability, launch, approach to a usable landing site, packaging, ground transfers and destination acceptance. Fast aircraft over a slow chain of transfers can lose to a direct ground trip."
+      },
+      {
+        "unit_id": "hems-transport-mode-selection::f02",
+        "state": "pass",
+        "draft_sections": [
+          "Choosing the mission and the destination"
+        ],
+        "claim_ids": [
+          "cx44"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "Compare the interval to the treatment that matters. Count dispatch, availability, launch, approach to a usable landing site, packaging, ground transfers and destination acceptance. Fast aircraft over a slow chain of transfers can lose to a direct ground trip."
+      },
+      {
+        "unit_id": "hems-transport-mode-selection::f03",
+        "state": "pass",
+        "draft_sections": [
+          "Choosing the mission and the destination"
+        ],
+        "claim_ids": [
+          "nx10",
+          "cx46"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "Auerbach describes 200 to 300 miles as an approximate transition between helicopter and fixed-wing transport that depends on local logistics. There is no universal cutoff. Fixed-wing transport can cover greater distances, including repatriation, and requires suitable landing facilities."
+      },
+      {
+        "unit_id": "hems-transport-mode-selection::f04",
+        "state": "pass",
+        "draft_sections": [
+          "Choosing the mission and the destination"
+        ],
+        "claim_ids": [
+          "cx3",
+          "cx44"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "If the landing site is closed and a staffed ground unit is already leaving for the same center, compare the revised times. … Count dispatch, availability, launch, approach to a usable landing site, packaging, ground transfers and destination acceptance."
+      },
+      {
+        "unit_id": "hems-transport-mode-selection::f05",
+        "state": "pass",
+        "draft_sections": [
+          "Choosing the mission and the destination"
+        ],
+        "claim_ids": [
+          "cx3",
+          "cx44"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "If the landing site is closed and a staffed ground unit is already leaving for the same center, compare the revised times. … Count dispatch, availability, launch, approach to a usable landing site, packaging, ground transfers and destination acceptance."
+      },
+      {
+        "unit_id": "hems-transport-mode-selection::f06",
+        "state": "pass",
+        "draft_sections": [
+          "Choosing the mission and the destination"
+        ],
+        "claim_ids": [
+          "cx44",
+          "cx45"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "Fixed-wing transport can cover greater distances, including repatriation, and requires suitable landing facilities. Determine the actual transfer at each end, including ground vehicles where necessary. Some hospitals have a runway."
+      },
+      {
+        "unit_id": "hems-transport-mode-selection::f07",
+        "state": "pass",
+        "draft_sections": [
+          "Choosing the mission and the destination"
+        ],
+        "claim_ids": [
+          "cx44",
+          "cx45"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "Fixed-wing transport can cover greater distances, including repatriation, and requires suitable landing facilities. Determine the actual transfer at each end, including ground vehicles where necessary. Some hospitals have a runway."
+      },
+      {
+        "unit_id": "hems-transport-mode-selection::f08",
+        "state": "pass",
+        "draft_sections": [
+          "Aircraft, crew and weather"
+        ],
+        "claim_ids": [
+          "cx6",
+          "cx95"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "A twin-engine helicopter is not thereby an instrument-capable service. Aircraft equipment, pilot qualifications, weather minima, terrain and local authorization determine the operation. Night-vision equipment does not remove terrain or weather limits. A rescue that can reach the patient in daylight may have no safe way out after conditions change."
+      },
+      {
+        "unit_id": "hems-transport-mode-selection::f09",
+        "state": "pass",
+        "draft_sections": [
+          "Aircraft, crew and weather"
+        ],
+        "claim_ids": [
+          "cx6",
+          "cx95"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "A twin-engine helicopter is not thereby an instrument-capable service. Aircraft equipment, pilot qualifications, weather minima, terrain and local authorization determine the operation. Night-vision equipment does not remove terrain or weather limits. A rescue that can reach the patient in daylight may have no safe way out after conditions change."
+      },
+      {
+        "unit_id": "hems-transport-mode-selection::f10",
+        "state": "pass",
+        "draft_sections": [
+          "Aircraft, crew and weather"
+        ],
+        "claim_ids": [
+          "cx99",
+          "cx101"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "In thin air, the hover ceiling can limit access to a site that is still within the aircraft’s range. Ground that looks reachable on a map may be above the altitude at which this aircraft can hover at its present weight. Weight, wind, terrain and the climb out all matter. Additional personnel, oxygen, batteries and rescue equipment consume payload."
+      },
+      {
+        "unit_id": "hems-transport-mode-selection::f11",
+        "state": "pass",
+        "draft_sections": [
+          "30-Second Field Summary",
+          "Choosing the mission and the destination"
+        ],
+        "claim_ids": [
+          "c20"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "**What will the aircraft change?** Consider flight for difficult or remote access delaying care, faster delivery for time-sensitive treatment, or locally unavailable advanced care. … In mountain multiple trauma, ICAR recommends transporting the patient with traumatic brain injury by air if doing so saves time to definitive treatment."
+      },
+      {
+        "unit_id": "hems-transport-mode-selection::f12",
+        "state": "pass",
+        "draft_sections": [
+          "Aircraft, crew and weather",
+          "Flight physiology and preparation",
+          "Choosing the mission and the destination"
+        ],
+        "claim_ids": [
+          "cx52",
+          "c21"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "A rescue technician with winch experience may reach a casualty whom a medically advanced transfer team cannot. … the crew may choose an additional IV line. … a capable trauma center sooner."
+      },
+      {
+        "unit_id": "hems-transport-mode-selection::f13",
+        "state": "pass",
+        "draft_sections": [
+          "Landing zone, communication and loading",
+          "Flight physiology and preparation"
+        ],
+        "claim_ids": [
+          "cx27",
+          "cx45"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "The pilot determines suitability and may decline, divert or choose a different site. … If essential care cannot safely be given in the cabin, the crew may need to land or divert."
+      },
+      {
+        "unit_id": "hems-transport-mode-selection::f14",
+        "state": "pass",
+        "draft_sections": [
+          "Choosing the mission and the destination"
+        ],
+        "claim_ids": [
+          "cx44"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "Compare the interval to the treatment that matters. Count dispatch, availability, launch, approach to a usable landing site, packaging, ground transfers and destination acceptance. Fast aircraft over a slow chain of transfers can lose to a direct ground trip."
+      },
+      {
+        "unit_id": "hems-transport-mode-selection::f15",
+        "state": "pass",
+        "draft_sections": [
+          "30-Second Field Summary"
+        ],
+        "claim_ids": [
+          "H02",
+          "H04"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "Prefer ground EMS when it can provide the necessary care and timely transport to definitive care. … Ground EMS clinicians on scene can cancel an air response for undue risk to the air crew or aircraft, undue risk to ground crews, or failure to meet any patient-centered air transport goal."
+      },
+      {
+        "unit_id": "hems-transport-mode-selection::f16",
+        "state": "pass",
+        "draft_sections": [
+          "Choosing the mission and the destination"
+        ],
+        "claim_ids": [
+          "nx10",
+          "cx46"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "Auerbach describes 200 to 300 miles as an approximate transition between helicopter and fixed-wing transport that depends on local logistics. There is no universal cutoff. Fixed-wing transport can cover greater distances, including repatriation, and requires suitable landing facilities."
+      },
+      {
+        "unit_id": "hems-helicopter-performance-principles::g:lift_altitude_and_temperature",
+        "state": "pass",
+        "draft_sections": [
+          "Aircraft, crew and weather"
+        ],
+        "claim_ids": [
+          "cx10",
+          "cx100"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "Vertical flight and hovering need substantial power. Near the surface, ground effect can reduce the power required. A helicopter able to hover there may be unable to sustain a free hover away from the ground. Hot air and high elevation both reduce air density."
+      },
+      {
+        "unit_id": "hems-helicopter-performance-principles::g:payload_fuel_and_weight",
+        "state": "pass",
+        "draft_sections": [
+          "Aircraft, crew and weather"
+        ],
+        "claim_ids": [
+          "cx101"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "More fuel extends range while reducing available payload. … Additional personnel, oxygen, batteries and rescue equipment consume payload."
+      },
+      {
+        "unit_id": "hems-helicopter-performance-principles::g:specifications_are_not_capability",
+        "state": "pass",
+        "draft_sections": [
+          "Aircraft, crew and weather"
+        ],
+        "claim_ids": [
+          "cx99",
+          "cx101"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "The pilot determines which flight profile, load and landing site are safe. A clinician cannot infer hover capability from the aircraft model alone."
+      },
+      {
+        "unit_id": "hems-helicopter-performance-principles::g:engines_instrument_capability_and_pilots",
+        "state": "pass",
+        "draft_sections": [
+          "Aircraft, crew and weather"
+        ],
+        "claim_ids": [
+          "cx6",
+          "cx7"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "A twin-engine helicopter is not thereby an instrument-capable service. Aircraft equipment, pilot qualifications, weather minima, terrain and local authorization determine the operation."
+      },
+      {
+        "unit_id": "hems-helicopter-performance-principles::f01",
+        "state": "pass",
+        "draft_sections": [
+          "Aircraft, crew and weather"
+        ],
+        "claim_ids": [
+          "cx10",
+          "cx100"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "Vertical flight and hovering need substantial power. Near the surface, ground effect can reduce the power required. A helicopter able to hover there may be unable to sustain a free hover away from the ground. Hot air and high elevation both reduce air density."
+      },
+      {
+        "unit_id": "hems-helicopter-performance-principles::f02",
+        "state": "pass",
+        "draft_sections": [
+          "Aircraft, crew and weather"
+        ],
+        "claim_ids": [
+          "cx10",
+          "cx100"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "Vertical flight and hovering need substantial power. Near the surface, ground effect can reduce the power required. A helicopter able to hover there may be unable to sustain a free hover away from the ground. Hot air and high elevation both reduce air density."
+      },
+      {
+        "unit_id": "hems-helicopter-performance-principles::f03",
+        "state": "pass",
+        "draft_sections": [
+          "Aircraft, crew and weather"
+        ],
+        "claim_ids": [
+          "cx10",
+          "cx101"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "Hot air and high elevation both reduce air density. … In thin air, the hover ceiling can limit access to a site that is still within the aircraft’s range."
+      },
+      {
+        "unit_id": "hems-helicopter-performance-principles::f04",
+        "state": "pass",
+        "draft_sections": [
+          "Aircraft, crew and weather"
+        ],
+        "claim_ids": [
+          "cx101"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "More fuel extends range while reducing available payload. … Additional personnel, oxygen, batteries and rescue equipment consume payload."
+      },
+      {
+        "unit_id": "hems-helicopter-performance-principles::f05",
+        "state": "pass",
+        "draft_sections": [
+          "Aircraft, crew and weather"
+        ],
+        "claim_ids": [
+          "cx11"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "Loading or moving equipment changes the center of gravity. Coordinate repositioning with the pilot."
+      },
+      {
+        "unit_id": "hems-helicopter-performance-principles::f06",
+        "state": "pass",
+        "draft_sections": [
+          "Aircraft, crew and weather"
+        ],
+        "claim_ids": [
+          "cx101"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "In thin air, the hover ceiling can limit access to a site that is still within the aircraft’s range. Ground that looks reachable on a map may be above the altitude at which this aircraft can hover at its present weight."
+      },
+      {
+        "unit_id": "hems-helicopter-performance-principles::f07",
+        "state": "pass",
+        "draft_sections": [
+          "Aircraft, crew and weather"
+        ],
+        "claim_ids": [
+          "cx99",
+          "cx95"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "Weight, wind, terrain and the climb out all matter. … A rescue that can reach the patient in daylight may have no safe way out after conditions change."
+      },
+      {
+        "unit_id": "hems-helicopter-performance-principles::f08",
+        "state": "pass",
+        "draft_sections": [
+          "Aircraft, crew and weather"
+        ],
+        "claim_ids": [
+          "cx99",
+          "cx101"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "The pilot determines which flight profile, load and landing site are safe. A clinician cannot infer hover capability from the aircraft model alone."
+      },
+      {
+        "unit_id": "hems-crew-capability-and-oversight::g:crew_configurations",
+        "state": "pass",
+        "draft_sections": [
+          "Aircraft, crew and weather"
+        ],
+        "claim_ids": [
+          "cx52",
+          "cx53"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "A nurse–paramedic team, a physician-staffed service and a specialty pediatric team do not necessarily bring the same interventions."
+      },
+      {
+        "unit_id": "hems-crew-capability-and-oversight::g:capability_over_title",
+        "state": "pass",
+        "draft_sections": [
+          "Aircraft, crew and weather"
+        ],
+        "claim_ids": [
+          "cx52",
+          "cx54"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "A nurse–paramedic team, a physician-staffed service and a specialty pediatric team do not necessarily bring the same interventions. Verify available skills and equipment for an advanced airway, ventilation, blood, ultrasound or neonatal support. A rescue technician with winch experience may reach a casualty whom a medically advanced transfer team cannot."
+      },
+      {
+        "unit_id": "hems-crew-capability-and-oversight::g:medical_oversight",
+        "state": "pass",
+        "draft_sections": [
+          "Aircraft, crew and weather"
+        ],
+        "claim_ids": [
+          "cx51"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "Direct medical control supplies advice during transport. Indirect direction includes protocols, education and quality review."
+      },
+      {
+        "unit_id": "hems-crew-capability-and-oversight::g:physician_staffing_evidence",
+        "state": "pass",
+        "draft_sections": [
+          "Aircraft, crew and weather"
+        ],
+        "claim_ids": [
+          "H44"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "A systematic review of severe trauma found lower mortality overall in groups managed by EMS teams with a physician. The association was not statistically significant when the analysis was restricted to comparable modes of transport. This result cannot establish that adding a physician to a particular flight causes better survival."
+      },
+      {
+        "unit_id": "hems-crew-capability-and-oversight::f01",
+        "state": "pass",
+        "draft_sections": [
+          "Aircraft, crew and weather"
+        ],
+        "claim_ids": [
+          "cx52",
+          "cx53"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "A nurse–paramedic team, a physician-staffed service and a specialty pediatric team do not necessarily bring the same interventions."
+      },
+      {
+        "unit_id": "hems-crew-capability-and-oversight::f02",
+        "state": "pass",
+        "draft_sections": [
+          "Aircraft, crew and weather"
+        ],
+        "claim_ids": [
+          "cx52",
+          "cx53"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "A nurse–paramedic team, a physician-staffed service and a specialty pediatric team do not necessarily bring the same interventions."
+      },
+      {
+        "unit_id": "hems-crew-capability-and-oversight::f03",
+        "state": "pass",
+        "draft_sections": [
+          "Aircraft, crew and weather"
+        ],
+        "claim_ids": [
+          "cx52",
+          "cx53"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "A nurse–paramedic team, a physician-staffed service and a specialty pediatric team do not necessarily bring the same interventions."
+      },
+      {
+        "unit_id": "hems-crew-capability-and-oversight::f04",
+        "state": "pass",
+        "draft_sections": [
+          "Aircraft, crew and weather"
+        ],
+        "claim_ids": [
+          "cx52",
+          "cx54"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "A nurse–paramedic team, a physician-staffed service and a specialty pediatric team do not necessarily bring the same interventions. Verify available skills and equipment for an advanced airway, ventilation, blood, ultrasound or neonatal support. A rescue technician with winch experience may reach a casualty whom a medically advanced transfer team cannot."
+      },
+      {
+        "unit_id": "hems-crew-capability-and-oversight::f05",
+        "state": "pass",
+        "draft_sections": [
+          "Aircraft, crew and weather",
+          "External loads, alpine rescue and multiple casualties"
+        ],
+        "claim_ids": [
+          "cx52",
+          "cx66"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "A rescue technician with winch experience may reach a casualty whom a medically advanced transfer team cannot. … Both hoist and external carriage require a trained, integrated aviation and rescue team with suitable equipment and recurrent practice. Ordinary air ambulance availability does not establish that capability."
+      },
+      {
+        "unit_id": "hems-crew-capability-and-oversight::f06",
+        "state": "pass",
+        "draft_sections": [
+          "Aircraft, crew and weather"
+        ],
+        "claim_ids": [
+          "cx51"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "Direct medical control supplies advice during transport. Indirect direction includes protocols, education and quality review."
+      },
+      {
+        "unit_id": "hems-crew-capability-and-oversight::f07",
+        "state": "pass",
+        "draft_sections": [
+          "Aircraft, crew and weather",
+          "External loads, alpine rescue and multiple casualties"
+        ],
+        "claim_ids": [
+          "cx52",
+          "cx66"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "A rescue technician with winch experience may reach a casualty whom a medically advanced transfer team cannot. … Both hoist and external carriage require a trained, integrated aviation and rescue team with suitable equipment and recurrent practice. Ordinary air ambulance availability does not establish that capability."
+      },
+      {
+        "unit_id": "hems-crew-capability-and-oversight::f08",
+        "state": "pass",
+        "draft_sections": [
+          "Aircraft, crew and weather"
+        ],
+        "claim_ids": [
+          "cx52",
+          "cx54"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "A nurse–paramedic team, a physician-staffed service and a specialty pediatric team do not necessarily bring the same interventions. Verify available skills and equipment for an advanced airway, ventilation, blood, ultrasound or neonatal support. A rescue technician with winch experience may reach a casualty whom a medically advanced transfer team cannot."
+      },
+      {
+        "unit_id": "hems-crew-capability-and-oversight::f09",
+        "state": "pass",
+        "draft_sections": [
+          "Aircraft, crew and weather"
+        ],
+        "claim_ids": [
+          "cx52",
+          "c5"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "Verify available skills and equipment for an advanced airway, ventilation, blood, ultrasound or neonatal support."
+      },
+      {
+        "unit_id": "hems-crew-capability-and-oversight::f10",
+        "state": "pass",
+        "draft_sections": [
+          "Aircraft, crew and weather"
+        ],
+        "claim_ids": [
+          "cx52",
+          "c5"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "Verify available skills and equipment for an advanced airway, ventilation, blood, ultrasound or neonatal support."
+      },
+      {
+        "unit_id": "hems-crew-capability-and-oversight::f11",
+        "state": "pass",
+        "draft_sections": [
+          "Aircraft, crew and weather"
+        ],
+        "claim_ids": [
+          "cx52",
+          "c5"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "Verify available skills and equipment for an advanced airway, ventilation, blood, ultrasound or neonatal support."
+      },
+      {
+        "unit_id": "hems-crew-capability-and-oversight::f12",
+        "state": "pass",
+        "draft_sections": [
+          "Aircraft, crew and weather"
+        ],
+        "claim_ids": [
+          "cx52",
+          "c5"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "Verify available skills and equipment for an advanced airway, ventilation, blood, ultrasound or neonatal support."
+      },
+      {
+        "unit_id": "hems-crew-capability-and-oversight::f13",
+        "state": "pass",
+        "draft_sections": [
+          "Choosing the mission and the destination",
+          "Aircraft, crew and weather"
+        ],
+        "claim_ids": [
+          "cx53"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "Specialty critical-care transport may be necessary even for a short trip. … A nurse–paramedic team, a physician-staffed service and a specialty pediatric team do not necessarily bring the same interventions. Verify available skills and equipment for an advanced airway, ventilation, blood, ultrasound or neonatal support."
+      },
+      {
+        "unit_id": "hems-crew-capability-and-oversight::f14",
+        "state": "pass",
+        "draft_sections": [
+          "Choosing the mission and the destination",
+          "Aircraft, crew and weather"
+        ],
+        "claim_ids": [
+          "cx53"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "Specialty critical-care transport may be necessary even for a short trip. … A nurse–paramedic team, a physician-staffed service and a specialty pediatric team do not necessarily bring the same interventions. Verify available skills and equipment for an advanced airway, ventilation, blood, ultrasound or neonatal support."
+      },
+      {
+        "unit_id": "hems-crew-capability-and-oversight::f15",
+        "state": "pass",
+        "draft_sections": [
+          "Aircraft, crew and weather"
+        ],
+        "claim_ids": [
+          "cx52",
+          "cx54"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "A nurse–paramedic team, a physician-staffed service and a specialty pediatric team do not necessarily bring the same interventions. Verify available skills and equipment for an advanced airway, ventilation, blood, ultrasound or neonatal support. A rescue technician with winch experience may reach a casualty whom a medically advanced transfer team cannot."
+      },
+      {
+        "unit_id": "hems-crew-capability-and-oversight::f16",
+        "state": "pass",
+        "draft_sections": [
+          "Aircraft, crew and weather"
+        ],
+        "claim_ids": [
+          "cx52",
+          "cx54"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "A nurse–paramedic team, a physician-staffed service and a specialty pediatric team do not necessarily bring the same interventions. Verify available skills and equipment for an advanced airway, ventilation, blood, ultrasound or neonatal support. A rescue technician with winch experience may reach a casualty whom a medically advanced transfer team cannot."
+      },
+      {
+        "unit_id": "hems-flight-physiology::g:barometric_pressure_and_hypoxia",
+        "state": "pass",
+        "draft_sections": [
+          "Flight physiology and preparation"
+        ],
+        "claim_ids": [
+          "cx43"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "As ambient pressure falls, the partial pressure of inspired oxygen falls and trapped gas can expand. … A healthy crew member and a patient with poor reserve may tolerate the same flight differently."
+      },
+      {
+        "unit_id": "hems-flight-physiology::g:boyles_law_and_gas_expansion",
+        "state": "pass",
+        "draft_sections": [
+          "Flight physiology and preparation"
+        ],
+        "claim_ids": [
+          "cx42",
+          "c37"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "As ambient pressure falls, the partial pressure of inspired oxygen falls and trapped gas can expand. … An air-filled tracheal tube cuff may rise in pressure during ascent."
+      },
+      {
+        "unit_id": "hems-flight-physiology::g:devices_cuffs_and_equipment",
+        "state": "pass",
+        "draft_sections": [
+          "Flight physiology and preparation"
+        ],
+        "claim_ids": [
+          "c37"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "An air-filled tracheal tube cuff may rise in pressure during ascent. A patient study recommends routine in-flight cuff-pressure monitoring."
+      },
+      {
+        "unit_id": "hems-flight-physiology::g:pressurised_versus_unpressurised_cabin",
+        "state": "pass",
+        "draft_sections": [
+          "Flight physiology and preparation"
+        ],
+        "claim_ids": [
+          "cx72"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "An unpressurized helicopter follows the ambient pressure along its route. A pressurized fixed-wing cabin can still expose a patient to a cabin altitude above sea level."
+      },
+      {
+        "unit_id": "hems-flight-physiology::g:temperature_humidity_and_dissolved_gas",
+        "state": "pass",
+        "draft_sections": [
+          "Flight physiology and preparation"
+        ],
+        "claim_ids": [
+          "cx43",
+          "H24"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "Low cabin humidity can thicken airway secretions. Low ambient temperature increases heat loss and the need for thermal protection. After a dive, a further fall in ambient pressure can allow dissolved gas to form bubbles and cause decompression sickness."
+      },
+      {
+        "unit_id": "hems-flight-physiology::f01",
+        "state": "pass",
+        "draft_sections": [
+          "Flight physiology and preparation"
+        ],
+        "claim_ids": [
+          "cx43"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "As ambient pressure falls, the partial pressure of inspired oxygen falls and trapped gas can expand. … A healthy crew member and a patient with poor reserve may tolerate the same flight differently."
+      },
+      {
+        "unit_id": "hems-flight-physiology::f02",
+        "state": "pass",
+        "draft_sections": [
+          "Flight physiology and preparation"
+        ],
+        "claim_ids": [
+          "cx42",
+          "c37"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "As ambient pressure falls, the partial pressure of inspired oxygen falls and trapped gas can expand. … An air-filled tracheal tube cuff may rise in pressure during ascent."
+      },
+      {
+        "unit_id": "hems-flight-physiology::f03",
+        "state": "pass",
+        "draft_sections": [
+          "Flight physiology and preparation"
+        ],
+        "claim_ids": [
+          "cx20",
+          "cx26"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "Low ambient temperature increases heat loss and the need for thermal protection."
+      },
+      {
+        "unit_id": "hems-flight-physiology::f04",
+        "state": "pass",
+        "draft_sections": [
+          "Flight physiology and preparation"
+        ],
+        "claim_ids": [
+          "cx43",
+          "H24"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "Low cabin humidity can thicken airway secretions. Low ambient temperature increases heat loss and the need for thermal protection. After a dive, a further fall in ambient pressure can allow dissolved gas to form bubbles and cause decompression sickness."
+      },
+      {
+        "unit_id": "hems-flight-physiology::f05",
+        "state": "pass",
+        "draft_sections": [
+          "Flight physiology and preparation"
+        ],
+        "claim_ids": [
+          "cx72"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "An unpressurized helicopter follows the ambient pressure along its route. A pressurized fixed-wing cabin can still expose a patient to a cabin altitude above sea level."
+      },
+      {
+        "unit_id": "hems-flight-physiology::f06",
+        "state": "pass",
+        "draft_sections": [
+          "Flight physiology and preparation"
+        ],
+        "claim_ids": [
+          "cx42",
+          "cx43",
+          "H24",
+          "c37"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "As ambient pressure falls, the partial pressure of inspired oxygen falls and trapped gas can expand. … After a dive, a further fall in ambient pressure can allow dissolved gas to form bubbles and cause decompression sickness. … An air-filled tracheal tube cuff may rise in pressure during ascent."
+      },
+      {
+        "unit_id": "hems-pneumothorax-before-flight::g:expansion_magnitude_at_flight_altitude",
+        "state": "pass",
+        "draft_sections": [
+          "Flight physiology and preparation"
+        ],
+        "claim_ids": [
+          "nx1"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "An artificial pneumothorax and two balloon models were flown to 5,000 feet above ground. Across the three models the measured volume increases ranged from 12.7% to 16.2% relative to ground conditions. That observation does not predict which individual will develop tension physiology."
+      },
+      {
+        "unit_id": "hems-pneumothorax-before-flight::g:decompression_before_flight_and_its_conditions",
+        "state": "pass",
+        "draft_sections": [
+          "Flight physiology and preparation"
+        ],
+        "claim_ids": [
+          "H12",
+          "H13",
+          "H25"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "For pneumothorax, Auerbach calls preflight thoracostomy the rule for fixed-wing cabin exposure or positive-pressure ventilation. … For an early, small, stable pneumothorax without positive-pressure ventilation, Auerbach allows helicopter transfer with close monitoring and a skilled crew able to intervene."
+      },
+      {
+        "unit_id": "hems-pneumothorax-before-flight::g:monitored_transport_alternative",
+        "state": "pass",
+        "draft_sections": [
+          "Flight physiology and preparation"
+        ],
+        "claim_ids": [
+          "H13",
+          "H25"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "For a suspected pneumothorax on a long evacuation with minimally trained crew, Auerbach advises thoracostomy before transport. For an early, small, stable pneumothorax without positive-pressure ventilation, Auerbach allows helicopter transfer with close monitoring and a skilled crew able to intervene."
+      },
+      {
+        "unit_id": "hems-pneumothorax-before-flight::f01",
+        "state": "pass",
+        "draft_sections": [
+          "Flight physiology and preparation"
+        ],
+        "claim_ids": [
+          "nx1"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "An artificial pneumothorax and two balloon models were flown to 5,000 feet above ground. Across the three models the measured volume increases ranged from 12.7% to 16.2% relative to ground conditions. That observation does not predict which individual will develop tension physiology."
+      },
+      {
+        "unit_id": "hems-pneumothorax-before-flight::f02",
+        "state": "pass",
+        "draft_sections": [
+          "Flight physiology and preparation"
+        ],
+        "claim_ids": [
+          "H12",
+          "H13",
+          "H25"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "For pneumothorax, Auerbach calls preflight thoracostomy the rule for fixed-wing cabin exposure or positive-pressure ventilation. … For an early, small, stable pneumothorax without positive-pressure ventilation, Auerbach allows helicopter transfer with close monitoring and a skilled crew able to intervene."
+      },
+      {
+        "unit_id": "hems-pneumothorax-before-flight::f03",
+        "state": "pass",
+        "draft_sections": [
+          "Flight physiology and preparation"
+        ],
+        "claim_ids": [
+          "H12",
+          "H13",
+          "H25"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "For pneumothorax, Auerbach calls preflight thoracostomy the rule for fixed-wing cabin exposure or positive-pressure ventilation. … For an early, small, stable pneumothorax without positive-pressure ventilation, Auerbach allows helicopter transfer with close monitoring and a skilled crew able to intervene."
+      },
+      {
+        "unit_id": "hems-pneumothorax-before-flight::f04",
+        "state": "pass",
+        "draft_sections": [
+          "Flight physiology and preparation"
+        ],
+        "claim_ids": [
+          "H13",
+          "H25"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "For a suspected pneumothorax on a long evacuation with minimally trained crew, Auerbach advises thoracostomy before transport. For an early, small, stable pneumothorax without positive-pressure ventilation, Auerbach allows helicopter transfer with close monitoring and a skilled crew able to intervene."
+      },
+      {
+        "unit_id": "hems-pneumothorax-before-flight::f05",
+        "state": "pass",
+        "draft_sections": [
+          "Flight physiology and preparation"
+        ],
+        "claim_ids": [
+          "c28",
+          "H11",
+          "H12",
+          "H13",
+          "H14",
+          "H25"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "NAEMSP advises against routine decompression of a simple traumatic pneumothorax solely for air transport in most circumstances. … preflight thoracostomy the rule for fixed-wing cabin exposure or positive-pressure ventilation … Auerbach allows helicopter transfer with close monitoring and a skilled crew able to intervene."
+      },
+      {
+        "unit_id": "hems-pneumothorax-before-flight::f06",
+        "state": "pass",
+        "draft_sections": [
+          "Flight physiology and preparation"
+        ],
+        "claim_ids": [
+          "c28",
+          "H11",
+          "H12",
+          "H13",
+          "H14",
+          "H25"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "NAEMSP advises against routine decompression of a simple traumatic pneumothorax solely for air transport in most circumstances. … preflight thoracostomy the rule for fixed-wing cabin exposure or positive-pressure ventilation … Auerbach allows helicopter transfer with close monitoring and a skilled crew able to intervene."
+      },
+      {
+        "unit_id": "hems-preflight-preparation::g:airway_ventilation_and_oxygen_reserve",
+        "state": "pass",
+        "draft_sections": [
+          "Flight physiology and preparation"
+        ],
+        "claim_ids": [
+          "H08"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "Communicate anticipated oxygen flow at the initial request so the crew can plan supply against the projected duration and route. Confirm the plan before loading."
+      },
+      {
+        "unit_id": "hems-preflight-preparation::g:haemorrhage_access_analgesia_and_sedation",
+        "state": "pass",
+        "draft_sections": [
+          "Flight physiology and preparation"
+        ],
+        "claim_ids": [
+          "H38",
+          "H40",
+          "cx17",
+          "cx20"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "first control life-threatening bleeding as scene safety permits … ICAR recommends at least one large-bore IV … give ordered medications as appropriate and assess ventilation and sedation needs."
+      },
+      {
+        "unit_id": "hems-preflight-preparation::g:packaging_lines_temperature_and_power",
+        "state": "pass",
+        "draft_sections": [
+          "Flight physiology and preparation",
+          "Aircraft, crew and weather"
+        ],
+        "claim_ids": [
+          "cx121",
+          "cx20",
+          "cx116"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "Secure existing lines, tubes and drains to prevent traction during transfers. … Address hypothermia and provide indicated analgesia and injury immobilization as the patient’s needs, access and scene safety permit. … Check battery endurance through loading, flight and handoff. Arizona requires backup electrical supply for life-support equipment under its air-ambulance standards."
+      },
+      {
+        "unit_id": "hems-preflight-preparation::g:do_it_before_loading",
+        "state": "pass",
+        "draft_sections": [
+          "Flight physiology and preparation"
+        ],
+        "claim_ids": [
+          "cx27"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "Secure existing airway devices and lines before loading when safe. … Plan a difficult procedure on the ground when clinically feasible, weighing its urgency against delay to definitive care."
+      },
+      {
+        "unit_id": "hems-preflight-preparation::f01",
+        "state": "pass",
+        "draft_sections": [
+          "Flight physiology and preparation"
+        ],
+        "claim_ids": [
+          "H09",
+          "H38"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "Assess airway patency and ventilation and provide lifesaving airway or breathing support before other preparation. … Secure existing airway devices and lines before loading when safe."
+      },
+      {
+        "unit_id": "hems-preflight-preparation::f02",
+        "state": "pass",
+        "draft_sections": [
+          "Flight physiology and preparation"
+        ],
+        "claim_ids": [
+          "H09",
+          "H38"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "Assess airway patency and ventilation and provide lifesaving airway or breathing support before other preparation. … Secure existing airway devices and lines before loading when safe."
+      },
+      {
+        "unit_id": "hems-preflight-preparation::f03",
+        "state": "pass",
+        "draft_sections": [
+          "Flight physiology and preparation"
+        ],
+        "claim_ids": [
+          "H08"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "Communicate anticipated oxygen flow at the initial request so the crew can plan supply against the projected duration and route. Confirm the plan before loading."
+      },
+      {
+        "unit_id": "hems-preflight-preparation::f04",
+        "state": "pass",
+        "draft_sections": [
+          "Flight physiology and preparation"
+        ],
+        "claim_ids": [
+          "H38"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "In mountain multiple trauma, first control life-threatening bleeding as scene safety permits."
+      },
+      {
+        "unit_id": "hems-preflight-preparation::f05",
+        "state": "pass",
+        "draft_sections": [
+          "Flight physiology and preparation"
+        ],
+        "claim_ids": [
+          "H10",
+          "H12",
+          "H13"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "For pneumothorax, Auerbach calls preflight thoracostomy the rule for fixed-wing cabin exposure or positive-pressure ventilation. … For an early, small, stable pneumothorax without positive-pressure ventilation, Auerbach allows helicopter transfer with close monitoring and a skilled crew able to intervene."
+      },
+      {
+        "unit_id": "hems-preflight-preparation::f06",
+        "state": "pass",
+        "draft_sections": [
+          "Flight physiology and preparation"
+        ],
+        "claim_ids": [
+          "H40",
+          "H41"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "For mountain multiple trauma requiring fluid administration, ICAR recommends at least one large-bore IV. If IV access remains impossible after three attempts and fluid and drug administration are required, establish intraosseous access. [@doi-10-1186-s13049-020-00790-1-abstract-recommendations] For a long flight with limited in-cabin access, the crew may choose an additional IV line."
+      },
+      {
+        "unit_id": "hems-preflight-preparation::f07",
+        "state": "pass",
+        "draft_sections": [
+          "Flight physiology and preparation"
+        ],
+        "claim_ids": [
+          "cx17",
+          "cx20",
+          "H39"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "provide indicated analgesia and injury immobilization … In hospital preparation for transfer, give ordered medications as appropriate and assess ventilation and sedation needs."
+      },
+      {
+        "unit_id": "hems-preflight-preparation::f08",
+        "state": "pass",
+        "draft_sections": [
+          "Flight physiology and preparation"
+        ],
+        "claim_ids": [
+          "cx17",
+          "cx20"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "Address hypothermia and provide indicated analgesia and injury immobilization as the patient’s needs, access and scene safety permit."
+      },
+      {
+        "unit_id": "hems-preflight-preparation::f09",
+        "state": "pass",
+        "draft_sections": [
+          "Flight physiology and preparation"
+        ],
+        "claim_ids": [
+          "cx17",
+          "cx20"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "Low ambient temperature increases heat loss and the need for thermal protection. … Address hypothermia and provide indicated analgesia and injury immobilization as the patient’s needs, access and scene safety permit."
+      },
+      {
+        "unit_id": "hems-preflight-preparation::f10",
+        "state": "pass",
+        "draft_sections": [
+          "Flight physiology and preparation"
+        ],
+        "claim_ids": [
+          "cx17"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "In hospital preparation for transfer, give ordered medications as appropriate and assess ventilation and sedation needs."
+      },
+      {
+        "unit_id": "hems-preflight-preparation::f11",
+        "state": "pass",
+        "draft_sections": [
+          "Flight physiology and preparation"
+        ],
+        "claim_ids": [
+          "cx18",
+          "cx121"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "Secure existing lines, tubes and drains to prevent traction during transfers."
+      },
+      {
+        "unit_id": "hems-preflight-preparation::f12",
+        "state": "pass",
+        "draft_sections": [
+          "Flight physiology and preparation"
+        ],
+        "claim_ids": [
+          "cx18",
+          "cx121"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "Secure existing lines, tubes and drains to prevent traction during transfers."
+      },
+      {
+        "unit_id": "hems-preflight-preparation::f13",
+        "state": "pass",
+        "draft_sections": [
+          "Aircraft, crew and weather"
+        ],
+        "claim_ids": [
+          "cx116"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "Confirm power, oxygen duration, access to the patient and the receiving destination during the handoff. Check battery endurance through loading, flight and handoff. Arizona requires backup electrical supply for life-support equipment under its air-ambulance standards."
+      },
+      {
+        "unit_id": "hems-preflight-preparation::f14",
+        "state": "pass",
+        "draft_sections": [
+          "Flight physiology and preparation"
+        ],
+        "claim_ids": [
+          "H13",
+          "cx27"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "For an early, small, stable pneumothorax without positive-pressure ventilation, Auerbach allows helicopter transfer with close monitoring and a skilled crew able to intervene. A rotor-wing observational series included some patients already decompressed by needle, and some deteriorated. … If essential care cannot safely be given in the cabin, the crew may need to land or divert."
+      },
+      {
+        "unit_id": "hems-preflight-preparation::f15",
+        "state": "pass",
+        "draft_sections": [
+          "Flight physiology and preparation"
+        ],
+        "claim_ids": [
+          "cx27"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "Plan a difficult procedure on the ground when clinically feasible, weighing its urgency against delay to definitive care. … Seat restraints, limited cabin space and vibration restrict access to the patient."
+      },
+      {
+        "unit_id": "hems-cabin-constraints::g:space_restraint_and_access",
+        "state": "pass",
+        "draft_sections": [
+          "Flight physiology and preparation"
+        ],
+        "claim_ids": [
+          "cx23"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "Regardless of aircraft size, a medical crew member should inform the pilot before leaving restraints or changing position. [@auerbach-2017-ch58-section-logistics-safety-altitude-cabin-lz] Seat restraints, limited cabin space and vibration restrict access to the patient."
+      },
+      {
+        "unit_id": "hems-cabin-constraints::g:noise_vibration_and_motion",
+        "state": "pass",
+        "draft_sections": [
+          "Flight physiology and preparation"
+        ],
+        "claim_ids": [
+          "cx24",
+          "cx28"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "Auscultation and audible alarms can fail in rotor noise. … Seat restraints, limited cabin space and vibration restrict access to the patient. … Acceleration can shift blood volume."
+      },
+      {
+        "unit_id": "hems-cabin-constraints::g:lighting_communication_and_monitoring",
+        "state": "pass",
+        "draft_sections": [
+          "Flight physiology and preparation"
+        ],
+        "claim_ids": [
+          "cx24",
+          "cx26",
+          "H22"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "Auscultation and audible alarms can fail in rotor noise. Noise also interferes with speech. Crew usually need headsets to talk. Hand signals or headsets can support communication with the patient. … Dim or red lighting makes skin color and drug labels difficult to assess."
+      },
+      {
+        "unit_id": "hems-cabin-constraints::g:intervene_before_takeoff_or_land_to_intervene",
+        "state": "pass",
+        "draft_sections": [
+          "Flight physiology and preparation"
+        ],
+        "claim_ids": [
+          "cx27"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "Plan a difficult procedure on the ground when clinically feasible, weighing its urgency against delay to definitive care. … If essential care cannot safely be given in the cabin, the crew may need to land or divert."
+      },
+      {
+        "unit_id": "hems-cabin-constraints::f01",
+        "state": "pass",
+        "draft_sections": [
+          "Flight physiology and preparation"
+        ],
+        "claim_ids": [
+          "cx23"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "Regardless of aircraft size, a medical crew member should inform the pilot before leaving restraints or changing position. [@auerbach-2017-ch58-section-logistics-safety-altitude-cabin-lz] Seat restraints, limited cabin space and vibration restrict access to the patient."
+      },
+      {
+        "unit_id": "hems-cabin-constraints::f02",
+        "state": "pass",
+        "draft_sections": [
+          "Flight physiology and preparation",
+          "Aircraft, crew and weather"
+        ],
+        "claim_ids": [
+          "cx23"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "Regardless of aircraft size, a medical crew member should inform the pilot before leaving restraints or changing position. … Seat restraints, limited cabin space and vibration restrict access to the patient. … Coordinate repositioning with the pilot."
+      },
+      {
+        "unit_id": "hems-cabin-constraints::f03",
+        "state": "pass",
+        "draft_sections": [
+          "Flight physiology and preparation"
+        ],
+        "claim_ids": [
+          "cx23"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "Regardless of aircraft size, a medical crew member should inform the pilot before leaving restraints or changing position. [@auerbach-2017-ch58-section-logistics-safety-altitude-cabin-lz] Seat restraints, limited cabin space and vibration restrict access to the patient."
+      },
+      {
+        "unit_id": "hems-cabin-constraints::f04",
+        "state": "pass",
+        "draft_sections": [
+          "Flight physiology and preparation"
+        ],
+        "claim_ids": [
+          "cx28"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "Acceleration can shift blood volume."
+      },
+      {
+        "unit_id": "hems-cabin-constraints::f05",
+        "state": "pass",
+        "draft_sections": [
+          "Flight physiology and preparation"
+        ],
+        "claim_ids": [
+          "H22",
+          "cx24"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "Auscultation and audible alarms can fail in rotor noise. Noise also interferes with speech. Crew usually need headsets to talk. Hand signals or headsets can support communication with the patient."
+      },
+      {
+        "unit_id": "hems-cabin-constraints::f06",
+        "state": "pass",
+        "draft_sections": [
+          "Flight physiology and preparation"
+        ],
+        "claim_ids": [
+          "cx24",
+          "cx25"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "Auscultation and audible alarms can fail in rotor noise. … Palpating a pulse can be unreliable in flight."
+      },
+      {
+        "unit_id": "hems-cabin-constraints::f07",
+        "state": "pass",
+        "draft_sections": [
+          "Flight physiology and preparation"
+        ],
+        "claim_ids": [
+          "cx26"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "Dim or red lighting makes skin color and drug labels difficult to assess."
+      },
+      {
+        "unit_id": "hems-cabin-constraints::f08",
+        "state": "pass",
+        "draft_sections": [
+          "Flight physiology and preparation"
+        ],
+        "claim_ids": [
+          "H22",
+          "cx24"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "Auscultation and audible alarms can fail in rotor noise. Noise also interferes with speech. Crew usually need headsets to talk. Hand signals or headsets can support communication with the patient."
+      },
+      {
+        "unit_id": "hems-cabin-constraints::f09",
+        "state": "pass",
+        "draft_sections": [
+          "Flight physiology and preparation"
+        ],
+        "claim_ids": [
+          "cx23",
+          "cx24",
+          "cx26",
+          "cx27"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "Seat restraints, limited cabin space and vibration restrict access to the patient. Palpating a pulse can be unreliable in flight. Dim or red lighting makes skin color and drug labels difficult to assess. … If essential care cannot safely be given in the cabin, the crew may need to land or divert. Use visual monitoring for alarms masked by rotor noise."
+      },
+      {
+        "unit_id": "hems-cabin-constraints::f10",
+        "state": "pass",
+        "draft_sections": [
+          "Flight physiology and preparation"
+        ],
+        "claim_ids": [
+          "cx23",
+          "cx24",
+          "cx26",
+          "cx27"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "Seat restraints, limited cabin space and vibration restrict access to the patient. Palpating a pulse can be unreliable in flight. Dim or red lighting makes skin color and drug labels difficult to assess. … If essential care cannot safely be given in the cabin, the crew may need to land or divert. Use visual monitoring for alarms masked by rotor noise."
+      },
+      {
+        "unit_id": "hems-cabin-constraints::f11",
+        "state": "pass",
+        "draft_sections": [
+          "Flight physiology and preparation"
+        ],
+        "claim_ids": [
+          "cx27"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "Plan a difficult procedure on the ground when clinically feasible, weighing its urgency against delay to definitive care. … If essential care cannot safely be given in the cabin, the crew may need to land or divert."
+      },
+      {
+        "unit_id": "hems-landing-zone-operations::g:site_selection_surface_and_slope",
+        "state": "pass",
+        "draft_sections": [
+          "Landing zone, communication and loading"
+        ],
+        "claim_ids": [
+          "cx103",
+          "H16"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "Relay the location, wind, slope, surface, obscuration, nearby obstacles and their position relative to the proposed site. … Propose a level, firm, clear site."
+      },
+      {
+        "unit_id": "hems-landing-zone-operations::g:wires_and_overhead_hazards",
+        "state": "pass",
+        "draft_sections": [
+          "Landing zone, communication and loading"
+        ],
+        "claim_ids": [
+          "cx105"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "Power poles may be visible from the air while the wires between them are hard to see."
+      },
+      {
+        "unit_id": "hems-landing-zone-operations::g:marking_and_communicating_hazards_to_the_pilot",
+        "state": "pass",
+        "draft_sections": [
+          "Landing zone, communication and loading"
+        ],
+        "claim_ids": [
+          "H16",
+          "H32"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "On the initial radio call, describe each known obstacle to the pilot, including its position and approximate height. Include wires, antennas, fences and vegetation. … Mark and light it under the local plan, consider ignition hazards, and never aim lights at the aircraft."
+      },
+      {
+        "unit_id": "hems-landing-zone-operations::g:approaching_the_aircraft_safely",
+        "state": "pass",
+        "draft_sections": [
+          "Landing zone, communication and loading"
+        ],
+        "claim_ids": [
+          "H07",
+          "cx32"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "Only personnel trained for landing-zone operations should approach. Stay clear until invited, and wear eye and ear protection. … Approach on the downhill side when directed by the crew. Let the crew direct loading, doors, equipment and the stretcher."
+      },
+      {
+        "unit_id": "hems-landing-zone-operations::f01",
+        "state": "pass",
+        "draft_sections": [
+          "Landing zone, communication and loading"
+        ],
+        "claim_ids": [
+          "cx103",
+          "H16"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "Relay the location, wind, slope, surface, obscuration, nearby obstacles and their position relative to the proposed site. … Propose a level, firm, clear site."
+      },
+      {
+        "unit_id": "hems-landing-zone-operations::f02",
+        "state": "pass",
+        "draft_sections": [
+          "Landing zone, communication and loading"
+        ],
+        "claim_ids": [
+          "cx115"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "Landing-zone dimensions depend on aircraft and conditions. A local protocol’s dimensions do not establish a universal minimum."
+      },
+      {
+        "unit_id": "hems-landing-zone-operations::f03",
+        "state": "pass",
+        "draft_sections": [
+          "Landing zone, communication and loading"
+        ],
+        "claim_ids": [
+          "cx103"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "Relay the location, wind, slope, surface, obscuration, nearby obstacles and their position relative to the proposed site. … Propose a level, firm, clear site."
+      },
+      {
+        "unit_id": "hems-landing-zone-operations::f04",
+        "state": "pass",
+        "draft_sections": [
+          "Landing zone, communication and loading"
+        ],
+        "claim_ids": [
+          "cx31",
+          "cx103",
+          "cx104"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "Keep people clear of the touchdown area and remove loose debris that rotor wash could lift. Rotor wash can turn an unsecured sheet, hat or piece of equipment into a hazard."
+      },
+      {
+        "unit_id": "hems-landing-zone-operations::f05",
+        "state": "pass",
+        "draft_sections": [
+          "Landing zone, communication and loading"
+        ],
+        "claim_ids": [
+          "cx110"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "Dust or snow can remove visual reference during the final approach. Tell the crew what is happening at ground level."
+      },
+      {
+        "unit_id": "hems-landing-zone-operations::f06",
+        "state": "pass",
+        "draft_sections": [
+          "Landing zone, communication and loading"
+        ],
+        "claim_ids": [
+          "H32",
+          "cx112"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "On the initial radio call, describe each known obstacle to the pilot, including its position and approximate height. Include wires, antennas, fences and vegetation."
+      },
+      {
+        "unit_id": "hems-landing-zone-operations::f07",
+        "state": "pass",
+        "draft_sections": [
+          "Landing zone, communication and loading"
+        ],
+        "claim_ids": [
+          "cx105"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "Power poles may be visible from the air while the wires between them are hard to see."
+      },
+      {
+        "unit_id": "hems-landing-zone-operations::f08",
+        "state": "pass",
+        "draft_sections": [
+          "Landing zone, communication and loading"
+        ],
+        "claim_ids": [
+          "cx105"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "Power poles may be visible from the air while the wires between them are hard to see."
+      },
+      {
+        "unit_id": "hems-landing-zone-operations::f09",
+        "state": "pass",
+        "draft_sections": [
+          "Landing zone, communication and loading"
+        ],
+        "claim_ids": [
+          "H32",
+          "cx112"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "On the initial radio call, describe each known obstacle to the pilot, including its position and approximate height. Include wires, antennas, fences and vegetation."
+      },
+      {
+        "unit_id": "hems-landing-zone-operations::f10",
+        "state": "pass",
+        "draft_sections": [
+          "Landing zone, communication and loading"
+        ],
+        "claim_ids": [
+          "H32",
+          "cx112"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "On the initial radio call, describe each known obstacle to the pilot, including its position and approximate height. Include wires, antennas, fences and vegetation."
+      },
+      {
+        "unit_id": "hems-landing-zone-operations::f11",
+        "state": "pass",
+        "draft_sections": [
+          "Landing zone, communication and loading"
+        ],
+        "claim_ids": [
+          "cx103",
+          "cx112"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "Keep animals and vehicles clear."
+      },
+      {
+        "unit_id": "hems-landing-zone-operations::f12",
+        "state": "pass",
+        "draft_sections": [
+          "Landing zone, communication and loading"
+        ],
+        "claim_ids": [
+          "cx31",
+          "cx103",
+          "cx104"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "Keep people clear of the touchdown area and remove loose debris that rotor wash could lift. Rotor wash can turn an unsecured sheet, hat or piece of equipment into a hazard."
+      },
+      {
+        "unit_id": "hems-landing-zone-operations::f13",
+        "state": "pass",
+        "draft_sections": [
+          "Landing zone, communication and loading"
+        ],
+        "claim_ids": [
+          "cx106"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "Mark and light it under the local plan, consider ignition hazards, and never aim lights at the aircraft."
+      },
+      {
+        "unit_id": "hems-landing-zone-operations::f14",
+        "state": "pass",
+        "draft_sections": [
+          "Landing zone, communication and loading"
+        ],
+        "claim_ids": [
+          "cx103",
+          "cx112"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "Keep animals and vehicles clear."
+      },
+      {
+        "unit_id": "hems-landing-zone-operations::f15",
+        "state": "pass",
+        "draft_sections": [
+          "Landing zone, communication and loading"
+        ],
+        "claim_ids": [
+          "cx31",
+          "cx103",
+          "cx104"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "Keep people clear of the touchdown area and remove loose debris that rotor wash could lift. Rotor wash can turn an unsecured sheet, hat or piece of equipment into a hazard."
+      },
+      {
+        "unit_id": "hems-landing-zone-operations::f16",
+        "state": "pass",
+        "draft_sections": [
+          "Landing zone, communication and loading",
+          "Aircraft, crew and weather"
+        ],
+        "claim_ids": [
+          "cx106"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "Dust or snow can remove visual reference during the final approach. … Night-vision equipment does not remove terrain or weather limits. … Mark and light it under the local plan, consider ignition hazards, and never aim lights at the aircraft."
+      },
+      {
+        "unit_id": "hems-landing-zone-operations::f17",
+        "state": "pass",
+        "draft_sections": [
+          "Landing zone, communication and loading"
+        ],
+        "claim_ids": [
+          "H16",
+          "H32"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "Mark and light it under the local plan, consider ignition hazards, and never aim lights at the aircraft. … Landing-zone dimensions depend on aircraft and conditions. … On the initial radio call, describe each known obstacle to the pilot, including its position and approximate height."
+      },
+      {
+        "unit_id": "hems-landing-zone-operations::f18",
+        "state": "pass",
+        "draft_sections": [
+          "Landing zone, communication and loading"
+        ],
+        "claim_ids": [
+          "H07",
+          "cx32"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "Only personnel trained for landing-zone operations should approach. Stay clear until invited, and wear eye and ear protection. … Approach on the downhill side when directed by the crew. Let the crew direct loading, doors, equipment and the stretcher."
+      },
+      {
+        "unit_id": "hems-landing-zone-operations::f19",
+        "state": "pass",
+        "draft_sections": [
+          "Landing zone, communication and loading"
+        ],
+        "claim_ids": [
+          "H07",
+          "cx32"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "Only personnel trained for landing-zone operations should approach. Stay clear until invited, and wear eye and ear protection. … Approach on the downhill side when directed by the crew. Let the crew direct loading, doors, equipment and the stretcher."
+      },
+      {
+        "unit_id": "hems-landing-zone-operations::f20",
+        "state": "pass",
+        "draft_sections": [
+          "Landing zone, communication and loading"
+        ],
+        "claim_ids": [
+          "cx32"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "Avoid the tail rotor and main rotor. On a slope the main rotor is closer to the ground on the uphill side. Approach on the downhill side when directed by the crew."
+      },
+      {
+        "unit_id": "hems-landing-zone-operations::f21",
+        "state": "pass",
+        "draft_sections": [
+          "Landing zone, communication and loading"
+        ],
+        "claim_ids": [
+          "cx32"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "Avoid the tail rotor and main rotor. On a slope the main rotor is closer to the ground on the uphill side. Approach on the downhill side when directed by the crew."
+      },
+      {
+        "unit_id": "hems-landing-zone-operations::f22",
+        "state": "pass",
+        "draft_sections": [
+          "Landing zone, communication and loading"
+        ],
+        "claim_ids": [
+          "cx31",
+          "cx103",
+          "cx104"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "Keep people clear of the touchdown area and remove loose debris that rotor wash could lift. Rotor wash can turn an unsecured sheet, hat or piece of equipment into a hazard."
+      },
+      {
+        "unit_id": "hems-landing-zone-operations::f23",
+        "state": "pass",
+        "draft_sections": [
+          "Landing zone, communication and loading"
+        ],
+        "claim_ids": [
+          "H07"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "Only personnel trained for landing-zone operations should approach. Stay clear until invited, and wear eye and ear protection."
+      },
+      {
+        "unit_id": "hems-landing-zone-operations::f24",
+        "state": "pass",
+        "draft_sections": [
+          "Landing zone, communication and loading"
+        ],
+        "claim_ids": [
+          "H07",
+          "cx32"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "Only personnel trained for landing-zone operations should approach. Stay clear until invited, and wear eye and ear protection. … Approach on the downhill side when directed by the crew. Let the crew direct loading, doors, equipment and the stretcher."
+      },
+      {
+        "unit_id": "hems-air-ground-communication::g:request_and_dispatch_information",
+        "state": "pass",
+        "draft_sections": [
+          "Choosing the mission and the destination",
+          "30-Second Field Summary"
+        ],
+        "claim_ids": [
+          "H34",
+          "H03"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "On the initial request, give the patient location, landing-zone setup and how the flight crew will reach the patient. … **Aviation safety.** Use the regional coordinating service. … All crew members must agree to launch without coercion."
+      },
+      {
+        "unit_id": "hems-air-ground-communication::g:inbound_landing_and_handoff",
+        "state": "pass",
+        "draft_sections": [
+          "Landing zone, communication and loading",
+          "Flight physiology and preparation"
+        ],
+        "claim_ids": [
+          "H32",
+          "cx39"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "Relay the location, wind, slope, surface, obscuration, nearby obstacles and their position relative to the proposed site. … The pilot decides whether and where to land. … Give an interactive handoff and allow the receiving clinician to clarify treatment already given and the current examination."
+      },
+      {
+        "unit_id": "hems-air-ground-communication::g:receiving_centre_and_feedback",
+        "state": "pass",
+        "draft_sections": [
+          "A declined mission and the alternate route"
+        ],
+        "claim_ids": [
+          "H21",
+          "H23"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "If the patient’s situation allows, the joint statement prefers notifying the receiving hospital before landing. Relay the clinical information needed for handoff. [@air-medical-joint-prenotification] After transport, close the loop with the requesting team on en-route changes and the receiving center’s initial impressions and plans."
+      },
+      {
+        "unit_id": "hems-air-ground-communication::f01",
+        "state": "pass",
+        "draft_sections": [
+          "Choosing the mission and the destination",
+          "30-Second Field Summary"
+        ],
+        "claim_ids": [
+          "H34",
+          "H03"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "On the initial request, give the patient location, landing-zone setup and how the flight crew will reach the patient. … **Aviation safety.** Use the regional coordinating service. … All crew members must agree to launch without coercion."
+      },
+      {
+        "unit_id": "hems-air-ground-communication::f02",
+        "state": "pass",
+        "draft_sections": [
+          "Landing zone, communication and loading"
+        ],
+        "claim_ids": [
+          "H32",
+          "cx39"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "If reliable GPS coordinates are available, give them directly to the pilot, or relay through the HEMS ground communications specialist if direct contact is unavailable. … On the initial radio call, describe each known obstacle to the pilot, including its position and approximate height."
+      },
+      {
+        "unit_id": "hems-air-ground-communication::f03",
+        "state": "pass",
+        "draft_sections": [
+          "Landing zone, communication and loading"
+        ],
+        "claim_ids": [
+          "cx107"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "If a hazard makes the site unsafe during final approach, the coordinator warns the pilot by radio or waves the aircraft off with the recognized unsafe landing-zone signal. The visual signal provides a way to communicate if the radio fails. Use the signal taught by the responding service and maintain visual contact from clear of the touchdown area. The pilot decides whether and where to land."
+      },
+      {
+        "unit_id": "hems-air-ground-communication::f04",
+        "state": "pass",
+        "draft_sections": [
+          "Flight physiology and preparation"
+        ],
+        "claim_ids": [
+          "cx39"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "Give an interactive handoff and allow the receiving clinician to clarify treatment already given and the current examination."
+      },
+      {
+        "unit_id": "hems-air-ground-communication::f05",
+        "state": "pass",
+        "draft_sections": [
+          "Landing zone, communication and loading"
+        ],
+        "claim_ids": [
+          "cx34"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "Let the crew direct loading, doors, equipment and the stretcher. The flight crew decides whether to shut down in consultation with the pilot and ground personnel. For an inexperienced team or unsuitable terrain, shutting down may be necessary."
+      },
+      {
+        "unit_id": "hems-air-ground-communication::f06",
+        "state": "pass",
+        "draft_sections": [
+          "A declined mission and the alternate route"
+        ],
+        "claim_ids": [
+          "H21",
+          "H23"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "If the patient’s situation allows, the joint statement prefers notifying the receiving hospital before landing. Relay the clinical information needed for handoff. [@air-medical-joint-prenotification] After transport, close the loop with the requesting team on en-route changes and the receiving center’s initial impressions and plans."
+      },
+      {
+        "unit_id": "hems-air-ground-communication::f07",
+        "state": "pass",
+        "draft_sections": [
+          "Choosing the mission and the destination",
+          "30-Second Field Summary",
+          "Flight physiology and preparation"
+        ],
+        "claim_ids": [
+          "H34",
+          "H08",
+          "H03"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "On the initial request, give the patient location, landing-zone setup and how the flight crew will reach the patient. … Report the patient’s clinical needs to medical dispatch and the receiving team. … Communicate anticipated oxygen flow at the initial request so the crew can plan supply against the projected duration and route."
+      },
+      {
+        "unit_id": "hems-air-ground-communication::f08",
+        "state": "pass",
+        "draft_sections": [
+          "A declined mission and the alternate route"
+        ],
+        "claim_ids": [
+          "cx37",
+          "H26"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "Communication errors at booking were common in a prospective interfacility study. [@faa-2015-ac-135-14b-chapters-6-and-8-occ-and-safety] [@pmid-21034233] At initial contact, read back critical information such as the landing location, reported allergies and ventilator requirements."
+      },
+      {
+        "unit_id": "hems-air-ground-communication::f09",
+        "state": "pass",
+        "draft_sections": [
+          "A declined mission and the alternate route",
+          "Outcomes, costs and limits of inference"
+        ],
+        "claim_ids": [
+          "H21",
+          "H23"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "After transport, close the loop with the requesting team on en-route changes and the receiving center’s initial impressions and plans. … Review accepted, canceled and declined missions against the patient’s need, the available ground option and the destination reached."
+      },
+      {
+        "unit_id": "hems-hoist-and-external-load-rescue::g:techniques_distinguished",
+        "state": "pass",
+        "draft_sections": [
+          "External loads, alpine rescue and multiple casualties"
+        ],
+        "claim_ids": [
+          "cx62",
+          "cx63"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "A hoist lifts a person or litter to a hovering aircraft. A fixed line can carry a rescuer or patient externally to a transfer site. Short haul carries a patient, a rescuer, or both externally over a short distance. With a static long line the team may transfer to a lower landing site when hover or landing performance rules out a pickup into the cabin."
+      },
+      {
+        "unit_id": "hems-hoist-and-external-load-rescue::g:risks_and_limitations",
+        "state": "pass",
+        "draft_sections": [
+          "External loads, alpine rescue and multiple casualties"
+        ],
+        "claim_ids": [
+          "H17",
+          "c38",
+          "cx62"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "Rotor wash, exposure and noise complicate communication and treatment. … The helicopter can develop a static electric charge. Contact with hoist equipment before it is grounded can shock rescue personnel. The trained rescue crew manages that hazard."
+      },
+      {
+        "unit_id": "hems-hoist-and-external-load-rescue::g:packaging_and_intervention_timing",
+        "state": "pass",
+        "draft_sections": [
+          "External loads, alpine rescue and multiple casualties"
+        ],
+        "claim_ids": [
+          "cx62",
+          "cx64",
+          "c38"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "A fixed line can carry a rescuer or patient externally to a transfer site. … Auerbach describes harness transfer for less severe injury without a need for spinal immobilization, and horizontal packaging when indicated. … Decide with the specialist team whether airway care must occur on scene or can wait for safer access."
+      },
+      {
+        "unit_id": "hems-hoist-and-external-load-rescue::f01",
+        "state": "pass",
+        "draft_sections": [
+          "External loads, alpine rescue and multiple casualties"
+        ],
+        "claim_ids": [
+          "cx62",
+          "cx63"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "A hoist lifts a person or litter to a hovering aircraft. A fixed line can carry a rescuer or patient externally to a transfer site. Short haul carries a patient, a rescuer, or both externally over a short distance. With a static long line the team may transfer to a lower landing site when hover or landing performance rules out a pickup into the cabin."
+      },
+      {
+        "unit_id": "hems-hoist-and-external-load-rescue::f02",
+        "state": "pass",
+        "draft_sections": [
+          "External loads, alpine rescue and multiple casualties"
+        ],
+        "claim_ids": [
+          "cx62",
+          "cx63"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "A hoist lifts a person or litter to a hovering aircraft. A fixed line can carry a rescuer or patient externally to a transfer site. Short haul carries a patient, a rescuer, or both externally over a short distance. With a static long line the team may transfer to a lower landing site when hover or landing performance rules out a pickup into the cabin."
+      },
+      {
+        "unit_id": "hems-hoist-and-external-load-rescue::f03",
+        "state": "pass",
+        "draft_sections": [
+          "External loads, alpine rescue and multiple casualties"
+        ],
+        "claim_ids": [
+          "cx62",
+          "cx63"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "A hoist lifts a person or litter to a hovering aircraft. A fixed line can carry a rescuer or patient externally to a transfer site. Short haul carries a patient, a rescuer, or both externally over a short distance. With a static long line the team may transfer to a lower landing site when hover or landing performance rules out a pickup into the cabin."
+      },
+      {
+        "unit_id": "hems-hoist-and-external-load-rescue::f04",
+        "state": "pass",
+        "draft_sections": [
+          "External loads, alpine rescue and multiple casualties"
+        ],
+        "claim_ids": [
+          "cx62",
+          "cx64",
+          "c38"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "A fixed line can carry a rescuer or patient externally to a transfer site. … Auerbach describes harness transfer for less severe injury without a need for spinal immobilization, and horizontal packaging when indicated. … Decide with the specialist team whether airway care must occur on scene or can wait for safer access."
+      },
+      {
+        "unit_id": "hems-hoist-and-external-load-rescue::f05",
+        "state": "pass",
+        "draft_sections": [
+          "External loads, alpine rescue and multiple casualties"
+        ],
+        "claim_ids": [
+          "cx63",
+          "cx66"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "With a static long line the team may transfer to a lower landing site when hover or landing performance rules out a pickup into the cabin. … Ordinary air ambulance availability does not establish that capability. Tell the team about exposure, position, injuries and access. It decides whether the patient can be moved to a landing site, needs technical extraction or requires a ground rescue."
+      },
+      {
+        "unit_id": "hems-hoist-and-external-load-rescue::f06",
+        "state": "pass",
+        "draft_sections": [
+          "External loads, alpine rescue and multiple casualties"
+        ],
+        "claim_ids": [
+          "cx63",
+          "cx66"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "With a static long line the team may transfer to a lower landing site when hover or landing performance rules out a pickup into the cabin. … Ordinary air ambulance availability does not establish that capability. Tell the team about exposure, position, injuries and access. It decides whether the patient can be moved to a landing site, needs technical extraction or requires a ground rescue."
+      },
+      {
+        "unit_id": "hems-hoist-and-external-load-rescue::f07",
+        "state": "pass",
+        "draft_sections": [
+          "External loads, alpine rescue and multiple casualties"
+        ],
+        "claim_ids": [
+          "H17",
+          "c38",
+          "cx62"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "When considering intubation before hoist or sling extraction, the rescue team should weigh the benefits against the extraction risks and use a clearly defined standard operating procedure. … Contact with hoist equipment before it is grounded can shock rescue personnel."
+      },
+      {
+        "unit_id": "hems-hoist-and-external-load-rescue::f08",
+        "state": "pass",
+        "draft_sections": [
+          "External loads, alpine rescue and multiple casualties"
+        ],
+        "claim_ids": [
+          "H17",
+          "c38",
+          "cx62"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "Rotor wash, exposure and noise complicate communication and treatment. … The helicopter can develop a static electric charge. Contact with hoist equipment before it is grounded can shock rescue personnel. The trained rescue crew manages that hazard."
+      },
+      {
+        "unit_id": "hems-hoist-and-external-load-rescue::f09",
+        "state": "pass",
+        "draft_sections": [
+          "External loads, alpine rescue and multiple casualties"
+        ],
+        "claim_ids": [
+          "H17",
+          "cx97"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "Rotor wash, exposure and noise complicate communication and treatment. … Tell the team about exposure, position, injuries and access."
+      },
+      {
+        "unit_id": "hems-hoist-and-external-load-rescue::f10",
+        "state": "pass",
+        "draft_sections": [
+          "External loads, alpine rescue and multiple casualties"
+        ],
+        "claim_ids": [
+          "c38",
+          "c39"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "Decide with the specialist team whether airway care must occur on scene or can wait for safer access. When considering intubation before hoist or sling extraction, the rescue team should weigh the benefits against the extraction risks and use a clearly defined standard operating procedure. This work requires continuing, rigorous training of the whole crew."
+      },
+      {
+        "unit_id": "hems-hoist-and-external-load-rescue::f11",
+        "state": "pass",
+        "draft_sections": [
+          "External loads, alpine rescue and multiple casualties"
+        ],
+        "claim_ids": [
+          "c38",
+          "c39"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "Decide with the specialist team whether airway care must occur on scene or can wait for safer access. When considering intubation before hoist or sling extraction, the rescue team should weigh the benefits against the extraction risks and use a clearly defined standard operating procedure. This work requires continuing, rigorous training of the whole crew."
+      },
+      {
+        "unit_id": "hems-alpine-high-altitude-operations::g:aircraft_performance_at_altitude",
+        "state": "pass",
+        "draft_sections": [
+          "Aircraft, crew and weather",
+          "External loads, alpine rescue and multiple casualties"
+        ],
+        "claim_ids": [
+          "cx99",
+          "cx101",
+          "cx67"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "Hot air and high elevation both reduce air density. … In thin air, the hover ceiling can limit access to a site that is still within the aircraft’s range. … At very high altitude, hypoxia affects rescuers, crew and patient while thin air reduces aircraft performance."
+      },
+      {
+        "unit_id": "hems-alpine-high-altitude-operations::g:crew_and_patient_hypoxia",
+        "state": "pass",
+        "draft_sections": [
+          "External loads, alpine rescue and multiple casualties"
+        ],
+        "claim_ids": [
+          "cx67",
+          "cx69"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "At very high altitude, hypoxia affects rescuers, crew and patient while thin air reduces aircraft performance. … The textbook describes pilot oxygen use as obligatory at extreme altitude under the applicable aviation regulations. After deployment a rescuer may have little or no oxygen available."
+      },
+      {
+        "unit_id": "hems-alpine-high-altitude-operations::g:environment_landing_options_and_backup",
+        "state": "pass",
+        "draft_sections": [
+          "External loads, alpine rescue and multiple casualties"
+        ],
+        "claim_ids": [
+          "cx63",
+          "cx67",
+          "cx68"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "Wind, cold and fast-changing weather may sharply limit hover and backup options. … With a static long line the team may transfer to a lower landing site when hover or landing performance rules out a pickup into the cabin."
+      },
+      {
+        "unit_id": "hems-alpine-high-altitude-operations::f01",
+        "state": "pass",
+        "draft_sections": [
+          "Aircraft, crew and weather",
+          "External loads, alpine rescue and multiple casualties"
+        ],
+        "claim_ids": [
+          "cx99",
+          "cx101",
+          "cx67"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "Hot air and high elevation both reduce air density. … In thin air, the hover ceiling can limit access to a site that is still within the aircraft’s range. … At very high altitude, hypoxia affects rescuers, crew and patient while thin air reduces aircraft performance."
+      },
+      {
+        "unit_id": "hems-alpine-high-altitude-operations::f02",
+        "state": "pass",
+        "draft_sections": [
+          "Aircraft, crew and weather",
+          "External loads, alpine rescue and multiple casualties"
+        ],
+        "claim_ids": [
+          "cx101",
+          "cx12"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "More fuel extends range while reducing available payload. … Additional personnel, oxygen, batteries and rescue equipment consume payload. … At very high altitude, hypoxia affects rescuers, crew and patient while thin air reduces aircraft performance."
+      },
+      {
+        "unit_id": "hems-alpine-high-altitude-operations::f03",
+        "state": "pass",
+        "draft_sections": [
+          "External loads, alpine rescue and multiple casualties"
+        ],
+        "claim_ids": [
+          "cx67",
+          "cx69"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "At very high altitude, hypoxia affects rescuers, crew and patient while thin air reduces aircraft performance. … The textbook describes pilot oxygen use as obligatory at extreme altitude under the applicable aviation regulations. After deployment a rescuer may have little or no oxygen available."
+      },
+      {
+        "unit_id": "hems-alpine-high-altitude-operations::f04",
+        "state": "pass",
+        "draft_sections": [
+          "External loads, alpine rescue and multiple casualties"
+        ],
+        "claim_ids": [
+          "cx67",
+          "cx69"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "At very high altitude, hypoxia affects rescuers, crew and patient while thin air reduces aircraft performance. … The textbook describes pilot oxygen use as obligatory at extreme altitude under the applicable aviation regulations. After deployment a rescuer may have little or no oxygen available."
+      },
+      {
+        "unit_id": "hems-alpine-high-altitude-operations::f05",
+        "state": "pass",
+        "draft_sections": [
+          "External loads, alpine rescue and multiple casualties"
+        ],
+        "claim_ids": [
+          "cx67",
+          "cx68"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "Wind, cold and fast-changing weather may sharply limit hover and backup options. … Plan separately for hypoxia, acclimatized personnel and rescue of the rescuers."
+      },
+      {
+        "unit_id": "hems-alpine-high-altitude-operations::f06",
+        "state": "pass",
+        "draft_sections": [
+          "External loads, alpine rescue and multiple casualties"
+        ],
+        "claim_ids": [
+          "cx67",
+          "cx68"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "Wind, cold and fast-changing weather may sharply limit hover and backup options. … Plan separately for hypoxia, acclimatized personnel and rescue of the rescuers."
+      },
+      {
+        "unit_id": "hems-alpine-high-altitude-operations::f07",
+        "state": "pass",
+        "draft_sections": [
+          "External loads, alpine rescue and multiple casualties"
+        ],
+        "claim_ids": [
+          "cx67",
+          "cx68"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "Wind, cold and fast-changing weather may sharply limit hover and backup options. … Plan separately for hypoxia, acclimatized personnel and rescue of the rescuers."
+      },
+      {
+        "unit_id": "hems-alpine-high-altitude-operations::f08",
+        "state": "pass",
+        "draft_sections": [
+          "External loads, alpine rescue and multiple casualties"
+        ],
+        "claim_ids": [
+          "cx63"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "With a static long line the team may transfer to a lower landing site when hover or landing performance rules out a pickup into the cabin."
+      },
+      {
+        "unit_id": "hems-alpine-high-altitude-operations::f09",
+        "state": "pass",
+        "draft_sections": [
+          "External loads, alpine rescue and multiple casualties"
+        ],
+        "claim_ids": [
+          "cx63"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "With a static long line the team may transfer to a lower landing site when hover or landing performance rules out a pickup into the cabin."
+      },
+      {
+        "unit_id": "hems-alpine-high-altitude-operations::f10",
+        "state": "pass",
+        "draft_sections": [
+          "External loads, alpine rescue and multiple casualties"
+        ],
+        "claim_ids": [
+          "cx67",
+          "cx68"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "Wind, cold and fast-changing weather may sharply limit hover and backup options. … Plan separately for hypoxia, acclimatized personnel and rescue of the rescuers."
+      },
+      {
+        "unit_id": "hems-alpine-high-altitude-operations::f11",
+        "state": "pass",
+        "draft_sections": [
+          "External loads, alpine rescue and multiple casualties"
+        ],
+        "claim_ids": [
+          "cx69",
+          "cx70",
+          "c36"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "The textbook describes pilot oxygen use as obligatory at extreme altitude under the applicable aviation regulations. After deployment a rescuer may have little or no oxygen available. Plan separately for hypoxia, acclimatized personnel and rescue of the rescuers. Controlled evidence of improved attention with oxygen among rescuers does not establish a patient-survival benefit."
+      },
+      {
+        "unit_id": "hems-alpine-high-altitude-operations::f12",
+        "state": "pass",
+        "draft_sections": [
+          "External loads, alpine rescue and multiple casualties"
+        ],
+        "claim_ids": [
+          "c4",
+          "c36",
+          "cx69"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "At very high altitude, hypoxia affects rescuers, crew and patient while thin air reduces aircraft performance. … Controlled evidence of improved attention with oxygen among rescuers does not establish a patient-survival benefit."
+      },
+      {
+        "unit_id": "hems-alpine-high-altitude-operations::f13",
+        "state": "pass",
+        "draft_sections": [
+          "External loads, alpine rescue and multiple casualties"
+        ],
+        "claim_ids": [
+          "cx71"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "Exceptional high-altitude flights are no guarantee of rescue at the same elevation on another day."
+      },
+      {
+        "unit_id": "hems-sar-avalanche-and-disaster-roles::g:search_insertion_and_extraction",
+        "state": "pass",
+        "draft_sections": [
+          "External loads, alpine rescue and multiple casualties"
+        ],
+        "claim_ids": [
+          "cx60",
+          "cx84",
+          "cx96"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "In avalanche or water rescue the aircraft may search, deliver a specialist team, carry equipment or evacuate a casualty."
+      },
+      {
+        "unit_id": "hems-sar-avalanche-and-disaster-roles::g:avalanche_and_mountain_rescue_role",
+        "state": "pass",
+        "draft_sections": [
+          "External loads, alpine rescue and multiple casualties"
+        ],
+        "claim_ids": [
+          "cx60",
+          "cx84",
+          "cx96"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "In avalanche or water rescue the aircraft may search, deliver a specialist team, carry equipment or evacuate a casualty."
+      },
+      {
+        "unit_id": "hems-sar-avalanche-and-disaster-roles::g:disaster_and_mass_casualty_operations",
+        "state": "pass",
+        "draft_sections": [
+          "External loads, alpine rescue and multiple casualties"
+        ],
+        "claim_ids": [
+          "c24",
+          "cx60"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "In a mass-casualty event, incident command coordinates resource allocation against demand and receiving capacity. … Fixed-wing aircraft can distribute casualties over longer distances if airports have usable runways and teams can transfer the patients at each end."
+      },
+      {
+        "unit_id": "hems-sar-avalanche-and-disaster-roles::f01",
+        "state": "pass",
+        "draft_sections": [
+          "External loads, alpine rescue and multiple casualties"
+        ],
+        "claim_ids": [
+          "cx60",
+          "cx84",
+          "cx96"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "In avalanche or water rescue the aircraft may search, deliver a specialist team, carry equipment or evacuate a casualty."
+      },
+      {
+        "unit_id": "hems-sar-avalanche-and-disaster-roles::f02",
+        "state": "pass",
+        "draft_sections": [
+          "External loads, alpine rescue and multiple casualties"
+        ],
+        "claim_ids": [
+          "cx60",
+          "cx84",
+          "cx96"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "In avalanche or water rescue the aircraft may search, deliver a specialist team, carry equipment or evacuate a casualty."
+      },
+      {
+        "unit_id": "hems-sar-avalanche-and-disaster-roles::f03",
+        "state": "pass",
+        "draft_sections": [
+          "External loads, alpine rescue and multiple casualties",
+          "Choosing the mission and the destination"
+        ],
+        "claim_ids": [
+          "cx60",
+          "cx84",
+          "cx96"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "In avalanche or water rescue the aircraft may search, deliver a specialist team, carry equipment or evacuate a casualty. … A search, a technical extraction and a hospital transfer are separate tasks."
+      },
+      {
+        "unit_id": "hems-sar-avalanche-and-disaster-roles::f04",
+        "state": "pass",
+        "draft_sections": [
+          "External loads, alpine rescue and multiple casualties"
+        ],
+        "claim_ids": [
+          "cx60",
+          "cx84",
+          "cx96"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "In avalanche or water rescue the aircraft may search, deliver a specialist team, carry equipment or evacuate a casualty."
+      },
+      {
+        "unit_id": "hems-sar-avalanche-and-disaster-roles::f05",
+        "state": "pass",
+        "draft_sections": [
+          "External loads, alpine rescue and multiple casualties"
+        ],
+        "claim_ids": [
+          "cx60",
+          "cx84",
+          "cx96"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "In avalanche or water rescue the aircraft may search, deliver a specialist team, carry equipment or evacuate a casualty."
+      },
+      {
+        "unit_id": "hems-sar-avalanche-and-disaster-roles::f06",
+        "state": "pass",
+        "draft_sections": [
+          "External loads, alpine rescue and multiple casualties"
+        ],
+        "claim_ids": [
+          "H27",
+          "cx60"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "In avalanche or water rescue the aircraft may search, deliver a specialist team, carry equipment or evacuate a casualty. … Crewed helicopters can survey damage and relay radio messages when ground communications fail."
+      },
+      {
+        "unit_id": "hems-sar-avalanche-and-disaster-roles::f07",
+        "state": "pass",
+        "draft_sections": [
+          "External loads, alpine rescue and multiple casualties"
+        ],
+        "claim_ids": [
+          "H27"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "The FAA describes aerial reconnaissance in disasters. Crewed helicopters can survey damage and relay radio messages when ground communications fail."
+      },
+      {
+        "unit_id": "hems-sar-avalanche-and-disaster-roles::f08",
+        "state": "pass",
+        "draft_sections": [
+          "External loads, alpine rescue and multiple casualties"
+        ],
+        "claim_ids": [
+          "cx60"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "Crewed helicopters can move medical or rescue teams as well as patients."
+      },
+      {
+        "unit_id": "hems-sar-avalanche-and-disaster-roles::f09",
+        "state": "pass",
+        "draft_sections": [
+          "External loads, alpine rescue and multiple casualties"
+        ],
+        "claim_ids": [
+          "c24",
+          "cx123"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "Match treatment needs to receiving capacity. Destruction of transport infrastructure changes the rescue plan in a disaster. Rotor-wing aircraft can reach places cut off by damaged roads. Fixed-wing aircraft can distribute casualties over longer distances if airports have usable runways and teams can transfer the patients at each end."
+      },
+      {
+        "unit_id": "hems-sar-avalanche-and-disaster-roles::f10",
+        "state": "pass",
+        "draft_sections": [
+          "External loads, alpine rescue and multiple casualties"
+        ],
+        "claim_ids": [
+          "c24",
+          "cx123"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "Match treatment needs to receiving capacity. Destruction of transport infrastructure changes the rescue plan in a disaster. Rotor-wing aircraft can reach places cut off by damaged roads. Fixed-wing aircraft can distribute casualties over longer distances if airports have usable runways and teams can transfer the patients at each end."
+      },
+      {
+        "unit_id": "hems-sar-avalanche-and-disaster-roles::f11",
+        "state": "pass",
+        "draft_sections": [
+          "External loads, alpine rescue and multiple casualties"
+        ],
+        "claim_ids": [
+          "cx60"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "Destruction of transport infrastructure changes the rescue plan in a disaster. Rotor-wing aircraft can reach places cut off by damaged roads."
+      },
+      {
+        "unit_id": "hems-sar-avalanche-and-disaster-roles::f12",
+        "state": "pass",
+        "draft_sections": [
+          "External loads, alpine rescue and multiple casualties"
+        ],
+        "claim_ids": [
+          "c24",
+          "cx123"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "Match treatment needs to receiving capacity. Destruction of transport infrastructure changes the rescue plan in a disaster. Rotor-wing aircraft can reach places cut off by damaged roads. Fixed-wing aircraft can distribute casualties over longer distances if airports have usable runways and teams can transfer the patients at each end."
+      },
+      {
+        "unit_id": "hems-sar-avalanche-and-disaster-roles::f13",
+        "state": "pass",
+        "draft_sections": [
+          "External loads, alpine rescue and multiple casualties"
+        ],
+        "claim_ids": [
+          "c24",
+          "cx124",
+          "cx126"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "In a mass-casualty event, incident command coordinates resource allocation against demand and receiving capacity. … Military and civilian aircraft operate through the responsible incident and aviation authorities."
+      },
+      {
+        "unit_id": "hems-sar-avalanche-and-disaster-roles::f14",
+        "state": "pass",
+        "draft_sections": [
+          "External loads, alpine rescue and multiple casualties"
+        ],
+        "claim_ids": [
+          "c24"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "In a mass-casualty event, incident command coordinates resource allocation against demand and receiving capacity. Sending several teams to the same patient can leave another site uncovered. … Match treatment needs to receiving capacity."
+      },
+      {
+        "unit_id": "hems-sar-avalanche-and-disaster-roles::f15",
+        "state": "pass",
+        "draft_sections": [
+          "External loads, alpine rescue and multiple casualties"
+        ],
+        "claim_ids": [
+          "c24"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "In a mass-casualty event, incident command coordinates resource allocation against demand and receiving capacity. Sending several teams to the same patient can leave another site uncovered. … Match treatment needs to receiving capacity."
+      },
+      {
+        "unit_id": "hems-patient-selection-and-outcomes::g:trauma_outcome_evidence",
+        "state": "pass",
+        "draft_sections": [
+          "Outcomes, costs and limits of inference"
+        ],
+        "claim_ids": [
+          "cx78",
+          "H20"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "Studies of severe trauma and pediatric trauma include favorable associations in some settings. In a rural trauma cohort, helicopter and ground patients had similar unadjusted mortality. After propensity matching and adjustment, helicopter transport was associated with better survival. Selection, measured differences and regional access limit generalization."
+      },
+      {
+        "unit_id": "hems-patient-selection-and-outcomes::g:non_trauma_and_special_populations",
+        "state": "pass",
+        "draft_sections": [
+          "Outcomes, costs and limits of inference"
+        ],
+        "claim_ids": [
+          "cx76",
+          "cx122",
+          "cx81"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "A review in ischemic stroke found no significant patient-outcome advantage. In an acute coronary syndrome subgroup, the mortality estimate was uncertain. In nontrauma pediatric interfacility transfers by a specialty team, flight shortened time to definitive care without an established mortality difference."
+      },
+      {
+        "unit_id": "hems-patient-selection-and-outcomes::g:confounding_and_evidence_limits",
+        "state": "pass",
+        "draft_sections": [
+          "Outcomes, costs and limits of inference"
+        ],
+        "claim_ids": [
+          "c34"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "Selection for HEMS depends on illness severity, geography, system design and access. A study that compares outcomes after flight with outcomes after ground transfer is comparing different patients, routes and often different teams. Adjustment can reduce measured differences while leaving residual confounding."
+      },
+      {
+        "unit_id": "hems-patient-selection-and-outcomes::f01",
+        "state": "pass",
+        "draft_sections": [
+          "Outcomes, costs and limits of inference"
+        ],
+        "claim_ids": [
+          "cx78",
+          "H20"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "Studies of severe trauma and pediatric trauma include favorable associations in some settings. In a rural trauma cohort, helicopter and ground patients had similar unadjusted mortality. After propensity matching and adjustment, helicopter transport was associated with better survival. Selection, measured differences and regional access limit generalization."
+      },
+      {
+        "unit_id": "hems-patient-selection-and-outcomes::f02",
+        "state": "pass",
+        "draft_sections": [
+          "Outcomes, costs and limits of inference"
+        ],
+        "claim_ids": [
+          "cx76",
+          "cx122",
+          "cx81"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "For stroke or a cardiac emergency, compare the time to the indicated intervention. … A review in ischemic stroke found no significant patient-outcome advantage. … In an acute coronary syndrome subgroup, the mortality estimate was uncertain."
+      },
+      {
+        "unit_id": "hems-patient-selection-and-outcomes::f03",
+        "state": "pass",
+        "draft_sections": [
+          "Outcomes, costs and limits of inference"
+        ],
+        "claim_ids": [
+          "cx81",
+          "cx82"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "In nontrauma pediatric interfacility transfers by a specialty team, flight shortened time to definitive care without an established mortality difference. A separate adult ground-transfer cohort linked pretransport instability and mechanical ventilation to in-transit critical events."
+      },
+      {
+        "unit_id": "hems-patient-selection-and-outcomes::f04",
+        "state": "pass",
+        "draft_sections": [
+          "Outcomes, costs and limits of inference"
+        ],
+        "claim_ids": [
+          "cx75",
+          "cx81"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "Studies of severe trauma and pediatric trauma include favorable associations in some settings. … In nontrauma pediatric interfacility transfers by a specialty team, flight shortened time to definitive care without an established mortality difference."
+      },
+      {
+        "unit_id": "hems-patient-selection-and-outcomes::f05",
+        "state": "pass",
+        "draft_sections": [
+          "Outcomes, costs and limits of inference"
+        ],
+        "claim_ids": [
+          "cx84",
+          "cx85",
+          "cx86"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "Rescue case series describe feasibility or access in otherwise unreachable settings, usually without a comparable ground group. An outcome from one of these populations cannot be transferred uncritically to another."
+      },
+      {
+        "unit_id": "hems-patient-selection-and-outcomes::f06",
+        "state": "pass",
+        "draft_sections": [
+          "Outcomes, costs and limits of inference"
+        ],
+        "claim_ids": [
+          "c34"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "Selection for HEMS depends on illness severity, geography, system design and access. A study that compares outcomes after flight with outcomes after ground transfer is comparing different patients, routes and often different teams. Adjustment can reduce measured differences while leaving residual confounding."
+      },
+      {
+        "unit_id": "hems-patient-selection-and-outcomes::f07",
+        "state": "pass",
+        "draft_sections": [
+          "Outcomes, costs and limits of inference"
+        ],
+        "claim_ids": [
+          "c34"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "Selection for HEMS depends on illness severity, geography, system design and access. A study that compares outcomes after flight with outcomes after ground transfer is comparing different patients, routes and often different teams. Adjustment can reduce measured differences while leaving residual confounding."
+      },
+      {
+        "unit_id": "hems-patient-selection-and-outcomes::f08",
+        "state": "pass",
+        "draft_sections": [
+          "Outcomes, costs and limits of inference"
+        ],
+        "claim_ids": [
+          "c34"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "Selection for HEMS depends on illness severity, geography, system design and access. A study that compares outcomes after flight with outcomes after ground transfer is comparing different patients, routes and often different teams. Adjustment can reduce measured differences while leaving residual confounding."
+      },
+      {
+        "unit_id": "hems-patient-selection-and-outcomes::f09",
+        "state": "pass",
+        "draft_sections": [
+          "Outcomes, costs and limits of inference",
+          "Aircraft, crew and weather"
+        ],
+        "claim_ids": [
+          "c34",
+          "H44"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "Selection for HEMS depends on illness severity, geography, system design and access. A study that compares outcomes after flight with outcomes after ground transfer is comparing different patients, routes and often different teams. … A systematic review of severe trauma found lower mortality overall in groups managed by EMS teams with a physician."
+      },
+      {
+        "unit_id": "hems-patient-selection-and-outcomes::f10",
+        "state": "pass",
+        "draft_sections": [
+          "30-Second Field Summary",
+          "Outcomes, costs and limits of inference"
+        ],
+        "claim_ids": [
+          "H01",
+          "c34",
+          "c35"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "**What will the aircraft change?** Consider flight for difficult or remote access delaying care, faster delivery for time-sensitive treatment, or locally unavailable advanced care. … They cannot establish a universal survival advantage for air transport. Faster response alone also cannot establish a survival effect."
+      },
+      {
+        "unit_id": "hems-cost-risk-and-overtriage::g:overtriage_and_undertriage",
+        "state": "pass",
+        "draft_sections": [
+          "Outcomes, costs and limits of inference"
+        ],
+        "claim_ids": [
+          "cx87",
+          "cx88",
+          "c7"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "Overtriage exposes people to aviation risk, consumes a scarce aircraft and increases cost without a corresponding medical gain. Undertriage can leave a time-sensitive patient without access or advanced care."
+      },
+      {
+        "unit_id": "hems-cost-risk-and-overtriage::g:aviation_risk_to_patient_and_crew",
+        "state": "pass",
+        "draft_sections": [
+          "Outcomes, costs and limits of inference"
+        ],
+        "claim_ids": [
+          "cx87",
+          "cx88",
+          "c7"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "Overtriage exposes people to aviation risk, consumes a scarce aircraft and increases cost without a corresponding medical gain. Undertriage can leave a time-sensitive patient without access or advanced care."
+      },
+      {
+        "unit_id": "hems-cost-risk-and-overtriage::g:cost_resources_and_regional_criteria",
+        "state": "pass",
+        "draft_sections": [
+          "Outcomes, costs and limits of inference"
+        ],
+        "claim_ids": [
+          "c10",
+          "H19"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "Review accepted, canceled and declined missions against the patient’s need, the available ground option and the destination reached. Compare mission decisions with regional indications and limitations. Use individual case review to refine dispatch practice."
+      },
+      {
+        "unit_id": "hems-cost-risk-and-overtriage::f01",
+        "state": "pass",
+        "draft_sections": [
+          "Outcomes, costs and limits of inference"
+        ],
+        "claim_ids": [
+          "cx87",
+          "cx88",
+          "c7"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "Overtriage exposes people to aviation risk, consumes a scarce aircraft and increases cost without a corresponding medical gain. Undertriage can leave a time-sensitive patient without access or advanced care."
+      },
+      {
+        "unit_id": "hems-cost-risk-and-overtriage::f02",
+        "state": "pass",
+        "draft_sections": [
+          "Outcomes, costs and limits of inference"
+        ],
+        "claim_ids": [
+          "cx87",
+          "cx88",
+          "c7"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "Overtriage exposes people to aviation risk, consumes a scarce aircraft and increases cost without a corresponding medical gain. Undertriage can leave a time-sensitive patient without access or advanced care."
+      },
+      {
+        "unit_id": "hems-cost-risk-and-overtriage::f03",
+        "state": "pass",
+        "draft_sections": [
+          "Outcomes, costs and limits of inference"
+        ],
+        "claim_ids": [
+          "cx87",
+          "cx88",
+          "c7"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "Overtriage exposes people to aviation risk, consumes a scarce aircraft and increases cost without a corresponding medical gain. Undertriage can leave a time-sensitive patient without access or advanced care."
+      },
+      {
+        "unit_id": "hems-cost-risk-and-overtriage::f04",
+        "state": "pass",
+        "draft_sections": [
+          "Outcomes, costs and limits of inference"
+        ],
+        "claim_ids": [
+          "cx87",
+          "cx88",
+          "c7"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "Overtriage exposes people to aviation risk, consumes a scarce aircraft and increases cost without a corresponding medical gain. Undertriage can leave a time-sensitive patient without access or advanced care."
+      },
+      {
+        "unit_id": "hems-cost-risk-and-overtriage::f05",
+        "state": "pass",
+        "draft_sections": [
+          "Outcomes, costs and limits of inference"
+        ],
+        "claim_ids": [
+          "c10",
+          "H19"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "Review accepted, canceled and declined missions against the patient’s need, the available ground option and the destination reached. Compare mission decisions with regional indications and limitations. Use individual case review to refine dispatch practice."
+      },
+      {
+        "unit_id": "hems-cost-risk-and-overtriage::f06",
+        "state": "pass",
+        "draft_sections": [
+          "Outcomes, costs and limits of inference"
+        ],
+        "claim_ids": [
+          "c7",
+          "cx89"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "Overtriage exposes people to aviation risk, consumes a scarce aircraft and increases cost without a corresponding medical gain. … Cost-effectiveness estimates depend heavily on baseline severity, the benefit attributed to the air service and the system being modeled."
+      },
+      {
+        "unit_id": "hems-aviation-safety-culture::g:weather_minimums_and_pilot_isolation",
+        "state": "pass",
+        "draft_sections": [
+          "30-Second Field Summary"
+        ],
+        "claim_ids": [
+          "H03"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "Shield the pilot from the clinical nature of the request until the pilot decides conditions are safe for flight. Weather minima are nonnegotiable."
+      },
+      {
+        "unit_id": "hems-aviation-safety-culture::g:helicopter_shopping_and_declined_missions",
+        "state": "pass",
+        "draft_sections": [
+          "A declined mission and the alternate route"
+        ],
+        "claim_ids": [
+          "H05"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "When a requester repeatedly calls services seeking acceptance after a safety refusal, the new operator may lack the first crew’s information. … Reverse helicopter shopping occurs when a service looks for missions others declined and offers transport without the requester approaching it. … Market pressure and incomplete knowledge of the refusal can harm both patient and crew."
+      },
+      {
+        "unit_id": "hems-aviation-safety-culture::g:safety_systems_and_regulation",
+        "state": "pass",
+        "draft_sections": [
+          "A declined mission and the alternate route"
+        ],
+        "claim_ids": [
+          "c31",
+          "c32",
+          "cx94",
+          "H18"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "The operator and aviation regulator set operational requirements. Safety training and reporting support decisions to decline without clinical pressure. Premission risk checklists give the crew an opportunity to identify a condition that requires declining, delaying or changing a flight."
+      },
+      {
+        "unit_id": "hems-aviation-safety-culture::f01",
+        "state": "pass",
+        "draft_sections": [
+          "30-Second Field Summary"
+        ],
+        "claim_ids": [
+          "H03"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "Shield the pilot from the clinical nature of the request until the pilot decides conditions are safe for flight. Weather minima are nonnegotiable."
+      },
+      {
+        "unit_id": "hems-aviation-safety-culture::f02",
+        "state": "pass",
+        "draft_sections": [
+          "30-Second Field Summary"
+        ],
+        "claim_ids": [
+          "H03"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "Shield the pilot from the clinical nature of the request until the pilot decides conditions are safe for flight. Weather minima are nonnegotiable."
+      },
+      {
+        "unit_id": "hems-aviation-safety-culture::f03",
+        "state": "pass",
+        "draft_sections": [
+          "A declined mission and the alternate route"
+        ],
+        "claim_ids": [
+          "H05"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "When a requester repeatedly calls services seeking acceptance after a safety refusal, the new operator may lack the first crew’s information. … Reverse helicopter shopping occurs when a service looks for missions others declined and offers transport without the requester approaching it. … Market pressure and incomplete knowledge of the refusal can harm both patient and crew."
+      },
+      {
+        "unit_id": "hems-aviation-safety-culture::f04",
+        "state": "pass",
+        "draft_sections": [
+          "A declined mission and the alternate route"
+        ],
+        "claim_ids": [
+          "c31",
+          "c32",
+          "cx94",
+          "H18"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "The operator and aviation regulator set operational requirements. Safety training and reporting support decisions to decline without clinical pressure. Premission risk checklists give the crew an opportunity to identify a condition that requires declining, delaying or changing a flight."
+      },
+      {
+        "unit_id": "hems-aviation-safety-culture::f05",
+        "state": "pass",
+        "draft_sections": [
+          "A declined mission and the alternate route"
+        ],
+        "claim_ids": [
+          "c31",
+          "c32",
+          "cx94",
+          "H18"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "The operator and aviation regulator set operational requirements. Safety training and reporting support decisions to decline without clinical pressure. Premission risk checklists give the crew an opportunity to identify a condition that requires declining, delaying or changing a flight."
+      },
+      {
+        "unit_id": "hems-aviation-safety-culture::f06",
+        "state": "pass",
+        "draft_sections": [
+          "A declined mission and the alternate route"
+        ],
+        "claim_ids": [
+          "H33"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "All crew members must agree to launch without coercion. Any crew member can request an abort if the mission becomes potentially unsafe."
+      },
+      {
+        "unit_id": "hems-aviation-safety-culture::f07",
+        "state": "pass",
+        "draft_sections": [
+          "A declined mission and the alternate route"
+        ],
+        "claim_ids": [
+          "cx94",
+          "c33"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "The operator and aviation regulator set operational requirements. Safety training and reporting support decisions to decline without clinical pressure. Premission risk checklists give the crew an opportunity to identify a condition that requires declining, delaying or changing a flight."
+      },
+      {
+        "unit_id": "hems-aviation-safety-culture::f08",
+        "state": "pass",
+        "draft_sections": [
+          "Aircraft, crew and weather"
+        ],
+        "claim_ids": [
+          "cx6",
+          "cx95"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "A twin-engine helicopter is not thereby an instrument-capable service. Aircraft equipment, pilot qualifications, weather minima, terrain and local authorization determine the operation. Night-vision equipment does not remove terrain or weather limits."
+      },
+      {
+        "unit_id": "hems-aviation-safety-culture::f09",
+        "state": "pass",
+        "draft_sections": [
+          "A declined mission and the alternate route"
+        ],
+        "claim_ids": [
+          "c31",
+          "c32",
+          "c33"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "The operator and aviation regulator set operational requirements. Safety training and reporting support decisions to decline without clinical pressure. Premission risk checklists give the crew an opportunity to identify a condition that requires declining, delaying or changing a flight."
+      },
+      {
+        "unit_id": "hems-aviation-safety-culture::f10",
+        "state": "pass",
+        "draft_sections": [
+          "A declined mission and the alternate route"
+        ],
+        "claim_ids": [
+          "c31",
+          "c32",
+          "c33"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "The operator and aviation regulator set operational requirements. Safety training and reporting support decisions to decline without clinical pressure. Premission risk checklists give the crew an opportunity to identify a condition that requires declining, delaying or changing a flight."
+      }
+    ],
+    "completeness": {
+      "expected": 249,
+      "disposed": 249,
+      "missing_unit_ids": [],
+      "duplicate_unit_ids": [],
+      "unknown_unit_ids": [],
+      "failing_without_issue": [],
+      "pass_contradicted": [],
+      "malformed": []
+    },
+    "complete": true,
+    "blocking_unit_ids": [],
+    "optional_unit_ids": [
+      "hems-crew-capability-and-oversight::g:physician_staffing_evidence",
+      "hems-flight-physiology::f03",
+      "hems-flight-physiology::f04",
+      "hems-flight-physiology::g:temperature_humidity_and_dissolved_gas",
+      "hems-helicopter-performance-principles::g:engines_instrument_capability_and_pilots"
+    ]
+  },
+  "criteria_evaluation": null,
+  "provider": "codex-session",
+  "model": "session reviewer",
+  "request": "423d13bc9cdc1e1da943147e1dc913cd688081c8cb0ae05aa38185b94f3f4cff",
+  "response_sha256": "418c1c5c3fb7319592d32c6fde9f255614c9b144818fc12ff1b6d3faf3e48d97",
+  "reviewer": "codex-hems30-primary-independent-reader",
+  "cost_usd": 0,
+  "deterministic_overrides": []
+}

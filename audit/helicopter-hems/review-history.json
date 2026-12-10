@@ -1,0 +1,1062 @@
+[
+  {
+    "revision": "v2",
+    "request": "fc5b85973f01a1724b4ac01044a867b659fe6b9309382e2d2f9f6ce0b20a15fd",
+    "manuscript_sha256": "bea8aeea0a4c1d718f0684481f47e01872bca4a6d3d16824eae702e69612fd7e",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "af4462390268f728fa4cde7d5024dc474ca98e4f3f24fe3d56b3d2be0d222e80",
+      "comparisons": 50,
+      "verdict": "pass_with_revisions",
+      "findings": [
+        {
+          "issue_id": "I01",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "clinical_summary/E03/immediate_actions (H12), Flight physiology and preparation"
+        },
+        {
+          "issue_id": "I02",
+          "severity": "minor",
+          "finding_class": "numeric_discrepancy",
+          "location": "Flight physiology and preparation"
+        },
+        {
+          "issue_id": "I03",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "Flight physiology and preparation"
+        },
+        {
+          "issue_id": "I04",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "Flight physiology and preparation"
+        },
+        {
+          "issue_id": "I05",
+          "severity": "major",
+          "finding_class": "missing_contract_concept",
+          "location": "Landing zone, communication and loading"
+        },
+        {
+          "issue_id": "I06",
+          "severity": "major",
+          "finding_class": "omitted_contraindication",
+          "location": "Landing zone, communication and loading"
+        },
+        {
+          "issue_id": "I07",
+          "severity": "major",
+          "finding_class": "missing_contract_concept",
+          "location": "External loads, alpine rescue and multiple casualties"
+        },
+        {
+          "issue_id": "I08",
+          "severity": "major",
+          "finding_class": "missing_contract_concept",
+          "location": "A declined mission and the alternate route"
+        },
+        {
+          "issue_id": "I09",
+          "severity": "minor",
+          "finding_class": "missing_contract_concept",
+          "location": "A declined mission and the alternate route"
+        },
+        {
+          "issue_id": "I10",
+          "severity": "major",
+          "finding_class": "missing_contract_concept",
+          "location": "Outcomes, costs and limits of inference"
+        },
+        {
+          "issue_id": "I11",
+          "severity": "major",
+          "finding_class": "missing_contract_concept",
+          "location": "clinical_summary/E01/immediate_actions"
+        },
+        {
+          "issue_id": "I12",
+          "severity": "major",
+          "finding_class": "missing_contract_concept",
+          "location": "Outcomes, costs and limits of inference"
+        },
+        {
+          "issue_id": "I13",
+          "severity": "minor",
+          "finding_class": "missing_contract_concept",
+          "location": "Flight physiology and preparation"
+        },
+        {
+          "issue_id": "I14",
+          "severity": "minor",
+          "finding_class": "missing_contract_concept",
+          "location": "Flight physiology and preparation"
+        },
+        {
+          "issue_id": "I15",
+          "severity": "major",
+          "finding_class": "missing_contract_concept",
+          "location": "Aircraft, crew and weather / Flight physiology and preparation"
+        },
+        {
+          "issue_id": "I16",
+          "severity": "major",
+          "finding_class": "missing_contract_concept",
+          "location": "A declined mission and the alternate route / Landing zone, communication and loading"
+        }
+      ]
+    },
+    "independent": {
+      "response_sha256": "41bfc7087a7c73e55205cffeb8271ec0a13df1c0b4e2ad3f2dd4076afb137ab6",
+      "comparisons": 63,
+      "open_instructions": [
+        {
+          "id": "card-goals",
+          "outcome": "contradicted",
+          "candidate_quote": "    - text: Use air transport for timely access to necessary care, faster delivery\n        of a time-sensitive intervention, or required advanced care unavailable locally."
+        },
+        {
+          "id": "card-textbook-scope",
+          "outcome": "contradicted",
+          "candidate_quote": "    - text: For interfacility pneumothorax, Auerbach favors preflight thoracostomy\n        with positive-pressure ventilation, fixed-wing cabin exposure or a prolonged\n        evacuation with minimally trained crew."
+        },
+        {
+          "id": "local-drain-indication",
+          "outcome": "contradicted",
+          "candidate_quote": "The Saskatchewan transport service addresses significant compromise before flight. The transport clinician must reconcile patient trajectory, ventilation, pressure exposure, monitoring and rescue capability with the applicable protocol."
+        }
+      ]
+    }
+  },
+  {
+    "revision": "v3",
+    "request": "033d25bdb72a7979ab70a0a4bdfe6dbfd3155f38e90cb93885237370436666c1",
+    "manuscript_sha256": "cc74deeb6a6994feca401eb6ae28330a47dd448fb5704372ad2d0ec34618768d",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "03a5b01a228613ab413caafbc253e83e2a742ab9fa0dd5b1aef496708d5d6463",
+      "comparisons": 62,
+      "verdict": "pass_with_revisions",
+      "findings": [
+        {
+          "issue_id": "I01",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "Landing zone, communication and loading"
+        },
+        {
+          "issue_id": "I02",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "A declined mission and the alternate route"
+        },
+        {
+          "issue_id": "I03",
+          "severity": "major",
+          "finding_class": "evidence_inadequate",
+          "location": "Outcomes, costs and limits of inference"
+        },
+        {
+          "issue_id": "I04",
+          "severity": "minor",
+          "finding_class": "evidence_inadequate",
+          "location": "Flight physiology and preparation"
+        }
+      ]
+    },
+    "independent": {
+      "response_sha256": "c89a1ab1bf109bddc39cfdb16762dc62d98a91e71e7ed8a465ca7ae6c0c4d2e2",
+      "comparisons": 72,
+      "open_instructions": [
+        {
+          "id": "card-ground",
+          "outcome": "contradicted",
+          "candidate_quote": "- text: Prefer ground EMS when it can provide the necessary care and timely transport."
+        },
+        {
+          "id": "card-long",
+          "outcome": "contradicted",
+          "candidate_quote": "- text: Auerbach calls preflight thoracostomy the rule for pneumothorax with fixed-wing\n        cabin exposure or positive-pressure ventilation. Drain before long evacuations\n        with minimally trained crews."
+        },
+        {
+          "id": "summary-choice",
+          "outcome": "contradicted",
+          "candidate_quote": "**What will the aircraft change?** Ask what the patient would lose by going by ground. A patient on a ledge may need aircraft access even when the flight to hospital is short. A patient at a roadhead may gain more from the critical-care team the aircraft brings than from the flight itself. If ground EMS can deliver the necessary care and timely transport, prefer it. Reassess the choice when the crew arrives or the weather changes."
+        },
+        {
+          "id": "textbook-long",
+          "outcome": "contradicted",
+          "candidate_quote": "Auerbach calls preflight thoracostomy the rule for pneumothorax with fixed-wing cabin exposure or positive-pressure ventilation. Drain before long evacuations with minimally trained crews. Its selected stable helicopter patient with a small pneumothorax needs close monitoring and the ability to intervene."
+        },
+        {
+          "id": "cabin-communication",
+          "outcome": "unresolved",
+          "candidate_quote": "The cabin changes what can be detected. Auscultation and audible alarms can fail in rotor noise. Noise also interferes with speech. Plan headset communication among crew and a means for the patient to signal symptoms."
+        },
+        {
+          "id": "advance-notice",
+          "outcome": "unresolved",
+          "candidate_quote": "At departure, update the receiving center on the patient’s condition and expected arrival so appropriate personnel and equipment are ready."
+        },
+        {
+          "id": "feedback",
+          "outcome": "unresolved",
+          "candidate_quote": "After transport, close the loop with the ground team on en-route changes and the receiving team’s initial plans."
+        }
+      ]
+    }
+  },
+  {
+    "revision": "v4",
+    "request": "94dd4137e2b8b443aed2454210da72e769e2ea2318a3be12d29c5e776cfa4001",
+    "manuscript_sha256": "4591d4f952935f2dee2a949a81c09c81e17c65ae032237d8d31c37dfb1946dbd",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "cb9288009652d93cdb036a0b1b1c5d734703d20ebf9db94038ec23b2ba1444e0",
+      "comparisons": 134,
+      "verdict": "research_required",
+      "findings": [
+        {
+          "issue_id": "I01",
+          "severity": "major",
+          "finding_class": "evidence_inadequate",
+          "location": "Outcomes, costs and limits of inference / rural trauma; References / rural-trauma-hems-cohort-results"
+        },
+        {
+          "issue_id": "I02",
+          "severity": "major",
+          "finding_class": "citation_misattribution",
+          "location": "Evidence packet / H24 / recommendation and recommendation_source_ids"
+        },
+        {
+          "issue_id": "I03",
+          "severity": "major",
+          "finding_class": "evidence_inadequate",
+          "location": "External loads, alpine rescue and multiple casualties / mountain MCI reconnaissance"
+        },
+        {
+          "issue_id": "I04",
+          "severity": "major",
+          "finding_class": "missing_contract_concept",
+          "location": "External loads, alpine rescue and multiple casualties / patient packaging"
+        },
+        {
+          "issue_id": "I05",
+          "severity": "minor",
+          "finding_class": "lost_qualification",
+          "location": "Evidence packet / H21 / claim"
+        },
+        {
+          "issue_id": "I06",
+          "severity": "major",
+          "finding_class": "evidence_inadequate",
+          "location": "External loads, alpine rescue and multiple casualties / communications relay"
+        }
+      ]
+    },
+    "independent": {
+      "response_sha256": "f13090cb355cd9fcb6011b43272936974cfe44adeec92fe992397bbf134347f2",
+      "comparisons": 72,
+      "open_instructions": [
+        {
+          "id": "HEMS-049",
+          "outcome": "contradicted",
+          "candidate_quote": "Give coordinates directly to the pilot. If direct pilot contact is unavailable, relay them through the HEMS ground communications specialist."
+        },
+        {
+          "id": "HEMS-065",
+          "outcome": "unresolved",
+          "candidate_quote": "At dispatch, use readback to catch incorrect locations, reported allergies or equipment needs."
+        },
+        {
+          "id": "HEMS-072",
+          "outcome": "unresolved",
+          "candidate_quote": "In a rural trauma cohort, helicopter and ground patients had similar unadjusted mortality. After propensity matching and adjustment, helicopter transport was associated with better survival."
+        }
+      ]
+    }
+  },
+  {
+    "revision": "v5",
+    "request": "d53e17f9008f93c1be61dd57740c15e1a3f969cad801ea27cd99310e25daa7f5",
+    "manuscript_sha256": "a25d6e8cc5e9a6462edd726d2e54037a12eea4e2a015fd01a975801667e007b3",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "df3ec9d36292758e976130b00831c20fd066530ad3c6b9518c03bc618b247dc0",
+      "comparisons": 58,
+      "verdict": "research_required",
+      "findings": [
+        {
+          "issue_id": "I01",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "External loads, alpine rescue and multiple casualties / H28"
+        },
+        {
+          "issue_id": "I02",
+          "severity": "major",
+          "finding_class": "evidence_inadequate",
+          "location": "External loads, alpine rescue and multiple casualties / H27"
+        }
+      ]
+    },
+    "independent": null
+  },
+  {
+    "revision": "v6",
+    "request": "73d90a954b370a7cfb74ad27df5cb2750fc4a8477da86a7443a2149908091f08",
+    "manuscript_sha256": "f64c1d1f2ec1d03e7683e3d87b8086f50ffa1264464e8e90c1db0463bab23a9e",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "c6362d129db3450856efb1effba0818ac225f273e92589a33765f8f055689f49",
+      "comparisons": 108,
+      "verdict": "pass_with_revisions",
+      "findings": [
+        {
+          "issue_id": "I01",
+          "severity": "minor",
+          "finding_class": "lost_qualification",
+          "location": "External loads, alpine rescue and multiple casualties, first paragraph"
+        }
+      ]
+    },
+    "independent": {
+      "response_sha256": "7c859343c461113d58844d82ac14e0ac324af922da9688e6d9ebbf31ef39a596",
+      "comparisons": 71,
+      "open_instructions": [
+        {
+          "id": "preload-airway-access",
+          "outcome": "contradicted",
+          "candidate_quote": "**Before loading.** Secure the airway and vascular access, control hemorrhage, address hypothermia, provide indicated analgesia, immobilize injuries as appropriate and protect the patient from movement."
+        }
+      ]
+    }
+  },
+  {
+    "revision": "v7",
+    "request": "7c59d19a88191e9d0bf0b20831eeef2ba8020f424ac2e3855759fce7d141ed07",
+    "manuscript_sha256": "c70546a5d91273874f644e89e877450408f73be3c7c230451c6a1fc0341812d6",
+    "published_version": false,
+    "primary": null,
+    "independent": {
+      "response_sha256": "3b70fbd2da451134d1bded1260fc68eb6e43143f07eb4957266179c82090961a",
+      "comparisons": 74,
+      "open_instructions": [
+        {
+          "id": "S7-009",
+          "outcome": "contradicted",
+          "candidate_quote": "    - text: Secure the airway, lines and patient before loading."
+        },
+        {
+          "id": "S7-024",
+          "outcome": "contradicted",
+          "candidate_quote": "Bypassing a smaller hospital for a distant high-level trauma center may be appropriate. Balance any benefit against aviation risk."
+        }
+      ]
+    }
+  },
+  {
+    "revision": "v8",
+    "request": "056f347df8f9ebc14f19d014c16f296a6f39f7e47067e199c6784616d9cd1999",
+    "manuscript_sha256": "8d681ad8dbe42ae0bf47a401acb3377f12245acd9c4bb0c8a3e0b0626c1ca7fd",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "b94362e01c5e5f9675c191ac9be6ab2a9b00b9935886bdcaf64022ff59103130",
+      "comparisons": 52,
+      "verdict": "pass",
+      "findings": []
+    },
+    "independent": null
+  },
+  {
+    "revision": "v9",
+    "request": "9bf00559698542fe0cb212e7ae67bab96357fd813108d393d48b5fef5d15c749",
+    "manuscript_sha256": "d6437dcbe72c6070d368372b7a7b9d4fb1dcc6b416dd55c7a21ed51b1a1a414a",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "86d820257f91a77f5cb49da90b43e0e6ca533ad3874bb84ae5c53d1e122d0636",
+      "comparisons": 53,
+      "verdict": "pass_with_corrections",
+      "findings": [
+        {
+          "issue_id": "I01",
+          "severity": "minor",
+          "finding_class": "citation_placement_unambiguous",
+          "location": "External loads, alpine rescue and multiple casualties / patient positioning and harness"
+        }
+      ]
+    },
+    "independent": {
+      "response_sha256": "cf98a771d5e803773299a6275f501b547d7ff82f2e631e6ac8cd80ef073b9f38",
+      "comparisons": 73,
+      "open_instructions": [
+        {
+          "id": "HEMS-045",
+          "outcome": "contradicted",
+          "candidate_quote": "Pad and secure lines against movement during transfers."
+        },
+        {
+          "id": "HEMS-054",
+          "outcome": "unresolved",
+          "candidate_quote": "With a static long line the team may transfer to a lower landing site when hover or landing performance rules out a pickup into the cabin."
+        }
+      ]
+    }
+  },
+  {
+    "revision": "v10",
+    "request": "e570ac93c6a764db8338b1c2701b77a8927052228938d33b817075516ee2da2b",
+    "manuscript_sha256": "2011040c6ab99e7c2b35d8d4c919db3664abe6dbee191b21b0035d8ac2661bef",
+    "published_version": false,
+    "primary": null,
+    "independent": null
+  },
+  {
+    "revision": "v11",
+    "request": "ebe70d36b77c277e892f197752efb8cfd658e36e1de733f4152db396695c78c0",
+    "manuscript_sha256": "a26d273350a6c0b5c4694e950a7a8ac33ca9ecc510d69f1d089869b32c49c227",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "a0c367a650cd2c7b4adfa5a67dbbb514d2ab5b5631023adf40a64bb4ab754c40",
+      "comparisons": 106,
+      "verdict": "pass_with_revisions",
+      "findings": [
+        {
+          "issue_id": "I01",
+          "severity": "major",
+          "finding_class": "omitted_contraindication",
+          "location": "Landing zone, communication and loading"
+        },
+        {
+          "issue_id": "I02",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "External loads, alpine rescue and multiple casualties"
+        }
+      ]
+    },
+    "independent": {
+      "response_sha256": "8afc9a88e9651f63243dec1dcbcb28c2e21dca277af6b17fbeb5b39023272e67",
+      "comparisons": 72,
+      "open_instructions": [
+        {
+          "id": "field-airway-securement",
+          "outcome": "unresolved",
+          "candidate_quote": "- text: Assess airway patency and ventilation. Treat an airway problem when clinically\n        indicated. Secure existing devices, lines and the patient before loading."
+        }
+      ]
+    }
+  },
+  {
+    "revision": "v12",
+    "request": "3d23d3a2a2984a9421c61d4a9d749ff1ba1fd156d7995529efed53ebc4b0b772",
+    "manuscript_sha256": "bda5daa0466a110bdf5a649fe4d2792c3d9153b3b9bd50d7556c41c51dcf26d9",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "f7f737cd307aac9cbefcd0fa3537e9c3a521e1d3cdcd929f3c24ed4c89199e8e",
+      "comparisons": 51,
+      "verdict": "fail",
+      "findings": [
+        {
+          "issue_id": "I01",
+          "severity": "critical",
+          "finding_class": "citation_misattribution",
+          "location": "clinical_summary/E02/immediate_actions (H29); Landing zone, communication and loading"
+        },
+        {
+          "issue_id": "I02",
+          "severity": "major",
+          "finding_class": "omitted_contraindication",
+          "location": "Landing zone, communication and loading / Hazardous materials; clinical_summary/E02/warnings"
+        }
+      ]
+    },
+    "independent": {
+      "response_sha256": "e863292f75041a98a83ed2281c34745c7d4b0a9cc9883f836d03f6cdd4375c1b",
+      "comparisons": 71,
+      "open_instructions": [
+        {
+          "id": "HEMS-12",
+          "outcome": "contradicted",
+          "candidate_quote": "    - text: Advise the flight crew about known hazardous materials on initial radio\n        contact, before approach."
+        },
+        {
+          "id": "HEMS-13",
+          "outcome": "contradicted",
+          "candidate_quote": "Report known hazardous materials on initial contact, before the aircraft approaches."
+        },
+        {
+          "id": "HEMS-63",
+          "outcome": "contradicted",
+          "candidate_quote": "Appoint one ground contact where possible. Relay the location, wind, slope, surface, obscuration, nearby obstacles and their position relative to the proposed site. Report known hazardous materials on initial contact, before the aircraft approaches. The crew needs this information to assess crew safety, patient contamination, and whether another site or means of transport is necessary. Report wires, antennas, fences, vegetation and approximate obstacle heights."
+        }
+      ]
+    }
+  },
+  {
+    "revision": "v13",
+    "request": "c02134081588ccc0df49a5f0fd2b0879d9da2e9703c67888e109f71a3bab3bb0",
+    "manuscript_sha256": "88e0f99e8163dc72ec25bf569d87fa67b67488624fdb2eb0a06beba5604954ef",
+    "published_version": false,
+    "primary": null,
+    "independent": null
+  },
+  {
+    "revision": "v14",
+    "request": "947f638d2c915db7475920cbfb0f2bf1d8c1ff9b0adcf7fa355b7fbc24801d64",
+    "manuscript_sha256": "6d30a92fe4b1716244dab51139fcd36efdfcd8eec0d37b29605d269783a59a9e",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "4dd7c1809939afecf529b85701ea4d57381a471a5104bafed3826e97c6890207",
+      "comparisons": 78,
+      "verdict": "pass_with_revisions",
+      "findings": [
+        {
+          "issue_id": "I01",
+          "severity": "major",
+          "finding_class": "omitted_contraindication",
+          "location": "clinical_summary/E02/immediate_actions"
+        },
+        {
+          "issue_id": "I02",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "External loads, alpine rescue and multiple casualties"
+        }
+      ]
+    },
+    "independent": {
+      "response_sha256": "83a248c3cc057004dadeae2599351698e3ea0162f864167f018429553c58d3ed",
+      "comparisons": 80,
+      "open_instructions": []
+    }
+  },
+  {
+    "revision": "v15",
+    "request": "035f36f5655b77c487c601203a1c789c1357578fcc8bf3d7d62cf4c931f430d3",
+    "manuscript_sha256": "efae430044eb0332405866bc4e31d791633d90c79205826c38452b301407d97e",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "f343410d1235f63b7785b2db129729e14b95c188a4675800d8a5f8d712bf3b06",
+      "comparisons": 64,
+      "verdict": "pass_with_revisions",
+      "findings": [
+        {
+          "issue_id": "I01",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "clinical_summary/E02/immediate_actions; 30-Second Field Summary; Landing zone, communication and loading"
+        },
+        {
+          "issue_id": "I02",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "A declined mission and the alternate route"
+        },
+        {
+          "issue_id": "I03",
+          "severity": "major",
+          "finding_class": "citation_misattribution",
+          "location": "Landing zone, communication and loading; packet/H16/recommendation_source_ids"
+        }
+      ]
+    },
+    "independent": {
+      "response_sha256": "ebe44e4da2b8a240e84581621b2cd157f083226d57351440349612bce84fc64c",
+      "comparisons": 90,
+      "open_instructions": [
+        {
+          "id": "hems-H31",
+          "outcome": "contradicted",
+          "candidate_quote": "    - text: Decontaminate patients exposed to poisonous or irritating gases who remain\n        contaminated before loading them into the aircraft."
+        },
+        {
+          "id": "hems-255-4-4",
+          "outcome": "contradicted",
+          "candidate_quote": "Decontaminate patients exposed to poisonous or irritating gases who remain contaminated before loading them into the aircraft."
+        },
+        {
+          "id": "hems-285-5-5",
+          "outcome": "contradicted",
+          "candidate_quote": "Under FAA guidance, patients contaminated by poisonous or irritating gases must be decontaminated before helicopter loading."
+        },
+        {
+          "id": "hems-293-6-7",
+          "outcome": "contradicted",
+          "candidate_quote": "ICAR distinguishes necessary extrication from subsequent transport. When horizontal extrication is impossible, as in a narrow crevasse, it advises considering a Kendrick Extrication Device or similar device to stabilize the spine during nonhorizontal extrication."
+        }
+      ]
+    }
+  },
+  {
+    "revision": "v16",
+    "request": "fab60dc52a5657df6086efa712e0ae312e5fce6e4615f8d89455bd65fe63abcc",
+    "manuscript_sha256": "6c7e4b3587d3c805e75c9d3c38014075879689044c1da9a967ef596f4cf9921f",
+    "published_version": false,
+    "primary": null,
+    "independent": {
+      "response_sha256": "d679da20e9a3166cf1bfd694bf4dcd81bf0265bf1578aeca62265ac2e0e20c57",
+      "comparisons": 92,
+      "open_instructions": []
+    }
+  },
+  {
+    "revision": "v17",
+    "request": "84a3ab97fac935faab5f59a415d690276691af5f70075cbdb31aebd43866b818",
+    "manuscript_sha256": "4e8e8d2fee0760b9b10d373968aba2316a29c677b89f8b3135dabb2099e45a0b",
+    "published_version": false,
+    "primary": null,
+    "independent": null
+  },
+  {
+    "revision": "v18",
+    "request": "211fb9bb82d2f3185848978e69877dc0f397c1d5f15336dd354fbc13bf8b5bd8",
+    "manuscript_sha256": "73e110427f3b0566d3c24723927e257e238001e1a32fe56229e5c1de044f0f80",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "f945d3f968bfaad37fa37863613b03a72ccd7e96abd2661b1ccc31f618d2598b",
+      "comparisons": 10,
+      "verdict": "pass_with_revisions",
+      "findings": [
+        {
+          "issue_id": "I01",
+          "severity": "major",
+          "finding_class": "omitted_contraindication",
+          "location": "Landing zone, communication and loading / final approach"
+        },
+        {
+          "issue_id": "I02",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "Landing zone, communication and loading / selection of ground contact"
+        }
+      ]
+    },
+    "independent": {
+      "response_sha256": "6773f2086145011d61da3a8ed6559943f11538e02c823c460fc8919f6e405598",
+      "comparisons": 92,
+      "open_instructions": []
+    }
+  },
+  {
+    "revision": "v19",
+    "request": "3eddca5e205313e926b2c40a5868527c9a1e43573cc5bf72338f7665f361240e",
+    "manuscript_sha256": "e6701aacc772d30d4a3baf484f24cf7abb9ed940f0727c8409657b1abfc5b32a",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "16974b088d6030c620c19bd8f82a513cd108432140c455e4f397d5c0ac070175",
+      "comparisons": 158,
+      "verdict": "pass_with_revisions",
+      "findings": [
+        {
+          "issue_id": "I01",
+          "severity": "minor",
+          "finding_class": "stylistic_preference",
+          "location": "Aircraft, crew and weather"
+        },
+        {
+          "issue_id": "I02",
+          "severity": "minor",
+          "finding_class": "stylistic_preference",
+          "location": "Flight physiology and preparation"
+        },
+        {
+          "issue_id": "I03",
+          "severity": "minor",
+          "finding_class": "stylistic_preference",
+          "location": "Flight physiology and preparation"
+        },
+        {
+          "issue_id": "I04",
+          "severity": "minor",
+          "finding_class": "stylistic_preference",
+          "location": "Flight physiology and preparation"
+        },
+        {
+          "issue_id": "I05",
+          "severity": "minor",
+          "finding_class": "stylistic_preference",
+          "location": "Flight physiology and preparation"
+        },
+        {
+          "issue_id": "I06",
+          "severity": "minor",
+          "finding_class": "stylistic_preference",
+          "location": "Landing zone, communication and loading"
+        },
+        {
+          "issue_id": "I07",
+          "severity": "minor",
+          "finding_class": "stylistic_preference",
+          "location": "Landing zone, communication and loading"
+        },
+        {
+          "issue_id": "I08",
+          "severity": "minor",
+          "finding_class": "stylistic_preference",
+          "location": "External loads, alpine rescue and multiple casualties"
+        },
+        {
+          "issue_id": "I09",
+          "severity": "minor",
+          "finding_class": "stylistic_preference",
+          "location": "External loads, alpine rescue and multiple casualties"
+        },
+        {
+          "issue_id": "I10",
+          "severity": "minor",
+          "finding_class": "stylistic_preference",
+          "location": "External loads, alpine rescue and multiple casualties"
+        }
+      ]
+    },
+    "independent": {
+      "response_sha256": "84f5782f7e358726f2ffaa7c67908f5188f77e8a302f23b0f32d6049cd1409b4",
+      "comparisons": 92,
+      "open_instructions": []
+    }
+  },
+  {
+    "revision": "v20",
+    "request": "f7e81986da4145705eabc34a8c32940c2885fa4ebb9841c0cec6bb8aa391b9dd",
+    "manuscript_sha256": "465ab02b72d6e047f6644e3d5ec3ad14248b6b5c0f78cf5b0ea99bbd79e78cad",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "56a9b875eb56b5cf2f935856c4733fa99087f5f240864eaffac00006e59ba7a7",
+      "comparisons": 64,
+      "verdict": "pass",
+      "findings": []
+    },
+    "independent": {
+      "response_sha256": "6f5b27ec58c8820012233185a9ac6ac964bcdb2eb9141b54551184cbaf101674",
+      "comparisons": 98,
+      "open_instructions": []
+    }
+  },
+  {
+    "revision": "v21",
+    "request": "0152056918cc07013ddb0ecbf3df2ad26ff220559620263c8eb6626000317be1",
+    "manuscript_sha256": "90644a9915dc44acffb1316483c7c98e412f83fcf0962ef117b86367d1037a32",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "c565b9aab9791824abc3d8c01c958d604cfdd7c3a3bbed6daca14642cc878856",
+      "comparisons": 113,
+      "verdict": "pass_with_revisions",
+      "findings": [
+        {
+          "issue_id": "I01",
+          "severity": "major",
+          "finding_class": "citation_misattribution",
+          "location": "clinical_summary/E03/immediate_actions (H09, patient restraint)"
+        }
+      ]
+    },
+    "independent": {
+      "response_sha256": "b8dac9af6e708a40eeabbf1b4cc4c64f1f41e5850f5165f419ab7e1aacf15a87",
+      "comparisons": 86,
+      "open_instructions": [
+        {
+          "id": "card-H03",
+          "outcome": "contradicted",
+          "candidate_quote": "    - text: Activate through coordinated dispatch. Give clinical needs to medical\n        dispatch and the receiving team. Withhold acuity from the pilot during acceptance.\n        Weather minima are nonnegotiable."
+        },
+        {
+          "id": "summary-flight-acceptance",
+          "outcome": "contradicted",
+          "candidate_quote": "**Aviation safety.** Use the regional coordinating service. Report the patient’s clinical needs to medical dispatch and the receiving team. Withhold patient acuity from the pilot during flight acceptance. Weather minima are nonnegotiable."
+        },
+        {
+          "id": "lz-coordinator",
+          "outcome": "contradicted",
+          "candidate_quote": "Designate a landing-zone coordinator. If staffing permits, choose a responder outside the medical team so the treating clinician can stay with the patient. Ada County assigns the role to someone free of direct patient care."
+        }
+      ]
+    }
+  },
+  {
+    "revision": "v22",
+    "request": "e570b4bd8834512fbe4ce9459d70deb6ec41d04cf16f12a009aa520a06f71dd0",
+    "manuscript_sha256": "4a89c3392658ae7ee66cc4d8dd5b1a6819e7877a29907c8a975c85863e3e3a56",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "43bf5e0fcd5fb7b57bd70c665ff46844f4ac3775a0e60139cf432c0d84875952",
+      "comparisons": 72,
+      "verdict": "pass_with_revisions",
+      "findings": [
+        {
+          "issue_id": "I01",
+          "severity": "major",
+          "finding_class": "missing_contract_concept",
+          "location": "A declined mission and the alternate route / initial-contact instructions"
+        }
+      ]
+    },
+    "independent": {
+      "response_sha256": "fec2678f7a8e12a2be855515090cce06bbd8b37d1d5c25475a581d3fe6c9be24",
+      "comparisons": 94,
+      "open_instructions": []
+    }
+  },
+  {
+    "revision": "v23",
+    "request": "d25a869b7af2a1c80c433077fedb333dc9b2278fbe8072d0c0c45f9583ba7178",
+    "manuscript_sha256": "0fc8e1380a3985d02c0303330847f64461eb76b7f309d945eaf401bfc2d7c2b7",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "48be57c859033f6f71a9d88e0084ae522f5f81adcfdc246d10ebca3fad5de810",
+      "comparisons": 77,
+      "verdict": "pass_with_revisions",
+      "findings": [
+        {
+          "issue_id": "I01",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "clinical_summary/E01/immediate_actions"
+        },
+        {
+          "issue_id": "I02",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "clinical_summary/E01/immediate_actions"
+        }
+      ]
+    },
+    "independent": {
+      "response_sha256": "ab32c97ad6471740c103f4610e03c205e46e4d6799885754420c6a70674cab1c",
+      "comparisons": 100,
+      "open_instructions": [
+        {
+          "id": "HEMS-228-230",
+          "outcome": "contradicted",
+          "candidate_quote": "    - text: 'Auerbach permits helicopter transfer of an early, small, stable pneumothorax\n        with close monitoring and a skilled crew able to intervene. Assess flight\n        profile, ventilation and rescue capability. '"
+        },
+        {
+          "id": "HEMS-297-0-3",
+          "outcome": "contradicted",
+          "candidate_quote": "**Before loading.** Assess airway patency and ventilation. Address a threatened airway and the need for vascular access according to the patient’s condition, the flight and anticipated access in the cabin. Secure any existing airway devices and lines. Control hemorrhage, address hypothermia, give indicated analgesia and immobilize injuries as appropriate."
+        },
+        {
+          "id": "HEMS-297-7-8",
+          "outcome": "contradicted",
+          "candidate_quote": "Give ordered medication, assess ventilation and sedation needs before loading, and provide eye and hearing protection for the patient. Plan a difficult procedure on the ground when clinically feasible, weighing its urgency against delay to definitive care."
+        }
+      ]
+    }
+  },
+  {
+    "revision": "v24",
+    "request": "8c5920dffe5ace9e0ca6a2299e241ea47ad8ea1ca6528f0ce5ade42458b8a3c7",
+    "manuscript_sha256": "c2f681568a57b0138677b70726a4227a21ab684684d75d2fb6607bc979f6c7e6",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "2946ef83369db9be92f193946159a4033ca2c55f41c97c2b5576dd123bcdf095",
+      "comparisons": 76,
+      "verdict": "pass_with_revisions",
+      "findings": [
+        {
+          "issue_id": "I01",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "clinical_summary/E01/immediate_actions"
+        }
+      ]
+    },
+    "independent": {
+      "response_sha256": "003ee97fd320bcdea8641bc132432aa4c85cbbe758d840dfc04f109107712904",
+      "comparisons": 103,
+      "open_instructions": [
+        {
+          "id": "mci-extrication",
+          "outcome": "contradicted",
+          "candidate_quote": "**Before loading.** In a mountain incident involving several casualties, immediate danger from terrain, weather or time pressure can give rapid extrication and evacuation priority over nonurgent treatment. Give feasible lifesaving care and continue other indicated interventions at a safer site."
+        }
+      ]
+    }
+  },
+  {
+    "revision": "v25",
+    "request": "56dac88fe8de73e0119b14d9046238fa6ae62d99ad964d79907a89e05188df27",
+    "manuscript_sha256": "c579c7dd4f90ab3982a6838696ac735000d1b7313e70f687ac7269fa40142e21",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "8942c6e3e2c8b5bc16bf1531dc77c86ec459021708c2f8295b9ed59a20d8e104",
+      "comparisons": 76,
+      "verdict": "pass_with_revisions",
+      "findings": [
+        {
+          "issue_id": "I01",
+          "severity": "major",
+          "finding_class": "omitted_contraindication",
+          "location": "Flight physiology and preparation / Before loading; clinical_summary/E03/immediate_actions"
+        },
+        {
+          "issue_id": "I02",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "clinical_summary/E01/immediate_actions"
+        }
+      ]
+    },
+    "independent": {
+      "response_sha256": "f0b4512b8edfa0c211d52857ed7bab8cd970869021026ba9e94f2866774ba1c9",
+      "comparisons": 97,
+      "open_instructions": [
+        {
+          "id": "R097",
+          "outcome": "contradicted",
+          "candidate_quote": "**Before loading.** In a mountain mass-casualty incident, consider time, terrain and weather. In some situations rapid extrication and evacuation take priority over medical treatment. Continue treatment at a safer site when necessary. [@doi-10-1089-ham-2017-0143-mountain-specific-principles] [@doi-10-1186-s13049-020-00790-1-abstract-recommendations] Assess airway patency and ventilation. Address a threatened airway and the need for vascular access according to the patient’s condition, the flight and anticipated access in the cabin. Secure any existing airway devices and lines. Control life-threatening hemorrhage. Address hypothermia and provide indicated analgesia and injury immobilization as the patient’s needs, access and scene safety permit."
+        }
+      ]
+    }
+  },
+  {
+    "revision": "v26",
+    "request": "3eeeab4e8a3c2f1e2df417faaf5c4f6c6f1747008f7268a8a3cae7cd338865c8",
+    "manuscript_sha256": "77aafb696e961e3ddba379cde43a20abb9c3667b61a0ec86eb21383d62a48ab9",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "a95e696c8376442572644f301967a0545675bd8e9d2ae2ffc41c6020e087e3c1",
+      "comparisons": 85,
+      "verdict": "pass_with_revisions",
+      "findings": [
+        {
+          "issue_id": "I01",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "clinical_summary/E03/immediate_actions"
+        },
+        {
+          "issue_id": "I02",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "clinical_summary/E03/immediate_actions"
+        }
+      ]
+    },
+    "independent": {
+      "response_sha256": "a1b82945c3c908796cbf5a497b09cc9cc584a18f2cddb2c47c6ec78939dd5226",
+      "comparisons": 97,
+      "open_instructions": [
+        {
+          "id": "HEMS-062",
+          "outcome": "contradicted",
+          "candidate_quote": "**Before loading.** In a mountain mass-casualty incident, consider time, terrain and weather. In some situations rapid extrication and evacuation take priority over medical treatment. Continue treatment at a safer site when necessary. [@doi-10-1089-ham-2017-0143-mountain-specific-principles] [@doi-10-1186-s13049-020-00790-1-abstract-recommendations] In mountain multiple trauma, first control life-threatening bleeding as scene safety permits. Assess airway patency and ventilation and provide lifesaving airway or breathing support before other preparation. [@doi-10-1186-s13049-020-00790-1-abstract-recommendations] Plan vascular access according to the patient’s condition, flight duration and anticipated access in the cabin."
+        }
+      ]
+    }
+  },
+  {
+    "revision": "v27",
+    "request": "ebabda5a42e029df981d9b824354b794945c3ca21cf38720dc3f356cca9e43d9",
+    "manuscript_sha256": "b66609e19d78d42e04a4e5d63bf944821efcca57181b32e7e8291fa94f501d58",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "58840695191b11093a016fee1dd46912d807d60f47f03eb15571fc979ca6df18",
+      "comparisons": 109,
+      "verdict": "pass_with_revisions",
+      "findings": [
+        {
+          "issue_id": "I01",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "clinical_summary/E03/immediate_actions and Flight physiology and preparation / Before loading"
+        }
+      ]
+    },
+    "independent": {
+      "response_sha256": "27b9377e3c2cfcebbce58a44d67c96ceec11bd60d98f6c55f8827f92f7938568",
+      "comparisons": 110,
+      "open_instructions": []
+    }
+  },
+  {
+    "revision": "v28",
+    "request": "ca9a1171fe141c987fa4c9002a4770b02d6bb55230ea4b6a36625f7e05d184ae",
+    "manuscript_sha256": "2b898683c15c49870350964468b847a26db552254d30b92f8a6edb7515797f4b",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "43ec80b10134571ab3b6ae471ccf25d2fdea3bd72b827050c34790d712aeab5b",
+      "comparisons": 93,
+      "verdict": "pass_with_revisions",
+      "findings": [
+        {
+          "issue_id": "I01",
+          "severity": "minor",
+          "finding_class": "missing_contract_concept",
+          "location": "Aircraft, crew and weather / Outcomes, costs and limits of inference"
+        },
+        {
+          "issue_id": "I02",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "Choosing the mission and the destination / mountain brain-injury example"
+        },
+        {
+          "issue_id": "I03",
+          "severity": "major",
+          "finding_class": "omitted_contraindication",
+          "location": "Flight physiology and preparation / cabin constraints; Aircraft, crew and weather / repositioning"
+        }
+      ]
+    },
+    "independent": {
+      "response_sha256": "8265c3947107e25427927029b4f8f03fd344cd3c747a181269614341996cec84",
+      "comparisons": 108,
+      "open_instructions": [
+        {
+          "id": "card-84",
+          "outcome": "contradicted",
+          "candidate_quote": "    - text: Consider flight for otherwise inaccessible care, earlier time-sensitive\n        intervention or necessary advanced care unavailable locally. Weigh expected\n        benefit against risks to patient and crew."
+        }
+      ]
+    }
+  },
+  {
+    "revision": "v29",
+    "request": "43c3fab8e47cfc08347cda28281b5be700c68f7d15a47a6bda88b21c90a50335",
+    "manuscript_sha256": "bbb44bcfa27787d0bdebc6efa8e876ec085e1b2f4974e807d150a172208e614d",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "65359949e6b753d788385410b29d7fab6ea6ab7eab6f22bdf8624665265d0a2a",
+      "comparisons": 102,
+      "verdict": "pass_with_revisions",
+      "findings": [
+        {
+          "issue_id": "I01",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "clinical_summary/E03/immediate_actions; Flight physiology and preparation / Before loading: mountain mass-casualty response"
+        }
+      ]
+    },
+    "independent": {
+      "response_sha256": "4b4d5f92f6a5b995d546ecbcf036b396b25827a05587712a2673570b9f8f0248",
+      "comparisons": 105,
+      "open_instructions": [
+        {
+          "id": "individual-care-framing",
+          "outcome": "contradicted",
+          "candidate_quote": "**Preparing an individual trauma patient.** These measures apply to an isolated patient or after scene-wide assessment and triage when resources and transport priorities permit. In mountain multiple trauma, first control life-threatening bleeding as scene safety permits. Assess airway patency and ventilation and provide lifesaving airway or breathing support before other preparation."
+        }
+      ]
+    }
+  },
+  {
+    "revision": "v30",
+    "request": "423d13bc9cdc1e1da943147e1dc913cd688081c8cb0ae05aa38185b94f3f4cff",
+    "manuscript_sha256": "ba01b4fbc660d596ac88380235aff3fa11fb0f439ba2a980b690a3b6e87aab49",
+    "published_version": true,
+    "primary": {
+      "response_sha256": "418c1c5c3fb7319592d32c6fde9f255614c9b144818fc12ff1b6d3faf3e48d97",
+      "comparisons": 112,
+      "verdict": "pass",
+      "findings": []
+    },
+    "independent": {
+      "response_sha256": "1b572a5dd0bd1de82dde73afb32071e729dbbdb948b26fcc76d095218ced4eae",
+      "comparisons": 108,
+      "open_instructions": []
+    }
+  }
+]

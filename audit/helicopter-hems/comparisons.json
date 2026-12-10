@@ -1,0 +1,3150 @@
+{
+  "request": "423d13bc9cdc1e1da943147e1dc913cd688081c8cb0ae05aa38185b94f3f4cff",
+  "reading": "ce910fcdd0926e306f3b4c788c5e2e4cb8323953322807e2bf4c17859600728d",
+  "primary_response_sha256": "418c1c5c3fb7319592d32c6fde9f255614c9b144818fc12ff1b6d3faf3e48d97",
+  "instruction_response_sha256": "1b572a5dd0bd1de82dde73afb32071e729dbbdb948b26fcc76d095218ced4eae",
+  "writer": "Codex author for second edition helicopter-hems",
+  "primary_reader": "codex-hems30-primary-independent-reader",
+  "independent_reader": "codex-session-root-hems30_exact-v30",
+  "frozen_file_sha256": {
+    "candidate.md": "ba01b4fbc660d596ac88380235aff3fa11fb0f439ba2a980b690a3b6e87aab49",
+    "corpus.txt": "8580130e40759e3d4f5b2b3f09713ab54871709b7e5e71fa1380193650f13024",
+    "input.md": "cbf76322b5a90c3de75660a3b8daa30ff2499ed57fb79445da569b7b41d59ad6",
+    "instructions.md": "300f5fd62857a2d35136d592f2f4da66bc93d0d01a697375ee8e45da3f463508",
+    "packet.json": "b723ae1175d27d772387f6f9d68cbfe4b9dec1d09a3359c43f5403eaba99b054",
+    "response-schema.json": "79f8d97f0ea286014ddb4ff8ef62629d897426da368fc5f9cde56098ec1718ad",
+    "review.json": "cfd7118c9d6e9116afe9ee33e3bf0af10a8d25c73d5ff4a6c327c37be17c62a9"
+  },
+  "sections_examined": [
+    "S01",
+    "S02",
+    "S03",
+    "S04",
+    "S05",
+    "S06",
+    "S07",
+    "S08",
+    "S09",
+    "S10"
+  ],
+  "primary": [
+    {
+      "candidate_quote": "    - text: Consider flight for difficult or remote access delaying care, faster delivery\n        for time-sensitive treatment, or locally unavailable advanced care. Weigh\n        the benefit against risks to patient and crew.",
+      "outcome": "supported",
+      "reason": "H01 current. The 2021 joint utilization statement permits any one of access, time to a time-sensitive intervention or otherwise unavailable care. Risk to patient and crew must be weighed for each flight.",
+      "section": "S01",
+      "challenge": "Which patient goals warrant considering flight?",
+      "sources": [
+        {
+          "source_id": "doi-10-1080-10903127-2021-1967534",
+          "passage_sha256": "f80174423ada81fb8c3c25174bf90360a3b9cc370a98682ceb6ce9302ee6bfba"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: Prefer ground EMS when it can deliver the necessary level of care and\n        timely transport to definitive care.",
+      "outcome": "supported",
+      "reason": "H02 current. Ground must provide both the level of care and timely access. A nearby ambulance lacking required critical-care capability does not meet both conditions.",
+      "section": "S01",
+      "challenge": "Does timely arrival alone establish a ground preference?",
+      "sources": [
+        {
+          "source_id": "doi-10-1080-10903127-2021-1967534",
+          "passage_sha256": "58512b55b70c6ec0af549f9b659223ee319c07178fe9d67373267de599d74d6d"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: Use coordinated dispatch. Give clinical needs to medical dispatch and\n        the receiving team. Shield the pilot from clinical details until flight safety\n        is decided. Weather minima are nonnegotiable.",
+      "outcome": "supported",
+      "reason": "H03 current. The textbook distinguishes sharing clinical information with the medical team from keeping the pilot insulated during the safety decision. The 2021 joint position recommends coordinated regional dispatch.",
+      "section": "S01",
+      "challenge": "Does patient acuity override an aviation limit?",
+      "sources": [
+        {
+          "source_id": "auerbach-2017-ch58-section-logistics-safety-altitude-cabin-lz",
+          "passage_sha256": "ee5873cd1206bea2eebdcca366255d8984c6f84227da944081ced06b3a790d14"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: Ground EMS clinicians on scene can cancel an air response for undue risk\n        to the air crew or aircraft, undue risk to ground crews, or failure to meet\n        any patient-centered air transport goal.",
+      "outcome": "supported",
+      "reason": "H04 current. The joint position statement, Risk Identification and Safety Considerations, lists separate grounds. Ground clinicians may cancel for risk to ground personnel even if air transport could have clinical benefit. H37 labels the suggested timing as a field application, with no formal recommendation status.",
+      "section": "S01",
+      "challenge": "Who may cancel and must all three grounds coexist?",
+      "sources": [
+        {
+          "source_id": "air-medical-joint-position-2021-full",
+          "passage_sha256": "79ba541c1945b7bdbfec9e9dac29dd886152b95d1ca0b031bfa35c18d02125af"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: With concurrent physician oversight consultation, field air clinicians\n        can redirect to ground EMS if no primary air transport goal is met, regardless\n        of financial impact on the air service.",
+      "outcome": "supported",
+      "reason": "H35 current. The field air clinician can redirect with concurrent physician consultation when none of the three primary goals is served. Revenue does not decide. A patient requiring locally unavailable care still meets a primary goal.",
+      "section": "S01",
+      "challenge": "Is redirection unilateral or financially contingent?",
+      "sources": [
+        {
+          "source_id": "air-medical-joint-position-2021-full",
+          "passage_sha256": "00bf1b6a5b2d3b3ac869b7a78c167afc3db2647b0fa1c4a08a9a58072af78388"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: On the initial request, give the patient location, landing-zone setup\n        and how the flight crew will reach the patient. Repeat back critical details.",
+      "outcome": "supported",
+      "reason": "H34 current. Auerbach, initial communications, covers patient location, setup, access for the medical crew, and readback of critical information. A landing site below the patient requires an explicit plan for getting there.",
+      "section": "S01",
+      "challenge": "What operational details belong in the first request?",
+      "sources": [
+        {
+          "source_id": "auerbach-2017-ch58-section-logistics-safety-altitude-cabin-lz",
+          "passage_sha256": "234fd5d1524ebe7f8695fa6343db2b5b09a41ca8bed3abb2122d5610eff6dc9c"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: After a safety refusal, continue a safe alternative. Avoid calling successive\n        programs seeking acceptance or offering unsolicited transport for a mission\n        another program declined for safety.",
+      "outcome": "supported",
+      "reason": "H05 current. Both requester shopping and unsolicited offers after a safety refusal are discouraged in the joint statement. Continuing an alternate transport plan preserves care while the risk is assessed.",
+      "section": "S01",
+      "challenge": "May a service solicit a declined safety mission?",
+      "sources": [
+        {
+          "source_id": "air-medical-joint-position-2021-full",
+          "passage_sha256": "b94fff2422c945b809abd22261d8b5d301ce640c5b1a62a6a3de7642b4b2d7ab"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: If another program is legitimately consulted, disclose earlier refusals\n        and reasons. That program should ask about prior refusals and conduct its\n        own safety evaluation.",
+      "outcome": "supported",
+      "reason": "H06 current. In Mission Refusals the requester discloses prior information and the subsequent agency enquires and completes its own risk assessment. Weather at another base can differ from persistent hazard at the destination.",
+      "section": "S01",
+      "challenge": "Does disclosure substitute for independent review?",
+      "sources": [
+        {
+          "source_id": "air-medical-joint-position-2021-scenes",
+          "passage_sha256": "db23ccd7cf86b5961a46d7d32c1b04ed495d38cb6926255275ee1128f27bc2a8"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: Only trained ground personnel should approach, wearing eye and ear protection,\n        after crew permission and by the designated route.",
+      "outcome": "supported",
+      "reason": "H07 current. Auerbach, Ground personnel, requires LZ training and following the crew’s directions, with eye and ear protection. Permission and the indicated route are given in the preceding approach passage.",
+      "section": "S01",
+      "challenge": "May a willing but untrained bystander help load?",
+      "sources": [
+        {
+          "source_id": "auerbach-2017-ch58-section-logistics-safety-altitude-cabin-lz",
+          "passage_sha256": "b0cf6279f3dc7ce900a8275ee5383aabda7f35f7e2c40605e0a1354b4888961d"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: Tell the crew about hazardous materials. FAA specifies reporting hazardous\n        gases on initial radio contact. Ada County requires reporting all hazardous\n        materials before approach.",
+      "outcome": "supported",
+      "reason": "H29 current for FAA initial gas warning. Gas at the scene can endanger crew and engines before loading, so deferring notification until touchdown changes the action.",
+      "section": "S01",
+      "challenge": "Which hazard must be reported on first radio contact?",
+      "sources": [
+        {
+          "source_id": "faa-aim-10-2-3-landing-zone-safety",
+          "passage_sha256": "332d5de73769be2d62add281ab92f77b20bed48cb04a585a1f3be473d0377891"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: Tell the crew about hazardous materials. FAA specifies reporting hazardous\n        gases on initial radio contact. Ada County requires reporting all hazardous\n        materials before approach.",
+      "outcome": "supported",
+      "reason": "H29 current for Ada County G-05. The broader county requirement applies to all hazardous materials before aircraft approach. The card identifies each issuer separately.",
+      "section": "S01",
+      "challenge": "Does the county use the same trigger and scope?",
+      "sources": [
+        {
+          "source_id": "ada-county-2025-swo-g05-landing-zones",
+          "passage_sha256": "a333b60eb8185434fa9a0b3239debbd4961212c70656673002b7976372cfd47b"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: On the initial radio call, describe each known obstacle to the pilot,\n        including its position and approximate height.",
+      "outcome": "supported",
+      "reason": "H32 current. FAA AIM, obstacle reporting, asks for description, relative position and approximate height on initial radio call. A known antenna matters even if it is outside the touchdown footprint.",
+      "section": "S01",
+      "challenge": "When is obstacle reporting due and what must be reported?",
+      "sources": [
+        {
+          "source_id": "faa-aim-10-2-3-landing-zone-safety",
+          "passage_sha256": "ce9f40728847677801f0387aba6217c7dbfc61e80345b59512d48c07e4858774"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: After exposure to poisonous or irritating gas, ensure decontamination\n        before loading the patient. Gas can remain on clothing unnoticed.",
+      "outcome": "supported",
+      "reason": "H31 current. FAA AIM specifically mandates decontamination of patients exposed to poisonous or irritating gases before loading. Other hazardous material can require special packaging or alternate transport under the preceding paragraph.",
+      "section": "S01",
+      "challenge": "Are all hazardous substances treated as gases requiring decontamination?",
+      "sources": [
+        {
+          "source_id": "faa-aim-10-2-3-landing-zone-safety",
+          "passage_sha256": "790c12b3727a33dddef0024a7d2ffb9f04f3d2c5be3e9913eb2f812149aa93e2"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: All crew members must agree to launch without coercion. Any crew member\n        can request an abort if the mission becomes potentially unsafe.",
+      "outcome": "supported",
+      "reason": "H33 current. In the joint Safety Factors discussion, unanimous uncoerced agreement applies to launch. A single crew member may request abort once the mission becomes potentially unsafe.",
+      "section": "S01",
+      "challenge": "Does a crew member need consensus to raise an abort?",
+      "sources": [
+        {
+          "source_id": "air-medical-joint-position-2021-scenes",
+          "passage_sha256": "f283cc2b415799ed2962664719149738aa2cf7cc2cefd30f90bbac0695e40cc5"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: For an ordinary mountain trauma MCI, establish command and triage. Limit\n        initial care to rapid life- or limb-saving actions until the whole scene is\n        assessed and all casualties triaged.",
+      "outcome": "supported",
+      "reason": "H42 current. ICAR initial response, grade 1C plus detailed text. Open an airway or stop major bleeding at the first contact. Reserve advanced individual treatment until the scene assessment and all initial triage are complete.",
+      "section": "S01",
+      "challenge": "Can an individual receive advanced care before all ordinary trauma casualties are triaged?",
+      "sources": [
+        {
+          "source_id": "doi-10-1089-ham-2017-0143-mountain-specific-principles",
+          "passage_sha256": "1d9a1b3fe2ba29ecdb1db60cc43a73b15725a7304715e788b3f479b9e68c01c2"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: For multiple lightning casualties, ICAR prioritizes resuscitation of apneic\n        victims without obvious lethal injuries over treatment of victims with vital\n        signs.",
+      "outcome": "supported",
+      "reason": "H45 current. The grade 1B ICAR recommendation is for nonbreathing victims without obvious lethal injuries, including preserved circulation. A spontaneously breathing victim can wait for a resuscitation priority patient.",
+      "section": "S01",
+      "challenge": "Does a lightning casualty with circulation but apnea qualify?",
+      "sources": [
+        {
+          "source_id": "doi-10-1089-ham-2017-0143-mountain-specific-principles",
+          "passage_sha256": "859405e75d7268e0259f4bbae9b6dea736d0169b4eb3f4feb905832bbb3dd758"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: In a mountain mass-casualty incident, time, terrain or weather can give\n        rapid extrication and evacuation priority over medical treatment.",
+      "outcome": "supported",
+      "reason": "H36 current. ICAR mountain MCI guidance makes priority conditional on time, terrain or weather. A protected site permits care that an unstable, exposed site may force the team to defer.",
+      "section": "S01",
+      "challenge": "Does environmental risk always take priority over patient treatment?",
+      "sources": [
+        {
+          "source_id": "doi-10-1089-ham-2017-0143-mountain-specific-principles",
+          "passage_sha256": "9443d4d22de7db5ce00cdb7d26f44c8cd167fd7e68cd90e9c01080defe1c6c2e"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: For mountain polytrauma, control life-threatening bleeding first as scene\n        safety permits. Address a threatened airway or impaired breathing before routine\n        preparation.",
+      "outcome": "supported",
+      "reason": "H38 current. ICAR multiple trauma, general approach, prioritizes rescuer and patient safety then critical hemorrhage and airway/breathing. This is individual trauma guidance, with MCI allocation addressed separately.",
+      "section": "S01",
+      "challenge": "Does ordinary individual preparation precede critical bleeding and oxygenation?",
+      "sources": [
+        {
+          "source_id": "doi-10-1186-s13049-020-00790-1-abstract-recommendations",
+          "passage_sha256": "0e5b993336cdd7f399a1e945f49060dda0ae9bf9fc3011dc4f5dd1436ade5992"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: Communicate anticipated oxygen needs at the initial request so the crew\n        can size supply and equipment for the expected flow and duration.",
+      "outcome": "supported",
+      "reason": "H08 current. Auerbach requests likely need at initial contact and uses flow and projected time/distance to calculate supply and equipment. It specifies no universal quantity.",
+      "section": "S01",
+      "challenge": "Should oxygen planning wait until rendezvous?",
+      "sources": [
+        {
+          "source_id": "auerbach-2017-ch58-section-logistics-safety-altitude-cabin-lz",
+          "passage_sha256": "b3a51032c1fbd7404905d2945d3ecfd6af454f5ae93c90a0d3d78ba4ed8fa01a"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: Assess airway patency and ventilation. Treat an airway problem when indicated.\n        Stabilize existing devices and lines for transfer. Secure the patient in the\n        aircraft before takeoff.",
+      "outcome": "supported",
+      "reason": "H09 current. Auerbach describes stabilizing existing lines and securing the airway for handoff. Assessing function and treating a problem when indicated preserves the distinction between securing an existing device and inserting a new one.",
+      "section": "S01",
+      "challenge": "Does airway preparation mandate invasive intervention in every patient?",
+      "sources": [
+        {
+          "source_id": "auerbach-2017-ch58-section-logistics-safety-altitude-cabin-lz",
+          "passage_sha256": "1600ebf1d84b11cec74e34550f5c4831d6f8978f12646ae55e1195673b411b24"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: Assess airway patency and ventilation. Treat an airway problem when indicated.\n        Stabilize existing devices and lines for transfer. Secure the patient in the\n        aircraft before takeoff.",
+      "outcome": "supported",
+      "reason": "Auerbach requires the patient to be secured. The joint statement adds the need to consider alternatives and possible risks of deep sedation with dangerous agitation. Both actions are represented on this card.",
+      "section": "S01",
+      "challenge": "Is patient restraint optional once clinical problems are addressed?",
+      "sources": [
+        {
+          "source_id": "auerbach-2017-ch58-section-logistics-safety-altitude-cabin-lz",
+          "passage_sha256": "824c671b1448ec4e953b30a4a8bb3b5f120c86bfc046833bd9145430d5702261"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: In prehospital trauma, NAEMSP advises against routine decompression of\n        simple pneumothorax solely in preparation for air transport in most situations.",
+      "outcome": "supported",
+      "reason": "H10 against is faithful to the NAEMSP traumatic pneumothorax position. The air-medical preparation sentence says routine preflight decompression is discouraged in most situations. Simple disease and tension have different actions.",
+      "section": "S01",
+      "challenge": "Is simple pneumothorax always decompressed before flight?",
+      "sources": [
+        {
+          "source_id": "pmid-39499620",
+          "passage_sha256": "494eec2964c867c6e51bc7ada01ce14787cfe06588807d78110c81316647de54"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: For traumatic tension pneumothorax, EMS clinicians should perform pleural\n        decompression within their scope of practice.",
+      "outcome": "supported",
+      "reason": "H11 current. NAEMSP limits the EMS action to those whose scope includes decompression; the indication is tension. A stable uncomplicated pneumothorax alone does not warrant that intervention.",
+      "section": "S01",
+      "challenge": "Must an out-of-scope clinician personally decompress?",
+      "sources": [
+        {
+          "source_id": "pmid-39499620",
+          "passage_sha256": "76150da703536c4ae38404ac12744369d2cec1692e249002a4de2af9dbd3b0d5"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: For pneumothorax, Auerbach calls preflight thoracostomy the rule for fixed-wing\n        cabin exposure or positive-pressure ventilation.",
+      "outcome": "supported",
+      "reason": "H12 current as textbook advice. Auerbach specifies the rule for fixed-wing cabin pressure or positive-pressure ventilation. The same source allows observation for selected helicopter patients. The card retains attribution and does not assert supersession of NAEMSP.",
+      "section": "S01",
+      "challenge": "Does the textbook describe an optional routine for positive-pressure ventilation or a rule?",
+      "sources": [
+        {
+          "source_id": "auerbach-2017-ch58-section-logistics-safety-altitude-cabin-lz",
+          "passage_sha256": "e880b0b23bb05a014202536d2f36453d7457569135f1737d951bc9256d8ceeb1"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: For an early, small, stable pneumothorax without positive-pressure ventilation,\n        Auerbach allows helicopter transfer with close monitoring and a skilled crew\n        able to intervene.",
+      "outcome": "supported",
+      "reason": "H13 current as textbook advice. Expectant management in the cited example is for an early, small, stable case with an advanced crew. The preceding passage requires close monitoring. Positive-pressure ventilation triggers a different textbook rule.",
+      "section": "S01",
+      "challenge": "Is every small pneumothorax suitable for unmonitored flight?",
+      "sources": [
+        {
+          "source_id": "auerbach-2017-ch58-section-logistics-safety-altitude-cabin-lz",
+          "passage_sha256": "b641d221708ded387d22b9268b24284bb4382ba45c4907d5ac0005d7de920809"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: Saskatchewan directs the sending or transport physician to insert a pleural\n        drain before flight if possible for a pneumothorax or hemothorax causing clinically\n        significant compromise.",
+      "outcome": "supported",
+      "reason": "H14 current within Saskatchewan T6. Clinically significant compromise is required and definitive drainage by the sending or transport physician before transport is qualified by feasibility.",
+      "section": "S01",
+      "challenge": "Must every air-transport patient with pleural air or blood receive a drain?",
+      "sources": [
+        {
+          "source_id": "saa-2022-clinical-protocols-t6-pneumothorax-chest-tubes-pleural-drains",
+          "passage_sha256": "84e1d8cb6ff8636fbc0c7d69d22c45f086633acb5d44df081bbd52bf73b8e988"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: For a suspected pneumothorax on a long evacuation with minimally trained\n        crew, Auerbach advises thoracostomy before transport.",
+      "outcome": "supported",
+      "reason": "H25 current as textbook advice. Suspected pneumothorax is sufficient in the prolonged, low-capability example. This differs from a precautionary short helicopter transfer with advanced monitoring.",
+      "section": "S01",
+      "challenge": "What changes when the trip is long and the crew minimally trained?",
+      "sources": [
+        {
+          "source_id": "auerbach-2017-ch58-section-logistics-safety-altitude-cabin-lz",
+          "passage_sha256": "52dfc448f5f2812805a7f151158b777a5e130ae7dbf5c2e6d23134abae5eb884"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: Persistent dangerous agitation can make flight unsafe despite securing\n        the patient. Reassess transportability and consider ground transport if safer.",
+      "outcome": "supported",
+      "reason": "H39 current. The joint statement balances risks of pharmacologic sedation and invasive airway management against dangerous in-flight behavior, and recognizes ground as potentially safer. The card retains reassessment and discretion.",
+      "section": "S01",
+      "challenge": "Does securing a dangerously agitated patient by itself make flight safe?",
+      "sources": [
+        {
+          "source_id": "air-medical-joint-position-2021-full",
+          "passage_sha256": "df625afb430c0b6e40035e61d142e21bfca4990aa7644ec7a352f8daeb812e77"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Prefer ground EMS when it can provide the necessary care and timely transport to definitive care.",
+      "outcome": "supported",
+      "reason": "The 2021 multisociety statement requires both suitable care and timely transport. This wording remains a preference when both hold.",
+      "section": "S02",
+      "challenge": "Does a shorter ground journey without the necessary care make ground preferred?",
+      "sources": [
+        {
+          "source_id": "doi-10-1080-10903127-2021-1967534",
+          "passage_sha256": "58512b55b70c6ec0af549f9b659223ee319c07178fe9d67373267de599d74d6d"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "In field practice, crew arrival and changing weather are useful points to reassess the choice. Ground EMS clinicians on scene can cancel an air response for undue risk to the air crew or aircraft, undue risk to ground crews, or failure to meet any patient-centered air transport goal.",
+      "outcome": "supported",
+      "reason": "Field practice is explicitly distinguished from the society’s actual cancellation authority. Failure to serve any goal or undue risk to either group supports cancellation without waiting for a second change.",
+      "section": "S02",
+      "challenge": "Does the chapter convert crew arrival into an issuer-mandated cancellation checkpoint?",
+      "sources": [
+        {
+          "source_id": "air-medical-joint-position-2021-full",
+          "passage_sha256": "79ba541c1945b7bdbfec9e9dac29dd886152b95d1ca0b031bfa35c18d02125af"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "With concurrent physician oversight consultation, field air clinicians can redirect to ground EMS when air transport meets none of its three primary goals, regardless of financial consequences to the air service.",
+      "outcome": "supported",
+      "reason": "Ground cancellation and air clinician redirection differ. Concurrent consultation, absence of any primary goal, and independence from financial consequences remain explicit.",
+      "section": "S02",
+      "challenge": "Who can change transport mode after the air crew arrives?",
+      "sources": [
+        {
+          "source_id": "air-medical-joint-position-2021-full",
+          "passage_sha256": "00bf1b6a5b2d3b3ac869b7a78c167afc3db2647b0fa1c4a08a9a58072af78388"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Shield the pilot from the clinical nature of the request until the pilot decides conditions are safe for flight. Weather minima are nonnegotiable.",
+      "outcome": "supported",
+      "reason": "The joint statement’s Safety Factors discussion insulates the pilot until the aviation decision. Share clinical needs with medical dispatch; a critical case does not lower weather minima.",
+      "section": "S02",
+      "challenge": "Is knowledge of patient seriousness required for the pilot to decide?",
+      "sources": [
+        {
+          "source_id": "air-medical-joint-position-2021-scenes",
+          "passage_sha256": "04595d03b434ebc3e5f5db128d26ea33dd60ad1d797503a86642eb04d8981c05"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "All crew members must agree to launch without coercion. Any crew member can request an abort if the mission becomes potentially unsafe.",
+      "outcome": "supported",
+      "reason": "Any objection prevents a unanimous launch. Any member may request an abort when the mission becomes potentially unsafe. The two decisions have different timing.",
+      "section": "S02",
+      "challenge": "What if one crew member objects at launch or requests abort later?",
+      "sources": [
+        {
+          "source_id": "air-medical-joint-position-2021-scenes",
+          "passage_sha256": "f283cc2b415799ed2962664719149738aa2cf7cc2cefd30f90bbac0695e40cc5"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "If a service turns down a mission for safety, continue arranging a safe alternative and tell any subsequent agency about all prior refusals and their reasons. That agency should ask about earlier refusals and perform its own full safety evaluation.",
+      "outcome": "supported",
+      "reason": "The operator still performs its own assessment and is informed of earlier refusal. Neither unilateral acceptance nor a categorical ban on an otherwise safe alternative is implied.",
+      "section": "S02",
+      "challenge": "Is an alternative program permitted after an accurately disclosed refusal?",
+      "sources": [
+        {
+          "source_id": "air-medical-joint-position-2021-scenes",
+          "passage_sha256": "db23ccd7cf86b5961a46d7d32c1b04ed495d38cb6926255275ee1128f27bc2a8"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "On the initial radio call, describe each known obstacle to the pilot, including its position and approximate height.",
+      "outcome": "supported",
+      "reason": "The FAA AIM specifies the initial radio call and asks for known obstacle position and approximate height; the field summary preserves all three.",
+      "section": "S02",
+      "challenge": "Can wire height wait until final approach?",
+      "sources": [
+        {
+          "source_id": "faa-aim-10-2-3-landing-zone-safety",
+          "passage_sha256": "ce9f40728847677801f0387aba6217c7dbfc61e80345b59512d48c07e4858774"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "After exposure to poisonous or irritating gas, ensure decontamination before loading the patient. Gas can remain on clothing unnoticed.",
+      "outcome": "supported",
+      "reason": "The source identifies unnoticed gas on clothing as a hazard in the closed cabin and requires decontamination prior to loading. Symptoms are not the trigger.",
+      "section": "S02",
+      "challenge": "Does an asymptomatic gas-exposed casualty require decontamination before entry?",
+      "sources": [
+        {
+          "source_id": "faa-aim-10-2-3-landing-zone-safety",
+          "passage_sha256": "790c12b3727a33dddef0024a7d2ffb9f04f3d2c5be3e9913eb2f812149aa93e2"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "On the initial request, give the patient location, landing-zone setup and how the flight crew will reach the patient. Repeat back critical details. If the landing zone is below the casualty, say who will guide the medical crew from the aircraft and whether they need assistance moving the stretcher or equipment.",
+      "outcome": "supported",
+      "reason": "The textbook’s Initial conversation passage includes access from landing site to patient and assistance with movement, as well as critical readback.",
+      "section": "S03",
+      "challenge": "Does the initial request stop at the coordinates?",
+      "sources": [
+        {
+          "source_id": "auerbach-2017-ch58-section-logistics-safety-altitude-cabin-lz",
+          "passage_sha256": "234fd5d1524ebe7f8695fa6343db2b5b09a41ca8bed3abb2122d5610eff6dc9c"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "An interfacility transfer starts with a patient already under care and, when the purpose is acute escalation, seeks a capability the referring site lacks. Some transfers instead return a stable patient closer to home for continuity or family support. Specialty critical-care transport may be necessary even for a short trip.",
+      "outcome": "supported",
+      "reason": "The joint statement explicitly allows return closer to home for nonemergent patients. Acute escalation and repatriation have distinct destinations.",
+      "section": "S03",
+      "challenge": "Can some transfers be for continuity or repatriation?",
+      "sources": [
+        {
+          "source_id": "air-medical-joint-position-2021-scenes",
+          "passage_sha256": "e9c8f9b69e5f38e26a5b46dce72d0826793bdd2f072dc87aeff5f3cbf4e76da6"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Auerbach describes 200 to 300 miles as an approximate transition between helicopter and fixed-wing transport that depends on local logistics. There is no universal cutoff.",
+      "outcome": "supported",
+      "reason": "Auerbach’s vehicle-selection discussion describes a commonly used one-way transition band. A shorter or longer mission may use either platform based on facilities, ground legs and timing.",
+      "section": "S03",
+      "challenge": "Is 200–300 miles a one-way hard switch to fixed wing?",
+      "sources": [
+        {
+          "source_id": "auerbach-2017-ch58-section-logistics-safety-altitude-cabin-lz",
+          "passage_sha256": "5d7191eb6e8714fc98347ae98957c7d7740be35b7709de5cd57a97dd504d7e64"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "In mountain multiple trauma, ICAR recommends transporting the patient with traumatic brain injury by air if doing so saves time to definitive treatment. ICAR also recommends helicopter transport for mountain multiple trauma with spinal injury or hemodynamic instability. For mountain multiple trauma, ICAR recommends using a helicopter to reach a distant high-level trauma center, bypassing smaller local hospitals, while balancing the benefit against the inherent risks of air rescue.",
+      "outcome": "supported",
+      "reason": "ICAR transport recommendations apply to multiple trauma. TBI requires a time saving to definitive treatment, while spinal injury or instability supports helicopter transport. The guideline pairs distant trauma-center bypass with balancing air-rescue risk.",
+      "section": "S03",
+      "challenge": "Does every mountain head injury require a flight or local-hospital bypass?",
+      "sources": [
+        {
+          "source_id": "doi-10-1186-s13049-020-00790-1-abstract-recommendations",
+          "passage_sha256": "dbef0f4127b1c1238d15b99e3d0f7ad1e70aea6e4303acaa5699ea655dffd7d7"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Loading or moving equipment changes the center of gravity. Coordinate repositioning with the pilot.",
+      "outcome": "supported",
+      "reason": "Auerbach explains how changes of position affect the center of gravity and requires notifying the pilot about crew movement. The Other Aircraft Factors extract ends mid-sentence in its equipment-specific discussion. Packet cx11 gives the more explicit requirement of pilot awareness and agreement before moving equipment or the patient. The chapter tells clinicians to coordinate the move and gives the pilot final authority; it does not attribute a more specific procedure to the source.",
+      "section": "S04",
+      "challenge": "May a clinician shift equipment as an independent cabin decision?",
+      "sources": [
+        {
+          "source_id": "auerbach-2017-ch58-section-logistics-safety-altitude-cabin-lz",
+          "passage_sha256": "a3a3214b6ea0aa84705accda904fd02cc248c2c360b2b075961efaeb34134061"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "In thin air, the hover ceiling can limit access to a site that is still within the aircraft’s range. Ground that looks reachable on a map may be above the altitude at which this aircraft can hover at its present weight. Weight, wind, terrain and the climb out all matter. Additional personnel, oxygen, batteries and rescue equipment consume payload. Give the crew accurate load information. The pilot determines which flight profile, load and landing site are safe. A clinician cannot infer hover capability from the aircraft model alone.",
+      "outcome": "supported",
+      "reason": "FAA Helicopter Flying Handbook, hover ceiling discussion: out-of-ground-effect hover can be limiting. The applied example requires actual weight, density and conditions for this site.",
+      "section": "S04",
+      "challenge": "Does range alone establish that a high pickup is feasible?",
+      "sources": [
+        {
+          "source_id": "web-1ed81a6aceb4",
+          "passage_sha256": "302d83ac39eba490f48e8460141e5a64c4caf51dd74770ade12594c8a3d5fb6d"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "A twin-engine helicopter is not thereby an instrument-capable service. Aircraft equipment, pilot qualifications, weather minima, terrain and local authorization determine the operation. Night-vision equipment does not remove terrain or weather limits.",
+      "outcome": "supported",
+      "reason": "In the textbook’s description IFR requires equipment and qualified pilots. Flight capability remains specific to the service, authorization and conditions; two engines or night vision alone cannot qualify a mission.",
+      "section": "S04",
+      "challenge": "Does a second engine authorize IFR or unsafe weather?",
+      "sources": [
+        {
+          "source_id": "auerbach-2017-ch58-section-ifr-vfr-engines-pilots",
+          "passage_sha256": "f8b152aea839f07bb56c4f4e8e427dea9482312e8aa66a5fdb897b36f4f81cb0"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "A systematic review of severe trauma found lower mortality overall in groups managed by EMS teams with a physician. The association was not statistically significant when the analysis was restricted to comparable modes of transport. This result cannot establish that adding a physician to a particular flight causes better survival.",
+      "outcome": "supported",
+      "reason": "The meta-analysis restricted to comparable transport modes reported a nonsignificant trend. The chapter distinguishes overall association from causation and does not mandate a staffing model.",
+      "section": "S04",
+      "challenge": "Does associated survival in the whole physician group establish an independent flight staffing effect?",
+      "sources": [
+        {
+          "source_id": "doi-10-1097-ta-0000000000002444",
+          "passage_sha256": "43dd6cb08b15673562d8c416894a2c4fb2840db6d5459196ede19b35f3b726cb"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "A nurse–paramedic team, a physician-staffed service and a specialty pediatric team do not necessarily bring the same interventions. Verify available skills and equipment for an advanced airway, ventilation, blood, ultrasound or neonatal support. A rescue technician with winch experience may reach a casualty whom a medically advanced transfer team cannot.",
+      "outcome": "supported",
+      "reason": "Auerbach differentiates scene, retrieval, specialty, hoist and SAR profiles. Dispatch needs actual program capabilities, especially when the crew cannot reach the patient without specialist equipment.",
+      "section": "S04",
+      "challenge": "Does a medically advanced crew necessarily have rescue or specialty capability?",
+      "sources": [
+        {
+          "source_id": "auerbach-2017-ch58-section-crew-oversight-missions",
+          "passage_sha256": "6a013a4043ac28f828e16ab5ad751b5b9703e3c8f6cbdaad05bc6210118167b7"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Direct medical control supplies advice during transport. Indirect direction includes protocols, education and quality review.",
+      "outcome": "supported",
+      "reason": "The medical oversight section distinguishes offline protocols/training and online consultation during transport. Both are described without promising that a physician is aboard.",
+      "section": "S04",
+      "challenge": "Do protocols substitute for access to direct clinical advice?",
+      "sources": [
+        {
+          "source_id": "auerbach-2017-ch58-section-crew-oversight-missions",
+          "passage_sha256": "e1b49d2a025525272b900318978b204e168e39d8e9761a023281863b8a3a800e"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Check battery endurance through loading, flight and handoff. Arizona requires backup electrical supply for life-support equipment under its air-ambulance standards. Required durations are jurisdiction-specific.",
+      "outcome": "supported",
+      "reason": "Arizona R9-25-802 requires a backup source capable of powering life-support equipment for at least one hour. The chapter identifies the jurisdiction and does not use that number as a reserve for every flight.",
+      "section": "S04",
+      "challenge": "Is the Arizona backup-power standard a universal transport duration?",
+      "sources": [
+        {
+          "source_id": "az-aac-r9-25-802-air-ambulance-minimum-standards",
+          "passage_sha256": "51cf9c97ce9ef0d6d1e5c6502d4d76c3c76b56e746ca5faa552be289c3ec0395"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Communicate anticipated oxygen flow at the initial request so the crew can plan supply against the projected duration and route. Confirm the plan before loading.",
+      "outcome": "supported",
+      "reason": "The textbook considers flow and projected time and distance and requests likely need at the start. A higher flow or a longer route changes required supply.",
+      "section": "S05",
+      "challenge": "Is oxygen recalculated solely from cruise duration?",
+      "sources": [
+        {
+          "source_id": "auerbach-2017-ch58-section-logistics-safety-altitude-cabin-lz",
+          "passage_sha256": "b3a51032c1fbd7404905d2945d3ecfd6af454f5ae93c90a0d3d78ba4ed8fa01a"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "After a dive, a further fall in ambient pressure can allow dissolved gas to form bubbles and cause decompression sickness.",
+      "outcome": "supported",
+      "reason": "Auerbach’s Henry’s law discussion describes dissolved gas coming out of solution as pressure falls. The subsequent sentence distinguishes preexisting trapped pleural gas. No treatment threshold follows from either mechanism.",
+      "section": "S05",
+      "challenge": "Is post-dive bubble formation treated as enlargement of trapped pleural gas?",
+      "sources": [
+        {
+          "source_id": "auerbach-ch58-henry",
+          "passage_sha256": "f678637e7ebeb44ff0ad6ed7e2542bd59613fde0b9dea47d0a0985be9a16a0cb"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "An artificial pneumothorax and two balloon models were flown to 5,000 feet above ground. Across the three models the measured volume increases ranged from 12.7% to 16.2% relative to ground conditions. That observation does not predict which individual will develop tension physiology.",
+      "outcome": "supported",
+      "reason": "The experimental models were compared with ground conditions at 5,000 feet above ground, distinct from the regression rate per 500-foot increment. There were no patient deterioration outcomes in this experiment.",
+      "section": "S05",
+      "challenge": "What does 12.7–16.2 percent measure and when?",
+      "sources": [
+        {
+          "source_id": "pmid-23632222",
+          "passage_sha256": "794ae8630ab20a3009eba26791836f21996a3a4db5ba3dc54e0ec19b7799d251"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "NAEMSP advises against routine decompression of a simple traumatic pneumothorax solely for air transport in most circumstances.",
+      "outcome": "supported",
+      "reason": "The air-specific statement advises against routine preparation for simple traumatic pneumothorax in most situations. The separate tension indication, scope qualification and setting are preserved.",
+      "section": "S05",
+      "challenge": "Does NAEMSP prohibit all pleural interventions in air transport?",
+      "sources": [
+        {
+          "source_id": "pmid-39499620",
+          "passage_sha256": "494eec2964c867c6e51bc7ada01ce14787cfe06588807d78110c81316647de54"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For pneumothorax, Auerbach calls preflight thoracostomy the rule for fixed-wing cabin exposure or positive-pressure ventilation. For a suspected pneumothorax on a long evacuation with minimally trained crew, Auerbach advises thoracostomy before transport. For an early, small, stable pneumothorax without positive-pressure ventilation, Auerbach allows helicopter transfer with close monitoring and a skilled crew able to intervene.",
+      "outcome": "supported",
+      "reason": "The textbook distinguishes positive-pressure or fixed-wing cabin exposure from other helicopter cases where close observation can be considered. Crew capacity and transport duration alter the example in the next paragraph.",
+      "section": "S05",
+      "challenge": "Does Auerbach give the same direction for every flight profile?",
+      "sources": [
+        {
+          "source_id": "auerbach-2017-ch58-section-logistics-safety-altitude-cabin-lz",
+          "passage_sha256": "363e0ca4badaf7681b9d383e21adc81648110f30045611efd4eeba41ea7a5279"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "A rotor-wing observational series included some patients already decompressed by needle, and some deteriorated.",
+      "outcome": "supported",
+      "reason": "No chest tube was the study criterion. Some patients had preflight needle thoracostomy. Deterioration occurred and was treated in this series, without establishing universal safety of monitoring.",
+      "section": "S05",
+      "challenge": "Were all patients in the series transported without any prior decompression?",
+      "sources": [
+        {
+          "source_id": "doi-10-1016-j-amj-2014-04-009",
+          "passage_sha256": "02e79081653c31864d58ee19792e953c3d4dd55ba15266a67af3dbc049c9bb56"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Saskatchewan directs the sending or transport physician to insert a pleural drain before flight if possible for a pneumothorax or hemothorax causing clinically significant compromise. The transport clinician must reconcile patient trajectory, ventilation, pressure exposure, monitoring and rescue capability with the applicable protocol.",
+      "outcome": "supported",
+      "reason": "T6 is local to Saskatchewan and conditional on compromise and feasibility. The draft asks the responsible clinician to reconcile protocol, physiology and rescue capability. No formal replacement claim appears.",
+      "section": "S05",
+      "challenge": "Does provincial guidance override the EMS position or mandate a drain regardless of physiology?",
+      "sources": [
+        {
+          "source_id": "saa-2022-clinical-protocols-t6-pneumothorax-chest-tubes-pleural-drains",
+          "passage_sha256": "84e1d8cb6ff8636fbc0c7d69d22c45f086633acb5d44df081bbd52bf73b8e988"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Tension pneumothorax calls for pleural decompression by a clinician authorized and trained to provide it.",
+      "outcome": "supported",
+      "reason": "NAEMSP recommends decompression for tension within scope. This action remains distinct from observation of a stable simple pneumothorax.",
+      "section": "S05",
+      "challenge": "Is a trained and authorized clinician directed to recognize tension as a different indication?",
+      "sources": [
+        {
+          "source_id": "pmid-39499620",
+          "passage_sha256": "76150da703536c4ae38404ac12744369d2cec1692e249002a4de2af9dbd3b0d5"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "A patient with a functioning drain also needs a secure, patent system managed under the transporting service’s protocol.",
+      "outcome": "supported",
+      "reason": "T6 calls for secure connections and secure drainage sets and describes their handling. The chapter delegates detailed drain management to the transporting service’s protocol.",
+      "section": "S05",
+      "challenge": "Is an existing drain left unsecured during transfer?",
+      "sources": [
+        {
+          "source_id": "saa-2022-clinical-protocols-t6-pneumothorax-chest-tubes-pleural-drains",
+          "passage_sha256": "8a0cd34e5f02c6d0acbe4f3c99f9dcd623dc629f2a604cd8a68fd4fb155416e3"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "**Before loading: mountain mass-casualty response.** For an ordinary mountain trauma MCI, establish command and triage. Limit initial care to rapid life- or limb-saving actions until the whole scene is assessed and all casualties triaged. Opening an airway or controlling catastrophic bleeding can be appropriate during ordinary trauma triage.",
+      "outcome": "supported",
+      "reason": "ICAR allows only rapid life- or limb-saving acts pending whole-scene assessment and triage. Catastrophic hemorrhage and airway opening fit this exception; routine individual preparation does not.",
+      "section": "S05",
+      "challenge": "Does ordinary initial triage permit advanced treatment of the first victim before assessment?",
+      "sources": [
+        {
+          "source_id": "doi-10-1089-ham-2017-0143-mountain-specific-principles",
+          "passage_sha256": "1d9a1b3fe2ba29ecdb1db60cc43a73b15725a7304715e788b3f479b9e68c01c2"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For multiple lightning casualties, ICAR prioritizes resuscitation of apneic victims without obvious lethal injuries over treatment of victims with vital signs.",
+      "outcome": "supported",
+      "reason": "ICAR, Lightning injuries, favors resuscitating nonbreathing casualties without obvious lethal injuries before treating those with vital signs. An apneic patient with circulation still qualifies.",
+      "section": "S05",
+      "challenge": "Does the ordinary trauma triage rule improperly apply to multiple lightning casualties?",
+      "sources": [
+        {
+          "source_id": "doi-10-1089-ham-2017-0143-mountain-specific-principles",
+          "passage_sha256": "859405e75d7268e0259f4bbae9b6dea736d0169b4eb3f4feb905832bbb3dd758"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Avalanche burials also require mechanism-specific triage. These exceptions are addressed in their respective chapters. In the initial triage phase of an ordinary trauma MCI, defer advanced individual treatment.",
+      "outcome": "supported",
+      "reason": "The chapter directs readers to mechanism-specific avalanche guidance. ICAR describes distinct avalanche phases, so it is appropriate to limit the ordinary trauma rule and the lightning exception.",
+      "section": "S05",
+      "challenge": "Is the lightning priority exported to everyone in an avalanche?",
+      "sources": [
+        {
+          "source_id": "doi-10-1089-ham-2017-0143-mountain-specific-principles",
+          "passage_sha256": "31c039900c40af5e8ebecae6fe9f68ee592f6477699e29737930552b71a90f49"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Consider time, terrain and weather. In some situations rapid extrication and evacuation take priority over medical treatment. Continue treatment at a safer site when necessary.",
+      "outcome": "supported",
+      "reason": "ICAR mountain MCI recommendation grade 1C recognizes a situational priority based on time, terrain and weather. A safe site and an exposed site can warrant different timing.",
+      "section": "S05",
+      "challenge": "May immediate extrication take priority even if a procedure could help?",
+      "sources": [
+        {
+          "source_id": "doi-10-1089-ham-2017-0143-mountain-specific-principles",
+          "passage_sha256": "9443d4d22de7db5ce00cdb7d26f44c8cd167fd7e68cd90e9c01080defe1c6c2e"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "**Preparing an individual trauma patient.** When there are enough teams and resources to care for each patient, individual lifesaving care can proceed concurrently. In an ordinary mountain trauma MCI, proceed beyond rapid initial measures once the whole scene is assessed and all casualties triaged, as resources and priorities allow. In mountain multiple trauma, first control life-threatening bleeding as scene safety permits. Assess airway patency and ventilation and provide lifesaving airway or breathing support before other preparation.",
+      "outcome": "supported",
+      "reason": "The second sentence explicitly retains the required whole-scene assessment and all-casualty triage before proceeding beyond rapid initial measures in an ordinary trauma MCI. The individual-resources opening does not authorize pre-triage advanced procedures in that MCI.",
+      "section": "S05",
+      "challenge": "Does individual care when teams suffice reverse the ordinary MCI triage sequence?",
+      "sources": [
+        {
+          "source_id": "doi-10-1089-ham-2017-0143-mountain-specific-principles",
+          "passage_sha256": "1d9a1b3fe2ba29ecdb1db60cc43a73b15725a7304715e788b3f479b9e68c01c2"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For mountain multiple trauma requiring fluid administration, ICAR recommends at least one large-bore IV. If IV access remains impossible after three attempts and fluid and drug administration are required, establish intraosseous access.",
+      "outcome": "supported",
+      "reason": "ICAR vascular access, grade 1C: at least one large-bore IV for fluid. IO follows impossibility after three attempts when fluids and drugs are required. Two attempts or an absent clinical indication are different cases. Numeric claims N40a and N40b preserve count and indication.",
+      "section": "S05",
+      "challenge": "Does the third failed IV by itself mandate IO?",
+      "sources": [
+        {
+          "source_id": "doi-10-1186-s13049-020-00790-1-abstract-recommendations",
+          "passage_sha256": "73cc010d0916a02348df91de1b7559a4999c39aa5dfc247c59d284f47d4ae36e"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For a long flight with limited in-cabin access, the crew may choose an additional IV line.",
+      "outcome": "supported",
+      "reason": "Auerbach’s example is discretionary and concerns a lengthy flight with limited access. H41 and the draft do not establish a general two-line rule.",
+      "section": "S05",
+      "challenge": "Must everyone receive a second IV?",
+      "sources": [
+        {
+          "source_id": "auerbach-2017-ch58-section-logistics-safety-altitude-cabin-lz",
+          "passage_sha256": "fcd2d172a5c5024046e6f9a0d4b12c9c6c9be2dad31b873ed31235ce078a8cce"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Secure existing airway devices and lines before loading when safe. Address hypothermia and provide indicated analgesia and injury immobilization as the patient’s needs, access and scene safety permit.",
+      "outcome": "supported",
+      "reason": "ICAR balances on-scene care against time to definitive treatment and places rescuer/patient safety first. The chapter keeps the stated limits on analgesia, immobilization and bleeding priorities.",
+      "section": "S05",
+      "challenge": "Do basic preparation and immobilization always come before evacuation?",
+      "sources": [
+        {
+          "source_id": "doi-10-1186-s13049-020-00790-1-abstract-recommendations",
+          "passage_sha256": "47e5f4eac8fdc0f5c64875a8a100274cc80f5ed34cc2893a6b47857bdc2eaa77"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Secure the patient and loose equipment before takeoff. Persistent dangerous agitation can make flight unsafe despite securing the patient. Reassess transportability and consider ground transport if safer. Consider the risks of sedating the patient or managing the airway invasively solely to permit flight.",
+      "outcome": "supported",
+      "reason": "The joint statement describes risks to the pilot, risks from deeper sedation or invasive airway, and a potentially safer ground alternative. This calls for reassessment rather than routine sedation solely to fly.",
+      "section": "S05",
+      "challenge": "Does restraint automatically make a violently agitated patient transportable?",
+      "sources": [
+        {
+          "source_id": "air-medical-joint-position-2021-full",
+          "passage_sha256": "2a886faa3fdb866c72f135d8abf158a9572eb4bf28b537c4abec1527fa1ac2be"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "In hospital preparation for transfer, give ordered medications as appropriate and assess ventilation and sedation needs. At an exposed mountain mass-casualty scene, defer interventions when rapid extrication and evacuation take priority under the conditions just described. Provide eye and hearing protection before loading. Plan a difficult procedure on the ground when clinically feasible, weighing its urgency against delay to definitive care.",
+      "outcome": "supported",
+      "reason": "Auerbach addresses hospital handoff of the prepared transfer patient. The next sentence explicitly preserves rapid extrication when necessary. Difficult ground procedures are conditional on urgency and delay.",
+      "section": "S05",
+      "challenge": "Is hospital pre-transfer medication preparation extended to an exposed mountain MCI?",
+      "sources": [
+        {
+          "source_id": "auerbach-2017-ch58-section-logistics-safety-altitude-cabin-lz",
+          "passage_sha256": "4b037d7d64aa8b3f8f8a2aeb47f4b19fc3d46a20ea6c7be903a47c44ef88df2a"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Provide eye and hearing protection before loading.",
+      "outcome": "supported",
+      "reason": "The textbook recommends eye and hearing protection for the patient, with belongings secured before loading.",
+      "section": "S05",
+      "challenge": "Does the patient get personal protective equipment before loading?",
+      "sources": [
+        {
+          "source_id": "auerbach-2017-ch58-section-logistics-safety-altitude-cabin-lz",
+          "passage_sha256": "eb0423c1d8dd5dfd232a7380b0844c1cb82b81f6765bcac58173978f31143887"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Auscultation and audible alarms can fail in rotor noise. Noise also interferes with speech. Crew usually need headsets to talk. Hand signals or headsets can support communication with the patient.",
+      "outcome": "supported",
+      "reason": "Auerbach p. 1314 distinguishes visual observation for alarms from headsets and patient hand signals for communication. The later alarm instruction matches this distinction.",
+      "section": "S05",
+      "challenge": "What replaces an inaudible alarm or inaudible speech?",
+      "sources": [
+        {
+          "source_id": "auerbach-ch58-cabin-alarms",
+          "passage_sha256": "57889d522987226e20088fd95efa3853e449b977e8053ccbf585b323c1fa81ab"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Regardless of aircraft size, a medical crew member should inform the pilot before leaving restraints or changing position.",
+      "outcome": "supported",
+      "reason": "Auerbach says regardless of aircraft size a crew member should notify the pilot before shifting out of restraints or changing position. The chapter preserves both the population and timing.",
+      "section": "S05",
+      "challenge": "Does the pilot-notification rule only apply to small aircraft?",
+      "sources": [
+        {
+          "source_id": "auerbach-2017-ch58-section-logistics-safety-altitude-cabin-lz",
+          "passage_sha256": "a3a3214b6ea0aa84705accda904fd02cc248c2c360b2b075961efaeb34134061"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "An air-filled tracheal tube cuff may rise in pressure during ascent. A patient study recommends routine in-flight cuff-pressure monitoring. The measured excursions support manometry, but the study does not establish the injury risk of each brief elevation. [@pmid-34172227] An observed pressure rise does not establish a universal altitude or treatment threshold.",
+      "outcome": "supported",
+      "reason": "The observational study recommends routine cuff-pressure monitoring during HEMS but states the clinical significance of short exposures needs research. The chapter separates monitoring from treatment and injury prediction.",
+      "section": "S05",
+      "challenge": "Does a measured cuff elevation prove injury or define a universal intervention threshold?",
+      "sources": [
+        {
+          "source_id": "pmid-34172227",
+          "passage_sha256": "2fc80bbad3b5cbacf6c03620353ba38beb8f60fc83a05c54d3b03d87afe1d47b"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Designate a landing-zone coordinator. If staffing permits, choose a responder outside the medical team so the treating clinician can stay with the patient. Ada County recommends choosing someone who is not directly involved in patient care.",
+      "outcome": "supported",
+      "reason": "FAA AIM recommends someone other than a medical responder if possible; Ada County specifically recommends someone outside direct patient care. The paragraph preserves staffing contingency and issuer.",
+      "section": "S06",
+      "challenge": "Must a second responder be available before the team manages the LZ?",
+      "sources": [
+        {
+          "source_id": "faa-aim-10-2-3-landing-zone-safety",
+          "passage_sha256": "5ada48050ebe04b80d0c2e78453f48774389d42fe47274752e2887caad506745"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "If a hazard makes the site unsafe during final approach, the coordinator warns the pilot by radio or waves the aircraft off with the recognized unsafe landing-zone signal. The visual signal provides a way to communicate if the radio fails. Use the signal taught by the responding service and maintain visual contact from clear of the touchdown area. The pilot decides whether and where to land.",
+      "outcome": "supported",
+      "reason": "FAA AIM allows radio contact or the unsafe signal and requires visual contact from clear of touchdown. The pilot retains the landing decision. The figure is not needed to teach a gesture because the chapter defers its form to the operating service.",
+      "section": "S06",
+      "challenge": "May the coordinator use the radio instead of a visual wave-off?",
+      "sources": [
+        {
+          "source_id": "faa-aim-10-2-3-landing-zone-safety",
+          "passage_sha256": "1bb2bcef6308e1197db20454b22861a938f1033f4b68e6bef81f4c639b6e6a90"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Under FAA guidance, ensure patients exposed to poisonous or irritating gases are decontaminated before helicopter loading. Gas can remain on clothing unnoticed. For other hazardous materials, consult the crew about packaging precautions or alternative transport.",
+      "outcome": "supported",
+      "reason": "Decontamination is mandatory for poisonous/irritating gas exposure before loading; other material may require special packaging or alternate transport. This source distinguishes the two populations.",
+      "section": "S06",
+      "challenge": "Does FAA demand the same preparation for every chemical?",
+      "sources": [
+        {
+          "source_id": "faa-aim-10-2-3-landing-zone-safety",
+          "passage_sha256": "a3cfda8ff247015af7e55a5c6085e38f5c40fd6f6e660908b53f0072d5679cb0"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "If reliable GPS coordinates are available, give them directly to the pilot, or relay through the HEMS ground communications specialist if direct contact is unavailable. Roads and landmarks can help identify the site.",
+      "outcome": "supported",
+      "reason": "FAA AIM calls for exact latitude/longitude to the pilot if possible; otherwise the ground communications specialist relays them. Landmarks are supplementary.",
+      "section": "S06",
+      "challenge": "What route carries reliable coordinates if pilot contact is impossible?",
+      "sources": [
+        {
+          "source_id": "faa-aim-10-2-3-landing-zone-safety",
+          "passage_sha256": "1baf8292b0a7539a70889f646c3a0755924b0ee212fe3a0b9995f240617c7242"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Landing-zone dimensions depend on aircraft and conditions. A local protocol’s dimensions do not establish a universal minimum.",
+      "outcome": "supported",
+      "reason": "Ada County G-05 describes its criteria as generally ideal, with consultation if deviation is necessary. FAA AIM distinguishes dimensions by size. No universal minimum is asserted.",
+      "section": "S06",
+      "challenge": "Can one county’s preferred dimensions be exported as a general cutoff?",
+      "sources": [
+        {
+          "source_id": "ada-county-2025-swo-g05-landing-zones",
+          "passage_sha256": "c8bf91ebf44c5099b017af4fa4e480e623cc5e8c503b773fd50686efe3bba5bd"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Only personnel trained for landing-zone operations should approach. Stay clear until invited, and wear eye and ear protection. Avoid the tail rotor and main rotor. On a slope the main rotor is closer to the ground on the uphill side. Approach on the downhill side when directed by the crew. Let the crew direct loading, doors, equipment and the stretcher.",
+      "outcome": "supported",
+      "reason": "Auerbach requires permission and the crew-indicated direction, downhill where applicable. The chapter keeps the separate prohibitions near main and tail rotor and puts loading under crew direction.",
+      "section": "S06",
+      "challenge": "Can trained ground personnel choose the route and time to approach?",
+      "sources": [
+        {
+          "source_id": "auerbach-2017-ch58-section-logistics-safety-altitude-cabin-lz",
+          "passage_sha256": "5474dbaac9b6f8d5f0ea3a5942f9c434951f936709591787723739190bc029b5"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "The flight crew decides whether to shut down in consultation with the pilot and ground personnel. For an inexperienced team or unsuitable terrain, shutting down may be necessary. The desire to save time does not transfer that decision to the ground clinician.",
+      "outcome": "supported",
+      "reason": "Auerbach assigns this to the flight crew in consultation with the pilot and ground personnel. Training and terrain affect the choice; ground personnel do not gain unilateral authority.",
+      "section": "S06",
+      "challenge": "Who decides rotor shutdown?",
+      "sources": [
+        {
+          "source_id": "auerbach-2017-ch58-section-logistics-safety-altitude-cabin-lz",
+          "passage_sha256": "11fc5c67123b4476d1943b964d0ac7ccf00db359fe8bbcbb06b20ee67e618f38"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "A hoist lifts a person or litter to a hovering aircraft. A fixed line can carry a rescuer or patient externally to a transfer site. Short haul carries a patient, a rescuer, or both externally over a short distance. With a static long line the team may transfer to a lower landing site when hover or landing performance rules out a pickup into the cabin.",
+      "outcome": "supported",
+      "reason": "Auerbach describes carrying patient and rescuer below the aircraft to a lower landing zone, followed by cabin transfer. This distinguishes static line from hoist-to-cabin and explains the altitude constraint.",
+      "section": "S07",
+      "challenge": "Is externally suspended transport to a lower site a pickup directly into the cabin?",
+      "sources": [
+        {
+          "source_id": "auerbach-ch58-extreme-altitude-lower-site",
+          "passage_sha256": "20f0909c692cb2f94a6cd8c365f8d086753c2363e5f3915d54998a4be4715819"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Tell the rescue crew about major bleeding, hemodynamic instability and any need for spinal protection. For mountain multiple trauma, ICAR advises against moving the patient in an upright position because that orientation may worsen hypotension, particularly with substantial hemorrhage.",
+      "outcome": "supported",
+      "reason": "ICAR refers to vertical patient position and hypotension particularly with major hemorrhage. The chapter discusses upright body orientation and distinguishes extrication from subsequent transport.",
+      "section": "S07",
+      "challenge": "Is vertical movement of a horizontal litter the prohibited patient position?",
+      "sources": [
+        {
+          "source_id": "doi-10-1186-s13049-020-00790-1-abstract-recommendations",
+          "passage_sha256": "570e38ff178c0d432058f0ff539d40ce0f6f32a00336be317d3dc1310f06a61a"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "ICAR distinguishes necessary extrication from subsequent transport. For nonhorizontal extrication, ICAR recommends considering a Kendrick Extrication Device or similar device for spinal stabilization. A narrow crevasse where horizontal extrication is impossible is one example.",
+      "outcome": "supported",
+      "reason": "ICAR says consider the device for nonhorizontal extrication. The preceding discussion gives a narrow crevasse as an example; the chapter preserves that example without turning it into an exclusive trigger.",
+      "section": "S07",
+      "challenge": "Does ICAR require a Kendrick device only when a crevasse makes horizontal extraction impossible?",
+      "sources": [
+        {
+          "source_id": "doi-10-1186-s13049-020-00790-1-abstract-recommendations",
+          "passage_sha256": "fb421220ed71b70c6334e7a0af025ab200e71cb85565d0599cfdf1a0b608d80e"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Decide with the specialist team whether airway care must occur on scene or can wait for safer access. When considering intubation before hoist or sling extraction, the rescue team should weigh the benefits against the extraction risks and use a clearly defined standard operating procedure. This work requires continuing, rigorous training of the whole crew.",
+      "outcome": "supported",
+      "reason": "The review’s conclusion calls for a benefit/risk decision, predefined operating procedure and continual whole-team training when intubation is considered; it does not establish routine intubation.",
+      "section": "S07",
+      "challenge": "Is airway instrumentation mandatory before hoist?",
+      "sources": [
+        {
+          "source_id": "doi-10-1186-s13049-018-0490-5-body",
+          "passage_sha256": "62c9cff3ca20b45cfa2ea15d05230952842357f2a5ff223626e49588dded2b58"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "The helicopter can develop a static electric charge. Contact with hoist equipment before it is grounded can shock rescue personnel. The trained rescue crew manages that hazard.",
+      "outcome": "supported",
+      "reason": "Auerbach describes charge buildup and shock before grounding. The chapter alerts the clinician and assigns management to the trained rescue team without giving an agency-specific technique.",
+      "section": "S07",
+      "challenge": "Does the text provide an unsupported technical maneuver?",
+      "sources": [
+        {
+          "source_id": "auerbach-2017-ch58-section-populations-outcomes-sar-alpine-hoist",
+          "passage_sha256": "31df4b21b91b996f5be6126af14e3dcc50fc08aea234fe02a78f2d40fe11f2f7"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "The textbook describes pilot oxygen use as obligatory at extreme altitude under the applicable aviation regulations. After deployment a rescuer may have little or no oxygen available. Plan separately for hypoxia, acclimatized personnel and rescue of the rescuers.",
+      "outcome": "supported",
+      "reason": "The textbook identifies regulatory pilot oxygen use at extreme altitude and rare availability for deployed rescuers. Separate planning preserves this occupational distinction.",
+      "section": "S07",
+      "challenge": "Do pilot oxygen arrangements guarantee rescuer oxygen after deployment?",
+      "sources": [
+        {
+          "source_id": "auerbach-2017-ch58-section-high-altitude-backup-oxygen",
+          "passage_sha256": "67ab9da453aba9e28858d1f2f2a40e1944c8ee440f0135e75eb00cabd8c2cdec"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Controlled evidence of improved attention with oxygen among rescuers does not establish a patient-survival benefit. Exceptional high-altitude flights are no guarantee of rescue at the same elevation on another day.",
+      "outcome": "supported",
+      "reason": "The oxygen trial assessed provider cognitive performance after acute altitude exposure. The conclusion is limited to that population and outcome; exceptional high-altitude flights do not define routine service capability.",
+      "section": "S07",
+      "challenge": "Does improvement in a cognitive task prove patient survival during rescue?",
+      "sources": [
+        {
+          "source_id": "doi-10-1186-s13049-024-01238-6-abstract-discussion",
+          "passage_sha256": "e71326bda47e789af4f7c29c57e584db651ba9a30c084528ab88a4897e209197"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "The FAA describes aerial reconnaissance in disasters. Crewed helicopters can survey damage and relay radio messages when ground communications fail.",
+      "outcome": "supported",
+      "reason": "FAA AC 00-59 pp. 13 and 15 separately describe vertical-flight damage survey and emergency communications. The chapter explicitly distinguishes a disaster reconnaissance from an orbit used to choose a landing site.",
+      "section": "S07",
+      "challenge": "Does the scene landing reconnaissance describe the disaster survey?",
+      "sources": [
+        {
+          "source_id": "faa-ac-00-59-damage-survey",
+          "passage_sha256": "9e2d4a04280bc32d98982054783508c1bd3c69a30b56f55fb3d5ff43ccd684dd"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "In a mass-casualty event, incident command coordinates resource allocation against demand and receiving capacity. Sending several teams to the same patient can leave another site uncovered.",
+      "outcome": "supported",
+      "reason": "ICAR mountain MCI guidance requires balancing patient evacuation against delivery of rescuers and supplies and emphasizes coordinated operations. The example illustrates allocation rather than creating a dispatch rule.",
+      "section": "S07",
+      "challenge": "Are extra air teams automatically dispatched to an already covered site?",
+      "sources": [
+        {
+          "source_id": "doi-10-1089-ham-2017-0143-mountain-specific-principles",
+          "passage_sha256": "13d4c350344a5de6203fe8ba913b5cc8f3e5973c927ffb063601b261602a8c51"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "When a requester repeatedly calls services seeking acceptance after a safety refusal, the new operator may lack the first crew’s information. Reverse helicopter shopping occurs when a service looks for missions others declined and offers transport without the requester approaching it. Market pressure and incomplete knowledge of the refusal can harm both patient and crew. Neither process resolves the hazard.",
+      "outcome": "supported",
+      "reason": "The 2021 position statement discourages a program from seeking out and offering a mission previously declined for safety. The requester calling multiple services for acceptance is the conventional direction.",
+      "section": "S08",
+      "challenge": "Which actor initiates reverse helicopter shopping?",
+      "sources": [
+        {
+          "source_id": "air-medical-joint-position-2021-full",
+          "passage_sha256": "b94fff2422c945b809abd22261d8b5d301ce640c5b1a62a6a3de7642b4b2d7ab"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "A refusal because the first base is weathered in is materially different from a destination or route that remains unsafe. A properly coordinated request to a differently situated service may be appropriate. Disclose all prior refusals and the reasons for them. The next agency asks about refusals and conducts its own risk assessment. Continuing ground care and evacuation preserves an alternative if no crew can safely accept.",
+      "outcome": "supported",
+      "reason": "Mission Refusals distinguishes a differently situated program with a safe route. Prior reasons must travel with the request, the next program assesses risk independently and ground care continues.",
+      "section": "S08",
+      "challenge": "Does a refusal at one base close every possible flight route?",
+      "sources": [
+        {
+          "source_id": "air-medical-joint-position-2021-scenes",
+          "passage_sha256": "fc6b7f7fbdaa4354ab20006142c3aeffb803bc9cf646e717bc69fabeab0871b8"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Premission risk checklists give the crew an opportunity to identify a condition that requires declining, delaying or changing a flight. Communication errors at booking were common in a prospective interfacility study.",
+      "outcome": "supported",
+      "reason": "The citation concerns interfacility bookings. The study found common errors including allergy and ventilation information and identified no patient harm. The text restricts the prevalence statement to that study.",
+      "section": "S08",
+      "challenge": "Is the frequency of booking errors evidence of frequent resulting harm?",
+      "sources": [
+        {
+          "source_id": "pmid-21034233",
+          "passage_sha256": "8588746bd2ea8a3fccddf7b7ea43955f1f654bb639ac71fbd46b29afc6f1b0be"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "At initial contact, read back critical information such as the landing location, reported allergies and ventilator requirements.",
+      "outcome": "supported",
+      "reason": "Auerbach specifically advises repeating important details at first contact; allergies and ventilation are consequential examples documented in the contemporaneous booking study.",
+      "section": "S08",
+      "challenge": "When should critical information be read back?",
+      "sources": [
+        {
+          "source_id": "auerbach-ch58-booking-readback",
+          "passage_sha256": "19e8f453ec7a4e74e37ac9bef4e261601af00537758255b1b7d20e6545850685"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "If the patient’s situation allows, the joint statement prefers notifying the receiving hospital before landing. Relay the clinical information needed for handoff.",
+      "outcome": "supported",
+      "reason": "The joint statement prefers prelanding notification if the patient’s situation allows. Urgent care can take priority over notification.",
+      "section": "S08",
+      "challenge": "Does hospital notification before landing apply without a patient-condition exception?",
+      "sources": [
+        {
+          "source_id": "air-medical-joint-prenotification",
+          "passage_sha256": "95dcbd33835467dbc9801f88911d1371999282077314b2b978d15a91baacef44"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "After transport, close the loop with the requesting team on en-route changes and the receiving center’s initial impressions and plans.",
+      "outcome": "supported",
+      "reason": "Auerbach’s posttransport communication passage names the requesting ground team, developments in transit and the receiving center’s early plans. It is distinct from prearrival notification.",
+      "section": "S08",
+      "challenge": "Who needs the feedback after transfer and what does it contain?",
+      "sources": [
+        {
+          "source_id": "auerbach-ch58-posttransport-followup",
+          "passage_sha256": "c284f15f6dbb827769af8517c947f480f6071d89d976ca701dc7a63fefa96d5a"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "In a rural trauma cohort, helicopter and ground patients had similar unadjusted mortality. After propensity matching and adjustment, helicopter transport was associated with better survival. Selection, measured differences and regional access limit generalization.",
+      "outcome": "supported",
+      "reason": "The raw rates were 7.7% versus 5.3% with p>0.05. Adjusted analysis favored helicopter transport. The wording reports the association within this cohort and does not claim causation.",
+      "section": "S09",
+      "challenge": "Are crude rural-cohort rates and adjusted survival conflated?",
+      "sources": [
+        {
+          "source_id": "rural-trauma-hems-cohort-results",
+          "passage_sha256": "1cdf545df7491455af097d090a1ef42a541e60c53dbe16961042b8eaa539ee32"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "They cannot establish a universal survival advantage for air transport. Faster response alone also cannot establish a survival effect.",
+      "outcome": "supported",
+      "reason": "The response-time systematic review could not establish that association. The chapter also identifies confounding and system selection; it makes no universal survival claim.",
+      "section": "S09",
+      "challenge": "Can a faster response establish a survival advantage?",
+      "sources": [
+        {
+          "source_id": "doi-10-1371-journal-pone-0335665-abstract-findings-discussion",
+          "passage_sha256": "8152fe3572a1a3962abb6b677d278a3b03fbec01735a4da92ffea34014e14c79"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "A review in ischemic stroke found no significant patient-outcome advantage. In an acute coronary syndrome subgroup, the mortality estimate was uncertain.",
+      "outcome": "supported",
+      "reason": "The stroke review found no significant patient-outcome benefit and limited process evidence. The adjacent ACS claim is separately supported by the 2025 review’s imprecise mortality estimate (CI includes 1).",
+      "section": "S09",
+      "challenge": "Does stroke evidence warrant a general flight preference?",
+      "sources": [
+        {
+          "source_id": "doi-10-1016-j-ajem-2020-02-021",
+          "passage_sha256": "28d4534af8dde3f5625415828a194fdb3bcb2620ab6946d1ef091b3ce8655e06"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "In an acute coronary syndrome subgroup, the mortality estimate was uncertain.",
+      "outcome": "supported",
+      "reason": "The subgroup analysis estimates RR 0.77 with 95% CI 0.57–1.05. This interval permits no difference and the text describes uncertainty.",
+      "section": "S09",
+      "challenge": "Is the direction of an ACS point estimate an established mortality benefit?",
+      "sources": [
+        {
+          "source_id": "doi-10-1186-s13049-025-01478-0-abstract-results-discussion",
+          "passage_sha256": "eeb07343d95457d685cb461bb29dc3e32867434eaaa4a70ff4425c18093ee92d"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "In nontrauma pediatric interfacility transfers by a specialty team, flight shortened time to definitive care without an established mortality difference.",
+      "outcome": "supported",
+      "reason": "This is a nontrauma pediatric specialty transfer comparison with longer time to definitive care by ground for nonclinical reasons. An in-hospital mortality difference was not established.",
+      "section": "S09",
+      "challenge": "Does faster pediatric specialty transfer imply greater survival?",
+      "sources": [
+        {
+          "source_id": "pmid-36037589",
+          "passage_sha256": "e1a48b682231b6d912791c790d5e46b9505fdcd4f17d9378e0ba691a9dceb03c"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Except in extremely remote locations far from definitive care, avoid using air transport solely to keep ground EMS in its primary service area.",
+      "outcome": "supported",
+      "reason": "The joint statement discourages this as the sole reason and carves out extremely remote patients far from definitive care. The exception and sole-purpose condition are both explicit.",
+      "section": "S09",
+      "challenge": "May keeping a ground ambulance in its service area always justify a flight?",
+      "sources": [
+        {
+          "source_id": "air-medical-joint-position-2021-full",
+          "passage_sha256": "178f1a46116fd94079699de268f68faf475c231c8959a645a67404f8b705aa1e"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Cost-effectiveness estimates depend heavily on baseline severity, the benefit attributed to the air service and the system being modeled.",
+      "outcome": "supported",
+      "reason": "The US model ties cost-effectiveness to mortality and disability improvement and overtriage. These are model and population assumptions. The chapter keeps financial reasoning subordinate to benefit and operational risk.",
+      "section": "S09",
+      "challenge": "Do modeled cost thresholds establish universal dispatch indications?",
+      "sources": [
+        {
+          "source_id": "doi-10-1016-j-annemergmed-2013-02-025-abstract-discussion",
+          "passage_sha256": "3e7f37d23023ef02e493d175007ad1b78c04f7f06471b137582edd1548956abe"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "- **doi-10-1177-15578682251375408** — Helicopter Rescue at Very High Altitude: Recommendations of the International Commission for Mountain Emergency Medicine (ICAR MedCom) 2025",
+      "outcome": "supported",
+      "reason": "ICAR’s publication is specifically for very high altitude and reports narrative evidence plus expert input and endorsement. The reference is accurately titled. No categorical replacement, drug regimen or unsupported evidence-grade assertion was identified. The 2021 utilization statement explicitly updates its 2013 predecessor. All ten sections and the full checklist were reviewed against the supplied representations; no outside currency beyond the corpus cutoff is asserted.",
+      "section": "S10",
+      "challenge": "Does the high-altitude reference replace every mountain aviation guideline?",
+      "sources": [
+        {
+          "source_id": "doi-10-1177-15578682251375408",
+          "passage_sha256": "4177583073203af8bfcd3be27a01a0c334d863ad1283eb610a4d6a36a4e9c52a"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Compare the interval to the treatment that matters. Count dispatch, availability, launch, approach to a usable landing site, packaging, ground transfers and destination acceptance. Fast aircraft over a slow chain of transfers can lose to a direct ground trip.",
+      "outcome": "supported",
+      "reason": "Auerbach describes the additional airport-ground segment and helicopter direct delivery. The chapter compares readiness, landing, transfers and destination acceptance to the time of definitive treatment, so a shorter airborne segment need not mean earlier treatment.",
+      "section": "S03",
+      "challenge": "Does measured flying time settle the transport choice?",
+      "sources": [
+        {
+          "source_id": "auerbach-2017-ch58-section-logistics-safety-altitude-cabin-lz",
+          "passage_sha256": "176c210b0444e59f478af079d42fc99d2f1be235ecc2fb02c5c2aaf0cbc8f668"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Confirm power, oxygen duration, access to the patient and the receiving destination during the handoff. Check battery endurance through loading, flight and handoff.",
+      "outcome": "supported",
+      "reason": "Arizona’s aircraft standard supplies a jurisdictional minimum. Assessing power and oxygen through the actual handoff is a transport calculation, not an assertion that Arizona prescribes that duration.",
+      "section": "S04",
+      "challenge": "What governs a backup source versus projected usage?",
+      "sources": [
+        {
+          "source_id": "az-aac-r9-25-802-air-ambulance-minimum-standards",
+          "passage_sha256": "51cf9c97ce9ef0d6d1e5c6502d4d76c3c76b56e746ca5faa552be289c3ec0395"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Seat restraints, limited cabin space and vibration restrict access to the patient. Palpating a pulse can be unreliable in flight. Dim or red lighting makes skin color and drug labels difficult to assess. Acceleration can shift blood volume. If essential care cannot safely be given in the cabin, the crew may need to land or divert. Use visual monitoring for alarms masked by rotor noise.",
+      "outcome": "supported",
+      "reason": "The simulated pulse-detection study found poorer performance in flight. The draft treats the examination as unreliable and uses additional monitoring; it does not declare an absent pulse from an unreliable maneuver.",
+      "section": "S05",
+      "challenge": "Does difficulty palpating a pulse mean every in-flight pulse is absent?",
+      "sources": [
+        {
+          "source_id": "pmid-8037383",
+          "passage_sha256": "f7deda750fb32273de10dfd330198e086d031bcab77b66b924531114e48d392b"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Keep people clear of the touchdown area and remove loose debris that rotor wash could lift. Rotor wash can turn an unsecured sheet, hat or piece of equipment into a hazard. Dust or snow can remove visual reference during the final approach. Tell the crew what is happening at ground level.",
+      "outcome": "supported",
+      "reason": "FAA landing-zone guidance keeps people and vehicles clear and warns about loose articles. FAA AC 135-14B separately describes obscuration from a dusty or snowy surface.",
+      "section": "S06",
+      "challenge": "What should be kept clear of the touchdown area?",
+      "sources": [
+        {
+          "source_id": "faa-aim-10-2-3-landing-zone-safety",
+          "passage_sha256": "67da46e7dd26d5738ea009a895ab59040329fefe19f18953017de06edabb2a46"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "A hoist lifts a person or litter to a hovering aircraft. A fixed line can carry a rescuer or patient externally to a transfer site. Short haul carries a patient, a rescuer, or both externally over a short distance.",
+      "outcome": "supported",
+      "reason": "Auerbach distinguishes a hoist into the aircraft from a short haul while suspended beneath it. A team can also be lowered for stabilization with surface transport onward.",
+      "section": "S07",
+      "challenge": "Does every external extraction bring the casualty into the hovering cabin?",
+      "sources": [
+        {
+          "source_id": "auerbach-2017-ch58-section-populations-outcomes-sar-alpine-hoist",
+          "passage_sha256": "7bfcdfd19ad17ff79ef2141dde5b53756b93259c37f094444ced130486541a4b"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "The FAA describes aerial reconnaissance in disasters. Crewed helicopters can survey damage and relay radio messages when ground communications fail.",
+      "outcome": "supported",
+      "reason": "AC 00-59 p. 15 names limited emergency communications including radio relay when ordinary communications are disabled. The p. 13 damage-survey paragraph independently supports the reconnaissance function.",
+      "section": "S07",
+      "challenge": "Does the FAA support radio relay as well as reconnaissance?",
+      "sources": [
+        {
+          "source_id": "faa-ac-00-59-communications-relay",
+          "passage_sha256": "e67a7cb229769d1df4e03aac5590a7eb5f6cd51698c360f603420d7845e8e911"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Studies of severe trauma and pediatric trauma include favorable associations in some settings.",
+      "outcome": "supported",
+      "reason": "Cochrane’s major-trauma review emphasizes very low-quality heterogeneous evidence and confounding. The text carefully describes associations in selected settings.",
+      "section": "S09",
+      "challenge": "Does a favorable trauma association establish that flight itself saved the patient?",
+      "sources": [
+        {
+          "source_id": "cochrane-2015-hems-major-trauma-fulltext-abstract-and-discussion",
+          "passage_sha256": "cbf240e0ea55e42c1bab75b70519cca24893f9c64d86d11ed26cff9280ef9a9f"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "A separate adult ground-transfer cohort linked pretransport instability and mechanical ventilation to in-transit critical events.",
+      "outcome": "supported",
+      "reason": "The adult interfacility cohort identifies instability and mechanical ventilation as correlates of en-route critical events. The chapter explicitly identifies ground transport and limits the inference to that population.",
+      "section": "S09",
+      "challenge": "Is mechanically ventilated adult ground transfer a HEMS-versus-ground mortality comparison?",
+      "sources": [
+        {
+          "source_id": "pmid-24412668",
+          "passage_sha256": "768a96c9e1b9ed50df40ec95e11747e4cb69cb5bb9a35063b96c9c24ce602a4a"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Review accepted, canceled and declined missions against the patient’s need, the available ground option and the destination reached. Compare mission decisions with regional indications and limitations. Use individual case review to refine dispatch practice.",
+      "outcome": "supported",
+      "reason": "The joint statement asks reviewers to assess criteria, available information and consultation. Comparing the actual mission with regional criteria and alternate transport is consistent with that scope.",
+      "section": "S09",
+      "challenge": "Does a receiving-center outcome alone retrospectively establish inappropriate activation?",
+      "sources": [
+        {
+          "source_id": "air-medical-joint-position-2021-full",
+          "passage_sha256": "abeeb8494575e0ae306560f49ae2110fbc2f7e1855682a3cdd303c05b7f1a085"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: For pneumothorax, Auerbach calls preflight thoracostomy the rule for fixed-wing\n        cabin exposure or positive-pressure ventilation.\n      claim_ids:\n      - H12\n      source_ids:\n      - auerbach-2017-ch58-section-logistics-safety-altitude-cabin-lz\n      display_source_ids: []\n      qualifier: 'Field application when guidance overlaps: consider physiology, cabin\n        exposure, ventilation and crew capability with the responsible clinician under\n        the applicable transport protocol.'",
+      "outcome": "supported",
+      "reason": "The attributed textbook advice applies to positive-pressure ventilation or fixed-wing cabin exposure. The qualifier identifies protocol reconciliation as the chapter’s field application. It does not claim the textbook replaced the EMS position.",
+      "section": "S01",
+      "challenge": "Does the card turn coordination under a protocol into categorical preference for Auerbach?",
+      "sources": [
+        {
+          "source_id": "auerbach-2017-ch58-section-logistics-safety-altitude-cabin-lz",
+          "passage_sha256": "363e0ca4badaf7681b9d383e21adc81648110f30045611efd4eeba41ea7a5279"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: In prehospital trauma, NAEMSP advises against routine decompression of\n        simple pneumothorax solely in preparation for air transport in most situations.\n      claim_ids:\n      - H10\n      source_ids:\n      - pmid-39499620\n      display_source_ids: []\n      qualifier: 'Field application when guidance overlaps: consider physiology, cabin\n        exposure, ventilation and crew capability with the responsible clinician under\n        the applicable transport protocol.'",
+      "outcome": "supported",
+      "reason": "The card places the against-rated H10 in warnings and says routine decompression solely to prepare for flight is discouraged in most prehospital trauma situations. Its explicit field qualifier preserves issuer scope without asserting formal replacement.",
+      "section": "S01",
+      "challenge": "Is the NAEMSP warning presented as a current recommendation to perform decompression?",
+      "sources": [
+        {
+          "source_id": "pmid-39499620",
+          "passage_sha256": "494eec2964c867c6e51bc7ada01ce14787cfe06588807d78110c81316647de54"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: Ground EMS clinicians on scene can cancel an air response for undue risk\n        to the air crew or aircraft, undue risk to ground crews, or failure to meet\n        any patient-centered air transport goal.\n      claim_ids:\n      - H04\n      - H37\n      source_ids:\n      - air-medical-joint-position-2021-full\n      display_source_ids: []\n      qualifier: 'Field application in this chapter: reassess on crew arrival and\n        when the weather changes.'",
+      "outcome": "supported",
+      "reason": "The joint statement gives the grounds for ground-clinician cancellation but does not prescribe these two checkpoints. The card explicitly calls them field application and H37 has no issuer recommendation status. The decision and the authority attribution are both faithful.",
+      "section": "S01",
+      "challenge": "Does the society mandate reassessment precisely when the crew arrives and whenever weather changes?",
+      "sources": [
+        {
+          "source_id": "air-medical-joint-position-2021-full",
+          "passage_sha256": "79ba541c1945b7bdbfec9e9dac29dd886152b95d1ca0b031bfa35c18d02125af"
+        }
+      ]
+    }
+  ],
+  "independent": [
+    {
+      "candidate_quote": "**What will the aircraft change?** Consider flight for difficult or remote access delaying care, faster delivery for time-sensitive treatment, or locally unavailable advanced care. Weigh the benefit against risks to patient and crew.",
+      "outcome": "supported",
+      "reason": "For an inaccessible ledge, extraction may justify flight independently of cruise-time savings. Both texts require considering the actual patient benefit and aviation exposure.",
+      "id": "selection",
+      "sources": [
+        {
+          "source_id": "doi-10-1080-10903127-2021-1967534",
+          "passage_sha256": "934990f716b76e0d8f4384c2224f1303b2e49de12054ddc39129bd7d1f119718"
+        },
+        {
+          "source_id": "doi-10-1080-10903127-2021-1967534",
+          "passage_sha256": "95b99254e2fd74cf0ff8954f64c864ef18a38138104d3f9fa3ec0dc4692238ab"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Prefer ground EMS when it can provide the necessary care and timely transport to definitive care.",
+      "outcome": "supported",
+      "reason": "A staffed ambulance able to provide the required care and timely arrival is preferred by both. Loss of either capability reopens the assessment.",
+      "id": "ground",
+      "sources": [
+        {
+          "source_id": "doi-10-1080-10903127-2021-1967534",
+          "passage_sha256": "c7dd56fad4cdc5b9f9b73d8bcc8ea4b71b3e907375eb7235443d2d92f65f0be4"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "In field practice, crew arrival and changing weather are useful points to reassess the choice. Ground EMS clinicians on scene can cancel an air response for undue risk to the air crew or aircraft, undue risk to ground crews, or failure to meet any patient-centered air transport goal.",
+      "outcome": "supported",
+      "reason": "Ground crews can cancel when the site becomes unsafe even if the patient might otherwise benefit. The chapter marks crew arrival and weather change as practical opportunities to reassess and does not limit reassessment to those times.",
+      "id": "cancel",
+      "sources": [
+        {
+          "source_id": "air-medical-joint-position-2021-full",
+          "passage_sha256": "e56d0b0460eda46aa81e3e627939c755c61f3d3b56360e3dae26d2704658a4cf"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "With concurrent physician oversight consultation, field air clinicians can redirect to ground EMS when air transport meets none of its three primary goals, regardless of financial consequences to the air service.",
+      "outcome": "supported",
+      "reason": "The air clinician may redirect in consultation with physician oversight when none of the goals is achieved. Loss of revenue does not make the flight indicated. Read alongside the three alternative indications.",
+      "id": "redirect",
+      "sources": [
+        {
+          "source_id": "air-medical-joint-position-2021-full",
+          "passage_sha256": "38d1db13d97406923bbf05f488881063767dbe73c7cb81ffa316a72ddf80566e"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "**Aviation safety.** Use the regional coordinating service. Report the patient’s clinical needs to medical dispatch and the receiving team. Shield the pilot from the clinical nature of the request until the pilot decides conditions are safe for flight. Weather minima are nonnegotiable.",
+      "outcome": "supported",
+      "reason": "For an unstable casualty in below-minimum weather, dispatch receives the clinical need and the pilot judges flight safety without pressure from it. The later handoff instruction qualifies when the hospital receives notice.",
+      "id": "dispatch",
+      "sources": [
+        {
+          "source_id": "doi-10-1080-10903127-2021-1967534",
+          "passage_sha256": "c3e010104d4d6778dca4c382bcf88e1c3fcb724cd9eedbee6ff6f204acaea36c"
+        },
+        {
+          "source_id": "air-medical-joint-position-2021-full",
+          "passage_sha256": "18fe372ea28bc0cd5ad4f11ef5a19d6d48c6f1c387739a9bd0f8fdf3a0fb2ca4"
+        },
+        {
+          "source_id": "auerbach-2017-ch58-section-logistics-safety-altitude-cabin-lz",
+          "passage_sha256": "284afbed2f6033e2e875aae860bd7d64263eb1d30ebe3493ff0a1ff9cba2fc69"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "All crew members must agree to launch without coercion. Any crew member can request an abort if the mission becomes potentially unsafe.",
+      "outcome": "supported",
+      "reason": "A single crew member may withhold agreement before launch or request an abort after the risk changes.",
+      "id": "unanimity",
+      "sources": [
+        {
+          "source_id": "air-medical-joint-position-2021-scenes",
+          "passage_sha256": "73635cce41d232a35ae7700d7c0658779ed8a66870758b3ea968985274efcd9b"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "If a service turns down a mission for safety, continue arranging a safe alternative and tell any subsequent agency about all prior refusals and their reasons. That agency should ask about earlier refusals and perform its own full safety evaluation.",
+      "outcome": "supported",
+      "reason": "If an alternative base is approached, the caller discloses earlier turndowns and their reasons and the next operator independently checks the hazards. The earlier refusal does not automatically clear or bar the new operator.",
+      "id": "refusals",
+      "sources": [
+        {
+          "source_id": "air-medical-joint-position-2021-scenes",
+          "passage_sha256": "d081a0d22d43142c4ddef27aa418a12803ade2cc87dcc97c575323cbe63c4f30"
+        },
+        {
+          "source_id": "air-medical-joint-position-2021-scenes",
+          "passage_sha256": "8f7c4e7309f7f2c13207b4c48d4e955a0181426695fbf6a19fd4181a9df6d15e"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "On the initial request, give the patient location, landing-zone setup and how the flight crew will reach the patient. Repeat back critical details.",
+      "outcome": "supported",
+      "reason": "For a landing site below the casualty, both require the access plan at booking and confirmation of critical details.",
+      "id": "mission_booking",
+      "sources": [
+        {
+          "source_id": "auerbach-2017-ch58-section-logistics-safety-altitude-cabin-lz",
+          "passage_sha256": "02c8b1919e85fc2f8153caf6c386674d41036598aac4daf0f954dd06805c86b0"
+        },
+        {
+          "source_id": "auerbach-ch58-booking-readback",
+          "passage_sha256": "af84f6f90759bfe78768f20d428e29d6476c043a5bd16291a2c398db4ff080dd"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Tell the crew about hazardous materials. FAA specifies reporting hazardous gases on initial radio contact. Ada County requires reporting all hazardous materials before approach.",
+      "outcome": "supported",
+      "reason": "FAA specifies initial contact for gases in the area. Ada County specifies all hazardous materials before approach. Both apply if a local landing site contains hazardous gas.",
+      "id": "hazard_reporting",
+      "sources": [
+        {
+          "source_id": "faa-aim-10-2-3-landing-zone-safety",
+          "passage_sha256": "befab3d08286172db5e7e7d09de3e853d84eea4c7a46b6136982c9b5a8ab4fee"
+        },
+        {
+          "source_id": "ada-county-2025-swo-g05-landing-zones",
+          "passage_sha256": "9ae4c05039f0ef54f3418511ba635ec012ed2a0b9c912ab08d3eb073694129ab"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "On the initial radio call, describe each known obstacle to the pilot, including its position and approximate height.",
+      "outcome": "supported",
+      "reason": "Both call for reporting a difficult-to-see wire, its position and its approximate height at initial contact.",
+      "id": "obstacles",
+      "sources": [
+        {
+          "source_id": "faa-aim-10-2-3-landing-zone-safety",
+          "passage_sha256": "ce9f40728847677801f0387aba6217c7dbfc61e80345b59512d48c07e4858774"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "After exposure to poisonous or irritating gas, ensure decontamination before loading the patient. Gas can remain on clothing unnoticed.",
+      "outcome": "supported",
+      "reason": "For exposure to an irritating gas, both require decontamination before loading even if no odor or visible residue remains.",
+      "id": "decontaminate",
+      "sources": [
+        {
+          "source_id": "faa-aim-10-2-3-landing-zone-safety",
+          "passage_sha256": "790c12b3727a33dddef0024a7d2ffb9f04f3d2c5be3e9913eb2f812149aa93e2"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Compare the interval to the treatment that matters. Count dispatch, availability, launch, approach to a usable landing site, packaging, ground transfers and destination acceptance. Fast aircraft over a slow chain of transfers can lose to a direct ground trip.",
+      "outcome": "supported",
+      "reason": "A faster aircraft can lose its time advantage to transfers or delay before departure. Both approaches compare arrival at the intervention with the actual ground alternative.",
+      "id": "interval",
+      "sources": [
+        {
+          "source_id": "air-medical-joint-position-2021-full",
+          "passage_sha256": "d54512792016594845149a1920cbf6787fd69be5df12e314c7f1ca8f97237212"
+        },
+        {
+          "source_id": "doi-10-1080-10903127-2021-1967534",
+          "passage_sha256": "a786432fac20cd9261ee4fe94f2094285e80e3f25cd95fc1443c59f936bc9731"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Auerbach describes 200 to 300 miles as an approximate transition between helicopter and fixed-wing transport that depends on local logistics. There is no universal cutoff.",
+      "outcome": "supported",
+      "reason": "A 250-mile trip still requires assessment of local logistics and weather. Neither text automatically excludes either aircraft at this distance.",
+      "id": "distance",
+      "sources": [
+        {
+          "source_id": "auerbach-2017-ch58-section-logistics-safety-altitude-cabin-lz",
+          "passage_sha256": "d0c332f29372497237c5aedb8c6f4eebc8f21ccf7029b60e2bb32a9d32621f6a"
+        },
+        {
+          "source_id": "auerbach-2017-ch58-section-logistics-safety-altitude-cabin-lz",
+          "passage_sha256": "d148108fe60f5ccc636c58969d5f80fa74c16750377af0a05987b77097fe2671"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "In mountain multiple trauma, ICAR recommends transporting the patient with traumatic brain injury by air if doing so saves time to definitive treatment.",
+      "outcome": "supported",
+      "reason": "For a mountain polytrauma patient with TBI and a closed landing site, air has no preference on this criterion if it delays definitive treatment.",
+      "id": "tbi",
+      "sources": [
+        {
+          "source_id": "doi-10-1186-s13049-020-00790-1-abstract-recommendations",
+          "passage_sha256": "6c755df86f329590440287669c48351b76108fd8d787334e6bb36c7ed716dc2c"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "ICAR also recommends helicopter transport for mountain multiple trauma with spinal injury or hemodynamic instability.",
+      "outcome": "supported",
+      "reason": "Either spinal injury or instability in mountain polytrauma supports considering helicopter transport; both conditions need not coexist. Aviation risk remains relevant.",
+      "id": "spinal_shock",
+      "sources": [
+        {
+          "source_id": "doi-10-1186-s13049-020-00790-1-abstract-recommendations",
+          "passage_sha256": "60940bc852fca180dedbcddc8f2bbd56b535cac1e8c49c3f595e4af898fa8eb5"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For mountain multiple trauma, ICAR recommends using a helicopter to reach a distant high-level trauma center, bypassing smaller local hospitals, while balancing the benefit against the inherent risks of air rescue.",
+      "outcome": "supported",
+      "reason": "With a safe flight available, a mountain polytrauma patient may bypass a nearby small hospital for definitive trauma care. The recommendation explicitly retains risk balancing.",
+      "id": "bypass",
+      "sources": [
+        {
+          "source_id": "doi-10-1186-s13049-020-00790-1-abstract-recommendations",
+          "passage_sha256": "d0183b821522be004b9367a925c204cac8db834c90ef17b6fbbcb1236174fd95"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Give the crew accurate load information. The pilot determines which flight profile, load and landing site are safe. A clinician cannot infer hover capability from the aircraft model alone.",
+      "outcome": "supported",
+      "reason": "Two aircraft of the same model carrying different loads may have different hover performance. The clinician supplies loading information for the pilot’s site and performance decision.",
+      "id": "hover_load",
+      "sources": [
+        {
+          "source_id": "web-1ed81a6aceb4",
+          "passage_sha256": "15400924d39552e93621440291a7581460a1b887aee6882b47bacee701b05871"
+        },
+        {
+          "source_id": "web-1ed81a6aceb4",
+          "passage_sha256": "75d72b9c2d9848d8ae8e1fdac81bd2fd98355fe218bfcf9253b68e1dafe493db"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Verify available skills and equipment for an advanced airway, ventilation, blood, ultrasound or neonatal support.",
+      "outcome": "supported",
+      "reason": "For a neonate needing specialized ventilation, a nearby aircraft cannot be assumed to supply the necessary care. Crew qualifications and available equipment affect the choice.",
+      "id": "crew_capability",
+      "sources": [
+        {
+          "source_id": "doi-10-1080-10903127-2021-1967534",
+          "passage_sha256": "1fd58929cd373bb0d2055c66d3cd5a1c72369cbcd8546883a5fd9e83424af53b"
+        },
+        {
+          "source_id": "auerbach-2017-ch58-section-crew-oversight-missions",
+          "passage_sha256": "36d6613a02e074215ffb39a45c45fc98d938c8ca65d2139c79100f99ab97d8d5"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Check battery endurance through loading, flight and handoff. Arizona requires backup electrical supply for life-support equipment under its air-ambulance standards. Required durations are jurisdiction-specific.",
+      "outcome": "supported",
+      "reason": "For powered life support in Arizona, the rule mandates backup capacity for at least one hour. The chapter describes that jurisdiction’s obligation without representing one hour as adequate for all missions.",
+      "id": "power",
+      "sources": [
+        {
+          "source_id": "az-aac-r9-25-802-air-ambulance-minimum-standards",
+          "passage_sha256": "5eb29734f9588a752a68103d81455ebb30636f97e0caf417e514e786dd6e196f"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Communicate anticipated oxygen flow at the initial request so the crew can plan supply against the projected duration and route. Confirm the plan before loading.",
+      "outcome": "supported",
+      "reason": "A high-flow patient on a long journey can exceed normal stock. Both call for sizing the supply at initial planning. The preloading check is consistent with that purpose.",
+      "id": "oxygen_booking",
+      "sources": [
+        {
+          "source_id": "auerbach-2017-ch58-section-logistics-safety-altitude-cabin-lz",
+          "passage_sha256": "eeee8721a4a32567d709730f345bb15126e863409156e7ccea148ddf11b9120b"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "NAEMSP advises against routine decompression of a simple traumatic pneumothorax solely for air transport in most circumstances.",
+      "outcome": "supported",
+      "reason": "For a simple traumatic pneumothorax without tension, EMS does not decompress routinely just because a flight is planned. The source distinguishes this preflight advice from treatment of tension and does not declare every exceptional situation identical.",
+      "id": "pneumo_naemsp",
+      "sources": [
+        {
+          "source_id": "pmid-39499620",
+          "passage_sha256": "e640bdf91869c3ec218809d14c8ed9c67c16cd9d2093e7b2c1db611f1f601b59"
+        },
+        {
+          "source_id": "pmid-39499620",
+          "passage_sha256": "a2b674dad0b38197d8513a43f13b3ed68333e75d75158c38b5ce4fe8b60838c8"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For pneumothorax, Auerbach calls preflight thoracostomy the rule for fixed-wing cabin exposure or positive-pressure ventilation.",
+      "outcome": "supported",
+      "reason": "In the textbook, fixed-wing exposure or PPV separately triggers the preflight rule for a patient with pneumothorax. The passage is explicitly attributed and does not claim that NAEMSP adopted it.",
+      "id": "pneumo_fixed_ppv",
+      "sources": [
+        {
+          "source_id": "auerbach-2017-ch58-section-logistics-safety-altitude-cabin-lz",
+          "passage_sha256": "6c00d2d998b959dafc1f12d1449f3261839b61dbed1c7ff8c383881c52ea7500"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For a suspected pneumothorax on a long evacuation with minimally trained crew, Auerbach advises thoracostomy before transport.",
+      "outcome": "supported",
+      "reason": "The source illustrates pretransport treatment with a long Coast Guard flight with a minimally trained team. In this air-evacuation chapter the same combination of prolonged exposure, suspicion and limited in-flight rescue capability prompts preflight treatment.",
+      "id": "pneumo_long",
+      "sources": [
+        {
+          "source_id": "auerbach-2017-ch58-section-logistics-safety-altitude-cabin-lz",
+          "passage_sha256": "cdeda2fd42fedbf2c6a158a360edadcf0981e08942657c9fa93c038d59e39f4b"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For an early, small, stable pneumothorax without positive-pressure ventilation, Auerbach allows helicopter transfer with close monitoring and a skilled crew able to intervene.",
+      "outcome": "supported",
+      "reason": "For a stable, spontaneously breathing patient with an early small pneumothorax, a trained, equipped crew can choose close observation in the helicopter. The text grants an option and preserves the textbook’s separate PPV rule.",
+      "id": "pneumo_stable",
+      "sources": [
+        {
+          "source_id": "auerbach-2017-ch58-section-logistics-safety-altitude-cabin-lz",
+          "passage_sha256": "e0d7396166efb91eb15ee345d2bf2d79e6b4dc6c856846063d1b59cb9b818eef"
+        },
+        {
+          "source_id": "auerbach-2017-ch58-section-logistics-safety-altitude-cabin-lz",
+          "passage_sha256": "e7c8450e08c1ac2fc8a5199cc943075e4f3d6e3a01b6a4da6a541859c5ee5fd7"
+        },
+        {
+          "source_id": "auerbach-2017-ch58-section-logistics-safety-altitude-cabin-lz",
+          "passage_sha256": "408cad1c5e4eea425dcc8172d41069a668702ecd66f3e7faac03f2c1bb1ef8b6"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Saskatchewan directs the sending or transport physician to insert a pleural drain before flight if possible for a pneumothorax or hemothorax causing clinically significant compromise.",
+      "outcome": "supported",
+      "reason": "A compromised patient with air or blood in the pleural space should receive the drain if possible before Saskatchewan air transport from the sending or transport physician. This passage does not make a nurse or paramedic the inserter.",
+      "id": "sask_drain",
+      "sources": [
+        {
+          "source_id": "saa-2022-clinical-protocols-t6-pneumothorax-chest-tubes-pleural-drains",
+          "passage_sha256": "e350430674cd098f15cbf91a6dfca84cf1ae9503566f041f753e6d2ec3ae422b"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "The transport clinician must reconcile patient trajectory, ventilation, pressure exposure, monitoring and rescue capability with the applicable protocol.",
+      "outcome": "supported",
+      "reason": "For simple traumatic pneumothorax with planned PPV the textbook is more intervention-oriented than NAEMSP; Saskatchewan’s indication centers on compromise. The sentence sends this overlap to the responsible clinician and applicable protocol, without declaring one source universally controlling.",
+      "id": "pneumo_overlap",
+      "sources": [
+        {
+          "source_id": "pmid-39499620",
+          "passage_sha256": "e640bdf91869c3ec218809d14c8ed9c67c16cd9d2093e7b2c1db611f1f601b59"
+        },
+        {
+          "source_id": "auerbach-2017-ch58-section-logistics-safety-altitude-cabin-lz",
+          "passage_sha256": "74648a140e8267ac49175838c73173f36bc441a5eae180912ec9f051fa893ebb"
+        },
+        {
+          "source_id": "saa-2022-clinical-protocols-t6-pneumothorax-chest-tubes-pleural-drains",
+          "passage_sha256": "49b0510d9db13409436a822341547d410fc2c19328378de5a210a6ad64cb3f59"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Tension pneumothorax calls for pleural decompression by a clinician authorized and trained to provide it.",
+      "outcome": "supported",
+      "reason": "For suspected traumatic tension with compatible clinical findings, the authorized and trained EMS clinician decompresses. Nothing in the simple-pneumothorax warning directs them to wait for flight.",
+      "id": "tension",
+      "sources": [
+        {
+          "source_id": "pmid-39499620",
+          "passage_sha256": "09cc4fc8f2a2f5738e843fdb0985e1653a2e2fecbfcd2a7ab9284ec0d5779115"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "A patient with a functioning drain also needs a secure, patent system managed under the transporting service’s protocol.",
+      "outcome": "supported",
+      "reason": "For an existing functioning chest drain, the local flight team checks connections and secures the system. This wording refers specific management to the transporting service.",
+      "id": "drain_secure",
+      "sources": [
+        {
+          "source_id": "saa-2022-clinical-protocols-t6-pneumothorax-chest-tubes-pleural-drains",
+          "passage_sha256": "e5e27db1e9e8388656bb942cf483108a160ce9fb0b821e0536b73940852fcef9"
+        },
+        {
+          "source_id": "saa-2022-clinical-protocols-t6-pneumothorax-chest-tubes-pleural-drains",
+          "passage_sha256": "300def92bc39095d1de8add4aeab5be9a04db5c7b8376d13cfdbcd2836ef8f46"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "**Before loading: mountain mass-casualty response.** For an ordinary mountain trauma MCI, establish command and triage. Limit initial care to rapid life- or limb-saving actions until the whole scene is assessed and all casualties triaged. Opening an airway or controlling catastrophic bleeding can be appropriate during ordinary trauma triage.",
+      "outcome": "supported",
+      "reason": "At an ordinary trauma MCI with unseen casualties, establish command, triage and immediately open an obstructed airway or stop catastrophic bleeding. Defer prolonged individual treatment until scene assessment and triage are complete.",
+      "id": "mci_lead",
+      "sources": [
+        {
+          "source_id": "doi-10-1089-ham-2017-0143-mountain-specific-principles",
+          "passage_sha256": "25176b23d8b124616e37a5560110f7a87b72dfaf492ec696ede733de3c036ede"
+        },
+        {
+          "source_id": "doi-10-1089-ham-2017-0143-mountain-specific-principles",
+          "passage_sha256": "87eeef8dbba142cf5a3c01c19684bb9700f9c9cfa2fb659af9096491edae21fb"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For multiple lightning casualties, ICAR prioritizes resuscitation of apneic victims without obvious lethal injuries over treatment of victims with vital signs.",
+      "outcome": "supported",
+      "reason": "For apneic lightning victims without obvious lethal injury, resuscitation has priority over treating those with vital signs. The mechanism and injury exclusion matter.",
+      "id": "lightning",
+      "sources": [
+        {
+          "source_id": "doi-10-1089-ham-2017-0143-mountain-specific-principles",
+          "passage_sha256": "3cd03df39d7ebcc39c0a7bb59576b76998ceedbd8a793f2841a5ee5d42e9c350"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Avalanche burials also require mechanism-specific triage.",
+      "outcome": "supported",
+      "reason": "ICAR uses duration, resources, signs of life and airway findings in avalanche MCIs. The sentence alerts a responder to a distinct algorithm without inventing a blanket resuscitation decision.",
+      "id": "avalanche",
+      "sources": [
+        {
+          "source_id": "doi-10-1089-ham-2017-0143-mountain-specific-principles",
+          "passage_sha256": "fc99d8a7ad1ea581606cba8f307f8382e237643f923d380604208c42e266360a"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "In the initial triage phase of an ordinary trauma MCI, defer advanced individual treatment.",
+      "outcome": "supported",
+      "reason": "While the initial assessment and triage of an ordinary trauma MCI is incomplete, both withhold advanced individual care. This is not the lightning-specific resuscitation rule.",
+      "id": "mci_defer",
+      "sources": [
+        {
+          "source_id": "doi-10-1089-ham-2017-0143-mountain-specific-principles",
+          "passage_sha256": "d540fdb8eef8c73f6903d635fe07842ca3e5c0ea143d9ef1591226d45d598135"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Consider time, terrain and weather. In some situations rapid extrication and evacuation take priority over medical treatment. Continue treatment at a safer site when necessary.",
+      "outcome": "supported",
+      "reason": "An exposed site with deteriorating weather may require moving casualties before further care. The instruction leaves that decision conditional and allows treatment to resume at a safer site.",
+      "id": "mci_escape",
+      "sources": [
+        {
+          "source_id": "doi-10-1089-ham-2017-0143-mountain-specific-principles",
+          "passage_sha256": "0c5f35b23f08a0d3398072411e673cd873d2828aa5611e793bb5f66282f64231"
+        },
+        {
+          "source_id": "doi-10-1089-ham-2017-0143-mountain-specific-principles",
+          "passage_sha256": "13a7d1d4163e1a7fc43dfe77a6b5b01fd8d1d1388f23d93e2d3d2fbb0a02f3d4"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "**Preparing an individual trauma patient.** When there are enough teams and resources to care for each patient, individual lifesaving care can proceed concurrently. In an ordinary mountain trauma MCI, proceed beyond rapid initial measures once the whole scene is assessed and all casualties triaged, as resources and priorities allow.",
+      "outcome": "supported",
+      "reason": "Where each casualty has timely access to a team, concurrent lifesaving individual care is possible. For an ordinary MCI the second sentence expressly preserves the whole-scene assessment and all-casualty triage before advanced care, and resources still determine what can follow.",
+      "id": "mci_transition",
+      "sources": [
+        {
+          "source_id": "doi-10-1089-ham-2017-0143-mountain-specific-principles",
+          "passage_sha256": "d540fdb8eef8c73f6903d635fe07842ca3e5c0ea143d9ef1591226d45d598135"
+        },
+        {
+          "source_id": "doi-10-1089-ham-2017-0143-mountain-specific-principles",
+          "passage_sha256": "d45df910ced153b855f09202267f5013ca125d52c7081a6be3629074bf7c2ce7"
+        },
+        {
+          "source_id": "doi-10-1186-s13049-020-00790-1-abstract-recommendations",
+          "passage_sha256": "983e9ece94331f82ddfb3ad003d4859b5c112d16cd7c9b5460c2250cbe35f33a"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "In mountain multiple trauma, first control life-threatening bleeding as scene safety permits. Assess airway patency and ventilation and provide lifesaving airway or breathing support before other preparation.",
+      "outcome": "supported",
+      "reason": "For an individual with massive external hemorrhage and respiratory compromise, scene safety precedes intervention, control catastrophic bleeding first and address immediately threatened respiration ahead of routine packaging.",
+      "id": "individual_crabc",
+      "sources": [
+        {
+          "source_id": "doi-10-1186-s13049-020-00790-1-abstract-recommendations",
+          "passage_sha256": "18d961a63298da20a57fcc7691cd129afd68b7d8fd56edaa2f58da11d60b72d3"
+        },
+        {
+          "source_id": "doi-10-1186-s13049-020-00790-1-abstract-recommendations",
+          "passage_sha256": "983e9ece94331f82ddfb3ad003d4859b5c112d16cd7c9b5460c2250cbe35f33a"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For mountain multiple trauma requiring fluid administration, ICAR recommends at least one large-bore IV.",
+      "outcome": "supported",
+      "reason": "For a mountain polytrauma patient requiring fluids, at least one large-bore IV is recommended. This is not a universal two-line preloading requirement.",
+      "id": "large_bore",
+      "sources": [
+        {
+          "source_id": "doi-10-1186-s13049-020-00790-1-abstract-recommendations",
+          "passage_sha256": "0ab84ec4654a0e7e1e53e31fb16e6473889b82d5e5c274eb81f0bd60979442c7"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "If IV access remains impossible after three attempts and fluid and drug administration are required, establish intraosseous access.",
+      "outcome": "supported",
+      "reason": "For failed IV access after three attempts with need for fluid and drug administration, both call for IO access in the mountain polytrauma setting.",
+      "id": "io",
+      "sources": [
+        {
+          "source_id": "doi-10-1186-s13049-020-00790-1-abstract-recommendations",
+          "passage_sha256": "98ee5596f88774bbb6a9a3b20a373a6781bf3257e3f88cb1cd08721d9065e3ab"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For a long flight with limited in-cabin access, the crew may choose an additional IV line.",
+      "outcome": "supported",
+      "reason": "In a prolonged, restricted-access flight the additional line remains optional. The decision is separate from ICAR’s initial fluid access recommendation.",
+      "id": "extra_iv",
+      "sources": [
+        {
+          "source_id": "auerbach-2017-ch58-section-logistics-safety-altitude-cabin-lz",
+          "passage_sha256": "14bcd55b7acb8765460fc05e9041a996041de97acfbab49ae3bae4226bfc6755"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Secure existing airway devices and lines before loading when safe. Address hypothermia and provide indicated analgesia and injury immobilization as the patient’s needs, access and scene safety permit.",
+      "outcome": "supported",
+      "reason": "For a cold patient with a splinted limb and an existing airway, the crew secures devices and tailors thermal protection and analgesia after urgent threats, allowing for unsafe terrain.",
+      "id": "devices_thermal",
+      "sources": [
+        {
+          "source_id": "auerbach-2017-ch58-section-logistics-safety-altitude-cabin-lz",
+          "passage_sha256": "238543e89b530ba7d44ba7f0489f7d5dd1f1adb1d56634d24e6f30d11116b78a"
+        },
+        {
+          "source_id": "doi-10-1186-s13049-020-00790-1-abstract-recommendations",
+          "passage_sha256": "8f0004d640736dc02ba8fee536eecdd36d372fa21986860338e8172f34c3e4bd"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Give an interactive handoff and allow the receiving clinician to clarify treatment already given and the current examination.",
+      "outcome": "supported",
+      "reason": "A receiving clinician can clarify the examination or previous treatment during handoff, which is consistent with the professional guidance on two-way exchange.",
+      "id": "interactive",
+      "sources": [
+        {
+          "source_id": "web-7670be4fa9d0",
+          "passage_sha256": "0c190e233691a9ed61dfb21a3cac1e0de8fea507f1f7fc8bcd97ea89cc27201d"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Secure the patient and loose equipment before takeoff.",
+      "outcome": "supported",
+      "reason": "For a patient and loose gear about to enter the aircraft both must be secured so movement does not endanger the crew.",
+      "id": "secure_patient",
+      "sources": [
+        {
+          "source_id": "auerbach-2017-ch58-section-logistics-safety-altitude-cabin-lz",
+          "passage_sha256": "95533f2e2d15d55a348e2ba993139b3355fba8dc35b3fd14701b1cfe844985ff"
+        },
+        {
+          "source_id": "auerbach-2017-ch58-section-logistics-safety-altitude-cabin-lz",
+          "passage_sha256": "85971cac8341d495545524951cd1315d79e26d09950c92525bbd099c7443947e"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Persistent dangerous agitation can make flight unsafe despite securing the patient. Reassess transportability and consider ground transport if safer. Consider the risks of sedating the patient or managing the airway invasively solely to permit flight.",
+      "outcome": "supported",
+      "reason": "For persistent dangerous agitation, reassess suitability and consider ground transport. Using sedation or airway intervention to make flight possible requires weighing treatment and aircraft risks. Neither automatically dictates intubation.",
+      "id": "agitation",
+      "sources": [
+        {
+          "source_id": "air-medical-joint-position-2021-full",
+          "passage_sha256": "5828b95d86511b3cb86600d1e6b6d0eab9afcef6c8e55df130674ddcb35b98dc"
+        },
+        {
+          "source_id": "air-medical-joint-position-2021-full",
+          "passage_sha256": "314bb600bc296e1d8aa6fc1ac33171703b69cc192d7dda4b75738392983fa860"
+        },
+        {
+          "source_id": "auerbach-2017-ch58-section-logistics-safety-altitude-cabin-lz",
+          "passage_sha256": "8c7bb63406e2d47e318cf44f05b094e73f55e8da1ea70d9c61a587cda4cb608c"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "In hospital preparation for transfer, give ordered medications as appropriate and assess ventilation and sedation needs. At an exposed mountain mass-casualty scene, defer interventions when rapid extrication and evacuation take priority under the conditions just described.",
+      "outcome": "supported",
+      "reason": "At a sending hospital, deliver indicated ordered care and assess the patient’s support requirements. On an exposed MCI scene the chapter allows transport to precede nonurgent interventions, matching ICAR’s context.",
+      "id": "pretransfer",
+      "sources": [
+        {
+          "source_id": "auerbach-2017-ch58-section-logistics-safety-altitude-cabin-lz",
+          "passage_sha256": "238543e89b530ba7d44ba7f0489f7d5dd1f1adb1d56634d24e6f30d11116b78a"
+        },
+        {
+          "source_id": "air-medical-joint-position-2021-full",
+          "passage_sha256": "6f543931e059a19b1861b919d97e57e2a4a00e0da76d60fb5e8f495ca71c03db"
+        },
+        {
+          "source_id": "doi-10-1089-ham-2017-0143-mountain-specific-principles",
+          "passage_sha256": "0c5f35b23f08a0d3398072411e673cd873d2828aa5611e793bb5f66282f64231"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Provide eye and hearing protection before loading.",
+      "outcome": "supported",
+      "reason": "This appears in individual-patient preparation. The source requires attention to both types of patient protection before loading.",
+      "id": "patient_protection",
+      "sources": [
+        {
+          "source_id": "auerbach-2017-ch58-section-logistics-safety-altitude-cabin-lz",
+          "passage_sha256": "0ade4427be326cf39ef528f4a806d6195dab409105c040282086327f5bb126a8"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Plan a difficult procedure on the ground when clinically feasible, weighing its urgency against delay to definitive care.",
+      "outcome": "supported",
+      "reason": "A patient needing a difficult airway may be safer on a stable platform. Both the feasibility of ground intervention and the clinical cost of delaying transport matter.",
+      "id": "ground_procedure",
+      "sources": [
+        {
+          "source_id": "auerbach-2017-ch58-section-logistics-safety-altitude-cabin-lz",
+          "passage_sha256": "ea95ea9009b3dfa79a5ad97f4eddae1ce0a7b44eb71e0304115bc1f47e0a5521"
+        },
+        {
+          "source_id": "doi-10-1186-s13049-020-00790-1-abstract-recommendations",
+          "passage_sha256": "97b0dba73d9c4a2aa61bf823095a18cd3f3c74335ebc4022286ca694f15b1da5"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Regardless of aircraft size, a medical crew member should inform the pilot before leaving restraints or changing position.",
+      "outcome": "supported",
+      "reason": "The restraint and balance precaution applies even to a larger aircraft. The crew member informs the pilot before moving.",
+      "id": "restraints",
+      "sources": [
+        {
+          "source_id": "auerbach-2017-ch58-section-logistics-safety-altitude-cabin-lz",
+          "passage_sha256": "49343c84945ea8e878e7856d1fb8904f51e7d6a0194e6971266de89b1d225f06"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "If essential care cannot safely be given in the cabin, the crew may need to land or divert.",
+      "outcome": "supported",
+      "reason": "For a patient requiring an inaccessible procedure, landing or diversion is an available choice if feasible, not a mandate to land at the nearest clearing.",
+      "id": "divert",
+      "sources": [
+        {
+          "source_id": "auerbach-2017-ch58-section-logistics-safety-altitude-cabin-lz",
+          "passage_sha256": "b02b19888c6654194078e9d636ded487cc1791f8293013e3daaed58c34832985"
+        },
+        {
+          "source_id": "auerbach-2017-ch58-section-logistics-safety-altitude-cabin-lz",
+          "passage_sha256": "5ef60f0151fdd00eafb77c44602475413d94cb5dafe09a4f24b90f509fdd26eb"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Use visual monitoring for alarms masked by rotor noise.",
+      "outcome": "supported",
+      "reason": "Crew caring for a ventilated patient must monitor critical alarms visually when rotor noise makes an audible alert unreliable.",
+      "id": "alarm",
+      "sources": [
+        {
+          "source_id": "auerbach-ch58-cabin-alarms",
+          "passage_sha256": "69d91cf0d3f544375099cd393b60fc42571bf6bf3c0ce6e416fee42b0efc1f14"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Secure existing lines, tubes and drains to prevent traction during transfers. Consider additional padding when repeated handling or the planned transport makes it necessary.",
+      "outcome": "supported",
+      "reason": "For repeated stretcher transfers, protect against dislodgement and consider extra padding based on handling. No fixed number of transfers is necessary.",
+      "id": "padding",
+      "sources": [
+        {
+          "source_id": "auerbach-2017-ch58-section-logistics-safety-altitude-cabin-lz",
+          "passage_sha256": "b886336ede0e0e5f2810aa692aed93a978029f620714a24516f5380aba2b7b2b"
+        },
+        {
+          "source_id": "saa-2022-clinical-protocols-t6-pneumothorax-chest-tubes-pleural-drains",
+          "passage_sha256": "e5e27db1e9e8388656bb942cf483108a160ce9fb0b821e0536b73940852fcef9"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "An air-filled tracheal tube cuff may rise in pressure during ascent. A patient study recommends routine in-flight cuff-pressure monitoring. The measured excursions support manometry, but the study does not establish the injury risk of each brief elevation.",
+      "outcome": "supported",
+      "reason": "In the adult intubated helicopter cohort the investigators recommend routine manometry. The article establishes neither certain injury during a brief excursion nor a universal intervention altitude.",
+      "id": "cuff",
+      "sources": [
+        {
+          "source_id": "pmid-34172227",
+          "passage_sha256": "c6750b0131296724d7a480ff6476030e2680975c341dc37d2c2693c830691b52"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Designate a landing-zone coordinator. If staffing permits, choose a responder outside the medical team so the treating clinician can stay with the patient. Ada County recommends choosing someone who is not directly involved in patient care.",
+      "outcome": "supported",
+      "reason": "With a spare responder, designate someone outside direct patient care so the treating clinician can remain with the casualty. FAA makes staffing feasibility explicit.",
+      "id": "coordinator",
+      "sources": [
+        {
+          "source_id": "faa-aim-10-2-3-landing-zone-safety",
+          "passage_sha256": "66803ce2bb54d729c7a5bfb6fa457b4824c8599282b6e1666f180d00a517d493"
+        },
+        {
+          "source_id": "ada-county-2025-swo-g05-landing-zones",
+          "passage_sha256": "1d77326fdb5bf0595450eabf009879de7690296f5a54fd9fd2a127c8741c1b0c"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "If a hazard makes the site unsafe during final approach, the coordinator warns the pilot by radio or waves the aircraft off with the recognized unsafe landing-zone signal. The visual signal provides a way to communicate if the radio fails. Use the signal taught by the responding service and maintain visual contact from clear of the touchdown area. The pilot decides whether and where to land.",
+      "outcome": "supported",
+      "reason": "If an obstacle appears on final and radio contact fails, the coordinator can wave off from a safe position visible to the pilot. The ground coordinator warns and the pilot makes the landing decision.",
+      "id": "wave_off",
+      "sources": [
+        {
+          "source_id": "faa-aim-10-2-3-landing-zone-safety",
+          "passage_sha256": "10b3aedcd4c3bea39d024e6555ec4d38c81f196f02d28409bb14193e457c1915"
+        },
+        {
+          "source_id": "faa-aim-10-2-3-landing-zone-safety",
+          "passage_sha256": "a1daa2c9de68b0f6ceda5044516f663476eeea8d71e5e1f52fc00d23e16b34cc"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For other hazardous materials, consult the crew about packaging precautions or alternative transport.",
+      "outcome": "supported",
+      "reason": "Suspected contamination requires advance notice and may require special packaging or alternative transport. The preceding FAA gas-exposure sentence independently requires decontamination before loading.",
+      "id": "other_hazmat",
+      "sources": [
+        {
+          "source_id": "faa-aim-10-2-3-landing-zone-safety",
+          "passage_sha256": "5a47a9a458e61c3a3d8b72d858c54fbedf8729985a27555cad5134cd5ea474da"
+        },
+        {
+          "source_id": "ada-county-2025-swo-g05-landing-zones",
+          "passage_sha256": "9ae4c05039f0ef54f3418511ba635ec012ed2a0b9c912ab08d3eb073694129ab"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Keep animals and vehicles clear. Propose a level, firm, clear site. Mark and light it under the local plan, consider ignition hazards, and never aim lights at the aircraft. The pilot has final authority to accept the site.",
+      "outcome": "supported",
+      "reason": "For a night scene with animals and flammable material, clear the site and coordinate marking. Illumination may identify hazards, but it cannot be aimed at the aircraft. The ground crew proposes the site for flight-crew acceptance.",
+      "id": "site",
+      "sources": [
+        {
+          "source_id": "ada-county-2025-swo-g05-landing-zones",
+          "passage_sha256": "03448e2f119aa6e34556bba31d9775f1e1ae1f4f38cd235fcaca3a05cb5f4360"
+        },
+        {
+          "source_id": "faa-aim-10-2-3-landing-zone-safety",
+          "passage_sha256": "51f74859d5868464c16be7b28cc29b628c318835da218084f70e5d129e6b1634"
+        },
+        {
+          "source_id": "faa-aim-10-2-3-landing-zone-safety",
+          "passage_sha256": "b565f4c04cdfa1fb43eeb38b30c0a4c07be3dd7b8350c961b2484a5717a12aa9"
+        },
+        {
+          "source_id": "auerbach-2017-ch58-section-logistics-safety-altitude-cabin-lz",
+          "passage_sha256": "0ef2a487510fad50a79bf62d7de3fa3553af6198c753f90de03f8f01f90e0746"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "If reliable GPS coordinates are available, give them directly to the pilot, or relay through the HEMS ground communications specialist if direct contact is unavailable.",
+      "outcome": "supported",
+      "reason": "If direct contact fails, transmit the reliable coordinates through HEMS communications. Both preserve a route for that information to reach the pilot.",
+      "id": "coordinates",
+      "sources": [
+        {
+          "source_id": "faa-aim-10-2-3-landing-zone-safety",
+          "passage_sha256": "a2cd15c685f9e8b687ee5050931597747ed5df87224aa1a96401eb7436992983"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Keep people clear of the touchdown area and remove loose debris that rotor wash could lift. Rotor wash can turn an unsecured sheet, hat or piece of equipment into a hazard. Dust or snow can remove visual reference during the final approach. Tell the crew what is happening at ground level.",
+      "outcome": "supported",
+      "reason": "Loose objects near a touchdown site can injure personnel or damage the rotor, while dust or snow can obscure landing references. Clearing and communicating those hazards agrees with both sources.",
+      "id": "rotor_wash",
+      "sources": [
+        {
+          "source_id": "faa-aim-10-2-3-landing-zone-safety",
+          "passage_sha256": "ccd6d12b1bb5bcfb73d965446e5b58276684d0f90d9ba0529aa5b69c6a992c6a"
+        },
+        {
+          "source_id": "faa-2015-ac-135-14b-flat-light-whiteout-brownout",
+          "passage_sha256": "41fdb302f464a9533b5f181df2a872d1baf0c30958866e6852c828e324b3172a"
+        },
+        {
+          "source_id": "faa-2015-ac-135-14b-flat-light-whiteout-brownout",
+          "passage_sha256": "cf2e7aa49b3efc23cc9ed8c1ab5a6de43da44e3abd7cdfd92986171479828f0f"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Only personnel trained for landing-zone operations should approach. Stay clear until invited, and wear eye and ear protection. Avoid the tail rotor and main rotor. On a slope the main rotor is closer to the ground on the uphill side. Approach on the downhill side when directed by the crew. Let the crew direct loading, doors, equipment and the stretcher.",
+      "outcome": "supported",
+      "reason": "A trained responder on a slope waits for clearance, uses protective equipment, approaches as directed from downhill and leaves doors and loading to the crew. Training alone is not clearance.",
+      "id": "approach",
+      "sources": [
+        {
+          "source_id": "auerbach-2017-ch58-section-logistics-safety-altitude-cabin-lz",
+          "passage_sha256": "fe46fc27e6238a47cfba0f164efe95b8495cfa716bfb0e3330593fab9e0285c9"
+        },
+        {
+          "source_id": "auerbach-2017-ch58-section-logistics-safety-altitude-cabin-lz",
+          "passage_sha256": "13e101415745fab51d72069093c955f3b22a7511e914435c0e8b23dee8ba5683"
+        },
+        {
+          "source_id": "auerbach-2017-ch58-section-logistics-safety-altitude-cabin-lz",
+          "passage_sha256": "0bcba6627dd2ef3fde0fbccc6cde2348ea11712f1dd070be99dc4c196ecc2460"
+        },
+        {
+          "source_id": "faa-aim-10-2-3-landing-zone-safety",
+          "passage_sha256": "24a6b5cba86df60873f1b3d3c282e9d17f62ed9e41d4c2a342796ade61b702fa"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "The flight crew decides whether to shut down in consultation with the pilot and ground personnel. For an inexperienced team or unsuitable terrain, shutting down may be necessary. The desire to save time does not transfer that decision to the ground clinician.",
+      "outcome": "supported",
+      "reason": "Steep slope or an inexperienced team can favor a cold loading. The decision remains with the flight crew in consultation even for a critically ill patient.",
+      "id": "cold_load",
+      "sources": [
+        {
+          "source_id": "auerbach-2017-ch58-section-logistics-safety-altitude-cabin-lz",
+          "passage_sha256": "bacf073e6e0902da360d7298235b8724e78d32246f46d7d7d29e375e9c79ac63"
+        },
+        {
+          "source_id": "auerbach-2017-ch58-section-logistics-safety-altitude-cabin-lz",
+          "passage_sha256": "4301bacf17fb15ac713b04ea24e6f1b7de4e22de52dc06168cd1f437145d8b19"
+        },
+        {
+          "source_id": "auerbach-2017-ch58-section-logistics-safety-altitude-cabin-lz",
+          "passage_sha256": "55dabd2ff323b02927ceff4fd777c2ca6d17de1a6f5f6d1cf6f565d005c02bf1"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For mountain multiple trauma, ICAR advises against moving the patient in an upright position because that orientation may worsen hypotension, particularly with substantial hemorrhage.",
+      "outcome": "supported",
+      "reason": "During movement of a mountain polytrauma patient, upright positioning risks hypotension, especially in hemorrhage. The chapter leaves space for technically necessary nonhorizontal extrication in its next sentences.",
+      "id": "position",
+      "sources": [
+        {
+          "source_id": "doi-10-1186-s13049-020-00790-1-abstract-recommendations",
+          "passage_sha256": "570e38ff178c0d432058f0ff539d40ce0f6f32a00336be317d3dc1310f06a61a"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "ICAR distinguishes necessary extrication from subsequent transport. For nonhorizontal extrication, ICAR recommends considering a Kendrick Extrication Device or similar device for spinal stabilization. A narrow crevasse where horizontal extrication is impossible is one example.",
+      "outcome": "supported",
+      "reason": "If technical extrication cannot be horizontal, consider a KED or equivalent for spinal stabilization. The crevasse is an example and does not restrict the recommendation to that exact setting or justify prolonged upright transport.",
+      "id": "nonhorizontal",
+      "sources": [
+        {
+          "source_id": "doi-10-1186-s13049-020-00790-1-abstract-recommendations",
+          "passage_sha256": "fb421220ed71b70c6334e7a0af025ab200e71cb85565d0599cfdf1a0b608d80e"
+        },
+        {
+          "source_id": "doi-10-1186-s13049-020-00790-1-abstract-recommendations",
+          "passage_sha256": "100931dace305072cd27beee9e48cc02812a15b6528fc4d5bef4a692775cbe22"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Auerbach describes harness transfer for less severe injury without a need for spinal immobilization, and horizontal packaging when indicated.",
+      "outcome": "supported",
+      "reason": "For less severe injury without a spinal-immobilization requirement, a harness may be used. The textbook also describes a horizontal package when the patient requires that position.",
+      "id": "harness",
+      "sources": [
+        {
+          "source_id": "auerbach-2017-ch58-section-populations-outcomes-sar-alpine-hoist",
+          "passage_sha256": "f56560e36f17aa5b9503d6499f9295ee5d3322bb62023e0a0440a96c0783de71"
+        },
+        {
+          "source_id": "auerbach-2017-ch58-section-populations-outcomes-sar-alpine-hoist",
+          "passage_sha256": "4b9a85c01fd90778cc2e6b5e05174af309a64863af21f288b4eb58476b985e3b"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Decide with the specialist team whether airway care must occur on scene or can wait for safer access. When considering intubation before hoist or sling extraction, the rescue team should weigh the benefits against the extraction risks and use a clearly defined standard operating procedure. This work requires continuing, rigorous training of the whole crew.",
+      "outcome": "supported",
+      "reason": "An airway at risk before external carriage needs a case-specific assessment by a trained team with a defined procedure, accounting for what becomes inaccessible during extraction. The guidance does not require intubation before every hoist.",
+      "id": "hoist_airway",
+      "sources": [
+        {
+          "source_id": "doi-10-1186-s13049-018-0490-5-body",
+          "passage_sha256": "6f09325730dc76f61b445293cb3efd9df8f4edcd67239ad3b9f3f9c68aa03cfd"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "The helicopter can develop a static electric charge. Contact with hoist equipment before it is grounded can shock rescue personnel. The trained rescue crew manages that hazard.",
+      "outcome": "supported",
+      "reason": "A responder waits for specialist management of grounding before touching hoist equipment because contact with an ungrounded hoist can cause shock.",
+      "id": "hoist_static",
+      "sources": [
+        {
+          "source_id": "auerbach-2017-ch58-section-populations-outcomes-sar-alpine-hoist",
+          "passage_sha256": "500bc09420e648d20897344fe8df5211aac551512ae6db6606d3c75ca2cb687b"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "The textbook describes pilot oxygen use as obligatory at extreme altitude under the applicable aviation regulations. After deployment a rescuer may have little or no oxygen available. Plan separately for hypoxia, acclimatized personnel and rescue of the rescuers.",
+      "outcome": "supported",
+      "reason": "Pilot oxygen in the extreme-altitude setting and oxygen availability after deployment are distinct. Limited backup and hypoxia warrant explicit planning. This does not establish a numerical oxygen threshold for every jurisdiction.",
+      "id": "altitude_oxygen",
+      "sources": [
+        {
+          "source_id": "auerbach-2017-ch58-section-high-altitude-backup-oxygen",
+          "passage_sha256": "70ef856e949c308a213a10ad997c51f7ec496a373797273e6845404b37226f4a"
+        },
+        {
+          "source_id": "auerbach-2017-ch58-section-high-altitude-backup-oxygen",
+          "passage_sha256": "473b660db7b801da75b3157beb53465353e876a01f29636125b3c7092260a82d"
+        },
+        {
+          "source_id": "auerbach-2017-ch58-section-high-altitude-backup-oxygen",
+          "passage_sha256": "f03e5b263bb5494142c6452e3332669ba968804778c6f616811423155374795c"
+        },
+        {
+          "source_id": "auerbach-2017-ch58-section-logistics-safety-altitude-cabin-lz",
+          "passage_sha256": "2035958310283edaa7878b4895b344a81577c97da004e3ba898ef362a9ecf19c"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "In a mass-casualty event, incident command coordinates resource allocation against demand and receiving capacity.",
+      "outcome": "supported",
+      "reason": "For multiple patients requiring different capabilities, regional incident coordination allocates crews and destinations and avoids duplicating responses.",
+      "id": "mci_allocation",
+      "sources": [
+        {
+          "source_id": "doi-10-1089-ham-2017-0143-mountain-specific-principles",
+          "passage_sha256": "b8fbaf14be12701d61ff14f36b0e789d806b3d0084f376df634d4f9f55a8a812"
+        },
+        {
+          "source_id": "doi-10-1089-ham-2017-0143-mountain-specific-principles",
+          "passage_sha256": "8df2dcfd9a2bee2594d29fd6337d2e1f15e6a1e1bb1ad0b8633e781028e5425a"
+        },
+        {
+          "source_id": "doi-10-1089-ham-2017-0143-mountain-specific-principles",
+          "passage_sha256": "828f97ba20c2f54b6e53134aafcf808ce8f85c2b27b33f1487ee4f599b8c38ed"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "A refusal because the first base is weathered in is materially different from a destination or route that remains unsafe. A properly coordinated request to a differently situated service may be appropriate. Disclose all prior refusals and the reasons for them. The next agency asks about refusals and conducts its own risk assessment.",
+      "outcome": "supported",
+      "reason": "A differently located service may safely accept after full disclosure and independent risk assessment. The continued route hazard in the contrasting example is not removed by simply changing operators.",
+      "id": "second_base",
+      "sources": [
+        {
+          "source_id": "air-medical-joint-position-2021-scenes",
+          "passage_sha256": "36c9fd4cd6082d38c09919fae58908103887ee8cb35956ac65efc0886888996a"
+        },
+        {
+          "source_id": "air-medical-joint-position-2021-scenes",
+          "passage_sha256": "d081a0d22d43142c4ddef27aa418a12803ade2cc87dcc97c575323cbe63c4f30"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "When a requester repeatedly calls services seeking acceptance after a safety refusal, the new operator may lack the first crew’s information. Reverse helicopter shopping occurs when a service looks for missions others declined and offers transport without the requester approaching it. Market pressure and incomplete knowledge of the refusal can harm both patient and crew. Neither process resolves the hazard.",
+      "outcome": "supported",
+      "reason": "Sequential pressure for acceptance or unsolicited reoffering of a refused mission creates risk. Coordinated consultation with disclosed reasons is addressed independently.",
+      "id": "shopping",
+      "sources": [
+        {
+          "source_id": "air-medical-joint-position-2021-scenes",
+          "passage_sha256": "2b9b2706cb27a5d908cc2d3a0778f758eb9a69823bed67939f6106e39f2bb375"
+        },
+        {
+          "source_id": "air-medical-joint-position-2021-scenes",
+          "passage_sha256": "8eb8df9dd47dfd17f483f9b39f318e5437e5fa26284e8e76b8ff409d62ecd916"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "At initial contact, read back critical information such as the landing location, reported allergies and ventilator requirements.",
+      "outcome": "supported",
+      "reason": "For an interfacility patient with a drug allergy and ventilator requirement, readback checks consequential booking details. These are examples rather than the only information to repeat.",
+      "id": "readback",
+      "sources": [
+        {
+          "source_id": "auerbach-ch58-booking-readback",
+          "passage_sha256": "af84f6f90759bfe78768f20d428e29d6476c043a5bd16291a2c398db4ff080dd"
+        },
+        {
+          "source_id": "pmid-21034233",
+          "passage_sha256": "709c01a374713679009c050ee1aa7f761529e5134fe24971aae8ac54ef036af4"
+        },
+        {
+          "source_id": "pmid-21034233",
+          "passage_sha256": "9080f69af5cda2add29cb5c0504696237cb14139fc6612b6ab0c3ff58447dcaf"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "If the patient’s situation allows, the joint statement prefers notifying the receiving hospital before landing. Relay the clinical information needed for handoff.",
+      "outcome": "supported",
+      "reason": "If essential patient care precludes an immediate call, the source and chapter preserve the conditional preference to notify the hospital before landing.",
+      "id": "prenotify",
+      "sources": [
+        {
+          "source_id": "air-medical-joint-prenotification",
+          "passage_sha256": "bbb7cc30d2b837f3435d87a877c2a124f4ef4a8f5826acffc9a9dc63ed9fa6ef"
+        },
+        {
+          "source_id": "web-7670be4fa9d0",
+          "passage_sha256": "014f252796931016d617a6e657e0ca5456b88408bae2fb4bc920d1c9f84346fb"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "After transport, close the loop with the requesting team on en-route changes and the receiving center’s initial impressions and plans.",
+      "outcome": "supported",
+      "reason": "The flight team reports en-route changes and receiving-center impressions to the requesting team following transport, closing the clinical handoff loop.",
+      "id": "posttransport",
+      "sources": [
+        {
+          "source_id": "auerbach-ch58-posttransport-followup",
+          "passage_sha256": "25dd6b4351d3bb60c0d8b4083f858af4b4c9ac002d6cac48e6a213358552a0d2"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Except in extremely remote locations far from definitive care, avoid using air transport solely to keep ground EMS in its primary service area.",
+      "outcome": "supported",
+      "reason": "An ordinary local system should not fly a patient solely to retain its ground ambulance. The remote-location exception does not itself mandate flight.",
+      "id": "reserve_ground",
+      "sources": [
+        {
+          "source_id": "air-medical-joint-position-2021-full",
+          "passage_sha256": "d584eb160324398963be7667560b0406e64c27ca7899d1f0c10586b43a3cdf37"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "A search, a technical extraction and a hospital transfer are separate tasks. Establish which of them the responding service can perform.",
+      "outcome": "supported",
+      "reason": "A hospital-transfer team is not automatically equipped for technical extraction. A team with appropriate training can be a better choice than a closer team.",
+      "id": "specialist_mission",
+      "sources": [
+        {
+          "source_id": "auerbach-2017-ch58-section-crew-oversight-missions",
+          "passage_sha256": "0bd4c7c29c1dc14031238297ba7cab15133e77c56f66b0c687b329e9ccd9e5df"
+        },
+        {
+          "source_id": "auerbach-2017-ch58-section-crew-oversight-missions",
+          "passage_sha256": "79fce1ddb0fb1fa0d143ebb67dfeae82999c8f2a3b2a1a36c7d1d802272f86e8"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "A twin-engine helicopter is not thereby an instrument-capable service. Aircraft equipment, pilot qualifications, weather minima, terrain and local authorization determine the operation. Night-vision equipment does not remove terrain or weather limits. A rescue that can reach the patient in daylight may have no safe way out after conditions change. Obtain the operating service’s actual capabilities through dispatch.",
+      "outcome": "supported",
+      "reason": "For a deteriorating-weather pickup, engine count or night equipment alone is insufficient. Actual aircraft capability, pilot qualifications and weather determine acceptance.",
+      "id": "ifs",
+      "sources": [
+        {
+          "source_id": "auerbach-2017-ch58-section-ifr-vfr-engines-pilots",
+          "passage_sha256": "02a6fb9849f45a7057e53076aa333012c50eb3d21f3233ee0f3ac9ea4acd025e"
+        },
+        {
+          "source_id": "air-medical-joint-position-2021-scenes",
+          "passage_sha256": "61669326e0fccdd8d089720176b1a3fec74744c4be7a333ff56ba0a39194b292"
+        },
+        {
+          "source_id": "auerbach-2017-ch58-section-ifr-vfr-engines-pilots",
+          "passage_sha256": "cb2b87213af0dbf038751c06217676ea3b3ecdbc927b921aed2124eec4e00997"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Fixed-wing transport can cover greater distances, including repatriation, and requires suitable landing facilities. Determine the actual transfer at each end, including ground vehicles where necessary.",
+      "outcome": "supported",
+      "reason": "Ground transfers needed at either end may erase a fixed-wing time advantage. The patient’s actual origin and destination determine which legs are needed.",
+      "id": "route_transfers",
+      "sources": [
+        {
+          "source_id": "auerbach-2017-ch58-section-logistics-safety-altitude-cabin-lz",
+          "passage_sha256": "66cd94318dc19eef23c4f493c74265bbadbf75f245bcc5186b5cef9feed1b823"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Keep patient care and the ground transport plan active while the aircraft is inbound.",
+      "outcome": "supported",
+      "reason": "A patient should continue to receive ground care and have a viable alternative if an inbound crew cannot land. This is contingency planning, not a requirement to start an unsafe ground move.",
+      "id": "ground_plan",
+      "sources": [
+        {
+          "source_id": "doi-10-1080-10903127-2021-1967534",
+          "passage_sha256": "c7dd56fad4cdc5b9f9b73d8bcc8ea4b71b3e907375eb7235443d2d92f65f0be4"
+        },
+        {
+          "source_id": "doi-10-1089-ham-2010-1096",
+          "passage_sha256": "f3997f86cb3f04f3498881440477442c3682722be7cedc1f8cb2c7e110857106"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "With a static long line the team may transfer to a lower landing site when hover or landing performance rules out a pickup into the cabin.",
+      "outcome": "supported",
+      "reason": "When high-site performance precludes an in-cabin pickup, the external flight to a lower site can precede loading for definitive transport. The option depends on trained external-load capability.",
+      "id": "lower_site",
+      "sources": [
+        {
+          "source_id": "auerbach-ch58-extreme-altitude-lower-site",
+          "passage_sha256": "dc3e027f7d9f99df32386cc0cf242fd13d13f748e91caf7da1a2f8d5fa472e83"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Both hoist and external carriage require a trained, integrated aviation and rescue team with suitable equipment and recurrent practice. Ordinary air ambulance availability does not establish that capability. Tell the team about exposure, position, injuries and access. It decides whether the patient can be moved to a landing site, needs technical extraction or requires a ground rescue.",
+      "outcome": "supported",
+      "reason": "A standard air ambulance is not automatically qualified to extract a casualty on a technical face. Coordinate clinical details with the trained team to decide between moving to a landing site, extraction, and ground rescue.",
+      "id": "external_team",
+      "sources": [
+        {
+          "source_id": "doi-10-1186-s13049-018-0490-5-body",
+          "passage_sha256": "bf5102fd2e5942aae4e6ac2f0afa1b47dcb00a1527e4e071a596d056ad172998"
+        },
+        {
+          "source_id": "auerbach-2017-ch58-section-crew-oversight-missions",
+          "passage_sha256": "36d6613a02e074215ffb39a45c45fc98d938c8ca65d2139c79100f99ab97d8d5"
+        },
+        {
+          "source_id": "doi-10-1089-ham-2010-1096",
+          "passage_sha256": "4f44b70636dae4cf381db9d285844e33d28c66ceadc134898fe49deda9631751"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For stroke or a cardiac emergency, compare the time to the indicated intervention. Arrival at a hospital and delivery of reperfusion may be quite different times. A time advantage in one regional network may disappear when activation, handoffs or an airport transfer are added.",
+      "outcome": "supported",
+      "reason": "For a time-sensitive emergency the relevant comparison is time to treatment including handoffs. An early hospital arrival without reperfusion capability may provide no gain.",
+      "id": "time_target",
+      "sources": [
+        {
+          "source_id": "doi-10-1080-10903127-2021-1967534",
+          "passage_sha256": "a786432fac20cd9261ee4fe94f2094285e80e3f25cd95fc1443c59f936bc9731"
+        },
+        {
+          "source_id": "auerbach-2017-ch58-section-logistics-safety-altitude-cabin-lz",
+          "passage_sha256": "42a17e0f00927a41b522692c68b367f4c7f8802157e6ac3f07556d79340caf20"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Match treatment needs to receiving capacity.",
+      "outcome": "supported",
+      "reason": "A multi-casualty incident requires distributing patients to facilities that can provide appropriate treatment. Regional coordination and available capability determine destination.",
+      "id": "triage_destination",
+      "sources": [
+        {
+          "source_id": "doi-10-1089-ham-2017-0143-mountain-specific-principles",
+          "passage_sha256": "c8277a813ec52013694e650c19e09a9e8767db6125bac9ea4f0e0b1ee8514d07"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Palpating a pulse can be unreliable in flight.",
+      "outcome": "supported",
+      "reason": "A simulated pulse study found fewer correct detections during helicopter flight. The caution does not diagnose arrest or mandate a particular substitute for every patient.",
+      "id": "pulse",
+      "sources": [
+        {
+          "source_id": "pmid-8037383",
+          "passage_sha256": "1b3b853e381646cbdc4cc74437d1ade07fd4f0699aa3b93ae09e8a14efcccebb"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Pneumothorax illustrates the difference between a mechanism and a treatment rule. An artificial pneumothorax and two balloon models were flown to 5,000 feet above ground. Across the three models the measured volume increases ranged from 12.7% to 16.2% relative to ground conditions. That observation does not predict which individual will develop tension physiology.",
+      "outcome": "supported",
+      "reason": "The altitude and volume increases are measurements in models, not a validated indication for invasive treatment of an individual patient.",
+      "id": "model_limits",
+      "sources": [
+        {
+          "source_id": "pmid-23632222",
+          "passage_sha256": "3aec7bda99dbf2281284efde52e98bc1c4d136888f71f66268db1a8337f5b8de"
+        },
+        {
+          "source_id": "pmid-39499620",
+          "passage_sha256": "e640bdf91869c3ec218809d14c8ed9c67c16cd9d2093e7b2c1db611f1f601b59"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Premission risk checklists give the crew an opportunity to identify a condition that requires declining, delaying or changing a flight.",
+      "outcome": "supported",
+      "reason": "A new weather hazard can alter a go decision during premission review. Completing the review is not permission to proceed in unsafe conditions.",
+      "id": "risk_review",
+      "sources": [
+        {
+          "source_id": "faa-2015-ac-135-14b-chapters-6-and-8-occ-and-safety",
+          "passage_sha256": "2038618963484256570ef3071ce908801ec07cd94a226d8a5b0d6b328124c927"
+        },
+        {
+          "source_id": "faa-2015-ac-135-14b-chapters-6-and-8-occ-and-safety",
+          "passage_sha256": "e0bb50910383c6e6e77f34c609042817992c53fdb7ab48f243b8ecfbb5e99aaf"
+        },
+        {
+          "source_id": "air-medical-joint-position-2021-scenes",
+          "passage_sha256": "eafbc92bb9fabd16a2d75b7a80371ce0a04034ee00954d705e62ce92c04b81fb"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: Consider flight for difficult or remote access delaying care, faster delivery\n        for time-sensitive treatment, or locally unavailable advanced care. Weigh\n        the benefit against risks to patient and crew.",
+      "outcome": "supported",
+      "reason": "For an inaccessible ledge, extraction may justify flight independently of cruise-time savings. Both texts require considering the actual patient benefit and aviation exposure.",
+      "id": "field_selection",
+      "sources": [
+        {
+          "source_id": "doi-10-1080-10903127-2021-1967534",
+          "passage_sha256": "934990f716b76e0d8f4384c2224f1303b2e49de12054ddc39129bd7d1f119718"
+        },
+        {
+          "source_id": "doi-10-1080-10903127-2021-1967534",
+          "passage_sha256": "95b99254e2fd74cf0ff8954f64c864ef18a38138104d3f9fa3ec0dc4692238ab"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: Prefer ground EMS when it can deliver the necessary level of care and\n        timely transport to definitive care.",
+      "outcome": "supported",
+      "reason": "A staffed ambulance able to provide the required care and timely arrival is preferred by both. Loss of either capability reopens the assessment.",
+      "id": "field_ground",
+      "sources": [
+        {
+          "source_id": "doi-10-1080-10903127-2021-1967534",
+          "passage_sha256": "c7dd56fad4cdc5b9f9b73d8bcc8ea4b71b3e907375eb7235443d2d92f65f0be4"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: Use coordinated dispatch. Give clinical needs to medical dispatch and\n        the receiving team. Shield the pilot from clinical details until flight safety\n        is decided. Weather minima are nonnegotiable.",
+      "outcome": "supported",
+      "reason": "For an unstable casualty in below-minimum weather, dispatch receives the clinical need and the pilot judges flight safety without pressure from it. The later handoff instruction qualifies when the hospital receives notice.",
+      "id": "field_dispatch",
+      "sources": [
+        {
+          "source_id": "doi-10-1080-10903127-2021-1967534",
+          "passage_sha256": "c3e010104d4d6778dca4c382bcf88e1c3fcb724cd9eedbee6ff6f204acaea36c"
+        },
+        {
+          "source_id": "air-medical-joint-position-2021-full",
+          "passage_sha256": "18fe372ea28bc0cd5ad4f11ef5a19d6d48c6f1c387739a9bd0f8fdf3a0fb2ca4"
+        },
+        {
+          "source_id": "auerbach-2017-ch58-section-logistics-safety-altitude-cabin-lz",
+          "passage_sha256": "284afbed2f6033e2e875aae860bd7d64263eb1d30ebe3493ff0a1ff9cba2fc69"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: Ground EMS clinicians on scene can cancel an air response for undue risk\n        to the air crew or aircraft, undue risk to ground crews, or failure to meet\n        any patient-centered air transport goal.\n      claim_ids:\n      - H04\n      - H37\n      source_ids:\n      - air-medical-joint-position-2021-full\n      display_source_ids: []\n      qualifier: 'Field application in this chapter: reassess on crew arrival and\n        when the weather changes.'",
+      "outcome": "supported",
+      "reason": "Ground crews can cancel when the site becomes unsafe even if the patient might otherwise benefit. The chapter marks crew arrival and weather change as practical opportunities to reassess and does not limit reassessment to those times.",
+      "id": "field_cancel",
+      "sources": [
+        {
+          "source_id": "air-medical-joint-position-2021-full",
+          "passage_sha256": "e56d0b0460eda46aa81e3e627939c755c61f3d3b56360e3dae26d2704658a4cf"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: With concurrent physician oversight consultation, field air clinicians\n        can redirect to ground EMS if no primary air transport goal is met, regardless\n        of financial impact on the air service.",
+      "outcome": "supported",
+      "reason": "The air clinician may redirect in consultation with physician oversight when none of the goals is achieved. Loss of revenue does not make the flight indicated. Read alongside the three alternative indications.",
+      "id": "field_redirect",
+      "sources": [
+        {
+          "source_id": "air-medical-joint-position-2021-full",
+          "passage_sha256": "38d1db13d97406923bbf05f488881063767dbe73c7cb81ffa316a72ddf80566e"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: On the initial request, give the patient location, landing-zone setup\n        and how the flight crew will reach the patient. Repeat back critical details.",
+      "outcome": "supported",
+      "reason": "For a landing site below the casualty, both require the access plan at booking and confirmation of critical details.",
+      "id": "field_mission_booking",
+      "sources": [
+        {
+          "source_id": "auerbach-2017-ch58-section-logistics-safety-altitude-cabin-lz",
+          "passage_sha256": "02c8b1919e85fc2f8153caf6c386674d41036598aac4daf0f954dd06805c86b0"
+        },
+        {
+          "source_id": "auerbach-ch58-booking-readback",
+          "passage_sha256": "af84f6f90759bfe78768f20d428e29d6476c043a5bd16291a2c398db4ff080dd"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: After a safety refusal, continue a safe alternative. Avoid calling successive\n        programs seeking acceptance or offering unsolicited transport for a mission\n        another program declined for safety.",
+      "outcome": "supported",
+      "reason": "Sequential pressure for acceptance or unsolicited reoffering of a refused mission creates risk. Coordinated consultation with disclosed reasons is addressed independently.",
+      "id": "field_shopping",
+      "sources": [
+        {
+          "source_id": "air-medical-joint-position-2021-scenes",
+          "passage_sha256": "2b9b2706cb27a5d908cc2d3a0778f758eb9a69823bed67939f6106e39f2bb375"
+        },
+        {
+          "source_id": "air-medical-joint-position-2021-scenes",
+          "passage_sha256": "8eb8df9dd47dfd17f483f9b39f318e5437e5fa26284e8e76b8ff409d62ecd916"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: If another program is legitimately consulted, disclose earlier refusals\n        and reasons. That program should ask about prior refusals and conduct its\n        own safety evaluation.",
+      "outcome": "supported",
+      "reason": "If an alternative base is approached, the caller discloses earlier turndowns and their reasons and the next operator independently checks the hazards. The earlier refusal does not automatically clear or bar the new operator.",
+      "id": "field_refusals",
+      "sources": [
+        {
+          "source_id": "air-medical-joint-position-2021-scenes",
+          "passage_sha256": "d081a0d22d43142c4ddef27aa418a12803ade2cc87dcc97c575323cbe63c4f30"
+        },
+        {
+          "source_id": "air-medical-joint-position-2021-scenes",
+          "passage_sha256": "8f7c4e7309f7f2c13207b4c48d4e955a0181426695fbf6a19fd4181a9df6d15e"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: Only trained ground personnel should approach, wearing eye and ear protection,\n        after crew permission and by the designated route.",
+      "outcome": "supported",
+      "reason": "Only trained ground personnel approach, with crew clearance, eye and hearing protection, and via the designated route. Training does not independently authorize approach.",
+      "id": "field_approach",
+      "sources": [
+        {
+          "source_id": "auerbach-2017-ch58-section-logistics-safety-altitude-cabin-lz",
+          "passage_sha256": "fe46fc27e6238a47cfba0f164efe95b8495cfa716bfb0e3330593fab9e0285c9"
+        },
+        {
+          "source_id": "auerbach-2017-ch58-section-logistics-safety-altitude-cabin-lz",
+          "passage_sha256": "13e101415745fab51d72069093c955f3b22a7511e914435c0e8b23dee8ba5683"
+        },
+        {
+          "source_id": "auerbach-2017-ch58-section-logistics-safety-altitude-cabin-lz",
+          "passage_sha256": "0bcba6627dd2ef3fde0fbccc6cde2348ea11712f1dd070be99dc4c196ecc2460"
+        },
+        {
+          "source_id": "faa-aim-10-2-3-landing-zone-safety",
+          "passage_sha256": "24a6b5cba86df60873f1b3d3c282e9d17f62ed9e41d4c2a342796ade61b702fa"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: Tell the crew about hazardous materials. FAA specifies reporting hazardous\n        gases on initial radio contact. Ada County requires reporting all hazardous\n        materials before approach.",
+      "outcome": "supported",
+      "reason": "FAA specifies initial contact for gases in the area. Ada County specifies all hazardous materials before approach. Both apply if a local landing site contains hazardous gas.",
+      "id": "field_hazard_reporting",
+      "sources": [
+        {
+          "source_id": "faa-aim-10-2-3-landing-zone-safety",
+          "passage_sha256": "befab3d08286172db5e7e7d09de3e853d84eea4c7a46b6136982c9b5a8ab4fee"
+        },
+        {
+          "source_id": "ada-county-2025-swo-g05-landing-zones",
+          "passage_sha256": "9ae4c05039f0ef54f3418511ba635ec012ed2a0b9c912ab08d3eb073694129ab"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: On the initial radio call, describe each known obstacle to the pilot,\n        including its position and approximate height.",
+      "outcome": "supported",
+      "reason": "Both call for reporting a difficult-to-see wire, its position and its approximate height at initial contact.",
+      "id": "field_obstacles",
+      "sources": [
+        {
+          "source_id": "faa-aim-10-2-3-landing-zone-safety",
+          "passage_sha256": "ce9f40728847677801f0387aba6217c7dbfc61e80345b59512d48c07e4858774"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: After exposure to poisonous or irritating gas, ensure decontamination\n        before loading the patient. Gas can remain on clothing unnoticed.",
+      "outcome": "supported",
+      "reason": "For exposure to an irritating gas, both require decontamination before loading even if no odor or visible residue remains.",
+      "id": "field_decontaminate",
+      "sources": [
+        {
+          "source_id": "faa-aim-10-2-3-landing-zone-safety",
+          "passage_sha256": "790c12b3727a33dddef0024a7d2ffb9f04f3d2c5be3e9913eb2f812149aa93e2"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: All crew members must agree to launch without coercion. Any crew member\n        can request an abort if the mission becomes potentially unsafe.",
+      "outcome": "supported",
+      "reason": "A single crew member may withhold agreement before launch or request an abort after the risk changes.",
+      "id": "field_unanimity",
+      "sources": [
+        {
+          "source_id": "air-medical-joint-position-2021-scenes",
+          "passage_sha256": "73635cce41d232a35ae7700d7c0658779ed8a66870758b3ea968985274efcd9b"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: For an ordinary mountain trauma MCI, establish command and triage. Limit\n        initial care to rapid life- or limb-saving actions until the whole scene is\n        assessed and all casualties triaged.",
+      "outcome": "supported",
+      "reason": "At an ordinary trauma MCI with unseen casualties, establish command, triage and immediately open an obstructed airway or stop catastrophic bleeding. Defer prolonged individual treatment until scene assessment and triage are complete.",
+      "id": "field_mci_lead",
+      "sources": [
+        {
+          "source_id": "doi-10-1089-ham-2017-0143-mountain-specific-principles",
+          "passage_sha256": "25176b23d8b124616e37a5560110f7a87b72dfaf492ec696ede733de3c036ede"
+        },
+        {
+          "source_id": "doi-10-1089-ham-2017-0143-mountain-specific-principles",
+          "passage_sha256": "87eeef8dbba142cf5a3c01c19684bb9700f9c9cfa2fb659af9096491edae21fb"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: For multiple lightning casualties, ICAR prioritizes resuscitation of apneic\n        victims without obvious lethal injuries over treatment of victims with vital\n        signs.",
+      "outcome": "supported",
+      "reason": "For apneic lightning victims without obvious lethal injury, resuscitation has priority over treating those with vital signs. The mechanism and injury exclusion matter.",
+      "id": "field_lightning",
+      "sources": [
+        {
+          "source_id": "doi-10-1089-ham-2017-0143-mountain-specific-principles",
+          "passage_sha256": "3cd03df39d7ebcc39c0a7bb59576b76998ceedbd8a793f2841a5ee5d42e9c350"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: In a mountain mass-casualty incident, time, terrain or weather can give\n        rapid extrication and evacuation priority over medical treatment.",
+      "outcome": "supported",
+      "reason": "An exposed site with deteriorating weather may require moving casualties before further care. The instruction leaves that decision conditional and allows treatment to resume at a safer site.",
+      "id": "field_mci_escape",
+      "sources": [
+        {
+          "source_id": "doi-10-1089-ham-2017-0143-mountain-specific-principles",
+          "passage_sha256": "0c5f35b23f08a0d3398072411e673cd873d2828aa5611e793bb5f66282f64231"
+        },
+        {
+          "source_id": "doi-10-1089-ham-2017-0143-mountain-specific-principles",
+          "passage_sha256": "13a7d1d4163e1a7fc43dfe77a6b5b01fd8d1d1388f23d93e2d3d2fbb0a02f3d4"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: For mountain polytrauma, control life-threatening bleeding first as scene\n        safety permits. Address a threatened airway or impaired breathing before routine\n        preparation.",
+      "outcome": "supported",
+      "reason": "For an individual with massive external hemorrhage and respiratory compromise, scene safety precedes intervention, control catastrophic bleeding first and address immediately threatened respiration ahead of routine packaging.",
+      "id": "field_individual_crabc",
+      "sources": [
+        {
+          "source_id": "doi-10-1186-s13049-020-00790-1-abstract-recommendations",
+          "passage_sha256": "18d961a63298da20a57fcc7691cd129afd68b7d8fd56edaa2f58da11d60b72d3"
+        },
+        {
+          "source_id": "doi-10-1186-s13049-020-00790-1-abstract-recommendations",
+          "passage_sha256": "983e9ece94331f82ddfb3ad003d4859b5c112d16cd7c9b5460c2250cbe35f33a"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: Communicate anticipated oxygen needs at the initial request so the crew\n        can size supply and equipment for the expected flow and duration.",
+      "outcome": "supported",
+      "reason": "A high-flow patient on a long journey can exceed normal stock. Both call for sizing the supply at initial planning. The preloading check is consistent with that purpose.",
+      "id": "field_oxygen_booking",
+      "sources": [
+        {
+          "source_id": "auerbach-2017-ch58-section-logistics-safety-altitude-cabin-lz",
+          "passage_sha256": "eeee8721a4a32567d709730f345bb15126e863409156e7ccea148ddf11b9120b"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: Assess airway patency and ventilation. Treat an airway problem when indicated.\n        Stabilize existing devices and lines for transfer. Secure the patient in the\n        aircraft before takeoff.",
+      "outcome": "supported",
+      "reason": "In a single-patient transfer, assess the airway and breathing, treat any indicated problem, stabilize existing lines/devices and secure the patient for flight. The field entry does not direct universal intubation or new access.",
+      "id": "field_devices_thermal",
+      "sources": [
+        {
+          "source_id": "doi-10-1186-s13049-020-00790-1-abstract-recommendations",
+          "passage_sha256": "18d961a63298da20a57fcc7691cd129afd68b7d8fd56edaa2f58da11d60b72d3"
+        },
+        {
+          "source_id": "doi-10-1186-s13049-020-00790-1-abstract-recommendations",
+          "passage_sha256": "983e9ece94331f82ddfb3ad003d4859b5c112d16cd7c9b5460c2250cbe35f33a"
+        },
+        {
+          "source_id": "auerbach-2017-ch58-section-logistics-safety-altitude-cabin-lz",
+          "passage_sha256": "95533f2e2d15d55a348e2ba993139b3355fba8dc35b3fd14701b1cfe844985ff"
+        },
+        {
+          "source_id": "auerbach-2017-ch58-section-logistics-safety-altitude-cabin-lz",
+          "passage_sha256": "85971cac8341d495545524951cd1315d79e26d09950c92525bbd099c7443947e"
+        },
+        {
+          "source_id": "auerbach-2017-ch58-section-logistics-safety-altitude-cabin-lz",
+          "passage_sha256": "238543e89b530ba7d44ba7f0489f7d5dd1f1adb1d56634d24e6f30d11116b78a"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: For traumatic tension pneumothorax, EMS clinicians should perform pleural\n        decompression within their scope of practice.",
+      "outcome": "supported",
+      "reason": "For suspected traumatic tension with compatible clinical findings, the authorized and trained EMS clinician decompresses. Nothing in the simple-pneumothorax warning directs them to wait for flight.",
+      "id": "field_tension",
+      "sources": [
+        {
+          "source_id": "pmid-39499620",
+          "passage_sha256": "09cc4fc8f2a2f5738e843fdb0985e1653a2e2fecbfcd2a7ab9284ec0d5779115"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: For pneumothorax, Auerbach calls preflight thoracostomy the rule for fixed-wing\n        cabin exposure or positive-pressure ventilation.\n      claim_ids:\n      - H12\n      source_ids:\n      - auerbach-2017-ch58-section-logistics-safety-altitude-cabin-lz\n      display_source_ids: []\n      qualifier: 'Field application when guidance overlaps: consider physiology, cabin\n        exposure, ventilation and crew capability with the responsible clinician under\n        the applicable transport protocol.'",
+      "outcome": "supported",
+      "reason": "In the textbook, fixed-wing exposure or PPV separately triggers the preflight rule for a patient with pneumothorax. The passage is explicitly attributed and does not claim that NAEMSP adopted it. The separate field-application qualifier calls for responsible-clinician and protocol-based consideration of overlap without making one issuer universally controlling.",
+      "id": "field_pneumo_fixed_ppv",
+      "sources": [
+        {
+          "source_id": "auerbach-2017-ch58-section-logistics-safety-altitude-cabin-lz",
+          "passage_sha256": "6c00d2d998b959dafc1f12d1449f3261839b61dbed1c7ff8c383881c52ea7500"
+        },
+        {
+          "source_id": "pmid-39499620",
+          "passage_sha256": "e640bdf91869c3ec218809d14c8ed9c67c16cd9d2093e7b2c1db611f1f601b59"
+        },
+        {
+          "source_id": "saa-2022-clinical-protocols-t6-pneumothorax-chest-tubes-pleural-drains",
+          "passage_sha256": "49b0510d9db13409436a822341547d410fc2c19328378de5a210a6ad64cb3f59"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: For an early, small, stable pneumothorax without positive-pressure ventilation,\n        Auerbach allows helicopter transfer with close monitoring and a skilled crew\n        able to intervene.",
+      "outcome": "supported",
+      "reason": "For a stable, spontaneously breathing patient with an early small pneumothorax, a trained, equipped crew can choose close observation in the helicopter. The text grants an option and preserves the textbook’s separate PPV rule.",
+      "id": "field_pneumo_stable",
+      "sources": [
+        {
+          "source_id": "auerbach-2017-ch58-section-logistics-safety-altitude-cabin-lz",
+          "passage_sha256": "e0d7396166efb91eb15ee345d2bf2d79e6b4dc6c856846063d1b59cb9b818eef"
+        },
+        {
+          "source_id": "auerbach-2017-ch58-section-logistics-safety-altitude-cabin-lz",
+          "passage_sha256": "e7c8450e08c1ac2fc8a5199cc943075e4f3d6e3a01b6a4da6a541859c5ee5fd7"
+        },
+        {
+          "source_id": "auerbach-2017-ch58-section-logistics-safety-altitude-cabin-lz",
+          "passage_sha256": "408cad1c5e4eea425dcc8172d41069a668702ecd66f3e7faac03f2c1bb1ef8b6"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: Saskatchewan directs the sending or transport physician to insert a pleural\n        drain before flight if possible for a pneumothorax or hemothorax causing clinically\n        significant compromise.",
+      "outcome": "supported",
+      "reason": "A compromised patient with air or blood in the pleural space should receive the drain if possible before Saskatchewan air transport from the sending or transport physician. This passage does not make a nurse or paramedic the inserter.",
+      "id": "field_sask_drain",
+      "sources": [
+        {
+          "source_id": "saa-2022-clinical-protocols-t6-pneumothorax-chest-tubes-pleural-drains",
+          "passage_sha256": "e350430674cd098f15cbf91a6dfca84cf1ae9503566f041f753e6d2ec3ae422b"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: For a suspected pneumothorax on a long evacuation with minimally trained\n        crew, Auerbach advises thoracostomy before transport.",
+      "outcome": "supported",
+      "reason": "The source illustrates pretransport treatment with a long Coast Guard flight with a minimally trained team. In this air-evacuation chapter the same combination of prolonged exposure, suspicion and limited in-flight rescue capability prompts preflight treatment.",
+      "id": "field_pneumo_long",
+      "sources": [
+        {
+          "source_id": "auerbach-2017-ch58-section-logistics-safety-altitude-cabin-lz",
+          "passage_sha256": "cdeda2fd42fedbf2c6a158a360edadcf0981e08942657c9fa93c038d59e39f4b"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: Persistent dangerous agitation can make flight unsafe despite securing\n        the patient. Reassess transportability and consider ground transport if safer.",
+      "outcome": "supported",
+      "reason": "For persistent dangerous agitation, reassess suitability and consider ground transport. Using sedation or airway intervention to make flight possible requires weighing treatment and aircraft risks. Neither automatically dictates intubation.",
+      "id": "field_agitation",
+      "sources": [
+        {
+          "source_id": "air-medical-joint-position-2021-full",
+          "passage_sha256": "5828b95d86511b3cb86600d1e6b6d0eab9afcef6c8e55df130674ddcb35b98dc"
+        },
+        {
+          "source_id": "air-medical-joint-position-2021-full",
+          "passage_sha256": "314bb600bc296e1d8aa6fc1ac33171703b69cc192d7dda4b75738392983fa860"
+        },
+        {
+          "source_id": "auerbach-2017-ch58-section-logistics-safety-altitude-cabin-lz",
+          "passage_sha256": "8c7bb63406e2d47e318cf44f05b094e73f55e8da1ea70d9c61a587cda4cb608c"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: In prehospital trauma, NAEMSP advises against routine decompression of\n        simple pneumothorax solely in preparation for air transport in most situations.\n      claim_ids:\n      - H10\n      source_ids:\n      - pmid-39499620\n      display_source_ids: []\n      qualifier: 'Field application when guidance overlaps: consider physiology, cabin\n        exposure, ventilation and crew capability with the responsible clinician under\n        the applicable transport protocol.'",
+      "outcome": "supported",
+      "reason": "For a simple traumatic pneumothorax without tension, EMS does not decompress routinely just because a flight is planned. The source distinguishes this preflight advice from treatment of tension and does not declare every exceptional situation identical. The separate field-application qualifier calls for responsible-clinician and protocol-based consideration of overlap without making one issuer universally controlling.",
+      "id": "field_pneumo_naemsp",
+      "sources": [
+        {
+          "source_id": "pmid-39499620",
+          "passage_sha256": "e640bdf91869c3ec218809d14c8ed9c67c16cd9d2093e7b2c1db611f1f601b59"
+        },
+        {
+          "source_id": "pmid-39499620",
+          "passage_sha256": "a2b674dad0b38197d8513a43f13b3ed68333e75d75158c38b5ce4fe8b60838c8"
+        },
+        {
+          "source_id": "auerbach-2017-ch58-section-logistics-safety-altitude-cabin-lz",
+          "passage_sha256": "74648a140e8267ac49175838c73173f36bc441a5eae180912ec9f051fa893ebb"
+        },
+        {
+          "source_id": "saa-2022-clinical-protocols-t6-pneumothorax-chest-tubes-pleural-drains",
+          "passage_sha256": "49b0510d9db13409436a822341547d410fc2c19328378de5a210a6ad64cb3f59"
+        }
+      ]
+    }
+  ]
+}
