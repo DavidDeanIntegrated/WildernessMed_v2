@@ -385,6 +385,17 @@
       "knowledge/published/nutrition-energy/verification.json": "a8a9ca0abff6841f8039570890b54b45f40d958b785f09f2cc6a9b43045bc096"
     }
   },
+  "older-adults-chronic": {
+    "status": "needs_physician_review",
+    "manuscript_sha256": "af8ba164582ddc7ce8f2e1811a905bbf58699e92acfd43744d0a6e012681ab9f",
+    "request": "c60fa718e0281779326b9a2e102613468fb51fa6449d52f00e5194dc29769ebd",
+    "reading": "5356302ce9d80ec082bedf3238c0e0beecd6213da1585c0a7b5f16be74a3da33",
+    "packet_sha256": "74af0dba8a57a26d565b41e5e20476afa4f00cfa6c0e38cd0569a5619efe24b6",
+    "comparisons_sha256": "2c16deab1d11710d1e6006ac023d48fe6bb38d58defce6e4d84807803905f1b3",
+    "eligibility_sha256": "f4a07cf3c7fc02b7b3f54a6591044a90469bf1ffb72a7e36c6802064a478482b",
+    "whole_chapter_comparisons": 38,
+    "independent_comparisons": 29
+  },
   "pregnancy-wilderness": {
     "status": "needs_physician_review",
     "manuscript_sha256": "6bfc2e34bbd193bda6e0dc299d22eddeac91b204e57411c694f56d7176c67bc5",

@@ -1,0 +1,282 @@
+[
+  {
+    "revision": "v1",
+    "request": "1f26e44c0b7955bb2ed7b7051a1dcbc49910d8e910529ffa823ea0ca0666338e",
+    "manuscript_sha256": "792bb8c84c05d38fea32e2895d3b70ee7d772eebb24c21e06d9def0705c93de6",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "5e064e22797e534fd28e716f79ef8e9a9a3eb8084f9e23877611ff29632281b3",
+      "comparisons": 30,
+      "verdict": "fail",
+      "findings": [
+        {
+          "issue_id": "I01",
+          "severity": "critical",
+          "finding_class": "lost_qualification",
+          "location": "clinical_summary/E03/immediate_actions"
+        },
+        {
+          "issue_id": "I02",
+          "severity": "major",
+          "finding_class": "omitted_contraindication",
+          "location": "clinical_summary/E03/contraindications"
+        },
+        {
+          "issue_id": "I03",
+          "severity": "critical",
+          "finding_class": "lost_qualification",
+          "location": "Devices, altitude and the evacuation chain"
+        },
+        {
+          "issue_id": "I04",
+          "severity": "major",
+          "finding_class": "omitted_contraindication",
+          "location": "Make the response feasible when something changes"
+        },
+        {
+          "issue_id": "I05",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "clinical_summary/E01/immediate_actions"
+        },
+        {
+          "issue_id": "I06",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "clinical_summary/E02/immediate_actions"
+        }
+      ]
+    },
+    "independent": {
+      "response_sha256": "4095accc8cbbe321d0cdf02ba7972977a4f137a4af6d0b61b81101bdf36a12f3",
+      "comparisons": 22,
+      "open_instructions": [
+        {
+          "id": "card-heat-plan",
+          "outcome": "contradicted",
+          "candidate_quote": "**Protect continuity.** Review regular and as-needed medicines together. Agree on an individual hot-day plan with the prescriber, including when to resume the usual regimen. Avoid abrupt unsupervised changes. [@cdc-heat-medication-guidance]"
+        },
+        {
+          "id": "card-altitude-consultation-and-stability",
+          "outcome": "contradicted",
+          "candidate_quote": "**High elevation.** For significant heart or lung disease, consult a clinician familiar with altitude illness before high-altitude travel. Consider baseline stability and planned sleeping altitude. [@cdc-high-altitude-travel-2026]"
+        },
+        {
+          "id": "near-syncope",
+          "outcome": "unresolved",
+          "candidate_quote": "Design the trip around the observed difficulty. For someone reasonably steady on a level trail but unable to negotiate steep steps with a full pack, separate load carriage from the choice of trail. For someone experiencing unexplained near-syncope on a level walk, reducing pack weight does not address the unanswered clinical question. Arrange assessment before remote exertion. Establish a practical turnaround point and let the person who may have to use it participate in that decision. [@cdc-steadi-fall-risk-algorithm] [@cdc-travel-chronic-2026]"
+        },
+        {
+          "id": "altitude-evacuation",
+          "outcome": "contradicted",
+          "candidate_quote": "Reassess unusual breathlessness, chest symptoms or falling exercise capacity rather than expecting the patient to push on to the next camp. A change at rest, progressive symptoms or failure of the agreed rescue plan strengthens the case for urgent help and earlier evacuation. [@cdc-high-altitude-travel-2026] [@cdc-travel-chronic-2026]"
+        },
+        {
+          "id": "cognitive-travel",
+          "outcome": "contradicted",
+          "candidate_quote": "A participant with mild cognitive impairment may travel successfully with a familiar companion and a predictable schedule. Abrupt departure times, poor sleep and unfamiliar surroundings can disrupt that arrangement. Preserve a means to identify and contact the group and a plan for confusion or separation. [@cdc-travel-chronic-2026] [@wem-guide-v5-participant-assessment]"
+        }
+      ]
+    }
+  },
+  {
+    "revision": "v2",
+    "request": "13e5be1345f51dd4f9225c761351caac82da3109eadd218d0faee2474cb16ba7",
+    "manuscript_sha256": "ab1c5505c60f257e3997d14a673324e64be441f21d0efc30c2769f2aa4cd7dfe",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "9cd0bb1e983029d71f330351ec1d3e82cd0dd069443851eb7150c0760d80c45c",
+      "comparisons": 35,
+      "verdict": "fail",
+      "findings": [
+        {
+          "issue_id": "I01",
+          "severity": "critical",
+          "finding_class": "unsupported_recommendation",
+          "location": "S06 / same-elevation treatment of mild HAPE"
+        },
+        {
+          "issue_id": "I02",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "S07 / behavioral deferral and packet A15"
+        },
+        {
+          "issue_id": "I03",
+          "severity": "major",
+          "finding_class": "citation_misattribution",
+          "location": "packet/A12/recommendation_source_ids (not in the field card)"
+        }
+      ]
+    },
+    "independent": {
+      "response_sha256": "31918a12e849bff2c6c7cee39a258d9fd4ece118eebac0a94d226301ed5949c7",
+      "comparisons": 28,
+      "open_instructions": [
+        {
+          "id": "R23",
+          "outcome": "contradicted",
+          "candidate_quote": "The option of treating mild pulmonary edema at the same elevation applies to patients with sustained oxygen and clinical monitoring in a medical facility. A group carrying a small supply of oxygen does not have that capability."
+        },
+        {
+          "id": "R25",
+          "outcome": "contradicted",
+          "candidate_quote": "Defer travel for paranoia, delusions, aggression or disinhibition."
+        }
+      ]
+    }
+  },
+  {
+    "revision": "v3",
+    "request": "e22517147be57f9ec3e72b55781897f15d40d9d91407c4760e661302ece68bc8",
+    "manuscript_sha256": "ae2aaa37120c52c3dbdf78f32500f52eb1caa100de5432c0a5f5d5da7543e928",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "3904f1a86ba04d52434730d2a8f2a9a88dcecd4c4877ad4f8b17273a09fa4167",
+      "comparisons": 34,
+      "verdict": "pass_with_revisions",
+      "findings": [
+        {
+          "issue_id": "I01",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "Devices, altitude and the evacuation chain / same-elevation treatment of mild HAPE"
+        }
+      ]
+    },
+    "independent": {
+      "response_sha256": "c7653145cdc81b05826320896c8832a0db6afb84b1b789800c8f5312fe35be31",
+      "comparisons": 36,
+      "open_instructions": []
+    }
+  },
+  {
+    "revision": "v4",
+    "request": "29ca30c898f1a20fbdf910c0614a4a29fa624df01b91da0fdde89d47183bdc5a",
+    "manuscript_sha256": "63d58c91f5b8360d8c2a857fff2a1266f437567e0ab71f44b07ea699305ab46e",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "bed06ae57649fd8b060f4bff7ea17d9e893901db71a74f7a46fb658b3ba657d9",
+      "comparisons": 35,
+      "verdict": "pass",
+      "findings": []
+    },
+    "independent": {
+      "response_sha256": "6e4e9c090e531443dd9cca116e7aeda721c68d333d37f24038ec964b109fdeed",
+      "comparisons": 29,
+      "open_instructions": [
+        {
+          "id": "falls-body-screen",
+          "outcome": "contradicted",
+          "candidate_quote": "CDC’s STEADI algorithm applies to community-dwelling adults aged 65 or older. An affirmative response to any of its initial fall questions prompts assessment. Establish how many falls occurred and whether there was injury."
+        }
+      ]
+    }
+  },
+  {
+    "revision": "v5",
+    "request": "d68c4407479a214cf4fb8ac9ab8074d4d7bbcc4927f0a007f37548f2809e8073",
+    "manuscript_sha256": "3bafcd9d8a053e447b2a53e00893bab8dae2b83aea56e5abf0de89a94655a60d",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "5d403f3bfbae26491074e587c4a9bcbe583a8f93a6e8ed7b0fac6379b4b65213",
+      "comparisons": 41,
+      "verdict": "pass_with_revisions",
+      "findings": [
+        {
+          "issue_id": "I01",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "Devices, altitude and the evacuation chain / mild HAPE at the current elevation"
+        }
+      ]
+    },
+    "independent": {
+      "response_sha256": "38d9504a3ce94488bce32d5f8260ad6977418b379c447731c208a023712bbc31",
+      "comparisons": 28,
+      "open_instructions": [
+        {
+          "id": "hape-stay",
+          "outcome": "contradicted",
+          "candidate_quote": "Selected patients with mild HAPE may stay at the same elevation with sustained oxygen and bed rest. Descend if symptoms worsen despite rest or treatment at that elevation. [@cdc-high-altitude-travel-2026] CDC gives a hospital or altitude clinic as an example of access to sustained oxygen therapy. An expedition cylinder that will run out during the evacuation cannot provide a prolonged course of treatment at camp."
+        }
+      ]
+    }
+  },
+  {
+    "revision": "v6",
+    "request": "d357b8df80a8d125a40c9acc0ad5ec13e22f67358c7f83701a60aca3afd63bea",
+    "manuscript_sha256": "0d333142938d7bf84fe28b7c66758d18fab4536be52752591db206053a93edb3",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "952470ffd8ba303d9bc609ae39b8b11579a5c86e80c3d6af5f6b63d20bd9bd6e",
+      "comparisons": 35,
+      "verdict": "pass_with_revisions",
+      "findings": [
+        {
+          "issue_id": "I01",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "Make the response feasible when something changes / cognitive-impairment travel deferral; packet A15"
+        }
+      ]
+    },
+    "independent": {
+      "response_sha256": "6f7b6aaf80d8d3c801c8f4ce3e1446481beb500020dbbb0605bb1740813851f3",
+      "comparisons": 36,
+      "open_instructions": []
+    }
+  },
+  {
+    "revision": "v7",
+    "request": "3eeaf438f145695ce7f88a7efdd1652296cf93652c1b12014ac44ce50be2cf1f",
+    "manuscript_sha256": "48535cfded7ecf1d855cf897f53b03902726b20a159332e1770a8746d3b703e4",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "633a2b92175096ad91b193b8e8e1bf5090dd47b9cf21b437fa30606cfba17b44",
+      "comparisons": 37,
+      "verdict": "pass_with_revisions",
+      "findings": [
+        {
+          "issue_id": "I01",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "Make the response feasible when something changes / medically necessary transport; packet A18"
+        }
+      ]
+    },
+    "independent": {
+      "response_sha256": "a0ac72eb64206363d3f601c2fd0803c59b6f96bf2d85b2752b4d7056358c30bf",
+      "comparisons": 27,
+      "open_instructions": [
+        {
+          "id": "descent-default",
+          "outcome": "contradicted",
+          "candidate_quote": "Suspect high-altitude pulmonary edema with new disproportionate breathlessness and loss of exercise capacity after ascent. In the backcountry initiate urgent descent, minimize exertion and give oxygen if available. [@cdc-high-altitude-travel-2026]"
+        },
+        {
+          "id": "required-transfer",
+          "outcome": "contradicted",
+          "candidate_quote": "Deferral applies to the planned trip. When travel is medically necessary for treatment elsewhere, coordinate transportation with an accredited medical transport service that can facilitate the transfer. [@cdc-travel-chronic-2026]"
+        }
+      ]
+    }
+  },
+  {
+    "revision": "v8",
+    "request": "c60fa718e0281779326b9a2e102613468fb51fa6449d52f00e5194dc29769ebd",
+    "manuscript_sha256": "af8ba164582ddc7ce8f2e1811a905bbf58699e92acfd43744d0a6e012681ab9f",
+    "published_version": true,
+    "primary": {
+      "response_sha256": "9b110950a9c98a892fd58a2329d3a60b2e22ee8b4d76133dbeedf5d3ffebe5d9",
+      "comparisons": 38,
+      "verdict": "pass",
+      "findings": []
+    },
+    "independent": {
+      "response_sha256": "3c3fc7f9e0ed4d5dda1044b63862d11b7b726314d7f2e895d6bdc7d4f008af10",
+      "comparisons": 29,
+      "open_instructions": []
+    }
+  }
+]

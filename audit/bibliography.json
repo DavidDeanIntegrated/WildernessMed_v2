@@ -175,6 +175,10 @@
     "title": "Outbreak of Acute Gastroenteritis Among Rafters and Backpackers in the Backcountry of Grand Canyon National Park",
     "url": "https://www.cdc.gov/mmwr/volumes/71/wr/mm7138a2.htm"
   },
+  "cdc-heat-medication-guidance": {
+    "title": "Heat and Medications – Guidance for Clinicians",
+    "url": "https://www.cdc.gov/heat-health/hcp/clinical-guidance/heat-and-medications-guidance-for-clinicians.html"
+  },
   "cdc-high-altitude-travel-2026": {
     "title": "High-Altitude Travel and Altitude Illness",
     "url": "https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/high-altitude-travel-and-altitude-illness.html"
@@ -228,9 +232,21 @@
     "title": "Schistosomiasis, CDC Yellow Book",
     "url": "https://www.cdc.gov/yellow-book/hcp/travel-associated-infections-diseases/schistosomiasis.html"
   },
+  "cdc-steadi-fall-risk-algorithm": {
+    "title": "CDC STEADI Algorithm for Fall Risk Screening, Assessment, and Intervention Among Community-Dwelling Adults 65 Years and Older",
+    "url": "https://www.cdc.gov/steadi/media/pdfs/steadi-algorithm-508.pdf"
+  },
+  "cdc-travel-chronic-2026": {
+    "title": "Travelers with Chronic Illnesses",
+    "url": "https://www.cdc.gov/yellow-book/hcp/travelers-with-additional-considerations/travelers-with-chronic-illnesses.html"
+  },
   "cdc-travel-health-kits-2026": {
     "title": "Travel Health Kits",
     "url": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/travel-health-kits.html"
+  },
+  "cdc-travel-med-interactions-2026": {
+    "title": "Medication and Vaccine Interactions in Travel Medicine",
+    "url": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/medication-and-vaccine-interactions-in-travel-medicine.html"
   },
   "cdc-traveling-with-children-caregivers": {
     "title": "Traveling with Children, CDC Travelers’ Health: caregiver advice on diarrhea",

@@ -1,0 +1,352 @@
+{
+  "topic_id": "older-adults-chronic",
+  "generated_at": "2026-12-10T00:00:00-07:00",
+  "evidence_through": "2026-12-10",
+  "sources": [
+    {
+      "source_id": "cdc-travel-chronic-2026",
+      "type": "CDC Yellow Book",
+      "evidence_tier": 2,
+      "note": "Travelers with Chronic Illnesses"
+    },
+    {
+      "source_id": "cdc-steadi-fall-risk-algorithm",
+      "type": "CDC STEADI clinical algorithm",
+      "evidence_tier": 2,
+      "note": "CDC STEADI Algorithm for Fall Risk Screening, Assessment, and Intervention Among Community-Dwelling Adults 65 Years and Older"
+    },
+    {
+      "source_id": "cdc-heat-medication-guidance",
+      "type": "CDC clinician guidance",
+      "evidence_tier": 2,
+      "note": "Heat and Medications – Guidance for Clinicians"
+    },
+    {
+      "source_id": "cdc-travel-med-interactions-2026",
+      "type": "CDC Yellow Book",
+      "evidence_tier": 2,
+      "note": "Medication and Vaccine Interactions in Travel Medicine"
+    },
+    {
+      "source_id": "cdc-high-altitude-travel-2026",
+      "type": "CDC Yellow Book",
+      "evidence_tier": 2,
+      "note": "High-Altitude Travel and Altitude Illness"
+    },
+    {
+      "source_id": "wem-guide-v5-participant-assessment",
+      "type": "Expedition medicine textbook",
+      "evidence_tier": 3,
+      "note": "World Extreme Medicine, Expedition & Wilderness Medicine Guide v5 — Pre-existing medical conditions and participant assessment (pp. 40–44)"
+    }
+  ],
+  "claims": [
+    {
+      "id": "A01",
+      "category": "prevention",
+      "claim": "Plan with the traveler, primary clinician and relevant specialists. Review baseline control, recent exacerbations, usual function, route demands and access to care.",
+      "source_ids": [
+        "cdc-travel-chronic-2026"
+      ],
+      "evidence_strength": "Pre-travel consultation and Box 2.4.1",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-travel-chronic-2026"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "A02",
+      "category": "prevention",
+      "claim": "On the STEADI verbal screen for community-dwelling adults aged 65 or older, ask about past-year falls, unsteadiness when standing or walking and worry about falling. Any yes prompts assessment.",
+      "source_ids": [
+        "cdc-steadi-fall-risk-algorithm"
+      ],
+      "evidence_strength": "STEADI algorithm, community-dwelling adults 65 years and older, Screen and Assess",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-steadi-fall-risk-algorithm"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "A03",
+      "category": "prevention",
+      "claim": "Review medicines for heat-related risks. Consider an individual hot-day plan with the prescriber when risks warrant it. Document when to resume any adjusted regimen. Avoid abrupt unsupervised changes.",
+      "source_ids": [
+        "cdc-heat-medication-guidance"
+      ],
+      "evidence_strength": "What clinicians can do",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-heat-medication-guidance"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "A04",
+      "category": "prevention",
+      "claim": "Carry the medical summary, generic medication list and enough medicines for delays in hand luggage. Arrange an individual exacerbation plan and identify care and evacuation options.",
+      "source_ids": [
+        "cdc-travel-chronic-2026"
+      ],
+      "evidence_strength": "Box 2.4.1, pre-travel checklist",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-travel-chronic-2026"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "A05",
+      "category": "prevention",
+      "claim": "Review power, storage and backup for essential devices or refrigerated medicine. Agree when to seek help if these supplies fail.",
+      "source_ids": [
+        "cdc-heat-medication-guidance"
+      ],
+      "evidence_strength": "What clinicians can do, power outage planning",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-heat-medication-guidance"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "A06",
+      "category": "prevention",
+      "claim": "Before high-altitude travel, seek altitude-informed physician advice for coronary disease, chronic lung disease, baseline hypoxemia, obstructive sleep apnea or sickle cell trait, even when controlled.",
+      "source_ids": [
+        "cdc-high-altitude-travel-2026"
+      ],
+      "evidence_strength": "Travelers with underlying medical conditions, Table 3.5.3",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-high-altitude-travel-2026"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "A07",
+      "category": "prevention",
+      "claim": "For travelers at fall risk, assess gait, strength, balance, orthostatic blood pressure, vision, footwear and medicines. Select interventions for the observed deficit.",
+      "source_ids": [
+        "cdc-steadi-fall-risk-algorithm"
+      ],
+      "evidence_strength": "Assess and Intervene",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-steadi-fall-risk-algorithm"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "A08",
+      "category": "prevention",
+      "claim": "Check the specific travel drug against all existing medicines before prescribing. Polypharmacy makes interactions with a new antibiotic, vaccine or malaria preventive more likely.",
+      "source_ids": [
+        "cdc-travel-med-interactions-2026"
+      ],
+      "evidence_strength": "Introduction and mechanisms of interaction",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-travel-med-interactions-2026"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "A09",
+      "category": "pathophysiology",
+      "claim": "In heat, diuretics can contribute to volume depletion and some anticholinergic drugs impair sweating. Sedation or cognitive effects of a medicine can add fall risk.",
+      "source_ids": [
+        "cdc-heat-medication-guidance"
+      ],
+      "evidence_strength": "Heat and medications; medication classes",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "A10",
+      "category": "prevention",
+      "claim": "Discuss who can help if a usual routine breaks down. Mild or moderate cognitive impairment may require an accompanying person and a plan for confusion or wandering.",
+      "source_ids": [
+        "cdc-travel-chronic-2026"
+      ],
+      "evidence_strength": "Travelers with neurologic conditions, cognitive impairment",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-travel-chronic-2026"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "A11",
+      "category": "prevention",
+      "claim": "Check actual assistance, oxygen supply and equipment arrangements at each stage of transport, including the ground journey, when the traveler depends on them.",
+      "source_ids": [
+        "cdc-travel-chronic-2026"
+      ],
+      "evidence_strength": "Supplemental oxygen needed to fly and travel checklist",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-travel-chronic-2026"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "A12",
+      "category": "prevention",
+      "claim": "When information is insufficient to decide participation, request the information needed from the primary clinician or specialist through the traveler, or directly with signed consent.",
+      "source_ids": [
+        "wem-guide-v5-participant-assessment"
+      ],
+      "evidence_strength": "Participant assessment and decision making, pp. 41–42",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wem-guide-v5-participant-assessment"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "A13",
+      "category": "prevention",
+      "claim": "Optimize treatment and stabilize preexisting disease before high-altitude travel. Decompensated heart failure and unstable angina are contraindications to ascent.",
+      "source_ids": [
+        "cdc-high-altitude-travel-2026"
+      ],
+      "evidence_strength": "Preexisting medical problems; Table 3.5.3",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-high-altitude-travel-2026"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "A14",
+      "category": "evacuation",
+      "claim": "Suspect high-altitude pulmonary edema with new disproportionate breathlessness and reduced exercise capacity after ascent. In most circumstances urgent descent is mandatory. Minimize exertion and give available oxygen.",
+      "source_ids": [
+        "cdc-high-altitude-travel-2026"
+      ],
+      "evidence_strength": "High-altitude pulmonary edema, Diagnosis and Treatment",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-high-altitude-travel-2026"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "A15",
+      "category": "prevention",
+      "claim": "For a traveler with cognitive impairment, defer travel for paranoia, delusions, aggression or disinhibition. For neurodegenerative impairment, defer until stable and cleared by the treating physician.",
+      "source_ids": [
+        "cdc-travel-chronic-2026"
+      ],
+      "evidence_strength": "Table 2.4.2, Cognitive impairment",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-travel-chronic-2026"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "A16",
+      "category": "treatment",
+      "claim": "If immediate descent for high-altitude pulmonary edema is impossible, use available supplemental oxygen or portable hyperbaric treatment while arranging descent.",
+      "source_ids": [
+        "cdc-high-altitude-travel-2026"
+      ],
+      "evidence_strength": "High-altitude pulmonary edema, Treatment",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-high-altitude-travel-2026"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "A17",
+      "category": "treatment",
+      "claim": "For selected patients with mild HAPE and access to oxygen, CDC describes oxygen treatment over 2–4 days with bed rest at the current altitude. Descend if symptoms worsen despite rest or treatment there.",
+      "source_ids": [
+        "cdc-high-altitude-travel-2026"
+      ],
+      "evidence_strength": "High-altitude pulmonary edema, Treatment; prevention of severe illness or death, third descent rule",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-high-altitude-travel-2026"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "A18",
+      "category": "evacuation",
+      "claim": "Deferral applies to the planned trip. If travel is medically necessary to obtain treatment elsewhere, coordinate the transfer with an accredited medical transport service and have that service facilitate it.",
+      "source_ids": [
+        "cdc-travel-chronic-2026"
+      ],
+      "evidence_strength": "Table 2.4.2, footnote 1",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-travel-chronic-2026"
+      ],
+      "wilderness_specific": false
+    }
+  ],
+  "numeric_claims": [
+    {
+      "claim_id": "N01",
+      "type": "other",
+      "statement": "On the STEADI verbal screen for community-dwelling adults aged 65 or older, ask about past-year falls, unsteadiness when standing or walking and worry about falling. Any yes prompts assessment.",
+      "source_ids": [
+        "cdc-steadi-fall-risk-algorithm"
+      ],
+      "source_location": "STEADI algorithm, community-dwelling adults 65 years and older, Screen and Assess",
+      "value": "65",
+      "unit": "years",
+      "indication": "minimum age in the CDC community-dwelling STEADI screening algorithm",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-steadi-fall-risk-algorithm"
+      ],
+      "verified": false
+    },
+    {
+      "claim_id": "N02",
+      "type": "duration",
+      "statement": "For selected patients with mild HAPE and access to oxygen, CDC describes oxygen treatment over 2–4 days with bed rest at the current altitude. Descend if symptoms worsen despite rest or treatment there.",
+      "source_ids": [
+        "cdc-high-altitude-travel-2026"
+      ],
+      "source_location": "High-altitude pulmonary edema, Treatment; prevention of severe illness or death, third descent rule",
+      "value": "2–4",
+      "unit": "days",
+      "indication": "duration of same-elevation oxygen treatment described for selected mild HAPE with access to oxygen and bed rest",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-high-altitude-travel-2026"
+      ],
+      "verified": false
+    }
+  ],
+  "knowledge_gaps": [
+    "Fall screening is validated for community-dwelling older adults. It does not establish a trail-specific fitness threshold. Medication adjustments in heat are individualized expert guidance."
+  ]
+}

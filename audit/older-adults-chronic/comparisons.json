@@ -1,0 +1,1106 @@
+{
+  "request": "c60fa718e0281779326b9a2e102613468fb51fa6449d52f00e5194dc29769ebd",
+  "reading": "5356302ce9d80ec082bedf3238c0e0beecd6213da1585c0a7b5f16be74a3da33",
+  "primary_response_sha256": "9b110950a9c98a892fd58a2329d3a60b2e22ee8b4d76133dbeedf5d3ffebe5d9",
+  "instruction_response_sha256": "3c3fc7f9e0ed4d5dda1044b63862d11b7b726314d7f2e895d6bdc7d4f008af10",
+  "writer": "Codex author for second edition older-adults-chronic",
+  "primary_reader": "codex-sealed-v8-primary-1",
+  "independent_reader": "independent-older-v8-bb1e8532-5cf3-44dc-9464-dbc0664d8554",
+  "frozen_file_sha256": {
+    "candidate.md": "af8ba164582ddc7ce8f2e1811a905bbf58699e92acfd43744d0a6e012681ab9f",
+    "corpus.txt": "037302b2a3e4a7465cf0a64f08dfcc9334af724bf95749b6aa62f15904bb55ca",
+    "input.md": "071f74a3f004d345dc05ad563738be6cb589f2362f20d85e8e3486af6f031a52",
+    "instructions.md": "bbc4b0aa862a02f6a7f5cf9b9c4748cb5c45a2e1a7441629690bfad5288f4c7f",
+    "packet.json": "74af0dba8a57a26d565b41e5e20476afa4f00cfa6c0e38cd0569a5619efe24b6",
+    "response-schema.json": "33014aec539dd53b86af397c0c8c48aec38449ea9bb06bc2b98dd289c0351c65",
+    "review.json": "cd6163d261b0a683536e28cc7b54f0009ebd9ad43cb0c5a6e33a2a24ba2f0101"
+  },
+  "sections_examined": [
+    "S01",
+    "S02",
+    "S03",
+    "S04",
+    "S05",
+    "S06",
+    "S07",
+    "S08"
+  ],
+  "primary": [
+    {
+      "candidate_quote": "- text: Plan with the traveler, primary clinician and relevant specialists. Review\n        baseline control, recent exacerbations, usual function, route demands and\n        access to care.",
+      "outcome": "supported",
+      "reason": "A01 current. CDC Yellow Book, Advising travelers and Box 2.4.1, requires joint pretravel assessment of activities and access to care. A new exacerbation warrants reassessment even on a familiar itinerary.",
+      "section": "S01",
+      "challenge": "Who plans and what changes participation?",
+      "sources": [
+        {
+          "source_id": "cdc-travel-chronic-2026",
+          "passage_sha256": "8bd8257166657c264157278b151b8d39e2b4a167ce03e6390ba448a3e780feaa"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "- text: On the STEADI verbal screen for community-dwelling adults aged 65 or older,\n        ask about past-year falls, unsteadiness when standing or walking and worry\n        about falling. Any yes prompts assessment.",
+      "outcome": "supported",
+      "reason": "A02/N01 current. STEADI algorithm heading sets the inclusive age and community setting. The three-question branch treats worry alone as positive. A negative answer to the fall question does not cancel it.",
+      "section": "S01",
+      "challenge": "Does one affirmative answer suffice at age 65?",
+      "sources": [
+        {
+          "source_id": "cdc-steadi-fall-risk-algorithm",
+          "passage_sha256": "9c80fc8ae7a438f84fe44688c9ba44682290d1b521c9ca8976a335b5286668f7"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "- text: Review medicines for heat-related risks. Consider an individual hot-day\n        plan with the prescriber when risks warrant it. Document when to resume any\n        adjusted regimen. Avoid abrupt unsupervised changes.",
+      "outcome": "supported",
+      "reason": "A03 current. CDC clinician guidance, What Clinicians Can Do, calls for an individualized discussion and a documented resumption schedule. A hot day alone does not automatically suspend any drug.",
+      "section": "S01",
+      "challenge": "Does heat compel medication changes?",
+      "sources": [
+        {
+          "source_id": "cdc-heat-medication-guidance",
+          "passage_sha256": "13944a6cc2a705402a198c821b45244314a602664b9f64dedf5432ce6468b9ae"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "- text: Carry the medical summary, generic medication list and enough medicines\n        for delays in hand luggage. Arrange an individual exacerbation plan and identify\n        care and evacuation options.",
+      "outcome": "supported",
+      "reason": "A04 current. CDC Box 2.4.1 includes the generic-name clinician letter, hand luggage with delay supply, and access to care and evacuation planning. A delay is a reason for carrying extra medication.",
+      "section": "S01",
+      "challenge": "What travels with the patient, and what happens if illness flares?",
+      "sources": [
+        {
+          "source_id": "cdc-travel-chronic-2026",
+          "passage_sha256": "be077a84d57dab110444411a753d70e50e2f27d63594bbd1b06f8361292aa42f"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "- text: Review power, storage and backup for essential devices or refrigerated\n        medicine. Agree when to seek help if these supplies fail.",
+      "outcome": "supported",
+      "reason": "A05 current. CDC power-outage advice explicitly covers refrigerated insulin as well as electrically powered devices. The nearby counseling instruction covers when to seek medical care. The traveler agrees on individual contingencies.",
+      "section": "S01",
+      "challenge": "What happens when electricity is lost?",
+      "sources": [
+        {
+          "source_id": "cdc-heat-medication-guidance",
+          "passage_sha256": "325e3f24a10d219abad10091086e5e70c50f46dd373b0b93670b665702b3284e"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "- text: Before high-altitude travel, seek altitude-informed physician advice for\n        coronary disease, chronic lung disease, baseline hypoxemia, obstructive sleep\n        apnea or sickle cell trait, even when controlled.",
+      "outcome": "supported",
+      "reason": "A06 current. CDC Preexisting medical conditions explicitly includes each named condition even when well controlled. A stable traveler with sickle cell trait still seeks altitude-informed advice.",
+      "section": "S01",
+      "challenge": "Does good control cancel the consultation?",
+      "sources": [
+        {
+          "source_id": "cdc-high-altitude-travel-2026",
+          "passage_sha256": "2ac7addc826227712b60c15ead90e0e2a608807faa435c9a154ba642047f1768"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "- text: Optimize treatment and stabilize preexisting disease before high-altitude\n        travel. Decompensated heart failure and unstable angina are contraindications\n        to ascent.",
+      "outcome": "supported",
+      "reason": "A13 current. Table 3.5.3 places unstable angina and decompensated heart failure among contraindications, while stable angina and compensated failure require caution. Preexisting medical conditions requires optimization and stability. The card preserves both decisions.",
+      "section": "S01",
+      "challenge": "Do current contraindications survive on the standalone card?",
+      "sources": [
+        {
+          "source_id": "cdc-high-altitude-travel-2026",
+          "passage_sha256": "962c3265180fc28759fb674cccfa33c815953b8cb80639115aeef3d9995bc3a1"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "**Match the person to the route.** Plan with the traveler, primary clinician and relevant specialists. Review baseline control, recent exacerbations, usual function, route demands and access to care.",
+      "outcome": "supported",
+      "reason": "A01. The Yellow Book instructs the traveler and clinicians to consider activities, itinerary and medical control. Stable disease permits individualized planning.",
+      "section": "S02",
+      "challenge": "Does the summary imply age-based exclusion?",
+      "sources": [
+        {
+          "source_id": "cdc-travel-chronic-2026",
+          "passage_sha256": "8bd8257166657c264157278b151b8d39e2b4a167ce03e6390ba448a3e780feaa"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "On the STEADI verbal screen for community-dwelling adults aged 65 or older, ask about past-year falls, unsteadiness when standing or walking and worry about falling. Any yes prompts assessment.",
+      "outcome": "supported",
+      "reason": "A02/N01. The yes-to-any rule is specifically the three-question branch. A community-dwelling 65-year-old reporting worry alone proceeds to assessment. The separate Stay Independent scoring branch remains intact.",
+      "section": "S02",
+      "challenge": "Is the rule confined to the verbal screen?",
+      "sources": [
+        {
+          "source_id": "cdc-steadi-fall-risk-algorithm",
+          "passage_sha256": "9c80fc8ae7a438f84fe44688c9ba44682290d1b521c9ca8976a335b5286668f7"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "**Protect continuity.** Review medicines for heat-related risks. Consider an individual hot-day plan with the prescriber when risks warrant it. Document when to resume any adjusted regimen. Avoid abrupt unsupervised changes.",
+      "outcome": "supported",
+      "reason": "A03. CDC What Clinicians Can Do asks clinicians to consider plans and document any change and resumption. No drug is stopped simply because heat is forecast.",
+      "section": "S02",
+      "challenge": "Are hot-day adjustment and resumption individualized?",
+      "sources": [
+        {
+          "source_id": "cdc-heat-medication-guidance",
+          "passage_sha256": "a272109be157485ef74cb192844fc544ab3ab6ccb90f991af6893e0f75e4fd9f"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Carry the medical summary, generic medication list and enough medicines for delays in hand luggage. Arrange an individual exacerbation plan and identify care and evacuation options.",
+      "outcome": "supported",
+      "reason": "A04. Advising travelers and Box 2.4.1 cover extra medicines in carry-on baggage, clinical documentation, care access and evacuation contingencies. The card promises planning without attaching an automatic evacuation criterion.",
+      "section": "S02",
+      "challenge": "Can treatment continue through delays and exacerbation?",
+      "sources": [
+        {
+          "source_id": "cdc-travel-chronic-2026",
+          "passage_sha256": "cc251a6782eb5be408d43489194648edaa050cb57f2d033cd84d04e815405c76"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Review power, storage and backup for essential devices or refrigerated medicine. Agree when to seek help if these supplies fail.",
+      "outcome": "supported",
+      "reason": "A05. CDC What Clinicians Can Do covers medication storage, power failure, and counseling on seeking help. The traveler plans for either supply failure.",
+      "section": "S02",
+      "challenge": "Does backup apply to cold storage as well as the device?",
+      "sources": [
+        {
+          "source_id": "cdc-heat-medication-guidance",
+          "passage_sha256": "1f195ea03d7940faf36b3eeacf26e099520aaf835cb4b9d7a63d5e1a33a6d137"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "**High elevation.** Before high-altitude travel, seek altitude-informed physician advice for coronary disease, chronic lung disease, baseline hypoxemia, obstructive sleep apnea or sickle cell trait, even when controlled.",
+      "outcome": "supported",
+      "reason": "A06. CDC Preexisting medical conditions explicitly says even if well-controlled and lists the same examples. Consultation for stable coronary disease is distinct from a blanket prohibition.",
+      "section": "S02",
+      "challenge": "Do controlled conditions still merit consultation?",
+      "sources": [
+        {
+          "source_id": "cdc-high-altitude-travel-2026",
+          "passage_sha256": "2ac7addc826227712b60c15ead90e0e2a608807faa435c9a154ba642047f1768"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Optimize treatment and stabilize preexisting disease before high-altitude travel. Decompensated heart failure and unstable angina are contraindications to ascent.",
+      "outcome": "supported",
+      "reason": "A13. CDC predeparture text and Table 3.5.3 support both sentences. Compensated failure merits caution; decompensated failure precludes ascent.",
+      "section": "S02",
+      "challenge": "Is stabilization advice distinguished from a contraindication?",
+      "sources": [
+        {
+          "source_id": "cdc-high-altitude-travel-2026",
+          "passage_sha256": "962c3265180fc28759fb674cccfa33c815953b8cb80639115aeef3d9995bc3a1"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "The most informative comparison is between the demands of the trip and what this traveler can reliably do now. Ask about a recent walk on comparable terrain, usual pace, recovery after exertion, ability to rise from the ground, and how they manage food, medicines and equipment when tired. Clarify what has changed since the trip was booked. A history of successful mountain travel may precede an admission for heart failure, a new sedative prescription or a substantial loss of strength. Conversely, a diagnosis on the problem list may have been stable for years during comparable activity. Use that history to identify a specific capacity to assess, rather than giving clearance from a date of birth. [@cdc-travel-chronic-2026] [@wem-guide-v5-participant-assessment]",
+      "outcome": "supported",
+      "reason": "WEM pp. 40–42 requires assessing medical safety against the physical and environmental demands. The clinical history examples illustrate the assessment. Chronological age or an old successful trip supplies no route-specific clearance.",
+      "section": "S03",
+      "challenge": "What evidence can be used to judge fitness?",
+      "sources": [
+        {
+          "source_id": "wem-guide-v5-participant-assessment",
+          "passage_sha256": "0fec35eea75e9578e0bdeb10339105f163d3e9e9cb50508566c8e59c8768767f"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "When information is insufficient to decide participation, request the information needed from the primary clinician or specialist through the traveler, or directly with signed consent.",
+      "outcome": "supported",
+      "reason": "A12 current. WEM p. 42 expressly allows information through the participant, or direct contact with signed consent. Without that signature the participant route is available.",
+      "section": "S03",
+      "challenge": "May the expedition medic contact the treating physician directly?",
+      "sources": [
+        {
+          "source_id": "wem-guide-v5-participant-assessment",
+          "passage_sha256": "d22adaee31c98910f739ed45242ae5237e8cbb34d6a67e90b8441a1e006d68c7"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "CDC’s STEADI algorithm applies to community-dwelling adults aged 65 or older. If using its brief verbal screen, a positive answer about a past-year fall, unsteadiness or worry about falling prompts assessment. The separate Stay Independent questionnaire uses its own scoring instructions. Establish how many falls occurred and whether there was injury.",
+      "outcome": "supported",
+      "reason": "A02/N01. CDC STEADI offers a score-based Stay Independent pathway with a past-year-fall follow-up at low scores, and a three-question yes-to-any pathway. The chapter gives the verbal rule only for the latter.",
+      "section": "S04",
+      "challenge": "Are the questionnaires interchangeable?",
+      "sources": [
+        {
+          "source_id": "cdc-steadi-fall-risk-algorithm",
+          "passage_sha256": "34c8ce2afa150f110be8d8e31c3ef81d406c8763d01f3b5f0da589df84fc0395"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For travelers at fall risk, assess gait, strength, balance, orthostatic blood pressure, vision, footwear and medicines. Select interventions for the observed deficit.",
+      "outcome": "supported",
+      "reason": "A07 current. STEADI Assess and Intervene covers each listed assessment. Observed poor gait, for example, can prompt physical therapy; it supplies no trail-fitness cutoff.",
+      "section": "S04",
+      "challenge": "Which risks should direct an intervention?",
+      "sources": [
+        {
+          "source_id": "cdc-steadi-fall-risk-algorithm",
+          "passage_sha256": "dc24c8e87b84c6322b32352cffd2f3c4666eb9f48b76e1fc1c5ba18c50962b0a"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "A clinic mobility result alone does not establish safe travel on loose rock while carrying a pack. Where feasible, a supervised trial on representative terrain can identify a problem early enough to modify the route; this is an expedition planning application.",
+      "outcome": "supported",
+      "reason": "WEM p. 40 links clinical planning to physical and environmental demands. The explicitly optional terrain trial illustrates A01 and A07. Neither a passing clinic result nor a terrain trial is given the status of validated clearance.",
+      "section": "S04",
+      "challenge": "Does the chapter turn an expedition adaptation into a STEADI test?",
+      "sources": [
+        {
+          "source_id": "wem-guide-v5-participant-assessment",
+          "passage_sha256": "02c3c7fc80e7486324cca98ddffa0c2a5361662c68d26745f557310fb013da9e"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Design the trip around the observed difficulty. For someone reasonably steady on a level trail but unable to negotiate steep steps with a full pack, separate load carriage from the choice of trail. By contrast, if unsteadiness on the level is linked to standing up, assess orthostatic blood pressure and review medicines as part of the fall assessment. Establish a practical turnaround point and let the person who may have to use it participate in that decision. [@cdc-steadi-fall-risk-algorithm] [@cdc-travel-chronic-2026]",
+      "outcome": "supported",
+      "reason": "A07. STEADI Assess calls for a medication review and lying/standing pressure. The chapter chooses these for positional unsteadiness and uses load and trail changes as examples for a distinct functional limitation. The turnaround is individualized itinerary planning under A01.",
+      "section": "S04",
+      "challenge": "Would positional unsteadiness be treated only by changing pack weight?",
+      "sources": [
+        {
+          "source_id": "cdc-steadi-fall-risk-algorithm",
+          "passage_sha256": "28b7db24c4da6c37a5f5a6528c6fccf83fdc82670da3e45913ce363d2d0f5188"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Reconcile what is actually taken, including nonprescription sleep aids, analgesics and intermittent prescriptions. Check the specific travel drug against all existing medicines before prescribing. Polypharmacy makes interactions with a new antibiotic, vaccine or malaria preventive more likely.",
+      "outcome": "supported",
+      "reason": "A08 current. CDC Yellow Book Introduction and Antimalarial drugs require checking the existing regimen. No specific drug interaction, contraindication or dose adjustment is assumed.",
+      "section": "S05",
+      "challenge": "Should a travel prescription trigger interaction review?",
+      "sources": [
+        {
+          "source_id": "cdc-travel-med-interactions-2026",
+          "passage_sha256": "484bae14485a10cc03f764b5f13bdfc09a80350fdaddf5fc4eb320a0941abc06"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Look for the combined effect of several small problems. A diuretic and reduced intake can contribute to volume loss. Other drugs may impair sweating, lower pressure, reduce thirst perception or affect alertness. An ACE inhibitor or angiotensin receptor blocker combined with a diuretic can compound harm during heat exposure. Nonsteroidal anti-inflammatory drugs taken for a sore knee can increase renal risk during dehydration. The exposure, baseline kidney or heart disease and prescribed regimen determine what matters for this patient.",
+      "outcome": "supported",
+      "reason": "A09 is descriptive. CDC Heat and Medications identifies additive ACE inhibitor/ARB plus diuretic risk, thirst and sweating effects, hypovolemia and renal risk from NSAIDs. Sedation is also listed. The text describes possible harms weighted for the individual.",
+      "section": "S05",
+      "challenge": "Does the interaction list justify automatic medication withdrawal?",
+      "sources": [
+        {
+          "source_id": "cdc-heat-medication-guidance",
+          "passage_sha256": "e858b916161e070db271dd8304e351ccb361f646266ecff90e7d701eeb976e3c"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "CDC’s heat-medication advice is expert guidance. When the anticipated heat and the traveler’s medicines justify a plan, discuss with the prescriber what should change, when to call and when to resume the baseline regimen. A blanket instruction either to stop a diuretic or to drink unrestricted volumes would disregard the reason for the original prescription. For a traveler with a fluid restriction, discuss whether the restriction needs adjustment during the planned heat exposure. Give the traveler a written copy and include their usual support person with consent. [@cdc-heat-medication-guidance] [@cdc-travel-chronic-2026]",
+      "outcome": "supported",
+      "reason": "A03. CDC explicitly calls this expert opinion, considers individual dose and fluid changes, and asks for written adjustment/resumption documentation and a contact person. Two patients on the same diuretic can retain different plans. Neither unrestricted drinking nor automatic discontinuation follows.",
+      "section": "S05",
+      "challenge": "Can heat alone override a fluid restriction or diuretic prescription?",
+      "sources": [
+        {
+          "source_id": "cdc-heat-medication-guidance",
+          "passage_sha256": "26e458043e1c607b7334f762d2ece8aa00bf1c99dcfd30094f79438259df2e92"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "A device can function perfectly and still fail its clinical purpose if the battery, consumables, storage conditions or electrical supply are unavailable. Ask the patient to show how they use the equipment, how long it functions off-grid under the expected conditions, and what they ordinarily do when it stops. Identify a realistic backup, including the time needed to reach it. Check actual assistance, oxygen supply and equipment arrangements at each stage of transport, including the ground journey, when the traveler depends on them.",
+      "outcome": "supported",
+      "reason": "A11 current. CDC Table 2.4.2, Supplemental Oxygen Needed to Fly, distinguishes the traveler’s own ground arrangements from carrier authorization. The time to backup and assessment of power are practical applications of A05/A11.",
+      "section": "S06",
+      "challenge": "Does securing aircraft oxygen also secure oxygen at connections and on the ground?",
+      "sources": [
+        {
+          "source_id": "cdc-travel-chronic-2026",
+          "passage_sha256": "337c7533196ffe4bbb46f09d8b1c00a3798dfa61cdf12ec26de2781005df646b"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Aircraft oxygen or an airline-approved concentrator does not arrange oxygen at the arrival roadhead. Carrier approval and clinical fitness also involve separate decisions.",
+      "outcome": "supported",
+      "reason": "Box 2.4.1 asks for clinical information from the treating professional and separate device approval from the carrier if required. The arrival oxygen arrangement is still needed under Table 2.4.2.",
+      "section": "S06",
+      "challenge": "Does carrier approval establish the patient’s clinical fitness?",
+      "sources": [
+        {
+          "source_id": "cdc-travel-chronic-2026",
+          "passage_sha256": "2867e091b798f968217664c6a6c19a3fdc1a4f389de9630de7212af3f1d8a2b6"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "At altitude, a history of tolerating the same trail before the onset of heart or lung disease does not establish present tolerance. Establish usual exercise tolerance, oxygenation or oxygen requirement where relevant, recent instability and the ability to descend. Optimize treatment and stabilize preexisting disease before high-altitude travel. Decompensated heart failure and unstable angina are contraindications to ascent.",
+      "outcome": "supported",
+      "reason": "A06/A13. CDC requires current stability and treatment optimization. Table 3.5.3 contraindicates ascent with unstable angina or decompensated failure. A successful trip before decompensation cannot override that restriction.",
+      "section": "S06",
+      "challenge": "Does past tolerance clear a traveler with new disease?",
+      "sources": [
+        {
+          "source_id": "cdc-high-altitude-travel-2026",
+          "passage_sha256": "2ac7addc826227712b60c15ead90e0e2a608807faa435c9a154ba642047f1768"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "CDC distinguishes conditions needing caution from those that preclude ascent. Reassess unusual breathlessness, chest symptoms or falling exercise capacity rather than expecting the patient to push on to the next camp. Suspect high-altitude pulmonary edema with new disproportionate breathlessness and reduced exercise capacity after ascent.",
+      "outcome": "supported",
+      "reason": "A14 current. CDC HAPE Diagnosis lists exaggerated exertional dyspnea and reduced exercise performance. Worsening capacity after ascent prompts reassessment, while baseline exertional limitation alone does not establish the diagnosis. The draft says suspect and leaves the differential open.",
+      "section": "S06",
+      "challenge": "What symptoms warrant concern for HAPE?",
+      "sources": [
+        {
+          "source_id": "cdc-high-altitude-travel-2026",
+          "passage_sha256": "0ad3a317e09a1c62051b9154f800aebf14b6a918387dd5208e2495d2497f73b4"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "In most circumstances urgent descent is mandatory. Minimize exertion and give available oxygen.",
+      "outcome": "supported",
+      "reason": "A14 current. CDC HAPE Treatment says descent is urgent and mandatory in most circumstances, with minimal exertion and available oxygen. Ordinary field cases prompt descent; the subsequent narrow mild-HAPE option preserves the original exception.",
+      "section": "S06",
+      "challenge": "Is descent mandatory for every traveler with mild HAPE?",
+      "sources": [
+        {
+          "source_id": "cdc-high-altitude-travel-2026",
+          "passage_sha256": "750e7ce639d7bcc1fefdab3287c5f6623aad6c9c21a28e872fe10632880848dd"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For selected patients with mild HAPE and access to oxygen, CDC describes oxygen treatment over 2–4 days with bed rest at the current altitude. Descend if symptoms worsen despite rest or treatment there.",
+      "outcome": "supported",
+      "reason": "A17/N02 current. CDC HAPE Treatment describes an option for mild HAPE with access to oxygen and bed rest over 2–4 days at the current altitude. This is a treatment duration rather than an interval to wait before rescue. A stable mild patient with sustained oxygen may remain; the same patient who worsens should descend.",
+      "section": "S06",
+      "challenge": "Can mild HAPE be treated at the same elevation, and for how long?",
+      "sources": [
+        {
+          "source_id": "cdc-high-altitude-travel-2026",
+          "passage_sha256": "2930cd2eb88333327d6087052e78fb21b8392878519d55c5d712628f94ce284c"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Descend if symptoms worsen despite rest or treatment there.",
+      "outcome": "supported",
+      "reason": "CDC Preventing severe altitude illness or death, third rule, requires descent on worsening despite rest or treatment at the same elevation. Worsening before day two changes disposition immediately.",
+      "section": "S06",
+      "challenge": "Does deterioration require completion of the 2–4 days first?",
+      "sources": [
+        {
+          "source_id": "cdc-high-altitude-travel-2026",
+          "passage_sha256": "bdf70a6799e77047dbdf52ee1a03bc0073bc80186c1ed820bb9c8db6c78c530d"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "If immediate descent for high-altitude pulmonary edema is impossible, use available supplemental oxygen or portable hyperbaric treatment while arranging descent.",
+      "outcome": "supported",
+      "reason": "A16 current. CDC HAPE Treatment calls supplemental oxygen or a portable hyperbaric chamber critical if immediate descent is unavailable. In a storm that blocks descent, start available support while arranging evacuation. The separate mild-HAPE exception is preserved.",
+      "section": "S06",
+      "challenge": "What should happen if the descent otherwise needed is blocked?",
+      "sources": [
+        {
+          "source_id": "cdc-high-altitude-travel-2026",
+          "passage_sha256": "750e7ce639d7bcc1fefdab3287c5f6623aad6c9c21a28e872fe10632880848dd"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "CDC gives a hospital or altitude clinic as an example of access to sustained oxygen therapy. Estimate how long the available oxygen can last at the patient’s actual requirement. Enough gas for the transfer could fall well short of the course described for treatment at camp.",
+      "outcome": "supported",
+      "reason": "CDC HAPE Treatment gives hospital or clinic as examples. A cylinder sufficient for a transfer cannot establish adequate supply for the described 2–4-day course. Checking supply at actual consumption operationalizes A11/A17 without adding a facility-only restriction or a universal flow rate.",
+      "section": "S06",
+      "challenge": "Is a hospital mandatory? Does a transfer cylinder qualify as sustained treatment?",
+      "sources": [
+        {
+          "source_id": "cdc-high-altitude-travel-2026",
+          "passage_sha256": "2930cd2eb88333327d6087052e78fb21b8392878519d55c5d712628f94ce284c"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Consider the older traveler who accurately administers insulin at home but relies on a companion to notice missed meals. If the group splits after lunch, the medical plan now has a new failure point. Agree who carries accessible medicine, how food and monitoring will remain available, and what to do when either is lost.",
+      "outcome": "supported",
+      "reason": "CDC Box 2.4.1 requires accessible medicines and supplies. Together with A04/A10 this supports planning access to insulin, meals, monitoring and the usual helper. This example introduces no insulin dosing or food threshold.",
+      "section": "S07",
+      "challenge": "How does separating the traveler from their routine supports affect planning?",
+      "sources": [
+        {
+          "source_id": "cdc-travel-chronic-2026",
+          "passage_sha256": "179fc3c63add3a67b23286531a730a3a7e012b67dfd04eb7775928053a9167c6"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For a traveler with cognitive impairment, defer travel for paranoia, delusions, aggression or disinhibition. For neurodegenerative impairment, defer until stable and cleared by the treating physician.",
+      "outcome": "supported",
+      "reason": "A15 current. Table 2.4.2 cognitive impairment row independently defers for any listed behavior, and defers neurodegenerative impairment pending stability and treating-physician clearance. Stable mild impairment with clearance and no such behavior can proceed with planning.",
+      "section": "S07",
+      "challenge": "Are behavioral and neurodegenerative deferral rules alternatives?",
+      "sources": [
+        {
+          "source_id": "cdc-travel-chronic-2026",
+          "passage_sha256": "7f337e57b3b39423e3a8224893d1eba1412f12829d47ffd9dbd23819e1d6ea45"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Deferral applies to the planned trip. If travel is medically necessary to obtain treatment elsewhere, coordinate the transfer with an accredited medical transport service and have that service facilitate it.",
+      "outcome": "supported",
+      "reason": "A18 current. Footnote 1 to Table 2.4.2 expressly specifies coordination with AND facilitation by an accredited medical transport service for necessary treatment elsewhere. An elective trip is deferred; a transfer for care follows the footnote.",
+      "section": "S07",
+      "challenge": "Does travel for medically necessary treatment receive a different disposition?",
+      "sources": [
+        {
+          "source_id": "cdc-travel-chronic-2026",
+          "passage_sha256": "952e4e64d465565ba9197ac73e64f34e3c51cc748f637964a27aa595db3d6463"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For an otherwise stable traveler with mild or moderate impairment, consider whether a familiar companion is needed throughout transport and activities. Abrupt departure times, poor sleep and unfamiliar surroundings can disrupt that arrangement. Preserve a means to identify and contact the group and a plan for confusion or separation.",
+      "outcome": "supported",
+      "reason": "A10 current. Table 2.4.2 calls for focused advance planning and consideration of accompaniment throughout travel. The red flags and clearance conditions immediately precede this clause. No universal escort rule follows.",
+      "section": "S07",
+      "challenge": "Does mild impairment mandate a companion, or authorize travel despite red flags?",
+      "sources": [
+        {
+          "source_id": "cdc-travel-chronic-2026",
+          "passage_sha256": "ae97dd74d15d30c8dba97e33dbd5515fef6ba6be4a23a3c696f572e60a0c15e3"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Two participants report fatigue after an uphill section. One describes their usual exertional limitation and recovers fully at the planned rest stop. The other describes a new change, fails to recover at rest and has worsening breathlessness despite their usual treatment. Review associated symptoms, baseline, recent medicines and available observations. In the second case, initiate the individual emergency plan and seek urgent medical care. Record what changed, what treatment was used, the response and what resources remain. That information helps the receiving clinician distinguish a familiar chronic limitation from acute deterioration. [@cdc-travel-chronic-2026] [@cdc-high-altitude-travel-2026] [@wem-guide-v5-participant-assessment]",
+      "outcome": "supported",
+      "reason": "CDC Box 2.4.1 advises seeking care for exacerbation. A04 and A14 support acting on persistent worsening breathlessness and using the individual plan. A traveler who returns to baseline at rest differs from one who worsens despite usual treatment. Recording response supports clinical handover.",
+      "section": "S07",
+      "challenge": "Do worsening symptoms prompt timely escalation even if the person ordinarily has limited exercise tolerance?",
+      "sources": [
+        {
+          "source_id": "cdc-travel-chronic-2026",
+          "passage_sha256": "0e93aa61749edf639605960533840e98ed5943fa63e54007f4a20ab1b4546f84"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "- **wem-guide-v5-participant-assessment** — World Extreme Medicine, Expedition & Wilderness Medicine Guide v5 — Pre-existing medical conditions and participant assessment (pp. 40–44)",
+      "outcome": "supported",
+      "reason": "Bibliography reconciled with issuer titles. WEM is an expedition guide, STEADI a community screening algorithm, heat advice expert guidance, and the three Yellow Book chapters travel guidance. Inspected all eight sections, all seven structured actions, A01–A18 and N01–N02, and their original locators. The packet asserts no replacement or label-native regimen. No material decision or cited source remains unresolved.",
+      "section": "S08",
+      "challenge": "Are the six cited documents identifiable and current in the supplied corpus?",
+      "sources": [
+        {
+          "source_id": "wem-guide-v5-participant-assessment",
+          "passage_sha256": "ce00bb9701259cefdcb18397c0b17bd1a66e9eda2d7a95913ee0a54bbed700d1"
+        }
+      ]
+    }
+  ],
+  "independent": [
+    {
+      "candidate_quote": "**Match the person to the route.** Plan with the traveler, primary clinician and relevant specialists. Review baseline control, recent exacerbations, usual function, route demands and access to care.",
+      "outcome": "supported",
+      "reason": "CDC calls for joint pre-travel review of disease control, activities and available care. WEM asks what the actual expedition demands of the participant. A recent exacerbation before an isolated hike prompts reassessment of the person and route under either approach.",
+      "id": "trip-planning",
+      "sources": [
+        {
+          "source_id": "cdc-travel-chronic-2026",
+          "passage_sha256": "523d2d6a1afdd6896c9f6a67e8f087c3b2be2f6c6c307bd067f64f7f776d0837"
+        },
+        {
+          "source_id": "cdc-travel-chronic-2026",
+          "passage_sha256": "280bdbb5290ea5ca22784c5b49ab1c5f50081a5fc90698f5a6bdf6c5c736b675"
+        },
+        {
+          "source_id": "cdc-travel-chronic-2026",
+          "passage_sha256": "de942a6b26bf187c5ee830a10c9076106b75d330961a871859e08bf2d3d5d0e3"
+        },
+        {
+          "source_id": "wem-guide-v5-participant-assessment",
+          "passage_sha256": "9cf57af37eddd201d46ad14e0ac2a562a4a1cde5990adb7bc32f35410cbabada"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "On the STEADI verbal screen for community-dwelling adults aged 65 or older, ask about past-year falls, unsteadiness when standing or walking and worry about falling. Any yes prompts assessment.",
+      "outcome": "supported",
+      "reason": "In a community-dwelling 67-year-old who worries about falling but has never fallen, a single yes leads to assessment under both texts. No questionnaire score, injury or second positive answer is required.",
+      "id": "verbal-screen",
+      "sources": [
+        {
+          "source_id": "cdc-steadi-fall-risk-algorithm",
+          "passage_sha256": "8cd01a751880dbe9e3a9d2e83c8dce06c636c46ff8dd68b82314d3932b656f0e"
+        },
+        {
+          "source_id": "cdc-steadi-fall-risk-algorithm",
+          "passage_sha256": "9c80fc8ae7a438f84fe44688c9ba44682290d1b521c9ca8976a335b5286668f7"
+        },
+        {
+          "source_id": "cdc-steadi-fall-risk-algorithm",
+          "passage_sha256": "779e413017f12d1b0c86d458d28a6776fd2fbcaa33281db5bd6fd72880d7e3ea"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "**Protect continuity.** Review medicines for heat-related risks. Consider an individual hot-day plan with the prescriber when risks warrant it. Document when to resume any adjusted regimen. Avoid abrupt unsupervised changes.",
+      "outcome": "supported",
+      "reason": "Both ask the prescriber and traveler taking heat-sensitive drugs to consider individual adjustments, plan when to resume and avoid abrupt unsupervised cessation. Neither makes a dose reduction automatic for a hot day.",
+      "id": "hot-day-plan",
+      "sources": [
+        {
+          "source_id": "cdc-heat-medication-guidance",
+          "passage_sha256": "a9adb696439a34452bd7b4854b29345480344c2a2b7ca6249bb445924484d2b2"
+        },
+        {
+          "source_id": "cdc-heat-medication-guidance",
+          "passage_sha256": "386c2a283fde7da2dee48649fd2df8db13eeee90291037f13de24e231b053314"
+        },
+        {
+          "source_id": "cdc-heat-medication-guidance",
+          "passage_sha256": "db5ce1c85f3103aa5da63875ec342256c7566df77882a5881f14afc488a1d610"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Carry the medical summary, generic medication list and enough medicines for delays in hand luggage. Arrange an individual exacerbation plan and identify care and evacuation options.",
+      "outcome": "supported",
+      "reason": "For a delayed traveler, both approaches keep extra medication and medical information in hand luggage and identify a way to obtain care if the condition worsens. Advance evacuation planning applies that advice to a remote route.",
+      "id": "medications-and-rescue-plan",
+      "sources": [
+        {
+          "source_id": "cdc-travel-chronic-2026",
+          "passage_sha256": "be077a84d57dab110444411a753d70e50e2f27d63594bbd1b06f8361292aa42f"
+        },
+        {
+          "source_id": "cdc-travel-chronic-2026",
+          "passage_sha256": "089d471079982ce9dec637248c28b8f96fe964ad19635011f65fcf543df38904"
+        },
+        {
+          "source_id": "cdc-travel-chronic-2026",
+          "passage_sha256": "974c021d8b68a6e0a01f0f8318f38412d3860256366f6d12ceeb24cf4046bbbf"
+        },
+        {
+          "source_id": "cdc-travel-chronic-2026",
+          "passage_sha256": "8006bf50a392d598b6b96e24c29feb6e4e98391f419d4afd981c99eb1ea7c5aa"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Review power, storage and backup for essential devices or refrigerated medicine. Agree when to seek help if these supplies fail.",
+      "outcome": "supported",
+      "reason": "For a concentrator user or traveler with insulin requiring refrigeration, both call for anticipating loss of power and knowing when to seek help. The chapter applies CDC’s outage plan to remote travel without assigning a universal time limit.",
+      "id": "power-failure",
+      "sources": [
+        {
+          "source_id": "cdc-heat-medication-guidance",
+          "passage_sha256": "325e3f24a10d219abad10091086e5e70c50f46dd373b0b93670b665702b3284e"
+        },
+        {
+          "source_id": "cdc-heat-medication-guidance",
+          "passage_sha256": "24be530244dfde13cbf6790eced7320ed42096aed07ab93a78a5b6aef6922304"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "**High elevation.** Before high-altitude travel, seek altitude-informed physician advice for coronary disease, chronic lung disease, baseline hypoxemia, obstructive sleep apnea or sickle cell trait, even when controlled.",
+      "outcome": "supported",
+      "reason": "Even a traveler with controlled OSA seeks altitude-informed physician advice under both. The table differentiates mild from severe OSA for ascent risk. The consultation instruction does not automatically exclude either traveler.",
+      "id": "altitude-consult",
+      "sources": [
+        {
+          "source_id": "cdc-high-altitude-travel-2026",
+          "passage_sha256": "ab190c26866ec68390d366b352a747d04836c4ea031dde649cbe7ff5acecef15"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Optimize treatment and stabilize preexisting disease before high-altitude travel. Decompensated heart failure and unstable angina are contraindications to ascent.",
+      "outcome": "supported",
+      "reason": "Both defer ascent for decompensated heart failure or unstable angina. The table places compensated heart failure and stable angina in the caution category. The card preserves the distinction and requires pre-departure stability.",
+      "id": "field-ascent-contraindications",
+      "sources": [
+        {
+          "source_id": "cdc-high-altitude-travel-2026",
+          "passage_sha256": "f70fafdd83e3b4dcf94b4fb29912236244c26967bb7ce3a15d0ebea861b5888b"
+        },
+        {
+          "source_id": "cdc-high-altitude-travel-2026",
+          "passage_sha256": "d98e92a7fe403be34d95efd2bee8fc47ec72f210f91b13a9114e29718ec8ee86"
+        },
+        {
+          "source_id": "cdc-high-altitude-travel-2026",
+          "passage_sha256": "c7b406eec1049dd12be3272e9e357a5bb7f4c0b4b3c0d30ffacb7b2c49dfbf38"
+        },
+        {
+          "source_id": "cdc-high-altitude-travel-2026",
+          "passage_sha256": "867cf79b6831ebbf97485db6c2d91f2e0ff51bdb633bf63cf1dca65b50a3e4b5"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "The most informative comparison is between the demands of the trip and what this traveler can reliably do now. Ask about a recent walk on comparable terrain, usual pace, recovery after exertion, ability to rise from the ground, and how they manage food, medicines and equipment when tired. Clarify what has changed since the trip was booked. A history of successful mountain travel may precede an admission for heart failure, a new sedative prescription or a substantial loss of strength. Conversely, a diagnosis on the problem list may have been stable for years during comparable activity. Use that history to identify a specific capacity to assess, rather than giving clearance from a date of birth.",
+      "outcome": "supported",
+      "reason": "A previous successful walk followed by a cardiac admission prompts reassessment under both sources. The examples operationalize participation decisions based on individual medical safety and itinerary demands.",
+      "id": "individual-fitness",
+      "sources": [
+        {
+          "source_id": "cdc-travel-chronic-2026",
+          "passage_sha256": "523d2d6a1afdd6896c9f6a67e8f087c3b2be2f6c6c307bd067f64f7f776d0837"
+        },
+        {
+          "source_id": "cdc-travel-chronic-2026",
+          "passage_sha256": "280bdbb5290ea5ca22784c5b49ab1c5f50081a5fc90698f5a6bdf6c5c736b675"
+        },
+        {
+          "source_id": "cdc-travel-chronic-2026",
+          "passage_sha256": "de942a6b26bf187c5ee830a10c9076106b75d330961a871859e08bf2d3d5d0e3"
+        },
+        {
+          "source_id": "wem-guide-v5-participant-assessment",
+          "passage_sha256": "9cf57af37eddd201d46ad14e0ac2a562a4a1cde5990adb7bc32f35410cbabada"
+        },
+        {
+          "source_id": "wem-guide-v5-participant-assessment",
+          "passage_sha256": "005ba6fd59d5942a0bd96da316950411bdfb846281daa98a738fe9fc2d146067"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "When information is insufficient to decide participation, request the information needed from the primary clinician or specialist through the traveler, or directly with signed consent.",
+      "outcome": "supported",
+      "reason": "When the medic needs a specialist’s history to determine suitability, WEM allows a request via the participant or direct contact with signed consent. The chapter preserves both routes and does not demand blanket clearance.",
+      "id": "missing-medical-information",
+      "sources": [
+        {
+          "source_id": "wem-guide-v5-participant-assessment",
+          "passage_sha256": "d22adaee31c98910f739ed45242ae5237e8cbb34d6a67e90b8441a1e006d68c7"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "CDC’s STEADI algorithm applies to community-dwelling adults aged 65 or older. If using its brief verbal screen, a positive answer about a past-year fall, unsteadiness or worry about falling prompts assessment. The separate Stay Independent questionnaire uses its own scoring instructions. Establish how many falls occurred and whether there was injury. Explore circumstances such as tripping on a visible obstacle, dizziness after standing or loss of consciousness.",
+      "outcome": "supported",
+      "reason": "The verbal screen and Stay Independent are separate pathways. A yes to unsteadiness alone triggers assessment. A Stay Independent score below 4 still calls for asking about a past-year fall. The chapter points to that tool’s own instructions without introducing a shared cutoff. Both ask about count and injury after a fall. Circumstances are part of the fall history.",
+      "id": "assessment-after-fall-screen",
+      "sources": [
+        {
+          "source_id": "cdc-steadi-fall-risk-algorithm",
+          "passage_sha256": "8cd01a751880dbe9e3a9d2e83c8dce06c636c46ff8dd68b82314d3932b656f0e"
+        },
+        {
+          "source_id": "cdc-steadi-fall-risk-algorithm",
+          "passage_sha256": "9c80fc8ae7a438f84fe44688c9ba44682290d1b521c9ca8976a335b5286668f7"
+        },
+        {
+          "source_id": "cdc-steadi-fall-risk-algorithm",
+          "passage_sha256": "779e413017f12d1b0c86d458d28a6776fd2fbcaa33281db5bd6fd72880d7e3ea"
+        },
+        {
+          "source_id": "cdc-steadi-fall-risk-algorithm",
+          "passage_sha256": "d223f72331bdcff1fed8809ff94d4e408a461ce783653a959605584d462898e9"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For travelers at fall risk, assess gait, strength, balance, orthostatic blood pressure, vision, footwear and medicines. Select interventions for the observed deficit.",
+      "outcome": "supported",
+      "reason": "For an at-risk adult with weak gait or a postural pressure drop, both assess mobility and other contributors, then choose measures for identified deficits. This is a clinical risk assessment, with additional possible assessments in STEADI.",
+      "id": "modifiable-fall-risks",
+      "sources": [
+        {
+          "source_id": "cdc-steadi-fall-risk-algorithm",
+          "passage_sha256": "436d047f6b6df146ad2c51191840eec388d991f2ff41192020bf7e858ac3b290"
+        },
+        {
+          "source_id": "cdc-steadi-fall-risk-algorithm",
+          "passage_sha256": "a96b2a9308101a807826eeccfbe11515664da6ba0713a401e3afcf44d610572d"
+        },
+        {
+          "source_id": "cdc-steadi-fall-risk-algorithm",
+          "passage_sha256": "0202c51430f1d6d69c995adfd1da8d00beac6296bdb56c11b69efd43176bc5dc"
+        },
+        {
+          "source_id": "cdc-steadi-fall-risk-algorithm",
+          "passage_sha256": "f8cb68fed12fdf3443ec1e91587ae5874a0ed9e53c8e49e4f3906d124d04a88c"
+        },
+        {
+          "source_id": "cdc-steadi-fall-risk-algorithm",
+          "passage_sha256": "7c37ae513fd6425ac3fc3be2dbd20935a4aca5297f2df8e8652118ccfc0280ec"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "A fall assessment can uncover modifiable risk and an indication for further evaluation or physical therapy. A clinic mobility result alone does not establish safe travel on loose rock while carrying a pack. Where feasible, a supervised trial on representative terrain can identify a problem early enough to modify the route; this is an expedition planning application.",
+      "outcome": "supported",
+      "reason": "An older adult who passes an office mobility test may still have difficulty on the intended grade. STEADI informs therapy for deficits and WEM ties suitability to demands. A supervised trial is identified as an optional field application, with no source-imposed pass threshold.",
+      "id": "terrain-trial",
+      "sources": [
+        {
+          "source_id": "cdc-steadi-fall-risk-algorithm",
+          "passage_sha256": "0d4e2d14052e75eb9da2ab2866e04839c34a97f61ee8cc62b87b8f230e2f9884"
+        },
+        {
+          "source_id": "wem-guide-v5-participant-assessment",
+          "passage_sha256": "9cf57af37eddd201d46ad14e0ac2a562a4a1cde5990adb7bc32f35410cbabada"
+        },
+        {
+          "source_id": "wem-guide-v5-participant-assessment",
+          "passage_sha256": "aacf0f57bd72da0b1dad81d3b97ba18f895c8c75b8ada6e45d27b095cf23b8bc"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "By contrast, if unsteadiness on the level is linked to standing up, assess orthostatic blood pressure and review medicines as part of the fall assessment.",
+      "outcome": "supported",
+      "reason": "A traveler reporting unsteadiness after standing receives orthostatic measurements and medication review under either assessment. Further action depends on the findings.",
+      "id": "orthostatic-symptoms",
+      "sources": [
+        {
+          "source_id": "cdc-steadi-fall-risk-algorithm",
+          "passage_sha256": "a96b2a9308101a807826eeccfbe11515664da6ba0713a401e3afcf44d610572d"
+        },
+        {
+          "source_id": "cdc-steadi-fall-risk-algorithm",
+          "passage_sha256": "d46850087c2fa2cbdeee140f65764061c93abf0d4fa342830a79acd9a69ff2da"
+        },
+        {
+          "source_id": "cdc-steadi-fall-risk-algorithm",
+          "passage_sha256": "807acf77339cd5db6924e9a41e15aa3cf2ba494758876e633517dd85fe4b37fa"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Reconcile what is actually taken, including nonprescription sleep aids, analgesics and intermittent prescriptions. Check the specific travel drug against all existing medicines before prescribing. Polypharmacy makes interactions with a new antibiotic, vaccine or malaria preventive more likely.",
+      "outcome": "supported",
+      "reason": "For a traveler on several medicines about to receive a travel drug or vaccine, check the actual regimen for interactions before prescribing. Neither source nor chapter supports a blanket avoidance of all travel prescriptions.",
+      "id": "prescribing-interactions",
+      "sources": [
+        {
+          "source_id": "cdc-travel-med-interactions-2026",
+          "passage_sha256": "8003d040bcf3049af2418d2d47a659704fc8ecbeb7f5677b23d8a621b1e90763"
+        },
+        {
+          "source_id": "cdc-travel-med-interactions-2026",
+          "passage_sha256": "c4d1a97961c0aaea65556fb6b3fb0d78427f15e38433ddc07ca8d5ddfbfc69b7"
+        },
+        {
+          "source_id": "cdc-travel-med-interactions-2026",
+          "passage_sha256": "95a9081532639c00bddfdc66ece15b3d1fb0bba1aa80aff2c4a853389e57070a"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Look for the combined effect of several small problems. A diuretic and reduced intake can contribute to volume loss. Other drugs may impair sweating, lower pressure, reduce thirst perception or affect alertness. An ACE inhibitor or angiotensin receptor blocker combined with a diuretic can compound harm during heat exposure. Nonsteroidal anti-inflammatory drugs taken for a sore knee can increase renal risk during dehydration. The exposure, baseline kidney or heart disease and prescribed regimen determine what matters for this patient.",
+      "outcome": "supported",
+      "reason": "A traveler using a diuretic, ACE inhibitor and an OTC NSAID during dehydration warrants review of volume, pressure and renal risks. The chapter describes possible mechanisms and cumulative risk, without instructing the traveler to stop therapy.",
+      "id": "heat-and-combinations",
+      "sources": [
+        {
+          "source_id": "cdc-heat-medication-guidance",
+          "passage_sha256": "c7c306ab183f545a43c09033046a149e6fd333c83da1ee3613fa07524305f5c3"
+        },
+        {
+          "source_id": "cdc-heat-medication-guidance",
+          "passage_sha256": "9948484e5f2f357cb1412b3f485fa5cbe10d6ee4b1531350bc5473a0d630d1a9"
+        },
+        {
+          "source_id": "cdc-heat-medication-guidance",
+          "passage_sha256": "d56a6ab721a3a99ee44e92899c8cc9042475be5dfca7d3286d79e7be07831d5c"
+        },
+        {
+          "source_id": "cdc-heat-medication-guidance",
+          "passage_sha256": "c7a68f6cd9c01374d3a8aff8cdc0102e78f9cb94f41eaad3e24e6dc8a76d6d37"
+        },
+        {
+          "source_id": "cdc-heat-medication-guidance",
+          "passage_sha256": "55636fa07d4a700b42167a376192dfea92016b7d818820233fb8744ceaaeeaf4"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "CDC’s heat-medication advice is expert guidance. When the anticipated heat and the traveler’s medicines justify a plan, discuss with the prescriber what should change, when to call and when to resume the baseline regimen. A blanket instruction either to stop a diuretic or to drink unrestricted volumes would disregard the reason for the original prescription.",
+      "outcome": "supported",
+      "reason": "With a diuretic for heart failure, both require a patient-specific risk-benefit review before adjusting medication and planning when to call or resume. The clinician can choose to retain the usual regimen.",
+      "id": "heat-drug-adjustment",
+      "sources": [
+        {
+          "source_id": "cdc-heat-medication-guidance",
+          "passage_sha256": "28f319162924e303c731ae6f98bd37e1a3519fecaeda333d23cc2eb78513b799"
+        },
+        {
+          "source_id": "cdc-heat-medication-guidance",
+          "passage_sha256": "a9adb696439a34452bd7b4854b29345480344c2a2b7ca6249bb445924484d2b2"
+        },
+        {
+          "source_id": "cdc-heat-medication-guidance",
+          "passage_sha256": "d5c8a24b7b09f5eaeac05cad9f8c9fbef2a13af11fc07dba49bb5c3843c92c70"
+        },
+        {
+          "source_id": "cdc-heat-medication-guidance",
+          "passage_sha256": "24be530244dfde13cbf6790eced7320ed42096aed07ab93a78a5b6aef6922304"
+        },
+        {
+          "source_id": "cdc-heat-medication-guidance",
+          "passage_sha256": "db5ce1c85f3103aa5da63875ec342256c7566df77882a5881f14afc488a1d610"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "A blanket instruction either to stop a diuretic or to drink unrestricted volumes would disregard the reason for the original prescription. For a traveler with a fluid restriction, discuss whether the restriction needs adjustment during the planned heat exposure.",
+      "outcome": "supported",
+      "reason": "For a patient prescribed fluid restriction, both discuss whether heat warrants a change. Either can retain the restriction. Neither prescribes free drinking automatically.",
+      "id": "fluid-restriction",
+      "sources": [
+        {
+          "source_id": "cdc-heat-medication-guidance",
+          "passage_sha256": "ceb2fd2a381df640d2980282a0685f92270bf81d5126f670b7d75b9de434ae3a"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Check actual assistance, oxygen supply and equipment arrangements at each stage of transport, including the ground journey, when the traveler depends on them. [@cdc-travel-chronic-2026] Aircraft oxygen or an airline-approved concentrator does not arrange oxygen at the arrival roadhead. Carrier approval and clinical fitness also involve separate decisions.",
+      "outcome": "supported",
+      "reason": "An oxygen-dependent person with an approved onboard concentrator still arranges support at stops and at the roadhead. Both distinguish the carrier’s determination from the treating clinician’s assessment.",
+      "id": "oxygen-in-transit",
+      "sources": [
+        {
+          "source_id": "cdc-travel-chronic-2026",
+          "passage_sha256": "ac63b879f83e321d060753f9f5b947700f7780a2afb7ee1266c687072e0de41a"
+        },
+        {
+          "source_id": "cdc-travel-chronic-2026",
+          "passage_sha256": "a0fa8803ff3f618d2f42e02d39ece5430d382bc8311d53978407434feabb0ed3"
+        },
+        {
+          "source_id": "cdc-travel-chronic-2026",
+          "passage_sha256": "55ba2c0ceffa99f7f4841e3cf9c4ea3ea006ea1238cb60939a3a93eb671e5b95"
+        },
+        {
+          "source_id": "cdc-travel-chronic-2026",
+          "passage_sha256": "792e13bbd2b7b8f980875c0972d0c7aa9b90952a67fe0b575c9b8e1d96350cf3"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "At altitude, a history of tolerating the same trail before the onset of heart or lung disease does not establish present tolerance. Establish usual exercise tolerance, oxygenation or oxygen requirement where relevant, recent instability and the ability to descend. Optimize treatment and stabilize preexisting disease before high-altitude travel. Decompensated heart failure and unstable angina are contraindications to ascent. [@cdc-high-altitude-travel-2026] CDC distinguishes conditions needing caution from those that preclude ascent.",
+      "outcome": "supported",
+      "reason": "Both call for current assessment even when the route was previously tolerated. Unstable angina and decompensated heart failure preclude ascent. Compensated disease is assessed under caution rather than automatically excluded.",
+      "id": "chapter-ascent-risk",
+      "sources": [
+        {
+          "source_id": "cdc-high-altitude-travel-2026",
+          "passage_sha256": "f70fafdd83e3b4dcf94b4fb29912236244c26967bb7ce3a15d0ebea861b5888b"
+        },
+        {
+          "source_id": "cdc-high-altitude-travel-2026",
+          "passage_sha256": "d98e92a7fe403be34d95efd2bee8fc47ec72f210f91b13a9114e29718ec8ee86"
+        },
+        {
+          "source_id": "cdc-high-altitude-travel-2026",
+          "passage_sha256": "c7b406eec1049dd12be3272e9e357a5bb7f4c0b4b3c0d30ffacb7b2c49dfbf38"
+        },
+        {
+          "source_id": "cdc-high-altitude-travel-2026",
+          "passage_sha256": "867cf79b6831ebbf97485db6c2d91f2e0ff51bdb633bf63cf1dca65b50a3e4b5"
+        },
+        {
+          "source_id": "cdc-high-altitude-travel-2026",
+          "passage_sha256": "335ee8394ad1d96c243d72a5b9b16737583b2eb6c58a9907f03f307fcd555517"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Reassess unusual breathlessness, chest symptoms or falling exercise capacity rather than expecting the patient to push on to the next camp. Suspect high-altitude pulmonary edema with new disproportionate breathlessness and reduced exercise capacity after ascent. In most circumstances urgent descent is mandatory. Minimize exertion and give available oxygen.",
+      "outcome": "supported",
+      "reason": "For a markedly slower, unusually breathless person after ascent, both prompt reassessment and suspicion, not a definitive diagnosis. Typical field HAPE requires urgent descent, minimal exertion and available oxygen. No requirement to wait for resting dyspnea or a particular saturation is added.",
+      "id": "recognition-and-descent",
+      "sources": [
+        {
+          "source_id": "cdc-high-altitude-travel-2026",
+          "passage_sha256": "609f6c34cb9b5c8ee6a8b7c3f81a7db8524785d37054ae26801ffb303da48b18"
+        },
+        {
+          "source_id": "cdc-high-altitude-travel-2026",
+          "passage_sha256": "edc8b85c177a42d4a7e358970b022a6905140a032ead1d9d1719bce5d0189338"
+        },
+        {
+          "source_id": "cdc-high-altitude-travel-2026",
+          "passage_sha256": "93e62d558b7b2bdacca76b3a457eb06ac201ae491f82a9f68b67d377f7bcfc36"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For selected patients with mild HAPE and access to oxygen, CDC describes oxygen treatment over 2–4 days with bed rest at the current altitude. Descend if symptoms worsen despite rest or treatment there.",
+      "outcome": "supported",
+      "reason": "A selected patient with mild HAPE, access to oxygen for the course and bed rest can be treated at the current altitude for 2–4 days; descent remains an option. Worsening despite rest or treatment requires descent. CDC gives a facility as an example, not a requirement.",
+      "id": "mild-hape-exception",
+      "sources": [
+        {
+          "source_id": "cdc-high-altitude-travel-2026",
+          "passage_sha256": "2930cd2eb88333327d6087052e78fb21b8392878519d55c5d712628f94ce284c"
+        },
+        {
+          "source_id": "cdc-high-altitude-travel-2026",
+          "passage_sha256": "bdf70a6799e77047dbdf52ee1a03bc0073bc80186c1ed820bb9c8db6c78c530d"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "If immediate descent for high-altitude pulmonary edema is impossible, use available supplemental oxygen or portable hyperbaric treatment while arranging descent.",
+      "outcome": "supported",
+      "reason": "For a patient requiring descent when the route is temporarily impassable, both use available oxygen or a portable hyperbaric chamber. Read with the immediately preceding mild-HAPE option, this bridge does not oblige every stable mild patient on sustained oxygen to transfer.",
+      "id": "delayed-descent",
+      "sources": [
+        {
+          "source_id": "cdc-high-altitude-travel-2026",
+          "passage_sha256": "9c30cd6dce731d41270423f1252142edf0899dbfdbe4d471bfdf408c0a069390"
+        },
+        {
+          "source_id": "cdc-high-altitude-travel-2026",
+          "passage_sha256": "2930cd2eb88333327d6087052e78fb21b8392878519d55c5d712628f94ce284c"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "CDC gives a hospital or altitude clinic as an example of access to sustained oxygen therapy. Estimate how long the available oxygen can last at the patient’s actual requirement. Enough gas for the transfer could fall well short of the course described for treatment at camp.",
+      "outcome": "supported",
+      "reason": "A short transport cylinder cannot stand in for a multi-day supply for a patient treated at the same elevation. A hospital or altitude clinic is an example of access, and neither wording makes a facility or a particular cylinder count an absolute requirement.",
+      "id": "oxygen-duration-and-setting",
+      "sources": [
+        {
+          "source_id": "cdc-high-altitude-travel-2026",
+          "passage_sha256": "2930cd2eb88333327d6087052e78fb21b8392878519d55c5d712628f94ce284c"
+        },
+        {
+          "source_id": "cdc-high-altitude-travel-2026",
+          "passage_sha256": "34684a425e248eb586313c33619b5667b029e20c21609ae9988047b6a5338f1f"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Consider the older traveler who accurately administers insulin at home but relies on a companion to notice missed meals. If the group splits after lunch, the medical plan now has a new failure point. Agree who carries accessible medicine, how food and monitoring will remain available, and what to do when either is lost.",
+      "outcome": "supported",
+      "reason": "A traveler who relies on a companion at meals needs a workable way to reach medicine, food and monitoring when the group splits. This implements continuity guidance without giving an insulin-dosing rule. The altitude source specifically addresses monitoring during high-altitude travel.",
+      "id": "diabetes-and-companion",
+      "sources": [
+        {
+          "source_id": "cdc-travel-chronic-2026",
+          "passage_sha256": "be077a84d57dab110444411a753d70e50e2f27d63594bbd1b06f8361292aa42f"
+        },
+        {
+          "source_id": "cdc-travel-chronic-2026",
+          "passage_sha256": "974c021d8b68a6e0a01f0f8318f38412d3860256366f6d12ceeb24cf4046bbbf"
+        },
+        {
+          "source_id": "cdc-high-altitude-travel-2026",
+          "passage_sha256": "4a5d41cb27d777659aad0fab50772b15f1d4c9fc6c7b7c733c388581be525ef2"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For a traveler with cognitive impairment, defer travel for paranoia, delusions, aggression or disinhibition.",
+      "outcome": "supported",
+      "reason": "Both defer ordinary travel if a cognitively impaired traveler has paranoia, delusions, aggression or disinhibition. Stable mild impairment alone does not trigger this behavioral rule. The table footnote provides for medically necessary transport.",
+      "id": "behavioral-deferral",
+      "sources": [
+        {
+          "source_id": "cdc-travel-chronic-2026",
+          "passage_sha256": "ee462ae8bdc44a21d6eccedde8e0b21184ef041decef9a8aee9aeacf971a2050"
+        },
+        {
+          "source_id": "cdc-travel-chronic-2026",
+          "passage_sha256": "c7f704fe185c54f9d7445a3c48b9bfa459e8eced30c56a07b06bd4f5b66190c0"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For neurodegenerative impairment, defer until stable and cleared by the treating physician.",
+      "outcome": "supported",
+      "reason": "Both defer a planned trip for neurodegenerative impairment until the traveler is stable to travel and their treating physician clears them. Stability alone does not suffice. Medically necessary transfer is addressed separately.",
+      "id": "neurodegenerative-deferral",
+      "sources": [
+        {
+          "source_id": "cdc-travel-chronic-2026",
+          "passage_sha256": "94acfa34d484a42f30fff3e2f78a234240fe639aa3f84ed8591beb904500684d"
+        },
+        {
+          "source_id": "cdc-travel-chronic-2026",
+          "passage_sha256": "c7f704fe185c54f9d7445a3c48b9bfa459e8eced30c56a07b06bd4f5b66190c0"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Deferral applies to the planned trip. If travel is medically necessary to obtain treatment elsewhere, coordinate the transfer with an accredited medical transport service and have that service facilitate it.",
+      "outcome": "supported",
+      "reason": "A patient deferred from recreational travel who must travel to receive treatment can still transfer. The medical transport service must be accredited and both coordinate with the team and facilitate transport. Booking a routine trip after a telephone consultation would miss the facilitation requirement.",
+      "id": "medically-necessary-transfer",
+      "sources": [
+        {
+          "source_id": "cdc-travel-chronic-2026",
+          "passage_sha256": "c7f704fe185c54f9d7445a3c48b9bfa459e8eced30c56a07b06bd4f5b66190c0"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For an otherwise stable traveler with mild or moderate impairment, consider whether a familiar companion is needed throughout transport and activities. Abrupt departure times, poor sleep and unfamiliar surroundings can disrupt that arrangement. Preserve a means to identify and contact the group and a plan for confusion or separation.",
+      "outcome": "supported",
+      "reason": "For otherwise stable mild or moderate impairment, both plan for wandering and confusion and consider accompaniment throughout transport and activities. Neither makes a companion mandatory for everyone. The group contact plan is a practical implementation.",
+      "id": "cognitive-companion",
+      "sources": [
+        {
+          "source_id": "cdc-travel-chronic-2026",
+          "passage_sha256": "ae97dd74d15d30c8dba97e33dbd5515fef6ba6be4a23a3c696f572e60a0c15e3"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Two participants report fatigue after an uphill section. One describes their usual exertional limitation and recovers fully at the planned rest stop. The other describes a new change, fails to recover at rest and has worsening breathlessness despite their usual treatment. Review associated symptoms, baseline, recent medicines and available observations. In the second case, initiate the individual emergency plan and seek urgent medical care. Record what changed, what treatment was used, the response and what resources remain. That information helps the receiving clinician distinguish a familiar chronic limitation from acute deterioration.",
+      "outcome": "supported",
+      "reason": "New worsening breathlessness despite rest and usual treatment warrants the emergency plan and urgent attention. The first participant recovers to baseline. Both approaches distinguish an exacerbation from usual limitation. The chapter does not diagnose HAPE solely from an uphill walk or delay a needed descent for documentation.",
+      "id": "progressive-dyspnea",
+      "sources": [
+        {
+          "source_id": "cdc-travel-chronic-2026",
+          "passage_sha256": "0e93aa61749edf639605960533840e98ed5943fa63e54007f4a20ab1b4546f84"
+        },
+        {
+          "source_id": "cdc-travel-chronic-2026",
+          "passage_sha256": "974c021d8b68a6e0a01f0f8318f38412d3860256366f6d12ceeb24cf4046bbbf"
+        },
+        {
+          "source_id": "cdc-high-altitude-travel-2026",
+          "passage_sha256": "3f33b5ab3e2a863119584a38d2204afced093352492d26356fcf998b66c98c74"
+        },
+        {
+          "source_id": "wem-guide-v5-participant-assessment",
+          "passage_sha256": "0d34035dbcf2b6bfada6c48aa94fa38bf90b8da3d36a9a89309a85f53a26877a"
+        }
+      ]
+    }
+  ]
+}

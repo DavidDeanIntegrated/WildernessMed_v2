@@ -1,0 +1,21 @@
+{
+  "cost_usd": 0,
+  "criteria_evaluation": null,
+  "critical_errors": [],
+  "deterministic_overrides": [],
+  "guideline_currency_verified": true,
+  "issues": [],
+  "major_errors": [],
+  "minor_errors": [],
+  "model": "session reviewer",
+  "numeric_claims_verified": true,
+  "provider": "codex-session",
+  "publication_allowed": true,
+  "references_verified": true,
+  "request": "c60fa718e0281779326b9a2e102613468fb51fa6449d52f00e5194dc29769ebd",
+  "response_sha256": "9b110950a9c98a892fd58a2329d3a60b2e22ee8b4d76133dbeedf5d3ffebe5d9",
+  "reviewer": "codex-sealed-v8-primary-1",
+  "topic_id": "older-adults-chronic",
+  "verdict": "pass",
+  "verification_matrix": null
+}

@@ -1,0 +1,15 @@
+{
+  "binding_kind": "direct_evaluation",
+  "candidate_bytes_sha256": "af8ba164582ddc7ce8f2e1811a905bbf58699e92acfd43744d0a6e012681ab9f",
+  "candidate_identity_sha256": "b7b2205a9dd348a80129acc19ede5de2a4e2bc93da47b6a34baa73a5b43c8d18",
+  "evaluation_input_sha256": "071f74a3f004d345dc05ad563738be6cb589f2362f20d85e8e3486af6f031a52",
+  "evaluation_run": "codex-local/c60fa718e0281779326b9a2e102613468fb51fa6449d52f00e5194dc29769ebd/9b110950a9c98a892fd58a2329d3a60b2e22ee8b4d76133dbeedf5d3ffebe5d9/3c3fc7f9e0ed4d5dda1044b63862d11b7b726314d7f2e895d6bdc7d4f008af10",
+  "evidence_packet_sha256": "74af0dba8a57a26d565b41e5e20476afa4f00cfa6c0e38cd0569a5619efe24b6",
+  "record": "verification pair binding",
+  "schema_version": 2,
+  "source_binding_sha256": null,
+  "source_verification_sha256": null,
+  "topic_id": "older-adults-chronic",
+  "verification_context_id": null,
+  "verification_sha256": "341fd69906c10908f45e8859e3aa0f98637cfb233ba0d46535879de9f63e6487"
+}
