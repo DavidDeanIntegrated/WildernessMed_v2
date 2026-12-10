@@ -1,0 +1,21 @@
+{
+  "cost_usd": 0,
+  "criteria_evaluation": null,
+  "critical_errors": [],
+  "deterministic_overrides": [],
+  "guideline_currency_verified": true,
+  "issues": [],
+  "major_errors": [],
+  "minor_errors": [],
+  "model": "session reviewer",
+  "numeric_claims_verified": true,
+  "provider": "codex-session",
+  "publication_allowed": true,
+  "references_verified": true,
+  "request": "d6b14359a48983b9007952e9ca9b0b99d09b6d44fc8222ae2605037bdabc022f",
+  "response_sha256": "26309c8a7a9c1af9d2aebc71af42fa71b8f403b22633afb3c976ac3110f13744",
+  "reviewer": "codex-comms8-primary-independent",
+  "topic_id": "comms-telemedicine",
+  "verdict": "pass",
+  "verification_matrix": null
+}

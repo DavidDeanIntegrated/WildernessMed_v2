@@ -1,0 +1,15 @@
+{
+  "binding_kind": "direct_evaluation",
+  "candidate_bytes_sha256": "c33542df385185dd0d84f959aef6e64ff6c010466830d7d91d42f6116c96e55f",
+  "candidate_identity_sha256": "7c05f54ba3dce56a5ca1acd5e038d9e28758752c75613286f3162a1d2e9c5ce3",
+  "evaluation_input_sha256": "259c3716d5c43d614b5e2ef29e44ebf6d202e3ac70cf1bc1f10edec948e2c2a3",
+  "evaluation_run": "codex-local/d6b14359a48983b9007952e9ca9b0b99d09b6d44fc8222ae2605037bdabc022f/26309c8a7a9c1af9d2aebc71af42fa71b8f403b22633afb3c976ac3110f13744/c2631f2a8cca6fd45afa600454138588f75e8b2883897d658cc6c1870f49e7fe",
+  "evidence_packet_sha256": "840f55005576342fd4a5f80d83c68ce641cb89396b99c976078031adbb0cd389",
+  "record": "verification pair binding",
+  "schema_version": 2,
+  "source_binding_sha256": null,
+  "source_verification_sha256": null,
+  "topic_id": "comms-telemedicine",
+  "verification_context_id": null,
+  "verification_sha256": "ac4eae5290ff6d57a4349ace9a0fbb06d727bf841ac1b6dd8a6b32db66540e1b"
+}

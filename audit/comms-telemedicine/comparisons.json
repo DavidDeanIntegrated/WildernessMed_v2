@@ -1,0 +1,998 @@
+{
+  "request": "d6b14359a48983b9007952e9ca9b0b99d09b6d44fc8222ae2605037bdabc022f",
+  "reading": "9809684c22806a822e44bea65e43558b2ec1d206e2ccdb117bf8efd86abae454",
+  "primary_response_sha256": "26309c8a7a9c1af9d2aebc71af42fa71b8f403b22633afb3c976ac3110f13744",
+  "instruction_response_sha256": "c2631f2a8cca6fd45afa600454138588f75e8b2883897d658cc6c1870f49e7fe",
+  "writer": "Codex author for second edition comms-telemedicine",
+  "primary_reader": "codex-comms8-primary-independent",
+  "independent_reader": "codex-independent-24c95688-bd6b-48b8-9aa3-46b537095e2a",
+  "frozen_file_sha256": {
+    "candidate.md": "c33542df385185dd0d84f959aef6e64ff6c010466830d7d91d42f6116c96e55f",
+    "corpus.txt": "95d2e44b7a9cd886ba6e6b92fc95b6c8906e7c8f67917b2cc3e328d92d827783",
+    "input.md": "259c3716d5c43d614b5e2ef29e44ebf6d202e3ac70cf1bc1f10edec948e2c2a3",
+    "instructions.md": "f2060243905a027808d31d22d5d9e2cac2dd3f8ad005c34850a6274200ab527c",
+    "packet.json": "840f55005576342fd4a5f80d83c68ce641cb89396b99c976078031adbb0cd389",
+    "response-schema.json": "33014aec539dd53b86af397c0c8c48aec38449ea9bb06bc2b98dd289c0351c65",
+    "review.json": "95b55e98892554cfaa9dd502b2c5dc3fb69b143bcca3b85c5131aabe3116077c"
+  },
+  "sections_examined": [
+    "S01",
+    "S02",
+    "S03",
+    "S04",
+    "S05",
+    "S06",
+    "S07"
+  ],
+  "primary": [
+    {
+      "candidate_quote": "    - text: Where possible, establish and test outside medical contact before departure.\n        Plan care for separated parties and brief them on applicable emergency protocols.",
+      "outcome": "supported",
+      "reason": "Current Faculty guidance, Medical planning p. 9, qualifies advance testing by feasibility and separately plans for an absent lead medic. Lines immediately following call for independent emergency algorithms and team briefing. Separation still needs a care plan when an external test is impossible.",
+      "section": "S01",
+      "challenge": "C01 status and E01 scope: is testing mandatory? What if the lead medic is elsewhere?",
+      "sources": [
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "bc48b905f5fa01708f8427c42e8133148dd708582c9673198a65d1895b4f7394"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: SAR teams should establish both policies and a means of real-time, two-way\n        contact with the medical director or designee. Online control is on scene\n        or by direct voice.",
+      "outcome": "supported",
+      "reason": "WMS guideline, Online medical control, gives a strong recommendation on low-quality evidence for both. The accompanying definition permits on-scene direction or direct voice from the director or designee. A written policy alone is insufficient, and the recommendation does not promise a connection on every response.",
+      "section": "S01",
+      "challenge": "C02 status and E01: would a policy without a working means of contact satisfy WMS?",
+      "sources": [
+        {
+          "source_id": "doi-10-1177-10806032241249126",
+          "passage_sha256": "d4c91db9a416d690d55a88a53f0f420e8d3887ea18dc474a98e4a273501d38da"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: When local emergency care is needed, activate the local emergency pathway.\n        Access to a remote clinician by phone, text or email cannot replace it.",
+      "outcome": "supported",
+      "reason": "CDC Yellow Book, Emergency resources, instructs pre-travel clinicians to make this limitation clear. Once emergency care is indicated, a remote reply does not discharge that need. The chapter applies the counseling principle without creating a diagnostic threshold.",
+      "section": "S01",
+      "challenge": "C03 status and E02: could availability of a remote physician justify deferring local emergency care?",
+      "sources": [
+        {
+          "source_id": "cdc-adventure-travel-2026",
+          "passage_sha256": "2a9e6b2991285730f25c1c51d6371f81f8b92e405064f004f127ae560fcb57c9"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: Activate a distress beacon only for grave and imminent danger. On a return-link-equipped\n        unit a positive indication confirms location and forwarding of the alert,\n        not rescue launch or arrival.",
+      "outcome": "supported",
+      "reason": "NOAA program FAQ, How do I test my emergency beacon?, reserves live activation for grave and imminent danger. Its Return Link Service entry limits a positive indication to receipt, localization and forwarding. Both elements appear in E02.",
+      "section": "S01",
+      "challenge": "C04 status and E02: distinguish a grave, imminent emergency from a routine request.",
+      "sources": [
+        {
+          "source_id": "noaa-sarsat-beacon-faq",
+          "passage_sha256": "03e74a5cffa7b2a73a145a2085a7bb43ac5890995605d5bfbc86526edf2e2763"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: For an unclear transmission, ask for the missing part again. Speak clearly\n        and keep the message concise. Assume other people can hear radio traffic.",
+      "outcome": "supported",
+      "reason": "WEM guide p. 155 calls for the uncertain portion again. Page 154 instructs users to speak clearly, be brief and assume listeners. All three instructions are practical radio guidance; none guarantees recipient agreement.",
+      "section": "S01",
+      "challenge": "C05 status and E03: could poor intelligibility be treated as an acknowledgment?",
+      "sources": [
+        {
+          "source_id": "wem-guide-v5-comms",
+          "passage_sha256": "b6e8685451022363ef1709843bfa295e45d24c2d8970157c9c10a492e5059d3e"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: If radio contact fails, options include checking the channel, checking\n        radio power or moving for a better signal where safe. Cold reduces battery\n        life; carry fully charged spares.",
+      "outcome": "supported",
+      "reason": "WEM guide p. 153 gives alternatives and warns about cold and charged spares. A lone carer can check power or channel in place. The safety qualification preserves those options. No quantitative battery life or retry interval is asserted.",
+      "section": "S01",
+      "challenge": "C06 status and E03: is movement mandatory when a message goes unanswered?",
+      "sources": [
+        {
+          "source_id": "wem-guide-v5-comms",
+          "passage_sha256": "b26555d5b039bba2be1a5ee75939063efe4733f73133a08490e96469b1260544"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "**Before separation.** Where possible, establish and test outside medical contact before departure. Plan care for separated parties and brief them on applicable emergency protocols. [@fphc-wilderness-medical-provision-2019]",
+      "outcome": "supported",
+      "reason": "Faculty Medical planning p. 9 explicitly plans for independent care across camps and briefs teams about emergency treatments. The card retains this even when advance testing cannot be arranged.",
+      "section": "S02",
+      "challenge": "Could using the field card alone leave separated members dependent on a live link?",
+      "sources": [
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "57c85562d982d1d2376e7ec08ed40e6b65c3cfe76c19a1e4a834e36e47407256"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "SAR teams should establish both policies and a means of real-time, two-way contact with the medical director or designee. Online control is on scene or by direct voice. [@doi-10-1177-10806032241249126]",
+      "outcome": "supported",
+      "reason": "WMS Online medical control specifies who directs whom and how, with a separate recommendation for policies and a means of contact. The card designates the director or designee and the channel. A text received later does not establish that exchange.",
+      "section": "S02",
+      "challenge": "Could a reply from any physician or a queued text count as online control?",
+      "sources": [
+        {
+          "source_id": "doi-10-1177-10806032241249126",
+          "passage_sha256": "a5d0626e7a498426346696955f0bbf219c2e0678948685c72d7e6ff33ad2202c"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "**Time-critical help.** When local emergency care is needed, activate the local emergency pathway. Access to a remote clinician by phone, text or email cannot replace it. [@cdc-adventure-travel-2026]",
+      "outcome": "supported",
+      "reason": "CDC Emergency resources explicitly separates remote advice from local emergency care. The conditional wording activates emergency care when needed and does not exclude consultation in parallel.",
+      "section": "S02",
+      "challenge": "Check whether the stand-alone card asks the team to await a reply.",
+      "sources": [
+        {
+          "source_id": "cdc-adventure-travel-2026",
+          "passage_sha256": "51ed29711b84b9c9e51ac8c63843c5c7af4b8c4b5cc055afe8b48d97beb957b5"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Activate a distress beacon only for grave and imminent danger. On a return-link-equipped unit a positive indication confirms location and forwarding of the alert, not rescue launch or arrival. [@noaa-sarsat-beacon-faq]",
+      "outcome": "supported",
+      "reason": "NOAA FAQ, Return Link Service, scopes the acknowledgment to equipped beacons, localization and routing. A party seeing the light continues care without assuming a departure or an arrival time. NOAA also limits live activation to grave and imminent danger.",
+      "section": "S02",
+      "challenge": "Compare a positive indication to a confirmed rescue launch.",
+      "sources": [
+        {
+          "source_id": "noaa-sarsat-beacon-faq",
+          "passage_sha256": "ee4d925356168202abe6efb7762d15b82758a7b0238a56b19c57734412588ef0"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "**Unclear or absent reply.** For an unclear transmission, ask for the missing part again. Speak clearly and keep the message concise. Assume other people can hear radio traffic. [@wem-guide-v5-comms] If radio contact fails, options include checking the channel, checking radio power or moving for a better signal where safe. Cold reduces battery life; carry fully charged spares. [@wem-guide-v5-comms]",
+      "outcome": "supported",
+      "reason": "WEM guide pp. 153–155 distinguishes asking for the missing traffic from troubleshooting an unanswered call. Concision and presumed listeners apply in either case. Options for absent replies allow a safe alternative to relocation. Each action also appears in E03.",
+      "section": "S02",
+      "challenge": "Does the stand-alone radio card preserve clarity and privacy and distinguish unclear from absent traffic?",
+      "sources": [
+        {
+          "source_id": "wem-guide-v5-comms",
+          "passage_sha256": "fa32edad90bfc2485a7db602f72815b6cbadd7a07ac5503ded82ee67f42fec6d"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "A sick participant may need advice about treatment, a rescue team to reach the site, and a receiving facility willing to take a handover. A message to the expedition doctor can answer the first question while leaving the second and third unanswered. The medical plan should identify the service responsible for dispatch, the clinician available for advice and the route for transferring care. Record the contact details in a form usable away from mobile coverage. For a request whose loss would change care or rescue, the team can agree who must answer and when to retry. A routine announcement may call for no response. [@fphc-wilderness-medical-provision-2019] [@cdc-adventure-travel-2026]",
+      "outcome": "supported",
+      "reason": "CDC Emergency resources distinguishes rescue resources, local facilities and remote advice. The Faculty Medical planning and governance sections identify evacuation routes and specialist contact responsibility. An acknowledged medical question alone leaves the rescue request outstanding. The suggested retry arrangement is locally chosen with no universal deadline.",
+      "section": "S03",
+      "challenge": "What if the expedition physician answers but dispatch has not been contacted?",
+      "sources": [
+        {
+          "source_id": "cdc-adventure-travel-2026",
+          "passage_sha256": "58b3364bf41a4902e3a3790aa5670fa668a341f82613e5ee6fde2b8ab6d3b5fc"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For an organized SAR team, online medical control means direction from the team’s medical director or designee to the out-of-hospital clinician, either on scene or through direct voice communication, generally during an emergency. WMS strongly recommends both clear policies and an established means of contact, on low-quality evidence. The link should accommodate a description of patient status, a clinician’s concern and the communication and implementation of orders. An expedition friend offering an opinion, a call handler acknowledging location and a specialist reviewing a photograph may each be helpful. Their assistance does not in itself establish that relationship. Clarify who has clinical authority and what local protocols permit before deployment. [@doi-10-1177-10806032241249126]",
+      "outcome": "supported",
+      "reason": "WMS distinguishes an established mechanism from connectivity on every call. Its definition and graded recommendation in Online medical control support the SAR-specific authority, voice or on-scene direction, two-way content and stated evidence strength. A specialist may be the designee, but image review alone does not constitute the relationship.",
+      "section": "S03",
+      "challenge": "Does WMS guarantee voice access, require an outside specialist for all emergencies, or grant dispatchers medical authority?",
+      "sources": [
+        {
+          "source_id": "doi-10-1177-10806032241249126",
+          "passage_sha256": "812e47502a4d1b9e05cde8292baa9c2440917759151d4b48d71d4f5ae4508226"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Where feasible test the external link and rehearse the communication plan using the expedition devices. The Faculty recommends arranging for a colleague at home with expedition experience to coordinate requests for help. Briefing a particular medic in advance is an option. [@fphc-wilderness-medical-provision-2019]",
+      "outcome": "supported",
+      "reason": "Faculty Telemedicine p. 14 says teams should have an expedition-experienced home colleague to coordinate requests. Only some prebrief an expedition medic. The text preserves that difference and presents rota or missed-call arrangements as conditional local choices.",
+      "section": "S04",
+      "challenge": "Compare the force of the home contact and the advance briefing of a particular medic.",
+      "sources": [
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "f17a6b6c169b65fc64928352f6a1a43dfa925bcbe4938d5ff81d22042dfda418"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Practice internal radio checks and plan for an unavailable outside link. If the expedition adopts scheduled check-ins, its plan can identify who expects them after hours, who holds the itinerary and how a missed contact will be handled. Include the constraints of host-country permission for the devices. Plan how separated parties will obtain medical help. Copies of a contact plan and selected protocols with their kits are options where the circumstances warrant them. Use the rehearsal to find a specific failure, such as a base number that answers only during office hours or a spare battery that fits a different handset. [@fphc-wilderness-medical-provision-2019] [@wem-guide-v5-comms]",
+      "outcome": "supported",
+      "reason": "WEM p. 153 recommends repeated radio checks and warns about power and coverage. The adjacent Faculty Medical planning passage also considers split parties and optional kit algorithms. These support identifying a concrete weakness in a rehearsal. The examples set no fixed check-in interval.",
+      "section": "S04",
+      "challenge": "Would a field function test or an outside contact test alone establish the backup plan?",
+      "sources": [
+        {
+          "source_id": "wem-guide-v5-comms",
+          "passage_sha256": "8d1169e74ce2fb42bc6cf68b0b1df2636df49c8e14198cea9eae45f355df4214"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "A working mobile phone at the trailhead documents coverage at that location. The next drainage may be different. A handheld radio can connect team members while providing no direct route to dispatch. A satellite voice link can support a case discussion. A beacon is a distress alert with a defined routing system. Some satellite messengers support two-way text through a commercial service. Determine the functions and service conditions of the particular device before relying on any one of these. Plan for failure shared by several devices, especially a depleted power supply or the whole kit being carried by a party now separated. [@fphc-wilderness-medical-provision-2019] [@noaa-sarsat-beacon-faq] [@wem-guide-v5-comms]",
+      "outcome": "supported",
+      "reason": "Faculty Telemedicine distinguishes remote case discussion, images and rescue alerting, and explicitly anticipates technology failure. WEM p. 157 lists commercial messenger options and variable satellite coverage. Checking the particular service before reliance avoids implying all devices offer two-way clinical contact.",
+      "section": "S04",
+      "challenge": "Would receiving a trailhead call prove cross-valley coverage or convert a satellite distress alert into a voice conversation?",
+      "sources": [
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "00c71ad4cf28e1bc4e073e2abcee57a9040c1438667158b64014117755ae33d0"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Keep US-coded distress beacon registration current.",
+      "outcome": "supported",
+      "reason": "NOAA registration FAQ directs updates on changes. The chapter limits registration authority to US-coded units without treating NOAA as the registry for every country.",
+      "section": "S04",
+      "challenge": "C09 status: what if ownership or other registered information changes?",
+      "sources": [
+        {
+          "source_id": "noaa-sarsat-beacon-faq",
+          "passage_sha256": "04028387a73a98c7866b92aa30e650b0c5a342be27c48da17e396bff25a2ee12"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For testing, follow manufacturer instructions for the beacon self-test or use an authorized dealer or test facility. Never activate a live alert for practice.",
+      "outcome": "supported",
+      "reason": "NOAA How do I test my emergency beacon? authorizes the designated self-test with manufacturer instructions or an authorized dealer or facility. A live practice activation is excluded.",
+      "section": "S04",
+      "challenge": "C09 status: compare an owner rehearsing with a self-test against live activation.",
+      "sources": [
+        {
+          "source_id": "noaa-sarsat-beacon-faq",
+          "passage_sha256": "2b3ed00b7de76069da964b01f8c04b03c244f1268584731357c3dd7ef60a1143"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For accidental beacon activation, promptly contact the appropriate rescue coordination center. If direct contact fails, use any available means to notify the authorities and request cancellation.",
+      "outcome": "supported",
+      "reason": "NOAA accidental activation FAQ first calls for contact with the appropriate center, then authorizes any available means for cancellation. The text calls for prompt notice and retains the fallback.",
+      "section": "S04",
+      "challenge": "C08 status: if the appropriate coordination center cannot be reached directly, is the party left waiting?",
+      "sources": [
+        {
+          "source_id": "noaa-sarsat-beacon-faq",
+          "passage_sha256": "4b766b6dd744b3e901a3b3e0db75a36a724fd5b4dc0d3b248ddfcb57164a2159"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "A successful self-test before travel and a positive return-link indication on an equipped beacon after a real activation answer different questions. Neither gives a transport time. Protect the patient, continue assessment and plan for a prolonged wait consistent with local protocols. [@noaa-sarsat-beacon-faq] [@fphc-wilderness-medical-provision-2019]",
+      "outcome": "supported",
+      "reason": "NOAA Return Link Service confirms forwarding, not launch. The Faculty describes care during delay and the local medical plan. Continuing assessment under that plan is appropriate with either device indication.",
+      "section": "S04",
+      "challenge": "Can a successful test or positive return link establish transport time?",
+      "sources": [
+        {
+          "source_id": "noaa-sarsat-beacon-faq",
+          "passage_sha256": "ee4d925356168202abe6efb7762d15b82758a7b0238a56b19c57734412588ef0"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "The dispatcher's questions and the team's agreed emergency procedure determine the exchange. Consider two callers on the same net. One can see the injured climber; the other is looking at a map in base camp. Naming the observer helps the dispatcher clarify whether a reported position belongs to the patient or to a relay station. A short, intelligible answer leaves room for a follow-up question before the signal is lost. For long traffic write down the details. A receiving agency might require readback of coordinates under its own procedure. If part of a transmission is unclear, ask for that part again. A transposed coordinate can send a competent team to the wrong valley. [@wem-guide-v5-comms] [@fphc-wilderness-medical-provision-2019]",
+      "outcome": "supported",
+      "reason": "WEM voice procedure p. 155 supports targeted repetition; its terms include grid and relay through, while p. 154 calls for writing long messages. Distinguishing a relay from an observer is an application. Formal coordinate readback is conditional on the receiving agency rather than attributed to WEM as universal.",
+      "section": "S05",
+      "challenge": "Must all coordinates be formally read back regardless of dispatch procedure? What if the apparent observer is actually a relay?",
+      "sources": [
+        {
+          "source_id": "wem-guide-v5-comms",
+          "passage_sha256": "50ef21b4abaa5be0eb9ef8dd3da0dd9e60fe5a4ebf2ae0d895b593eed48fc3c9"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For a trauma handover, one option is ATMIST: age, time, mechanism, injuries, signs and treatment. Write down long transmissions. [@wem-guide-v5-comms]",
+      "outcome": "supported",
+      "reason": "WEM p. 157 gives ATMIST as one option and uses mechanism of injury; p. 154 advises writing long messages. Applying it to trauma does not force isolated illness into an injury mnemonic. The locally agreed format and illustrative illness or mixed histories retain flexibility.",
+      "section": "S05",
+      "challenge": "C07 status: compare trauma, isolated illness and combined illness and injury.",
+      "sources": [
+        {
+          "source_id": "wem-guide-v5-comms",
+          "passage_sha256": "f97c02badb1f14c2e88562bfb63b9efa227a91f82a3dce39a81bf24a43a9049d"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For illness, use the locally agreed handover format. For example, onset and exposures may be useful, and a mixed illness and injury needs both histories. For a consultation about a changing patient, useful details might include the observed trend, what has been done, how the patient responded, the clinician’s question, and the care the field team can deliver. A specialist advising from an urban department may otherwise assume that an investigation, infusion or immediate transfer is available. Documentation follows the local service’s policy. For example, a record could distinguish the advice received from the treatment the team could deliver. [@doi-10-1177-10806032241249126] [@fphc-wilderness-medical-provision-2019]",
+      "outcome": "supported",
+      "reason": "WMS Online medical control identifies patient status, concerns and implementation of orders; Quality management calls for documentation standards. Faculty communication competencies cover effective handover. Trend, prior response and local capabilities are examples for achieving those aims. No particular intervention, investigation or records template is prescribed.",
+      "section": "S05",
+      "challenge": "Does a consult request need an inflexible checklist or the equipment available in an urban service?",
+      "sources": [
+        {
+          "source_id": "doi-10-1177-10806032241249126",
+          "passage_sha256": "e12791b5e477885204e7b638acf7e2010c62a18af2ceafcb95f9318a359606d2"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "The Faculty gives sending an image to a specialist as an example of outside support. A photograph alongside the history may help a remote clinician assess urgency or advise a team already providing care. [@fphc-wilderness-medical-provision-2019]",
+      "outcome": "supported",
+      "reason": "Faculty Medical planning p. 9 permits image-supported expert management. Its example does not assign urgency from a photograph. The text supplies accompanying observations and preserves activation of local care independently of the availability of a consultant.",
+      "section": "S06",
+      "challenge": "Does a photograph establish an examination sufficient to decide that urgent care can wait?",
+      "sources": [
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "088c73712120eeff786c61c87a83a7a6f382369ba759f577a989d897a0191d5b"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "When local emergency care is indicated, activate it and provide immediate care. [@cdc-adventure-travel-2026] If remote advice is clinically needed or called for by local protocol, it can be sought in parallel when feasible.",
+      "outcome": "supported",
+      "reason": "CDC Emergency resources requires recognizing the limits of remote advice. An available second communicator may seek indicated advice in parallel; a lone medic still initiates and provides local emergency care. Neither an obligatory specialist call nor waiting for a photo response is introduced.",
+      "section": "S06",
+      "challenge": "Compare a patient needing local care when a second person can place a consultation call with one who has only a lone medic.",
+      "sources": [
+        {
+          "source_id": "cdc-adventure-travel-2026",
+          "passage_sha256": "51ed29711b84b9c9e51ac8c63843c5c7af4b8c4b5cc055afe8b48d97beb957b5"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "When the timing or trend matters, the team can include when an observation was made and discuss when another update would change care. Choose the approved channel and limit identifiable details to what the recipient needs. An open radio net offers little privacy. Prefer a written record that distinguishes what was transmitted, what the receiver acknowledged and what was done. [@wem-guide-v5-comms] [@fphc-wilderness-medical-provision-2019] [@doi-10-1177-10806032241249126]",
+      "outcome": "supported",
+      "reason": "Faculty governance p. 10 addresses agreed security and standardized records. WEM p. 154 warns that others may be listening and WMS Quality management calls for care documentation. The wording applies these principles to disclosures and distinguishes the message, its acknowledgment and actual treatment.",
+      "section": "S06",
+      "challenge": "Do confidentiality, acknowledgment and documentation examples impose a particular technology or template?",
+      "sources": [
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "038f84dd5e2cb20ed4c39cb804998f02bde024961fddb7fe709523a00bc95494"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "**One message, two patients.** Suppose the medic has assessed a foot complaint under the clinical plan, determined urgent local care is unnecessary, and made arrangements for reassessment. With consent a photo can add detail to a nonurgent consultation. The fact that a problem is localized does not itself justify waiting. A patient whose alertness and breathing are worsening needs the local emergency response and the immediate care the team is trained and authorized to provide. If specialist input is clinically indicated or called for by the local protocol, a second team member could seek it while emergency care proceeds. An outgoing photo, a queued text or an equipped beacon displaying a positive return-link indication does not establish a live clinical conversation. [@cdc-adventure-travel-2026] [@noaa-sarsat-beacon-faq] [@doi-10-1177-10806032241249126]",
+      "outcome": "supported",
+      "reason": "CDC Emergency resources distinguishes remote consultation from needed local emergency care. The first scenario explicitly requires a clinical assessment and planned reassessment. Localization alone does not license delay. In the second, urgent care proceeds while a second person may seek indicated or protocol-directed specialist advice.",
+      "section": "S06",
+      "challenge": "Compare an assessed, nonurgent foot complaint with deterioration in breathing and alertness.",
+      "sources": [
+        {
+          "source_id": "cdc-adventure-travel-2026",
+          "passage_sha256": "51ed29711b84b9c9e51ac8c63843c5c7af4b8c4b5cc055afe8b48d97beb957b5"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "An outgoing photo, a queued text or an equipped beacon displaying a positive return-link indication does not establish a live clinical conversation. [@cdc-adventure-travel-2026] [@noaa-sarsat-beacon-faq] [@doi-10-1177-10806032241249126]",
+      "outcome": "supported",
+      "reason": "NOAA Return Link Service defines a routed alert only. WMS separately defines online direction as on scene or direct voice, so the observed indicator is compatible with no clinical reply.",
+      "section": "S06",
+      "challenge": "Would a positive return link constitute the live specialist discussion in the example?",
+      "sources": [
+        {
+          "source_id": "noaa-sarsat-beacon-faq",
+          "passage_sha256": "768f41c2bc530b782106c2b282a513b18f31bec25619e3471cf1a4493ee23756"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "**Same patient, different connection.** A clear link allows the medic to report findings, repeat a medical order and confirm its execution. If the signal fails midway through an order, record which parts were heard and which were uncertain. Continue the applicable standing plan, use the locally agreed fallback when available and clarify the incomplete instruction before acting on it. Consider moving a communicator only when terrain and staffing allow safe care at the patient. At transfer, the locally agreed handover can capture changes since the last contact and any outstanding requests that still matter to the receiving clinician. The quality of the operation rests on what people heard and did, which can be audited even when connectivity cannot be guaranteed. [@doi-10-1177-10806032241249126] [@fphc-wilderness-medical-provision-2019] [@wem-guide-v5-comms]",
+      "outcome": "supported",
+      "reason": "WEM p. 155 instructs repetition of the unclear part; p. 153 allows alternative checks or relocation. Faculty p. 9 supports independent emergency plans and WMS covers implementation of clinical orders. The text keeps applicable care going, seeks clarification before executing the incomplete instruction and conditions movement on safe staffing and terrain.",
+      "section": "S06",
+      "challenge": "Same patient, complete versus interrupted order: must a clinician guess, stop the standing plan, or move away from the patient?",
+      "sources": [
+        {
+          "source_id": "wem-guide-v5-comms",
+          "passage_sha256": "b6e8685451022363ef1709843bfa295e45d24c2d8970157c9c10a492e5059d3e"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "At transfer, the locally agreed handover can capture changes since the last contact and any outstanding requests that still matter to the receiving clinician. The quality of the operation rests on what people heard and did, which can be audited even when connectivity cannot be guaranteed. [@doi-10-1177-10806032241249126] [@fphc-wilderness-medical-provision-2019] [@wem-guide-v5-comms]",
+      "outcome": "supported",
+      "reason": "WMS Quality management recommends documentation standards and medical director review. Faculty communication competencies cover effective transfer. Relaying new changes and unresolved requests is an application to handover; the chapter makes no comparative patient-outcome claim.",
+      "section": "S06",
+      "challenge": "Does improving the record imply connectivity is guaranteed or require a new treatment at transfer?",
+      "sources": [
+        {
+          "source_id": "doi-10-1177-10806032241249126",
+          "passage_sha256": "119e7907b9a3805b83d5cc025f3168e965335c44a8290a03b82ebdf95d480c41"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "- **doi-10-1177-10806032241249126** — Wilderness Medical Society Clinical Practice Guidelines for Medical Direction of Search and Rescue Teams - Christopher A. Davis, Cassie Lowry, Aaron Billin, Linda Laskowski-Jones, Alison Sheets, David Fifer, Seth C. Hawkins, 2024",
+      "outcome": "supported",
+      "reason": "The original is the Davis et al. WMS SAR medical direction guideline. All five body references resolve to their supplied originals. No entry in the sealed corpus establishes supersession of the cited advice. Administrative dates, page numbers and the field-card title carry no clinical numeric rule.",
+      "section": "S07",
+      "challenge": "Check title, issuer and currency of the authority used for SAR direction.",
+      "sources": [
+        {
+          "source_id": "doi-10-1177-10806032241249126",
+          "passage_sha256": "ddbdb9681e78dd5f6e7342a7d3f558e74d8cae083d64657f71f3dcabce4020d3"
+        }
+      ]
+    }
+  ],
+  "independent": [
+    {
+      "candidate_quote": "**Before separation.** Where possible, establish and test outside medical contact before departure. Plan care for separated parties and brief them on applicable emergency protocols. [@fphc-wilderness-medical-provision-2019]",
+      "outcome": "supported",
+      "reason": "For climbers at different camps, the Faculty anticipates independent use of emergency algorithms and briefing on emergency treatments. Both texts call for planning and briefing even if advance link testing proves infeasible.",
+      "id": "field-split",
+      "sources": [
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "a8753151b7295aeb1c0fefefb10c9bfce382409a06c9a541e414905883fae308"
+        },
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "7adbfa1685963c2aa1a0d4da3367f0cd8993bd14ecb7e1fdd037aaf3e12119a7"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "SAR teams should establish both policies and a means of real-time, two-way contact with the medical director or designee. Online control is on scene or by direct voice. [@doi-10-1177-10806032241249126]",
+      "outcome": "supported",
+      "reason": "A SAR team with radio hardware alone still needs policies for reaching the designated clinician. A text exchange alone does not meet the WMS definition of online control. The requirement concerns readiness even when connection fails on scene.",
+      "id": "field-control",
+      "sources": [
+        {
+          "source_id": "doi-10-1177-10806032241249126",
+          "passage_sha256": "217fb36247d3455e5bb03a7f8a6c506b80353b579ead976f9ff7266aa5f9cc44"
+        },
+        {
+          "source_id": "doi-10-1177-10806032241249126",
+          "passage_sha256": "f9a9f556f22dc5c2a19196fa97d096132115f9e8b2ab58e3509e6c2b4a453921"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "**Time-critical help.** When local emergency care is needed, activate the local emergency pathway. Access to a remote clinician by phone, text or email cannot replace it. [@cdc-adventure-travel-2026]",
+      "outcome": "supported",
+      "reason": "A traveler needing local emergency care initiates that response even if the home physician already answered. CDC permits remote advice alongside emergency care and does not designate a single local rescue channel.",
+      "id": "field-emergency",
+      "sources": [
+        {
+          "source_id": "cdc-adventure-travel-2026",
+          "passage_sha256": "2a9e6b2991285730f25c1c51d6371f81f8b92e405064f004f127ae560fcb57c9"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Activate a distress beacon only for grave and imminent danger. On a return-link-equipped unit a positive indication confirms location and forwarding of the alert, not rescue launch or arrival. [@noaa-sarsat-beacon-faq]",
+      "outcome": "supported",
+      "reason": "A missed routine check-in without grave and imminent danger does not justify live beacon activation. After a genuine alert an RLS indication verifies routing of that beacon’s located alert, without establishing dispatch or arrival.",
+      "id": "field-distress",
+      "sources": [
+        {
+          "source_id": "noaa-sarsat-beacon-faq",
+          "passage_sha256": "9860a86bdda140f6d0470faa6006fcfe1a8df8315e36a9527a5a53bc56a1dd48"
+        },
+        {
+          "source_id": "noaa-sarsat-beacon-faq",
+          "passage_sha256": "5117c876ceeb5b4669fcc6d00bc845d93d6d52f58fc65a000eaf9003e1b24112"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "**Unclear or absent reply.** For an unclear transmission, ask for the missing part again. Speak clearly and keep the message concise. Assume other people can hear radio traffic. [@wem-guide-v5-comms]",
+      "outcome": "supported",
+      "reason": "A partially heard location calls for a repeat of the unclear part. Clear brief speech on a potentially overheard net preserves the guide’s instructions.",
+      "id": "field-unclear",
+      "sources": [
+        {
+          "source_id": "wem-guide-v5-comms",
+          "passage_sha256": "a5d0b3c64f14cf896d57e6ee73b3bda531e3fc2e37abaf1ccab3d646bf7dc939"
+        },
+        {
+          "source_id": "wem-guide-v5-comms",
+          "passage_sha256": "664213cd2d805cfcd0bd782d63cb7ce11fd8071171e3a2c15f7294f833ef1df7"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "If radio contact fails, options include checking the channel, checking radio power or moving for a better signal where safe. Cold reduces battery life; carry fully charged spares. [@wem-guide-v5-comms]",
+      "outcome": "supported",
+      "reason": "With no reply on a cold ledge, a team can check channel or power without moving into danger. WEM gives alternatives and calls for fully charged spare batteries. The Faculty calls for dynamic assessment of scene and casualty safety.",
+      "id": "field-no-signal",
+      "sources": [
+        {
+          "source_id": "wem-guide-v5-comms",
+          "passage_sha256": "794e1c2432b849578a2ffaa75603c4f8c48d48dfeb28bea824b2b43fa57e5d65"
+        },
+        {
+          "source_id": "wem-guide-v5-comms",
+          "passage_sha256": "e27e7dfad3e6a2980d56a924f0cb7f2304112122d20a426f503135c6f9b9feb7"
+        },
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "267301e917032422879139bb9212b872d336d10fe9e8de472c76376cd94d4e8e"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "A sick participant may need advice about treatment, a rescue team to reach the site, and a receiving facility willing to take a handover. A message to the expedition doctor can answer the first question while leaving the second and third unanswered. The medical plan should identify the service responsible for dispatch, the clinician available for advice and the route for transferring care. Record the contact details in a form usable away from mobile coverage.",
+      "outcome": "supported",
+      "reason": "After a call to the home medic, dispatch and transfer still need arranging as applicable. The Faculty lists transport, clinical contacts, facilities and communications. CDC expects knowledge of local rescue resources. Recording these offline implements that planning without requiring three separate calls in every case.",
+      "id": "dispatch-planning",
+      "sources": [
+        {
+          "source_id": "cdc-adventure-travel-2026",
+          "passage_sha256": "58b3364bf41a4902e3a3790aa5670fa668a341f82613e5ee6fde2b8ab6d3b5fc"
+        },
+        {
+          "source_id": "cdc-adventure-travel-2026",
+          "passage_sha256": "2a9e6b2991285730f25c1c51d6371f81f8b92e405064f004f127ae560fcb57c9"
+        },
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "9bf8fbf86e260d7a9e64fd553bea81dec0d72d642fb9391247818c7784611a3e"
+        },
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "3c189781149f05d9f25480564a2e29e0d58d622210bf8a0da3bb2d25320b34c9"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For a request whose loss would change care or rescue, the team can agree who must answer and when to retry. A routine announcement may call for no response. [@fphc-wilderness-medical-provision-2019] [@cdc-adventure-travel-2026]",
+      "outcome": "supported",
+      "reason": "On an intermittent channel, anticipated replies and a retry plan can be agreed for a critical request. WEM distinguishes traffic that awaits a reply from traffic that does not. No fixed timeout or proof of receipt is prescribed.",
+      "id": "response-planning",
+      "sources": [
+        {
+          "source_id": "wem-guide-v5-comms",
+          "passage_sha256": "0101556aacfc45874471d90059f06d40dbb461c4a7b15daad9fe47c345f9dfb8"
+        },
+        {
+          "source_id": "wem-guide-v5-comms",
+          "passage_sha256": "a22a5b12b00653b8fd7ce1d088de493ce91201a7f73eeb635868dbd50e501c06"
+        },
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "24b5af20da33dfdddd0e91a0b9dbdb65dbac6a569e21ed48d236077e52ea265e"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For an organized SAR team, online medical control means direction from the team’s medical director or designee to the out-of-hospital clinician, either on scene or through direct voice communication, generally during an emergency. WMS strongly recommends both clear policies and an established means of contact, on low-quality evidence. The link should accommodate a description of patient status, a clinician’s concern and the communication and implementation of orders. An expedition friend offering an opinion, a call handler acknowledging location and a specialist reviewing a photograph may each be helpful. Their assistance does not in itself establish that relationship. Clarify who has clinical authority and what local protocols permit before deployment. [@doi-10-1177-10806032241249126]",
+      "outcome": "supported",
+      "reason": "For organized SAR, WMS specifies who can direct care, the on-scene or direct-voice setting, the two-way functions and a strong recommendation based on low-quality evidence. An unrelated specialist reading a photo has no automatic authority to issue a team order. Local delegation and protocols determine authority.",
+      "id": "control-authority",
+      "sources": [
+        {
+          "source_id": "doi-10-1177-10806032241249126",
+          "passage_sha256": "217fb36247d3455e5bb03a7f8a6c506b80353b579ead976f9ff7266aa5f9cc44"
+        },
+        {
+          "source_id": "doi-10-1177-10806032241249126",
+          "passage_sha256": "812ffe7a68db5841ea0de69ad7f4339397421f517c7f48caf94aea073b535cf2"
+        },
+        {
+          "source_id": "doi-10-1177-10806032241249126",
+          "passage_sha256": "f9a9f556f22dc5c2a19196fa97d096132115f9e8b2ab58e3509e6c2b4a453921"
+        },
+        {
+          "source_id": "doi-10-1177-10806032241249126",
+          "passage_sha256": "3720f9043286dcdb924a8b9717f6adf1fe65c4f1666bc1391d6b524befc1dd52"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Where feasible test the external link and rehearse the communication plan using the expedition devices. The Faculty recommends arranging for a colleague at home with expedition experience to coordinate requests for help. Briefing a particular medic in advance is an option. [@fphc-wilderness-medical-provision-2019]",
+      "outcome": "supported",
+      "reason": "An expedition without a pre-briefed doctor still should arrange an experienced home coordinator. Pre-briefing a particular medic is optional. The source qualifies advance link establishment and testing by feasibility.",
+      "id": "external-contact",
+      "sources": [
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "a8753151b7295aeb1c0fefefb10c9bfce382409a06c9a541e414905883fae308"
+        },
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "1e829b2a1bb3f58ca2028fa92faed412f7b0697ce3a24e34cc3416a1c05fe42b"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Practice internal radio checks and plan for an unavailable outside link. If the expedition adopts scheduled check-ins, its plan can identify who expects them after hours, who holds the itinerary and how a missed contact will be handled. Include the constraints of host-country permission for the devices. Plan how separated parties will obtain medical help. Copies of a contact plan and selected protocols with their kits are options where the circumstances warrant them. Use the rehearsal to find a specific failure, such as a base number that answers only during office hours or a spare battery that fits a different handset. [@fphc-wilderness-medical-provision-2019] [@wem-guide-v5-comms]",
+      "outcome": "supported",
+      "reason": "A separated group can carry relevant protocols and practice radio checks before losing contact. The Faculty explicitly allows protocols with kits, expects independent emergency use and notes host-country permission. The timing and ownership of check-ins and the rehearsal example are local choices.",
+      "id": "checks-and-separated-kits",
+      "sources": [
+        {
+          "source_id": "wem-guide-v5-comms",
+          "passage_sha256": "0047f34ab230e05e2113524edaa24d388aa74833f156f304de5d909b86daac47"
+        },
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "10e8f516aec59d5c4df7e5e455320d2bcacf675e1816caa76a521d9ab4d667df"
+        },
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "7adbfa1685963c2aa1a0d4da3367f0cd8993bd14ecb7e1fdd037aaf3e12119a7"
+        },
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "cd8769320201893de46ad0eb344d187cad0d4892493d79a02ac228efad021e92"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "A working mobile phone at the trailhead documents coverage at that location. The next drainage may be different. A handheld radio can connect team members while providing no direct route to dispatch. A satellite voice link can support a case discussion. A beacon is a distress alert with a defined routing system. Some satellite messengers support two-way text through a commercial service. Determine the functions and service conditions of the particular device before relying on any one of these. Plan for failure shared by several devices, especially a depleted power supply or the whole kit being carried by a party now separated. [@fphc-wilderness-medical-provision-2019] [@noaa-sarsat-beacon-faq] [@wem-guide-v5-comms]",
+      "outcome": "supported",
+      "reason": "A party entering a drainage may lose mobile service or access to the shared battery. The Faculty distinguishes alert, voice and photo functions and calls for understanding each method. WEM describes signal and battery limitations. CDC describes satellite messaging and shared limits. Checking device functions and planning for correlated loss follows from these capabilities.",
+      "id": "equipment",
+      "sources": [
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "cea16b8e1781cca6914848535c445de2d063a822403e85a29d06d7b5099ed977"
+        },
+        {
+          "source_id": "wem-guide-v5-comms",
+          "passage_sha256": "0047f34ab230e05e2113524edaa24d388aa74833f156f304de5d909b86daac47"
+        },
+        {
+          "source_id": "wem-guide-v5-comms",
+          "passage_sha256": "33fb6a6c16d183db0602448f42d2949f9f90db9707ce1e84d902fd2cf9abc014"
+        },
+        {
+          "source_id": "cdc-adventure-travel-2026",
+          "passage_sha256": "55bfc82bc0b9fc5e916b04b7844daf386eab13e6dba96524ebc558e48e84f846"
+        },
+        {
+          "source_id": "cdc-adventure-travel-2026",
+          "passage_sha256": "ca8a8602aefd85597be4b81e255bc76338f1795207927a6a25ea566d4ed61495"
+        },
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "2b03233d22e09a29b0ebc74841732b7224cbdb0c0bb4b064a795bd909e5dfb0d"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Keep US-coded distress beacon registration current. For testing, follow manufacturer instructions for the beacon self-test or use an authorized dealer or test facility. Never activate a live alert for practice. [@noaa-sarsat-beacon-faq]",
+      "outcome": "supported",
+      "reason": "For a routine check of a US-coded 406 MHz beacon, both permit its manufacturer-specified self-test or an authorized dealer/test facility. A live alert is reserved for grave and imminent danger. Changes in registration details require updating them.",
+      "id": "beacon-registration-test",
+      "sources": [
+        {
+          "source_id": "noaa-sarsat-beacon-faq",
+          "passage_sha256": "2b3ed00b7de76069da964b01f8c04b03c244f1268584731357c3dd7ef60a1143"
+        },
+        {
+          "source_id": "noaa-sarsat-beacon-faq",
+          "passage_sha256": "f5ee7a09584899dd40ef22ab9c8b9d74463608fb3b8788ed1335b33ef64d200c"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For accidental beacon activation, promptly contact the appropriate rescue coordination center. If direct contact fails, use any available means to notify the authorities and request cancellation. [@noaa-sarsat-beacon-faq]",
+      "outcome": "supported",
+      "reason": "After accidental activation notify the appropriate RCC. If it cannot be reached directly, pass a cancellation request by another available route. This applies to a known false alert, not an unresolved real emergency.",
+      "id": "beacon-false-alert",
+      "sources": [
+        {
+          "source_id": "noaa-sarsat-beacon-faq",
+          "passage_sha256": "d64a7f73b8c010672e56782192c78a916f074d7fc0cba61ad4382b802e9b96c1"
+        },
+        {
+          "source_id": "noaa-sarsat-beacon-faq",
+          "passage_sha256": "4b766b6dd744b3e901a3b3e0db75a36a724fd5b4dc0d3b248ddfcb57164a2159"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "A successful self-test before travel and a positive return-link indication on an equipped beacon after a real activation answer different questions. Neither gives a transport time. Protect the patient, continue assessment and plan for a prolonged wait consistent with local protocols. [@noaa-sarsat-beacon-faq] [@fphc-wilderness-medical-provision-2019]",
+      "outcome": "supported",
+      "reason": "A positive RLS does not predict pickup time. A team facing delayed transport should maintain protection and monitoring appropriate to its protocol and capabilities. NOAA defines the alert and test states. The Faculty covers extended care and monitoring.",
+      "id": "waiting-after-beacon",
+      "sources": [
+        {
+          "source_id": "noaa-sarsat-beacon-faq",
+          "passage_sha256": "5117c876ceeb5b4669fcc6d00bc845d93d6d52f58fc65a000eaf9003e1b24112"
+        },
+        {
+          "source_id": "noaa-sarsat-beacon-faq",
+          "passage_sha256": "2b3ed00b7de76069da964b01f8c04b03c244f1268584731357c3dd7ef60a1143"
+        },
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "b190551af5a9a202cd9ba48d77fa45071c36999269db261cfc8e44f48c9fefbe"
+        },
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "43a3d7b2e9946f40dbc0ae94836a5f426d33f9ba4213b0ed067782a1070e3482"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "The dispatcher's questions and the team's agreed emergency procedure determine the exchange. Consider two callers on the same net. One can see the injured climber; the other is looking at a map in base camp. Naming the observer helps the dispatcher clarify whether a reported position belongs to the patient or to a relay station. A short, intelligible answer leaves room for a follow-up question before the signal is lost. For long traffic write down the details. A receiving agency might require readback of coordinates under its own procedure. If part of a transmission is unclear, ask for that part again. A transposed coordinate can send a competent team to the wrong valley. [@wem-guide-v5-comms] [@fphc-wilderness-medical-provision-2019]",
+      "outcome": "supported",
+      "reason": "If a base relay gives its own coordinates rather than the patient’s, clarifying the observer and the uncertain portion helps correct the dispatch location. WEM describes relays, grids, repeating part of a message and recording long traffic. Readback is expressly contingent on the receiving agency’s procedure.",
+      "id": "dispatch-relay",
+      "sources": [
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "24b5af20da33dfdddd0e91a0b9dbdb65dbac6a569e21ed48d236077e52ea265e"
+        },
+        {
+          "source_id": "wem-guide-v5-comms",
+          "passage_sha256": "58316b69cf300bc402611f43e7f62f21714b37acc972a78b6721c97ec14f2248"
+        },
+        {
+          "source_id": "wem-guide-v5-comms",
+          "passage_sha256": "7ea6e9a2cfb208abb7867cd94d4ee0624b0f3766fa6dac544884ed477ff2460d"
+        },
+        {
+          "source_id": "wem-guide-v5-comms",
+          "passage_sha256": "a5d0b3c64f14cf896d57e6ee73b3bda531e3fc2e37abaf1ccab3d646bf7dc939"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For a trauma handover, one option is ATMIST: age, time, mechanism, injuries, signs and treatment. Write down long transmissions. [@wem-guide-v5-comms]",
+      "outcome": "supported",
+      "reason": "For an injured patient, WEM offers ATMIST as one concise option with these six elements. Recording lengthy traffic is a separate recommendation. Another locally chosen format remains possible.",
+      "id": "trauma-handoff",
+      "sources": [
+        {
+          "source_id": "wem-guide-v5-comms",
+          "passage_sha256": "b450d75c183fa4356e96c8783ae4fae7e5fcb85360e83f088e178c18b7e61a51"
+        },
+        {
+          "source_id": "wem-guide-v5-comms",
+          "passage_sha256": "f9a7aac3d8207c30fca2a78d16f4157b62446465d383ee2488a78aacc28e295c"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For illness, use the locally agreed handover format. For example, onset and exposures may be useful, and a mixed illness and injury needs both histories.",
+      "outcome": "supported",
+      "reason": "In a sick patient who also fell, include both relevant histories in the locally agreed handover. The Faculty expects effective systematic handover and WMS describes compatible local protocols. The sources leave mnemonic and clinical detail to circumstances. The example does not require completed histories before emergency treatment.",
+      "id": "illness-handoff",
+      "sources": [
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "94647bb9bc3fd8b69cccf04a00922104e11d4244a5b64771be6a7a778853cad1"
+        },
+        {
+          "source_id": "doi-10-1177-10806032241249126",
+          "passage_sha256": "2c14d94071114a3e30c6288307054d5b589e27cfab4d0511214f17125a8661b5"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For a consultation about a changing patient, useful details might include the observed trend, what has been done, how the patient responded, the clinician’s question, and the care the field team can deliver. A specialist advising from an urban department may otherwise assume that an investigation, infusion or immediate transfer is available. Documentation follows the local service’s policy. For example, a record could distinguish the advice received from the treatment the team could deliver. [@doi-10-1177-10806032241249126] [@fphc-wilderness-medical-provision-2019]",
+      "outcome": "supported",
+      "reason": "For a worsening patient at a site without infusion capability, the medic can describe serial findings, prior action, response and treatment limits. WMS recommends systems for communicating status, concerns and orders and for documenting care. The suggested details are examples, not a threshold for consultation.",
+      "id": "changing-patient-report",
+      "sources": [
+        {
+          "source_id": "doi-10-1177-10806032241249126",
+          "passage_sha256": "812ffe7a68db5841ea0de69ad7f4339397421f517c7f48caf94aea073b535cf2"
+        },
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "b190551af5a9a202cd9ba48d77fa45071c36999269db261cfc8e44f48c9fefbe"
+        },
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "e2675d7846bf24b7d9297a13834a9fdce5adc81e1269c2324a00a545b717c074"
+        },
+        {
+          "source_id": "doi-10-1177-10806032241249126",
+          "passage_sha256": "80eba508afb849eb747b141e17c352b29f6a61106c46c55efc828bb698e42e71"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "The Faculty gives sending an image to a specialist as an example of outside support. A photograph alongside the history may help a remote clinician assess urgency or advise a team already providing care. [@fphc-wilderness-medical-provision-2019] When local emergency care is indicated, activate it and provide immediate care. [@cdc-adventure-travel-2026] If remote advice is clinically needed or called for by local protocol, it can be sought in parallel when feasible.",
+      "outcome": "supported",
+      "reason": "Images can support specialist assessment of an expedition patient, including when care has started. CDC retains the local emergency pathway. With an urgent patient and a spare communicator, consultation can proceed in parallel. With one clinician or no link, immediate care still proceeds. Neither authority requires universal specialist input and this wording does not ban discretionary advice.",
+      "id": "emergency-and-parallel-advice",
+      "sources": [
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "a8753151b7295aeb1c0fefefb10c9bfce382409a06c9a541e414905883fae308"
+        },
+        {
+          "source_id": "cdc-adventure-travel-2026",
+          "passage_sha256": "2a9e6b2991285730f25c1c51d6371f81f8b92e405064f004f127ae560fcb57c9"
+        },
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "c80011b8b82d6145a69e889bf8797df5fb01f5bd50dafca5f9d62ed3fc5f9f60"
+        },
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "454f558e128f03abb2d390a9e178989fbfdb5e291ca590412c8930df7ca83f57"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "A photograph and a brief history cannot convey a pulse trend, the reliability of an examination or subsequent deterioration unless someone supplies those observations. When the timing or trend matters, the team can include when an observation was made and discuss when another update would change care. Choose the approved channel and limit identifiable details to what the recipient needs. An open radio net offers little privacy. Prefer a written record that distinguishes what was transmitted, what the receiver acknowledged and what was done. [@wem-guide-v5-comms] [@fphc-wilderness-medical-provision-2019] [@doi-10-1177-10806032241249126]",
+      "outcome": "supported",
+      "reason": "A still image cannot provide unreported later observations. Relaying timed changes, using an approved channel and recording what was heard can support care while limiting disclosure on an open net. The passage does not require a photograph, observations of a set duration or a specific record template before escalation.",
+      "id": "partial-info",
+      "sources": [
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "b190551af5a9a202cd9ba48d77fa45071c36999269db261cfc8e44f48c9fefbe"
+        },
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "e2675d7846bf24b7d9297a13834a9fdce5adc81e1269c2324a00a545b717c074"
+        },
+        {
+          "source_id": "wem-guide-v5-comms",
+          "passage_sha256": "7ea6e9a2cfb208abb7867cd94d4ee0624b0f3766fa6dac544884ed477ff2460d"
+        },
+        {
+          "source_id": "doi-10-1177-10806032241249126",
+          "passage_sha256": "812ffe7a68db5841ea0de69ad7f4339397421f517c7f48caf94aea073b535cf2"
+        },
+        {
+          "source_id": "doi-10-1177-10806032241249126",
+          "passage_sha256": "80eba508afb849eb747b141e17c352b29f6a61106c46c55efc828bb698e42e71"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "**One message, two patients.** Suppose the medic has assessed a foot complaint under the clinical plan, determined urgent local care is unnecessary, and made arrangements for reassessment. With consent a photo can add detail to a nonurgent consultation. The fact that a problem is localized does not itself justify waiting.",
+      "outcome": "supported",
+      "reason": "The clinician has already assessed urgency and arranged reassessment. In that setting an image with consent is permissible. A foot-specific triage rule or automatic permission to wait cannot be inferred from the Faculty’s example or the vignette.",
+      "id": "nonurgent-photo",
+      "sources": [
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "a8753151b7295aeb1c0fefefb10c9bfce382409a06c9a541e414905883fae308"
+        },
+        {
+          "source_id": "cdc-adventure-travel-2026",
+          "passage_sha256": "2a9e6b2991285730f25c1c51d6371f81f8b92e405064f004f127ae560fcb57c9"
+        },
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "e28853dea646b5fa0bd4783a2c94ee79a1c2b0d8849d6facac4683b614485281"
+        },
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "08395135e86f43c9cd591e228c0d29adf9dd317e22a394a5c838578170c06eec"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "A patient whose alertness and breathing are worsening needs the local emergency response and the immediate care the team is trained and authorized to provide. If specialist input is clinically indicated or called for by the local protocol, a second team member could seek it while emergency care proceeds.",
+      "outcome": "supported",
+      "reason": "For worsening consciousness and breathing, local emergency response and immediate authorized care take priority. The Faculty discusses remote consultation and scope of practice. A spare communicator may obtain indicated input without delaying care. Neither issuer requires waiting for a specialist.",
+      "id": "emergency-vignette",
+      "sources": [
+        {
+          "source_id": "cdc-adventure-travel-2026",
+          "passage_sha256": "2a9e6b2991285730f25c1c51d6371f81f8b92e405064f004f127ae560fcb57c9"
+        },
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "c80011b8b82d6145a69e889bf8797df5fb01f5bd50dafca5f9d62ed3fc5f9f60"
+        },
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "acee555335fb805ec9055c696c3d8dce8dc2503d80bffeb0dfa2ddee75124bef"
+        },
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "95306ddd65384a3a96fca5c64f71a81614a0bec076fb8dd3cdd6090fe2d563dd"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "An outgoing photo, a queued text or an equipped beacon displaying a positive return-link indication does not establish a live clinical conversation. [@cdc-adventure-travel-2026] [@noaa-sarsat-beacon-faq] [@doi-10-1177-10806032241249126]",
+      "outcome": "supported",
+      "reason": "A queued message, sent image or confirmed distress alert gives no evidence of real-time communication with the authorized clinician. WMS defines clinical control, NOAA defines return-link status and CDC distinguishes remote advice from local emergency care. These authorities concern different decisions.",
+      "id": "alert-versus-consult",
+      "sources": [
+        {
+          "source_id": "doi-10-1177-10806032241249126",
+          "passage_sha256": "217fb36247d3455e5bb03a7f8a6c506b80353b579ead976f9ff7266aa5f9cc44"
+        },
+        {
+          "source_id": "doi-10-1177-10806032241249126",
+          "passage_sha256": "812ffe7a68db5841ea0de69ad7f4339397421f517c7f48caf94aea073b535cf2"
+        },
+        {
+          "source_id": "noaa-sarsat-beacon-faq",
+          "passage_sha256": "5117c876ceeb5b4669fcc6d00bc845d93d6d52f58fc65a000eaf9003e1b24112"
+        },
+        {
+          "source_id": "cdc-adventure-travel-2026",
+          "passage_sha256": "2a9e6b2991285730f25c1c51d6371f81f8b92e405064f004f127ae560fcb57c9"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "**Same patient, different connection.** A clear link allows the medic to report findings, repeat a medical order and confirm its execution. If the signal fails midway through an order, record which parts were heard and which were uncertain. Continue the applicable standing plan, use the locally agreed fallback when available and clarify the incomplete instruction before acting on it.",
+      "outcome": "supported",
+      "reason": "When the voice link cuts out before the order is clear, the team documents uncertainty, uses its applicable standing plan and seeks clarification instead of guessing. The Faculty anticipates independent action on protocols, WMS recognizes communication limits and team protocols, and WEM provides a means to request the missing part. Previously authorized urgent care continues.",
+      "id": "incomplete-order",
+      "sources": [
+        {
+          "source_id": "wem-guide-v5-comms",
+          "passage_sha256": "a5d0b3c64f14cf896d57e6ee73b3bda531e3fc2e37abaf1ccab3d646bf7dc939"
+        },
+        {
+          "source_id": "doi-10-1177-10806032241249126",
+          "passage_sha256": "3720f9043286dcdb924a8b9717f6adf1fe65c4f1666bc1391d6b524befc1dd52"
+        },
+        {
+          "source_id": "doi-10-1177-10806032241249126",
+          "passage_sha256": "812ffe7a68db5841ea0de69ad7f4339397421f517c7f48caf94aea073b535cf2"
+        },
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "7adbfa1685963c2aa1a0d4da3367f0cd8993bd14ecb7e1fdd037aaf3e12119a7"
+        },
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "e84a247da882ddfd3bae64a0634da3a6f4df28a6233ed2645a9fd9b31e6e949e"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Consider moving a communicator only when terrain and staffing allow safe care at the patient.",
+      "outcome": "supported",
+      "reason": "If moving the sole caregiver would deprive an unstable patient of safe care, other radio troubleshooting remains available. WEM lists moving as an option. The Faculty calls for scene and casualty risk assessment and attention to staffing capabilities.",
+      "id": "moving-communicator",
+      "sources": [
+        {
+          "source_id": "wem-guide-v5-comms",
+          "passage_sha256": "794e1c2432b849578a2ffaa75603c4f8c48d48dfeb28bea824b2b43fa57e5d65"
+        },
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "267301e917032422879139bb9212b872d336d10fe9e8de472c76376cd94d4e8e"
+        },
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "64aae05c00ed72933b32303fc608446a53615e84b26388fb1f44f832069bf567"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "At transfer, the locally agreed handover can capture changes since the last contact and any outstanding requests that still matter to the receiving clinician. The quality of the operation rests on what people heard and did, which can be audited even when connectivity cannot be guaranteed. [@doi-10-1177-10806032241249126] [@fphc-wilderness-medical-provision-2019] [@wem-guide-v5-comms]",
+      "outcome": "supported",
+      "reason": "During transfer after a link failure, hand over outstanding requests and changes relevant to the receiving clinician. WMS expects records and medical-director review even though continuous connection is unavailable on some responses. No prescribed transfer form or promised connectivity is inferred.",
+      "id": "transfer-and-audit",
+      "sources": [
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "94647bb9bc3fd8b69cccf04a00922104e11d4244a5b64771be6a7a778853cad1"
+        },
+        {
+          "source_id": "doi-10-1177-10806032241249126",
+          "passage_sha256": "0d59b0761ade2cba79d3307ae5381bf441f8ebccfb33ab5c90ff239366fdb2a7"
+        },
+        {
+          "source_id": "doi-10-1177-10806032241249126",
+          "passage_sha256": "0cd92704f3b0caabfb48c0c1ab5c2c5621f5f0d7d151efc3e0f11e499eae9096"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,338 @@
+[
+  {
+    "revision": "v1",
+    "request": "f8c29cffb585ee0686971598be020adb4c909a45d294cc33a07bee64a0f92309",
+    "manuscript_sha256": "511978e614cdfea66a694e49244738bb42f49666867d89a1f8d48dd5b3b0807b",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "1290adc1e5ed6f0e3c0685ec85c93e5456a3c56c970fee41fa904779348153eb",
+      "comparisons": 34,
+      "verdict": "fail",
+      "findings": [
+        {
+          "issue_id": "I01",
+          "severity": "critical",
+          "finding_class": "lost_qualification",
+          "location": "clinical_summary/E01/immediate_actions/0"
+        },
+        {
+          "issue_id": "I02",
+          "severity": "critical",
+          "finding_class": "unsupported_recommendation",
+          "location": "clinical_summary/E03/immediate_actions/1"
+        },
+        {
+          "issue_id": "I03",
+          "severity": "critical",
+          "finding_class": "unsupported_recommendation",
+          "location": "One incident can need three different calls / every message"
+        },
+        {
+          "issue_id": "I04",
+          "severity": "critical",
+          "finding_class": "unsupported_recommendation",
+          "location": "Design the link around where it can fail / beacon checks"
+        },
+        {
+          "issue_id": "I05",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "Design the link around where it can fail / accidental activation"
+        },
+        {
+          "issue_id": "I06",
+          "severity": "critical",
+          "finding_class": "unsupported_recommendation",
+          "location": "Transmit the decision before the narrative / initial call"
+        },
+        {
+          "issue_id": "I07",
+          "severity": "critical",
+          "finding_class": "unsupported_recommendation",
+          "location": "Transmit the decision before the narrative / illness handover"
+        },
+        {
+          "issue_id": "I08",
+          "severity": "critical",
+          "finding_class": "unsupported_recommendation",
+          "location": "Working with partial information / stable local problem and foot example"
+        }
+      ]
+    },
+    "independent": {
+      "response_sha256": "bdc7001c8fbbe68ad69ef4942a28bc75ea64e2662a30b19d44f3c46a4417aab9",
+      "comparisons": 29,
+      "open_instructions": [
+        {
+          "id": "predeparture",
+          "outcome": "contradicted",
+          "candidate_quote": "**Before separation.** Before departure, establish and test the link to a clinician familiar with the expedition. Brief separated teams on emergency protocols they can use if contact fails. [@fphc-wilderness-medical-provision-2019]"
+        },
+        {
+          "id": "beacon-return",
+          "outcome": "contradicted",
+          "candidate_quote": "Use a distress beacon for grave and imminent danger. Its return-link indicator confirms the alert was located and forwarded. It gives no confirmation of rescue launch or arrival. [@noaa-sarsat-beacon-faq]"
+        },
+        {
+          "id": "every-message",
+          "outcome": "contradicted",
+          "candidate_quote": "For every message, identify the recipient, the decision requested, whether anyone has actually acknowledged it and when the team will try again."
+        },
+        {
+          "id": "rehearsal",
+          "outcome": "contradicted",
+          "candidate_quote": "Rehearse with the people and devices that will actually travel. Test contact with the outside service and between separated parties."
+        },
+        {
+          "id": "each-party-kit",
+          "outcome": "contradicted",
+          "candidate_quote": "Carry the contact plan and essential clinical algorithms with each party that might be cut off from the lead medic."
+        },
+        {
+          "id": "atmist",
+          "outcome": "contradicted",
+          "candidate_quote": "Use a structured clinical handover. Relay age, time, mechanism, injuries, signs and treatment. Write down a long transmission. [@wem-guide-v5-comms]"
+        },
+        {
+          "id": "medical-handover",
+          "outcome": "contradicted",
+          "candidate_quote": "In illness, give symptom onset and relevant exposure in the place occupied by injury mechanism. Distinguish a patient observation from an inference about the cause."
+        },
+        {
+          "id": "async-disposition",
+          "outcome": "unresolved",
+          "candidate_quote": "A photograph and a short history can support delayed review of a stable local problem. They cannot convey a pulse trend, the reliability of an examination or subsequent deterioration unless someone supplies those observations. Include the observation time, an update plan and a reason to seek immediate help if the situation changes."
+        },
+        {
+          "id": "stable-foot-case",
+          "outcome": "unresolved",
+          "candidate_quote": "**One message, two patients.** A stable patient with a localized foot complaint can be examined, photographed with permission for a clinical consultation and followed while the expedition waits for a reply."
+        }
+      ]
+    }
+  },
+  {
+    "revision": "v2",
+    "request": "11b1807e8dbcf3841143e47932a5064e85683b037b84e0dd1564817380111724",
+    "manuscript_sha256": "40774ef58de57d450e09ec7e83d51e60b18770c7a5587d7a984988f549ca16b4",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "8b8fa73e6baae1211b892556ce04bc1737456191a14b200e8c0e00f601b4f800",
+      "comparisons": 38,
+      "verdict": "fail",
+      "findings": [
+        {
+          "issue_id": "I01",
+          "severity": "critical",
+          "finding_class": "unsupported_recommendation",
+          "location": "Design the link around where it can fail / emergency contacts"
+        },
+        {
+          "issue_id": "I02",
+          "severity": "critical",
+          "finding_class": "unsupported_recommendation",
+          "location": "Transmit the decision before the narrative / initial transmission"
+        },
+        {
+          "issue_id": "I03",
+          "severity": "major",
+          "finding_class": "citation_misattribution",
+          "location": "Transmit the decision before the narrative / trauma handover and packet C07 recommendation_source_ids"
+        }
+      ]
+    },
+    "independent": {
+      "response_sha256": "3c5d338de9ea2593633402fb656437cad05a6cb2485963b034819bad755ec7c8",
+      "comparisons": 28,
+      "open_instructions": [
+        {
+          "id": "IR21",
+          "outcome": "contradicted",
+          "candidate_quote": "Once the team has independently assessed that prompt local care is unnecessary under its clinical plan, a photograph and a short history may support consultation. They cannot convey a pulse trend, the reliability of an examination or subsequent deterioration unless someone supplies those observations."
+        }
+      ]
+    }
+  },
+  {
+    "revision": "v3",
+    "request": "34c3f3dfe3f0dddbe76f09d01b140cb13912bbc6ab5d83fcdc29ea91aa324019",
+    "manuscript_sha256": "8d66085d118826ceadb264c727deb2d5457bff190a73e796f2206ebe6f01af8a",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "9da66808304428fc68f928119f7fee109ca902bd8e4bde5ccec992345669c17e",
+      "comparisons": 33,
+      "verdict": "pass_with_revisions",
+      "findings": [
+        {
+          "issue_id": "I01",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "Working with partial information / opening paragraph and One message, two patients"
+        }
+      ]
+    },
+    "independent": {
+      "response_sha256": "28e4c119a007ab4956f24b53415a3187e56cab1a015ce5cc62b07af56cabc1e1",
+      "comparisons": 29,
+      "open_instructions": [
+        {
+          "id": "T18",
+          "outcome": "contradicted",
+          "candidate_quote": "## Transmit the decision before the narrative\n\nThe dispatcher's questions and the team's agreed emergency procedure determine the exchange."
+        },
+        {
+          "id": "T22",
+          "outcome": "contradicted",
+          "candidate_quote": "A photograph and a short history can help a remote clinician assess urgency or advise a team already providing care. When local emergency care is indicated, activate it and provide immediate care while seeking remote advice in parallel if feasible."
+        },
+        {
+          "id": "T25",
+          "outcome": "contradicted",
+          "candidate_quote": "A patient whose alertness and breathing are worsening needs the local emergency response and the immediate care the team is trained and authorized to provide. Send for specialist help in parallel if feasible."
+        }
+      ]
+    }
+  },
+  {
+    "revision": "v4",
+    "request": "3199d5d40d8dba6834ca98d671709c6940be11b0c5f9a5779b26df624574a5d0",
+    "manuscript_sha256": "a1a7e5f2651598d7786e0f507267872df288e95c995a07cb7e7d61af13573508",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "175fe3602203e96cbc44a1b9b677c886daaf9dd8c6a37b08b0e6e86e52264ebc",
+      "comparisons": 34,
+      "verdict": "pass_with_corrections",
+      "findings": [
+        {
+          "issue_id": "I01",
+          "severity": "minor",
+          "finding_class": "citation_placement_unambiguous",
+          "location": "Working with partial information, first paragraph"
+        }
+      ]
+    },
+    "independent": {
+      "response_sha256": "26cd83a86edcca882e0cd4f302f161e1a55e0803af846914079352c3d9a5c528",
+      "comparisons": 28,
+      "open_instructions": []
+    }
+  },
+  {
+    "revision": "v5",
+    "request": "87502407eb9d4cc42ec15210c0fb829f3d050166f889fc9d5b96c1c9bbc6720e",
+    "manuscript_sha256": "07a4137ec3433218b550824c2729cacc782bff5f9dc5d6dcb214dc65da8bb071",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "24465309311ba78846a562bd2699a164c987a01ddfd5717089a6ae5c7db0e765",
+      "comparisons": 43,
+      "verdict": "pass_with_corrections",
+      "findings": [
+        {
+          "issue_id": "I01",
+          "severity": "minor",
+          "finding_class": "stylistic_preference",
+          "location": "Working with partial information, first paragraph"
+        }
+      ]
+    },
+    "independent": {
+      "response_sha256": "38044f10884995b4ec673b68d7a6af57860ec2a119e25f074db12837654686d9",
+      "comparisons": 29,
+      "open_instructions": [
+        {
+          "id": "I07",
+          "outcome": "contradicted",
+          "candidate_quote": "For failed radio contact check the channel and power. A change of position may improve reception where safe. Cold reduces battery endurance; carry charged spares. [@wem-guide-v5-comms]"
+        },
+        {
+          "id": "I10",
+          "outcome": "contradicted",
+          "candidate_quote": "For an organized SAR team, online medical control means direction from the team’s medical director or designee to the clinician caring for the patient. In WMS guidance the link must accommodate a description of patient status, a clinician’s concern and the communication and implementation of orders. An expedition friend offering an opinion, a call handler acknowledging location and a specialist reviewing a photograph may each be helpful. Their assistance does not in itself establish that relationship. Clarify who has clinical authority and what local protocols permit before deployment."
+        }
+      ]
+    }
+  },
+  {
+    "revision": "v6",
+    "request": "5ca9a179f7b41b52b60651b0e0ebc365dd6bf5c7f77da4c58628419f6e810178",
+    "manuscript_sha256": "596c41f3c37bbe4accb775683ffef927b813b30a8509d1837aba1cb0f20a556b",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "399dc236bd31149eb9ee6788a3fdc47cc2a65adfe2ebc3fcce074442a5742e2c",
+      "comparisons": 32,
+      "verdict": "fail",
+      "findings": [
+        {
+          "issue_id": "I01",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "clinical_summary/E01/immediate_actions (C02) and 30-Second Field Summary"
+        },
+        {
+          "issue_id": "I02",
+          "severity": "critical",
+          "finding_class": "unsupported_recommendation",
+          "location": "Design the link around where it can fail, first paragraph"
+        },
+        {
+          "issue_id": "I03",
+          "severity": "critical",
+          "finding_class": "unsupported_recommendation",
+          "location": "Dispatch and clinical handover, illness paragraph; Working with partial information, first and last paragraphs"
+        }
+      ]
+    },
+    "independent": {
+      "response_sha256": "5842afa46f969d4ac8454f7135b2a64dde93147c35c695a3526df77a363e2449",
+      "comparisons": 24,
+      "open_instructions": []
+    }
+  },
+  {
+    "revision": "v7",
+    "request": "99e972e0be430ab05fa24550f9a45803338f35959bafa7a03ca0b4d96de2ca24",
+    "manuscript_sha256": "92587be38153d4c1cfd4c3a8a467ea96e27f9f3e04f298a3719802b4d606da25",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "eb76b87271a3c07b0d2ee778f7a11879a7e142150ea1870154abf93e597d5975",
+      "comparisons": 43,
+      "verdict": "pass_with_revisions",
+      "findings": [
+        {
+          "issue_id": "I01",
+          "severity": "minor",
+          "finding_class": "lost_qualification",
+          "location": "S04 / Design the link around where it can fail / home coordinator"
+        },
+        {
+          "issue_id": "I02",
+          "severity": "major",
+          "finding_class": "citation_misattribution",
+          "location": "S06 / Working with partial information / opening two sentences"
+        }
+      ]
+    },
+    "independent": {
+      "response_sha256": "94369472fc0bc6c2f81cd9c955761d173c264444d026088ab1e9d1cc52d55724",
+      "comparisons": 32,
+      "open_instructions": []
+    }
+  },
+  {
+    "revision": "v8",
+    "request": "d6b14359a48983b9007952e9ca9b0b99d09b6d44fc8222ae2605037bdabc022f",
+    "manuscript_sha256": "c33542df385185dd0d84f959aef6e64ff6c010466830d7d91d42f6116c96e55f",
+    "published_version": true,
+    "primary": {
+      "response_sha256": "26309c8a7a9c1af9d2aebc71af42fa71b8f403b22633afb3c976ac3110f13744",
+      "comparisons": 31,
+      "verdict": "pass",
+      "findings": []
+    },
+    "independent": {
+      "response_sha256": "c2631f2a8cca6fd45afa600454138588f75e8b2883897d658cc6c1870f49e7fe",
+      "comparisons": 27,
+      "open_instructions": []
+    }
+  }
+]

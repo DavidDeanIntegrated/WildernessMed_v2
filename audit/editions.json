@@ -157,6 +157,17 @@
     "whole_chapter_comparisons": 55,
     "independent_comparisons": 49
   },
+  "comms-telemedicine": {
+    "status": "needs_physician_review",
+    "manuscript_sha256": "c33542df385185dd0d84f959aef6e64ff6c010466830d7d91d42f6116c96e55f",
+    "request": "d6b14359a48983b9007952e9ca9b0b99d09b6d44fc8222ae2605037bdabc022f",
+    "reading": "9809684c22806a822e44bea65e43558b2ec1d206e2ccdb117bf8efd86abae454",
+    "packet_sha256": "840f55005576342fd4a5f80d83c68ce641cb89396b99c976078031adbb0cd389",
+    "comparisons_sha256": "e72f68077e252887d9e1bf5c99110b0bfd5f9eb552759d05bc8fa90fb973e740",
+    "eligibility_sha256": "702da7a00c33ed4f7cbe8177d19b115253be5381f678731d66ed6b93dcee1b41",
+    "whole_chapter_comparisons": 31,
+    "independent_comparisons": 27
+  },
   "diving-dcs": {
     "status": "original_publication",
     "manuscript_sha256": "90cfc09e994a8ce7aba852b8c90a830c558b03edbce0a260d5383619c0095fa7",

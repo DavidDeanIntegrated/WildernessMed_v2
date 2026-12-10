@@ -1,0 +1,178 @@
+{
+  "topic_id": "comms-telemedicine",
+  "generated_at": "2026-12-10T00:00:00-07:00",
+  "evidence_through": "2026-12-10",
+  "sources": [
+    {
+      "source_id": "doi-10-1177-10806032241249126",
+      "type": "WMS clinical practice guideline",
+      "evidence_tier": 1,
+      "note": "Wilderness Medical Society Clinical Practice Guidelines for Medical Direction of Search and Rescue Teams - Christopher A. Davis, Cassie Lowry, Aaron Billin, Linda Laskowski-Jones, Alison Sheets, David Fifer, Seth C. Hawkins, 2024"
+    },
+    {
+      "source_id": "noaa-sarsat-beacon-faq",
+      "type": "US SARSAT program guidance",
+      "evidence_tier": 2,
+      "note": "Frequently Asked Questions"
+    },
+    {
+      "source_id": "fphc-wilderness-medical-provision-2019",
+      "type": "Faculty of Pre-Hospital Care guidance",
+      "evidence_tier": 2,
+      "note": "Updated guidance for medical provision for wilderness medicine"
+    },
+    {
+      "source_id": "wem-guide-v5-comms",
+      "type": "Expedition medicine textbook",
+      "evidence_tier": 3,
+      "note": "World Extreme Medicine, Expedition & Wilderness Medicine Guide v5 — Communications (pp. 153–157)"
+    },
+    {
+      "source_id": "cdc-adventure-travel-2026",
+      "type": "CDC Yellow Book",
+      "evidence_tier": 2,
+      "note": "Adventure Travel"
+    }
+  ],
+  "claims": [
+    {
+      "id": "C01",
+      "category": "prevention",
+      "claim": "Where possible, establish and test outside medical contact before departure. Plan care for separated parties and brief them on applicable emergency protocols.",
+      "source_ids": [
+        "fphc-wilderness-medical-provision-2019"
+      ],
+      "evidence_strength": "Medical planning, p. 9",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "fphc-wilderness-medical-provision-2019"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "C02",
+      "category": "prevention",
+      "claim": "SAR teams should establish both policies and a means of real-time, two-way contact with the medical director or designee. Online control is on scene or by direct voice.",
+      "source_ids": [
+        "doi-10-1177-10806032241249126"
+      ],
+      "evidence_strength": "Online medical control, recommendation",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "doi-10-1177-10806032241249126"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "C03",
+      "category": "prevention",
+      "claim": "When local emergency care is needed, activate the local emergency pathway. Access to a remote clinician by phone, text or email cannot replace it.",
+      "source_ids": [
+        "cdc-adventure-travel-2026"
+      ],
+      "evidence_strength": "Adventure travel, emergency resources before departure",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-adventure-travel-2026"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "C04",
+      "category": "prevention",
+      "claim": "Activate a distress beacon only for grave and imminent danger. On a return-link-equipped unit a positive indication confirms location and forwarding of the alert, not rescue launch or arrival.",
+      "source_ids": [
+        "noaa-sarsat-beacon-faq"
+      ],
+      "evidence_strength": "False alerts and What is an RLS-enabled beacon?",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "noaa-sarsat-beacon-faq"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "C05",
+      "category": "prevention",
+      "claim": "For an unclear transmission, ask for the missing part again. Speak clearly and keep the message concise. Assume other people can hear radio traffic.",
+      "source_ids": [
+        "wem-guide-v5-comms"
+      ],
+      "evidence_strength": "pp. 154–155, Communication essentials and radio vocabulary",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wem-guide-v5-comms"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "C06",
+      "category": "prevention",
+      "claim": "If radio contact fails, options include checking the channel, checking radio power or moving for a better signal where safe. Cold reduces battery life; carry fully charged spares.",
+      "source_ids": [
+        "wem-guide-v5-comms"
+      ],
+      "evidence_strength": "p. 153, Battery operated devices",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wem-guide-v5-comms"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "C07",
+      "category": "prevention",
+      "claim": "For a trauma handover, one option is ATMIST: age, time, mechanism, injuries, signs and treatment. Write down long transmissions.",
+      "source_ids": [
+        "wem-guide-v5-comms"
+      ],
+      "evidence_strength": "pp. 154 and 157, Communication essentials and Handover",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wem-guide-v5-comms"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "C08",
+      "category": "prevention",
+      "claim": "For accidental beacon activation, promptly contact the appropriate rescue coordination center. If direct contact fails, use any available means to notify the authorities and request cancellation.",
+      "source_ids": [
+        "noaa-sarsat-beacon-faq"
+      ],
+      "evidence_strength": "What should I do if I accidentally activate my beacon?",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "noaa-sarsat-beacon-faq"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "C09",
+      "category": "prevention",
+      "claim": "Keep US-coded distress beacon registration current. For testing, follow manufacturer instructions for the beacon self-test or use an authorized dealer or test facility. Never activate a live alert for practice.",
+      "source_ids": [
+        "noaa-sarsat-beacon-faq"
+      ],
+      "evidence_strength": "Registration and What are the rules for testing my beacon?",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "noaa-sarsat-beacon-faq"
+      ],
+      "wilderness_specific": false
+    }
+  ],
+  "numeric_claims": [],
+  "knowledge_gaps": [
+    "No single channel guarantees connectivity, acknowledgment, arrival time or better patient outcomes. Real-time clinical direction depends on the team’s governance and ability to exchange clear information."
+  ]
+}
