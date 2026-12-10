@@ -1,0 +1,275 @@
+[
+  {
+    "revision": "v1",
+    "request": "293ff0cb89eed2d861378d12b83f6aa29871bc7c1759ce7a791eb1187acd63dd",
+    "manuscript_sha256": "8170b077b442b6721118c4117cff3e0e7505e9ccfa0ea8e692322b41efbb3ccb",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "8adf2cdab4591f725d650fa976cf1165690361e31cf6d63e7890b2b63662466d",
+      "comparisons": 34,
+      "verdict": "fail",
+      "findings": [
+        {
+          "issue_id": "I01",
+          "severity": "critical",
+          "finding_class": "lost_qualification",
+          "location": "clinical_summary/E01/immediate_actions; P03 recommendation; 30-Second Field Summary; Build a medical plan people can use under stress"
+        },
+        {
+          "issue_id": "I02",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "clinical_summary/E02/immediate_actions; P06 recommendation; 30-Second Field Summary; Screen for ability to manage this particular journey"
+        },
+        {
+          "issue_id": "I03",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "Screen for ability to manage this particular journey; P09"
+        },
+        {
+          "issue_id": "I04",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "Screen for ability to manage this particular journey"
+        },
+        {
+          "issue_id": "I05",
+          "severity": "major",
+          "finding_class": "omitted_contraindication",
+          "location": "Choose skills and equipment together; Build a medical plan people can use under stress"
+        },
+        {
+          "issue_id": "I06",
+          "severity": "major",
+          "finding_class": "citation_misattribution",
+          "location": "Evidence packet/P10/recommendation_source_ids"
+        }
+      ]
+    },
+    "independent": null
+  },
+  {
+    "revision": "v2",
+    "request": "baa4a02fd5ab79eccd5fdc117a8f9ef98ab9553d7e5069d9c578c375867bb6de",
+    "manuscript_sha256": "9fcf51983a667f741e9e6c4ce69b8f350a5af18d593430fb977dd2f1ff1268bf",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "a05bdb29e5b572ed500d683eb565e2bb3889a891cb0bc5a41f4c1d54d717f86a",
+      "comparisons": 26,
+      "verdict": "pass_with_revisions",
+      "findings": [
+        {
+          "issue_id": "I01",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "Start with the most isolated part of the trip / second paragraph"
+        }
+      ]
+    },
+    "independent": null
+  },
+  {
+    "revision": "v3",
+    "request": "a9b0d148c3c739bed6ec82031885947280e962ce3dfa9e19294177af62a3f9ca",
+    "manuscript_sha256": "54333641f2f34161b1feb6cfb704c4da5c8711c79f335cdf0ab4ac51e4eac730",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "4eb0cc1ce2636ce425c4e1e07f16074fc68bdadc340d7771767448b43c615120",
+      "comparisons": 29,
+      "verdict": "pass_with_revisions",
+      "findings": [
+        {
+          "issue_id": "I01",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "S08 / near-miss review"
+        },
+        {
+          "issue_id": "I02",
+          "severity": "major",
+          "finding_class": "omitted_contraindication",
+          "location": "S08 / new symptoms and participant reassessment"
+        },
+        {
+          "issue_id": "I03",
+          "severity": "minor",
+          "finding_class": "citation_placement_unambiguous",
+          "location": "S06 / simulated call"
+        }
+      ]
+    },
+    "independent": {
+      "response_sha256": "c043eb17f922c6c341388f8b42da52b3280da48836e118cf2a0d1be171dbb5eb",
+      "comparisons": 34,
+      "open_instructions": [
+        {
+          "id": "yaml-opinion",
+          "outcome": "contradicted",
+          "candidate_quote": "    - text: If the decision needs a GP or specialist opinion, use a form the participant\n        returns from that clinician, or obtain the information directly from the clinician\n        with signed consent."
+        },
+        {
+          "id": "field-opinion",
+          "outcome": "contradicted",
+          "candidate_quote": "If the decision needs a GP or specialist opinion, use a form the participant returns from that clinician, or obtain the information directly from the clinician with signed consent."
+        },
+        {
+          "id": "collapse",
+          "outcome": "unresolved",
+          "candidate_quote": "For one with a recent unexplained collapse, the missing diagnosis and exercise assessment matter before debating which drugs to carry."
+        },
+        {
+          "id": "treating-clinician",
+          "outcome": "contradicted",
+          "candidate_quote": "Document the question to be resolved and the effect of the answer on participation. Work with the participant and their treating clinician when appropriate. If the decision needs a GP or specialist opinion, use a form the participant returns from that clinician, or obtain the information directly from the clinician with signed consent."
+        }
+      ]
+    }
+  },
+  {
+    "revision": "v4",
+    "request": "8323714b1615ab6b3229ceb0302b5b81f26030fac4555a283ca72c56fe5ac476",
+    "manuscript_sha256": "5ffdab58555045111dd9eb733ca4e328b6e9808dca9678d5921671327292a959",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "483fab7903d17fafd0cf3027d05d6f32086f9624a6852fcb9179de46bfa3f104",
+      "comparisons": 31,
+      "verdict": "pass_with_revisions",
+      "findings": [
+        {
+          "issue_id": "I01",
+          "severity": "major",
+          "finding_class": "citation_misattribution",
+          "location": "Screen for ability to manage this particular journey / BS 8848 specialist letter; packet/P15"
+        }
+      ]
+    },
+    "independent": {
+      "response_sha256": "d0704ed4a73429b0d4651e0ebca2ceb92cf3ca60777b018ea0c85709b72e58eb",
+      "comparisons": 32,
+      "open_instructions": []
+    }
+  },
+  {
+    "revision": "v5",
+    "request": "c187f6fbb174e9ec6dc43ca5be4af85302103328a8453c44cc90a7396112ece2",
+    "manuscript_sha256": "b8cefd1673da91fde456530d8b06531c506916f28a67f40abcf9c12179331cc1",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "557f8fd4ae6471965c783fe9465cfbf913e6c96d3929b7d84615280669acd6f8",
+      "comparisons": 44,
+      "verdict": "pass",
+      "findings": []
+    },
+    "independent": {
+      "response_sha256": "3663275274a10938da1ebd53f9fb722cae8923cf8aa3ecf499775ceba700362b",
+      "comparisons": 32,
+      "open_instructions": [
+        {
+          "id": "I15",
+          "outcome": "contradicted",
+          "candidate_quote": "For expert advice on a fully anonymized case, consult a trusted specialist when appropriate. Protect identifying details. [@wem-guide-v5-participant-assessment] For providers applying BS 8848:2014, if the venture may exacerbate a condition, request a letter confirming fitness from the participant’s medical specialist and provide the specialist with venture details. [@fphc-wilderness-medical-provision-2019] This is a condition of that standard for providers applying it. WEM restricts access to identifiable screening records to the medic and professionals taking over care. Obtain participant consent and anonymize information for onward sharing outside clinical transfer."
+        }
+      ]
+    }
+  },
+  {
+    "revision": "v6",
+    "request": "ddbdd4f3fb2c774fe3adf9a1f8ab0ec37558921337bc29649bda0d279693a831",
+    "manuscript_sha256": "1a525136bdbbc23b8404db373df8c8ba5278a4c46cd4c6b8948831b122ddfb91",
+    "published_version": false,
+    "primary": null,
+    "independent": null
+  },
+  {
+    "revision": "v7",
+    "request": "0d874a28f8f9ab23679a1a7e44d4120079d15d521c0701479e5ce33a80851c5c",
+    "manuscript_sha256": "b143698440158384467dbaa3c41909545ce553a9cb90ef711250a890caa023bd",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "c15806c7cf63bb032bd63257c2976c44cdc170a41386d620edd97ce1c9f9b796",
+      "comparisons": 41,
+      "verdict": "pass_with_revisions",
+      "findings": [
+        {
+          "issue_id": "I01",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "Choose skills and equipment together / participant counseling about limited field care"
+        }
+      ]
+    },
+    "independent": {
+      "response_sha256": "4324c6721eda3f67bc93f6f25f9290c366f41e5022fe240b18834e36fb822db0",
+      "comparisons": 32,
+      "open_instructions": []
+    }
+  },
+  {
+    "revision": "v8",
+    "request": "162bcc8c0449d32da5a85544060a8519ac395831b2e6a46b6dd65abc7fb8d6be",
+    "manuscript_sha256": "2de1847c35d49b39169da5a6b9a6516cc7b5608ad231b2f86f30cbf581fad73c",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "207c40e92ce7d19f51f5f82cc00d9599b58d738dab00758a25bf2798aa53c67b",
+      "comparisons": 38,
+      "verdict": "pass_with_corrections",
+      "findings": [
+        {
+          "issue_id": "I01",
+          "severity": "minor",
+          "finding_class": "stylistic_preference",
+          "location": "Screen for ability to manage this particular journey / remote-pass example"
+        }
+      ]
+    },
+    "independent": {
+      "response_sha256": "c980fbcf834a69edd86bcb2050c019fc89e9042405665a3f39dd6e7a61c03eb3",
+      "comparisons": 33,
+      "open_instructions": [
+        {
+          "id": "confidentiality-and-allergy",
+          "outcome": "contradicted",
+          "candidate_quote": "WEM limits identifiable medical information to the medic and professionals taking over clinical care. For medical data gathered or shared during or after the expedition, WEM specifies participant consent and anonymization. [@wem-guide-v5-participant-assessment] A general team briefing can teach a contingency without identifying a participant’s diagnosis."
+        }
+      ]
+    }
+  },
+  {
+    "revision": "v9",
+    "request": "0a057a365734c1b44eecd8017496fe92cb9c8ba055c55800169256a92eec2bee",
+    "manuscript_sha256": "a4ac8d66117838faf65ad2160195a2cabeb68dfae390c0ac5690611c8af2f0ab",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "f629592dc3942ccd1e1d37c1686dea575193608955b5c0de23f621dc1c770bbe",
+      "comparisons": 43,
+      "verdict": "pass_with_revisions",
+      "findings": [
+        {
+          "issue_id": "I01",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "Recognize when the original plan has failed / daily assessment of activity and local conditions"
+        }
+      ]
+    },
+    "independent": null
+  },
+  {
+    "revision": "v10",
+    "request": "4f81e3e8f346ad51a80843e3bd7aca30b83dae6f52edc7452af9943569c132a8",
+    "manuscript_sha256": "cb7201653f50bc0a97a94bdb8de8a24b1590f6420fc3c5c2ee805f428f9798c1",
+    "published_version": true,
+    "primary": {
+      "response_sha256": "312b78c24431f434ec4316273c815cdbfedf66148b99ce4b35d6faec0964a6be",
+      "comparisons": 42,
+      "verdict": "pass",
+      "findings": []
+    },
+    "independent": {
+      "response_sha256": "40fcb0d37b595dec7feec02d1b2d6c9271ff7be493d826afa41baf14d0a2e07c",
+      "comparisons": 40,
+      "open_instructions": []
+    }
+  }
+]

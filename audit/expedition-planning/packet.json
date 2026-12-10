@@ -1,0 +1,343 @@
+{
+  "topic_id": "expedition-planning",
+  "generated_at": "2026-12-10T00:00:00-07:00",
+  "evidence_through": "2026-12-10",
+  "sources": [
+    {
+      "source_id": "fphc-wilderness-medical-provision-2019",
+      "type": "Faculty of Pre-Hospital Care guidance",
+      "evidence_tier": 2,
+      "note": "Updated guidance for medical provision for wilderness medicine"
+    },
+    {
+      "source_id": "wem-guide-v5-expedition-planning",
+      "type": "User-supplied expedition medicine guide",
+      "evidence_tier": 4,
+      "note": "World Extreme Medicine, Expedition & Wilderness Medicine Guide v5 — Expedition planning (pp. 6–17)"
+    },
+    {
+      "source_id": "wem-guide-v5-participant-assessment",
+      "type": "User-supplied expedition medicine guide",
+      "evidence_tier": 4,
+      "note": "World Extreme Medicine, Expedition & Wilderness Medicine Guide v5 — Pre-existing medical conditions and participant assessment (pp. 40–44)"
+    },
+    {
+      "source_id": "cdc-pretravel-consult-2026",
+      "type": "CDC Yellow Book",
+      "evidence_tier": 2,
+      "note": "The Pre-Travel Consultation"
+    },
+    {
+      "source_id": "cdc-adventure-travel-2026",
+      "type": "CDC Yellow Book",
+      "evidence_tier": 2,
+      "note": "Adventure Travel"
+    }
+  ],
+  "claims": [
+    {
+      "id": "P01",
+      "category": "prevention",
+      "claim": "Match medical cover to the activity, participants, expedition hazards and time to definitive care. Include the practical limits on access, communication and evacuation.",
+      "source_ids": [
+        "fphc-wilderness-medical-provision-2019"
+      ],
+      "evidence_strength": "Skills framework, Figure 1 and Medical Planning",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "fphc-wilderness-medical-provision-2019"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "P02",
+      "category": "prevention",
+      "claim": "Assess the individual against the actual itinerary. Record health history, intended activities, destination and duration, and address preventable exposures during the pre-travel consultation.",
+      "source_ids": [
+        "cdc-pretravel-consult-2026"
+      ],
+      "evidence_strength": "Introduction, Box 1.1.1 and Risk Assessment",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-pretravel-consult-2026"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P03",
+      "category": "prevention",
+      "claim": "Where feasible, establish and test the remote clinical link before departure. Brief the team on a protocol it can use if the link fails.",
+      "source_ids": [
+        "fphc-wilderness-medical-provision-2019"
+      ],
+      "evidence_strength": "Medical Planning, communications and specialist links",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "fphc-wilderness-medical-provision-2019"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "P04",
+      "category": "prevention",
+      "claim": "Discuss medical and evacuation coverage for the actual activity and destination. Check exclusions for adventure sports, wilderness rescue and pre-existing conditions.",
+      "source_ids": [
+        "cdc-adventure-travel-2026"
+      ],
+      "evidence_strength": "Insurance and Table, Types of travel insurance important for adventure travel",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-adventure-travel-2026"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P05",
+      "category": "prevention",
+      "claim": "Agree how confidential information will be held and who may access it, who arranges specialist advice, and who maintains records, equipment and supplies.",
+      "source_ids": [
+        "fphc-wilderness-medical-provision-2019"
+      ],
+      "evidence_strength": "Clinical governance; written agreement",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "fphc-wilderness-medical-provision-2019"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "P06",
+      "category": "prevention",
+      "claim": "When patient-specific information is needed from the GP or specialist, have the participant return the clinician’s form or obtain it directly with signed consent.",
+      "source_ids": [
+        "wem-guide-v5-participant-assessment"
+      ],
+      "evidence_strength": "PDF pp. 41–43, four possible decisions",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wem-guide-v5-participant-assessment"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "P07",
+      "category": "prevention",
+      "claim": "Review risk again when the activity, route or participants change. Carry the updated assessment into the field plan.",
+      "source_ids": [
+        "wem-guide-v5-expedition-planning"
+      ],
+      "evidence_strength": "PDF pp. 12–14, activity-specific and dynamic risk assessment",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wem-guide-v5-expedition-planning"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "P08",
+      "category": "prevention",
+      "claim": "Distinguish a pre-travel consultation from a fitness assessment. A separate appointment may be needed for an examination or specialist advice.",
+      "source_ids": [
+        "cdc-pretravel-consult-2026"
+      ],
+      "evidence_strength": "Introduction and pre-travel assessment",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-pretravel-consult-2026"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P09",
+      "category": "prevention",
+      "claim": "Record whether the traveler is fit or unfit for this expedition. Defer the decision if more clinician information is needed or until health or fitness improves and participation can be reassessed.",
+      "source_ids": [
+        "wem-guide-v5-participant-assessment"
+      ],
+      "evidence_strength": "PDF pp. 41–42, decisions",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wem-guide-v5-participant-assessment"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "P10",
+      "category": "prevention",
+      "claim": "Plan medical cover for periods when the lead medic is absent. Identify the available responder, skills, equipment and emergency protocols.",
+      "source_ids": [
+        "fphc-wilderness-medical-provision-2019"
+      ],
+      "evidence_strength": "Medical planning, pp. 8–9, including separate groups or absent lead medic",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "fphc-wilderness-medical-provision-2019"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "P11",
+      "category": "prevention",
+      "claim": "Use a written agreement to define the medic’s responsibilities, supervision, operating procedures, advice arrangements, resupply, insurance and record ownership.",
+      "source_ids": [
+        "fphc-wilderness-medical-provision-2019"
+      ],
+      "evidence_strength": "Clinical governance, written agreement",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "fphc-wilderness-medical-provision-2019"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "P12",
+      "category": "prevention",
+      "claim": "Review incidents and near misses with the operator after return and use the record to improve subsequent expeditions.",
+      "source_ids": [
+        "fphc-wilderness-medical-provision-2019"
+      ],
+      "evidence_strength": "Clinical governance, clinical audit and reporting",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "fphc-wilderness-medical-provision-2019"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "P13",
+      "category": "prevention",
+      "claim": "WEM limits access to the confidential medical questionnaire to the medic and professionals taking over clinical care. It specifies consent and anonymization for medical data gathered or shared during or after the expedition.",
+      "source_ids": [
+        "wem-guide-v5-participant-assessment"
+      ],
+      "evidence_strength": "Participant assessment, PDF pp. 41–42, Medical questionnaires",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wem-guide-v5-participant-assessment"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "P14",
+      "category": "prevention",
+      "claim": "For expert advice on a fully anonymized case, consult a trusted specialist when appropriate. Protect identifying details.",
+      "source_ids": [
+        "wem-guide-v5-participant-assessment"
+      ],
+      "evidence_strength": "Specialist consultation, anonymization",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wem-guide-v5-participant-assessment"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "P15",
+      "category": "prevention",
+      "claim": "For providers applying BS 8848:2014, if the venture may exacerbate a condition, request a letter confirming fitness from the participant’s medical specialist and provide the specialist with venture details.",
+      "source_ids": [
+        "fphc-wilderness-medical-provision-2019"
+      ],
+      "evidence_strength": "Faculty appendix E reproducing BS 8848:2014 clause 6.7.3.2",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "fphc-wilderness-medical-provision-2019"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "P16",
+      "category": "prevention",
+      "claim": "Reassess individual risks when a traveler discloses important medical information in the field, even if they feel well. Reconsider the remaining itinerary and available care.",
+      "source_ids": [
+        "fphc-wilderness-medical-provision-2019"
+      ],
+      "evidence_strength": "Medical Risk and Mitigation, pp. 11–12",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "fphc-wilderness-medical-provision-2019"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "P17",
+      "category": "prevention",
+      "claim": "Use reported near misses and recurring incidents to update the risk assessment during the expedition and act on hazards that still threaten the group.",
+      "source_ids": [
+        "wem-guide-v5-expedition-planning"
+      ],
+      "evidence_strength": "Dynamic risk assessment, p. 13",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wem-guide-v5-expedition-planning"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "P18",
+      "category": "prevention",
+      "claim": "Before departure, when providing the highest level of care is impossible, impractical or unreasonable, explain the resulting risk well enough for participants to decide whether to accept it.",
+      "source_ids": [
+        "fphc-wilderness-medical-provision-2019"
+      ],
+      "evidence_strength": "Medical Risk and Mitigation, pp. 11–12",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "fphc-wilderness-medical-provision-2019"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "P19",
+      "category": "prevention",
+      "claim": "For severe drug or food allergy, consider with the participant whether relevant teammates need to know a specific precaution, such as avoiding shared medication or changing meals.",
+      "source_ids": [
+        "wem-guide-v5-participant-assessment"
+      ],
+      "evidence_strength": "Participant assessment, PDF page 44, drug or food anaphylaxis",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wem-guide-v5-participant-assessment"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "P20",
+      "category": "prevention",
+      "claim": "Assess the activity in advance, document a daily risk assessment for the activity and local conditions, and reassess dynamically as the activity unfolds.",
+      "source_ids": [
+        "fphc-wilderness-medical-provision-2019"
+      ],
+      "evidence_strength": "Risk Assessment, p. 11, three levels",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "fphc-wilderness-medical-provision-2019"
+      ],
+      "wilderness_specific": true
+    }
+  ],
+  "numeric_claims": [],
+  "knowledge_gaps": [
+    "The Faculty framework expresses suggested competencies by risk and remoteness. It has not been validated as a prediction of survival or a universal fitness or staffing rule."
+  ]
+}

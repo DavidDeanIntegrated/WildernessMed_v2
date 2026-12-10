@@ -1,0 +1,10 @@
+{
+  "topic_id": "expedition-planning",
+  "accepted": true,
+  "blockers": [],
+  "advisories": [
+    "[coverage_contract:not_applicable] the curriculum declares no mechanism contract for this topic, so no mechanistic coverage was promised"
+  ],
+  "not_evaluated": [],
+  "derived_dimension_resolutions": []
+}

@@ -1,0 +1,21 @@
+{
+  "cost_usd": 0,
+  "criteria_evaluation": null,
+  "critical_errors": [],
+  "deterministic_overrides": [],
+  "guideline_currency_verified": true,
+  "issues": [],
+  "major_errors": [],
+  "minor_errors": [],
+  "model": "session reviewer",
+  "numeric_claims_verified": true,
+  "provider": "codex-session",
+  "publication_allowed": true,
+  "references_verified": true,
+  "request": "4f81e3e8f346ad51a80843e3bd7aca30b83dae6f52edc7452af9943569c132a8",
+  "response_sha256": "312b78c24431f434ec4316273c815cdbfedf66148b99ce4b35d6faec0964a6be",
+  "reviewer": "Codex-independent-plan10-primary",
+  "topic_id": "expedition-planning",
+  "verdict": "pass",
+  "verification_matrix": null
+}

@@ -1,0 +1,15 @@
+{
+  "binding_kind": "direct_evaluation",
+  "candidate_bytes_sha256": "cb7201653f50bc0a97a94bdb8de8a24b1590f6420fc3c5c2ee805f428f9798c1",
+  "candidate_identity_sha256": "3c8a397ec6edc5d6b8a5f642e1027879d63efd8127feb40ab82934e05f8e65c5",
+  "evaluation_input_sha256": "6267b0c45c1d36b5913300dd571d730482885a49f5013467ca4b94a47b105c1f",
+  "evaluation_run": "codex-local/4f81e3e8f346ad51a80843e3bd7aca30b83dae6f52edc7452af9943569c132a8/312b78c24431f434ec4316273c815cdbfedf66148b99ce4b35d6faec0964a6be/40fcb0d37b595dec7feec02d1b2d6c9271ff7be493d826afa41baf14d0a2e07c",
+  "evidence_packet_sha256": "59d6a90c18717d30033041c72237ec06e895d177b59776e30070ad9ee3f660fc",
+  "record": "verification pair binding",
+  "schema_version": 2,
+  "source_binding_sha256": null,
+  "source_verification_sha256": null,
+  "topic_id": "expedition-planning",
+  "verification_context_id": null,
+  "verification_sha256": "7a58eba537c065402d5b5b4c09b6cec60bd8f5183afd3e7c65cbcfcbc8cecca4"
+}

@@ -12,6 +12,10 @@
     "title": "Nota Técnica Conjunta Nº 354/2026. Vigilância e manejo clínico da leptospirose. Ministério da Saúde, Brasil.",
     "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/notas-tecnicas/2026/nota-tecnica-conjunta-no-3542026.pdf/@@download/file"
   },
+  "cdc-adventure-travel-2026": {
+    "title": "Adventure Travel",
+    "url": "https://www.cdc.gov/yellow-book/hcp/travel-for-work-other/adventure-travel.html"
+  },
   "cdc-backcountry-treatment": {
     "title": "Water Treatment Options When Hiking, Camping or Traveling",
     "url": "https://www.cdc.gov/drinking-water/prevention/water-treatment-hiking-camping-traveling.html"
@@ -32,6 +36,10 @@
   "cdc-norovirus-prevention": {
     "title": "How to Prevent Norovirus",
     "url": "https://www.cdc.gov/norovirus/prevention/index.html"
+  },
+  "cdc-pretravel-consult-2026": {
+    "title": "The Pre-Travel Consultation",
+    "url": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/the-pre-travel-consultation.html"
   },
   "cdc-rabies-biologics": {
     "title": "Rabies Biologics",
@@ -4483,6 +4491,10 @@
       "completeness": "full_text"
     }
   },
+  "fphc-wilderness-medical-provision-2019": {
+    "title": "Updated guidance for medical provision for wilderness medicine",
+    "url": "https://fphc.rcsed.ac.uk/media/2780/updated-guidance-for-medical-provision-for-wilderness-medicine.pdf"
+  },
   "idsa-infectious-diarrhea-2017-recommendations": {
     "title": "2017 Infectious Diseases Society of America Clinical Practice Guidelines for the Diagnosis and Management of Infectious Diarrhea — Executive Summary and abridged Recommendations (extracted from the society's own full-text page)",
     "url": "https://www.idsociety.org/practice-guideline/infectious-diarrhea/",
@@ -5774,6 +5786,12 @@
     "artifact": {
       "completeness": "partial_text"
     }
+  },
+  "wem-guide-v5-expedition-planning": {
+    "title": "World Extreme Medicine, Expedition & Wilderness Medicine Guide v5 — Expedition planning (pp. 6–17)"
+  },
+  "wem-guide-v5-participant-assessment": {
+    "title": "World Extreme Medicine, Expedition & Wilderness Medicine Guide v5 — Pre-existing medical conditions and participant assessment (pp. 40–44)"
   },
   "who-treatment-of-diarrhoea-manual-sections": {
     "title": "The Treatment of Diarrhoea: A manual for physicians and other senior health workers (World Health Organization, 4th revision) — sections 2-4 (definitions, assessment of dehydration, treatment plans A-C) and Annex 2 (ORS solution composition), extracted from the WHO IRIS PDF",

@@ -1,0 +1,1451 @@
+{
+  "request": "4f81e3e8f346ad51a80843e3bd7aca30b83dae6f52edc7452af9943569c132a8",
+  "reading": "d24b5f37bd33efea56a9a2357c1254afbdaca2b865134b8bb1f3ee37cd74088e",
+  "primary_response_sha256": "312b78c24431f434ec4316273c815cdbfedf66148b99ce4b35d6faec0964a6be",
+  "instruction_response_sha256": "40fcb0d37b595dec7feec02d1b2d6c9271ff7be493d826afa41baf14d0a2e07c",
+  "writer": "Codex author for second edition expedition-planning",
+  "primary_reader": "Codex-independent-plan10-primary",
+  "independent_reader": "codex-independent-plan10-exact-6c803dae",
+  "frozen_file_sha256": {
+    "candidate.md": "cb7201653f50bc0a97a94bdb8de8a24b1590f6420fc3c5c2ee805f428f9798c1",
+    "corpus.txt": "3e3fa012ea38a022eee5b58024015fb8aa5364c5680aecd1c5bc7232456603c6",
+    "input.md": "6267b0c45c1d36b5913300dd571d730482885a49f5013467ca4b94a47b105c1f",
+    "instructions.md": "2726d9ef8552ab17534c1b30466f102044c23dd908e46aae78fc3b20692890b7",
+    "packet.json": "59d6a90c18717d30033041c72237ec06e895d177b59776e30070ad9ee3f660fc",
+    "response-schema.json": "33014aec539dd53b86af397c0c8c48aec38449ea9bb06bc2b98dd289c0351c65",
+    "review.json": "34aebd7fe4b6ae5d9d65612d346ffef3deb3fa97986f75a9914ad00c0b97858d"
+  },
+  "sections_examined": [
+    "S01",
+    "S02",
+    "S03",
+    "S04",
+    "S05",
+    "S06",
+    "S07",
+    "S08",
+    "S09"
+  ],
+  "primary": [
+    {
+      "candidate_quote": "- text: Match medical cover to the activity, participants, expedition hazards\n        and time to definitive care. Include the practical limits on access, communication\n        and evacuation.\n      claim_ids:\n      - P01\n      source_ids:\n      - fphc-wilderness-medical-provision-2019",
+      "outcome": "supported",
+      "reason": "P01 is supported as current advice from its named issuer. Faculty Figure 1 gives suggested competencies by risk and time to definitive care. Medical Planning pp. 7–8 also specifies participants, activity, access, evacuation and communication. Holding trail difficulty constant, delayed access can warrant different cover. No absolute staffing or transfer threshold is asserted.",
+      "section": "S01",
+      "challenge": "Does a professional credential or nearby hut fix the cover needed for a remote pass?",
+      "sources": [
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "40c50df85f2fc406b6c01eb563fb26adebe3a0131e23627df1a89d912b438f14"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Match medical cover to the activity, participants, expedition hazards and time to definitive care. Include the practical limits on access, communication and evacuation.",
+      "outcome": "supported",
+      "reason": "Faculty Figure 1 gives suggested competencies by risk and time to definitive care. Medical Planning pp. 7–8 also specifies participants, activity, access, evacuation and communication. Holding trail difficulty constant, delayed access can warrant different cover. No absolute staffing or transfer threshold is asserted.",
+      "section": "S02",
+      "challenge": "Field card alone. Does a professional credential or nearby hut fix the cover needed for a remote pass?",
+      "sources": [
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "40c50df85f2fc406b6c01eb563fb26adebe3a0131e23627df1a89d912b438f14"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "- text: Where feasible, establish and test the remote clinical link before departure.\n        Brief the team on a protocol it can use if the link fails.\n      claim_ids:\n      - P03\n      source_ids:\n      - fphc-wilderness-medical-provision-2019",
+      "outcome": "supported",
+      "reason": "P03 is supported as current advice from its named issuer. Faculty Medical Planning pp. 8–9 qualifies predeparture establishment and testing by feasibility. Its next paragraph calls for independently usable emergency algorithms and team briefing. A reachable expert link is tested, while a team outside coverage needs an independent protocol.",
+      "section": "S01",
+      "challenge": "Is the link mandatory when no contact is possible and is there a workable fallback?",
+      "sources": [
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "22df2fe4ad1a0ccb88d439cca97013216a90591d0c6861444cee907b2ddbedac"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Where feasible, establish and test the remote clinical link before departure. Brief the team on a protocol it can use if the link fails.",
+      "outcome": "supported",
+      "reason": "Faculty Medical Planning pp. 8–9 qualifies predeparture establishment and testing by feasibility. Its next paragraph calls for independently usable emergency algorithms and team briefing. A reachable expert link is tested, while a team outside coverage needs an independent protocol.",
+      "section": "S02",
+      "challenge": "Field card alone. Is the link mandatory when no contact is possible and is there a workable fallback?",
+      "sources": [
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "22df2fe4ad1a0ccb88d439cca97013216a90591d0c6861444cee907b2ddbedac"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "- text: Assess the individual against the actual itinerary. Record health history,\n        intended activities, destination and duration, and address preventable exposures\n        during the pre-travel consultation.\n      claim_ids:\n      - P02\n      source_ids:\n      - cdc-pretravel-consult-2026",
+      "outcome": "supported",
+      "reason": "P02 is supported as current advice from its named issuer. CDC Yellow Book, Components of a pre-travel consultation and Box 1.1.1. Health background, activities, duration and destination shape risk communication and preventive advice, so a change in itinerary can change counseling.",
+      "section": "S01",
+      "challenge": "Does a traveler with the same diagnosis need the same consultation for two different journeys?",
+      "sources": [
+        {
+          "source_id": "cdc-pretravel-consult-2026",
+          "passage_sha256": "278bb3082a3f0d477364b37a5f53750c7672917e27d103f3bff444c8ea17af4c"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Assess the individual against the actual itinerary. Record health history, intended activities, destination and duration, and address preventable exposures during the pre-travel consultation.",
+      "outcome": "supported",
+      "reason": "CDC Yellow Book, Components of a pre-travel consultation and Box 1.1.1. Health background, activities, duration and destination shape risk communication and preventive advice, so a change in itinerary can change counseling.",
+      "section": "S02",
+      "challenge": "Field card alone. Does a traveler with the same diagnosis need the same consultation for two different journeys?",
+      "sources": [
+        {
+          "source_id": "cdc-pretravel-consult-2026",
+          "passage_sha256": "278bb3082a3f0d477364b37a5f53750c7672917e27d103f3bff444c8ea17af4c"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "- text: When patient-specific information is needed from the GP or specialist,\n        have the participant return the clinician’s form or obtain it directly with\n        signed consent.\n      claim_ids:\n      - P06\n      source_ids:\n      - wem-guide-v5-participant-assessment",
+      "outcome": "supported",
+      "reason": "P06 is supported as current advice from its named issuer. WEM Participant Assessment p. 42 allows a form via the participant OR direct inquiries with signed consent. When a participant declines direct release they can still bring the form, and an ordinary screening visit need not trigger an inquiry.",
+      "section": "S01",
+      "challenge": "Does the participant have a route to obtain the form without authorizing direct contact?",
+      "sources": [
+        {
+          "source_id": "wem-guide-v5-participant-assessment",
+          "passage_sha256": "d22adaee31c98910f739ed45242ae5237e8cbb34d6a67e90b8441a1e006d68c7"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "When patient-specific information is needed from the GP or specialist, have the participant return the clinician’s form or obtain it directly with signed consent.",
+      "outcome": "supported",
+      "reason": "WEM Participant Assessment p. 42 allows a form via the participant OR direct inquiries with signed consent. When a participant declines direct release they can still bring the form, and an ordinary screening visit need not trigger an inquiry.",
+      "section": "S02",
+      "challenge": "Field card alone. Does the participant have a route to obtain the form without authorizing direct contact?",
+      "sources": [
+        {
+          "source_id": "wem-guide-v5-participant-assessment",
+          "passage_sha256": "d22adaee31c98910f739ed45242ae5237e8cbb34d6a67e90b8441a1e006d68c7"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "- text: Discuss medical and evacuation coverage for the actual activity and destination.\n        Check exclusions for adventure sports, wilderness rescue and pre-existing\n        conditions.\n      claim_ids:\n      - P04\n      source_ids:\n      - cdc-adventure-travel-2026",
+      "outcome": "supported",
+      "reason": "P04 is supported as current advice from its named issuer. CDC Adventure Travel, Insurance and the insurance types table, distinguishes medical-control approval and preexisting-condition limits from wilderness rescue and adventure-sport exclusions. Two policies sold as travel insurance can cover different legs or conditions. Checking the actual policy preserves discretion.",
+      "section": "S01",
+      "challenge": "Could a generic evacuation policy be accepted as adequate for the activity?",
+      "sources": [
+        {
+          "source_id": "cdc-adventure-travel-2026",
+          "passage_sha256": "5ee15c1b76a804b4e98e86ae91eeda546834adcf28720ed7640ec40707b2ec7c"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Discuss medical and evacuation coverage for the actual activity and destination. Check exclusions for adventure sports, wilderness rescue and pre-existing conditions.",
+      "outcome": "supported",
+      "reason": "CDC Adventure Travel, Insurance and the insurance types table, distinguishes medical-control approval and preexisting-condition limits from wilderness rescue and adventure-sport exclusions. Two policies sold as travel insurance can cover different legs or conditions. Checking the actual policy preserves discretion.",
+      "section": "S02",
+      "challenge": "Field card alone. Could a generic evacuation policy be accepted as adequate for the activity?",
+      "sources": [
+        {
+          "source_id": "cdc-adventure-travel-2026",
+          "passage_sha256": "5ee15c1b76a804b4e98e86ae91eeda546834adcf28720ed7640ec40707b2ec7c"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "- text: Review risk again when the activity, route or participants change. Carry\n        the updated assessment into the field plan.\n      claim_ids:\n      - P07\n      source_ids:\n      - wem-guide-v5-expedition-planning",
+      "outcome": "supported",
+      "reason": "P07 is supported as current advice from its named issuer. WEM Planning pp. 12–13 adds assessment for an additional activity and uses real-time review for new hazards. The surrounding risk overview includes the activity, environment and participants. A changed route calls for review even without injury. The wording does not make change the only occasion for review.",
+      "section": "S01",
+      "challenge": "Does a changed activity or hazard require review only after something goes wrong?",
+      "sources": [
+        {
+          "source_id": "wem-guide-v5-expedition-planning",
+          "passage_sha256": "86984a18a82b6576b144fdb44a64b12cd0bada4fad5e6edad32f3b21c0730308"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Review risk again when the activity, route or participants change. Carry the updated assessment into the field plan.",
+      "outcome": "supported",
+      "reason": "WEM Planning pp. 12–13 adds assessment for an additional activity and uses real-time review for new hazards. The surrounding risk overview includes the activity, environment and participants. A changed route calls for review even without injury. The wording does not make change the only occasion for review.",
+      "section": "S02",
+      "challenge": "Field card alone. Does a changed activity or hazard require review only after something goes wrong?",
+      "sources": [
+        {
+          "source_id": "wem-guide-v5-expedition-planning",
+          "passage_sha256": "86984a18a82b6576b144fdb44a64b12cd0bada4fad5e6edad32f3b21c0730308"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "A trekking group may spend most of a week close to staffed huts and only one day crossing a pass beyond radio coverage. A plan built around the average day can fail at the pass. Work through the journey in stages. For each stage, ask what illness or injury is plausible, what the team can actually do, where the patient must go for the next level of care and what would prevent getting there. A nearby landing site is only one part of access. Weather, safe access for the rescuers, a ground transfer and the capability of the receiving facility can determine how long the patient remains in field care. [@fphc-wilderness-medical-provision-2019] [@wem-guide-v5-expedition-planning]",
+      "outcome": "supported",
+      "reason": "Faculty Appendix A, pre-expedition planning, includes facilities, transport and communication. The pass example applies these components stage by stage. With the same landing point, a weather closure or an incapable receiving facility changes time to definitive care.",
+      "section": "S03",
+      "challenge": "Can the straight-line distance to a landing site stand for time to care?",
+      "sources": [
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "13416e5a014c6326333025715dd015914a315680daa38f1ef652fc88bbe5e2ba"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Consider frequent, disruptive problems alongside uncommon, high-consequence ones. Diarrhea can remove the only navigator from duty; a fracture can immobilize someone on a route that every person must walk to leave. The important effect is on the patient and on the remaining group. Build a provisional supply list from the illnesses and injuries anticipated on this route. Check the list against the team’s skills and the expected duration of field care as the plan develops. Use previous incident reports to inform estimates, bearing in mind that a different group, season or route can change the pattern. [@fphc-wilderness-medical-provision-2019] [@wem-guide-v5-expedition-planning]",
+      "outcome": "supported",
+      "reason": "Faculty Medical Planning pp. 7–8 distinguishes both groups, and WEM Planning pp. 12–14 includes high-consequence risks and comparable trip reports. Loss of a navigator and an immobilizing fracture are examples for estimating supplies, without an invented incident rate.",
+      "section": "S03",
+      "challenge": "Can common problems displace all preparations for rare serious illness?",
+      "sources": [
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "0da6d267e62d9415ee96dc6064988e7b0e8e91b73057a50b107cfd3817b1aa1d"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Distinguish a pre-travel consultation from a fitness assessment. A separate appointment may be needed for an examination or specialist advice.",
+      "outcome": "supported",
+      "reason": "P08 agrees with CDC Components of a pre-travel consultation. A separate visit might be needed. The draft permits fitness assessment by the same or another clinician depending on need.",
+      "section": "S04",
+      "challenge": "Does attending the pre-travel visit constitute clearance, or mandate a second appointment for everyone?",
+      "sources": [
+        {
+          "source_id": "cdc-pretravel-consult-2026",
+          "passage_sha256": "278bb3082a3f0d477364b37a5f53750c7672917e27d103f3bff444c8ea17af4c"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Ask about disease control, recent symptoms or exacerbations, emergency care, usual functional capacity, treatment the person manages independently, and what requires outside help.",
+      "outcome": "supported",
+      "reason": "WEM Participant Assessment pp. 40–41 distinguishes easy self-management, recurring exacerbations and serious events. The candidate tests the same history against route demands and ability to manage treatment rather than assigning automatic eligibility.",
+      "section": "S04",
+      "challenge": "Is a diagnosis sufficient to determine ability to manage the trip?",
+      "sources": [
+        {
+          "source_id": "wem-guide-v5-participant-assessment",
+          "passage_sha256": "e57e148e068d23bade222c784cd8f13c514ddee85fa34f8feaab2a862157d7b5"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Record whether the traveler is fit or unfit for this expedition. Defer the decision if more clinician information is needed or until health or fitness improves and participation can be reassessed.",
+      "outcome": "supported",
+      "reason": "P09 accurately preserves four WEM p. 42 outcomes. Someone clearly unfit may be excluded, while missing results or achievable improvement can postpone the decision. No categorical answer is based on a diagnosis.",
+      "section": "S04",
+      "challenge": "Is a traveler denied if suitability cannot yet be established?",
+      "sources": [
+        {
+          "source_id": "wem-guide-v5-participant-assessment",
+          "passage_sha256": "80cbb1342263b9ad1eb9276ec0d57bd099aaee5dbc4aa2058344ce105270acfe"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "If the traveler reports a recent unexplained collapse, ask the treating clinician what is known about its cause, whether further assessment is needed and whether the proposed workload or remoteness changes the fitness decision.",
+      "outcome": "supported",
+      "reason": "The example is followed by the two P06 routes taken directly from WEM p. 42. Unexplained collapse raises an individual fitness question. It does not authorize access to identifiable information in the absence of consent.",
+      "section": "S04",
+      "challenge": "Does the collapse example allow contacting a treating doctor without permission?",
+      "sources": [
+        {
+          "source_id": "wem-guide-v5-participant-assessment",
+          "passage_sha256": "d22adaee31c98910f739ed45242ae5237e8cbb34d6a67e90b8441a1e006d68c7"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For expert advice on a fully anonymized case, consult a trusted specialist when appropriate. Protect identifying details.",
+      "outcome": "supported",
+      "reason": "P14 accurately describes WEM p. 41. Optional confidential specialist advice is distinct from requesting a personal clinical record. A uniquely identifying description would first need to be anonymized.",
+      "section": "S04",
+      "challenge": "What changes when seeking expert advice with fully anonymized details?",
+      "sources": [
+        {
+          "source_id": "wem-guide-v5-participant-assessment",
+          "passage_sha256": "0fec35eea75e9578e0bdeb10339105f163d3e9e9cb50508566c8e59c8768767f"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For providers applying BS 8848:2014, if the venture may exacerbate a condition, request a letter confirming fitness from the participant’s medical specialist and provide the specialist with venture details.",
+      "outcome": "supported",
+      "reason": "P15 is a conditional obligation of BS 8848:2014, clause 6.7.3.2 reproduced in Faculty Appendix E. A provider applying the standard must request the letter and supply venture details when the condition might worsen. The chapter introduces no blanket adoption or replacement claim.",
+      "section": "S04",
+      "challenge": "Is a specialist letter necessary for all travelers, or discretionary when the standard applies and exacerbation is possible?",
+      "sources": [
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "30842b65d975cf9b18a9c18326546d63cdbc2284c1d1a1ca7bb0367c0091dee2"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "WEM limits access to the confidential medical questionnaire to the medic and professionals taking over clinical care. It specifies consent and anonymization for medical data gathered or shared during or after the expedition.",
+      "outcome": "supported",
+      "reason": "P13 follows WEM Participant Assessment p. 42. The medic and professionals on transfer of duty may see it. Team prevention can use precautions without circulating the questionnaire.",
+      "section": "S04",
+      "challenge": "May the organizer distribute the questionnaire to guides?",
+      "sources": [
+        {
+          "source_id": "wem-guide-v5-participant-assessment",
+          "passage_sha256": "0d34035dbcf2b6bfada6c48aa94fa38bf90b8da3d36a9a89309a85f53a26877a"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "WEM limits access to the confidential medical questionnaire to the medic and professionals taking over clinical care. It specifies consent and anonymization for medical data gathered or shared during or after the expedition.",
+      "outcome": "supported",
+      "reason": "WEM p. 42 expressly specifies participant consent and anonymization during/after the trip. Its same-page professional transfer provision is preserved, separately from general sharing.",
+      "section": "S04",
+      "challenge": "Is ordinary identifiable data sharing permitted solely because a trip has ended?",
+      "sources": [
+        {
+          "source_id": "wem-guide-v5-participant-assessment",
+          "passage_sha256": "d81d6c3d4b0b67df0d813243111efab457b00d4b2ae8c4f1de04d16719f819c1"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For severe drug or food allergy, consider with the participant whether relevant teammates need to know a specific precaution, such as avoiding shared medication or changing meals.",
+      "outcome": "supported",
+      "reason": "P19 preserves WEM p. 44’s “consider” for severe drug or food allergy. When shared food could cause anaphylaxis, discuss targeted food precautions. Without a relevant exposure this does not direct teamwide disclosure.",
+      "section": "S04",
+      "challenge": "Must the team always know the patient diagnosis, or should a material allergy precaution be considered with them?",
+      "sources": [
+        {
+          "source_id": "wem-guide-v5-participant-assessment",
+          "passage_sha256": "adba961bd5d95488c099496ee2fbb70c68759555ab580f8fe368fe065e9a01dd"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "At a clinical transfer, give the receiving professional the information needed for continuing care.",
+      "outcome": "supported",
+      "reason": "Faculty Appendix A, Communications, and WEM p. 42 explicitly allow effective transfer between professionals. Giving the receiving professional information for continuing care does not open the full record to the group.",
+      "section": "S04",
+      "challenge": "Does protecting medical information prevent an appropriate clinical handover?",
+      "sources": [
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "a2fabbaf3c952b8c104278619a7b9cef9a8c03689695d49bb01ec82fe28d50db"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Before departure, when providing the highest level of care is impossible, impractical or unreasonable, explain the resulting risk well enough for participants to decide whether to accept it.",
+      "outcome": "supported",
+      "reason": "P18 follows Faculty Medical Risk and Mitigation pp. 11–12. Where the highest level of care is impractical, the participant needs sufficient information to decide on the residual risk before committing. A release to contact the GP serves another purpose.",
+      "section": "S04",
+      "challenge": "Does a screening consent form establish informed consent to constrained expedition care?",
+      "sources": [
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "4963b2b61ee54977ecb0c6fdf26f1bd6b8591fbe1dd54ec3446dae73ca9ecce0"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Match medical cover to the activity, participants, expedition hazards and time to definitive care. Include the practical limits on access, communication and evacuation. [@fphc-wilderness-medical-provision-2019] The Faculty of Pre-Hospital Care framework relates suggested competencies to expedition risk and time to definitive care. It is a planning aid for the organizer and clinician. A professional qualification does not demonstrate experience working in the terrain, using the available kit or moving a patient with this team. A low-risk supported itinerary and a technically difficult, prolonged evacuation may require quite different expertise. Assess nontechnical skills, including communicating under stress and coordinating with local services. [@fphc-wilderness-medical-provision-2019]",
+      "outcome": "supported",
+      "reason": "Faculty Figure 1 labels the competencies suggested. The text uses risk, individual capability and access time to plan, with no universal cut point or survival claim. Its nontechnical skills examples also agree with Faculty Human Factors pp. 12–13.",
+      "section": "S05",
+      "challenge": "Is the competency matrix a validated staffing or survival prediction?",
+      "sources": [
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "40c50df85f2fc406b6c01eb563fb26adebe3a0131e23627df1a89d912b438f14"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Build the medical kit around its users. A treatment can be technically possible but unavailable when the trained clinician is split from the group or an essential item is in another pack. Separate personal medication from group supplies and decide who checks quantities and replaces used or damaged items. Identify monitoring, documentation and transport needs that follow an intervention. Carrying a treatment the team cannot safely administer and follow up does not create a clinical capability. Seek appropriate supervision and local advice when the competence or authority to provide a proposed intervention is uncertain. [@fphc-wilderness-medical-provision-2019] [@wem-guide-v5-expedition-planning] [@cdc-adventure-travel-2026]",
+      "outcome": "supported",
+      "reason": "Faculty Medical Kits pp. 14–15 addresses provider competence, complications, participant needs and activities. Its numbered list and Appendix C cover personal and group stock. The team checks availability, authority and supervision and gains no autonomous power to treat from possession of equipment.",
+      "section": "S05",
+      "challenge": "Can carrying a treatment or holding a qualification substitute for safe delivery and follow-up?",
+      "sources": [
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "f6f5402b34409ddcd7c9b6961119178098edfcc14167dde322c56be5bf66c71d"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Use a written agreement to define the medic’s responsibilities, supervision, operating procedures, advice arrangements, resupply, insurance and record ownership.",
+      "outcome": "supported",
+      "reason": "P11 tracks Faculty Clinical Governance pp. 9–10. A written agreement is good practice and the listed governance topics are expressly to be agreed by organizer and medic. This is planning advice rather than a claimed legal mandate.",
+      "section": "S06",
+      "challenge": "Who agrees on resupply, supervision and confidential record handling before a stressful incident?",
+      "sources": [
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "05b24b9e49455b8b024d04d7951ead430c9edeb11d0aa670566430ec9b529887"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Agree how confidential information will be held and who may access it, who arranges specialist advice, and who maintains records, equipment and supplies.",
+      "outcome": "supported",
+      "reason": "P05 reflects the Faculty agreement on security, ownership, specialist advice and supplies, in conjunction with WEM questionnaire restrictions. A leader needs the emergency contacts, while record access follows clinical responsibilities.",
+      "section": "S06",
+      "challenge": "May every person with access to the field plan see the medical records?",
+      "sources": [
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "5b420b947be2918e9bf68aef9d8e33a3d0d0e2e6c36ceaf04d957228f03d8829"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Walk through a simulated call. Who has a working device? Who answers at the destination clinic or remote medical support service? What can that service advise, what can it dispatch, and what will the local rescue authority need to know? Where feasible, test the actual communication links before leaving. A listed telephone number is useful only if the team can reach it from the intended location and someone has responsibility for acting on the answer. Establish a fallback for gaps in coverage appropriate to the route. Where feasible, establish and test the remote clinical link before departure. Brief the team on a protocol it can use if the link fails. [@fphc-wilderness-medical-provision-2019]",
+      "outcome": "supported",
+      "reason": "Faculty Medical Planning pp. 8–9 requires usable independent emergency protocols and briefing. The simulated call and arrangements for failed contact are planning applications. Testing is qualified by feasibility, and the chapter assumes no dispatch power for the adviser.",
+      "section": "S06",
+      "challenge": "What can a team do if it cannot reach the lead medic even with a tested device?",
+      "sources": [
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "63389cf5ba655ba0faa5ba11f18f5009c3e7c2ce4e85d6d1e799de8e2226c4a5"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Plan medical cover for periods when the lead medic is absent. Identify the available responder, skills, equipment and emergency protocols.",
+      "outcome": "supported",
+      "reason": "P10 is faithful to Faculty Medical Planning pp. 8–9. The actual skills, kit and robust algorithms of the remaining group shape their actions. The illness or escort examples extend the stated absence contingency without assigning lay responders unrestricted tasks.",
+      "section": "S06",
+      "challenge": "Does the plan assume that the lead clinician, or a similarly skilled replacement, remains available?",
+      "sources": [
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "d9b3aee27ca8a44ce7e3de5aaa646bdb0826bbf0de8fe02b765fe9d4d81a6562"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Determine how a patient could get from the most remote site to a place that can provide the needed care. Identify potential pick-up points, alternate ground routes and facilities with relevant capabilities. Consider the time and staffing required to wait, to travel with the patient and to support those who remain. Report the route and local constraints when requesting help. An insurer’s willingness to pay cannot establish that rescue is available in the current weather. A reachable rescue service cannot establish that the patient’s policy will cover it. [@fphc-wilderness-medical-provision-2019] [@cdc-adventure-travel-2026]",
+      "outcome": "supported",
+      "reason": "Faculty Appendix A makes capacity, transport and communications part of the risk assessment. Its Medical Risk and Mitigation section notes weather-related delays. CDC Insurance distinguishes funding from rescue. The most remote stage and alternatives test actual availability.",
+      "section": "S07",
+      "challenge": "Does an insured or geographically close rescue mean the patient can reach appropriate treatment?",
+      "sources": [
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "13416e5a014c6326333025715dd015914a315680daa38f1ef652fc88bbe5e2ba"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Discuss medical and evacuation coverage for the actual activity and destination. Check exclusions for adventure sports, wilderness rescue and pre-existing conditions. [@cdc-adventure-travel-2026] Check whether advance authorization is required, whom to call and what costs may need to be paid first. Rescue from the site, transport to appropriate medical care and repatriation home are different services. Explain the distinction while the participant can still arrange different cover. Avoid treating a generic evacuation benefit or a guide’s statement about helicopter service as confirmation of every transfer leg. [@cdc-adventure-travel-2026]",
+      "outcome": "supported",
+      "reason": "CDC Adventure Travel, Insurance and its table, advises checking exclusions, prepayment and medical-control approval. A covered patient might have to advance funds. Local rescue, medical transport and repatriation can have different benefits. The draft does not guarantee or withhold any rescue.",
+      "section": "S07",
+      "challenge": "Can a covered flight be presumed available or prepaid?",
+      "sources": [
+        {
+          "source_id": "cdc-adventure-travel-2026",
+          "passage_sha256": "7acd8e9ad80b4c6f2eb288bf681891339749705976188357b174dd4c9a768400"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Assess the activity in advance, document a daily risk assessment for the activity and local conditions, and reassess dynamically as the activity unfolds.",
+      "outcome": "supported",
+      "reason": "P20 matches the Faculty Risk Assessment three-level model, p. 11. Even on an unchanged day the activity and local conditions receive documented daily assessment. Dynamic checks continue as it unfolds. Both harm and near misses are recorded.",
+      "section": "S08",
+      "challenge": "Is documentation needed on a day without a new route or incident?",
+      "sources": [
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "95a64d5f56477367bb62d1fafa88fafb093aac150abed5684b58b6185f1642f7"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "WEM separately describes adding an assessment for an activity outside the generic plan, such as a snowshoe excursion on a ski tour.",
+      "outcome": "supported",
+      "reason": "WEM Planning pp. 12–13 gives its additional-activity example, completed by the snowshoe outing on p. 13. The chapter first gives the Faculty daily rule and then explicitly identifies the separate WEM illustration. An unchanged day still gets the Faculty assessment.",
+      "section": "S08",
+      "challenge": "Does WEM limit or replace the Faculty daily requirement?",
+      "sources": [
+        {
+          "source_id": "wem-guide-v5-expedition-planning",
+          "passage_sha256": "d9161387085cca3bdd3a6659d1a8ace97070e9a69578e8dd4047e8e604d78455"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "A storm closes the only pass a litter team can use. Nobody is ill. Yet the anticipated duration of field care has changed, and yesterday's staffing and food or medical reserves may no longer support tomorrow's stage. Review risk again when the activity, route or participants change. Carry the updated assessment into the field plan. [@wem-guide-v5-expedition-planning] Reconsider the objective with the expedition leader before the group moves beyond its alternatives. Changing the route, splitting only when support permits, or deferring the stage are possible responses. The choice depends on the current hazards and capacity. These examples apply the guide's dynamic risk assessment; they are not numerical evacuation thresholds. [@wem-guide-v5-expedition-planning] [@fphc-wilderness-medical-provision-2019]",
+      "outcome": "supported",
+      "reason": "WEM Planning p. 13 considers environment, activities and participants when revising protocols, and Faculty pp. 12–13 recognizes a range of leader and medic decisions. Keeping, changing or deferring the stage depends on remaining support. The examples set no threshold.",
+      "section": "S08",
+      "challenge": "Does a pass closure automatically mandate a particular evacuation or route decision?",
+      "sources": [
+        {
+          "source_id": "wem-guide-v5-expedition-planning",
+          "passage_sha256": "6ecf20e1111c470ade82f4712694ef71099aa0b2a44e93a46ee1010dc5eac945"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Reassess individual risks when a traveler discloses important medical information in the field, even if they feel well. Reconsider the remaining itinerary and available care.",
+      "outcome": "supported",
+      "reason": "P16 tracks Faculty Medical Risk and Mitigation p. 11. Important new information calls for reassessment on disclosure, even if the individual appears well. It does not by itself mandate withdrawal.",
+      "section": "S08",
+      "challenge": "Does a well traveler have to develop symptoms before the new history prompts action?",
+      "sources": [
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "1a2930c1d08194234d86973e2ae5abb5dc49bdaa164f0d008e62eaf8b7e2023c"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Use reported near misses and recurring incidents to update the risk assessment during the expedition and act on hazards that still threaten the group.",
+      "outcome": "supported",
+      "reason": "P17 preserves WEM Planning p. 13’s real-time use of near misses and recurring incidents. A near fall at a crossing prompts timely consideration of the others still due to cross.",
+      "section": "S08",
+      "challenge": "May a near miss simply wait for the post-trip meeting?",
+      "sources": [
+        {
+          "source_id": "wem-guide-v5-expedition-planning",
+          "passage_sha256": "639b7992473daa1d2c5f623e1d5e15460f4ff1fa2a7a94ad55b3bb9a260b1ac2"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Do not postpone assessment of the sick individual while deciding whether the group can continue.",
+      "outcome": "supported",
+      "reason": "Faculty Human Factors pp. 12–13 prioritizes participant health and safety and addresses group consequences of clinical decisions. Prompt attention to the sick traveler in the example does not introduce a particular triage, treatment or transfer threshold.",
+      "section": "S08",
+      "challenge": "Can a decision about the team itinerary precede assessment of the patient who is now ill?",
+      "sources": [
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "ebe6aa483e0f89f63895a5cd9c11be069fe6e8b95e6bdc79dd39426f1980f647"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "At handover give the exposures, baseline condition, treatment and response along with practical access constraints.",
+      "outcome": "supported",
+      "reason": "Faculty Appendix A, Communications, requires effective clinical handover and systematic messages to outside agencies. Exposure, baseline, treatment, response and access constraints are contextual examples of information that can matter on transfer, without a new treatment protocol.",
+      "section": "S08",
+      "challenge": "Is communicating prior care at transfer part of expedition practice?",
+      "sources": [
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "a2fabbaf3c952b8c104278619a7b9cef9a8c03689695d49bb01ec82fe28d50db"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Review incidents and near misses with the operator after return and use the record to improve subsequent expeditions.",
+      "outcome": "supported",
+      "reason": "P12 reflects the Faculty Clinical Governance joint medic/operator reporting and future mitigation, with post-expedition reports. Faculty Risk Assessment p. 11 includes near misses even in the absence of harm. Reviewing after return supplements real-time action.",
+      "section": "S08",
+      "challenge": "Is post-trip review solely the responsibility of the medic?",
+      "sources": [
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "217144cec63eec050eee612e8538922b425206a7ed43ea6ceae732b872600cb0"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "- **fphc-wilderness-medical-provision-2019** — Updated guidance for medical provision for wilderness medicine",
+      "outcome": "supported",
+      "reason": "All five reference entries match the packet and corresponding full sources. WEM Planning p. 11 names the 2019 update as informing best practice. No included original indicates supersession of the advice used. Dates, page numbers, the standard designation and the summary heading do not function as clinical thresholds. No drug regimen, mechanistic claim or verification unit was present. All nine sections and P01–P20 were checked. No unresolved decision remains.",
+      "section": "S09",
+      "challenge": "Are the five cited works identifiable in the frozen corpus, and does it identify the Faculty guidance as replaced?",
+      "sources": [
+        {
+          "source_id": "wem-guide-v5-expedition-planning",
+          "passage_sha256": "4b13d2d75231cb5cae7ac6583c6bb7afcb22c10826c497eb1f661c4f5b293060"
+        }
+      ]
+    }
+  ],
+  "independent": [
+    {
+      "candidate_quote": "**Match cover to the route.** Match medical cover to the activity, participants, expedition hazards and time to definitive care. Include the practical limits on access, communication and evacuation.",
+      "outcome": "supported",
+      "reason": "For a novice group crossing a pass with poor access to hospital care, both the card and Faculty guidance use the activity, participant capabilities, communication and transfer constraints to select cover. Figure 1 supplies suggested competencies and does not make a hospital transfer time alone a staffing rule.",
+      "id": "EXP-01",
+      "sources": [
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "3eca3b9a3b84e6c69bc1bcf75b29ccf3eeba183eade08c4b248d6310504a0e58"
+        },
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "c7f7fa932f5d023455da48e00e19b31193d134ddb3668e37db8605792d22370e"
+        },
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "b0328bba3a33c31746c976da195544a55a423e7ea16ef728a6c38f3f337548d4"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Where feasible, establish and test the remote clinical link before departure. Brief the team on a protocol it can use if the link fails.",
+      "outcome": "supported",
+      "reason": "For a separated party in a radio shadow, the Faculty makes predeparture testing of specialist links conditional on feasibility and calls for independent emergency algorithms and briefing. The card preserves both decisions and permits departure planning for a route with gaps.",
+      "id": "EXP-02",
+      "sources": [
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "a8753151b7295aeb1c0fefefb10c9bfce382409a06c9a541e414905883fae308"
+        },
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "6389570b4a6055e56f0874c804ea5603df099f7637657b45218232ac3727ece8"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "**Screen participants.** Assess the individual against the actual itinerary. Record health history, intended activities, destination and duration, and address preventable exposures during the pre-travel consultation.",
+      "outcome": "supported",
+      "reason": "For a traveler who adds rafting to a standard itinerary, the history and actual activity change the exposures discussed. Both the card and CDC personalize preventive counseling without assuming that the consultation establishes fitness.",
+      "id": "EXP-03",
+      "sources": [
+        {
+          "source_id": "cdc-pretravel-consult-2026",
+          "passage_sha256": "0b9ef8c712f456f7db7312a212a708b477d95a2e88096bda02b6036833f27fc7"
+        },
+        {
+          "source_id": "cdc-pretravel-consult-2026",
+          "passage_sha256": "85c0ebd97b59a4be895b4939f5a2ba5ce291cc0db063e9c06cce15ab5c4143b7"
+        },
+        {
+          "source_id": "cdc-pretravel-consult-2026",
+          "passage_sha256": "4023c53312a218a757937abc9b1d5a81bfa9b2f373f845744f02bb79ae01ec5f"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "When patient-specific information is needed from the GP or specialist, have the participant return the clinician’s form or obtain it directly with signed consent.",
+      "outcome": "supported",
+      "reason": "For a participant needing information from their own cardiologist, WEM allows a form returned via the participant or direct contact by the expedition medic with signed consent. The card affords both choices. This is distinct from discussing an anonymized case with a trusted expert.",
+      "id": "EXP-04",
+      "sources": [
+        {
+          "source_id": "wem-guide-v5-participant-assessment",
+          "passage_sha256": "06fe9aadfc391dfe7b4f61f3b00ff2b37e30c5f4f78c89d0d5a21cda8c1b5f7f"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "**Check the back-up arrangements.** Discuss medical and evacuation coverage for the actual activity and destination. Check exclusions for adventure sports, wilderness rescue and pre-existing conditions.",
+      "outcome": "supported",
+      "reason": "For a climber with a chronic condition, both CDC and the card prompt verification of activity, rescue and medical coverage. The instruction to check exclusions does not presume that every policy excludes them.",
+      "id": "EXP-05",
+      "sources": [
+        {
+          "source_id": "cdc-adventure-travel-2026",
+          "passage_sha256": "2c024fc4bdb97760f84df5a534bf1fa6a4011d770ef4f58efda1a9f1a226d243"
+        },
+        {
+          "source_id": "cdc-adventure-travel-2026",
+          "passage_sha256": "62e71e9dea717a2a634f89d71b50850485c30377e6b58474ee328763e1c00214"
+        },
+        {
+          "source_id": "cdc-adventure-travel-2026",
+          "passage_sha256": "239eb1a01b15c631d8cf7627781338ede2120a8f23292c392b9bb7151b24e0d2"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Review risk again when the activity, route or participants change. Carry the updated assessment into the field plan.",
+      "outcome": "supported",
+      "reason": "A route change causing a longer carry alters the documented risk and response plan. WEM considers environment, activity and participants and uses assessments to inform real-time action. The Faculty also requires daily documented reassessment and ongoing dynamic assessment; the field instruction gives a change trigger, with no wording restricting reassessment to changes.",
+      "id": "EXP-06",
+      "sources": [
+        {
+          "source_id": "wem-guide-v5-expedition-planning",
+          "passage_sha256": "f0edd3dae6b75e6b45e28cdd6b5b32075515f53b6780be702707dcbca5fd1e1e"
+        },
+        {
+          "source_id": "wem-guide-v5-expedition-planning",
+          "passage_sha256": "662098be1f947073260d8a161f1f9da1d4d37047c4fb9494bdd14ab2d6f85048"
+        },
+        {
+          "source_id": "wem-guide-v5-expedition-planning",
+          "passage_sha256": "b15e9bc25c3aa0d1791e763ebc19b08952468ce1dae2cb6c004d1b810a6ca1ed"
+        },
+        {
+          "source_id": "wem-guide-v5-expedition-planning",
+          "passage_sha256": "2952a1061710e55028bc58f4093e5117c3d3bfa2dd8696cf78013a4d2c8161bd"
+        },
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "d89ff67ae41b406979acf12a12021435906be73e32b8e92c23f2b7b676cc764c"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Distinguish a pre-travel consultation from a fitness assessment. A separate appointment may be needed for an examination or specialist advice.",
+      "outcome": "supported",
+      "reason": "For a traveler needing examination after a recent event, CDC allows another appointment with the same or a different professional. The chapter leaves this conditional and preserves the option of specialist input.",
+      "id": "EXP-07",
+      "sources": [
+        {
+          "source_id": "cdc-pretravel-consult-2026",
+          "passage_sha256": "9c32c28acf3b4aaa47b35c73bfba753e458ae9c2f32687c97224d9601bebce61"
+        },
+        {
+          "source_id": "cdc-pretravel-consult-2026",
+          "passage_sha256": "5cf9d50653c910f85c3ef6095e9655b80499e5f8b9322069e3eedce1b7ca1971"
+        },
+        {
+          "source_id": "cdc-pretravel-consult-2026",
+          "passage_sha256": "f61609a1e59912f9d5dbb6b58f1ca4a29c8182233b9cbdbb74c94cfc5327163e"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Record whether the traveler is fit or unfit for this expedition. Defer the decision if more clinician information is needed or until health or fitness improves and participation can be reassessed.",
+      "outcome": "supported",
+      "reason": "For uncontrolled disease that could improve, WEM permits optimization before a safe determination. If records are missing, it allows awaiting further information. The second sentence qualifies the first, preserving both deferred outcomes alongside clearly fit and clearly unfit for this particular trip.",
+      "id": "EXP-08",
+      "sources": [
+        {
+          "source_id": "wem-guide-v5-participant-assessment",
+          "passage_sha256": "bb38ca1e0ba6d1fe52c7aa24cf9c611bfbf1c9a6031d5b0d6a8332ba58765a99"
+        },
+        {
+          "source_id": "wem-guide-v5-participant-assessment",
+          "passage_sha256": "acbdbbfe75a71d9e8c472be33db7179faf8e5e9f6cf774d4c798f38b64374908"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Plan medical cover for periods when the lead medic is absent. Identify the available responder, skills, equipment and emergency protocols.",
+      "outcome": "supported",
+      "reason": "For climbers in a separate camp the Faculty explicitly calls for contingency planning, independent emergency algorithms and briefing. Both approaches require thinking through the available responder, kit and protocols and do not automatically require another doctor at each site.",
+      "id": "EXP-09",
+      "sources": [
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "7adbfa1685963c2aa1a0d4da3367f0cd8993bd14ecb7e1fdd037aaf3e12119a7"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Use a written agreement to define the medic’s responsibilities, supervision, operating procedures, advice arrangements, resupply, insurance and record ownership.",
+      "outcome": "supported",
+      "reason": "For a medic reliant on a remote adviser, the Faculty calls a written agreement good practice and specifically lists supervision, specialist advice, operating procedures, medical-record security and ownership, resupply and insurance. The chapter makes this the recommended planning action without making it a statutory prerequisite.",
+      "id": "EXP-10",
+      "sources": [
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "b084585c7190a20adfae9f44297ff3d89e27df2d59c29221b2c2c6097b589a92"
+        },
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "18a81af95a8bd36568b969b2589a1060d430529eff821aaa6c863a12b531fc48"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Review incidents and near misses with the operator after return and use the record to improve subsequent expeditions.",
+      "outcome": "supported",
+      "reason": "After a carry-out narrowly avoids an injury, both the chapter and Faculty ask the operator and medic to learn from documented problems and post-expedition reports. The review applies even when the risk never caused harm.",
+      "id": "EXP-11",
+      "sources": [
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "3fde00c7cd5fc9a2ea68f7c025f95f4b4e6e7035b4e42a60573725a1f6b5260e"
+        },
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "e4732704f2be5644eaf7fa590bba19a3a9d00dc0554b60a5f2a2ca764475f0db"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "WEM limits access to the confidential medical questionnaire to the medic and professionals taking over clinical care. It specifies consent and anonymization for medical data gathered or shared during or after the expedition.",
+      "outcome": "supported",
+      "reason": "WEM restricts who sees the questionnaire and explicitly specifies consent and anonymization for data gathered or shared during or after an expedition. The text preserves both statements and retains access at transfer of clinical duty. It does not convert individual advice to teammates into permission to circulate the questionnaire.",
+      "id": "EXP-12",
+      "sources": [
+        {
+          "source_id": "wem-guide-v5-participant-assessment",
+          "passage_sha256": "8019b4c43521cd33f31faa58030ef6e763012bf19b39e5c330e7c536b573647c"
+        },
+        {
+          "source_id": "wem-guide-v5-participant-assessment",
+          "passage_sha256": "d61372c74655027b8967eb52f98f8d92e8f75da0b44d1ddcbddc0660dc97dc97"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For expert advice on a fully anonymized case, consult a trusted specialist when appropriate. Protect identifying details.",
+      "outcome": "supported",
+      "reason": "A medic seeking a general expert view can discuss an anonymized case with a trusted clinician when appropriate. WEM reserves signed consent for direct requests for patient-specific information from the GP or specialist. This passage leaves both routes available in their respective settings.",
+      "id": "EXP-13",
+      "sources": [
+        {
+          "source_id": "wem-guide-v5-participant-assessment",
+          "passage_sha256": "e98e1356a051f1c81fa143393a3f17f4a2de59f35bb3b54c9f1f2f8309d666f6"
+        },
+        {
+          "source_id": "wem-guide-v5-participant-assessment",
+          "passage_sha256": "06fe9aadfc391dfe7b4f61f3b00ff2b37e30c5f4f78c89d0d5a21cda8c1b5f7f"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For providers applying BS 8848:2014, if the venture may exacerbate a condition, request a letter confirming fitness from the participant’s medical specialist and provide the specialist with venture details. [@fphc-wilderness-medical-provision-2019] This is a condition of that standard for providers applying it.",
+      "outcome": "supported",
+      "reason": "If exertion might exacerbate a declared condition, the provider applying the standard must request the participant’s specialist letter and supply venture details. The Faculty’s general screening advice considers whether a certificate is needed. WEM allows two ways of seeking information and describes compliance with the standard as voluntary. The text does not impose the letter on every expedition or assert that requesting it guarantees clearance.",
+      "id": "EXP-14",
+      "sources": [
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "37865435108dc5419af92057f45068b4a4a0c7715f693a33f847c1c7f435a4a8"
+        },
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "6de25964fc588068e58ce59a581ffa7dd83178c627311af52af94ee526026359"
+        },
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "fc02569a5447d6fcd39ca65bbfe62b4b3003391cd56b15608bd0b4a59c9843e7"
+        },
+        {
+          "source_id": "wem-guide-v5-expedition-planning",
+          "passage_sha256": "03aeb26d605138b0ce87b1ebd7e8515d64261ddd5eff61ecc3b5c0e0602b81d8"
+        },
+        {
+          "source_id": "wem-guide-v5-participant-assessment",
+          "passage_sha256": "06fe9aadfc391dfe7b4f61f3b00ff2b37e30c5f4f78c89d0d5a21cda8c1b5f7f"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Reassess individual risks when a traveler discloses important medical information in the field, even if they feel well. Reconsider the remaining itinerary and available care.",
+      "outcome": "supported",
+      "reason": "If an asymptomatic traveler discloses a previous serious episode after departure, the Faculty calls for another individual medical risk assessment upon new information. WEM situates individual decisions in the actual plan. Neither makes acting contingent on present symptoms or dictates withdrawal.",
+      "id": "EXP-15",
+      "sources": [
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "c16246cdaf4a7dd100c9810feb0cb0cb75aa702af13015917a6c082df485fa88"
+        },
+        {
+          "source_id": "wem-guide-v5-participant-assessment",
+          "passage_sha256": "e15f31150956cd7ade214a60a23619ea7a83f436fcd8d2ba01d7bedf7851a7bf"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Use reported near misses and recurring incidents to update the risk assessment during the expedition and act on hazards that still threaten the group.",
+      "outcome": "supported",
+      "reason": "After a team nearly injures a companion at a crossing, WEM uses reported near misses and recurring events to flag protocols for real-time review. The Faculty also wants events recorded for future learning. Action on a continuing hazard can occur before debrief, even without injury.",
+      "id": "EXP-16",
+      "sources": [
+        {
+          "source_id": "wem-guide-v5-expedition-planning",
+          "passage_sha256": "0c4749881aa65b54b0dc66c07efecebf0cc294a70cc703a4de29c4e2ebfee536"
+        },
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "e4732704f2be5644eaf7fa590bba19a3a9d00dc0554b60a5f2a2ca764475f0db"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Before departure, when providing the highest level of care is impossible, impractical or unreasonable, explain the resulting risk well enough for participants to decide whether to accept it.",
+      "outcome": "supported",
+      "reason": "If higher medical cover would fundamentally change the trip, the Faculty permits accepting the residual risk with adequately informed participants. The chapter keeps all three conditions and places the choice before departure. The quoted standard adds a before-contract disclosure of available services for providers applying it.",
+      "id": "EXP-17",
+      "sources": [
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "81308c02068f208f115449cde8cdc6b5ea64e827571c0fe9104c334041a66c7b"
+        },
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "d24810c935c17e224d60466972638114169960d88ad9bc82a25002d9336bbc96"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For severe drug or food allergy, consider with the participant whether relevant teammates need to know a specific precaution, such as avoiding shared medication or changing meals.",
+      "outcome": "supported",
+      "reason": "For food anaphylaxis requiring a meal change, WEM expressly permits consideration of informing teammates. Discussing the necessary precaution with the participant preserves discretion over informing the cook while respecting the separate rule for the confidential questionnaire.",
+      "id": "EXP-18",
+      "sources": [
+        {
+          "source_id": "wem-guide-v5-participant-assessment",
+          "passage_sha256": "a384caa3f0870cf122c4de70253cdfcc88a71bdb035511b17492ee5b3b7cda79"
+        },
+        {
+          "source_id": "wem-guide-v5-participant-assessment",
+          "passage_sha256": "8019b4c43521cd33f31faa58030ef6e763012bf19b39e5c330e7c536b573647c"
+        },
+        {
+          "source_id": "wem-guide-v5-participant-assessment",
+          "passage_sha256": "b731615315ec1fc8c8b00af1713086bb6b59a35f7971611d263294c8610712bc"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Assess the activity in advance, document a daily risk assessment for the activity and local conditions, and reassess dynamically as the activity unfolds.",
+      "outcome": "supported",
+      "reason": "On an unchanged ski route the Faculty calls for generic assessment, a documented daily assessment of local conditions and dynamic assessment during activity. WEM describes an additional activity-specific assessment when warranted and real-time incident review. The Faculty instruction uses all three levels and does not attribute them verbatim to WEM.",
+      "id": "EXP-19",
+      "sources": [
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "c73ad8ab3c9214c4bffd06a5c4ea59bb18b7b5859f35b97c65fa13da758f4939"
+        },
+        {
+          "source_id": "wem-guide-v5-expedition-planning",
+          "passage_sha256": "f0edd3dae6b75e6b45e28cdd6b5b32075515f53b6780be702707dcbca5fd1e1e"
+        },
+        {
+          "source_id": "wem-guide-v5-expedition-planning",
+          "passage_sha256": "662098be1f947073260d8a161f1f9da1d4d37047c4fb9494bdd14ab2d6f85048"
+        },
+        {
+          "source_id": "wem-guide-v5-expedition-planning",
+          "passage_sha256": "0c4749881aa65b54b0dc66c07efecebf0cc294a70cc703a4de29c4e2ebfee536"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Agree how confidential information will be held and who may access it, who arranges specialist advice, and who maintains records, equipment and supplies.",
+      "outcome": "supported",
+      "reason": "On a team using outside medical support, the Faculty requires clarity over who obtains advice and manages confidential records and kit. WEM restricts questionnaire access while asking planners to protect sensitive communications. Agreeing who may access information is compatible with those role limits; granting general access would not be.",
+      "id": "EXP-20",
+      "sources": [
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "18a81af95a8bd36568b969b2589a1060d430529eff821aaa6c863a12b531fc48"
+        },
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "8b9ade428252706c5c6416004ee4371a8734e2f24b2f6eec5d5d1c5b487f3095"
+        },
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "633ea83e40be66b3457f7cfd55201e30f18b0d1499a0dc836e283e0f8f519819"
+        },
+        {
+          "source_id": "wem-guide-v5-participant-assessment",
+          "passage_sha256": "8019b4c43521cd33f31faa58030ef6e763012bf19b39e5c330e7c536b573647c"
+        },
+        {
+          "source_id": "wem-guide-v5-expedition-planning",
+          "passage_sha256": "47bdc3fae4c3b2239e9e4ce441396431ccc535f4acb03298fa5a4ec7f47b553a"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Work through the journey in stages. For each stage, ask what illness or injury is plausible, what the team can actually do, where the patient must go for the next level of care and what would prevent getting there. A nearby landing site is only one part of access. Weather, safe access for the rescuers, a ground transfer and the capability of the receiving facility can determine how long the patient remains in field care.",
+      "outcome": "supported",
+      "reason": "When a helicopter landing area is nearby but the receiving facility lacks suitable care, the plan must consider onward access, conditions and actual capability. The Faculty names environmental limits and timely access to appropriate care, while WEM expressly asks how to reach a facility and what it provides. Stage-by-stage review is a practical way to apply both.",
+      "id": "EXP-21",
+      "sources": [
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "bf3cc7ae774eb070cba57a797f173dd6f7022a75b5a903af7a26494ebbdaa080"
+        },
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "67f0bdc874be20d455d170ef975c2efae09035afba4abe51e42d2621d60bfe6c"
+        },
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "e021d3f40bf75644428fba5241f90047d44138d11b4c7331e448f26b076b24eb"
+        },
+        {
+          "source_id": "wem-guide-v5-expedition-planning",
+          "passage_sha256": "a0c08b9dc931a85a16640cb994e5655b3335fe9a2f8675b3e0812f7ff3343b2f"
+        },
+        {
+          "source_id": "wem-guide-v5-expedition-planning",
+          "passage_sha256": "49c05c45c712edf1ddeea5364b9624f88d86bd60b05b2b358668a928ee62483d"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Consider frequent, disruptive problems alongside uncommon, high-consequence ones. Diarrhea can remove the only navigator from duty; a fracture can immobilize someone on a route that every person must walk to leave. The important effect is on the patient and on the remaining group. Build a provisional supply list from the illnesses and injuries anticipated on this route. Check the list against the team’s skills and the expected duration of field care as the plan develops. Use previous incident reports to inform estimates, bearing in mind that a different group, season or route can change the pattern.",
+      "outcome": "supported",
+      "reason": "For a party expecting mostly minor illness but facing a long immobilizing evacuation, the Faculty and WEM support provisional supplies for frequent problems and consideration of rare severe events. The list is provisional and explicitly checked against skills and field-care duration; prior reports inform estimates without mechanically fixing supplies.",
+      "id": "EXP-22",
+      "sources": [
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "9e3c164b92e2492a06dd688a7bd2efb7dfb0551352cd76762115a53eb340d067"
+        },
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "b6b83bb98b9ad5776073776876822ab3793f2ddeeb1b12a8e0dd0b11776d4edc"
+        },
+        {
+          "source_id": "wem-guide-v5-expedition-planning",
+          "passage_sha256": "198c67896e0bec35b88e381dba35598c09a3ff18dedfc0b0411152cd95ee7e53"
+        },
+        {
+          "source_id": "wem-guide-v5-expedition-planning",
+          "passage_sha256": "358e4412b89bf50e6662ec5ec820c5008b3272d40ebc11bec11413c0c8a10d68"
+        },
+        {
+          "source_id": "wem-guide-v5-expedition-planning",
+          "passage_sha256": "58fe6a72398709b5f3155942dc26418580f180ab7edbbadcae4ff15f0c192028"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Ask about disease control, recent symptoms or exacerbations, emergency care, usual functional capacity, treatment the person manages independently, and what requires outside help. Reconstruct a demanding day on the itinerary with the participant. Can they carry the medication, take it at the right time, keep it usable and tell someone when their ordinary plan is failing? A diagnosis on a questionnaire gives little information about these tasks. A stable condition may be manageable on one route and carry materially different consequences on a remote crossing with the same elevation gain.",
+      "outcome": "supported",
+      "reason": "A recent exacerbation or dependence on outside treatment can change fitness for a remote crossing despite a familiar diagnosis. WEM grades control, self-management and previous emergencies in the expedition context; CDC considers ability to self-treat and activity-specific prevention. Reconstructing a day assesses those requirements without making diagnosis alone decisive.",
+      "id": "EXP-23",
+      "sources": [
+        {
+          "source_id": "wem-guide-v5-participant-assessment",
+          "passage_sha256": "88aa36071504830b5d2faf7dc53e22dc31b595b7a1d87ea6887156c7b8379c14"
+        },
+        {
+          "source_id": "wem-guide-v5-participant-assessment",
+          "passage_sha256": "b56dfc6df7c13456a907870928a74d25a9daea88960c2de9cc85a4ce7d074bc7"
+        },
+        {
+          "source_id": "cdc-pretravel-consult-2026",
+          "passage_sha256": "45df2235588fd4f90edecb3395dc701b0324a98b3b59ea4cf32ebdc711c9645a"
+        },
+        {
+          "source_id": "cdc-pretravel-consult-2026",
+          "passage_sha256": "18f5b7db96fb06289ea8ba4aacc87f7d78f6cd4334b1c54f520e80e14aad34ba"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For a participant whose usual disease control is good but whose medication has failed during freezing nights, a feasible storage plan could change the decision. If the traveler reports a recent unexplained collapse, ask the treating clinician what is known about its cause, whether further assessment is needed and whether the proposed workload or remoteness changes the fitness decision. Document the question to be resolved and the effect of the answer on participation. Work with the participant and their treating clinician when appropriate.",
+      "outcome": "supported",
+      "reason": "A workable cold-storage plan can affect participation, whereas a recent unexplained collapse merits further information before a remote strenuous trip. WEM permits deferral and specifies the routes to the treating professional in the immediately following instruction. CDC likewise advises consultation with clinicians familiar with the condition. These examples do not mandate clearance or refusal.",
+      "id": "EXP-24",
+      "sources": [
+        {
+          "source_id": "wem-guide-v5-participant-assessment",
+          "passage_sha256": "b56dfc6df7c13456a907870928a74d25a9daea88960c2de9cc85a4ce7d074bc7"
+        },
+        {
+          "source_id": "wem-guide-v5-participant-assessment",
+          "passage_sha256": "88aa36071504830b5d2faf7dc53e22dc31b595b7a1d87ea6887156c7b8379c14"
+        },
+        {
+          "source_id": "wem-guide-v5-participant-assessment",
+          "passage_sha256": "e98e1356a051f1c81fa143393a3f17f4a2de59f35bb3b54c9f1f2f8309d666f6"
+        },
+        {
+          "source_id": "wem-guide-v5-participant-assessment",
+          "passage_sha256": "5d31ae598b791e141fd98b467eebe490411ccb7516ee7d512d80f986ae502e61"
+        },
+        {
+          "source_id": "cdc-pretravel-consult-2026",
+          "passage_sha256": "f61609a1e59912f9d5dbb6b58f1ca4a29c8182233b9cbdbb74c94cfc5327163e"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "An allergy discussion with the cook can change a specific meal plan without circulating the participant’s questionnaire. A general team briefing can teach other contingencies without identifying a participant’s diagnosis. At a clinical transfer, give the receiving professional the information needed for continuing care.",
+      "outcome": "supported",
+      "reason": "A cook can act on a meal precaution while the questionnaire stays with the medic. On medevac, WEM expressly permits access by the professional assuming clinical care and the Faculty expects an effective handover. The prior instruction to discuss any specific disclosure with the participant remains applicable.",
+      "id": "EXP-25",
+      "sources": [
+        {
+          "source_id": "wem-guide-v5-participant-assessment",
+          "passage_sha256": "919996e76506d381a6960beede572608d4a413111a279aa0081321d66f2ac533"
+        },
+        {
+          "source_id": "wem-guide-v5-participant-assessment",
+          "passage_sha256": "8019b4c43521cd33f31faa58030ef6e763012bf19b39e5c330e7c536b573647c"
+        },
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "a1d5abe99189d3437cbc53e952775645e9c0eea4e20edd2294f58c6f96593853"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Before anyone commits to the route, use the remote pass as an example. Tell participants who could look after them if they became ill, what that person could provide, and how weather could delay definitive care. Give them time to ask questions and reconsider the itinerary while an alternative is still possible. Permission to contact a treating clinician and a decision to accept the residual risk of the trip serve different purposes.",
+      "outcome": "supported",
+      "reason": "Before agreeing to a route with weather-dependent evacuation, participants can weigh available care and delay. The Faculty expects informed acceptance, and the reproduced standard outlines availability before contract. WEM signed consent is for direct clinician contact; that consent does not answer the participant’s different decision about the trip.",
+      "id": "EXP-26",
+      "sources": [
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "81308c02068f208f115449cde8cdc6b5ea64e827571c0fe9104c334041a66c7b"
+        },
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "d24810c935c17e224d60466972638114169960d88ad9bc82a25002d9336bbc96"
+        },
+        {
+          "source_id": "wem-guide-v5-participant-assessment",
+          "passage_sha256": "06fe9aadfc391dfe7b4f61f3b00ff2b37e30c5f4f78c89d0d5a21cda8c1b5f7f"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "The Faculty of Pre-Hospital Care framework relates suggested competencies to expedition risk and time to definitive care. It is a planning aid for the organizer and clinician. A professional qualification does not demonstrate experience working in the terrain, using the available kit or moving a patient with this team. A low-risk supported itinerary and a technically difficult, prolonged evacuation may require quite different expertise. Assess nontechnical skills, including communicating under stress and coordinating with local services.",
+      "outcome": "supported",
+      "reason": "Selecting cover for a difficult carry requires checking more than the professional credential. Figure 1 distinguishes terrain-specific experience, activity proficiency and medical skills as well as nontechnical competence, and the Faculty expects effective communication with external agencies. The chapter presents the matrix as guidance.",
+      "id": "EXP-27",
+      "sources": [
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "3eca3b9a3b84e6c69bc1bcf75b29ccf3eeba183eade08c4b248d6310504a0e58"
+        },
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "b0328bba3a33c31746c976da195544a55a423e7ea16ef728a6c38f3f337548d4"
+        },
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "122b37cf2e5ba91119fa1d10606da775e3404ba9ff0540cfffd1f6146cdc2b11"
+        },
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "e9addcfdca736af1caa255b39068d1552b39e728ea17acaf212b4740347ecf7d"
+        },
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "24b5af20da33dfdddd0e91a0b9dbdb65dbac6a569e21ed48d236077e52ea265e"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Build the medical kit around its users. A treatment can be technically possible but unavailable when the trained clinician is split from the group or an essential item is in another pack. Separate personal medication from group supplies and decide who checks quantities and replaces used or damaged items.",
+      "outcome": "supported",
+      "reason": "If the medic and part of the team use different routes, allocation matters as much as the inventory. The Faculty supports personal and group supplies and checking damage and stock. WEM ties the kit to the group and environment. CDC specifically distinguishes the traveler’s own kit from guide-provided equipment.",
+      "id": "EXP-28",
+      "sources": [
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "2884606497ea16957bed177bd50a58b563826e05909535514785f261ac5d8757"
+        },
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "1a9d286b5ae39dc1a5f407c32860b1cd73bf9aa30c2a55f5b9ec32270ba00aee"
+        },
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "a4f616226709b69fb7d797e0edadf0f91e24b26392c2a924f37dcb7e10b0ca45"
+        },
+        {
+          "source_id": "wem-guide-v5-expedition-planning",
+          "passage_sha256": "3551cf4fbe848b23c3ce6defa852bd82205d6f5affc92399100cb44e326bcb19"
+        },
+        {
+          "source_id": "cdc-adventure-travel-2026",
+          "passage_sha256": "f56ee995e5ca7dcae14ad83902c5d5274324c4ccf27c49fd84f37e5f4edfbded"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Identify monitoring, documentation and transport needs that follow an intervention. Carrying a treatment the team cannot safely administer and follow up does not create a clinical capability. Seek appropriate supervision and local advice when the competence or authority to provide a proposed intervention is uncertain.",
+      "outcome": "supported",
+      "reason": "A prescription drug in a shared pack does not establish that the available responder can administer it or manage complications. The Faculty requires competent administration and follow-up; WEM sets scope and legal limits. CDC flags third-party prescribing for guides. Seeking supervision/local advice when uncertain supplies no automatic authority.",
+      "id": "EXP-29",
+      "sources": [
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "b77ee19875e6b1b8cb54ed8fdbf029692c01114bf1db18eae949c6450425cafb"
+        },
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "99a03d0d747b1620d180043573a18178e21fda6585add64e1f36b29a1c257018"
+        },
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "75051fa31ca5cc62c2b9f06095d75177bf7da54ea32b8cc57955a858bb63fea7"
+        },
+        {
+          "source_id": "wem-guide-v5-expedition-planning",
+          "passage_sha256": "dbb9a039f05789f1ec0eb1dbcad5d03dd1958dd324ae9dfb653c97d2c9031b09"
+        },
+        {
+          "source_id": "cdc-adventure-travel-2026",
+          "passage_sha256": "3a6e1d8027e81a42781feb5b37e46e33c462f9f6c24d0e4b7e71b027c9e851ec"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "At the front of the field plan put the contacts and actions that the team could need in a hurry. Keep the longer rationale, health information, supply records and detailed risk assessment available to the people responsible for them. Agree where clinical notes are kept and how to share necessary information during a transfer. The plan has responsibilities before departure, during the expedition and on return. Record them while people can still clarify their roles.",
+      "outcome": "supported",
+      "reason": "A responder can quickly locate emergency actions while the medic keeps private notes available for appropriate transfer. WEM describes a brief, located, accessible protocol and confidential questionnaire; the Faculty requires documentation and role clarity across trip phases. Front placement is a practical choice and does not displace WEM’s longer planning document.",
+      "id": "EXP-30",
+      "sources": [
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "c80011b8b82d6145a69e889bf8797df5fb01f5bd50dafca5f9d62ed3fc5f9f60"
+        },
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "99a03d0d747b1620d180043573a18178e21fda6585add64e1f36b29a1c257018"
+        },
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "18a81af95a8bd36568b969b2589a1060d430529eff821aaa6c863a12b531fc48"
+        },
+        {
+          "source_id": "wem-guide-v5-participant-assessment",
+          "passage_sha256": "8019b4c43521cd33f31faa58030ef6e763012bf19b39e5c330e7c536b573647c"
+        },
+        {
+          "source_id": "wem-guide-v5-expedition-planning",
+          "passage_sha256": "16b6d0b55071f0758fd753fd98515aa3924ac889ee9ecb25e7b4f8418aaf7051"
+        },
+        {
+          "source_id": "wem-guide-v5-expedition-planning",
+          "passage_sha256": "7b072c2128fd71dddd34229ae763f25072a4d324dfc394ab117a4646ff03fee3"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Walk through a simulated call. Who has a working device? Who answers at the destination clinic or remote medical support service? What can that service advise, what can it dispatch, and what will the local rescue authority need to know? Where feasible, test the actual communication links before leaving. A listed telephone number is useful only if the team can reach it from the intended location and someone has responsibility for acting on the answer. Establish a fallback for gaps in coverage appropriate to the route.",
+      "outcome": "supported",
+      "reason": "If the principal communications link does not answer, WEM asks about secondary contact and the Faculty expects tested specialist links where feasible and independent emergency capability. A simulated call checks who can advise and who can dispatch, without assigning rescue authority to a remote clinician.",
+      "id": "EXP-31",
+      "sources": [
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "e581014b368fce8969148bc7dda078277c36d4fb6585883fd8dac0403f580569"
+        },
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "24b5af20da33dfdddd0e91a0b9dbdb65dbac6a569e21ed48d236077e52ea265e"
+        },
+        {
+          "source_id": "wem-guide-v5-expedition-planning",
+          "passage_sha256": "47bdc3fae4c3b2239e9e4ce441396431ccc535f4acb03298fa5a4ec7f47b553a"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Apply this plan to a medic who becomes ill, escorts an evacuee or cannot reach a separated party. For each case agree who stays with the group, what that person can manage with the equipment and protocols on hand, and when the group must seek help or withdraw. These are applications of the Faculty’s absence contingency.",
+      "outcome": "supported",
+      "reason": "When the medic escorts an evacuee, the remaining group faces the same safe-coverage problem as split camps. The Faculty requires independent protocols, briefing and clarity about who intervenes. The chapter labels illness, escort and withdrawal decisions as applications and leaves the actual disposition to the available capability.",
+      "id": "EXP-32",
+      "sources": [
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "7adbfa1685963c2aa1a0d4da3367f0cd8993bd14ecb7e1fdd037aaf3e12119a7"
+        },
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "e6bd4a5a1fc700cdb8faf2cd48e79fa398f890abf889d56e5ae2dfaa356393e6"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Determine how a patient could get from the most remote site to a place that can provide the needed care. Identify potential pick-up points, alternate ground routes and facilities with relevant capabilities. Consider the time and staffing required to wait, to travel with the patient and to support those who remain. Report the route and local constraints when requesting help. An insurer’s willingness to pay cannot establish that rescue is available in the current weather. A reachable rescue service cannot establish that the patient’s policy will cover it.",
+      "outcome": "supported",
+      "reason": "In bad weather the group must identify viable alternatives and a suitable receiving facility while retaining support for the rest of the party. The Faculty addresses routes, weather, absent-medical-lead plans and communication. CDC asks travelers to identify local rescue resources and says that coverage cannot guarantee a rescue or approval of transport.",
+      "id": "EXP-33",
+      "sources": [
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "c7f7fa932f5d023455da48e00e19b31193d134ddb3668e37db8605792d22370e"
+        },
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "7adbfa1685963c2aa1a0d4da3367f0cd8993bd14ecb7e1fdd037aaf3e12119a7"
+        },
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "e021d3f40bf75644428fba5241f90047d44138d11b4c7331e448f26b076b24eb"
+        },
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "67f0bdc874be20d455d170ef975c2efae09035afba4abe51e42d2621d60bfe6c"
+        },
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "fb7f830a56ea65e2daa47c6509325590ef7cc14d5aadcea25a892725a6e80e45"
+        },
+        {
+          "source_id": "cdc-adventure-travel-2026",
+          "passage_sha256": "58b3364bf41a4902e3a3790aa5670fa668a341f82613e5ee6fde2b8ab6d3b5fc"
+        },
+        {
+          "source_id": "cdc-adventure-travel-2026",
+          "passage_sha256": "1874a86198de3dd969e6615972152975aa622eb7a0675df4139eea3971725b7d"
+        },
+        {
+          "source_id": "cdc-adventure-travel-2026",
+          "passage_sha256": "b91cd473ece0add8dddb17a5109980ea006d3cf9bb574d33ba8d59989cc9c0bb"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Check whether advance authorization is required, whom to call and what costs may need to be paid first. Rescue from the site, transport to appropriate medical care and repatriation home are different services. Explain the distinction while the participant can still arrange different cover. Avoid treating a generic evacuation benefit or a guide’s statement about helicopter service as confirmation of every transfer leg.",
+      "outcome": "supported",
+      "reason": "A traveler with a helicopter evacuation benefit may still owe up-front payment or lack wilderness extraction or onward repatriation. CDC distinguishes these benefits, describes approval and directs travelers to learn local contacts. Both approaches verify each relevant service before relying on it.",
+      "id": "EXP-34",
+      "sources": [
+        {
+          "source_id": "cdc-adventure-travel-2026",
+          "passage_sha256": "1338da6dc38cbd4644dc975a72e8a3e807e00152923741c9050364b6ea62cc32"
+        },
+        {
+          "source_id": "cdc-adventure-travel-2026",
+          "passage_sha256": "b91cd473ece0add8dddb17a5109980ea006d3cf9bb574d33ba8d59989cc9c0bb"
+        },
+        {
+          "source_id": "cdc-adventure-travel-2026",
+          "passage_sha256": "29fa61095ad402ea91bbacefd746f7ef1317b463c6cdd6ecbb0e80d1c983e3a2"
+        },
+        {
+          "source_id": "cdc-adventure-travel-2026",
+          "passage_sha256": "2c024fc4bdb97760f84df5a534bf1fa6a4011d770ef4f58efda1a9f1a226d243"
+        },
+        {
+          "source_id": "cdc-adventure-travel-2026",
+          "passage_sha256": "58b3364bf41a4902e3a3790aa5670fa668a341f82613e5ee6fde2b8ab6d3b5fc"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Record today’s conditions and whether the original controls remain adequate even on a day when the itinerary is unchanged. WEM separately describes adding an assessment for an activity outside the generic plan, such as a snowshoe excursion on a ski tour. Document incidents that caused harm as well as near misses.",
+      "outcome": "supported",
+      "reason": "On a routine day the Faculty still calls for a documented local assessment. On a snowshoe side trip WEM calls for a further assessment because the generic plan was for skiing. Both distinguish learning from a near miss from waiting until someone is harmed. The chapter keeps the issuer and reason for each assessment explicit.",
+      "id": "EXP-35",
+      "sources": [
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "d12833d032c90430f3cce213b8a1f9e03e1b6c35d18c690982718dde52d0070f"
+        },
+        {
+          "source_id": "wem-guide-v5-expedition-planning",
+          "passage_sha256": "f0edd3dae6b75e6b45e28cdd6b5b32075515f53b6780be702707dcbca5fd1e1e"
+        },
+        {
+          "source_id": "wem-guide-v5-expedition-planning",
+          "passage_sha256": "662098be1f947073260d8a161f1f9da1d4d37047c4fb9494bdd14ab2d6f85048"
+        },
+        {
+          "source_id": "wem-guide-v5-expedition-planning",
+          "passage_sha256": "0c4749881aa65b54b0dc66c07efecebf0cc294a70cc703a4de29c4e2ebfee536"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Reconsider the objective with the expedition leader before the group moves beyond its alternatives. Changing the route, splitting only when support permits, or deferring the stage are possible responses. The choice depends on the current hazards and capacity. These examples apply the guide's dynamic risk assessment; they are not numerical evacuation thresholds.",
+      "outcome": "supported",
+      "reason": "If the only carry route closes, reducing exposure, delaying the stage or revising the plan with the leader are possible controls. WEM calls for dynamic review; the Faculty sets roles for preemptive decisions and separate parties. No source or candidate passage imposes an automatic threshold or a mandatory split.",
+      "id": "EXP-36",
+      "sources": [
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "dceffc96ccda4b2b602b7239e6733f8907941a493239647a0efa844a0dfdf02c"
+        },
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "e6bd4a5a1fc700cdb8faf2cd48e79fa398f890abf889d56e5ae2dfaa356393e6"
+        },
+        {
+          "source_id": "wem-guide-v5-expedition-planning",
+          "passage_sha256": "b933549321299031137ecfaff7deaf513dd3c462e336ac7a8956eeca95ac5708"
+        },
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "7adbfa1685963c2aa1a0d4da3367f0cd8993bd14ecb7e1fdd037aaf3e12119a7"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "If one team nearly loses its footing at a crossing, reassess whether the remaining group should use it now. Record what changed for the later debrief.",
+      "outcome": "supported",
+      "reason": "A near fall at a crossing is sufficient for real-time reassessment under WEM even if no one needs treatment. Logging the change also preserves the Faculty’s later learning objective without delaying the immediate review.",
+      "id": "EXP-37",
+      "sources": [
+        {
+          "source_id": "wem-guide-v5-expedition-planning",
+          "passage_sha256": "b15e9bc25c3aa0d1791e763ebc19b08952468ce1dae2cb6c004d1b810a6ca1ed"
+        },
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "e4732704f2be5644eaf7fa590bba19a3a9d00dc0554b60a5f2a2ca764475f0db"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Do not postpone assessment of the sick individual while deciding whether the group can continue. Identify what care the patient now needs, what the team can provide and how the change affects everyone else.",
+      "outcome": "supported",
+      "reason": "For a symptomatic traveler whose party is debating whether to proceed, the Faculty puts patient health above expedition objectives, including deciding when to evacuate, and WEM assigns the medic clinical care. Assessing current needs promptly leaves open the actual clinical and group dispositions.",
+      "id": "EXP-38",
+      "sources": [
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "03bcfa4e6fca03be0b4003e612d2a25f809b097cfc0f2634d797ac7b09360145"
+        },
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "25fa66116439fdc443aa24a0f7e757901a08bac458371423a2187874d97c9f16"
+        },
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "a808778e4384b43109a09920dfd46497239e2c65462ee827babc5783a4d117a4"
+        },
+        {
+          "source_id": "wem-guide-v5-expedition-planning",
+          "passage_sha256": "c3689e7c3d255ddbc3e567b440b439e3c03774432624e693f71cc905d6bceb86"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "At handover give the exposures, baseline condition, treatment and response along with practical access constraints.",
+      "outcome": "supported",
+      "reason": "For a patient being carried out after treatment, the Faculty requires systematic external communication and effective transfer; WEM allows the next professional access to medical information. Baseline, exposures, therapy/response and access constraints are relevant implementations; neither source claims this is an exhaustive mandated handover format, and neither does the chapter.",
+      "id": "EXP-39",
+      "sources": [
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "a1d5abe99189d3437cbc53e952775645e9c0eea4e20edd2294f58c6f96593853"
+        },
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "9bf8fbf86e260d7a9e64fd553bea81dec0d72d642fb9391247818c7784611a3e"
+        },
+        {
+          "source_id": "wem-guide-v5-participant-assessment",
+          "passage_sha256": "8019b4c43521cd33f31faa58030ef6e763012bf19b39e5c330e7c536b573647c"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "After the trip, compare forecast and actual evacuation times, equipment failures and occasions when the team had to improvise. Review incidents and near misses with the operator after return and use the record to improve subsequent expeditions.",
+      "outcome": "supported",
+      "reason": "A delayed carry or failed device can change the next expedition’s plan. The Faculty calls for medic/organizer reporting and learning including near misses. WEM also uses incident reports to act during a trip. The debrief paragraph follows, and does not replace, that separate immediate action.",
+      "id": "EXP-40",
+      "sources": [
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "3fde00c7cd5fc9a2ea68f7c025f95f4b4e6e7035b4e42a60573725a1f6b5260e"
+        },
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "e4732704f2be5644eaf7fa590bba19a3a9d00dc0554b60a5f2a2ca764475f0db"
+        },
+        {
+          "source_id": "wem-guide-v5-expedition-planning",
+          "passage_sha256": "b15e9bc25c3aa0d1791e763ebc19b08952468ce1dae2cb6c004d1b810a6ca1ed"
+        }
+      ]
+    }
+  ]
+}

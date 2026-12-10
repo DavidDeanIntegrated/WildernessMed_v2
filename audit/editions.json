@@ -188,6 +188,17 @@
       "knowledge/published/exercise-physiology/verification.json": "7f58b2a8101faec2f65f9f0b237a2b32f803ce6b177afadbaa66bf0970a19a57"
     }
   },
+  "expedition-planning": {
+    "status": "needs_physician_review",
+    "manuscript_sha256": "cb7201653f50bc0a97a94bdb8de8a24b1590f6420fc3c5c2ee805f428f9798c1",
+    "request": "4f81e3e8f346ad51a80843e3bd7aca30b83dae6f52edc7452af9943569c132a8",
+    "reading": "d24b5f37bd33efea56a9a2357c1254afbdaca2b865134b8bb1f3ee37cd74088e",
+    "packet_sha256": "59d6a90c18717d30033041c72237ec06e895d177b59776e30070ad9ee3f660fc",
+    "comparisons_sha256": "580121b43b190f350f4805561c06ef317a647ddcb810edd952d9f7e3363d5d3d",
+    "eligibility_sha256": "f1af679b0cf88a73ec0cb4a3b167bceccbe93f5bd58dd96a7ba4d8bc85c35029",
+    "whole_chapter_comparisons": 42,
+    "independent_comparisons": 40
+  },
   "gi-travelers-diarrhea": {
     "status": "original_publication",
     "manuscript_sha256": "e22f86d685216d81504ea35f2a8f356b7116b740f922aa947c908cb4d52eab5e",
