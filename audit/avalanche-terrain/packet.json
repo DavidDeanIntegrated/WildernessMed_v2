@@ -1,0 +1,425 @@
+{
+  "topic_id": "avalanche-terrain",
+  "generated_at": "2026-12-10T00:00:00-07:00",
+  "evidence_through": "2026-12-10",
+  "sources": [
+    {
+      "source_id": "avcan-forecast",
+      "type": "Avalanche Canada forecast education",
+      "evidence_tier": 1,
+      "note": "Avalanche Canada: The Avalanche Forecast"
+    },
+    {
+      "source_id": "avcan-danger",
+      "type": "Avalanche Canada danger ratings",
+      "evidence_tier": 1,
+      "note": "Avalanche Canada: Danger Ratings"
+    },
+    {
+      "source_id": "us-avalanche-slope-angle",
+      "type": "National Avalanche Center slope-angle guidance",
+      "evidence_tier": 1,
+      "note": "National Avalanche Center: slope angle"
+    },
+    {
+      "source_id": "avalanche-canada-ates",
+      "type": "Avalanche Canada ATES guidance",
+      "evidence_tier": 1,
+      "note": "Avalanche Canada: Avalanche Terrain Exposure Scale"
+    },
+    {
+      "source_id": "avalanche-canada-travel-habits",
+      "type": "Avalanche Canada travel practices",
+      "evidence_tier": 1,
+      "note": "Avalanche Canada: Good travel habits"
+    },
+    {
+      "source_id": "avcan-instability",
+      "type": "Avalanche Canada instability guidance",
+      "evidence_tier": 1,
+      "note": "Avalanche Canada: Signs of Instability"
+    },
+    {
+      "source_id": "avcan-companion",
+      "type": "Avalanche Canada companion-rescue guidance",
+      "evidence_tier": 1,
+      "note": "Avalanche Canada: Companion Rescue"
+    },
+    {
+      "source_id": "avcan-call",
+      "type": "Avalanche Canada communications guidance",
+      "evidence_tier": 1,
+      "note": "Avalanche Canada: When to Call for Help"
+    },
+    {
+      "source_id": "us-avalanche-moderate",
+      "type": "National Avalanche Center danger scale",
+      "evidence_tier": 1,
+      "note": "National Avalanche Center: Moderate danger"
+    },
+    {
+      "source_id": "avcan-terrain-traps",
+      "type": "Avalanche Canada terrain-trap guidance",
+      "evidence_tier": 1,
+      "note": "Avalanche Canada: Terrain Traps"
+    },
+    {
+      "source_id": "parks-canada-public-avalanche-danger-scale",
+      "type": "Parks Canada, North American public avalanche danger scale",
+      "evidence_tier": 1,
+      "note": "Parks Canada, North American public avalanche danger scale, travel advice and rating table"
+    }
+  ],
+  "claims": [
+    {
+      "id": "A01",
+      "category": "prevention",
+      "claim": "Read the current regional forecast before departure. Match the listed avalanche problems, affected terrain, elevation and weather outlook to every exposed part of the route.",
+      "source_ids": [
+        "avcan-forecast"
+      ],
+      "evidence_strength": "Forecast, danger ratings, problems and details",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "avcan-forecast"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "A02",
+      "category": "prevention",
+      "claim": "Avoid overhead hazards and terrain traps. Move one at a time through avalanche terrain, regroup in safe places outside it and plan an escape route before committing.",
+      "source_ids": [
+        "avalanche-canada-travel-habits"
+      ],
+      "evidence_strength": "Good travel habits",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "avalanche-canada-travel-habits"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "A03",
+      "category": "prevention",
+      "claim": "Whumpfs or shooting cracks warn of instability. Avoid similar steep, open slopes. Rapid loading or rapid warming raises danger. Persistent slabs can lack warning signs.",
+      "source_ids": [
+        "avcan-instability"
+      ],
+      "evidence_strength": "Signs of instability and persistent slabs",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "avcan-instability"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "A04",
+      "category": "treatment",
+      "claim": "After a slide, assess rescuer safety, establish leadership and count who is missing. Begin trained companion rescue promptly when safe.",
+      "source_ids": [
+        "avcan-companion"
+      ],
+      "evidence_strength": "Companion rescue, priorities before searching",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "avcan-companion"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "A05",
+      "category": "prevention",
+      "claim": "Evaluate the steepest part of the possible start zone. Most slab avalanches initiate where the steepest slope is 30–50 degrees and can run into much gentler terrain.",
+      "source_ids": [
+        "us-avalanche-slope-angle"
+      ],
+      "evidence_strength": "Slope angle, starting zones and runout",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "us-avalanche-slope-angle"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "A06",
+      "category": "diagnosis",
+      "claim": "Terrain traps increase the consequences of a slide. A depression can collect deep debris. A fall over a cliff or into trees increases the risk of major trauma.",
+      "source_ids": [
+        "avcan-terrain-traps"
+      ],
+      "evidence_strength": "Terrain traps and consequences",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": true
+    },
+    {
+      "id": "A07",
+      "category": "prevention",
+      "claim": "Use a professional terrain rating as a description of exposure. The terrain rating does not describe the changing snowpack or weather; consult the current forecast as well.",
+      "source_ids": [
+        "avalanche-canada-ates"
+      ],
+      "evidence_strength": "Avalanche Terrain Exposure Scale",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "avalanche-canada-ates"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "A08",
+      "category": "prevention",
+      "claim": "At Moderate danger on the North American scale, natural avalanches are unlikely and human-triggered avalanches are possible. Identify the specific features of concern and evaluate snow and terrain carefully.",
+      "source_ids": [
+        "us-avalanche-moderate"
+      ],
+      "evidence_strength": "Moderate danger, travel advice",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "us-avalanche-moderate"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "A09",
+      "category": "prevention",
+      "claim": "Read the forecast confidence statement and the elevation bands relevant to the itinerary. Adjust the route as conditions change and read the problem descriptions behind the headline.",
+      "source_ids": [
+        "avcan-danger"
+      ],
+      "evidence_strength": "Danger ratings, outlook and confidence",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "avcan-danger"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "A10",
+      "category": "prevention",
+      "claim": "Use clear communication and involve everyone at decision points. Identify a safe regrouping place before exposing a traveler and consider where the whole party will wait.",
+      "source_ids": [
+        "avalanche-canada-travel-habits"
+      ],
+      "evidence_strength": "Good travel habits, communication and safe spots",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "avalanche-canada-travel-habits"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "A11",
+      "category": "treatment",
+      "claim": "With spare rescuers and a suitable device, assign a caller at least 10 m from transceiver searchers. With no spare rescuer, Avalanche Canada advises calling only after all victims are recovered.",
+      "source_ids": [
+        "avcan-call"
+      ],
+      "evidence_strength": "When to call for help, paragraphs 1–2",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "avcan-call"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "A12",
+      "category": "prevention",
+      "claim": "Wind blowing snow onto lee terrain adds load. Recent avalanche activity in similar terrain and signs of rapid warming can be more relevant to the present decision than yesterday’s tracks.",
+      "source_ids": [
+        "avcan-instability"
+      ],
+      "evidence_strength": "Drifting snow, recent avalanches and warming",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "avcan-instability"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "A13",
+      "category": "treatment",
+      "claim": "Confirm that all rescuers’ transceivers, including those of arriving helpers, are in search mode.",
+      "source_ids": [
+        "avcan-call"
+      ],
+      "evidence_strength": "When to Call for Help, bringing additional groups into the search",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "avcan-call"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "A14",
+      "category": "prevention",
+      "claim": "When recent avalanches are visible, observe the aspect and angle of the start zone. Use similar slopes as a warning when reassessing the route.",
+      "source_ids": [
+        "avcan-instability"
+      ],
+      "evidence_strength": "Recent slab avalanches",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "avcan-instability"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "A15",
+      "category": "treatment",
+      "claim": "Ask witnesses for the last-seen point. With overhead hazard, consider limiting searchers on the slope. If overhead hazard is a concern and resources permit, post a lookout to warn of another slide.",
+      "source_ids": [
+        "avcan-companion"
+      ],
+      "evidence_strength": "Companion rescue, pre-search roles and last-seen point",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "avcan-companion"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "A16",
+      "category": "prevention",
+      "claim": "At High danger, Avalanche Canada advises avoiding all avalanche terrain. Spacing and one-at-a-time travel do not make a crossing acceptable.",
+      "source_ids": [
+        "avcan-danger"
+      ],
+      "evidence_strength": "Danger ratings, travel advice under High danger",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "avcan-danger"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "A17",
+      "category": "diagnosis",
+      "claim": "At Extreme danger, releases can exceed usual runout, enter forests or cross a valley. Even terrain classified as simple can be affected.",
+      "source_ids": [
+        "avcan-danger"
+      ],
+      "evidence_strength": "Danger ratings, Extreme and effects beyond usual avalanche paths",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": true
+    },
+    {
+      "id": "A18",
+      "category": "prevention",
+      "claim": "At Considerable danger, Avalanche Canada advises avoiding many slopes and using its trip-planning and slope-evaluation tools to help select terrain.",
+      "source_ids": [
+        "avcan-danger"
+      ],
+      "evidence_strength": "Danger ratings, Considerable",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "avcan-danger"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "A19",
+      "category": "prevention",
+      "claim": "At Low danger, travel cautiously on steep slopes, watch for signs of instability and avoid obvious trigger points such as shallow rocky start zones.",
+      "source_ids": [
+        "avcan-danger"
+      ],
+      "evidence_strength": "Danger ratings, Low",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "avcan-danger"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "A20",
+      "category": "prevention",
+      "claim": "At Extreme danger the North American public scale advises avoiding all avalanche terrain. Parks Canada strongly recommends that the public avoid areas rated High or Extreme.",
+      "source_ids": [
+        "parks-canada-public-avalanche-danger-scale"
+      ],
+      "evidence_strength": "Rating table, Extreme and High; Parks Canada guidance to the general public",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "parks-canada-public-avalanche-danger-scale"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "A21",
+      "category": "prevention",
+      "claim": "For members of the public who travel in areas rated High or Extreme, Parks Canada limits travel to Simple terrain or within ski resort boundaries. Its first advice is to avoid these areas.",
+      "source_ids": [
+        "parks-canada-public-avalanche-danger-scale"
+      ],
+      "evidence_strength": "Public travel recommendation following the rating table",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "parks-canada-public-avalanche-danger-scale"
+      ],
+      "wilderness_specific": true
+    }
+  ],
+  "numeric_claims": [
+    {
+      "claim_id": "N01",
+      "type": "other",
+      "statement": "Evaluate the steepest part of the possible start zone. Most slab avalanches initiate where the steepest slope is 30–50 degrees and can run into much gentler terrain.",
+      "source_ids": [
+        "us-avalanche-slope-angle"
+      ],
+      "source_location": "Slope angle, starting zones and runout",
+      "value": "30–50",
+      "unit": "degrees",
+      "indication": "steepest slope angle on which most slabs start; does not bound runout",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "us-avalanche-slope-angle"
+      ],
+      "verified": false
+    },
+    {
+      "claim_id": "N02",
+      "type": "other",
+      "statement": "With spare rescuers and a suitable device, assign a caller at least 10 m from transceiver searchers. With no spare rescuer, Avalanche Canada advises calling only after all victims are recovered.",
+      "source_ids": [
+        "avcan-call"
+      ],
+      "source_location": "When to call for help, paragraphs 1–2",
+      "value": "10",
+      "unit": "m",
+      "indication": "minimum separation between emergency caller and transceiver searchers in the cited companion rescue guidance",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "avcan-call"
+      ],
+      "verified": false
+    }
+  ],
+  "knowledge_gaps": [
+    "Regional forecasts cannot predict whether an individual slope will release. Terrain ratings depend on the mapping system and its edition. Rescue priorities require a trained team and assessment of secondary hazard."
+  ]
+}

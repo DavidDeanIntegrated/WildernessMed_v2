@@ -89,6 +89,17 @@
       "knowledge/published/avalanche-rescue/verification.json": "8f817f52377d0ad8384fa334da9c5a37274430180b178cab564e52ad17f177fd"
     }
   },
+  "avalanche-terrain": {
+    "status": "needs_physician_review",
+    "manuscript_sha256": "f063c1842d7aea4482852250d15719fbe221b843da8e9c6d7d1dd9eb63511721",
+    "request": "f19f88bd36ae75f7d2c7d51fc697addffafc5ae8baeac93d799613ef09822d58",
+    "reading": "89aa3c471aaacf8c57cfc6dc37648aa538098e5341c3e43bf433c01f256dd309",
+    "packet_sha256": "e3dfa60bed9f6017b76c00837313bc633b2e00f7f219b09754879053200635c0",
+    "comparisons_sha256": "4229097d5d1e92fce92c43069f3fc8555141ec66423565ed93b3557cb82ad4fa",
+    "eligibility_sha256": "fc312a485b0db142d29fb5f11433b4d8fdbd7453d09fd655abc6b6405bf327d1",
+    "whole_chapter_comparisons": 55,
+    "independent_comparisons": 35
+  },
   "blisters-foot": {
     "status": "needs_physician_review",
     "manuscript_sha256": "ed99b52d99073e4a69dea3e4ba0e984f29ec72bfc4c1f023317820793660cc40",

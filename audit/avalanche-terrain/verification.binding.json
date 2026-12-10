@@ -1,0 +1,15 @@
+{
+  "binding_kind": "direct_evaluation",
+  "candidate_bytes_sha256": "f063c1842d7aea4482852250d15719fbe221b843da8e9c6d7d1dd9eb63511721",
+  "candidate_identity_sha256": "f6889f92a77335cda99b30396aff1c530fc2f53876895c856b17c7c2ecb497de",
+  "evaluation_input_sha256": "0feca9ba0c0c6914fd14a3308c6008acd76c84cf4516c8c795f098ce3bfb33b4",
+  "evaluation_run": "codex-local/f19f88bd36ae75f7d2c7d51fc697addffafc5ae8baeac93d799613ef09822d58/a131cf7d14570111fec4dde886f7501dd1df6f7ebb2e8a7c124cc22b297c7bea/707f602efddae7c7f80fc3b0cbb4deb72ae5b998d4b126a6392c0a5ab38b0438",
+  "evidence_packet_sha256": "e3dfa60bed9f6017b76c00837313bc633b2e00f7f219b09754879053200635c0",
+  "record": "verification pair binding",
+  "schema_version": 2,
+  "source_binding_sha256": null,
+  "source_verification_sha256": null,
+  "topic_id": "avalanche-terrain",
+  "verification_context_id": null,
+  "verification_sha256": "f0da6f1742b3b8328978df55bc5b1d79fd6dbda282d5c52351323b604c442b5a"
+}

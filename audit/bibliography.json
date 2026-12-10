@@ -152,6 +152,38 @@
       "completeness": "partial_text"
     }
   },
+  "avalanche-canada-ates": {
+    "title": "Avalanche Canada: Avalanche Terrain Exposure Scale",
+    "url": "https://avysavvy.avalanche.ca/en-ca/the-avalanche-terrain-exposure-scale"
+  },
+  "avalanche-canada-travel-habits": {
+    "title": "Avalanche Canada: Good travel habits",
+    "url": "https://avysavvy.avalanche.ca/en-ca/good-travel-habits"
+  },
+  "avcan-call": {
+    "title": "Avalanche Canada: When to Call for Help",
+    "url": "https://avysavvy.avalanche.ca/en-ca/when-to-call-for-help"
+  },
+  "avcan-companion": {
+    "title": "Avalanche Canada: Companion Rescue",
+    "url": "https://avysavvy.avalanche.ca/en-ca/companion-rescue"
+  },
+  "avcan-danger": {
+    "title": "Avalanche Canada: Danger Ratings",
+    "url": "https://avysavvy.avalanche.ca/en-ca/danger-ratings"
+  },
+  "avcan-forecast": {
+    "title": "Avalanche Canada: The Avalanche Forecast",
+    "url": "https://avysavvy.avalanche.ca/en-ca/the-avalanche-forecast"
+  },
+  "avcan-instability": {
+    "title": "Avalanche Canada: Signs of Instability",
+    "url": "https://avysavvy.avalanche.ca/en-ca/signs-of-instabilty"
+  },
+  "avcan-terrain-traps": {
+    "title": "Avalanche Canada: Terrain Traps",
+    "url": "https://avysavvy.avalanche.ca/en-ca/terrain-traps"
+  },
   "az-aac-r9-25-802-air-ambulance-minimum-standards": {
     "title": "Arizona Administrative Code Title 9, Chapter 25, Article 8, R9-25-802 Minimum Standards for an Air Ambulance — verbatim section extract of the Arizona Department of Health Services Bureau of EMS and Trauma System statutes-and-rules compilation",
     "url": "https://www.azdhs.gov/documents/preparedness/emergency-medical-services-trauma-system/statutes-rule-book.pdf",
@@ -5071,6 +5103,10 @@
       "completeness": "full_text"
     }
   },
+  "parks-canada-public-avalanche-danger-scale": {
+    "title": "Parks Canada, North American public avalanche danger scale, travel advice and rating table",
+    "url": "https://parks.canada.ca/pn-np/mtn/securiteenmontagne-mountainsafety/avalanche/echellerisque-dangerscale.aspx"
+  },
   "philhealth-leptospirosis": {
     "title": "Philippine clinical guidance on leptospirosis",
     "url": "https://www.philhealth.gov.ph/partners/providers/pdf/Leptospirosis_Policy_Statements.pdf"
@@ -5646,6 +5682,14 @@
     "artifact": {
       "completeness": "full_text"
     }
+  },
+  "us-avalanche-moderate": {
+    "title": "National Avalanche Center: Moderate danger",
+    "url": "https://avalanche.org/avalanche-encyclopedia/human/resources/north-american-public-avalanche-danger-scale/moderate-danger-level-2/"
+  },
+  "us-avalanche-slope-angle": {
+    "title": "National Avalanche Center: slope angle",
+    "url": "https://avalanche.org/avalanche-encyclopedia/terrain/slope-characteristics/slope-angle/"
   },
   "web-0080a4627d41": {
     "title": "Pathophysiology of Hemorrhage as It Relates to the ...",

@@ -1,0 +1,225 @@
+[
+  {
+    "revision": "v1",
+    "request": "56e01a9e40012f5a3e94e7cf7653164164402f4f0d40abd1d2f9702c32515748",
+    "manuscript_sha256": "dc04683df1c83a5bed97166712962418967ed8dc9458a400b8c966a3c93cd31b",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "60178e21e5fbc70fd3be2327e12349ba38a17169c5cdbbac220f31086fcc2693",
+      "comparisons": 26,
+      "verdict": "fail",
+      "findings": [
+        {
+          "issue_id": "I01",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "clinical_summary/E02/immediate_actions; 30-Second Field Summary; Travel discipline and the limit of spacing"
+        },
+        {
+          "issue_id": "I02",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "If prevention fails, first paragraph"
+        },
+        {
+          "issue_id": "I03",
+          "severity": "major",
+          "finding_class": "omitted_contraindication",
+          "location": "If prevention fails, additional helpers"
+        },
+        {
+          "issue_id": "I04",
+          "severity": "minor",
+          "finding_class": "lost_qualification",
+          "location": "Evidence encountered on the route, recent avalanche observations"
+        },
+        {
+          "issue_id": "I05",
+          "severity": "critical",
+          "finding_class": "unsupported_recommendation",
+          "location": "If prevention fails, final paragraph"
+        },
+        {
+          "issue_id": "I06",
+          "severity": "major",
+          "finding_class": "citation_misattribution",
+          "location": "If prevention fails, final paragraph"
+        }
+      ]
+    },
+    "independent": {
+      "response_sha256": "53e09705d9bb201ee052be67142832ad219ad1dba9a868acc238149aa6fe08d5",
+      "comparisons": 32,
+      "open_instructions": [
+        {
+          "id": "T04",
+          "outcome": "contradicted",
+          "candidate_quote": "    - text: Travel one at a time through avalanche terrain. Regroup in safe places\n        outside the exposure, consider overhead hazard, and plan an escape route before\n        committing."
+        },
+        {
+          "id": "T05",
+          "outcome": "contradicted",
+          "candidate_quote": "**Travel and reassess.** Travel one at a time through avalanche terrain. Regroup in safe places outside the exposure, consider overhead hazard, and plan an escape route before committing. [@avalanche-canada-travel-habits]"
+        },
+        {
+          "id": "T06",
+          "outcome": "contradicted",
+          "candidate_quote": "Travel one at a time through avalanche terrain. Regroup in safe places outside the exposure, consider overhead hazard, and plan an escape route before committing. [@avalanche-canada-travel-habits]"
+        },
+        {
+          "id": "T07",
+          "outcome": "contradicted",
+          "candidate_quote": "    - text: When recent slab avalanches, whumpfs, shooting cracks or rapid loading\n        indicate instability, reassess and avoid the affected terrain. A lack of clues\n        cannot exclude a persistent slab problem."
+        },
+        {
+          "id": "T08",
+          "outcome": "contradicted",
+          "candidate_quote": "When recent slab avalanches, whumpfs, shooting cracks or rapid loading indicate instability, reassess and avoid the affected terrain. A lack of clues cannot exclude a persistent slab problem. [@avcan-instability]"
+        },
+        {
+          "id": "T09",
+          "outcome": "contradicted",
+          "candidate_quote": "When recent slab avalanches, whumpfs, shooting cracks or rapid loading indicate instability, reassess and avoid the affected terrain. A lack of clues cannot exclude a persistent slab problem. [@avcan-instability]"
+        },
+        {
+          "id": "T21",
+          "outcome": "contradicted",
+          "candidate_quote": "At a decision point compare observations with the original plan before crossing. If visibility prevents the team from identifying the proposed safe waiting area or the start zone overhead, an important assumption in the plan has failed. Choose an alternative the group can evaluate or turn back. As an application of the forecast and travel guidance, build those alternatives into the plan while they are still accessible. This matters for a medical team carrying an injured person: an exit that was straightforward for a single skier may not accommodate a litter and its attendants without exposing many people at once. [@avalanche-canada-travel-habits] [@avcan-forecast]"
+        },
+        {
+          "id": "T27",
+          "outcome": "contradicted",
+          "candidate_quote": "If extra rescuers and a suitable device are available, designate a caller at least 10 m from transceiver searchers. Without spare rescuers, Avalanche Canada prioritizes recovering the victims before calling. [@avcan-call]"
+        },
+        {
+          "id": "T29",
+          "outcome": "contradicted",
+          "candidate_quote": "Additional helpers need assignments and their transceivers managed so they do not undermine the search."
+        },
+        {
+          "id": "T31",
+          "outcome": "unresolved",
+          "candidate_quote": "Once a casualty is reached, the separate avalanche-rescue chapter covers medical assessment and resuscitation. Preserve the observations the receiving team will need, including the circumstances of the burial and recovery, while continuing to assess risk to rescuers."
+        }
+      ]
+    }
+  },
+  {
+    "revision": "v2",
+    "request": "2c5fbe52646a302bef5d45bed9840cadffc242570bdef223d60cc7acddabc7ed",
+    "manuscript_sha256": "a5138b929bcbe988db2ab039a3c13161f00ff9b298ccb08767df285d467b4337",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "7ad935bb534796d608c30a06d70a7ee179eec6966ee750b8f12d15cdd53e9249",
+      "comparisons": 37,
+      "verdict": "pass_with_revisions",
+      "findings": [
+        {
+          "issue_id": "I01",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "If prevention fails / overhead hazard and lookout"
+        },
+        {
+          "issue_id": "I02",
+          "severity": "minor",
+          "finding_class": "lost_qualification",
+          "location": "clinical_summary/E02/immediate_actions"
+        },
+        {
+          "issue_id": "I03",
+          "severity": "minor",
+          "finding_class": "lost_qualification",
+          "location": "Forecast, exposure and consequences / terrain traps"
+        }
+      ]
+    },
+    "independent": {
+      "response_sha256": "b8cffb6e4813435aa794557cc988d23e92b20b917393ffa1cd22f04ba5e09ef0",
+      "comparisons": 33,
+      "open_instructions": [
+        {
+          "id": "loading-warming",
+          "outcome": "contradicted",
+          "candidate_quote": "Loading or warming raises danger. Reassess terrain and forecast."
+        },
+        {
+          "id": "limit-searchers-and-lookout",
+          "outcome": "contradicted",
+          "candidate_quote": "If overhead hazard remains, consider limiting searchers on the slope and posting a lookout when resources permit. [@avcan-companion]"
+        }
+      ]
+    }
+  },
+  {
+    "revision": "v3",
+    "request": "79515106781041cd3f5c4dbe88bfe4782f9787a8f97ba69cd69026eaa69cde6d",
+    "manuscript_sha256": "790cf184abb1d805a317f992fa29124adee84f4669a458858deb3500a6fc9d0a",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "0f4abc4f67431dd2b7c6205ffa0b5678cfc3f4f179a5bc010952b80716cef1b9",
+      "comparisons": 30,
+      "verdict": "pass_with_revisions",
+      "findings": [
+        {
+          "issue_id": "I01",
+          "severity": "major",
+          "finding_class": "omitted_contraindication",
+          "location": "clinical_summary/E02/immediate_actions; 30-Second Field Summary/Travel and reassess; Forecast, exposure and consequences"
+        }
+      ]
+    },
+    "independent": {
+      "response_sha256": "c8f36b8b3a0da3f7c82e6f54d867484e16ce46846f53acc4501ce84fc0af2207",
+      "comparisons": 31,
+      "open_instructions": [
+        {
+          "id": "lookout-conditions",
+          "outcome": "contradicted",
+          "candidate_quote": "With overhead hazard, consider limiting searchers on the slope. If resources permit, post a lookout who can warn of another slide. [@avcan-companion]"
+        }
+      ]
+    }
+  },
+  {
+    "revision": "v4",
+    "request": "dbe85fd525f9848510a59e3f329e6a2c8641f5c9d02bdf85f62adbbbf4519925",
+    "manuscript_sha256": "6fed8c698c2a90f1933ec81f52015c55505460ed7a74644979b3dd5768c9b621",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "f4f70dd6303cea74902b408d506e66ecb2af6cf09217b4371487f42b811d106f",
+      "comparisons": 38,
+      "verdict": "fail",
+      "findings": [
+        {
+          "issue_id": "I01",
+          "severity": "critical",
+          "finding_class": "unsupported_recommendation",
+          "location": "Forecast, exposure and consequences / Considerable danger"
+        }
+      ]
+    },
+    "independent": {
+      "response_sha256": "3557a72050f321a2b0d01956cbe1b6760ff1a5797410759905ea6c9842f26726",
+      "comparisons": 50,
+      "open_instructions": []
+    }
+  },
+  {
+    "revision": "v5",
+    "request": "f19f88bd36ae75f7d2c7d51fc697addffafc5ae8baeac93d799613ef09822d58",
+    "manuscript_sha256": "f063c1842d7aea4482852250d15719fbe221b843da8e9c6d7d1dd9eb63511721",
+    "published_version": true,
+    "primary": {
+      "response_sha256": "a131cf7d14570111fec4dde886f7501dd1df6f7ebb2e8a7c124cc22b297c7bea",
+      "comparisons": 55,
+      "verdict": "pass",
+      "findings": []
+    },
+    "independent": {
+      "response_sha256": "707f602efddae7c7f80fc3b0cbb4deb72ae5b998d4b126a6392c0a5ab38b0438",
+      "comparisons": 35,
+      "open_instructions": []
+    }
+  }
+]

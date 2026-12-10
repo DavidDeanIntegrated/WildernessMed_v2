@@ -1,0 +1,21 @@
+{
+  "cost_usd": 0,
+  "criteria_evaluation": null,
+  "critical_errors": [],
+  "deterministic_overrides": [],
+  "guideline_currency_verified": true,
+  "issues": [],
+  "major_errors": [],
+  "minor_errors": [],
+  "model": "session reviewer",
+  "numeric_claims_verified": true,
+  "provider": "codex-session",
+  "publication_allowed": true,
+  "references_verified": true,
+  "request": "f19f88bd36ae75f7d2c7d51fc697addffafc5ae8baeac93d799613ef09822d58",
+  "response_sha256": "a131cf7d14570111fec4dde886f7501dd1df6f7ebb2e8a7c124cc22b297c7bea",
+  "reviewer": "terrain5_whole",
+  "topic_id": "avalanche-terrain",
+  "verdict": "pass",
+  "verification_matrix": null
+}

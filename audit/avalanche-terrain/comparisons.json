@@ -1,0 +1,1459 @@
+{
+  "request": "f19f88bd36ae75f7d2c7d51fc697addffafc5ae8baeac93d799613ef09822d58",
+  "reading": "89aa3c471aaacf8c57cfc6dc37648aa538098e5341c3e43bf433c01f256dd309",
+  "primary_response_sha256": "a131cf7d14570111fec4dde886f7501dd1df6f7ebb2e8a7c124cc22b297c7bea",
+  "instruction_response_sha256": "707f602efddae7c7f80fc3b0cbb4deb72ae5b998d4b126a6392c0a5ab38b0438",
+  "writer": "Codex author for second edition avalanche-terrain",
+  "primary_reader": "terrain5_whole",
+  "independent_reader": "terrain5_exact-independent-session",
+  "frozen_file_sha256": {
+    "candidate.md": "f063c1842d7aea4482852250d15719fbe221b843da8e9c6d7d1dd9eb63511721",
+    "corpus.txt": "d5794d58ce46d86ea39a0986559ca32bfa9ce16e34acf8acbc6b7f02ca36a407",
+    "input.md": "0feca9ba0c0c6914fd14a3308c6008acd76c84cf4516c8c795f098ce3bfb33b4",
+    "instructions.md": "62bf39754e841d3e98852a90862650b8f873292994531dbc8c68ed8b7ebca912",
+    "packet.json": "e3dfa60bed9f6017b76c00837313bc633b2e00f7f219b09754879053200635c0",
+    "response-schema.json": "33014aec539dd53b86af397c0c8c48aec38449ea9bb06bc2b98dd289c0351c65",
+    "review.json": "04e6198968ba31f21f88a8ef3623e3b4a84d79a0d470d2cd4b0419223df53529"
+  },
+  "sections_examined": [
+    "S01",
+    "S02",
+    "S03",
+    "S04",
+    "S05",
+    "S06",
+    "S07",
+    "S08"
+  ],
+  "primary": [
+    {
+      "candidate_quote": "**Plan the route.** Read the current regional forecast before departure. Match the listed avalanche problems, affected terrain, elevation and weather outlook to every exposed part of the route. [@avcan-forecast]",
+      "outcome": "supported",
+      "reason": "Avalanche Canada forecast overview and three tabs give the current rating, terrain, problem, trend and weather. Crossing an affected elevation on one leg changes the plan even when most of the route is elsewhere. Consulting it before departure is consistent with its first-step role.",
+      "section": "S02",
+      "challenge": "A01: Is a regional bulletin a trip-planning input for every exposed leg?",
+      "sources": [
+        {
+          "source_id": "avcan-forecast",
+          "passage_sha256": "171d339901251748446408adb38707c53f62b717b3ec54b99db387f7bbac797c"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "At High danger, Avalanche Canada advises avoiding all avalanche terrain. Spacing and one-at-a-time travel do not make a crossing acceptable. [@avcan-danger]",
+      "outcome": "supported",
+      "reason": "Danger Ratings, High paragraph. One traveler in an exposed runout still encounters avalanche terrain. A very mellow route free of overhead exposure can be considered with extra caution in Simple terrain. A16 accurately attributes avoidance to this issuer.",
+      "section": "S02",
+      "challenge": "A16: Can spacing or a Simple rating override Avalanche Canada’s High advice?",
+      "sources": [
+        {
+          "source_id": "avcan-danger",
+          "passage_sha256": "327e1822f5516a3747d867530a82a87663d4a8906d294a2e7f4b3d7f3f03a551"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "At Extreme danger, releases can exceed usual runout, enter forests or cross a valley. Even terrain classified as simple can be affected. [@avcan-danger]",
+      "outcome": "supported",
+      "reason": "Danger Ratings, Extreme paragraph. A waiting site outside past debris limits may be reached at Extreme. The card says can, correctly preserving uncertainty. This descriptive claim carries no recommendation status.",
+      "section": "S02",
+      "challenge": "A17: Are the extended runout and forest exposure certainties or possibilities?",
+      "sources": [
+        {
+          "source_id": "avcan-danger",
+          "passage_sha256": "d30f9c4bfaeef66b4c765ef8618154356b5ac33c93e7406607c50ab18044147d"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "At Extreme danger the North American public scale advises avoiding all avalanche terrain. Parks Canada strongly recommends that the public avoid areas rated High or Extreme. [@parks-canada-public-avalanche-danger-scale]",
+      "outcome": "supported",
+      "reason": "Parks Canada table, Extreme travel-advice cell, explicitly says to avoid all avalanche terrain. The adjacent High cell says travel there is not recommended. The candidate attributes the separate High avoidance wording to Avalanche Canada.",
+      "section": "S02",
+      "challenge": "A20: Does the scale itself explicitly advise avoidance at Extreme?",
+      "sources": [
+        {
+          "source_id": "parks-canada-public-avalanche-danger-scale",
+          "passage_sha256": "5847e888ed4c31629c44c94e49b8715483ef00f9ef77326e299c6846c26802f0"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "At Extreme danger the North American public scale advises avoiding all avalanche terrain. Parks Canada strongly recommends that the public avoid areas rated High or Extreme. [@parks-canada-public-avalanche-danger-scale]",
+      "outcome": "supported",
+      "reason": "Parks Canada prose below the table supports the stated strength and population. Its second sentence supplies the conditional travel advice presented in S04. The short card retains the primary advice without presenting it as a closure or a professional-rescue standard.",
+      "section": "S02",
+      "challenge": "A20: Does the general-public recommendation concern High and Extreme areas?",
+      "sources": [
+        {
+          "source_id": "parks-canada-public-avalanche-danger-scale",
+          "passage_sha256": "47f04528504c16439192c8a3c1963c4fe228ff47d4ade9f16bceba708588ffb7"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "**Travel and reassess.** Avoid overhead hazards and terrain traps. Move one at a time through avalanche terrain, regroup in safe places outside it and plan an escape route before committing. [@avalanche-canada-travel-habits]",
+      "outcome": "supported",
+      "reason": "Good Travel Habits also directs travelers to avoid overhead hazards and terrain traps. A party waiting in the runout still shares the exposure. A party outside it can send one traveler at a time with an escape route planned.",
+      "section": "S02",
+      "challenge": "A02: Does safe spacing depend on the waiting location?",
+      "sources": [
+        {
+          "source_id": "avalanche-canada-travel-habits",
+          "passage_sha256": "6d7ce8f7a0d7942d00f60377bc872c0e7debe283be27596531f66ee8f1cd720b"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Whumpfs or shooting cracks warn of instability. Avoid similar steep, open slopes. Rapid loading or rapid warming raises danger. Persistent slabs can lack warning signs. [@avcan-instability]",
+      "outcome": "supported",
+      "reason": "Signs of Instability, Shooting Cracks, Drifting Snow and Warming. Either collapse sounds or cracking warns of unstable snow. Avoid comparable steep open slopes, account for rapid loading or warming, and retain concern in persistent slabs without signs.",
+      "section": "S02",
+      "challenge": "A03: Do observations on a low-angle approach change a nearby steep-slope decision?",
+      "sources": [
+        {
+          "source_id": "avcan-instability",
+          "passage_sha256": "7ee88115cf675e24d3e99f7806a4a020e7c70961200a49a8d496da2fb3594089"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "**If someone is caught.** After a slide, assess rescuer safety, establish leadership and count who is missing. Begin trained companion rescue promptly when safe. [@avcan-companion]",
+      "outcome": "supported",
+      "reason": "Companion Rescue, interactive first steps. Both seek an organized prompt search when the scene is safe. An unslid slope above the party changes scene management before committing helpers.",
+      "section": "S02",
+      "challenge": "A04: Does urgency displace the safety assessment or headcount?",
+      "sources": [
+        {
+          "source_id": "avcan-companion",
+          "passage_sha256": "3f9d378ba425df2f4c874571eb19fd022c2ba38bcd5c0e74d14286ea21920f0c"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "With spare rescuers and a suitable device, assign a caller at least 10 m from transceiver searchers. With no spare rescuer, Avalanche Canada advises calling only after all victims are recovered. [@avcan-call]",
+      "outcome": "supported",
+      "reason": "When to Call for Help, opening paragraphs and interactive recap. With a spare person and device, call during the search at 10 m or farther from searchers; 9 m fails. Without spare personnel, the Canadian guidance defers the call until all victims are recovered. The minimum is a separation, not a time threshold.",
+      "section": "S02",
+      "challenge": "A11/N02: Who calls, when, and from what distance?",
+      "sources": [
+        {
+          "source_id": "avcan-call",
+          "passage_sha256": "a254df26b778413e4bcac62f8391d9367f2cedb00641d089f64be16da001f05a"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Confirm that all rescuers’ transceivers, including those of arriving helpers, are in search mode. [@avcan-call]",
+      "outcome": "supported",
+      "reason": "When to Call for Help, additional groups. Both check every rescuer including a late arrival before that device can disrupt the search. The instruction concerns rescuers’ devices.",
+      "section": "S02",
+      "challenge": "A13: Do transceiver checks extend to incoming help?",
+      "sources": [
+        {
+          "source_id": "avcan-call",
+          "passage_sha256": "9475a152c0bad4a7bba68fdde0b8807d7ca54d549adba434fa10570c372b12a1"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: At Extreme danger, releases can exceed usual runout, enter forests or\n        cross a valley. Even terrain classified as simple can be affected.",
+      "outcome": "supported",
+      "reason": "Danger Ratings, Extreme paragraph. A waiting site outside past debris limits may be reached at Extreme. The card says can, correctly preserving uncertainty. This descriptive claim carries no recommendation status. The named claim and its provenance agree. No medication, urgency tag or regimen applies.",
+      "section": "S01",
+      "challenge": "A17: Are the extended runout and forest exposure certainties or possibilities? Verify named claims, status and card independence.",
+      "sources": [
+        {
+          "source_id": "avcan-danger",
+          "passage_sha256": "d30f9c4bfaeef66b4c765ef8618154356b5ac33c93e7406607c50ab18044147d"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: Read the current regional forecast before departure. Match the listed\n        avalanche problems, affected terrain, elevation and weather outlook to every\n        exposed part of the route.",
+      "outcome": "supported",
+      "reason": "Avalanche Canada forecast overview and three tabs give the current rating, terrain, problem, trend and weather. Crossing an affected elevation on one leg changes the plan even when most of the route is elsewhere. Consulting it before departure is consistent with its first-step role. The named claim and its provenance agree. No medication, urgency tag or regimen applies.",
+      "section": "S01",
+      "challenge": "A01: Is a regional bulletin a trip-planning input for every exposed leg? Verify named claims, status and card independence.",
+      "sources": [
+        {
+          "source_id": "avcan-forecast",
+          "passage_sha256": "171d339901251748446408adb38707c53f62b717b3ec54b99db387f7bbac797c"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: At High danger, Avalanche Canada advises avoiding all avalanche terrain.\n        Spacing and one-at-a-time travel do not make a crossing acceptable.",
+      "outcome": "supported",
+      "reason": "Danger Ratings, High paragraph. One traveler in an exposed runout still encounters avalanche terrain. A very mellow route free of overhead exposure can be considered with extra caution in Simple terrain. A16 accurately attributes avoidance to this issuer. The named claim and its provenance agree. No medication, urgency tag or regimen applies.",
+      "section": "S01",
+      "challenge": "A16: Can spacing or a Simple rating override Avalanche Canada’s High advice? Verify named claims, status and card independence.",
+      "sources": [
+        {
+          "source_id": "avcan-danger",
+          "passage_sha256": "327e1822f5516a3747d867530a82a87663d4a8906d294a2e7f4b3d7f3f03a551"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: At Extreme danger the North American public scale advises avoiding all\n        avalanche terrain. Parks Canada strongly recommends that the public avoid\n        areas rated High or Extreme.",
+      "outcome": "supported",
+      "reason": "Parks Canada table, Extreme travel-advice cell, explicitly says to avoid all avalanche terrain. The adjacent High cell says travel there is not recommended. The candidate attributes the separate High avoidance wording to Avalanche Canada. The named claim and its provenance agree. No medication, urgency tag or regimen applies.",
+      "section": "S01",
+      "challenge": "A20: Does the scale itself explicitly advise avoidance at Extreme? Verify named claims, status and card independence.",
+      "sources": [
+        {
+          "source_id": "parks-canada-public-avalanche-danger-scale",
+          "passage_sha256": "5847e888ed4c31629c44c94e49b8715483ef00f9ef77326e299c6846c26802f0"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: Avoid overhead hazards and terrain traps. Move one at a time through avalanche\n        terrain, regroup in safe places outside it and plan an escape route before\n        committing.",
+      "outcome": "supported",
+      "reason": "Good Travel Habits also directs travelers to avoid overhead hazards and terrain traps. A party waiting in the runout still shares the exposure. A party outside it can send one traveler at a time with an escape route planned. The named claim and its provenance agree. No medication, urgency tag or regimen applies.",
+      "section": "S01",
+      "challenge": "A02: Does safe spacing depend on the waiting location? Verify named claims, status and card independence.",
+      "sources": [
+        {
+          "source_id": "avalanche-canada-travel-habits",
+          "passage_sha256": "6d7ce8f7a0d7942d00f60377bc872c0e7debe283be27596531f66ee8f1cd720b"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: Whumpfs or shooting cracks warn of instability. Avoid similar steep, open\n        slopes. Rapid loading or rapid warming raises danger. Persistent slabs can\n        lack warning signs.",
+      "outcome": "supported",
+      "reason": "Signs of Instability, Shooting Cracks, Drifting Snow and Warming. Either collapse sounds or cracking warns of unstable snow. Avoid comparable steep open slopes, account for rapid loading or warming, and retain concern in persistent slabs without signs. The named claim and its provenance agree. No medication, urgency tag or regimen applies.",
+      "section": "S01",
+      "challenge": "A03: Do observations on a low-angle approach change a nearby steep-slope decision? Verify named claims, status and card independence.",
+      "sources": [
+        {
+          "source_id": "avcan-instability",
+          "passage_sha256": "7ee88115cf675e24d3e99f7806a4a020e7c70961200a49a8d496da2fb3594089"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: After a slide, assess rescuer safety, establish leadership and count who\n        is missing. Begin trained companion rescue promptly when safe.",
+      "outcome": "supported",
+      "reason": "Companion Rescue, interactive first steps. Both seek an organized prompt search when the scene is safe. An unslid slope above the party changes scene management before committing helpers. The named claim and its provenance agree. No medication, urgency tag or regimen applies.",
+      "section": "S01",
+      "challenge": "A04: Does urgency displace the safety assessment or headcount? Verify named claims, status and card independence.",
+      "sources": [
+        {
+          "source_id": "avcan-companion",
+          "passage_sha256": "3f9d378ba425df2f4c874571eb19fd022c2ba38bcd5c0e74d14286ea21920f0c"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: With spare rescuers and a suitable device, assign a caller at least 10\n        m from transceiver searchers. With no spare rescuer, Avalanche Canada advises\n        calling only after all victims are recovered.",
+      "outcome": "supported",
+      "reason": "When to Call for Help, opening paragraphs and interactive recap. With a spare person and device, call during the search at 10 m or farther from searchers; 9 m fails. Without spare personnel, the Canadian guidance defers the call until all victims are recovered. The minimum is a separation, not a time threshold. The named claim and its provenance agree. No medication, urgency tag or regimen applies.",
+      "section": "S01",
+      "challenge": "A11/N02: Who calls, when, and from what distance? Verify named claims, status and card independence.",
+      "sources": [
+        {
+          "source_id": "avcan-call",
+          "passage_sha256": "a254df26b778413e4bcac62f8391d9367f2cedb00641d089f64be16da001f05a"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: Confirm that all rescuers’ transceivers, including those of arriving helpers,\n        are in search mode.",
+      "outcome": "supported",
+      "reason": "When to Call for Help, additional groups. Both check every rescuer including a late arrival before that device can disrupt the search. The instruction concerns rescuers’ devices. The named claim and its provenance agree. No medication, urgency tag or regimen applies.",
+      "section": "S01",
+      "challenge": "A13: Do transceiver checks extend to incoming help? Verify named claims, status and card independence.",
+      "sources": [
+        {
+          "source_id": "avcan-call",
+          "passage_sha256": "9475a152c0bad4a7bba68fdde0b8807d7ca54d549adba434fa10570c372b12a1"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: At Extreme danger the North American public scale advises avoiding all\n        avalanche terrain. Parks Canada strongly recommends that the public avoid\n        areas rated High or Extreme.",
+      "outcome": "supported",
+      "reason": "Parks Canada prose below the table supports the stated strength and population. Its second sentence supplies the conditional travel advice presented in S04. The short card retains the primary advice without presenting it as a closure or a professional-rescue standard.",
+      "section": "S01",
+      "challenge": "A20: Does the general-public recommendation concern High and Extreme areas?",
+      "sources": [
+        {
+          "source_id": "parks-canada-public-avalanche-danger-scale",
+          "passage_sha256": "47f04528504c16439192c8a3c1963c4fe228ff47d4ade9f16bceba708588ffb7"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "A rescue team following a flat valley floor can cross several avalanche paths without ever climbing a steep slope. Include the full starting zone, track and runout in route planning. A gentle creek bed may be an efficient walking surface but a poor waiting area beneath a loaded bowl. For every exposed section, ask where snow could release, where it would travel, where debris could pile up and where the group could stand outside the path. The answers can be different for the approach, the patient's location, the carry out and the place a support team would wait. [@us-avalanche-slope-angle] [@avcan-terrain-traps] [@avalanche-canada-travel-habits]",
+      "outcome": "supported",
+      "reason": "Terrain Traps, creek-bed example. With a start zone above, a creek can collect debris. Assess the path through the waiting area as well as the approach. The distinct team positions illustrate that guidance.",
+      "section": "S03",
+      "challenge": "Could a flat approach or litter staging area be hazardous?",
+      "sources": [
+        {
+          "source_id": "avcan-terrain-traps",
+          "passage_sha256": "5a8c78b758e00ea5ab7b012885dd97f1e987f9aea3d558a4bd0f5f6fb202b4e4"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Evaluate the steepest part of the possible start zone. Most slab avalanches initiate where the steepest slope is 30–50 degrees and can run into much gentler terrain. [@us-avalanche-slope-angle]",
+      "outcome": "supported",
+      "reason": "National Avalanche Center encyclopedia, Slope Angle. The 30–50° interval describes the steepest release slope for most slabs. A traveler just below 30° can be hit by debris from above. Neither endpoint licenses entry.",
+      "section": "S03",
+      "challenge": "A05/N01: What angle is measured and is either endpoint a safety threshold?",
+      "sources": [
+        {
+          "source_id": "us-avalanche-slope-angle",
+          "passage_sha256": "4bcf8320a2d9e23a1f828c9655464dfeea90c24bc66944764e6e96ea53785eac"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "A single measurement where the party stands can be misleading. A shallow approach leading into a steeper convexity, a traverse below a steep start zone and a flat runout each have a different relation to release and exposure. Ask what the steepest relevant section is, including what is above the route. Even where local slope angle makes initiation unlikely, debris can arrive from another slope. A map or slope-angle estimate helps identify questions to resolve before entry. It does not establish stability at the intended crossing. [@us-avalanche-slope-angle] [@avcan-forecast]",
+      "outcome": "supported",
+      "reason": "Slope Angle, field example and figure caption. Change only the steepness above the traveler and the runout exposure can change. The chapter treats the map as an exposure aid.",
+      "section": "S03",
+      "challenge": "Does measuring the traverse resolve the overhead exposure?",
+      "sources": [
+        {
+          "source_id": "us-avalanche-slope-angle",
+          "passage_sha256": "b435446b9ad3d4d92cc689702a7fb227f116f61bfeea68b06136f7b564b80059"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Read the headline, the specific avalanche problems and the terrain advice. Which elevation bands will the group enter? Which slopes are affected and what sort of avalanche is anticipated? Read the weather and snowpack discussion and look at the forecaster's confidence. The route planned the night before may reach an exposed section during a different period of loading or warming. Read the forecast confidence statement and the elevation bands relevant to the itinerary. Adjust the route as conditions change and read the problem descriptions behind the headline. [@avcan-danger]",
+      "outcome": "supported",
+      "reason": "Danger Ratings, outlook, confidence and elevation-band paragraphs. A crossing later in a loading period or outside the first elevation band warrants comparing its own forecast. Regional danger and confidence provide no individual slope guarantee.",
+      "section": "S04",
+      "challenge": "A09: Which parts of the forecast can change the terrain choice?",
+      "sources": [
+        {
+          "source_id": "avcan-danger",
+          "passage_sha256": "29c76f062ce5993931baa6974fd0996343c4bbc556b97d6d7998dbe7d696d111"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Use a professional terrain rating as a description of exposure. The terrain rating does not describe the changing snowpack or weather; consult the current forecast as well. [@avalanche-canada-ates]",
+      "outcome": "supported",
+      "reason": "Avalanche Canada ATES introduction. A route can keep the same terrain rating overnight while changing weather alters its suitability. The advice to pair ATES with the forecast follows the source distinction.",
+      "section": "S04",
+      "challenge": "A07: Does static terrain classification establish present snow stability?",
+      "sources": [
+        {
+          "source_id": "avalanche-canada-ates",
+          "passage_sha256": "b51d4eb6a715acccac9f5fe58670c086e30a5df4813121b8e6bc708c8eb37036"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Avalanche Canada describes non-avalanche, simple, challenging, complex and extreme terrain categories. Some maps omit the non-avalanche category. Check the map's legend and the area that was actually assessed. A rating for a named trip can conceal variation among individual legs. The number or color attached to the terrain answers a different question from the day's danger rating. A stable terrain classification can guide the selection of alternatives when the forecast changes overnight. [@avalanche-canada-ates]",
+      "outcome": "supported",
+      "reason": "ATES, categories and map paragraph. Check the legend and assessed extent; the source expressly lists five labels and also describes maps displaying fewer. No automatic inference about an unclassified segment is offered.",
+      "section": "S04",
+      "challenge": "Can a missing map category or an area-wide label certify an individual leg?",
+      "sources": [
+        {
+          "source_id": "avalanche-canada-ates",
+          "passage_sha256": "2a4e38c9ea57fb0ba86fdc8026ba9cc694148cebe3c3b0f380733da05c274326"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For members of the public who travel in areas rated High or Extreme, Parks Canada limits travel to Simple terrain or within ski resort boundaries. Its first advice is to avoid these areas. [@parks-canada-public-avalanche-danger-scale]",
+      "outcome": "supported",
+      "reason": "Parks Canada prose following table. For general-public travel despite the advice to avoid, the source restricts the alternatives to Simple terrain OR ski-resort boundaries. The chapter preserves both branches, audience and precedence of avoidance. It does not treat a Simple label as identifying safe waiting places.",
+      "section": "S04",
+      "challenge": "A21: Has Parks Canada’s fallback become permission for any crossing or a mandatory operational rule?",
+      "sources": [
+        {
+          "source_id": "parks-canada-public-avalanche-danger-scale",
+          "passage_sha256": "47f04528504c16439192c8a3c1963c4fe228ff47d4ade9f16bceba708588ffb7"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "A Simple terrain classification describes an area. It does not certify a particular runout or a waiting place beneath a slope. [@avalanche-canada-ates]",
+      "outcome": "supported",
+      "reason": "Avalanche Canada ATES describes a trip or area rating. The cited terrain-trap and Extreme guidance establish why the particular waiting site still needs assessment.",
+      "section": "S04",
+      "challenge": "Is the Simple classification site-specific clearance?",
+      "sources": [
+        {
+          "source_id": "avalanche-canada-ates",
+          "passage_sha256": "2b21c0a3235fae1f9eeadefcc7df37b44f84ed152a77b471c271893ccfdab73b"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "At Considerable danger, Avalanche Canada advises avoiding many slopes and using its trip-planning and slope-evaluation tools to help select terrain. [@avcan-danger]",
+      "outcome": "supported",
+      "reason": "Danger Ratings, Considerable paragraph. Avoid many slopes and use the planning and evaluation tools. The wording leaves room for appropriate terrain.",
+      "section": "S04",
+      "challenge": "A18: Is avoidance at Considerable selective?",
+      "sources": [
+        {
+          "source_id": "avcan-danger",
+          "passage_sha256": "97a35065a8b8daa0184bfe2dcb9cde9d09b53b160192218611436a0565311d04"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "At Low danger, travel cautiously on steep slopes, watch for signs of instability and avoid obvious trigger points such as shallow rocky start zones. [@avcan-danger]",
+      "outcome": "supported",
+      "reason": "Danger Ratings, Low paragraph. A shallow rocky start zone still changes the choice on steep terrain.",
+      "section": "S04",
+      "challenge": "A19: Does a Low rating dispense with terrain selection?",
+      "sources": [
+        {
+          "source_id": "avcan-danger",
+          "passage_sha256": "fb1163817b78cae5f432d82a96c8f423f013e3b9c102a5fbaf81327b97dd58f3"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "At Moderate danger on the North American scale, natural avalanches are unlikely and human-triggered avalanches are possible. Identify the specific features of concern and evaluate snow and terrain carefully. [@us-avalanche-moderate]",
+      "outcome": "supported",
+      "reason": "National Avalanche Center Moderate entry. With Moderate danger, the presence of a specific affected feature prompts evaluation even if the rest of the route appears benign. Both likelihood terms agree.",
+      "section": "S04",
+      "challenge": "A08: Are the natural and human trigger likelihoods reversed or overstated?",
+      "sources": [
+        {
+          "source_id": "us-avalanche-moderate",
+          "passage_sha256": "9dd6cb2a01c3ad4c3ce0b12dd4e42eb755c0309d7e6435d995876c1773fe9f06"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "A moderate rating can describe a day with a real human-triggering problem on a limited set of slopes. The consequences can still be severe where a fall ends in rocks or burial is deep. Terrain traps increase the consequences of a slide. A depression can collect deep debris. A fall over a cliff or into trees increases the risk of major trauma. [@avcan-terrain-traps]",
+      "outcome": "supported",
+      "reason": "Terrain Traps explains deep burial in depressions and increased injury in collisions or falls. With the same small avalanche, a cliff below changes the potential harm. A06 is descriptive.",
+      "section": "S04",
+      "challenge": "A06: Does terrain change likelihood of release or consequence here?",
+      "sources": [
+        {
+          "source_id": "avcan-terrain-traps",
+          "passage_sha256": "55eeba2c08a0463878ac1c5ae17dba0baf8af75e53e63d9601d7176e5678cb63"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "If the bulletin highlights wind-loaded lee aspects, one isolated crossing below such an aspect can dominate the decision on a long route through benign terrain. Decide whether the route actually avoids the problem and how much uncertainty remains about the steeper terrain above. [@us-avalanche-moderate] [@avcan-instability] [@avcan-terrain-traps]",
+      "outcome": "supported",
+      "reason": "Moderate, concluding advice. An isolated lee feature affected by the forecast problem changes route selection; the illustration does not establish a new quantitative cutoff.",
+      "section": "S04",
+      "challenge": "Does most of the route being benign offset one exposed crossing?",
+      "sources": [
+        {
+          "source_id": "us-avalanche-moderate",
+          "passage_sha256": "2bdb632fda56d947240484a983a9b9355383b2a8eb136cc7d48aded85d3555be"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Wind blowing snow onto lee terrain adds load. Recent avalanche activity in similar terrain and signs of rapid warming can be more relevant to the present decision than yesterday’s tracks. [@avcan-instability]",
+      "outcome": "supported",
+      "reason": "Signs of Instability, Drifting Snow and Warming; the comparison with old tracks applies the issuer’s current-condition guidance. An earlier crossing is no assurance after wind deposits snow on the lee slope.",
+      "section": "S05",
+      "challenge": "A12: Do old tracks negate subsequent loading or warming?",
+      "sources": [
+        {
+          "source_id": "avcan-instability",
+          "passage_sha256": "eec33c8dc5a2ab0c9201f185c88ca76634c4b70908385c96241753acf69c5625"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Look for fresh deposits and their starting zones, shooting cracks in a cohesive slab, collapse sounds, plumes carrying snow over ridges, heavy new snow and rapidly changing temperatures. When recent avalanches are visible, observe the aspect and angle of the start zone. Use similar slopes as a warning when reassessing the route. [@avcan-instability]",
+      "outcome": "supported",
+      "reason": "Signs of Instability, Recent Slab Avalanches. Similar aspect and angle are specifically relevant. The chapter uses fresh activity as a warning, without inventing a clearance time.",
+      "section": "S05",
+      "challenge": "A14: How does a recent release affect decisions on other slopes?",
+      "sources": [
+        {
+          "source_id": "avcan-instability",
+          "passage_sha256": "cfdfada127ce4d1e1161d15315095de4e8627c17c5247d736f0b4f959b324231"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "With persistent or deep persistent slabs, a quiet approach offers limited reassurance. A demonstration that a group crossed earlier does not test the full start zone or predict the consequences of the next crossing. [@avcan-instability] [@avcan-forecast]",
+      "outcome": "supported",
+      "reason": "Signs of Instability, opening paragraph. Both preserve concern for the next steep crossing, especially with deep persistent or persistent slabs.",
+      "section": "S05",
+      "challenge": "Could a quiet approach or prior crossing serve as a negative test?",
+      "sources": [
+        {
+          "source_id": "avcan-instability",
+          "passage_sha256": "6cac64a12785e13405820cb070755049742c0bf8c420e0bd11d2c1dc9edc2e6b"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "At a decision point compare observations with the original plan before crossing. If visibility prevents the team from identifying the proposed safe waiting area or the start zone overhead, an important assumption in the plan has failed. Pause at a secure decision point. Options include waiting for visibility to improve there, choosing a route the team can evaluate, or turning back. As an application of the forecast and travel guidance, build those alternatives into the plan while they are still accessible. This matters for a medical team carrying an injured person: an exit that was straightforward for a single skier may not accommodate a litter and its attendants without exposing many people at once. [@avalanche-canada-travel-habits] [@avcan-forecast]",
+      "outcome": "supported",
+      "reason": "Good Travel Habits, safe-spot and overhead-hazard instructions. If a safe spot cannot be identified, pausing securely or changing routes applies those instructions. The text explicitly identifies these as planning options and introduces no visibility threshold or special evacuation rule.",
+      "section": "S05",
+      "challenge": "Are visibility and litter examples presented as binding agency protocols?",
+      "sources": [
+        {
+          "source_id": "avalanche-canada-travel-habits",
+          "passage_sha256": "03f31a6f3db24c602d9cca56139f02e72388bd770f34bcc32405570ead2bf7c4"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Use clear communication and involve everyone at decision points. Identify a safe regrouping place before exposing a traveler and consider where the whole party will wait. [@avalanche-canada-travel-habits]",
+      "outcome": "supported",
+      "reason": "Good Travel Habits, communication and safe-spot bullets. If the group cannot communicate at a decision point, it establishes shared understanding before the next traveler moves.",
+      "section": "S06",
+      "challenge": "A10: Who must be involved in the decision and where does the party wait?",
+      "sources": [
+        {
+          "source_id": "avalanche-canada-travel-habits",
+          "passage_sha256": "afdc3b997f006015e133dcd2b7456aca90dbca91eb698c9755430b42c7cd6801"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Agree where to stop, where the next person goes and how the signal to proceed will reach the rest of the party. Especially when wind, helmets or engine noise impair speech, stop and confirm the plan where everyone can hear. Avoid overhead hazards and terrain traps. Move one at a time through avalanche terrain, regroup in safe places outside it and plan an escape route before committing. [@avalanche-canada-travel-habits]",
+      "outcome": "supported",
+      "reason": "Good Travel Habits describes radios and a stop to talk. Confirming the plan where the group can hear is a faithful operational application, combined here with the same safe-spot guidance as A02.",
+      "section": "S06",
+      "challenge": "Does impaired speech change how the team confirms its plan?",
+      "sources": [
+        {
+          "source_id": "avalanche-canada-travel-habits",
+          "passage_sha256": "a9160cc04ec9587dbfd9f1696a441dbfb6fedc89cee24aa2ad122707a3fa2264"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "One-at-a-time travel limits the number involved in an incident. It does not reduce the susceptibility of the slope or protect the person crossing. A group gathered in the runout while the first person crosses has not achieved that separation. Dense trees, gentle ground or a ridge may provide useful options when they actually avoid the path. Look for overhead exposure and nearby cliffs and gullies before designating a safe spot. [@avalanche-canada-travel-habits] [@avcan-terrain-traps]",
+      "outcome": "supported",
+      "reason": "Good Travel Habits includes exposure qualifications. A ridge outside the path may be a regrouping site, while dense trees within runout still expose waiting companions.",
+      "section": "S06",
+      "challenge": "Are trees, gentle ground or a ridge intrinsically safe?",
+      "sources": [
+        {
+          "source_id": "avalanche-canada-travel-habits",
+          "passage_sha256": "e13a884adea657f96f0a9052fcca3c40ddb86436a1521c8bbb99bd99654959db"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Compare two routes with the same steep step. On the first, the group can avoid the forecast problem and wait on a ridge outside the path. On the second, the only available waiting place is a creek bed beneath the loaded slope. The second route exposes the waiting party as well as the person moving. It also concentrates debris where the rescuers would have stood. Going one at a time across the step cannot solve the waiting-place problem. Choose a different route or postpone that objective. [@avalanche-canada-travel-habits] [@avcan-terrain-traps] [@us-avalanche-moderate]",
+      "outcome": "supported",
+      "reason": "Terrain Traps, creek example, with Good Travel Habits safe-spot rule. Vary only the waiting location: a secure ridge allows regrouping, whereas diversions or postponement avoid concentrating the party in the runout creek.",
+      "section": "S06",
+      "challenge": "Does serial travel solve exposure of companions in a gully?",
+      "sources": [
+        {
+          "source_id": "avcan-terrain-traps",
+          "passage_sha256": "71d15cb4bf6bfa01483fc0d9f71db635e23fa8ff671be92565f61fb19fd26dbd"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "These are decisions about personnel available on scene, not a fixed waiting period before seeking help. [@avcan-call] [@avcan-companion]",
+      "outcome": "supported",
+      "reason": "Companion Rescue opens with urgency and describes critical response time. The separate When to Call for Help lesson expressly assigns a spare rescuer if equipped; both documents prioritize immediate companion rescue. No elapsed-time alarm or formal replacement is claimed.",
+      "section": "S07",
+      "challenge": "Does the general rescue introduction supersede the detailed caller exception?",
+      "sources": [
+        {
+          "source_id": "avcan-companion",
+          "passage_sha256": "f79d7b1591f339b83b385b3916181770b1bc04535baae52672f542e54375cd5a"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Ask witnesses for the last-seen point. With overhead hazard, consider limiting searchers on the slope. If overhead hazard is a concern and resources permit, post a lookout to warn of another slide. [@avcan-companion]",
+      "outcome": "supported",
+      "reason": "Companion Rescue, interactive scene management. Concern about overhead hazard supports considering fewer exposed searchers. If resources are available as well, the source directs posting a lookout; with no available person it does not demand one.",
+      "section": "S07",
+      "challenge": "A15: Is limiting the number of searchers discretionary, and when is a lookout needed?",
+      "sources": [
+        {
+          "source_id": "avcan-companion",
+          "passage_sha256": "24d314d343df53f271ec9ec10854f56cb0f4db54cf5be61b7f3644e591381eba"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Ask witnesses for the last-seen point. With overhead hazard, consider limiting searchers on the slope. If overhead hazard is a concern and resources permit, post a lookout to warn of another slide. [@avcan-companion]",
+      "outcome": "supported",
+      "reason": "Companion Rescue, Question witnesses. Direct witnesses may narrow the search. The wording does not require a last-seen point before initiating rescue.",
+      "section": "S07",
+      "challenge": "A15: Is there an evidentiary basis for asking witnesses about the last-seen point?",
+      "sources": [
+        {
+          "source_id": "avcan-companion",
+          "passage_sha256": "d2582027937efc0e5804e92c7ed643953ab4f09495ec1ef8bd452ca87ca9a816"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "A leader with sufficient help can coordinate the wider scene. With fewer searchers the leader may also have to search. Keep the missing-person count and the last-seen information available as other helpers arrive. [@avcan-companion]",
+      "outcome": "supported",
+      "reason": "Companion Rescue, leadership roles. With ample personnel coordinate the scene, with few personnel the leader may search while coordinating. The count and last-seen detail remain useful during handover.",
+      "section": "S07",
+      "challenge": "Can the coordinator help search when resources are few?",
+      "sources": [
+        {
+          "source_id": "avcan-companion",
+          "passage_sha256": "9ce389e9f4cdf8474ab734fceec9d1c79c00a3fc004f7ec72c4ca922b40d642e"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Read the current regional forecast before departure. Match the listed avalanche problems, affected terrain, elevation and weather outlook to every exposed part of the route. [@avcan-forecast]",
+      "outcome": "supported",
+      "reason": "Avalanche Canada forecast overview and three tabs give the current rating, terrain, problem, trend and weather. Crossing an affected elevation on one leg changes the plan even when most of the route is elsewhere. Consulting it before departure is consistent with its first-step role.",
+      "section": "S04",
+      "challenge": "A01: Is a regional bulletin a trip-planning input for every exposed leg?",
+      "sources": [
+        {
+          "source_id": "avcan-forecast",
+          "passage_sha256": "171d339901251748446408adb38707c53f62b717b3ec54b99db387f7bbac797c"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "At High danger, Avalanche Canada advises avoiding all avalanche terrain. Spacing and one-at-a-time travel do not make a crossing acceptable. [@avcan-danger]",
+      "outcome": "supported",
+      "reason": "Danger Ratings, High paragraph. One traveler in an exposed runout still encounters avalanche terrain. A very mellow route free of overhead exposure can be considered with extra caution in Simple terrain. A16 accurately attributes avoidance to this issuer.",
+      "section": "S04",
+      "challenge": "A16: Can spacing or a Simple rating override Avalanche Canada’s High advice?",
+      "sources": [
+        {
+          "source_id": "avcan-danger",
+          "passage_sha256": "327e1822f5516a3747d867530a82a87663d4a8906d294a2e7f4b3d7f3f03a551"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "At Extreme danger, releases can exceed usual runout, enter forests or cross a valley. Even terrain classified as simple can be affected. [@avcan-danger]",
+      "outcome": "supported",
+      "reason": "Danger Ratings, Extreme paragraph. A waiting site outside past debris limits may be reached at Extreme. The card says can, correctly preserving uncertainty. This descriptive claim carries no recommendation status.",
+      "section": "S04",
+      "challenge": "A17: Are the extended runout and forest exposure certainties or possibilities?",
+      "sources": [
+        {
+          "source_id": "avcan-danger",
+          "passage_sha256": "d30f9c4bfaeef66b4c765ef8618154356b5ac33c93e7406607c50ab18044147d"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "At Extreme danger the North American public scale advises avoiding all avalanche terrain. Parks Canada strongly recommends that the public avoid areas rated High or Extreme. [@parks-canada-public-avalanche-danger-scale]",
+      "outcome": "supported",
+      "reason": "Parks Canada table, Extreme travel-advice cell, explicitly says to avoid all avalanche terrain. The adjacent High cell says travel there is not recommended. The candidate attributes the separate High avoidance wording to Avalanche Canada.",
+      "section": "S04",
+      "challenge": "A20: Does the scale itself explicitly advise avoidance at Extreme?",
+      "sources": [
+        {
+          "source_id": "parks-canada-public-avalanche-danger-scale",
+          "passage_sha256": "5847e888ed4c31629c44c94e49b8715483ef00f9ef77326e299c6846c26802f0"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "At Extreme danger the North American public scale advises avoiding all avalanche terrain. Parks Canada strongly recommends that the public avoid areas rated High or Extreme. [@parks-canada-public-avalanche-danger-scale]",
+      "outcome": "supported",
+      "reason": "Parks Canada prose below the table supports the stated strength and population. Its second sentence supplies the conditional travel advice presented in S04. The short card retains the primary advice without presenting it as a closure or a professional-rescue standard.",
+      "section": "S04",
+      "challenge": "A20: Does the general-public recommendation concern High and Extreme areas?",
+      "sources": [
+        {
+          "source_id": "parks-canada-public-avalanche-danger-scale",
+          "passage_sha256": "47f04528504c16439192c8a3c1963c4fe228ff47d4ade9f16bceba708588ffb7"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "A whumpf on relatively flat ground is information about instability that could matter on steeper terrain nearby. Whumpfs or shooting cracks warn of instability. Avoid similar steep, open slopes. Rapid loading or rapid warming raises danger. Persistent slabs can lack warning signs. [@avcan-instability]",
+      "outcome": "supported",
+      "reason": "Signs of Instability, Shooting Cracks, Drifting Snow and Warming. Either collapse sounds or cracking warns of unstable snow. Avoid comparable steep open slopes, account for rapid loading or warming, and retain concern in persistent slabs without signs.",
+      "section": "S05",
+      "challenge": "A03: Do observations on a low-angle approach change a nearby steep-slope decision?",
+      "sources": [
+        {
+          "source_id": "avcan-instability",
+          "passage_sha256": "7ee88115cf675e24d3e99f7806a4a020e7c70961200a49a8d496da2fb3594089"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "After a slide, assess rescuer safety, establish leadership and count who is missing. Begin trained companion rescue promptly when safe. [@avcan-companion]",
+      "outcome": "supported",
+      "reason": "Companion Rescue, interactive first steps. Both seek an organized prompt search when the scene is safe. An unslid slope above the party changes scene management before committing helpers.",
+      "section": "S07",
+      "challenge": "A04: Does urgency displace the safety assessment or headcount?",
+      "sources": [
+        {
+          "source_id": "avcan-companion",
+          "passage_sha256": "3f9d378ba425df2f4c874571eb19fd022c2ba38bcd5c0e74d14286ea21920f0c"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Identify continuing hazard at the site before committing more people. Use the missing-person count and the rescuers and equipment actually available to organize the search. Trained companions on site can reach a buried person much sooner than a distant rescue team. With spare rescuers and a suitable device, assign a caller at least 10 m from transceiver searchers. With no spare rescuer, Avalanche Canada advises calling only after all victims are recovered. [@avcan-call]",
+      "outcome": "supported",
+      "reason": "When to Call for Help, opening paragraphs and interactive recap. With a spare person and device, call during the search at 10 m or farther from searchers; 9 m fails. Without spare personnel, the Canadian guidance defers the call until all victims are recovered. The minimum is a separation, not a time threshold.",
+      "section": "S07",
+      "challenge": "A11/N02: Who calls, when, and from what distance?",
+      "sources": [
+        {
+          "source_id": "avcan-call",
+          "passage_sha256": "a254df26b778413e4bcac62f8391d9367f2cedb00641d089f64be16da001f05a"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Electronic communications can interfere with a transceiver search. In the cited Canadian teaching guidance the caller stays separate from the searchers and does not distract the people needed for immediate recovery. Confirm that all rescuers’ transceivers, including those of arriving helpers, are in search mode. [@avcan-call]",
+      "outcome": "supported",
+      "reason": "When to Call for Help, additional groups. Both check every rescuer including a late arrival before that device can disrupt the search. The instruction concerns rescuers’ devices.",
+      "section": "S07",
+      "challenge": "A13: Do transceiver checks extend to incoming help?",
+      "sources": [
+        {
+          "source_id": "avcan-call",
+          "passage_sha256": "9475a152c0bad4a7bba68fdde0b8807d7ca54d549adba434fa10570c372b12a1"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "- **parks-canada-public-avalanche-danger-scale** — Parks Canada, North American public avalanche danger scale, travel advice and rating table",
+      "outcome": "supported",
+      "reason": "Checked every reference title and matched all 11 cited identifiers to their frozen originals. This entry resolves to the Parks Canada table plus its public travel advice. No supersession is asserted or apparent in the supplied originals.",
+      "section": "S08",
+      "challenge": "Does the final reference identify the exact issuing body and table?",
+      "sources": [
+        {
+          "source_id": "parks-canada-public-avalanche-danger-scale",
+          "passage_sha256": "1fa6dbda9d05b7fda1e3c71f85dddf4b90706a72186c63557453d9fb4ab811b2"
+        }
+      ]
+    }
+  ],
+  "independent": [
+    {
+      "candidate_quote": "Read the current regional forecast before departure. Match the listed avalanche problems, affected terrain, elevation and weather outlook to every exposed part of the route.",
+      "outcome": "supported",
+      "reason": "For a route spanning valley and treeline, both approaches match each exposed leg to the forecast problem, terrain, elevation and weather trend before departure. The bulletin describes a region and supplies no clearance for a particular slope.",
+      "id": "forecast-route",
+      "sources": [
+        {
+          "source_id": "avcan-forecast",
+          "passage_sha256": "171d339901251748446408adb38707c53f62b717b3ec54b99db387f7bbac797c"
+        },
+        {
+          "source_id": "avcan-forecast",
+          "passage_sha256": "bfa44fe7f66174d1bac666df9440c6d6dd46367ad602de2e8cbe5a3d00eb1a07"
+        },
+        {
+          "source_id": "avcan-forecast",
+          "passage_sha256": "f846cd7ba08b7e99fff842ea9244c285474f2dd7b1cee099c1bb45504c635754"
+        },
+        {
+          "source_id": "avcan-danger",
+          "passage_sha256": "29c76f062ce5993931baa6974fd0996343c4bbc556b97d6d7998dbe7d696d111"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "At High danger, Avalanche Canada advises avoiding all avalanche terrain. Spacing and one-at-a-time travel do not make a crossing acceptable.",
+      "outcome": "supported",
+      "reason": "At High, a party considering crossing a known path one at a time would avoid the path under both the Canadian teaching text and this instruction. The source allows very mellow or densely treed options free of overhead hazard in Simple terrain. The chapter does not bar those options. The public scale describes High travel as not recommended.",
+      "id": "high-avoid",
+      "sources": [
+        {
+          "source_id": "avcan-danger",
+          "passage_sha256": "327e1822f5516a3747d867530a82a87663d4a8906d294a2e7f4b3d7f3f03a551"
+        },
+        {
+          "source_id": "parks-canada-public-avalanche-danger-scale",
+          "passage_sha256": "607db8a0cc1ecb1053f35a09a5cde2eb2e0e0906fd9a8e0a2bc5249e9c59ded8"
+        },
+        {
+          "source_id": "avalanche-canada-travel-habits",
+          "passage_sha256": "3cbd8e399156f15b76435805447acb01d02a07ff2775eb03619fa11e05046083"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "At Extreme danger, releases can exceed usual runout, enter forests or cross a valley. Even terrain classified as simple can be affected.",
+      "outcome": "supported",
+      "reason": "At Extreme, neither an ordinary runout boundary nor a forested Simple valley guarantees a safe waiting place. Both descriptions say these unusual runouts are possible, without predicting a release at every such site.",
+      "id": "extreme-runout",
+      "sources": [
+        {
+          "source_id": "avcan-danger",
+          "passage_sha256": "d30f9c4bfaeef66b4c765ef8618154356b5ac33c93e7406607c50ab18044147d"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "At Extreme danger the North American public scale advises avoiding all avalanche terrain. Parks Canada strongly recommends that the public avoid areas rated High or Extreme.",
+      "outcome": "supported",
+      "reason": "A public party at Extreme sees the scale’s advice to avoid all avalanche terrain. Parks Canada separately urges the general public to avoid High or Extreme areas. The summary accurately retains both scopes and does not claim that public avoidance is compulsory. Parks Canada also gives conditional advice to those who travel.",
+      "id": "extreme-scale-public",
+      "sources": [
+        {
+          "source_id": "parks-canada-public-avalanche-danger-scale",
+          "passage_sha256": "5847e888ed4c31629c44c94e49b8715483ef00f9ef77326e299c6846c26802f0"
+        },
+        {
+          "source_id": "parks-canada-public-avalanche-danger-scale",
+          "passage_sha256": "607db8a0cc1ecb1053f35a09a5cde2eb2e0e0906fd9a8e0a2bc5249e9c59ded8"
+        },
+        {
+          "source_id": "parks-canada-public-avalanche-danger-scale",
+          "passage_sha256": "47f04528504c16439192c8a3c1963c4fe228ff47d4ade9f16bceba708588ffb7"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For members of the public who travel in areas rated High or Extreme, Parks Canada limits travel to Simple terrain or within ski resort boundaries. Its first advice is to avoid these areas.",
+      "outcome": "supported",
+      "reason": "A public party that travels despite the strong avoidance recommendation is advised to keep to Simple terrain or resort boundaries at either rating. Both wordings preserve both alternatives and the primary avoidance recommendation. This is travel advice and does not designate all Simple ground as safe.",
+      "id": "parks-conditional",
+      "sources": [
+        {
+          "source_id": "parks-canada-public-avalanche-danger-scale",
+          "passage_sha256": "47f04528504c16439192c8a3c1963c4fe228ff47d4ade9f16bceba708588ffb7"
+        },
+        {
+          "source_id": "parks-canada-public-avalanche-danger-scale",
+          "passage_sha256": "5847e888ed4c31629c44c94e49b8715483ef00f9ef77326e299c6846c26802f0"
+        },
+        {
+          "source_id": "parks-canada-public-avalanche-danger-scale",
+          "passage_sha256": "607db8a0cc1ecb1053f35a09a5cde2eb2e0e0906fd9a8e0a2bc5249e9c59ded8"
+        },
+        {
+          "source_id": "us-avalanche-ates",
+          "passage_sha256": "937563d6db916e66930e86724985c5ef6ab3cf7769bc9a8d1cb01ff9f2f22905"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "At High danger, Avalanche Canada advises avoiding all avalanche terrain. Spacing and one-at-a-time travel do not make a crossing acceptable. [@avcan-danger] At Extreme danger, releases can exceed usual runout, enter forests or cross a valley. Even terrain classified as simple can be affected. [@avcan-danger] At Extreme danger the North American public scale advises avoiding all avalanche terrain. Parks Canada strongly recommends that the public avoid areas rated High or Extreme. [@parks-canada-public-avalanche-danger-scale] For members of the public who travel in areas rated High or Extreme, Parks Canada limits travel to Simple terrain or within ski resort boundaries. Its first advice is to avoid these areas. [@parks-canada-public-avalanche-danger-scale]",
+      "outcome": "supported",
+      "reason": "Consider a public party at High near a runout inside a Simple area. Avalanche Canada advises avoiding avalanche terrain and extra caution even in Simple terrain. The scale discourages High travel and says to avoid all avalanche terrain at Extreme. Parks Canada strongly advises avoiding both rated areas and restricts any public travel there to two alternatives. The chapter attributes each recommendation. It gives neither source exclusive authority and creates no permission to cross this runout.",
+      "id": "issuer-transition",
+      "sources": [
+        {
+          "source_id": "avcan-danger",
+          "passage_sha256": "327e1822f5516a3747d867530a82a87663d4a8906d294a2e7f4b3d7f3f03a551"
+        },
+        {
+          "source_id": "avcan-danger",
+          "passage_sha256": "d30f9c4bfaeef66b4c765ef8618154356b5ac33c93e7406607c50ab18044147d"
+        },
+        {
+          "source_id": "parks-canada-public-avalanche-danger-scale",
+          "passage_sha256": "607db8a0cc1ecb1053f35a09a5cde2eb2e0e0906fd9a8e0a2bc5249e9c59ded8"
+        },
+        {
+          "source_id": "parks-canada-public-avalanche-danger-scale",
+          "passage_sha256": "5847e888ed4c31629c44c94e49b8715483ef00f9ef77326e299c6846c26802f0"
+        },
+        {
+          "source_id": "parks-canada-public-avalanche-danger-scale",
+          "passage_sha256": "47f04528504c16439192c8a3c1963c4fe228ff47d4ade9f16bceba708588ffb7"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Avoid overhead hazards and terrain traps. Move one at a time through avalanche terrain, regroup in safe places outside it and plan an escape route before committing.",
+      "outcome": "supported",
+      "reason": "After choosing terrain appropriate to conditions, a party following either text avoids overhead exposure and traps, chooses safe spots outside the terrain, sends one person at a time and plans an escape before commitment. These habits do not grant clearance to enter a slope the forecast says to avoid.",
+      "id": "travel-controls",
+      "sources": [
+        {
+          "source_id": "avalanche-canada-travel-habits",
+          "passage_sha256": "e13a884adea657f96f0a9052fcca3c40ddb86436a1521c8bbb99bd99654959db"
+        },
+        {
+          "source_id": "avalanche-canada-travel-habits",
+          "passage_sha256": "3cbd8e399156f15b76435805447acb01d02a07ff2775eb03619fa11e05046083"
+        },
+        {
+          "source_id": "avalanche-canada-travel-habits",
+          "passage_sha256": "03f31a6f3db24c602d9cca56139f02e72388bd770f34bcc32405570ead2bf7c4"
+        },
+        {
+          "source_id": "avalanche-canada-travel-habits",
+          "passage_sha256": "84720b98a6b2320d1d67e8ef94b4786bcae72dab3fc696eb8fd183b413b6248f"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Whumpfs or shooting cracks warn of instability. Avoid similar steep, open slopes. Rapid loading or rapid warming raises danger. Persistent slabs can lack warning signs.",
+      "outcome": "supported",
+      "reason": "A collapse on flat ground changes the decision on nearby similar steep open slopes under both texts. Wind or rapid snowfall loading and rapid warming raise concern, while silence during a persistent-slab problem supplies little reassurance.",
+      "id": "observed-instability",
+      "sources": [
+        {
+          "source_id": "avcan-instability",
+          "passage_sha256": "7ee88115cf675e24d3e99f7806a4a020e7c70961200a49a8d496da2fb3594089"
+        },
+        {
+          "source_id": "avcan-instability",
+          "passage_sha256": "a6b0a552b067ccf33e6343af7414ab2b12fb445a189566905aa8e3c707317b03"
+        },
+        {
+          "source_id": "avcan-instability",
+          "passage_sha256": "eec33c8dc5a2ab0c9201f185c88ca76634c4b70908385c96241753acf69c5625"
+        },
+        {
+          "source_id": "avcan-instability",
+          "passage_sha256": "59ed75351d71087736a605e0670e5fea937993272811d14c2193418816b575b0"
+        },
+        {
+          "source_id": "avcan-instability",
+          "passage_sha256": "21c9dd4d2fb1882b22ab50386178180f600377201e492895b4e1df15b81a3713"
+        },
+        {
+          "source_id": "avcan-instability",
+          "passage_sha256": "6cac64a12785e13405820cb070755049742c0bf8c420e0bd11d2c1dc9edc2e6b"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "After a slide, assess rescuer safety, establish leadership and count who is missing. Begin trained companion rescue promptly when safe.",
+      "outcome": "supported",
+      "reason": "With a person missing below an unslid slope, both texts put safety, leadership and headcount before a rapid trained companion search. Once safe, the group starts promptly rather than waiting for outside help.",
+      "id": "scene-entry",
+      "sources": [
+        {
+          "source_id": "avcan-companion",
+          "passage_sha256": "ac71ea4c83116ccedf0349981b383aa874c426871a944eac58a3c5da647544b3"
+        },
+        {
+          "source_id": "avcan-companion",
+          "passage_sha256": "2aecf210747797a18ea0b94d045e95503ddfc8ae898e2158cd712e8a5e6d3be5"
+        },
+        {
+          "source_id": "avcan-companion",
+          "passage_sha256": "a33c93732dfe9d1f04bb50af43bb0525d9f763c05eb26003d10d1a27179ecf70"
+        },
+        {
+          "source_id": "avcan-companion",
+          "passage_sha256": "46291c177ca908140e4b0d40a437d1181315f568071c0058b838019fee1f0136"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "With spare rescuers and a suitable device, assign a caller at least 10 m from transceiver searchers. With no spare rescuer, Avalanche Canada advises calling only after all victims are recovered.",
+      "outcome": "supported",
+      "reason": "With an additional rescuer and a suitable device, both texts delegate an immediate call and keep the caller at least 10 m from searchers. If every rescuer is needed, both give recovery of all victims priority over calling. The general rescue introduction stresses urgency, and the dedicated communication text explicitly provides these two branches.",
+      "id": "call-while-searching",
+      "sources": [
+        {
+          "source_id": "avcan-call",
+          "passage_sha256": "eea441e85951ffe235606ac09aca05b4a3645f71081673b93b2fb4095ad7f126"
+        },
+        {
+          "source_id": "avcan-call",
+          "passage_sha256": "c55e5a060c9bce5cadf50716d44f240e9abf78f868275a2b2c0fdd088dc11769"
+        },
+        {
+          "source_id": "avcan-companion",
+          "passage_sha256": "f79d7b1591f339b83b385b3916181770b1bc04535baae52672f542e54375cd5a"
+        },
+        {
+          "source_id": "avcan-call",
+          "passage_sha256": "74b5de68b94ce343bba8888ea854a8c120f78e756f55ab46feca4ef7961ae035"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Confirm that all rescuers’ transceivers, including those of arriving helpers, are in search mode.",
+      "outcome": "supported",
+      "reason": "For an arriving helper still transmitting, the card and both versions of the communications teaching prompt a search-mode check. The instruction applies to rescuers on scene.",
+      "id": "transceiver-mode",
+      "sources": [
+        {
+          "source_id": "avcan-call",
+          "passage_sha256": "35f3418f75bc9f3c8dd49c91295f10b0e1fcd80b8f74734f0b5f26845a1f9c3e"
+        },
+        {
+          "source_id": "avcan-call",
+          "passage_sha256": "9475a152c0bad4a7bba68fdde0b8807d7ca54d549adba434fa10570c372b12a1"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Evaluate the steepest part of the possible start zone. Most slab avalanches initiate where the steepest slope is 30–50 degrees and can run into much gentler terrain.",
+      "outcome": "supported",
+      "reason": "On a flat approach below a 38-degree bowl both texts assess the steepest start-zone section and recognize runout into low-angle ground. The 30–50-degree range describes most slab starts, leaving exceptions and runout exposure intact.",
+      "id": "steepest-angle",
+      "sources": [
+        {
+          "source_id": "us-avalanche-slope-angle",
+          "passage_sha256": "4bcf8320a2d9e23a1f828c9655464dfeea90c24bc66944764e6e96ea53785eac"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "A rescue team following a flat valley floor can cross several avalanche paths without ever climbing a steep slope. Include the full starting zone, track and runout in route planning. A gentle creek bed may be an efficient walking surface but a poor waiting area beneath a loaded bowl. For every exposed section, ask where snow could release, where it would travel, where debris could pile up and where the group could stand outside the path. The answers can be different for the approach, the patient's location, the carry out and the place a support team would wait.",
+      "outcome": "supported",
+      "reason": "A litter team below a bowl would check its pickup point, approach, extraction path and support staging for overhead runout and deep debris. This applies the originals’ release/runout distinction and safe-spot advice to the whole route.",
+      "id": "all-route-legs",
+      "sources": [
+        {
+          "source_id": "us-avalanche-slope-angle",
+          "passage_sha256": "4bcf8320a2d9e23a1f828c9655464dfeea90c24bc66944764e6e96ea53785eac"
+        },
+        {
+          "source_id": "avcan-terrain-traps",
+          "passage_sha256": "5a8c78b758e00ea5ab7b012885dd97f1e987f9aea3d558a4bd0f5f6fb202b4e4"
+        },
+        {
+          "source_id": "avalanche-canada-travel-habits",
+          "passage_sha256": "03f31a6f3db24c602d9cca56139f02e72388bd770f34bcc32405570ead2bf7c4"
+        },
+        {
+          "source_id": "avalanche-canada-travel-habits",
+          "passage_sha256": "e13a884adea657f96f0a9052fcca3c40ddb86436a1521c8bbb99bd99654959db"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "A single measurement where the party stands can be misleading. A shallow approach leading into a steeper convexity, a traverse below a steep start zone and a flat runout each have a different relation to release and exposure. Ask what the steepest relevant section is, including what is above the route. Even where local slope angle makes initiation unlikely, debris can arrive from another slope. A map or slope-angle estimate helps identify questions to resolve before entry. It does not establish stability at the intended crossing.",
+      "outcome": "supported",
+      "reason": "A low reading at the crossing does not resolve overhead exposure or establish stability. Both approaches lead to evaluating the steeper start zone and changing conditions before committing.",
+      "id": "angle-limits",
+      "sources": [
+        {
+          "source_id": "us-avalanche-slope-angle",
+          "passage_sha256": "4bcf8320a2d9e23a1f828c9655464dfeea90c24bc66944764e6e96ea53785eac"
+        },
+        {
+          "source_id": "avalanche-canada-ates",
+          "passage_sha256": "b51d4eb6a715acccac9f5fe58670c086e30a5df4813121b8e6bc708c8eb37036"
+        },
+        {
+          "source_id": "avcan-forecast",
+          "passage_sha256": "bfa44fe7f66174d1bac666df9440c6d6dd46367ad602de2e8cbe5a3d00eb1a07"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Read the forecast confidence statement and the elevation bands relevant to the itinerary. Adjust the route as conditions change and read the problem descriptions behind the headline.",
+      "outcome": "supported",
+      "reason": "If weather changes between planning and a treeline crossing, both approaches reconsider the relevant elevation, problem and forecast uncertainty. Neither treats the outlook as fixed.",
+      "id": "forecast-confidence",
+      "sources": [
+        {
+          "source_id": "avcan-danger",
+          "passage_sha256": "dddf569561f120f4273743b90590d17be5dd61fb47162174d7fa436a56185aeb"
+        },
+        {
+          "source_id": "avcan-danger",
+          "passage_sha256": "29c76f062ce5993931baa6974fd0996343c4bbc556b97d6d7998dbe7d696d111"
+        },
+        {
+          "source_id": "avcan-danger",
+          "passage_sha256": "b1fee5f969adb572ab007bd81842ff3be6d0daf320ecd6f0f734dd559de9d926"
+        },
+        {
+          "source_id": "avcan-forecast",
+          "passage_sha256": "bfa44fe7f66174d1bac666df9440c6d6dd46367ad602de2e8cbe5a3d00eb1a07"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Use a professional terrain rating as a description of exposure. The terrain rating does not describe the changing snowpack or weather; consult the current forecast as well.",
+      "outcome": "supported",
+      "reason": "For tomorrow’s changed snowpack on the same route, both texts retain the professional terrain exposure rating and reconsult the current forecast.",
+      "id": "terrain-rating",
+      "sources": [
+        {
+          "source_id": "avalanche-canada-ates",
+          "passage_sha256": "b51d4eb6a715acccac9f5fe58670c086e30a5df4813121b8e6bc708c8eb37036"
+        },
+        {
+          "source_id": "avcan-forecast",
+          "passage_sha256": "171d339901251748446408adb38707c53f62b717b3ec54b99db387f7bbac797c"
+        },
+        {
+          "source_id": "avalanche-canada-ates",
+          "passage_sha256": "2b21c0a3235fae1f9eeadefcc7df37b44f84ed152a77b471c271893ccfdab73b"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Avalanche Canada describes non-avalanche, simple, challenging, complex and extreme terrain categories. Some maps omit the non-avalanche category. Check the map's legend and the area that was actually assessed. A rating for a named trip can conceal variation among individual legs.",
+      "outcome": "supported",
+      "reason": "A traveler cannot assume an uncolored patch has been classified non-avalanche or that one rating covers each waiting spot. The Canadian original lists five categories and incomplete map display, rates trips or areas, and describes unrated zones. The US background confirms variation within Simple terrain.",
+      "id": "map-coverage",
+      "sources": [
+        {
+          "source_id": "avalanche-canada-ates",
+          "passage_sha256": "2a4e38c9ea57fb0ba86fdc8026ba9cc694148cebe3c3b0f380733da05c274326"
+        },
+        {
+          "source_id": "us-avalanche-ates",
+          "passage_sha256": "937563d6db916e66930e86724985c5ef6ab3cf7769bc9a8d1cb01ff9f2f22905"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "A Simple terrain classification describes an area. It does not certify a particular runout or a waiting place beneath a slope.",
+      "outcome": "supported",
+      "reason": "A public party in a Simple area checks a proposed wait site independently. The terrain rating describes an area and can include runouts and traps, even in Simple terrain.",
+      "id": "simple-runout",
+      "sources": [
+        {
+          "source_id": "avalanche-canada-ates",
+          "passage_sha256": "b51d4eb6a715acccac9f5fe58670c086e30a5df4813121b8e6bc708c8eb37036"
+        },
+        {
+          "source_id": "us-avalanche-ates",
+          "passage_sha256": "937563d6db916e66930e86724985c5ef6ab3cf7769bc9a8d1cb01ff9f2f22905"
+        },
+        {
+          "source_id": "avcan-danger",
+          "passage_sha256": "327e1822f5516a3747d867530a82a87663d4a8906d294a2e7f4b3d7f3f03a551"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "At Considerable danger, Avalanche Canada advises avoiding many slopes and using its trip-planning and slope-evaluation tools to help select terrain.",
+      "outcome": "supported",
+      "reason": "For a group facing several slopes at Considerable, the issuer advises avoiding many and consulting the named trip and slope tools. Both leave individual selection to evaluation.",
+      "id": "considerable",
+      "sources": [
+        {
+          "source_id": "avcan-danger",
+          "passage_sha256": "97a35065a8b8daa0184bfe2dcb9cde9d09b53b160192218611436a0565311d04"
+        },
+        {
+          "source_id": "parks-canada-public-avalanche-danger-scale",
+          "passage_sha256": "7a97febae561883118c8b25d5a457feecdad4291655671682a4492c951e1b92f"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "At Low danger, travel cautiously on steep slopes, watch for signs of instability and avoid obvious trigger points such as shallow rocky start zones.",
+      "outcome": "supported",
+      "reason": "At Low, both the instruction and Avalanche Canada counsel caution on steep slopes, checking for instability and avoiding shallow rocky trigger points. The scale independently cautions that isolated features can have unstable snow.",
+      "id": "low",
+      "sources": [
+        {
+          "source_id": "avcan-danger",
+          "passage_sha256": "3f4fc8ecb5a379a7ab1bf8d609e79691768066f06245c25b19142e940288877d"
+        },
+        {
+          "source_id": "parks-canada-public-avalanche-danger-scale",
+          "passage_sha256": "bf297ab70b513d2e7fe6221688564420f947eb43a2e62d558df12b09801e2606"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "At Moderate danger on the North American scale, natural avalanches are unlikely and human-triggered avalanches are possible. Identify the specific features of concern and evaluate snow and terrain carefully.",
+      "outcome": "supported",
+      "reason": "Under Moderate a party still evaluates the suspect feature and snow. Both issuers distinguish unlikely natural releases from possible human triggering.",
+      "id": "moderate",
+      "sources": [
+        {
+          "source_id": "us-avalanche-moderate",
+          "passage_sha256": "9dd6cb2a01c3ad4c3ce0b12dd4e42eb755c0309d7e6435d995876c1773fe9f06"
+        },
+        {
+          "source_id": "parks-canada-public-avalanche-danger-scale",
+          "passage_sha256": "b11f102249c431808facb7809e038bb77cc4e4c2a717303b02943bfc646fb83c"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Terrain traps increase the consequences of a slide. A depression can collect deep debris. A fall over a cliff or into trees increases the risk of major trauma.",
+      "outcome": "supported",
+      "reason": "A small release into a creek or over a cliff can cause deep burial or trauma. Both texts treat these features as increasing consequences and do not require a large avalanche.",
+      "id": "terrain-trap",
+      "sources": [
+        {
+          "source_id": "avcan-terrain-traps",
+          "passage_sha256": "5a8c78b758e00ea5ab7b012885dd97f1e987f9aea3d558a4bd0f5f6fb202b4e4"
+        },
+        {
+          "source_id": "avcan-terrain-traps",
+          "passage_sha256": "a94234c96ce7e1a272f972bf942e56de721213921ab7af48eedcf6ff9a6881f1"
+        },
+        {
+          "source_id": "avcan-terrain-traps",
+          "passage_sha256": "05e580e6141d37a061847d22c9c480368ae919c9b16a92584aeec5753d3794c2"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "If the bulletin highlights wind-loaded lee aspects, one isolated crossing below such an aspect can dominate the decision on a long route through benign terrain. Decide whether the route actually avoids the problem and how much uncertainty remains about the steeper terrain above.",
+      "outcome": "supported",
+      "reason": "For one crossing below a loaded lee aspect in otherwise benign terrain, both texts focus on that specific problem and the possible trajectory. The chapter leaves the route judgment to the party.",
+      "id": "isolated-lee",
+      "sources": [
+        {
+          "source_id": "us-avalanche-moderate",
+          "passage_sha256": "2bdb632fda56d947240484a983a9b9355383b2a8eb136cc7d48aded85d3555be"
+        },
+        {
+          "source_id": "avcan-instability",
+          "passage_sha256": "eec33c8dc5a2ab0c9201f185c88ca76634c4b70908385c96241753acf69c5625"
+        },
+        {
+          "source_id": "avalanche-canada-travel-habits",
+          "passage_sha256": "e13a884adea657f96f0a9052fcca3c40ddb86436a1521c8bbb99bd99654959db"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Wind blowing snow onto lee terrain adds load. Recent avalanche activity in similar terrain and signs of rapid warming can be more relevant to the present decision than yesterday’s tracks.",
+      "outcome": "supported",
+      "reason": "A party seeing fresh wind transport onto lee terrain or warming reassesses despite old tracks. Those signs have direct support as current evidence of hazard. The old tracks are a contextual comparison, with no claim in the source that a prior crossing validates a slope.",
+      "id": "fresh-evidence",
+      "sources": [
+        {
+          "source_id": "avcan-instability",
+          "passage_sha256": "eec33c8dc5a2ab0c9201f185c88ca76634c4b70908385c96241753acf69c5625"
+        },
+        {
+          "source_id": "avcan-instability",
+          "passage_sha256": "21c9dd4d2fb1882b22ab50386178180f600377201e492895b4e1df15b81a3713"
+        },
+        {
+          "source_id": "avcan-instability",
+          "passage_sha256": "cfdfada127ce4d1e1161d15315095de4e8627c17c5247d736f0b4f959b324231"
+        },
+        {
+          "source_id": "avcan-instability",
+          "passage_sha256": "6cac64a12785e13405820cb070755049742c0bf8c420e0bd11d2c1dc9edc2e6b"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "When recent avalanches are visible, observe the aspect and angle of the start zone. Use similar slopes as a warning when reassessing the route.",
+      "outcome": "supported",
+      "reason": "If fresh slab debris is seen, both texts compare start-zone aspect and slope angle with the route. The source specifies activity within the past 48 hours. The chapter speaks of recent activity and treats it as a warning, without assigning older debris the same predictive value.",
+      "id": "recent-slides",
+      "sources": [
+        {
+          "source_id": "avcan-instability",
+          "passage_sha256": "cfdfada127ce4d1e1161d15315095de4e8627c17c5247d736f0b4f959b324231"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "With persistent or deep persistent slabs, a quiet approach offers limited reassurance. A demonstration that a group crossed earlier does not test the full start zone or predict the consequences of the next crossing.",
+      "outcome": "supported",
+      "reason": "With a forecast persistent slab, an uneventful prior crossing does not exclude instability for the next traveler. Both approaches keep assessing exposure despite absent field signs.",
+      "id": "quiet-approach",
+      "sources": [
+        {
+          "source_id": "avcan-instability",
+          "passage_sha256": "6cac64a12785e13405820cb070755049742c0bf8c420e0bd11d2c1dc9edc2e6b"
+        },
+        {
+          "source_id": "avcan-forecast",
+          "passage_sha256": "bfa44fe7f66174d1bac666df9440c6d6dd46367ad602de2e8cbe5a3d00eb1a07"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "At a decision point compare observations with the original plan before crossing. If visibility prevents the team from identifying the proposed safe waiting area or the start zone overhead, an important assumption in the plan has failed. Pause at a secure decision point. Options include waiting for visibility to improve there, choosing a route the team can evaluate, or turning back. As an application of the forecast and travel guidance, build those alternatives into the plan while they are still accessible.",
+      "outcome": "supported",
+      "reason": "A team unable to see its planned safe waiting spot stops at a secure point, with waiting, rerouting or turning back available. These are expressly applications of identifying safe regrouping places and avoiding overhead hazard. The originals prescribe no fixed visibility threshold or mandatory evacuation.",
+      "id": "visibility",
+      "sources": [
+        {
+          "source_id": "avalanche-canada-travel-habits",
+          "passage_sha256": "03f31a6f3db24c602d9cca56139f02e72388bd770f34bcc32405570ead2bf7c4"
+        },
+        {
+          "source_id": "avalanche-canada-travel-habits",
+          "passage_sha256": "e13a884adea657f96f0a9052fcca3c40ddb86436a1521c8bbb99bd99654959db"
+        },
+        {
+          "source_id": "avcan-forecast",
+          "passage_sha256": "171d339901251748446408adb38707c53f62b717b3ec54b99db387f7bbac797c"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Use clear communication and involve everyone at decision points. Identify a safe regrouping place before exposing a traveler and consider where the whole party will wait.",
+      "outcome": "supported",
+      "reason": "If one person will cross while the remainder waits, both texts lead the group to agree on the decision and choose a safe regrouping location before exposure.",
+      "id": "group-decisions",
+      "sources": [
+        {
+          "source_id": "avalanche-canada-travel-habits",
+          "passage_sha256": "afdc3b997f006015e133dcd2b7456aca90dbca91eb698c9755430b42c7cd6801"
+        },
+        {
+          "source_id": "avalanche-canada-travel-habits",
+          "passage_sha256": "03f31a6f3db24c602d9cca56139f02e72388bd770f34bcc32405570ead2bf7c4"
+        },
+        {
+          "source_id": "avalanche-canada-travel-habits",
+          "passage_sha256": "3cbd8e399156f15b76435805447acb01d02a07ff2775eb03619fa11e05046083"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Agree where to stop, where the next person goes and how the signal to proceed will reach the rest of the party. Especially when wind, helmets or engine noise impair speech, stop and confirm the plan where everyone can hear.",
+      "outcome": "supported",
+      "reason": "For a snowmobile party unable to hear a signal, the original recommends clear communication, radios and stopping at decision points. Agreeing on stops and signals and confirming the plan while audible implements that advice.",
+      "id": "communication-in-noise",
+      "sources": [
+        {
+          "source_id": "avalanche-canada-travel-habits",
+          "passage_sha256": "afdc3b997f006015e133dcd2b7456aca90dbca91eb698c9755430b42c7cd6801"
+        },
+        {
+          "source_id": "avalanche-canada-travel-habits",
+          "passage_sha256": "fa6fedb7247d18182a75add67641a8ca6a84b6ced0fffc4a51f97b18689c96ea"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "One-at-a-time travel limits the number involved in an incident. It does not reduce the susceptibility of the slope or protect the person crossing. A group gathered in the runout while the first person crosses has not achieved that separation. Dense trees, gentle ground or a ridge may provide useful options when they actually avoid the path. Look for overhead exposure and nearby cliffs and gullies before designating a safe spot.",
+      "outcome": "supported",
+      "reason": "If the first member crosses while others wait in a gully, both texts require a regrouping spot outside avalanche terrain. Spacing limits the number exposed without stabilizing the snowpack. Ridgelines, trees and gentle slopes are options only after checking the path and nearby traps.",
+      "id": "safe-spot",
+      "sources": [
+        {
+          "source_id": "avalanche-canada-travel-habits",
+          "passage_sha256": "3cbd8e399156f15b76435805447acb01d02a07ff2775eb03619fa11e05046083"
+        },
+        {
+          "source_id": "avalanche-canada-travel-habits",
+          "passage_sha256": "03f31a6f3db24c602d9cca56139f02e72388bd770f34bcc32405570ead2bf7c4"
+        },
+        {
+          "source_id": "avalanche-canada-travel-habits",
+          "passage_sha256": "e13a884adea657f96f0a9052fcca3c40ddb86436a1521c8bbb99bd99654959db"
+        },
+        {
+          "source_id": "avcan-terrain-traps",
+          "passage_sha256": "5a8c78b758e00ea5ab7b012885dd97f1e987f9aea3d558a4bd0f5f6fb202b4e4"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Compare two routes with the same steep step. On the first, the group can avoid the forecast problem and wait on a ridge outside the path. On the second, the only available waiting place is a creek bed beneath the loaded slope. The second route exposes the waiting party as well as the person moving. It also concentrates debris where the rescuers would have stood. Going one at a time across the step cannot solve the waiting-place problem. Choose a different route or postpone that objective.",
+      "outcome": "supported",
+      "reason": "The second hypothetical route has only one possible waiting spot beneath a loaded slope in a creek. With that premise neither spacing nor a single crosser can meet the safe-grouping advice. An alternative route or postponement preserves the choice between avoiding the hazard in space or time.",
+      "id": "unsafe-waiting-place",
+      "sources": [
+        {
+          "source_id": "avalanche-canada-travel-habits",
+          "passage_sha256": "03f31a6f3db24c602d9cca56139f02e72388bd770f34bcc32405570ead2bf7c4"
+        },
+        {
+          "source_id": "avalanche-canada-travel-habits",
+          "passage_sha256": "e13a884adea657f96f0a9052fcca3c40ddb86436a1521c8bbb99bd99654959db"
+        },
+        {
+          "source_id": "avcan-terrain-traps",
+          "passage_sha256": "5a8c78b758e00ea5ab7b012885dd97f1e987f9aea3d558a4bd0f5f6fb202b4e4"
+        },
+        {
+          "source_id": "us-avalanche-moderate",
+          "passage_sha256": "2bdb632fda56d947240484a983a9b9355383b2a8eb136cc7d48aded85d3555be"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Identify continuing hazard at the site before committing more people. Use the missing-person count and the rescuers and equipment actually available to organize the search. Trained companions on site can reach a buried person much sooner than a distant rescue team.",
+      "outcome": "supported",
+      "reason": "A short-handed group identifies continuing danger, counts its missing members and organizes available help for immediate safe recovery. Both sources support tailoring assignments to resources; neither promises outside rescue will arrive in time.",
+      "id": "resources-and-search",
+      "sources": [
+        {
+          "source_id": "avcan-companion",
+          "passage_sha256": "2aecf210747797a18ea0b94d045e95503ddfc8ae898e2158cd712e8a5e6d3be5"
+        },
+        {
+          "source_id": "avcan-companion",
+          "passage_sha256": "a33c93732dfe9d1f04bb50af43bb0525d9f763c05eb26003d10d1a27179ecf70"
+        },
+        {
+          "source_id": "avcan-call",
+          "passage_sha256": "3e901feea29af487310786d858be97112b2ece67d8a8b457e933a6e5507ee43f"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "These are decisions about personnel available on scene, not a fixed waiting period before seeking help.",
+      "outcome": "supported",
+      "reason": "When another equipped helper becomes available during an ongoing search, the decision changes with available personnel. In the two original communications branches there is no clock-based instruction to wait a fixed number of minutes before calling.",
+      "id": "personnel-timing",
+      "sources": [
+        {
+          "source_id": "avcan-call",
+          "passage_sha256": "eea441e85951ffe235606ac09aca05b4a3645f71081673b93b2fb4095ad7f126"
+        },
+        {
+          "source_id": "avcan-call",
+          "passage_sha256": "c55e5a060c9bce5cadf50716d44f240e9abf78f868275a2b2c0fdd088dc11769"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Ask witnesses for the last-seen point. With overhead hazard, consider limiting searchers on the slope. If overhead hazard is a concern and resources permit, post a lookout to warn of another slide.",
+      "outcome": "supported",
+      "reason": "Witness information can direct search to the last-seen point. For remaining overhead risk, the original leaves reducing the number exposed discretionary, and instructs assigning a lookout when risk and resources warrant. The candidate retains both distinct conditions.",
+      "id": "witnesses-and-lookout",
+      "sources": [
+        {
+          "source_id": "avcan-companion",
+          "passage_sha256": "d2582027937efc0e5804e92c7ed643953ab4f09495ec1ef8bd452ca87ca9a816"
+        },
+        {
+          "source_id": "avcan-companion",
+          "passage_sha256": "7d6d38b3c3eac2998a16bdcedf2632a9cc7399e3f4118be46cb9f17a0be6071e"
+        },
+        {
+          "source_id": "avcan-companion",
+          "passage_sha256": "6ead6af43196c15faa905b5a8eba1e99d88c479b852114ea28bdb4a065ae3380"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "A leader with sufficient help can coordinate the wider scene. With fewer searchers the leader may also have to search. Keep the missing-person count and the last-seen information available as other helpers arrive.",
+      "outcome": "supported",
+      "reason": "With too few people for a dedicated coordinator, both accounts allow the leader to search while coordinating. With enough people the leader can oversee the scene. Sharing headcount and witness information with incoming helpers implements those responsibilities.",
+      "id": "leader-duties",
+      "sources": [
+        {
+          "source_id": "avcan-companion",
+          "passage_sha256": "716bcc63616f44563bd3ffb26169430da3b4c60b592b5b3a9a7ba2e9eb30d951"
+        },
+        {
+          "source_id": "avcan-companion",
+          "passage_sha256": "9ce389e9f4cdf8474ab734fceec9d1c79c00a3fc004f7ec72c4ca922b40d642e"
+        },
+        {
+          "source_id": "avcan-companion",
+          "passage_sha256": "d2582027937efc0e5804e92c7ed643953ab4f09495ec1ef8bd452ca87ca9a816"
+        },
+        {
+          "source_id": "avcan-companion",
+          "passage_sha256": "2aecf210747797a18ea0b94d045e95503ddfc8ae898e2158cd712e8a5e6d3be5"
+        },
+        {
+          "source_id": "avcan-call",
+          "passage_sha256": "9475a152c0bad4a7bba68fdde0b8807d7ca54d549adba434fa10570c372b12a1"
+        }
+      ]
+    }
+  ]
+}
