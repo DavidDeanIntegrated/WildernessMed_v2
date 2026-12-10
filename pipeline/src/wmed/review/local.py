@@ -235,6 +235,21 @@ def check_primary(handoff, response_path):
     validate_primary(files, answer, answer["request"])
 
 
+def check_instruction(handoff, response_path):
+    """Check the reader's own copy. The final paired check also verifies reviewer independence."""
+    answer = json.loads(response_path.read_bytes())
+    names = {"candidate.md", "packet.json", "corpus.txt", "instructions.md"}
+    files = {name: (handoff / name).read_bytes() for name in names}
+    expected = instruction_check.identity(files)
+    if (handoff / "identity.txt").read_text().strip() != expected:
+        raise ValueError("Frozen instruction material changed")
+    hashes = {name: digest(data) for name, data in files.items()}
+    hashes["identity.txt"] = digest((handoff / "identity.txt").read_bytes())
+    if hashes != json.loads((handoff / "hashes.json").read_bytes()):
+        raise ValueError("Frozen instruction inventory changed")
+    return instruction_check.validate(files, answer, [])
+
+
 def finish(directory, response_path, instruction_response=None):
     files = read_bundle(directory, FILES)
     meta = json.loads(files["review.json"])
@@ -371,6 +386,9 @@ def main():
     check = sub.add_parser("check-primary", help="Validate a primary reader's own sealed handoff and response")
     check.add_argument("handoff", type=Path)
     check.add_argument("response", type=Path)
+    exact = sub.add_parser("check-instruction", help="Validate a sealed instruction reading and its source quotations")
+    exact.add_argument("handoff", type=Path)
+    exact.add_argument("response", type=Path)
     f = sub.add_parser("finish", help="Validate and record a Codex reading")
     f.add_argument("request", type=Path)
     f.add_argument("response", type=Path)
@@ -382,6 +400,10 @@ def main():
         elif args.command == "check-primary":
             check_primary(args.handoff, args.response)
             print("Primary response format, section coverage and source quotations validated.")
+            return
+        elif args.command == "check-instruction":
+            open_ids = check_instruction(args.handoff, args.response)
+            print(f"Instruction response and quotations validated. Open findings: {len(open_ids)}.")
             return
         elif args.command == "instruction-request":
             path = instruction_request(args.request.resolve())

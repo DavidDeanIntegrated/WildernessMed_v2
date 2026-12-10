@@ -182,3 +182,22 @@ def test_primary_reader_can_validate_renamed_handoff_before_return(reading, tmp_
     response.write_text(json.dumps(answer))
     with pytest.raises(ValueError, match='attributed source'):
         check_primary(handoff, response)
+
+
+def test_independent_reader_can_check_renamed_handoff_with_open_findings(independent_reading, tmp_path):
+    import shutil
+    from wmed.review.local import check_instruction, instruction_request
+
+    request, _, answer = independent_reading
+    handoff = shutil.copytree(instruction_request(request), tmp_path / "independent")
+    response = tmp_path / "my-instructions.json"
+    answer["rows"][0]["outcome"] = "contradicted"
+    response.write_bytes(encode(answer))
+    assert check_instruction(handoff, response) == ["H1"]
+    answer["rows"][0]["sources"][0]["source_quote"] = "invented passage"
+    response.write_bytes(encode(answer))
+    with pytest.raises(ValueError, match="named original"):
+        check_instruction(handoff, response)
+    (handoff / "candidate.md").write_text("changed")
+    with pytest.raises(ValueError, match="material changed"):
+        check_instruction(handoff, response)
