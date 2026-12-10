@@ -1,0 +1,393 @@
+[
+  {
+    "revision": "v1",
+    "request": "3f1784eeb9d816072e28369ec59838222ab5b032fe1360cc25b62781c5da5f55",
+    "manuscript_sha256": "7f82960998633f9786825935591c8138ad7c762d61ee894ba175b5851b4d5674",
+    "published_version": false,
+    "primary": null,
+    "independent": {
+      "response_sha256": "e7a788467ec4ca3a92902949c773632568682d98fe22c9582172af0ae4671cd3",
+      "comparisons": 37,
+      "open_instructions": [
+        {
+          "id": "I06",
+          "outcome": "contradicted",
+          "candidate_quote": "Saliva introduced by a bite, a scratch that breaks skin, or contact with a mucous membrane can transmit infection. Touching an animal does not place saliva into tissue."
+        },
+        {
+          "id": "I13",
+          "outcome": "contradicted",
+          "candidate_quote": "Delay suturing an unvaccinated traveler’s bite wound when possible. If closure is necessary for bleeding, function or cosmesis, infiltrate indicated immune globulin into the exposed tissues before closure."
+        },
+        {
+          "id": "I20",
+          "outcome": "contradicted",
+          "candidate_quote": "After a qualifying previous vaccination series, give vaccine on days 0 and 3 with no HRIG. Verify the vaccine and course, and use public health consultation if vaccination history or immune response is uncertain."
+        },
+        {
+          "id": "I21",
+          "outcome": "contradicted",
+          "candidate_quote": "The Yellow Book includes previous completed courses with modern cell-culture vaccines and certain other vaccination histories with documented neutralizing antibody response. Record the dates, product, route, previous course, immune status and any relevant titer. A remembered single pretravel injection is insufficient to assume the patient qualifies for the previously vaccinated schedule. Consult public health for interrupted courses or uncertainty about pre-exposure booster or titer requirements."
+        },
+        {
+          "id": "I27",
+          "outcome": "contradicted",
+          "candidate_quote": "Use separate syringes and separate anatomical sites for HRIG and the first vaccine dose. Do not exceed the recommended HRIG dose."
+        },
+        {
+          "id": "I28",
+          "outcome": "contradicted",
+          "candidate_quote": "For a potentially infectious exposure without an identifiable wound, seek guidance on administering the indicated HRIG away from the vaccine site."
+        },
+        {
+          "id": "I32",
+          "outcome": "contradicted",
+          "candidate_quote": "Treat an infected bite with antibiotics. Reassess for rapid or significant worsening, systemic illness, disproportionate pain, or failure to start improving within 24 to 48 hours after starting treatment."
+        }
+      ]
+    }
+  },
+  {
+    "revision": "v2",
+    "request": "df5b27bdc3b2698c1a40c1e74b74b5f223bdb5724610226cc5f403cc4eef3cd5",
+    "manuscript_sha256": "8e6132b3d89bd32e22ec087b50683a343cba430a44055f240ce385d377433b07",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "6ebed6da7c3db05a50d95cf1d7e0e759b33f6d8db1a8c075ab30147e845928d7",
+      "comparisons": 35,
+      "verdict": "pass_with_revisions",
+      "findings": [
+        {
+          "issue_id": "I01",
+          "severity": "major",
+          "finding_class": "omitted_contraindication",
+          "location": "clinical_summary/E01/immediate_actions"
+        },
+        {
+          "issue_id": "I02",
+          "severity": "major",
+          "finding_class": "missing_contract_concept",
+          "location": "Choosing prophylaxis and the correct clock / Travel planning and handoff"
+        }
+      ]
+    },
+    "independent": null
+  },
+  {
+    "revision": "v3",
+    "request": "34dc425f99f87c2ad8d7c773eba7cbac18e0fffe1a087d6ba9e3f1f036478b04",
+    "manuscript_sha256": "1177f07333de1cc2b9bcfa8368f531fd457997b088128b2fe52ec72f549d26c5",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "6b0fbaf1189bea4d70c4744235557a6a2b285d4a6b4ea9f504eae9f2809cac2f",
+      "comparisons": 32,
+      "verdict": "pass_with_revisions",
+      "findings": [
+        {
+          "issue_id": "I01",
+          "severity": "major",
+          "finding_class": "omitted_contraindication",
+          "location": "What was the exposure? / unavailable animal abroad"
+        },
+        {
+          "issue_id": "I02",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "Administering immune globulin / administration errors"
+        }
+      ]
+    },
+    "independent": null
+  },
+  {
+    "revision": "v4",
+    "request": "24e5cd1822900ed15100aa54cda4dcc4044e478e290513cc317fd4cd87667ad3",
+    "manuscript_sha256": "5aa0fc15671124f3d515aa71b92dfd4cfeb852db8e9b679dc9464234cabe97f3",
+    "published_version": false,
+    "primary": null,
+    "independent": null
+  },
+  {
+    "revision": "v5",
+    "request": "b1323dd20e9864e53aa54a3784b37a980324241a7b2f7e4a00c79fde82a7dc69",
+    "manuscript_sha256": "ec7bc0bdc0ebecd0ccab00bb14fe93b47dfadca7c9168af5888ebb62c760dfe9",
+    "published_version": false,
+    "primary": null,
+    "independent": {
+      "response_sha256": "460c8d6e09a045dd5aa5c021789f2294ca5f556036c3c7a782b808fefac4fa0a",
+      "comparisons": 51,
+      "open_instructions": [
+        {
+          "id": "card-hospital",
+          "outcome": "contradicted",
+          "candidate_quote": "    - text: Refer for hospital care for a penetrating injury involving an artery,\n        joint, nerve, muscle, tendon, bone or central nervous system, or signs of\n        serious infection such as sepsis."
+        },
+        {
+          "id": "summary-hospital",
+          "outcome": "contradicted",
+          "candidate_quote": "**Hospital referral.** Refer for hospital care for a penetrating injury involving an artery, joint, nerve, muscle, tendon, bone or central nervous system, or signs of serious infection such as sepsis."
+        },
+        {
+          "id": "chapter-hospital",
+          "outcome": "contradicted",
+          "candidate_quote": "Refer for hospital care for a penetrating injury involving an artery, joint, nerve, muscle, tendon, bone or central nervous system, or signs of serious infection such as sepsis."
+        },
+        {
+          "id": "previous-definition",
+          "outcome": "contradicted",
+          "candidate_quote": "The Yellow Book includes previous completed courses with modern cell-culture vaccines and certain other vaccination histories with documented neutralizing antibody response. Record the dates, product, route, previous course, immune status and any relevant titer."
+        },
+        {
+          "id": "error-escalation",
+          "outcome": "contradicted",
+          "candidate_quote": "Contact public health promptly if an administration error is identified."
+        },
+        {
+          "id": "reassessment",
+          "outcome": "contradicted",
+          "candidate_quote": "Reassess if signs of infection newly develop or worsen rapidly or significantly, or for systemic illness, disproportionate pain or failure to start improving within 24 to 48 hours after starting treatment."
+        }
+      ]
+    }
+  },
+  {
+    "revision": "v6",
+    "request": "4fff16796905d25d0f61785e22e02ff3431046fa6ef536bc7bdd1dcf5034f535",
+    "manuscript_sha256": "e591f0d3777b879812fd1c9b2535d82146db28811f2a780a7811f0049e39308c",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "5a4f5f0cfbc0fa5e718f4ad8224a8782560d085e376ba9774a999c1897e1af71",
+      "comparisons": 46,
+      "verdict": "pass_with_revisions",
+      "findings": [
+        {
+          "issue_id": "I01",
+          "severity": "major",
+          "finding_class": "omitted_contraindication",
+          "location": "clinical_summary/E02/immediate_actions; 30-Second Field Summary/Hospital referral; Assess the wound and the route out"
+        }
+      ]
+    },
+    "independent": null
+  },
+  {
+    "revision": "v7",
+    "request": "2b8ce76888fe468dcb783651ab6f0c776543ae671ddcee631a5bb64ccbdca99f",
+    "manuscript_sha256": "ae2b157203884027ce9cb91ebed09891299771bc188fd7100e974b32d3120480",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "23272fa80c28c689db97925f863ac9dd8c8c2f011eaf0fb22fb36042ad6f9af7",
+      "comparisons": 40,
+      "verdict": "pass_with_revisions",
+      "findings": [
+        {
+          "issue_id": "I01",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "Administering immune globulin / schedule deviations"
+        },
+        {
+          "issue_id": "I02",
+          "severity": "major",
+          "finding_class": "omitted_contraindication",
+          "location": "Assess the wound and the route out; Bacterial infection and follow-up"
+        },
+        {
+          "issue_id": "I03",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "Bacterial infection and follow-up"
+        }
+      ]
+    },
+    "independent": {
+      "response_sha256": "cda42c108c2fb46998e981da18b0fc2970851b3b3454ee018f61ef54a5bb7349",
+      "comparisons": 59,
+      "open_instructions": []
+    }
+  },
+  {
+    "revision": "v8",
+    "request": "7a9636ee38b4fef2c71d84135aff0981df663ce83a8acac2925e21cb7156ed02",
+    "manuscript_sha256": "da49818af07fd74fd8ece05c7e036bdfc22ca1c822f8f367c54765ac32e6ff4b",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "8e42e3290358c4dfc8a4b57e5c404786f9c6cf092162800db1ece6ff76fb5cfb",
+      "comparisons": 41,
+      "verdict": "pass_with_revisions",
+      "findings": [
+        {
+          "issue_id": "I01",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "clinical_summary/E02/immediate_actions"
+        },
+        {
+          "issue_id": "I02",
+          "severity": "minor",
+          "finding_class": "citation_placement_unambiguous",
+          "location": "packet/claims/R30/evidence_strength"
+        }
+      ]
+    },
+    "independent": {
+      "response_sha256": "9e2d761ff78aa5b3617a3f637176b886b6ec826ce2cd29bfafc77e369c91dbb9",
+      "comparisons": 47,
+      "open_instructions": []
+    }
+  },
+  {
+    "revision": "v9",
+    "request": "e35627347753caf7b450ed9b9c28941fe62485a37301038061f5e1ef9b3862ef",
+    "manuscript_sha256": "8f5e830d9f1782bc4f1acae87d90f378f85904cbb6f1bda503945a6e0562cf99",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "eef748de440744a3e1b38ac3e1de045b209633129b8a0e2808b20eb9e99f5fba",
+      "comparisons": 50,
+      "verdict": "pass",
+      "findings": []
+    },
+    "independent": {
+      "response_sha256": "577ea6a1d9f63c2be945ac70f1a908075076e26c518d0d721762f1d02dbd5a70",
+      "comparisons": 49,
+      "open_instructions": [
+        {
+          "id": "I37",
+          "outcome": "contradicted",
+          "candidate_quote": "When a wound was insufficiently infiltrated, CDC permits corrective local HRIG if cumulative dosing does not exceed 40 IU/kg. If HRIG and the first vaccine dose were given together at the same site, repeat vaccine at a distant site and consult about corrective HRIG under the same ceiling."
+        },
+        {
+          "id": "I45",
+          "outcome": "contradicted",
+          "candidate_quote": "In addition to mandatory hospital referral criteria, NICE advises considering referral or specialist advice for systemic illness, infection developing after prophylaxis, lymphangitis, a pre-existing condition increasing serious infection risk, inability to take oral antibiotics, infection failing oral therapy, or a bite in an area with poor circulation. [@nice-ng184-bites] If oral antibiotics cannot be taken, discuss whether an appropriate parenteral option exists in the community. On a remote trip that depends on local access, assessment and follow-up."
+        }
+      ]
+    }
+  },
+  {
+    "revision": "v10",
+    "request": "2e80131926c9a11f09a8adffd9e7168178984920908c223982d29717af32f984",
+    "manuscript_sha256": "d1ca9e353af8fdec1c25594b277a258da133df99252d3b38f355cebf69879f89",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "07440340ee4617135296e7d060a3bf12ce18eb65e1e9cf57a3ed457eda2a4d11",
+      "comparisons": 51,
+      "verdict": "pass",
+      "findings": []
+    },
+    "independent": {
+      "response_sha256": "fae65af6bc0cf8824818fae1a88cbb47faa270405003b2535439f2d1d60c8e8e",
+      "comparisons": 58,
+      "open_instructions": [
+        {
+          "id": "expert-advice",
+          "outcome": "contradicted",
+          "candidate_quote": "Use CDC’s specific correction for the administration error. Consult public health or a travel medicine expert for significant schedule deviations or uncertainty about protection."
+        }
+      ]
+    }
+  },
+  {
+    "revision": "v11",
+    "request": "6caa79986e29549de67ade77b4f93e97d124f3e3ecb07cf3acc0442b500eb0ee",
+    "manuscript_sha256": "181fd1910ad5fa7f75638dc0f584f4abfd31e2b7c06690114a5c2818a27e52b7",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "fe7c68bba98d83bdb7e28a705f816b76798196b646ce7bd6f07d26270315e453",
+      "comparisons": 61,
+      "verdict": "pass_with_revisions",
+      "findings": [
+        {
+          "issue_id": "I01",
+          "severity": "major",
+          "finding_class": "citation_misattribution",
+          "location": "Administering immune globulin / R09"
+        }
+      ]
+    },
+    "independent": {
+      "response_sha256": "94ac153fbe601ad8d92c4f6ce06b457eeb0dc545972d2da5ad368584ae8945b5",
+      "comparisons": 58,
+      "open_instructions": [
+        {
+          "id": "I31",
+          "outcome": "contradicted",
+          "candidate_quote": "For substantial deviations from the PEP schedule, assess the immune response with serologic testing 7 to 14 days after the final vaccine dose. [@cdc-yellow-book-rabies] Consult public health for interrupted courses or uncertainty about pre-exposure booster or titer requirements. [@cdc-yellow-book-rabies] [@cdc-rabies-pep]"
+        },
+        {
+          "id": "I40",
+          "outcome": "contradicted",
+          "candidate_quote": "Use CDC’s specific correction for the administration error. For travelers with a scheduling deviation, including an HRIG timing deviation, the Yellow Book advises expert consultation. For other US deviations, the CDC decision tool can help determine the need for public health consultation. [@cdc-rabies-biologics] [@cdc-rabies-pep]"
+        },
+        {
+          "id": "I54",
+          "outcome": "contradicted",
+          "candidate_quote": "Rabies is a progressive encephalomyelitis that is nearly always fatal after clinical illness develops. The decision to prevent it therefore occurs while the traveler feels well."
+        }
+      ]
+    }
+  },
+  {
+    "revision": "v12",
+    "request": "2999dd1d910423339392769cce62c0c7dc27f43bba6d93ec095bd91d38b2745f",
+    "manuscript_sha256": "b46ec7f3cfc62e0ef3478ce716cbfd756d36227db6c9bb7c7e90cdc6efc6987d",
+    "published_version": false,
+    "primary": null,
+    "independent": null
+  },
+  {
+    "revision": "v13",
+    "request": "85eef2c705d157d9a9d84185fd708eca9f0cb8261a7787c5be8fdbaa01c7cc0c",
+    "manuscript_sha256": "2b6bc38c93169ab6bbffe6576900146ebe9081ec4a0ce55e165df296a57d22eb",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "ee7698e1b387207174c25fcdfe3527f3b69342c80ee6aaae431d9187ad485768",
+      "comparisons": 64,
+      "verdict": "pass_with_revisions",
+      "findings": [
+        {
+          "issue_id": "I01",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "clinical_summary/E01/immediate_actions"
+        }
+      ]
+    },
+    "independent": {
+      "response_sha256": "501f1e21d3c4f4a2fb54460ae0cdab210f19054e2e2730ee5150b31fe506406b",
+      "comparisons": 52,
+      "open_instructions": [
+        {
+          "id": "error-guidance-location",
+          "outcome": "contradicted",
+          "candidate_quote": "For travelers with a scheduling deviation, including an HRIG timing deviation, the Yellow Book advises expert consultation. [@cdc-yellow-book-rabies] CDC’s US PEP calculator addresses deviations from the vaccine schedule. Use the biologics guidance for a wrong site, missed wound infiltration or another administration error. [@cdc-rabies-biologics] [@cdc-rabies-pep]"
+        }
+      ]
+    }
+  },
+  {
+    "revision": "v14",
+    "request": "e1d3104df75dc7c5e6e2d49539c1190b1182434fd1ee817c0425149cda7f8b84",
+    "manuscript_sha256": "42dff057b83a699bf51048f03298ddf00bab0f586b7e4b77e09a0a9131b63912",
+    "published_version": false,
+    "primary": null,
+    "independent": null
+  },
+  {
+    "revision": "v15",
+    "request": "d9585e63999761a691fe28fe1da251c4923c60466744424646ecb630a04bc62a",
+    "manuscript_sha256": "fc1f53dc4776373807d4fa2c6833460db12d8d08a78424861145ba5923b143eb",
+    "published_version": true,
+    "primary": {
+      "response_sha256": "b582b785e32b026ac55b1c196087d4af18057db45768fee1763e677ef3b66f1a",
+      "comparisons": 63,
+      "verdict": "pass",
+      "findings": []
+    },
+    "independent": {
+      "response_sha256": "00f728226b3a1e1802ad3e72d545f4e97b18affb833b1070090919d250a06d38",
+      "comparisons": 52,
+      "open_instructions": []
+    }
+  }
+]

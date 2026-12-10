@@ -1,0 +1,15 @@
+{
+  "binding_kind": "direct_evaluation",
+  "candidate_bytes_sha256": "fc1f53dc4776373807d4fa2c6833460db12d8d08a78424861145ba5923b143eb",
+  "candidate_identity_sha256": "d6d26462f94f8a66b169151286aecc8335e7fd46837bb95d087c47ae8c206efd",
+  "evaluation_input_sha256": "f7aa74f2f1493fb0628aa3812e981c48075620516470c02a2e1f624e5dee1f34",
+  "evaluation_run": "codex-local/d9585e63999761a691fe28fe1da251c4923c60466744424646ecb630a04bc62a/b582b785e32b026ac55b1c196087d4af18057db45768fee1763e677ef3b66f1a/00f728226b3a1e1802ad3e72d545f4e97b18affb833b1070090919d250a06d38",
+  "evidence_packet_sha256": "4a93ca9ff0502237d202af6bb6f02bf713c41a2780657ac01cee334f1482e145",
+  "record": "verification pair binding",
+  "schema_version": 2,
+  "source_binding_sha256": null,
+  "source_verification_sha256": null,
+  "topic_id": "animal-bites-rabies",
+  "verification_context_id": null,
+  "verification_sha256": "b776ee3142266c6095192cff1f573ba1257c72293a60c10a66876c9c72cf060c"
+}

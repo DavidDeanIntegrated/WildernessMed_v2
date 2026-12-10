@@ -28,6 +28,18 @@
     "title": "How to Prevent Norovirus",
     "url": "https://www.cdc.gov/norovirus/prevention/index.html"
   },
+  "cdc-rabies-biologics": {
+    "title": "Rabies Biologics",
+    "url": "https://www.cdc.gov/rabies/hcp/clinical-care/biologics.html"
+  },
+  "cdc-rabies-pep": {
+    "title": "Rabies Post-exposure Prophylaxis Guidance",
+    "url": "https://www.cdc.gov/rabies/hcp/clinical-care/post-exposure-prophylaxis.html"
+  },
+  "cdc-rabies-screening": {
+    "title": "Clinical Screening for Rabies PEP",
+    "url": "https://www.cdc.gov/rabies/hcp/diagnosis/index.html"
+  },
   "cdc-schistosomiasis": {
     "title": "Schistosomiasis, CDC Yellow Book",
     "url": "https://www.cdc.gov/yellow-book/hcp/travel-associated-infections-diseases/schistosomiasis.html"
@@ -39,6 +51,10 @@
   "cdc-yellow-book-norovirus": {
     "title": "Norovirus",
     "url": "https://www.cdc.gov/yellow-book/hcp/travel-associated-infections-diseases/norovirus.html"
+  },
+  "cdc-yellow-book-rabies": {
+    "title": "Rabies, CDC Yellow Book",
+    "url": "https://www.cdc.gov/yellow-book/hcp/travel-associated-infections-diseases/rabies.html"
   },
   "doi-10-1001-jamadermatol-2018-3465": {
     "title": "Evaluation of Prevention Interventions for Taxane-Induced Dermatologic Adverse Events: A Systematic Review",
@@ -4459,6 +4475,10 @@
     "artifact": {
       "completeness": "full_text"
     }
+  },
+  "nice-ng184-bites": {
+    "title": "Human and animal bites: antimicrobial prescribing",
+    "url": "https://www.nice.org.uk/guidance/ng184/chapter/Recommendations"
   },
   "nps-backcountry-health": {
     "title": "Backcountry Health",

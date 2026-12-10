@@ -1,0 +1,1824 @@
+{
+  "request": "d9585e63999761a691fe28fe1da251c4923c60466744424646ecb630a04bc62a",
+  "reading": "4bbba30a78a025e5dc12e20be350e53ee5dda9ce44200efd46052ab7aecf18aa",
+  "primary_response_sha256": "b582b785e32b026ac55b1c196087d4af18057db45768fee1763e677ef3b66f1a",
+  "instruction_response_sha256": "00f728226b3a1e1802ad3e72d545f4e97b18affb833b1070090919d250a06d38",
+  "writer": "Codex author for second edition animal-bites-rabies",
+  "primary_reader": "Codex independent primary reader /root/rabies15_primary",
+  "independent_reader": "rab15exact-independent",
+  "frozen_file_sha256": {
+    "candidate.md": "fc1f53dc4776373807d4fa2c6833460db12d8d08a78424861145ba5923b143eb",
+    "corpus.txt": "d48eaabe8066fc1f1961da6f31d214bbe592eda6feca58c108c26743c778fade",
+    "input.md": "f7aa74f2f1493fb0628aa3812e981c48075620516470c02a2e1f624e5dee1f34",
+    "instructions.md": "ee9696d25fa654af018cb57065f5d29b22b1e688a32edc0ba49808f839288ed8",
+    "packet.json": "4a93ca9ff0502237d202af6bb6f02bf713c41a2780657ac01cee334f1482e145",
+    "response-schema.json": "33014aec539dd53b86af397c0c8c48aec38449ea9bb06bc2b98dd289c0351c65",
+    "review.json": "d6157d2c3770ccb182be4bc33a88842b44e7866bec163b937a3a5e7166db3f9e"
+  },
+  "sections_examined": [
+    "S01",
+    "S02",
+    "S03",
+    "S04",
+    "S05",
+    "S06",
+    "S07",
+    "S08",
+    "S09"
+  ],
+  "primary": [
+    {
+      "candidate_quote": "    - text: Immediately wash all wounds thoroughly with soap and water. If available,\n        irrigate with a virucidal agent such as povidone-iodine solution.",
+      "outcome": "supported",
+      "reason": "CDC PEP wound-care table prioritizes immediate soap and water with virucidal irrigation when available. The card is usable when only water and soap are on hand.",
+      "section": "S01",
+      "challenge": "E01/R01: Does limited access to iodine delay cleansing?",
+      "sources": [
+        {
+          "source_id": "cdc-rabies-pep",
+          "passage_sha256": "4f1bbae5ebb77606b9fa38ab414962f9eefb016cf982c36fa343d2cfdb16e5b7"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: Arrange prompt public health risk assessment. Include species, type and\n        site of exposure, local rabies epidemiology, and whether the animal is available\n        for observation or testing.",
+      "outcome": "supported",
+      "reason": "CDC Screening, patient risk assessment, includes species, geography and behavior and assigns assessment to a knowledgeable health official. Yellow Book Transmission adds site and whether animal observation is feasible.",
+      "section": "S01",
+      "challenge": "E01/R02: Who assesses, and does geography alter a dog exposure?",
+      "sources": [
+        {
+          "source_id": "cdc-rabies-screening",
+          "passage_sha256": "471f48d46390faee8d939a78dbf343e85c32f9e289278dbfbc2445184022f8bb"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: Assess immediately for a young child, high-risk animal, severe exposure\n        (multiple bites or head/neck exposure), or direct bat contact unless a bite\n        or scratch is definitively excluded.",
+      "outcome": "supported",
+      "reason": "CDC Screening lists each separately. The excluded bite or scratch qualification applies to direct bat contact. A young exposed child still warrants immediate assessment with one minor-looking wound.",
+      "section": "S01",
+      "challenge": "E01/R03: Are bat contact, severe wounds, high-risk animals and young age independent urgency triggers?",
+      "sources": [
+        {
+          "source_id": "cdc-rabies-screening",
+          "passage_sha256": "9bfefbbc9339353301e703d5789b919e8b564229b835f63ce2dc65a684bef75b"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: Decide on rabies biologics from exposure risk and vaccination history,\n        independently of whether the bite needs surgery or antibiotics.",
+      "outcome": "supported",
+      "reason": "CDC separates wound injury and infection from rabies risk, with exposure assessment at Clinical assessment for PEP. R31 identifies its synthesis of CDC and NICE NG184 1.1.14 and 1.1.19. Negative indications for surgical referral or antibacterial therapy do not decide biologic eligibility.",
+      "section": "S01",
+      "challenge": "E01/R31: Does a wound needing no antibiotic rule out PEP?",
+      "sources": [
+        {
+          "source_id": "cdc-rabies-pep",
+          "passage_sha256": "fd471ec263110e0fa7ac26534fd75f65f84eb48fd4aac3dea7c6c3ce4df36094"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: For indicated US PEP in a previously unvaccinated person without signs\n        of rabies, give wound care, HRIG and vaccine, even after delayed presentation.",
+      "outcome": "supported",
+      "reason": "CDC PEP, rabies vaccine, expressly includes bite and non-bite exposures regardless of interval until signs consistent with rabies appear. Eligibility is conditional on an indicated exposure.",
+      "section": "S01",
+      "challenge": "E01/R07: Do delayed presentation and nonspecific illness disqualify the unvaccinated person?",
+      "sources": [
+        {
+          "source_id": "cdc-rabies-pep",
+          "passage_sha256": "387bc4b782deb459c0f1918f4cd5c4b2e0b7e6c4ba7c97c67f9769d44889ab80"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: Refer to hospital for a penetrating wound involving an artery, joint,\n        nerve, muscle, tendon, bone or the central nervous system.",
+      "outcome": "supported",
+      "reason": "NICE NG184 1.1.19 uses alternative grounds. A tendon-penetrating puncture requires hospital referral even without infection.",
+      "section": "S01",
+      "challenge": "E02/R04: Does the card require infection as well as penetration?",
+      "sources": [
+        {
+          "source_id": "nice-ng184-bites",
+          "passage_sha256": "43480b2344ad56c60fd612fa2e59b47c81cd628477d0108d32f313f45d56bfb1"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: Refer to hospital for symptoms or signs suggesting a serious condition,\n        including severe cellulitis, abscess, osteomyelitis, septic arthritis, necrotizing\n        fasciitis or sepsis.",
+      "outcome": "supported",
+      "reason": "NICE 1.1.19 requires suspicion from symptoms or signs. A suspected abscess independently warrants hospital assessment.",
+      "section": "S01",
+      "challenge": "E02/R05: Is confirmed diagnosis needed for hospital referral?",
+      "sources": [
+        {
+          "source_id": "nice-ng184-bites",
+          "passage_sha256": "43480b2344ad56c60fd612fa2e59b47c81cd628477d0108d32f313f45d56bfb1"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: Treat an infected bite with antibiotics even when the wound does not require\n        hospital referral.",
+      "outcome": "supported",
+      "reason": "NICE 1.1.14 applies to any bite with infection signs. The referral decision is additional.",
+      "section": "S01",
+      "challenge": "E03/R19: Is antibiotic treatment restricted to the hospitalized?",
+      "sources": [
+        {
+          "source_id": "nice-ng184-bites",
+          "passage_sha256": "ecc967c5daf6054218b0c4a48b322c8af75381997848d625472a280b55784a5f"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: For an uninfected cat bite that broke the skin and drew blood, offer prophylaxis.\n        If it broke skin without bleeding, consider prophylaxis when it might be deep.",
+      "outcome": "supported",
+      "reason": "NICE 1.1.8–9 says offer for broken skin with bleeding and consider for a possibly deep nonbleeding bite. The card retains both decisions.",
+      "section": "S01",
+      "challenge": "E03/R17: Does absence of blood always preclude cat-bite prophylaxis?",
+      "sources": [
+        {
+          "source_id": "nice-ng184-bites",
+          "passage_sha256": "72000df5e8f0a335ed524109ee6fd799e490258a5024d978c2b07836be3f0768"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: For a dog bite that broke skin and drew blood, offer prophylaxis for deep,\n        puncture, crush, significantly damaging, visibly contaminated, or deep structure\n        injuries.",
+      "outcome": "supported",
+      "reason": "NICE 1.1.11 specifies deep penetration, puncture, crush, significant damage or visible contamination in addition to bleeding. An uncomplicated superficial dog bite alone does not meet these offer criteria.",
+      "section": "S01",
+      "challenge": "E03/R18: Does a blood-drawing dog bite always mandate prophylaxis?",
+      "sources": [
+        {
+          "source_id": "nice-ng184-bites",
+          "passage_sha256": "8288e64e432344fa1a7710c3b1760c66be08ca2ede53c960eb7fc9e9914050b4"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: For a dog bite that broke skin and drew blood, consider prophylaxis for\n        a high-risk site or a patient at increased risk of serious infection.",
+      "outcome": "supported",
+      "reason": "NICE 1.1.12 uses consider for each in a dog bite that broke skin and drew blood. The card preserves both the entry condition and the lower recommendation strength.",
+      "section": "S01",
+      "challenge": "E03/R18: Are high-risk anatomy and host factors discretionary triggers?",
+      "sources": [
+        {
+          "source_id": "nice-ng184-bites",
+          "passage_sha256": "fa24aab22265440d56e93bc183bb54aefcf21b7dabca305d7f131849a4a70c8e"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "**Wound care and exposure assessment.** Immediately wash all wounds thoroughly with soap and water. If available, irrigate with a virucidal agent such as povidone-iodine solution.",
+      "outcome": "supported",
+      "reason": "CDC PEP wound-care table starts with immediate thorough soap-and-water washing. The standalone field wording and structured card both make virucidal irrigation conditional on availability.",
+      "section": "S02",
+      "challenge": "Does obtaining an adjunct delay the first intervention?",
+      "sources": [
+        {
+          "source_id": "cdc-rabies-pep",
+          "passage_sha256": "4f1bbae5ebb77606b9fa38ab414962f9eefb016cf982c36fa343d2cfdb16e5b7"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Arrange prompt public health risk assessment. Include species, type and site of exposure, local rabies epidemiology, and whether the animal is available for observation or testing.",
+      "outcome": "supported",
+      "reason": "CDC Screening assigns assessment to a health official familiar with rabies. Species, geography, exposure and observation history guide that assessment independently of wound size.",
+      "section": "S02",
+      "challenge": "Is consultation conditional on a wound large enough for referral?",
+      "sources": [
+        {
+          "source_id": "cdc-rabies-screening",
+          "passage_sha256": "4edf148236f375012425960d613bda09d66718eb5058244e960aaa0810156928"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Assess immediately for a young child, high-risk animal, severe exposure (multiple bites or head/neck exposure), or direct bat contact unless a bite or scratch is definitively excluded.",
+      "outcome": "supported",
+      "reason": "CDC Screening specifies immediate rabies assessment for named risk groups, and separately reserves immediate emergency care for wounds requiring it. The summary calls for assessment and gives distinct hospital referral criteria.",
+      "section": "S02",
+      "challenge": "Does every potential exposure require an immediate emergency department trip?",
+      "sources": [
+        {
+          "source_id": "cdc-rabies-screening",
+          "passage_sha256": "9bfefbbc9339353301e703d5789b919e8b564229b835f63ce2dc65a684bef75b"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Decide on rabies biologics from exposure risk and vaccination history, independently of whether the bite needs surgery or antibiotics.",
+      "outcome": "supported",
+      "reason": "CDC PEP assesses exposure first. NICE 1.1.14/19 separately define infection and structural referral. A deep clean wound and a shallow qualifying rabies exposure can require different interventions. This is the same R31 synthesis as E01.",
+      "section": "S02",
+      "challenge": "Does a positive structural indication substitute for an exposure risk assessment?",
+      "sources": [
+        {
+          "source_id": "cdc-rabies-pep",
+          "passage_sha256": "98aff697da022650701d464226b80da26c8ce88d4e247beeef3902694f7b621a"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For indicated US PEP in a previously unvaccinated person without signs of rabies, give wound care, HRIG and vaccine, even after delayed presentation. [@cdc-rabies-pep] [@cdc-yellow-book-rabies]",
+      "outcome": "supported",
+      "reason": "CDC PEP includes indicated bite and non-bite exposures despite delay if there are no signs consistent with rabies. The line describes initiation in a previously unvaccinated person.",
+      "section": "S02",
+      "challenge": "Would a delayed first visit exclude a patient whose exposure qualifies?",
+      "sources": [
+        {
+          "source_id": "cdc-rabies-pep",
+          "passage_sha256": "19f42d3012b46fc5faf5abace130093ea9538db488508ac8c331f859cb76cd7b"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "**Hospital referral.** Refer to hospital for a penetrating wound involving an artery, joint, nerve, muscle, tendon, bone or the central nervous system. [@nice-ng184-bites] Refer to hospital for symptoms or signs suggesting a serious condition, including severe cellulitis, abscess, osteomyelitis, septic arthritis, necrotizing fasciitis or sepsis. [@nice-ng184-bites]",
+      "outcome": "supported",
+      "reason": "NICE 1.1.19 uses OR. The card explicitly refers on either trigger, including abscess, deep infection, sepsis and penetration involving muscle or nerve.",
+      "section": "S02",
+      "challenge": "Is either an affected deep structure or suspected serious disease enough on the field card?",
+      "sources": [
+        {
+          "source_id": "nice-ng184-bites",
+          "passage_sha256": "43480b2344ad56c60fd612fa2e59b47c81cd628477d0108d32f313f45d56bfb1"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "**Bacterial infection and prevention.** Treat an infected bite with antibiotics even when the wound does not require hospital referral.",
+      "outcome": "supported",
+      "reason": "NICE 1.1.14 offers antibiotics once signs suggest infection, including in a person without a 1.1.19 referral trigger.",
+      "section": "S02",
+      "challenge": "Is this prophylaxis or treatment?",
+      "sources": [
+        {
+          "source_id": "nice-ng184-bites",
+          "passage_sha256": "ecc967c5daf6054218b0c4a48b322c8af75381997848d625472a280b55784a5f"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For an uninfected cat bite that broke the skin and drew blood, offer prophylaxis. If it broke skin without bleeding, consider prophylaxis when it might be deep.",
+      "outcome": "supported",
+      "reason": "NICE 1.1.8–9 offers it for bleeding cat bites and considers it for possible depth despite no blood. Both cases are distinguished.",
+      "section": "S02",
+      "challenge": "Would the card withhold prophylaxis solely because a deep cat puncture did not bleed?",
+      "sources": [
+        {
+          "source_id": "nice-ng184-bites",
+          "passage_sha256": "72000df5e8f0a335ed524109ee6fd799e490258a5024d978c2b07836be3f0768"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For a dog bite that broke skin and drew blood, offer prophylaxis for deep, puncture, crush, significantly damaging, visibly contaminated, or deep structure injuries. [@nice-ng184-bites] For a dog bite that broke skin and drew blood, consider prophylaxis for a high-risk site or a patient at increased risk of serious infection. [@nice-ng184-bites]",
+      "outcome": "supported",
+      "reason": "NICE 1.1.11–12 distinguishes wound characteristics from high-risk location or host. The summary repeats the bleeding condition for each branch and preserves offer versus consider.",
+      "section": "S02",
+      "challenge": "Does the summary change an offer to a consideration or omit the bleeding condition on the second branch?",
+      "sources": [
+        {
+          "source_id": "nice-ng184-bites",
+          "passage_sha256": "8b87e3714b4b5ca5877265742b1223b54076f38c87d6c52c690348c7cd64abda"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Saliva introduced by a bite, a scratch that breaks skin, or contact with a mucous membrane can transmit infection. Contact with intact skin differs from saliva contacting an existing abrasion or other broken skin, which can be an exposure even without a fresh bite.",
+      "outcome": "supported",
+      "reason": "CDC Screening, Exposure risks, includes direct contamination of broken skin or mucosa by infectious fluid. Intact skin alone and an abrasion exposed to saliva therefore lead to different assessments.",
+      "section": "S03",
+      "challenge": "Do saliva and an old abrasion count without a new bite?",
+      "sources": [
+        {
+          "source_id": "cdc-rabies-screening",
+          "passage_sha256": "df65cb94ad39fa8a079503d18593eb51df5400568cb25eab16f6a17dbd8999ff"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "A dog's appearance at a single point in time does not settle whether it was shedding virus. Only dogs, cats and ferrets have an established 10-day observation period. An animal of one of these species that remains healthy throughout the 10 days after the exposure was not infectious at the time. [@cdc-yellow-book-rabies] Public health can coordinate observation or testing where appropriate.",
+      "outcome": "supported",
+      "reason": "Yellow Book Transmission restricts the established interval to dogs, cats and ferrets staying healthy for all ten days after exposure. Appearance on day nine or observing another species does not meet it.",
+      "section": "S03",
+      "challenge": "Does healthy appearance or an unobserved animal establish noninfectiousness?",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-rabies",
+          "passage_sha256": "89ae63610bb8436b6c26428de41f3f1552ea41af1cb813254ce99e9d3945b71d"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Overseas, the animal often cannot be found. After a bite or scratch abroad, give PEP if the mammal is unavailable for observation and its behavior or illness meets the WHO suspected rabid animal definition. [@cdc-yellow-book-rabies] Examples in the WHO definition include unexplained paralysis, excessive salivation, abnormal vocalization, and unprovoked abnormal aggression. An unavailable animal with an uncertain history still requires individualized assessment. Prompt assessment and access to prophylaxis matter more than trying to reconstruct the animal's subsequent health from hearsay. [@cdc-yellow-book-rabies] [@cdc-rabies-screening]",
+      "outcome": "supported",
+      "reason": "Yellow Book Transmission and WHO Box 4.15.1 pair unavailability for observation with a compatible suspected animal for this affirmative PEP rule. Unknown histories stay subject to individual assessment. The examples are illustrative.",
+      "section": "S03",
+      "challenge": "Does an unknown history abroad automatically exclude or mandate prophylaxis?",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-rabies",
+          "passage_sha256": "e8ab34fd14f189729459f12ae9e33d9584143f8983728fc46a65929c146bf68c"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Examine the location, depth, contamination and movement or sensation distal to the injury. A small puncture over a joint can involve a deeper structure. Infection may be absent at the first assessment. Severe pain, impaired function or evolving systemic illness changes disposition. Refer to hospital for a penetrating wound involving an artery, joint, nerve, muscle, tendon, bone or the central nervous system. [@nice-ng184-bites] Refer to hospital for symptoms or signs suggesting a serious condition, including severe cellulitis, abscess, osteomyelitis, septic arthritis, necrotizing fasciitis or sepsis.",
+      "outcome": "supported",
+      "reason": "NICE 1.1.1 and 1.1.19 address depth, severity and serious illness. The text does not make presence of infection a prerequisite for penetration-related referral.",
+      "section": "S04",
+      "challenge": "Does the chapter preserve separate disposition grounds when describing examination?",
+      "sources": [
+        {
+          "source_id": "nice-ng184-bites",
+          "passage_sha256": "43480b2344ad56c60fd612fa2e59b47c81cd628477d0108d32f313f45d56bfb1"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Review tetanus protection and assess the risk of bloodborne viral infection where relevant. Seek specialist microbiology advice about bites from wild or exotic animals.",
+      "outcome": "supported",
+      "reason": "NICE 1.1.1–2 directs assessment for tetanus and bloodborne infection and seeking microbiology advice for wild/exotic bites. The chapter does not require extending that mandate to ordinary pets.",
+      "section": "S04",
+      "challenge": "Is consultation for wild/exotic bites optional in the same manner as for unfamiliar domestic species?",
+      "sources": [
+        {
+          "source_id": "nice-ng184-bites",
+          "passage_sha256": "95ae93dbee964268d7c4c1b60c9e5c7f3fb25de8a37ececb27a68f121d501952"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Initial gentle irrigation and attention to urgent tissue injury can proceed while a colleague contacts public health and identifies where vaccine and immune globulin are available. [@nice-ng184-bites] [@cdc-rabies-pep] [@cdc-yellow-book-rabies]",
+      "outcome": "supported",
+      "reason": "CDC PEP wound care emphasizes immediate gentle irrigation irrespective of rabies risk. NICE 1.1.1 evaluates wound severity and manages wounds. Parallel tasks are a field application, not evidence of a separate wilderness threshold.",
+      "section": "S04",
+      "challenge": "Should exposure consultation delay irrigation or treatment of urgent injury?",
+      "sources": [
+        {
+          "source_id": "cdc-rabies-pep",
+          "passage_sha256": "512f3fcb5c6c6d1eca11cd9cf5051fc85aac62d3cbf929b91f8d79d2c2db7eeb"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "If feasible, delay suturing an unvaccinated traveler’s bite wound for a few days. If closure is necessary for bleeding, function or cosmesis, infiltrate indicated immune globulin into all exposed tissues before closure.",
+      "outcome": "supported",
+      "reason": "Yellow Book Wound management favors delayed closure for an unvaccinated patient but provides exceptions for bleeding, function and cosmesis; if closure is necessary infiltrate exposed tissue first.",
+      "section": "S04",
+      "challenge": "Can a wound requiring closure for function or bleeding be closed immediately without indicated antibody?",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-rabies",
+          "passage_sha256": "68b26aa858ef307bef8e54adccd833ce540b9e60be286510fee2e2b97b3453a4"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "The vaccine stimulates production of antibody. HRIG supplies passive antibody at the exposure site before the first vaccine series has had time to work. The US regimen below uses ACIP guidance. For indicated US post-exposure prophylaxis in a previously unvaccinated person without signs of rabies, provide wound care, human rabies immune globulin (HRIG) and rabies vaccine, even after a delayed presentation.",
+      "outcome": "supported",
+      "reason": "CDC PEP distinguishes HRIG at initiation from active immunization and expressly recommends both to eligible previously unvaccinated patients despite delay. This paragraph cites ACIP recommendations through current CDC guidance; the antibody rationale is present in the source.",
+      "section": "S05",
+      "challenge": "Are passive protection and the timing of delayed initiation presented as distinct actions?",
+      "sources": [
+        {
+          "source_id": "cdc-rabies-pep",
+          "passage_sha256": "27a63eb201519c52a79a525974c1d7ebf9933f028b286afa5f1b6be5ea357d8b"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For an immunocompetent, previously unvaccinated person, give HDCV or PCECV 1.0 mL IM on days 0, 3, 7 and 14. Day 0 is the first vaccine dose. Use the deltoid; children may receive it in the anterolateral thigh. Avoid the gluteal area.",
+      "outcome": "supported",
+      "reason": "CDC US PEP table gives each vaccine injection as 1.0 mL IM on days 0, 3, 7 and 14, consistent with Yellow Book Table 4.15.3. Children may use the anterolateral thigh, gluteal injections are excluded, and day 0 is vaccine initiation.",
+      "section": "S05",
+      "challenge": "What is measured by 1.0 mL and from what event are the four doses timed?",
+      "sources": [
+        {
+          "source_id": "cdc-rabies-pep",
+          "passage_sha256": "0f470ece753115eb44372a4226fd3bf1a5ad92b377e6831c2a611c37e547e4b7"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Previously unvaccinated immunocompromised patients receive HRIG and a five-dose vaccine course on days 0, 3, 7, 14 and 28. After the course, check rabies virus neutralizing antibodies with public health assistance.",
+      "outcome": "supported",
+      "reason": "CDC PEP, Patients who are immunocompromised, and Yellow Book Table 4.15.3 note 5 support five doses including day 28 and antibody testing with public health assistance. The text specifies previously unvaccinated patients.",
+      "section": "S05",
+      "challenge": "Do an immunocompromised patient and immunocompetent patient receive the same course and follow-up?",
+      "sources": [
+        {
+          "source_id": "cdc-rabies-pep",
+          "passage_sha256": "cc610b902c325fb18d0028dbd1e765dee39e0d46fad95da0dae2d8614315b449"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Pregnancy is not a contraindication to rabies PEP. Infants and children are eligible.",
+      "outcome": "supported",
+      "reason": "CDC PEP Contraindications explicitly includes pregnancy, infants and children. Neither changes an indication to withhold prophylaxis.",
+      "section": "S05",
+      "challenge": "Must pregnancy or young age defer treatment?",
+      "sources": [
+        {
+          "source_id": "cdc-rabies-pep",
+          "passage_sha256": "315002a4125d8f80b0ca7d7fb86b165d419a26ad333e62735bc1ec52c3588c76"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Previous vaccination and immune compromise should both be elicited. When they overlap or documentation is uncertain, involve public health in choosing the regimen and post-vaccination testing. [@cdc-rabies-pep] [@cdc-yellow-book-rabies]",
+      "outcome": "supported",
+      "reason": "The CDC general prior-vaccine table omits RIG and gives two doses, while the impaired-response discussion calls for five doses with HRIG and assessment. The chapter directs individual public health input when both apply, without inventing a governing rule. CDC Biologics explicitly invites consultation for product questions.",
+      "section": "S05",
+      "challenge": "Does the chapter prescribe a single regimen without resolving the overlap between qualifying vaccine history and impaired immunity?",
+      "sources": [
+        {
+          "source_id": "cdc-rabies-pep",
+          "passage_sha256": "44f209b5d031cd37e9d69f402bc398d9e16fe2c7e08100016f8d052322b3753a"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For an immunocompetent person after a qualifying previous vaccination series, give vaccine on days 0 and 3 with no HRIG. Verify the vaccine and course, and use public health consultation if vaccination history or immune response is uncertain. [@cdc-rabies-pep] [@cdc-yellow-book-rabies] Under the Yellow Book table, previous vaccination means PrEP or PEP with human diploid cell vaccine (HDCV) or purified chick embryo cell vaccine (PCEC), or another rabies vaccine with a documented positive neutralizing antibody response to that vaccination.",
+      "outcome": "supported",
+      "reason": "Yellow Book Table 4.15.3 and notes 7–8 require qualifying HDCV/PCEC PrEP or PEP, or another vaccine with documented positive response. Days 0 and 3 and no HRIG match the prior-vaccination row. A single undocumented injection does not demonstrate completion.",
+      "section": "S05",
+      "challenge": "Do two boosters/no HRIG apply after any remembered product?",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-rabies",
+          "passage_sha256": "90960ff17f55992815066c936c7b6b0e9b0b87d87cd95ce08714feee239cdf7c"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Record the dates, product, route, previous course, immune status and any relevant titer. The Yellow Book requires full PEP including RIG for an exposure more than 3 years after the initial two-dose pre-exposure series if there has been no intervening titer or booster. A remembered single pretravel injection is insufficient to assume the patient qualifies for the previously vaccinated schedule.",
+      "outcome": "supported",
+      "reason": "Yellow Book Revised vaccine schedule specifies more than three years without intervening titer or booster. At three years the quoted cutoff alone is not met; later with no intervening assessment full PEP including RIG is indicated.",
+      "section": "S05",
+      "challenge": "Does a two-dose PrEP series provide the abbreviated PEP option indefinitely?",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-rabies",
+          "passage_sha256": "954dc9324ee17f2b4144c51de498fb05a89e58d31d4fc7dab629d10810062338"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For substantial deviations from the PEP schedule, assess the immune response with serologic testing 7 to 14 days after the final vaccine dose.",
+      "outcome": "supported",
+      "reason": "Yellow Book Table 4.15.3 note 2 reserves this serology for substantial deviations, 7–14 days from the last vaccine. A routine minor delay does not automatically trigger the test.",
+      "section": "S05",
+      "challenge": "Does the test clock begin at exposure or after the final vaccine?",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-rabies",
+          "passage_sha256": "bc9c71feace4f9249760276f7d7465dbbd2550e2e3ad4005b96c1038076f7cce"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For interrupted courses in travelers, seek expert advice about the schedule, including HRIG timing. Clarify the product and dates with public health when pre-exposure booster or titer requirements are uncertain. [@cdc-yellow-book-rabies] [@cdc-rabies-pep]",
+      "outcome": "supported",
+      "reason": "Yellow Book Availability and timing explicitly includes HRIG deviations. Confirmation of dates and product supports the consultation. The table separately allows resuming after minor delays; consultation is compatible with resumption.",
+      "section": "S05",
+      "challenge": "Does expert consultation for a traveler with a disrupted course exclude an HRIG timing deviation?",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-rabies",
+          "passage_sha256": "4337de4aecdff93006f9d6cfe3f740790e7a8ce159c823bd60a6ded05f3612de"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "If indicated immune globulin is unavailable, start modern cell-culture vaccine promptly. Give immune globulin through day 7 after the first vaccine dose. Do not administer it later. [@cdc-yellow-book-rabies] Distinguish the time since the bite from the time since the first vaccine dose. A patient presenting late after a bite who has never started vaccination and a patient arriving late for immune globulin after already beginning the vaccine series need different decisions. Waiting to assemble all supplies can unnecessarily delay the active immunization that is available now. [@cdc-yellow-book-rabies] [@cdc-rabies-pep]",
+      "outcome": "supported",
+      "reason": "Yellow Book Availability and timing allows HRIG through vaccine day seven and directs immediate vaccine when RIG is unavailable. Table note 4 excludes RIG later than that. The bite interval alone does not disqualify an unvaccinated, asymptomatic patient starting PEP.",
+      "section": "S05",
+      "challenge": "Compare day 7 versus day 8 after vaccine initiation and a long interval since the bite itself.",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-rabies",
+          "passage_sha256": "7068d5530fd0c7376d05db2a112a3e032090bd7b53251290c2765a4f5f189b31"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "The US HRIG dose is 20 IU/kg once for all ages. Infiltrate as much of the calculated dose into and around the wounds as anatomically feasible. Give the remainder IM at a site distant from vaccine.",
+      "outcome": "supported",
+      "reason": "CDC Biologics gives 20 IU/kg across age groups, with infiltration as feasible and distant IM remainder. Yellow Book Table 4.15.3 specifies one initial dose. Forty IU/kg is addressed separately as an error-correction ceiling.",
+      "section": "S06",
+      "challenge": "Could the child receive a lower weight-normalized HRIG dose, or could the entire dose be given remotely despite accessible wounds?",
+      "sources": [
+        {
+          "source_id": "cdc-rabies-biologics",
+          "passage_sha256": "c11f1723de2415fdc45ca45ac19f79f5853ebc7956e37e6a2120168204020b16"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For a finger or toe wound, use clinical judgment to limit local volume and avoid ischemia from swelling. Ensure all wounds receive attention without exceeding the calculated total HRIG dose.",
+      "outcome": "supported",
+      "reason": "CDC Biologics leaves local digital volume to clinical judgment to avoid ischemia while accounting for all accessible wounds and limiting total dosing. An extensive injury and a small finger puncture are handled differently.",
+      "section": "S06",
+      "challenge": "Should the entire calculated volume be forced into one finger?",
+      "sources": [
+        {
+          "source_id": "cdc-rabies-biologics",
+          "passage_sha256": "8116675fb019a22c2a06ebf4dc75e99fc620f0cc002f165f2984b16c0749c8ea"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "When the calculated volume is too small to infiltrate multiple wounds, the biologics guide provides product-specific dilution instructions. Confirm the exact preparation and concentration first: products with similar names may require different diluents.",
+      "outcome": "supported",
+      "reason": "CDC Biologics, HyperRab dilution, identifies the concentrated preparation requiring D5W. Its named product table distinguishes this from similar saline-diluted products. The chapter directs exact product verification.",
+      "section": "S06",
+      "challenge": "Can one assume interchangeable diluents for preparations sharing a brand name?",
+      "sources": [
+        {
+          "source_id": "cdc-rabies-biologics",
+          "passage_sha256": "1e5a98da5ddb3d5b7fab50423a2c4c0bd19c5438ab5a7429a9847f2477b36aa2"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Use separate syringes and separate anatomical sites for HRIG and the first vaccine dose. The standard initial HRIG dose applies to correctly administered prophylaxis. Use CDC’s specific correction for the administration error.",
+      "outcome": "supported",
+      "reason": "CDC PEP separates the routine single HRIG dose and separate initial sites/syringes from its later Common errors section. The paragraph explicitly separates standard administration from corrective management.",
+      "section": "S06",
+      "challenge": "Does the routine first-dose rule bar product-specific correction of an administration error?",
+      "sources": [
+        {
+          "source_id": "cdc-rabies-pep",
+          "passage_sha256": "e76d336e95920c606cf1233da4543c51005a24807fe521dcc6101983a5fc1faf"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Use CDC’s specific correction for the administration error. For travelers with a scheduling deviation, including an HRIG timing deviation, the Yellow Book advises expert consultation. [@cdc-yellow-book-rabies] CDC’s US PEP calculator addresses deviations from the vaccine schedule. For a wrong injection site or missed wound infiltration, use the common-errors section of CDC’s Rabies Post-exposure Prophylaxis Guidance.",
+      "outcome": "supported",
+      "reason": "Yellow Book, availability and timing, advises consultation for travel schedule deviations including HRIG. The paragraph neither makes consultation dependent on calculator output nor assigns a missed wound infiltration to this travel timing rule.",
+      "section": "S06",
+      "challenge": "Does the travel source require the US calculator instead of consultation for an HRIG timing deviation?",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-rabies",
+          "passage_sha256": "4337de4aecdff93006f9d6cfe3f740790e7a8ce159c823bd60a6ded05f3612de"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For travelers with a scheduling deviation, including an HRIG timing deviation, the Yellow Book advises expert consultation. [@cdc-yellow-book-rabies] CDC’s US PEP calculator addresses deviations from the vaccine schedule. For a wrong injection site or missed wound infiltration, use the common-errors section of CDC’s Rabies Post-exposure Prophylaxis Guidance.",
+      "outcome": "supported",
+      "reason": "CDC PEP, The recommended PEP schedule was not followed, uses the calculator for vaccination schedule deviations and consultation triage. A delayed vaccine dose fits this pathway; incorrect administration requires its specific correction. The adjacent travel statement preserves Yellow Book advice.",
+      "section": "S06",
+      "challenge": "Does CDC give the calculator authority over every HRIG or injection-site mistake?",
+      "sources": [
+        {
+          "source_id": "cdc-rabies-pep",
+          "passage_sha256": "8a55254983f3a6da21d3a5b27c02a28cdfaa5cafd71e579efa91fa90e051da8f"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "CDC’s US PEP calculator addresses deviations from the vaccine schedule. For a wrong injection site or missed wound infiltration, use the common-errors section of CDC’s Rabies Post-exposure Prophylaxis Guidance.",
+      "outcome": "supported",
+      "reason": "CDC Biologics, training and resources, describes ACIP-based initial scheduling and deviations. It does not instruct the calculator to determine corrective local antibody after missed infiltration.",
+      "section": "S06",
+      "challenge": "Does the named Biologics document actually describe a PEP scheduling calculator?",
+      "sources": [
+        {
+          "source_id": "cdc-rabies-biologics",
+          "passage_sha256": "418fb5b51e78603abe6ea76eee31b3a097a09c3cf2a275c691e52e8cec7a6156"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "CDC’s US PEP calculator addresses deviations from the vaccine schedule. For a wrong injection site or missed wound infiltration, use the common-errors section of CDC’s Rabies Post-exposure Prophylaxis Guidance.",
+      "outcome": "supported",
+      "reason": "The frozen CDC PEP guidance expressly contains Common errors, including gluteal vaccine requiring repeat dosing and inadequate local HRIG infiltration. The guidance identified in the text is the actual document containing the corrections.",
+      "section": "S06",
+      "challenge": "Does the named PEP page actually hold the corrective instructions for wrong site or missed infiltration?",
+      "sources": [
+        {
+          "source_id": "cdc-rabies-pep",
+          "passage_sha256": "44f60037f4f71da1ac7d3917a44c2310717af6efc599dea1504c158779256a5e"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "When a wound was insufficiently infiltrated, CDC permits corrective local HRIG if cumulative dosing does not exceed 40 IU/kg.",
+      "outcome": "supported",
+      "reason": "CDC PEP Common errors permits local re-administration when the wound was insufficiently infiltrated and limits total exposure. A prior 20 IU/kg does not allow a new 40 IU/kg; a properly infiltrated wound has no correction indication.",
+      "section": "S06",
+      "challenge": "Does 40 IU/kg replace the routine dose or mandate repeat HRIG?",
+      "sources": [
+        {
+          "source_id": "cdc-rabies-pep",
+          "passage_sha256": "377fce6f578126542df3fe53f70b9677be5e6eb64ed74b0ca7bc6e33ea78086e"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "If HRIG and the first vaccine dose were given together at the same site, repeat the vaccine at a distant site. Corrective HRIG may also be needed. Use clinical judgment and keep the total HRIG dose within the same ceiling.",
+      "outcome": "supported",
+      "reason": "CDC PEP Common errors requires repeat vaccine at a distant location, while repeat HRIG is discretionary within 40 IU/kg total. The chapter retains both distinctions and the ceiling.",
+      "section": "S06",
+      "challenge": "Do same-site vaccine and HRIG have identical repeat requirements?",
+      "sources": [
+        {
+          "source_id": "cdc-rabies-pep",
+          "passage_sha256": "748f98456e8f71b905d8ca243441195bae95a95ec6a3e5f38b2bc459dfdb9f7e"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "In a four-dose series, CDC permits subsequent vaccine doses at the site where HRIG was previously administered.",
+      "outcome": "supported",
+      "reason": "CDC PEP explicitly permits subsequent vaccine at the prior HRIG site in the four-dose series. The field action differs for the initial and a later injection.",
+      "section": "S06",
+      "challenge": "Does the prohibition on the initial shared site apply to later doses?",
+      "sources": [
+        {
+          "source_id": "cdc-rabies-pep",
+          "passage_sha256": "e76d336e95920c606cf1233da4543c51005a24807fe521dcc6101983a5fc1faf"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "If the bite has healed but the site is remembered or a scar is visible, infiltrate the indicated amount in that area. When no wound can be identified, CDC still advises HRIG for a qualifying unvaccinated person with administration distant from vaccine. [@cdc-yellow-book-rabies] [@cdc-rabies-biologics] [@cdc-rabies-pep]",
+      "outcome": "supported",
+      "reason": "Yellow Book Availability and timing supports local injection when the site is recalled or marked by a scar, even after delay. The adjacent no-identifiable-wound case is separately supported by CDC PEP.",
+      "section": "S06",
+      "challenge": "Is local infiltration appropriate when only a scar or a remembered bite location remains?",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-rabies",
+          "passage_sha256": "2d2262e5927e42f7c634196a1605ede667ed13e203e5e5a2f51e59bfe06b409e"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "When no wound can be identified, CDC still advises HRIG for a qualifying unvaccinated person with administration distant from vaccine. [@cdc-yellow-book-rabies] [@cdc-rabies-biologics] [@cdc-rabies-pep]",
+      "outcome": "supported",
+      "reason": "CDC PEP Common errors says HRIG remains required for qualifying exposure with no identifiable wound and should be administered away from vaccine. The chapter limits this to the qualifying unvaccinated patient.",
+      "section": "S06",
+      "challenge": "Does absence of any identifiable wound remove the HRIG indication?",
+      "sources": [
+        {
+          "source_id": "cdc-rabies-pep",
+          "passage_sha256": "d6fbed895de7468010ac4fe77f05485bfc0bde6d40731ed74fcf7e49414b347a"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "NICE recommends prophylactic antibiotics for a cat bite that breaks skin and draws blood. If the skin is broken without blood, consider prophylaxis when the wound could be deep.",
+      "outcome": "supported",
+      "reason": "NICE 1.1.8–9 says offer if skin was broken and blood drawn, and consider if broken without blood and possibly deep. The body preserves the distinction also present on the card.",
+      "section": "S07",
+      "challenge": "Is it clinically equivalent to offer prophylaxis for all nonbleeding cat bites?",
+      "sources": [
+        {
+          "source_id": "nice-ng184-bites",
+          "passage_sha256": "72000df5e8f0a335ed524109ee6fd799e490258a5024d978c2b07836be3f0768"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For a blood-drawing dog bite, offer antibiotic prophylaxis for deep, puncture, crush or significantly damaging injuries, deep structure penetration, or visible contamination. Consider prophylaxis for a high-risk site or vulnerable host. [@nice-ng184-bites] A hand wound and an uncomplicated superficial injury on a well-perfused limb have different risks. NICE emphasizes diabetes, immunosuppression, asplenia and decompensated liver disease when considering susceptibility to serious infection.",
+      "outcome": "supported",
+      "reason": "NICE 1.1.11–12 uses offer for the enumerated wound injuries and consider for high-risk location or host. In the blood-drawing dog bite under discussion the distinction is preserved, and the field summary restates the blood condition on both.",
+      "section": "S07",
+      "challenge": "Does the body distinguish wound severity from high-risk anatomy or comorbidity in blood-drawing dog bites?",
+      "sources": [
+        {
+          "source_id": "nice-ng184-bites",
+          "passage_sha256": "8b87e3714b4b5ca5877265742b1223b54076f38c87d6c52c690348c7cd64abda"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Treat an infected bite with antibiotics. Reassess for new symptoms or signs of infection, rapid or significant worsening, failure to start improving within 24 to 48 hours of starting treatment, systemic illness, or severe pain out of proportion to the infection. [@nice-ng184-bites] Prophylaxis addresses a fresh wound at risk of bacterial infection. A patient returning with spreading inflammation, fever or discharge requires assessment for established infection and deeper spread.",
+      "outcome": "supported",
+      "reason": "NICE 1.1.16 gives new symptoms, rapid or significant worsening, systemic illness and disproportionate pain as independent triggers. The 24–48 hours runs from starting treatment and applies to lack of initial improvement.",
+      "section": "S07",
+      "challenge": "Must worsening infection wait for 24–48 hours?",
+      "sources": [
+        {
+          "source_id": "nice-ng184-bites",
+          "passage_sha256": "3c31605f5854e770a5411af5fd72a737f600c59dbda74c8617ea21c5a431fbf7"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "When a bite wound is discharging, swab the discharge for microbiologic testing, whether or not it is purulent. Review antibiotic choice when results are available and narrow therapy if a change is needed and feasible.",
+      "outcome": "supported",
+      "reason": "NICE 1.1.13 explicitly includes both types of drainage. NICE 1.1.18 then calls for checking results and narrowing if a change is needed and possible.",
+      "section": "S07",
+      "challenge": "Would the clinician skip swabbing a nonpurulent discharge?",
+      "sources": [
+        {
+          "source_id": "nice-ng184-bites",
+          "passage_sha256": "73c6dd60e676abc381b190fa2483abb25f7e8ea31cb4d7034856cd1c6e69cadc"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Review antibiotic choice when results are available and narrow therapy if a change is needed and feasible.",
+      "outcome": "supported",
+      "reason": "NICE 1.1.18 requires review; narrowing is conditional on a needed change and feasibility. The text matches.",
+      "section": "S07",
+      "challenge": "Do positive swab results mandate a change even when the current antibiotic is suitable?",
+      "sources": [
+        {
+          "source_id": "nice-ng184-bites",
+          "passage_sha256": "5932617500c6b3338eb4a5b7561a98df2a2e266a6dc5b7f651046b9d12fd6569"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "In addition to mandatory hospital referral criteria, NICE advises considering referral or specialist advice for systemic illness, infection developing after prophylaxis, lymphangitis, a pre-existing condition increasing serious infection risk, inability to take oral antibiotics, infection failing oral therapy, or a bite in an area with poor circulation.",
+      "outcome": "supported",
+      "reason": "NICE 1.1.20 lists seven alternative grounds to consider referral or specialist input. The body retains them and keeps them separate from the requirement to refer on evidence suggesting sepsis or other serious disease in 1.1.19.",
+      "section": "S07",
+      "challenge": "Does systemic illness alone automatically mandate hospital transfer; does poor circulation still count?",
+      "sources": [
+        {
+          "source_id": "nice-ng184-bites",
+          "passage_sha256": "6dffce957c29ed411023b3dc2bd794886ce2a312e5ff2760fcd335523c0a7aac"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "If oral antibiotics cannot be taken, explore with the specialist whether a locally available parenteral regimen at home or in the community is appropriate. On a remote trip that depends on local access, assessment and follow-up. [@nice-ng184-bites]",
+      "outcome": "supported",
+      "reason": "NICE 1.1.20 explicitly says to explore local parenteral treatment at home or in the community with the specialist. The field application acknowledges local access and follow-up and preserves discretion.",
+      "section": "S07",
+      "challenge": "Does inability to take oral therapy require admission in every case?",
+      "sources": [
+        {
+          "source_id": "nice-ng184-bites",
+          "passage_sha256": "01348ba197b5aefacb923f9333046441440125cecd18b19cba30a13b954629f6"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Rabies is a progressive encephalomyelitis that is nearly always fatal after clinical illness develops. A traveler can be ill from the bite wound or another condition and still need PEP. The relevant distinction is whether signs consistent with rabies have appeared.",
+      "outcome": "supported",
+      "reason": "CDC PEP stops this prophylaxis branch for signs consistent with rabies, not all illness. A traveler with a febrile infected wound may still have an independent PEP indication.",
+      "section": "S08",
+      "challenge": "Does fever from the wound remove PEP eligibility?",
+      "sources": [
+        {
+          "source_id": "cdc-rabies-pep",
+          "passage_sha256": "19f42d3012b46fc5faf5abace130093ea9538db488508ac8c331f859cb76cd7b"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Clinical rabies may present as acute encephalitis with hydrophobia or aerophobia, or as a paralytic illness. Pain or tingling at the old bite site can be a clue. Suspected symptomatic rabies needs urgent specialist and public health evaluation. [@cdc-yellow-book-rabies] A febrile traveler with rapidly progressive weakness or encephalopathy and an exposure history needs evaluation for rabies and other treatable neurologic conditions. A vaccine schedule alone cannot manage clinical rabies.",
+      "outcome": "supported",
+      "reason": "Yellow Book Clinical presentation and Box 4.15.2 describe encephalitic and paralytic presentations and early local paresthesia. Diagnosis and Treatment describe urgent specialized assessment and supportive care. The text includes alternative treatable causes and does not substitute a vaccine schedule for evaluation.",
+      "section": "S08",
+      "challenge": "Is hydrophobia required to suspect clinical rabies, and can prophylactic vaccination treat neurologic disease?",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-rabies",
+          "passage_sha256": "77edbd9a94099da5e22d59a7bb3578d1a977d776b717e8b14ceb9e30c334e796"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Before a remote journey, discuss contact with animals, access to wound care and biologics, the role of pre-exposure vaccination and how to reach public health advice. Previous vaccination still requires assessment and additional vaccination after a qualifying exposure. [@cdc-yellow-book-rabies] [@cdc-rabies-pep] [@cdc-rabies-screening]",
+      "outcome": "supported",
+      "reason": "Yellow Book Prevention addresses travel risks, consultation, access and PrEP; Table 4.15.3 still directs postexposure vaccination for a qualifying exposure after PrEP. The handoff preserves this distinction.",
+      "section": "S08",
+      "challenge": "Would pretravel priming eliminate postexposure action?",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-rabies",
+          "passage_sha256": "d5d19a9ae2f38bd679d48ebcbdf80cdda129ab1e8857cf11df8be92d45154828"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Give the traveler a record of the exposure, wound locations, animal observations, biologic names, dates, doses, routes and sites and a plan for the next scheduled visit. This is particularly important when care spans health systems.",
+      "outcome": "supported",
+      "reason": "Yellow Book Variations in PEP calls for product and schedule documentation to determine whether further doses or titers are needed. The suggested handoff records support that decision.",
+      "section": "S08",
+      "challenge": "Is counting injections enough when care crosses borders?",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-rabies",
+          "passage_sha256": "6ce4a3e775d8292b3d1a156da5180bb01db882a3cd103f3e659d5c64996500dd"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For an overseas PEP course, consult public health about the product, route and completion. A completed WHO-recognized regimen generally needs no further treatment; an incomplete or unrecognized course can require titers or additional doses. [@cdc-rabies-pep] [@cdc-yellow-book-rabies] Comparing records with the issuing country's schedule and US guidance is more reliable than inferring protection from the number of injections alone. [@cdc-yellow-book-rabies] [@cdc-rabies-pep]",
+      "outcome": "supported",
+      "reason": "CDC PEP Care received outside the U.S. generally requires nothing further for a recognized completed course; confirmation or additional doses may be needed in the others. Public health review does not imply automatic repetition.",
+      "section": "S08",
+      "challenge": "Compare a completed WHO-recognized course with an incomplete or unrecognized course overseas.",
+      "sources": [
+        {
+          "source_id": "cdc-rabies-pep",
+          "passage_sha256": "7a0a0b7f9597ffe929a20ee8ca542f7c438b90aeb7b7e08ee42b7c9cb9848b92"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "- **cdc-rabies-pep** — Rabies Post-exposure Prophylaxis Guidance\n- **cdc-yellow-book-rabies** — Rabies, CDC Yellow Book\n- **cdc-rabies-biologics** — Rabies Biologics\n- **cdc-rabies-screening** — Clinical Screening for Rabies PEP\n- **nice-ng184-bites** — Human and animal bites: antimicrobial prescribing",
+      "outcome": "supported",
+      "reason": "The five reference names match the five frozen originals. The US PEP document dated Nov. 30, 2026 contains Common errors, distinct from Rabies Biologics of the same date. The Yellow Book 2026 table and the NICE NG184 recommendations were checked in their respective settings. No original in this handoff documents supersession of an active clinical recommendation. The CDC Screening download is linked rather than reproduced; no step in this chapter depends solely on that algorithm.",
+      "section": "S09",
+      "challenge": "Are the clinical authorities identifiable and is the correction algorithm attributed to the current issuer?",
+      "sources": [
+        {
+          "source_id": "cdc-rabies-pep",
+          "passage_sha256": "97a07a5641e9b81752f67e9c3fb1f2a79c99bd32cadd54d399a1b24fda7c7376"
+        }
+      ]
+    }
+  ],
+  "independent": [
+    {
+      "candidate_quote": "**Wound care and exposure assessment.** Immediately wash all wounds thoroughly with soap and water. If available, irrigate with a virucidal agent such as povidone-iodine solution. [@cdc-rabies-pep] [@cdc-yellow-book-rabies]",
+      "outcome": "supported",
+      "reason": "After a fresh scratch, both references start with immediate soap-and-water cleansing and add virucidal irrigation when available.",
+      "id": "RAB-001-002",
+      "sources": [
+        {
+          "source_id": "cdc-rabies-pep",
+          "passage_sha256": "4f1bbae5ebb77606b9fa38ab414962f9eefb016cf982c36fa343d2cfdb16e5b7"
+        },
+        {
+          "source_id": "cdc-yellow-book-rabies",
+          "passage_sha256": "91dc5a046b52fcb277fdc51797fb6a9835c2605f092bbe87338b9b28fcd0a7d4"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Arrange prompt public health risk assessment. Include species, type and site of exposure, local rabies epidemiology, and whether the animal is available for observation or testing. [@cdc-rabies-screening] [@cdc-yellow-book-rabies]",
+      "outcome": "supported",
+      "reason": "A dog bite abroad and an observed household pet bite may require different decisions. Both prompt gathering of geographic, animal, contact, wound-site and observation information for a public health assessment.",
+      "id": "RAB-003-004",
+      "sources": [
+        {
+          "source_id": "cdc-rabies-screening",
+          "passage_sha256": "4edf148236f375012425960d613bda09d66718eb5058244e960aaa0810156928"
+        },
+        {
+          "source_id": "cdc-rabies-screening",
+          "passage_sha256": "5f7a9a330e68c2494070bee0b0d3f76e1604a123d5b5a21f06a0151a00024d79"
+        },
+        {
+          "source_id": "cdc-yellow-book-rabies",
+          "passage_sha256": "89ae63610bb8436b6c26428de41f3f1552ea41af1cb813254ce99e9d3945b71d"
+        },
+        {
+          "source_id": "cdc-yellow-book-rabies",
+          "passage_sha256": "6e6f2145b3018cc7d4d7e98c3a9966a5b874b6adabc8bbb4918ac5fb6ba2aec3"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Assess immediately for a young child, high-risk animal, severe exposure (multiple bites or head/neck exposure), or direct bat contact unless a bite or scratch is definitively excluded. [@cdc-rabies-screening]",
+      "outcome": "supported",
+      "reason": "A child with an inconspicuous bat exposure gets immediate assessment. Only the direct-bat-contact branch has a definitive exclusion of a bite or scratch. Immediate assessment does not itself mandate transport to an emergency department.",
+      "id": "RAB-005-005",
+      "sources": [
+        {
+          "source_id": "cdc-rabies-screening",
+          "passage_sha256": "9bfefbbc9339353301e703d5789b919e8b564229b835f63ce2dc65a684bef75b"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Decide on rabies biologics from exposure risk and vaccination history, independently of whether the bite needs surgery or antibiotics. [@cdc-rabies-pep] [@cdc-yellow-book-rabies] [@nice-ng184-bites]",
+      "outcome": "supported",
+      "reason": "An uncomplicated exposure still triggers consideration of PEP. A penetrating low-rabies-risk wound still requires injury and infection management. The CDC and NICE decisions can proceed independently.",
+      "id": "RAB-006-006",
+      "sources": [
+        {
+          "source_id": "cdc-rabies-pep",
+          "passage_sha256": "84214cf862ce06ee64cafb2cb8f8b8fdb16857f12f467fd8d0ce9140ce3f422a"
+        },
+        {
+          "source_id": "cdc-rabies-pep",
+          "passage_sha256": "98b5f62e5281e71555d540219730170b0ce5f9d59273e8e4b1efd10d88972aee"
+        },
+        {
+          "source_id": "cdc-rabies-pep",
+          "passage_sha256": "2f442012d93cc30f029f04f17818df0f93507ffe5feaed889a510b98330574f5"
+        },
+        {
+          "source_id": "nice-ng184-bites",
+          "passage_sha256": "84b988cbdde412062f3bbafaa7dd13f3cc91cfcfd3af205bde0650a5c6ff7c5f"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For indicated US PEP in a previously unvaccinated person without signs of rabies, give wound care, HRIG and vaccine, even after delayed presentation. [@cdc-rabies-pep] [@cdc-yellow-book-rabies]",
+      "outcome": "supported",
+      "reason": "For an unvaccinated patient first seen weeks after a qualifying exposure without rabies signs, both CDC sources still advise full PEP.",
+      "id": "RAB-007-007",
+      "sources": [
+        {
+          "source_id": "cdc-rabies-pep",
+          "passage_sha256": "fd63a09d86454f632cf469688601811e82b8a579d2ca077697d14d8c3a2071a8"
+        },
+        {
+          "source_id": "cdc-rabies-pep",
+          "passage_sha256": "19f42d3012b46fc5faf5abace130093ea9538db488508ac8c331f859cb76cd7b"
+        },
+        {
+          "source_id": "cdc-yellow-book-rabies",
+          "passage_sha256": "ea8d884e1488d4d8aa9817e79d20405e5109f9aebac143646966a20633009b0b"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "**Hospital referral.** Refer to hospital for a penetrating wound involving an artery, joint, nerve, muscle, tendon, bone or the central nervous system. [@nice-ng184-bites]",
+      "outcome": "supported",
+      "reason": "A tendon-penetrating bite warrants hospital referral immediately even if the person is afebrile. NICE names each of the structures listed.",
+      "id": "RAB-008-008",
+      "sources": [
+        {
+          "source_id": "nice-ng184-bites",
+          "passage_sha256": "b13998cf4af003bb00489035fe108196ed70f347981fbacf743d948bb888ba17"
+        },
+        {
+          "source_id": "nice-ng184-bites",
+          "passage_sha256": "63b42bd014137020bde735cbec69214dfc02ae22b21547fda0e930b47846b7d4"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Refer to hospital for symptoms or signs suggesting a serious condition, including severe cellulitis, abscess, osteomyelitis, septic arthritis, necrotizing fasciitis or sepsis. [@nice-ng184-bites]",
+      "outcome": "supported",
+      "reason": "Suspected abscess or septic arthritis following a bite meets the hospital threshold on clinical signs. Confirmation is unnecessary and the examples are illustrative.",
+      "id": "RAB-009-009",
+      "sources": [
+        {
+          "source_id": "nice-ng184-bites",
+          "passage_sha256": "2a625f524a0d23a6fb52da953c9c72f19437caa184add50607742ceba6f0cf59"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "**Bacterial infection and prevention.** Treat an infected bite with antibiotics even when the wound does not require hospital referral. [@nice-ng184-bites]",
+      "outcome": "supported",
+      "reason": "Locally infected bites warrant antibiotic treatment even when the patient lacks a hospital referral criterion.",
+      "id": "RAB-010-010",
+      "sources": [
+        {
+          "source_id": "nice-ng184-bites",
+          "passage_sha256": "6a5eb915521c36fa1251df0ab73f7434145766f763ab99bd7e7bfe099911deb8"
+        },
+        {
+          "source_id": "nice-ng184-bites",
+          "passage_sha256": "43480b2344ad56c60fd612fa2e59b47c81cd628477d0108d32f313f45d56bfb1"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For an uninfected cat bite that broke the skin and drew blood, offer prophylaxis. If it broke skin without bleeding, consider prophylaxis when it might be deep. [@nice-ng184-bites]",
+      "outcome": "supported",
+      "reason": "A blood-drawing uninfected cat bite prompts an antibiotic offer. For a nonbleeding skin break, possible depth permits case-by-case prophylaxis.",
+      "id": "RAB-011-012",
+      "sources": [
+        {
+          "source_id": "nice-ng184-bites",
+          "passage_sha256": "8f1b122d03be57f38af0576194eb46c3356f80f7b26a505af159e9012c0fea10"
+        },
+        {
+          "source_id": "nice-ng184-bites",
+          "passage_sha256": "9e47d903cfec6afd0a4fa471947e8a9ec90091c8a8b0970089480b8d44293e60"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For a dog bite that broke skin and drew blood, offer prophylaxis for deep, puncture, crush, significantly damaging, visibly contaminated, or deep structure injuries. [@nice-ng184-bites]",
+      "outcome": "supported",
+      "reason": "In a blood-drawing uninfected dog bite, any qualifying structural penetration, mechanism, significant damage or visible contamination warrants offering prophylaxis.",
+      "id": "RAB-013-013",
+      "sources": [
+        {
+          "source_id": "nice-ng184-bites",
+          "passage_sha256": "e95b14f1f13a5742f415d1c01b4cb4146548689076ee0ff2994261f012b6dc79"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For a dog bite that broke skin and drew blood, consider prophylaxis for a high-risk site or a patient at increased risk of serious infection. [@nice-ng184-bites]",
+      "outcome": "supported",
+      "reason": "An otherwise minor blood-drawing dog bite on the hand prompts consideration of prophylaxis. A high-risk site or vulnerable host alone does not make the offer mandatory.",
+      "id": "RAB-014-014",
+      "sources": [
+        {
+          "source_id": "nice-ng184-bites",
+          "passage_sha256": "fafab2a32c20f03c234e44089529c73cb23e7553724ce09266237090feea62d7"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Saliva introduced by a bite, a scratch that breaks skin, or contact with a mucous membrane can transmit infection. Contact with intact skin differs from saliva contacting an existing abrasion or other broken skin, which can be an exposure even without a fresh bite.",
+      "outcome": "supported",
+      "reason": "If saliva reaches an existing abrasion or mucous membrane, assess an exposure despite the absence of a fresh bite. An intact skin surface alone does not supply this route.",
+      "id": "RAB-016-017",
+      "sources": [
+        {
+          "source_id": "cdc-rabies-screening",
+          "passage_sha256": "5417834be40910b339cfd2766e3e44fbfd175f03443cd64c51bc74807d1b2d57"
+        },
+        {
+          "source_id": "cdc-yellow-book-rabies",
+          "passage_sha256": "3a6ebb076a7fe16768549dfc8b12b192ee896a77a1ab8d93d4d5210fe25aa906"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Ask the patient to show where the teeth or claws landed. A bat may leave an inconspicuous wound. Young children can have difficulty describing the event. Document the date, country, species, circumstances, body site and whether there was direct contact. [@cdc-rabies-screening] [@cdc-yellow-book-rabies]",
+      "outcome": "supported",
+      "reason": "A child unable to describe a bat encounter warrants reconstruction of the site and circumstances. An invisible tooth mark is insufficient to exclude contact.",
+      "id": "RAB-018-021",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-rabies",
+          "passage_sha256": "9dd7a3a2e6baea162065fb082c7cae4355affdd131f0489aabfc61a62932fdeb"
+        },
+        {
+          "source_id": "cdc-yellow-book-rabies",
+          "passage_sha256": "c6d5f60c891a56779e4f26b69dfa8f0ca40f53f9225bb4ff1f7c437b11cbf907"
+        },
+        {
+          "source_id": "cdc-rabies-screening",
+          "passage_sha256": "471f48d46390faee8d939a78dbf343e85c32f9e289278dbfbc2445184022f8bb"
+        },
+        {
+          "source_id": "cdc-yellow-book-rabies",
+          "passage_sha256": "6e6f2145b3018cc7d4d7e98c3a9966a5b874b6adabc8bbb4918ac5fb6ba2aec3"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "A traveler bitten by an apparently healthy dog in a region with endemic canine rabies and a hiker who watched a distant bat leave a cave have different exposure histories. Geography changes the prior probability. A dog's appearance at a single point in time does not settle whether it was shedding virus. Only dogs, cats and ferrets have an established 10-day observation period. An animal of one of these species that remains healthy throughout the 10 days after the exposure was not infectious at the time. [@cdc-yellow-book-rabies]",
+      "outcome": "supported",
+      "reason": "An apparently healthy dog on the day of the bite cannot yet clear the exposure. Ten healthy days establish the source conclusion for dogs, cats and ferrets only.",
+      "id": "RAB-022-026",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-rabies",
+          "passage_sha256": "9a5cf7015435a37b365e29bdd3ef847883720fc86b751d4cf4f620d590946b78"
+        },
+        {
+          "source_id": "cdc-rabies-screening",
+          "passage_sha256": "f6efc1adc1ff63e761628987b5425a06ce679da87392a6c1d9347e7a9f7b60c3"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Public health can coordinate observation or testing where appropriate. Overseas, the animal often cannot be found. After a bite or scratch abroad, give PEP if the mammal is unavailable for observation and its behavior or illness meets the WHO suspected rabid animal definition. [@cdc-yellow-book-rabies] Examples in the WHO definition include unexplained paralysis, excessive salivation, abnormal vocalization, and unprovoked abnormal aggression.",
+      "outcome": "supported",
+      "reason": "If an unavailable mammal scratches a traveler and shows signs meeting the WHO suspected case definition, both direct PEP. The list gives examples, not an exhaustive definition or a rule for all unavailable animals.",
+      "id": "RAB-027-030",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-rabies",
+          "passage_sha256": "e8ab34fd14f189729459f12ae9e33d9584143f8983728fc46a65929c146bf68c"
+        },
+        {
+          "source_id": "cdc-yellow-book-rabies",
+          "passage_sha256": "d588d22d2587be66d06865a2ba80f21bdeadb88e7812bdbe91b51237f1730a81"
+        },
+        {
+          "source_id": "cdc-rabies-screening",
+          "passage_sha256": "4edf148236f375012425960d613bda09d66718eb5058244e960aaa0810156928"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "An unavailable animal with an uncertain history still requires individualized assessment. Prompt assessment and access to prophylaxis matter more than trying to reconstruct the animal's subsequent health from hearsay. [@cdc-yellow-book-rabies] [@cdc-rabies-screening]",
+      "outcome": "supported",
+      "reason": "With an unavailable overseas dog and an uncertain history, the text preserves a public health risk assessment. Uncertainty does not rule out prophylaxis.",
+      "id": "RAB-031-032",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-rabies",
+          "passage_sha256": "fd294f115e24c8406961efa354b977cd3a53be9cb8337949424d071fcd53d2e5"
+        },
+        {
+          "source_id": "cdc-rabies-screening",
+          "passage_sha256": "64862b7e62d28f77e8e9254ddbd3c4b59b5b2835be06a6e3a82bbfaac0d7d8c7"
+        },
+        {
+          "source_id": "cdc-rabies-screening",
+          "passage_sha256": "4edf148236f375012425960d613bda09d66718eb5058244e960aaa0810156928"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Examine the location, depth, contamination and movement or sensation distal to the injury. A small puncture over a joint can involve a deeper structure. Infection may be absent at the first assessment. Severe pain, impaired function or evolving systemic illness changes disposition. Refer to hospital for a penetrating wound involving an artery, joint, nerve, muscle, tendon, bone or the central nervous system. [@nice-ng184-bites] Refer to hospital for symptoms or signs suggesting a serious condition, including severe cellulitis, abscess, osteomyelitis, septic arthritis, necrotizing fasciitis or sepsis. [@nice-ng184-bites]",
+      "outcome": "supported",
+      "reason": "A tiny periarticular puncture with impaired function needs assessment for penetration. Penetration into the joint or signs suggesting serious infection require hospital referral. Severe pain out of proportion or systemic illness warrants reassessment even before a diagnosis is established.",
+      "id": "RAB-033-038",
+      "sources": [
+        {
+          "source_id": "nice-ng184-bites",
+          "passage_sha256": "6bca18827878a3a3687eab82b8aae209853058aa52258ca4ecb2732e9a2d7f22"
+        },
+        {
+          "source_id": "nice-ng184-bites",
+          "passage_sha256": "72ef1d3d754974809b5f89533095d96feda3cc4477d537538bef8c64bf6af6bc"
+        },
+        {
+          "source_id": "nice-ng184-bites",
+          "passage_sha256": "43480b2344ad56c60fd612fa2e59b47c81cd628477d0108d32f313f45d56bfb1"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Review tetanus protection and assess the risk of bloodborne viral infection where relevant. Seek specialist microbiology advice about bites from wild or exotic animals. [@nice-ng184-bites]",
+      "outcome": "supported",
+      "reason": "A wild-animal bite prompts microbiology advice as well as tetanus and, when relevant, bloodborne virus assessment.",
+      "id": "RAB-039-040",
+      "sources": [
+        {
+          "source_id": "nice-ng184-bites",
+          "passage_sha256": "84b988cbdde412062f3bbafaa7dd13f3cc91cfcfd3af205bde0650a5c6ff7c5f"
+        },
+        {
+          "source_id": "nice-ng184-bites",
+          "passage_sha256": "e6aa6734e1c0686e175290b90ff62c3c5cffb5df53ca6bd6a0c428af1aefada0"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Initial gentle irrigation and attention to urgent tissue injury can proceed while a colleague contacts public health and identifies where vaccine and immune globulin are available. [@nice-ng184-bites] [@cdc-rabies-pep] [@cdc-yellow-book-rabies]",
+      "outcome": "supported",
+      "reason": "Two clinicians can manage injury and irrigate while arranging a rabies assessment and supplies. Both wound care and time-sensitive assessment are supported.",
+      "id": "RAB-041-041",
+      "sources": [
+        {
+          "source_id": "cdc-rabies-pep",
+          "passage_sha256": "84214cf862ce06ee64cafb2cb8f8b8fdb16857f12f467fd8d0ce9140ce3f422a"
+        },
+        {
+          "source_id": "cdc-rabies-pep",
+          "passage_sha256": "512f3fcb5c6c6d1eca11cd9cf5051fc85aac62d3cbf929b91f8d79d2c2db7eeb"
+        },
+        {
+          "source_id": "nice-ng184-bites",
+          "passage_sha256": "dbdc2ee6313b3298b5bd46923d15d49bc7fb07df1adb66a6f220dd6fff82de57"
+        },
+        {
+          "source_id": "cdc-yellow-book-rabies",
+          "passage_sha256": "7498712c9c99c0e48af6a231cc3dd4cdab326eccda464f798b9b0b285aaf5c88"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "If feasible, delay suturing an unvaccinated traveler’s bite wound for a few days. If closure is necessary for bleeding, function or cosmesis, infiltrate indicated immune globulin into all exposed tissues before closure. [@cdc-yellow-book-rabies]",
+      "outcome": "supported",
+      "reason": "An unvaccinated traveler whose wound must be closed for bleeding receives indicated RIG into exposed tissue before closure. Delayed suturing remains feasible in other cases. CDC US guidance also calls for a shared closure decision.",
+      "id": "RAB-042-043",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-rabies",
+          "passage_sha256": "331eefd6e7018be20dfe2530bc4f79bb659e4d000e7bafb78288830760f981ce"
+        },
+        {
+          "source_id": "cdc-rabies-pep",
+          "passage_sha256": "9d44cc703bee30d66c196083ebfabfc795578502c8eecbe07e85303f43008a08"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "The question about closure concerns both tissue function and the opportunity to place indicated antibody at the wound. A clean-looking wound in a person at risk still needs rabies assessment. Conversely, a wound that poses little rabies risk may still need structural repair, tetanus prophylaxis or antibiotics. [@cdc-yellow-book-rabies] [@nice-ng184-bites]",
+      "outcome": "supported",
+      "reason": "A clean wound can still require rabies assessment, while injury or infection after a low-risk exposure can require treatment independently.",
+      "id": "RAB-044-046",
+      "sources": [
+        {
+          "source_id": "cdc-rabies-pep",
+          "passage_sha256": "98b5f62e5281e71555d540219730170b0ce5f9d59273e8e4b1efd10d88972aee"
+        },
+        {
+          "source_id": "nice-ng184-bites",
+          "passage_sha256": "84b988cbdde412062f3bbafaa7dd13f3cc91cfcfd3af205bde0650a5c6ff7c5f"
+        },
+        {
+          "source_id": "cdc-rabies-pep",
+          "passage_sha256": "84214cf862ce06ee64cafb2cb8f8b8fdb16857f12f467fd8d0ce9140ce3f422a"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "The US regimen below uses ACIP guidance. For indicated US post-exposure prophylaxis in a previously unvaccinated person without signs of rabies, provide wound care, human rabies immune globulin (HRIG) and rabies vaccine, even after a delayed presentation. [@cdc-rabies-pep] [@cdc-yellow-book-rabies]",
+      "outcome": "supported",
+      "reason": "ACIP's US pathway gives wound care, HRIG and vaccine after an indicated exposure in an unvaccinated person without signs consistent with rabies regardless of delay from the bite.",
+      "id": "RAB-049-050",
+      "sources": [
+        {
+          "source_id": "cdc-rabies-pep",
+          "passage_sha256": "864b555a641791083abec191e529d4b8bb705a432a6deb21aba8650d3cd41862"
+        },
+        {
+          "source_id": "cdc-rabies-pep",
+          "passage_sha256": "19f42d3012b46fc5faf5abace130093ea9538db488508ac8c331f859cb76cd7b"
+        },
+        {
+          "source_id": "cdc-yellow-book-rabies",
+          "passage_sha256": "ea8d884e1488d4d8aa9817e79d20405e5109f9aebac143646966a20633009b0b"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For an immunocompetent, previously unvaccinated person, give HDCV or PCECV 1.0 mL IM on days 0, 3, 7 and 14. Day 0 is the first vaccine dose. Use the deltoid; children may receive it in the anterolateral thigh. Avoid the gluteal area. [@cdc-rabies-pep] [@cdc-yellow-book-rabies] [@cdc-rabies-biologics]",
+      "outcome": "supported",
+      "reason": "A healthy unvaccinated child starts with 1.0 mL IM on the first vaccine day, then days 3, 7 and 14. The deltoid or pediatric anterolateral thigh is appropriate and the buttock is excluded.",
+      "id": "RAB-051-054",
+      "sources": [
+        {
+          "source_id": "cdc-rabies-pep",
+          "passage_sha256": "5db3747324ce3f21568d997cb431c191f63ffff803388e79c44d9791e285b5c1"
+        },
+        {
+          "source_id": "cdc-yellow-book-rabies",
+          "passage_sha256": "a4e1f414b88cccd6e3f331973990b56aafefdba0c8e8813ad3b4b10d538adc20"
+        },
+        {
+          "source_id": "cdc-yellow-book-rabies",
+          "passage_sha256": "9a83aa4de982ac497c4667f72e9a3aeb5107b2eb882bea0c838ce9e7053e06d7"
+        },
+        {
+          "source_id": "cdc-rabies-biologics",
+          "passage_sha256": "5ad5dbe7ac3b23fe537167e4f9cfe752dce92c4ea896a5804f1dc9f21d1e21e4"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Previously unvaccinated immunocompromised patients receive HRIG and a five-dose vaccine course on days 0, 3, 7, 14 and 28. After the course, check rabies virus neutralizing antibodies with public health assistance. [@cdc-rabies-pep] [@cdc-yellow-book-rabies]",
+      "outcome": "supported",
+      "reason": "For a previously unvaccinated immunosuppressed patient, both sources support HRIG, the additional day-28 vaccine dose and assessment of neutralizing antibody after the course with public health guidance.",
+      "id": "RAB-055-056",
+      "sources": [
+        {
+          "source_id": "cdc-rabies-pep",
+          "passage_sha256": "f260db8c2e88712a4c279d3b2c531461e92ddfe759fb8c050f553e7a661f3baf"
+        },
+        {
+          "source_id": "cdc-rabies-pep",
+          "passage_sha256": "7681c9ed4508497b5dc8236abc589a87710edb2bdac2f881f51889234d1e0882"
+        },
+        {
+          "source_id": "cdc-yellow-book-rabies",
+          "passage_sha256": "6b1ed44a62de3da1d074576501f70ced483ade94fb126816a92304cad0db3c94"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Pregnancy is not a contraindication to rabies PEP. Infants and children are eligible. [@cdc-rabies-pep]",
+      "outcome": "supported",
+      "reason": "Neither pregnancy nor infancy prevents indicated PEP, so an exposed pregnant traveler or infant can receive it.",
+      "id": "RAB-057-058",
+      "sources": [
+        {
+          "source_id": "cdc-rabies-pep",
+          "passage_sha256": "d7e2149b6006ea5bead95db25be6135fe512f11fde01de69057bc973cb7bf93e"
+        },
+        {
+          "source_id": "cdc-yellow-book-rabies",
+          "passage_sha256": "cd6e62ad85d527467da68c6ae939db384dbf863bfef2171d8afc6c8c7745e347"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Previous vaccination and immune compromise should both be elicited. When they overlap or documentation is uncertain, involve public health in choosing the regimen and post-vaccination testing. [@cdc-rabies-pep] [@cdc-yellow-book-rabies]",
+      "outcome": "supported",
+      "reason": "A previously vaccinated immunocompromised patient falls under overlapping statements. The US prior-vaccination table excludes RIG while its immunocompromise paragraph includes it. The Yellow Book also excludes RIG for previous vaccination. The chapter directs expert individualization and does not select one statement as universally controlling.",
+      "id": "RAB-059-060",
+      "sources": [
+        {
+          "source_id": "cdc-rabies-pep",
+          "passage_sha256": "0e1d119813d228817955033e7733d1e1355e8dafe198918efe72df3fc3238001"
+        },
+        {
+          "source_id": "cdc-rabies-pep",
+          "passage_sha256": "f260db8c2e88712a4c279d3b2c531461e92ddfe759fb8c050f553e7a661f3baf"
+        },
+        {
+          "source_id": "cdc-rabies-pep",
+          "passage_sha256": "6f2fad35ee2b892a515182459a07f2bd01c48ac768dbfd8c24a7555e809e340e"
+        },
+        {
+          "source_id": "cdc-yellow-book-rabies",
+          "passage_sha256": "4a03b4a914732391d0c234b2c71a3f44f8fedc11694b91eb72a65364c063e85b"
+        },
+        {
+          "source_id": "cdc-yellow-book-rabies",
+          "passage_sha256": "5c83eeef33c9b476c2fa440a8da94ab8b295634fd56630d0187139c7256905c0"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For an immunocompetent person after a qualifying previous vaccination series, give vaccine on days 0 and 3 with no HRIG. Verify the vaccine and course, and use public health consultation if vaccination history or immune response is uncertain. [@cdc-rabies-pep] [@cdc-yellow-book-rabies]",
+      "outcome": "supported",
+      "reason": "With a documented qualifying course and intact immunity, give two vaccine doses on days 0 and 3, omitting HRIG. Uncertain history warrants verification and public health advice.",
+      "id": "RAB-061-062",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-rabies",
+          "passage_sha256": "b90ef8995e3c4f45c5e2f01c064373d1a6996a0760554a1d5cad6eb1ff4b79e0"
+        },
+        {
+          "source_id": "cdc-rabies-pep",
+          "passage_sha256": "f22dba834fb8e3c1847c4c2e863a77a0ae0c98c17c7fe3f6cbe94f4b616c3ba8"
+        },
+        {
+          "source_id": "cdc-yellow-book-rabies",
+          "passage_sha256": "5c83eeef33c9b476c2fa440a8da94ab8b295634fd56630d0187139c7256905c0"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Under the Yellow Book table, previous vaccination means PrEP or PEP with human diploid cell vaccine (HDCV) or purified chick embryo cell vaccine (PCEC), or another rabies vaccine with a documented positive neutralizing antibody response to that vaccination. Record the dates, product, route, previous course, immune status and any relevant titer. The Yellow Book requires full PEP including RIG for an exposure more than 3 years after the initial two-dose pre-exposure series if there has been no intervening titer or booster. A remembered single pretravel injection is insufficient to assume the patient qualifies for the previously vaccinated schedule.",
+      "outcome": "supported",
+      "reason": "An immunocompetent person bitten four years after only the initial two-dose PrEP series, with neither intervening titer nor booster, needs full PEP. The table separately defines eligible products and qualifying titers for other vaccines. A single remembered injection does not establish a course.",
+      "id": "RAB-063-066",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-rabies",
+          "passage_sha256": "e0a2012a63c263766c6b4fcc18aed36d397ca37bff813ee0ddb35a5946c467fc"
+        },
+        {
+          "source_id": "cdc-yellow-book-rabies",
+          "passage_sha256": "954dc9324ee17f2b4144c51de498fb05a89e58d31d4fc7dab629d10810062338"
+        },
+        {
+          "source_id": "cdc-yellow-book-rabies",
+          "passage_sha256": "573377d74eaed36b7375498a47273b3d2a18a8f3a1b1efedb1c861b2f1f28800"
+        },
+        {
+          "source_id": "cdc-yellow-book-rabies",
+          "passage_sha256": "4db563d31569700b32b5d2f1268d29f784f412cfb6081b9d0430dec9ef9e33ec"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For substantial deviations from the PEP schedule, assess the immune response with serologic testing 7 to 14 days after the final vaccine dose. [@cdc-yellow-book-rabies]",
+      "outcome": "supported",
+      "reason": "A substantial PEP schedule deviation prompts serology 7–14 days after the final dose. The table permits resumption for a delay of a few days.",
+      "id": "RAB-067-067",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-rabies",
+          "passage_sha256": "bc9c71feace4f9249760276f7d7465dbbd2550e2e3ad4005b96c1038076f7cce"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For interrupted courses in travelers, seek expert advice about the schedule, including HRIG timing. Clarify the product and dates with public health when pre-exposure booster or titer requirements are uncertain. [@cdc-yellow-book-rabies] [@cdc-rabies-pep]",
+      "outcome": "supported",
+      "reason": "For a traveler whose course was interrupted or HRIG timing deviated, the Yellow Book calls for expert consultation. Uncertain prior boosting or titers need clarification to select the appropriate course.",
+      "id": "RAB-068-069",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-rabies",
+          "passage_sha256": "4337de4aecdff93006f9d6cfe3f740790e7a8ce159c823bd60a6ded05f3612de"
+        },
+        {
+          "source_id": "cdc-yellow-book-rabies",
+          "passage_sha256": "e55784378106103d6ea5a64668471ede12ac17e69df716e9ddbdbecfa2f89445"
+        },
+        {
+          "source_id": "cdc-yellow-book-rabies",
+          "passage_sha256": "5c83eeef33c9b476c2fa440a8da94ab8b295634fd56630d0187139c7256905c0"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "If indicated immune globulin is unavailable, start modern cell-culture vaccine promptly. Give immune globulin through day 7 after the first vaccine dose. Do not administer it later. [@cdc-yellow-book-rabies]",
+      "outcome": "supported",
+      "reason": "If only vaccine is available on day 0, start it then. Add indicated RIG through day 7 inclusive from that dose and withhold after day 7.",
+      "id": "RAB-070-072",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-rabies",
+          "passage_sha256": "551b3570bffc1871119e3571965a6dd046a47f033465aefed2b83e24e37533cf"
+        },
+        {
+          "source_id": "cdc-yellow-book-rabies",
+          "passage_sha256": "ab33f9ed4bc4cc48e2b0c41e317c2c16a65c50b0839361da390834050730da99"
+        },
+        {
+          "source_id": "cdc-rabies-pep",
+          "passage_sha256": "2af8c7dd1e70cf98b31fde267fe74ed0c819b5ae15f6d110e2d0e766363cfbf8"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Distinguish the time since the bite from the time since the first vaccine dose. A patient presenting late after a bite who has never started vaccination and a patient arriving late for immune globulin after already beginning the vaccine series need different decisions. Waiting to assemble all supplies can unnecessarily delay the active immunization that is available now. [@cdc-yellow-book-rabies] [@cdc-rabies-pep]",
+      "outcome": "supported",
+      "reason": "A late first presentation after the bite still qualifies for full prophylaxis, whereas someone presenting eight days after starting vaccine has passed the HRIG window. The two instructions use different clocks.",
+      "id": "RAB-073-075",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-rabies",
+          "passage_sha256": "ea8d884e1488d4d8aa9817e79d20405e5109f9aebac143646966a20633009b0b"
+        },
+        {
+          "source_id": "cdc-rabies-pep",
+          "passage_sha256": "2af8c7dd1e70cf98b31fde267fe74ed0c819b5ae15f6d110e2d0e766363cfbf8"
+        },
+        {
+          "source_id": "cdc-rabies-pep",
+          "passage_sha256": "19f42d3012b46fc5faf5abace130093ea9538db488508ac8c331f859cb76cd7b"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "The US HRIG dose is 20 IU/kg once for all ages. Infiltrate as much of the calculated dose into and around the wounds as anatomically feasible. Give the remainder IM at a site distant from vaccine. [@cdc-rabies-pep] [@cdc-yellow-book-rabies] [@cdc-rabies-biologics]",
+      "outcome": "supported",
+      "reason": "For an adult or child receiving an initial US HRIG dose, use 20 IU/kg once, put as much as feasible around the wounds, and give the remaining volume IM distant from vaccine. The following paragraph treats corrective dosing separately.",
+      "id": "RAB-076-078",
+      "sources": [
+        {
+          "source_id": "cdc-rabies-biologics",
+          "passage_sha256": "30c10234957836ff0fcbf1953c69937a6c2b9e58f6c37706083f6ec9efa643ee"
+        },
+        {
+          "source_id": "cdc-rabies-pep",
+          "passage_sha256": "412b4538b28df8ad75cd9890d5c3a09f089ff669ac3c31ad2ef1ff9d64db44e7"
+        },
+        {
+          "source_id": "cdc-yellow-book-rabies",
+          "passage_sha256": "498c0275e5efcd2aa2311dc58d223c3909b5f1eddb089a06177e8af9d3729008"
+        },
+        {
+          "source_id": "cdc-rabies-pep",
+          "passage_sha256": "23483ec21a00ced16ce1e70fdad2a6f9ac5d042036ed7d2225c9b11d4f19c97a"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For a finger or toe wound, use clinical judgment to limit local volume and avoid ischemia from swelling. Ensure all wounds receive attention without exceeding the calculated total HRIG dose. [@cdc-rabies-biologics] [@cdc-yellow-book-rabies]",
+      "outcome": "supported",
+      "reason": "A small distal digit may accommodate only part of the dose without ischemia. Limiting local volume and allocating the remaining dose protects the digit and preserves the indication.",
+      "id": "RAB-079-080",
+      "sources": [
+        {
+          "source_id": "cdc-rabies-biologics",
+          "passage_sha256": "a57aac5af37f22540cd15465c5c8d6b58d6062372d4f2a9d03884197d1f87dc6"
+        },
+        {
+          "source_id": "cdc-yellow-book-rabies",
+          "passage_sha256": "3d06c1af9870efa09691288d4cc21d9e1f00cdfc02f46869492ed76ffbb26b52"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "When the calculated volume is too small to infiltrate multiple wounds, the biologics guide provides product-specific dilution instructions. Confirm the exact preparation and concentration first: products with similar names may require different diluents.",
+      "outcome": "supported",
+      "reason": "When several wounds exceed available volume, the clinician checks the actual preparation. The table specifies saline for HyperRab S/D and D5W for HyperRab 300 IU/mL, despite their similar names.",
+      "id": "RAB-081-082",
+      "sources": [
+        {
+          "source_id": "cdc-rabies-biologics",
+          "passage_sha256": "0c7ceef8aa913d349a933bba89858ac09ff0bb114214fc3ea9d6d319033a507b"
+        },
+        {
+          "source_id": "cdc-rabies-biologics",
+          "passage_sha256": "7cc689ac7c9234359b6ea96ac36f1925981014437ff3df57cb0930b1af313e20"
+        },
+        {
+          "source_id": "cdc-yellow-book-rabies",
+          "passage_sha256": "e36d3e2e80e34b92a91ed579dd0151a3765e460cd6bbcb7b394bfb5e71695635"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Use separate syringes and separate anatomical sites for HRIG and the first vaccine dose. The standard initial HRIG dose applies to correctly administered prophylaxis. Use CDC’s specific correction for the administration error.",
+      "outcome": "supported",
+      "reason": "On initial administration HRIG and vaccine require separate syringes and sites. An error triggers its specific correction and is distinct from simply repeating the initial dose.",
+      "id": "RAB-083-085",
+      "sources": [
+        {
+          "source_id": "cdc-rabies-pep",
+          "passage_sha256": "dd1e3433441a97024a6a082ec481e23d7068c1ce2a44f501711342be1e4108aa"
+        },
+        {
+          "source_id": "cdc-rabies-pep",
+          "passage_sha256": "e76d336e95920c606cf1233da4543c51005a24807fe521dcc6101983a5fc1faf"
+        },
+        {
+          "source_id": "cdc-rabies-pep",
+          "passage_sha256": "577b87065180db3fe80fe3a0b1f82765f37a554bc5f9e4d97747a982395bf0a3"
+        },
+        {
+          "source_id": "cdc-rabies-pep",
+          "passage_sha256": "fc1e62e4a18d437f46f97b644a389f8ac79013f11afef9309e5d58e01d16ef06"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Use CDC’s specific correction for the administration error. For travelers with a scheduling deviation, including an HRIG timing deviation, the Yellow Book advises expert consultation. [@cdc-yellow-book-rabies] CDC’s US PEP calculator addresses deviations from the vaccine schedule. For a wrong injection site or missed wound infiltration, use the common-errors section of CDC’s Rabies Post-exposure Prophylaxis Guidance. [@cdc-rabies-biologics] [@cdc-rabies-pep]",
+      "outcome": "supported",
+      "reason": "A traveler with delayed HRIG is directed to expert consultation. The US calculator evaluates vaccine schedule deviations and can help determine need for consultation. A misplaced injection or missed infiltration is covered in the US PEP Guidance common-errors section. These statements describe available guidance in context without making the calculator the exclusive authority or forbidding consultation for administration errors.",
+      "id": "RAB-085-088",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-rabies",
+          "passage_sha256": "4337de4aecdff93006f9d6cfe3f740790e7a8ce159c823bd60a6ded05f3612de"
+        },
+        {
+          "source_id": "cdc-rabies-pep",
+          "passage_sha256": "8a55254983f3a6da21d3a5b27c02a28cdfaa5cafd71e579efa91fa90e051da8f"
+        },
+        {
+          "source_id": "cdc-rabies-pep",
+          "passage_sha256": "131cc04700a12859f5909190b1fb6b47bb9e8624d8aabcbee68d96ace1eb8a34"
+        },
+        {
+          "source_id": "cdc-rabies-biologics",
+          "passage_sha256": "d183405f6735e485e7e8109a47a0cd1629d79b721573deb819e23bdc6f7b3112"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "When a wound was insufficiently infiltrated, CDC permits corrective local HRIG if cumulative dosing does not exceed 40 IU/kg.",
+      "outcome": "supported",
+      "reason": "After inadequate infiltration of a wound despite a systemic dose, the US common-errors instruction permits additional local HRIG, limited to 40 IU/kg in total. It does not require redosing everyone.",
+      "id": "RAB-089-089",
+      "sources": [
+        {
+          "source_id": "cdc-rabies-pep",
+          "passage_sha256": "cc510760b0907942ac935d98590804c1090530bb9103a7238c5cda216f217d3a"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "When a wound was insufficiently infiltrated, CDC permits corrective local HRIG if cumulative dosing does not exceed 40 IU/kg. If HRIG and the first vaccine dose were given together at the same site, repeat the vaccine at a distant site. Corrective HRIG may also be needed. Use clinical judgment and keep the total HRIG dose within the same ceiling.",
+      "outcome": "supported",
+      "reason": "If the first vaccine and HRIG share a site, repeat vaccine at a distant site. The additional HRIG is discretionary and subject to the cumulative 40 IU/kg ceiling. The preceding sentence supplies the numerical referent.",
+      "id": "RAB-089-092",
+      "sources": [
+        {
+          "source_id": "cdc-rabies-pep",
+          "passage_sha256": "79f8d1b6573efe23f95d3d7743e5c78b2e70111f1129bfbb06578a11f76b84b4"
+        },
+        {
+          "source_id": "cdc-rabies-pep",
+          "passage_sha256": "577b87065180db3fe80fe3a0b1f82765f37a554bc5f9e4d97747a982395bf0a3"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "In a four-dose series, CDC permits subsequent vaccine doses at the site where HRIG was previously administered. [@cdc-rabies-pep]",
+      "outcome": "supported",
+      "reason": "A later dose in the four-dose course may use a site previously used for HRIG. The same-site prohibition applies to the first vaccine dose.",
+      "id": "RAB-093-093",
+      "sources": [
+        {
+          "source_id": "cdc-rabies-pep",
+          "passage_sha256": "f13707eb49c9f90b8de31694947decbd445c69f0e41abbaa2ada9a84229fabc7"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "If the bite has healed but the site is remembered or a scar is visible, infiltrate the indicated amount in that area.",
+      "outcome": "supported",
+      "reason": "An unvaccinated person whose old bite is healed can receive indicated local infiltration in the recalled or scarred area.",
+      "id": "RAB-094-094",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-rabies",
+          "passage_sha256": "cc2ab82937c094f2b710cd873537e60cd8c7862ffda89ef04d1bea15a659c5d5"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "When no wound can be identified, CDC still advises HRIG for a qualifying unvaccinated person with administration distant from vaccine. [@cdc-yellow-book-rabies] [@cdc-rabies-biologics] [@cdc-rabies-pep]",
+      "outcome": "supported",
+      "reason": "An otherwise qualifying unvaccinated patient with no identifiable wound still receives HRIG distant from the vaccine. Inability to find a wound does not remove the indication.",
+      "id": "RAB-095-095",
+      "sources": [
+        {
+          "source_id": "cdc-rabies-pep",
+          "passage_sha256": "d6fbed895de7468010ac4fe77f05485bfc0bde6d40731ed74fcf7e49414b347a"
+        },
+        {
+          "source_id": "cdc-rabies-biologics",
+          "passage_sha256": "a91206bc81a67cacf58c4d291fba8dc63afb55fdc572189999f251342149fcca"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "NICE recommends prophylactic antibiotics for a cat bite that breaks skin and draws blood. If the skin is broken without blood, consider prophylaxis when the wound could be deep. [@nice-ng184-bites]",
+      "outcome": "supported",
+      "reason": "A nonbleeding cat puncture that may be deep leaves room for judgment. A cat bite breaking skin and drawing blood warrants the offer.",
+      "id": "RAB-096-097",
+      "sources": [
+        {
+          "source_id": "nice-ng184-bites",
+          "passage_sha256": "8f1b122d03be57f38af0576194eb46c3356f80f7b26a505af159e9012c0fea10"
+        },
+        {
+          "source_id": "nice-ng184-bites",
+          "passage_sha256": "9e47d903cfec6afd0a4fa471947e8a9ec90091c8a8b0970089480b8d44293e60"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For a blood-drawing dog bite, offer antibiotic prophylaxis for deep, puncture, crush or significantly damaging injuries, deep structure penetration, or visible contamination. Consider prophylaxis for a high-risk site or vulnerable host. [@nice-ng184-bites] A hand wound and an uncomplicated superficial injury on a well-perfused limb have different risks. NICE emphasizes diabetes, immunosuppression, asplenia and decompensated liver disease when considering susceptibility to serious infection.",
+      "outcome": "supported",
+      "reason": "For blood-drawing dog bites, deep injury or visible contamination leads to an antibiotic offer. Site or relevant host vulnerability alone prompts consideration. The second sentence continues the preceding dog-bite condition.",
+      "id": "RAB-099-102",
+      "sources": [
+        {
+          "source_id": "nice-ng184-bites",
+          "passage_sha256": "e95b14f1f13a5742f415d1c01b4cb4146548689076ee0ff2994261f012b6dc79"
+        },
+        {
+          "source_id": "nice-ng184-bites",
+          "passage_sha256": "fafab2a32c20f03c234e44089529c73cb23e7553724ce09266237090feea62d7"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Treat an infected bite with antibiotics. Reassess for new symptoms or signs of infection, rapid or significant worsening, failure to start improving within 24 to 48 hours of starting treatment, systemic illness, or severe pain out of proportion to the infection. [@nice-ng184-bites]",
+      "outcome": "supported",
+      "reason": "An infected bite receives an antibiotic. A patient worsening rapidly before 24 hours or with systemic illness or disproportionate severe pain warrants reassessment immediately, while failure to begin improving is judged at 24–48 hours after treatment starts.",
+      "id": "RAB-103-104",
+      "sources": [
+        {
+          "source_id": "nice-ng184-bites",
+          "passage_sha256": "6a5eb915521c36fa1251df0ab73f7434145766f763ab99bd7e7bfe099911deb8"
+        },
+        {
+          "source_id": "nice-ng184-bites",
+          "passage_sha256": "72ef1d3d754974809b5f89533095d96feda3cc4477d537538bef8c64bf6af6bc"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Prophylaxis addresses a fresh wound at risk of bacterial infection. A patient returning with spreading inflammation, fever or discharge requires assessment for established infection and deeper spread. When a bite wound is discharging, swab the discharge for microbiologic testing, whether or not it is purulent. Review antibiotic choice when results are available and narrow therapy if a change is needed and feasible. [@nice-ng184-bites]",
+      "outcome": "supported",
+      "reason": "A returning patient with nonpurulent discharge warrants a swab and assessment for infection. Review antibiotic choice when results return, using a narrow-spectrum agent if a change is necessary and possible. Symptoms suggesting deep spread change disposition.",
+      "id": "RAB-105-108",
+      "sources": [
+        {
+          "source_id": "nice-ng184-bites",
+          "passage_sha256": "381a2a2a48f8ad7ae1756c368fa4129a33aa93a7068bd6dc218736684b955d38"
+        },
+        {
+          "source_id": "nice-ng184-bites",
+          "passage_sha256": "6a5eb915521c36fa1251df0ab73f7434145766f763ab99bd7e7bfe099911deb8"
+        },
+        {
+          "source_id": "nice-ng184-bites",
+          "passage_sha256": "465d0fcde7eede7406faff1c4340945f87787121b3b11b597ec1626a71518073"
+        },
+        {
+          "source_id": "nice-ng184-bites",
+          "passage_sha256": "2a625f524a0d23a6fb52da953c9c72f19437caa184add50607742ceba6f0cf59"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "In addition to mandatory hospital referral criteria, NICE advises considering referral or specialist advice for systemic illness, infection developing after prophylaxis, lymphangitis, a pre-existing condition increasing serious infection risk, inability to take oral antibiotics, infection failing oral therapy, or a bite in an area with poor circulation. [@nice-ng184-bites]",
+      "outcome": "supported",
+      "reason": "Lymphangitis or poor local circulation supports considering specialist advice or referral, while possible sepsis warrants hospital referral. Every listed discretionary trigger is present in NICE 1.1.20, and the introductory phrase preserves the distinction.",
+      "id": "RAB-109-109",
+      "sources": [
+        {
+          "source_id": "nice-ng184-bites",
+          "passage_sha256": "43480b2344ad56c60fd612fa2e59b47c81cd628477d0108d32f313f45d56bfb1"
+        },
+        {
+          "source_id": "nice-ng184-bites",
+          "passage_sha256": "b7fefd0ee2c545b0fbfa39438433a1f952d9736230fe5b9b7e9f1902dbd12a14"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "If oral antibiotics cannot be taken, explore with the specialist whether a locally available parenteral regimen at home or in the community is appropriate. On a remote trip that depends on local access, assessment and follow-up. [@nice-ng184-bites]",
+      "outcome": "supported",
+      "reason": "Inability to take oral therapy prompts a discussion with a specialist of feasible local parenteral options. The text preserves the option of hospital care where remote administration and follow-up are impracticable.",
+      "id": "RAB-110-111",
+      "sources": [
+        {
+          "source_id": "nice-ng184-bites",
+          "passage_sha256": "0423340b0ccb0dc748b53a1fec6aede85f94251b7335afd0a0fd8e1c246e6937"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Rabies is a progressive encephalomyelitis that is nearly always fatal after clinical illness develops. A traveler can be ill from the bite wound or another condition and still need PEP. The relevant distinction is whether signs consistent with rabies have appeared. [@cdc-rabies-pep]",
+      "outcome": "supported",
+      "reason": "Wound infection with fever alone does not make an otherwise appropriate candidate ineligible for PEP. Signs consistent with clinical rabies change the pathway.",
+      "id": "RAB-112-114",
+      "sources": [
+        {
+          "source_id": "cdc-rabies-pep",
+          "passage_sha256": "19f42d3012b46fc5faf5abace130093ea9538db488508ac8c331f859cb76cd7b"
+        },
+        {
+          "source_id": "cdc-yellow-book-rabies",
+          "passage_sha256": "ebd4a5ce0c7964bd4f1dfe12c93f422aed3a01c13598c77ff42e4fa9204ac4aa"
+        },
+        {
+          "source_id": "cdc-yellow-book-rabies",
+          "passage_sha256": "bea82415767b9ed4e0eb2428158451401c3cdee3446880745de946a438b08f7c"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Clinical rabies may present as acute encephalitis with hydrophobia or aerophobia, or as a paralytic illness. Pain or tingling at the old bite site can be a clue. Suspected symptomatic rabies needs urgent specialist and public health evaluation. [@cdc-yellow-book-rabies] A febrile traveler with rapidly progressive weakness or encephalopathy and an exposure history needs evaluation for rabies and other treatable neurologic conditions. A vaccine schedule alone cannot manage clinical rabies.",
+      "outcome": "supported",
+      "reason": "After a plausible exposure, acute encephalitis or rapidly progressive paralysis warrants urgent specialist assessment, public health involvement and consideration of alternatives. Local paresthesia and hydrophobia or aerophobia are clues. PEP alone does not treat symptomatic disease.",
+      "id": "RAB-115-119",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-rabies",
+          "passage_sha256": "db09e3bc18e340e6eb6153bc0f571ab0f27ac957cdbff07f8389ecc8d586ba8d"
+        },
+        {
+          "source_id": "cdc-yellow-book-rabies",
+          "passage_sha256": "7c182dad0451bb4539757370520f4904ddab0b5f17e1a46a3c10d1bab3bee4fc"
+        },
+        {
+          "source_id": "cdc-yellow-book-rabies",
+          "passage_sha256": "240ad83595755517a6e0798262083632ef21c387b36d218237ba71d8dafa148c"
+        },
+        {
+          "source_id": "cdc-yellow-book-rabies",
+          "passage_sha256": "721332f12b77617cdb85e7a0a7e09b0041d3dc75aaef210d0b9b4a409dc7fac2"
+        },
+        {
+          "source_id": "cdc-yellow-book-rabies",
+          "passage_sha256": "5aa763da381749a43494b9cf578ef4e49811cf588abc02eec0a339843aeb4c20"
+        },
+        {
+          "source_id": "cdc-yellow-book-rabies",
+          "passage_sha256": "24b15ab8c3188208f6dec8612280e679f25de8f25649c27e0223ca05006273cb"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Before a remote journey, discuss contact with animals, access to wound care and biologics, the role of pre-exposure vaccination and how to reach public health advice. Previous vaccination still requires assessment and additional vaccination after a qualifying exposure. [@cdc-yellow-book-rabies] [@cdc-rabies-pep] [@cdc-rabies-screening]",
+      "outcome": "supported",
+      "reason": "A remote traveler needs to plan for access to care. Prior PrEP simplifies post-exposure vaccination but still requires assessment and, after a qualifying exposure, further vaccine.",
+      "id": "RAB-120-121",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-rabies",
+          "passage_sha256": "251ddce9da3d06f52d41530db38fc08d77c5c3a2f2fdacec0e89d298a53ec904"
+        },
+        {
+          "source_id": "cdc-yellow-book-rabies",
+          "passage_sha256": "777f1e5a532a1a19733cfe4f80069cc4bf42e431b6b168143b0ebddcb02877c8"
+        },
+        {
+          "source_id": "cdc-yellow-book-rabies",
+          "passage_sha256": "1d30598fecb99d32f89942835c064cce835390fd9faa7f73acfd444574df75c3"
+        },
+        {
+          "source_id": "cdc-rabies-screening",
+          "passage_sha256": "4edf148236f375012425960d613bda09d66718eb5058244e960aaa0810156928"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Give the traveler a record of the exposure, wound locations, animal observations, biologic names, dates, doses, routes and sites and a plan for the next scheduled visit. This is particularly important when care spans health systems. For an overseas PEP course, consult public health about the product, route and completion. A completed WHO-recognized regimen generally needs no further treatment; an incomplete or unrecognized course can require titers or additional doses. [@cdc-rabies-pep] [@cdc-yellow-book-rabies] Comparing records with the issuing country's schedule and US guidance is more reliable than inferring protection from the number of injections alone. [@cdc-yellow-book-rabies] [@cdc-rabies-pep]",
+      "outcome": "supported",
+      "reason": "A returning traveler with a complete WHO-recognized course generally needs no further therapy. For an incomplete or unfamiliar regimen, document product, administration and schedule and consult public health about testing or extra doses. Product and regimen records can change this decision even when counts match.",
+      "id": "RAB-122-126",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-rabies",
+          "passage_sha256": "ad4d9da7a915eb7170cbd74c39d093cbb40df3ae850101f95061e4ef0a8d0158"
+        },
+        {
+          "source_id": "cdc-rabies-pep",
+          "passage_sha256": "7fe9ea346859a838f55e54f8fef866110fb11734d7ff556e0d8fb2db82e5f875"
+        },
+        {
+          "source_id": "cdc-rabies-pep",
+          "passage_sha256": "596d7e055d74128a106abc491157123fc88ef33cf92ac01afc3f242f3dd126ce"
+        },
+        {
+          "source_id": "cdc-yellow-book-rabies",
+          "passage_sha256": "cccd3c7e2d5227c517db07ef531ea520b8bb073ee2d0d6d296e8a66990bd240e"
+        }
+      ]
+    }
+  ]
+}

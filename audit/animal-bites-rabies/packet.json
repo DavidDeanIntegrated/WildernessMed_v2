@@ -1,0 +1,750 @@
+{
+  "topic_id": "animal-bites-rabies",
+  "sources": [
+    {
+      "source_id": "cdc-rabies-pep",
+      "type": "Original issuing authority guidance",
+      "evidence_tier": 3,
+      "note": "Rabies Post-exposure Prophylaxis Guidance"
+    },
+    {
+      "source_id": "cdc-yellow-book-rabies",
+      "type": "Original issuing authority guidance",
+      "evidence_tier": 3,
+      "note": "Rabies, CDC Yellow Book"
+    },
+    {
+      "source_id": "cdc-rabies-biologics",
+      "type": "Original issuing authority guidance",
+      "evidence_tier": 3,
+      "note": "Rabies Biologics"
+    },
+    {
+      "source_id": "cdc-rabies-screening",
+      "type": "Original issuing authority guidance",
+      "evidence_tier": 3,
+      "note": "Clinical Screening for Rabies PEP"
+    },
+    {
+      "source_id": "nice-ng184-bites",
+      "type": "Original issuing authority guidance",
+      "evidence_tier": 3,
+      "note": "Human and animal bites: antimicrobial prescribing"
+    }
+  ],
+  "claims": [
+    {
+      "id": "R01",
+      "claim": "Immediately wash all wounds thoroughly with soap and water. If available, irrigate with a virucidal agent such as povidone-iodine solution.",
+      "source_ids": [
+        "cdc-rabies-pep",
+        "cdc-yellow-book-rabies"
+      ],
+      "category": "prevention",
+      "evidence_strength": "Wound care",
+      "wilderness_specific": true,
+      "confidence": "high",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-rabies-pep",
+        "cdc-yellow-book-rabies"
+      ]
+    },
+    {
+      "id": "R02",
+      "claim": "Arrange prompt public health risk assessment. Include species, type and site of exposure, local rabies epidemiology, and whether the animal is available for observation or testing.",
+      "source_ids": [
+        "cdc-rabies-screening",
+        "cdc-yellow-book-rabies"
+      ],
+      "category": "prevention",
+      "evidence_strength": "Patient risk assessment",
+      "wilderness_specific": true,
+      "confidence": "high",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-rabies-screening",
+        "cdc-yellow-book-rabies"
+      ]
+    },
+    {
+      "id": "R03",
+      "claim": "Assess immediately for a young child, high-risk animal, severe exposure (multiple bites or head/neck exposure), or direct bat contact unless a bite or scratch is definitively excluded.",
+      "source_ids": [
+        "cdc-rabies-screening"
+      ],
+      "category": "prevention",
+      "evidence_strength": "Patient risk assessment",
+      "wilderness_specific": true,
+      "confidence": "high",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-rabies-screening"
+      ]
+    },
+    {
+      "id": "R04",
+      "claim": "Refer to hospital for a penetrating wound involving an artery, joint, nerve, muscle, tendon, bone or the central nervous system.",
+      "source_ids": [
+        "nice-ng184-bites"
+      ],
+      "category": "evacuation",
+      "evidence_strength": "NICE recommendations 1.1.19–1.1.20",
+      "wilderness_specific": true,
+      "confidence": "high",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "nice-ng184-bites"
+      ]
+    },
+    {
+      "id": "R05",
+      "claim": "Refer to hospital for symptoms or signs suggesting a serious condition, including severe cellulitis, abscess, osteomyelitis, septic arthritis, necrotizing fasciitis or sepsis.",
+      "source_ids": [
+        "nice-ng184-bites"
+      ],
+      "category": "evacuation",
+      "evidence_strength": "NICE recommendation 1.1.19",
+      "wilderness_specific": true,
+      "confidence": "high",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "nice-ng184-bites"
+      ]
+    },
+    {
+      "id": "R06",
+      "claim": "Only dogs, cats and ferrets have an established 10-day observation period. An animal of one of these species that remains healthy throughout the 10 days after the exposure was not infectious at the time.",
+      "source_ids": [
+        "cdc-yellow-book-rabies"
+      ],
+      "category": "prevention",
+      "evidence_strength": "Transmission: observation periods",
+      "wilderness_specific": true,
+      "confidence": "high",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-yellow-book-rabies"
+      ]
+    },
+    {
+      "id": "R07",
+      "claim": "For indicated US post-exposure prophylaxis in a previously unvaccinated person without signs of rabies, provide wound care, human rabies immune globulin (HRIG) and rabies vaccine, even after a delayed presentation.",
+      "source_ids": [
+        "cdc-rabies-pep",
+        "cdc-yellow-book-rabies"
+      ],
+      "category": "treatment",
+      "evidence_strength": "Post-exposure prophylaxis",
+      "wilderness_specific": true,
+      "confidence": "high",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-rabies-pep",
+        "cdc-yellow-book-rabies"
+      ]
+    },
+    {
+      "id": "R08",
+      "claim": "The US HRIG dose is 20 IU/kg once for all ages. Infiltrate as much of the calculated dose into and around the wounds as anatomically feasible. Give the remainder IM at a site distant from vaccine.",
+      "source_ids": [
+        "cdc-rabies-pep",
+        "cdc-yellow-book-rabies",
+        "cdc-rabies-biologics"
+      ],
+      "category": "treatment",
+      "evidence_strength": "HRIG administration",
+      "wilderness_specific": true,
+      "confidence": "high",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-rabies-pep",
+        "cdc-yellow-book-rabies",
+        "cdc-rabies-biologics"
+      ]
+    },
+    {
+      "id": "R09",
+      "claim": "Use separate syringes and separate anatomical sites for HRIG and the first vaccine dose. The standard initial HRIG dose applies to correctly administered prophylaxis. Use CDC’s specific correction for the administration error. For travelers with a scheduling deviation, including an HRIG timing deviation, the Yellow Book advises expert consultation. CDC’s US PEP calculator addresses deviations from the vaccine schedule. For a wrong injection site or missed wound infiltration, use the common-errors section of CDC’s Rabies Post-exposure Prophylaxis Guidance.",
+      "source_ids": [
+        "cdc-rabies-biologics",
+        "cdc-rabies-pep",
+        "cdc-yellow-book-rabies"
+      ],
+      "category": "treatment",
+      "evidence_strength": "CDC Rabies Post-exposure Prophylaxis Guidance, Common errors when administering rabies biologics; CDC Rabies Biologics, PEP calculator; Yellow Book, delayed RIG and travel schedule deviations",
+      "wilderness_specific": true,
+      "confidence": "high",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-rabies-biologics",
+        "cdc-rabies-pep",
+        "cdc-yellow-book-rabies"
+      ]
+    },
+    {
+      "id": "R10",
+      "claim": "For a finger or toe wound, use clinical judgment to limit local volume and avoid ischemia from swelling. Ensure all wounds receive attention without exceeding the calculated total HRIG dose.",
+      "source_ids": [
+        "cdc-rabies-biologics",
+        "cdc-yellow-book-rabies"
+      ],
+      "category": "treatment",
+      "evidence_strength": "Human rabies immune globulin",
+      "wilderness_specific": true,
+      "confidence": "high",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-rabies-biologics",
+        "cdc-yellow-book-rabies"
+      ]
+    },
+    {
+      "id": "R11",
+      "claim": "If indicated immune globulin is unavailable, start modern cell-culture vaccine promptly. Give immune globulin through day 7 after the first vaccine dose. Do not administer it later.",
+      "source_ids": [
+        "cdc-yellow-book-rabies"
+      ],
+      "category": "treatment",
+      "evidence_strength": "Rabies immune globulin: availability and timing",
+      "wilderness_specific": true,
+      "confidence": "high",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-yellow-book-rabies"
+      ]
+    },
+    {
+      "id": "R12",
+      "claim": "For an immunocompetent, previously unvaccinated person, give HDCV or PCECV 1.0 mL IM on days 0, 3, 7 and 14. Day 0 is the first vaccine dose. Use the deltoid; children may receive it in the anterolateral thigh. Avoid the gluteal area.",
+      "source_ids": [
+        "cdc-rabies-pep",
+        "cdc-yellow-book-rabies",
+        "cdc-rabies-biologics"
+      ],
+      "category": "treatment",
+      "evidence_strength": "US PEP without previous rabies vaccination",
+      "wilderness_specific": true,
+      "confidence": "high",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-rabies-pep",
+        "cdc-yellow-book-rabies",
+        "cdc-rabies-biologics"
+      ]
+    },
+    {
+      "id": "R13",
+      "claim": "For an immunocompetent person after a qualifying previous vaccination series, give vaccine on days 0 and 3 with no HRIG. Verify the vaccine and course, and use public health consultation if vaccination history or immune response is uncertain.",
+      "source_ids": [
+        "cdc-rabies-pep",
+        "cdc-yellow-book-rabies"
+      ],
+      "category": "treatment",
+      "evidence_strength": "Previously vaccinated people and Table 4.15.3 footnotes",
+      "wilderness_specific": true,
+      "confidence": "high",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-rabies-pep",
+        "cdc-yellow-book-rabies"
+      ]
+    },
+    {
+      "id": "R14",
+      "claim": "Previously unvaccinated immunocompromised patients receive HRIG and a five-dose vaccine course on days 0, 3, 7, 14 and 28. After the course, check rabies virus neutralizing antibodies with public health assistance.",
+      "source_ids": [
+        "cdc-rabies-pep",
+        "cdc-yellow-book-rabies"
+      ],
+      "category": "treatment",
+      "evidence_strength": "Patients who are immunocompromised and dose table",
+      "wilderness_specific": true,
+      "confidence": "high",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-rabies-pep",
+        "cdc-yellow-book-rabies"
+      ]
+    },
+    {
+      "id": "R15",
+      "claim": "Pregnancy is not a contraindication to rabies PEP. Infants and children are eligible.",
+      "source_ids": [
+        "cdc-rabies-pep"
+      ],
+      "category": "treatment",
+      "evidence_strength": "Contraindications",
+      "wilderness_specific": true,
+      "confidence": "high",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-rabies-pep"
+      ]
+    },
+    {
+      "id": "R16",
+      "claim": "If feasible, delay suturing an unvaccinated traveler’s bite wound for a few days. If closure is necessary for bleeding, function or cosmesis, infiltrate indicated immune globulin into all exposed tissues before closure.",
+      "source_ids": [
+        "cdc-yellow-book-rabies"
+      ],
+      "category": "treatment",
+      "evidence_strength": "Wound management",
+      "wilderness_specific": true,
+      "confidence": "high",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-yellow-book-rabies"
+      ]
+    },
+    {
+      "id": "R17",
+      "claim": "NICE recommends prophylactic antibiotics for a cat bite that breaks skin and draws blood. If the skin is broken without blood, consider prophylaxis when the wound could be deep.",
+      "source_ids": [
+        "nice-ng184-bites"
+      ],
+      "category": "treatment",
+      "evidence_strength": "1.1.7–1.1.9",
+      "wilderness_specific": true,
+      "confidence": "high",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "nice-ng184-bites"
+      ]
+    },
+    {
+      "id": "R18",
+      "claim": "For a blood-drawing dog bite, offer antibiotic prophylaxis for deep, puncture, crush or significantly damaging injuries, deep structure penetration, or visible contamination. Consider prophylaxis for a high-risk site or vulnerable host.",
+      "source_ids": [
+        "nice-ng184-bites"
+      ],
+      "category": "treatment",
+      "evidence_strength": "1.1.10–1.1.12",
+      "wilderness_specific": true,
+      "confidence": "high",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "nice-ng184-bites"
+      ]
+    },
+    {
+      "id": "R19",
+      "claim": "Treat an infected bite with antibiotics. Reassess for new symptoms or signs of infection, rapid or significant worsening, failure to start improving within 24 to 48 hours of starting treatment, systemic illness, or severe pain out of proportion to the infection.",
+      "source_ids": [
+        "nice-ng184-bites"
+      ],
+      "category": "treatment",
+      "evidence_strength": "1.1.13–1.1.17",
+      "wilderness_specific": true,
+      "confidence": "high",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "nice-ng184-bites"
+      ]
+    },
+    {
+      "id": "R20",
+      "claim": "Review tetanus protection and assess the risk of bloodborne viral infection where relevant. Seek specialist microbiology advice about bites from wild or exotic animals.",
+      "source_ids": [
+        "nice-ng184-bites"
+      ],
+      "category": "prevention",
+      "evidence_strength": "1.1.1–1.1.3",
+      "wilderness_specific": true,
+      "confidence": "high",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "nice-ng184-bites"
+      ]
+    },
+    {
+      "id": "R21",
+      "claim": "For an overseas PEP course, consult public health about the product, route and completion. A completed WHO-recognized regimen generally needs no further treatment; an incomplete or unrecognized course can require titers or additional doses.",
+      "source_ids": [
+        "cdc-rabies-pep",
+        "cdc-yellow-book-rabies"
+      ],
+      "category": "treatment",
+      "evidence_strength": "Care received outside the US",
+      "wilderness_specific": true,
+      "confidence": "high",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-rabies-pep",
+        "cdc-yellow-book-rabies"
+      ]
+    },
+    {
+      "id": "R22",
+      "claim": "If exposure occurs more than 3 years after the initial two PrEP doses without an intervening titer or booster, give full PEP including RIG.",
+      "source_ids": [
+        "cdc-yellow-book-rabies"
+      ],
+      "category": "treatment",
+      "evidence_strength": "Pre-exposure prophylaxis, text following risk categories",
+      "wilderness_specific": true,
+      "confidence": "high",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-yellow-book-rabies"
+      ]
+    },
+    {
+      "id": "R23",
+      "claim": "When there is a scar or the site of the bite is recalled in a late presentation, infiltrate the indicated amount of RIG in that area. CDC still advises HRIG for an indicated exposure when no wound is identifiable.",
+      "source_ids": [
+        "cdc-yellow-book-rabies",
+        "cdc-rabies-pep"
+      ],
+      "category": "treatment",
+      "evidence_strength": "Availability and timing; HRIG errors",
+      "wilderness_specific": true,
+      "confidence": "high",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-yellow-book-rabies",
+        "cdc-rabies-pep"
+      ]
+    },
+    {
+      "id": "R24",
+      "claim": "Rabies exposure can occur when saliva contacts an existing break in the skin or a mucous membrane.",
+      "source_ids": [
+        "cdc-yellow-book-rabies",
+        "cdc-rabies-screening"
+      ],
+      "category": "diagnosis",
+      "evidence_strength": "Transmission",
+      "wilderness_specific": true,
+      "confidence": "high",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-yellow-book-rabies",
+        "cdc-rabies-screening"
+      ]
+    },
+    {
+      "id": "R25",
+      "claim": "When a wound was insufficiently infiltrated, CDC permits corrective local HRIG if cumulative dosing does not exceed 40 IU/kg. If HRIG and the first vaccine dose were given together at the same site, repeat the vaccine at a distant site. Corrective HRIG may also be needed. Use clinical judgment and keep the total HRIG dose within the same ceiling. In a four-dose series, CDC permits subsequent vaccine doses at the site where HRIG was previously administered.",
+      "source_ids": [
+        "cdc-rabies-pep"
+      ],
+      "category": "treatment",
+      "evidence_strength": "Common errors when administering rabies biologics",
+      "wilderness_specific": true,
+      "confidence": "high",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-rabies-pep"
+      ]
+    },
+    {
+      "id": "R26",
+      "claim": "Clinical rabies may present as acute encephalitis with hydrophobia or aerophobia, or as a paralytic illness. Pain or tingling at the old bite site can be a clue. Suspected symptomatic rabies needs urgent specialist and public health evaluation.",
+      "source_ids": [
+        "cdc-yellow-book-rabies"
+      ],
+      "category": "diagnosis",
+      "evidence_strength": "Clinical presentation, diagnosis and treatment",
+      "wilderness_specific": true,
+      "confidence": "high",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-yellow-book-rabies"
+      ]
+    },
+    {
+      "id": "R27",
+      "claim": "After a bite or scratch abroad, give PEP if the mammal is unavailable for observation and its behavior or illness meets the WHO suspected rabid animal definition.",
+      "source_ids": [
+        "cdc-yellow-book-rabies"
+      ],
+      "category": "treatment",
+      "evidence_strength": "Transmission and WHO Box 4.15.1",
+      "wilderness_specific": true,
+      "confidence": "high",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-yellow-book-rabies"
+      ]
+    },
+    {
+      "id": "R28",
+      "claim": "For substantial deviations from the PEP schedule, assess the immune response with serologic testing 7 to 14 days after the final vaccine dose.",
+      "source_ids": [
+        "cdc-yellow-book-rabies"
+      ],
+      "category": "diagnosis",
+      "evidence_strength": "Yellow Book Table 4.15.3, note 2",
+      "wilderness_specific": true,
+      "confidence": "high",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-yellow-book-rabies"
+      ]
+    },
+    {
+      "id": "R29",
+      "claim": "In addition to mandatory hospital referral criteria, NICE advises considering referral or specialist advice for systemic illness, infection developing after prophylaxis, lymphangitis, a pre-existing condition increasing serious infection risk, inability to take oral antibiotics, infection failing oral therapy, or a bite in an area with poor circulation.",
+      "source_ids": [
+        "nice-ng184-bites"
+      ],
+      "category": "evacuation",
+      "evidence_strength": "1.1.20",
+      "wilderness_specific": true,
+      "confidence": "high",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "nice-ng184-bites"
+      ]
+    },
+    {
+      "id": "R30",
+      "claim": "When a bite wound is discharging, swab the discharge for microbiologic testing, whether or not it is purulent. Review antibiotic choice when results are available and narrow therapy if a change is needed and feasible.",
+      "source_ids": [
+        "nice-ng184-bites"
+      ],
+      "category": "diagnosis",
+      "evidence_strength": "NICE 1.1.13 (swab) and 1.1.18 (review and narrow when possible)",
+      "wilderness_specific": true,
+      "confidence": "high",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "nice-ng184-bites"
+      ]
+    },
+    {
+      "id": "R31",
+      "claim": "Decide on rabies biologics from exposure risk and vaccination history, independently of whether the bite needs surgery or antibiotics.",
+      "category": "treatment",
+      "source_ids": [
+        "cdc-rabies-pep",
+        "cdc-yellow-book-rabies",
+        "nice-ng184-bites"
+      ],
+      "confidence": "high",
+      "evidence_strength": "Synthesis of CDC PEP risk assessment and biologics, Yellow Book PEP table, and NICE NG184 recommendations 1.1.14 and 1.1.19.",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-rabies-pep",
+        "cdc-yellow-book-rabies",
+        "nice-ng184-bites"
+      ],
+      "wilderness_specific": false
+    }
+  ],
+  "numeric_claims": [
+    {
+      "claim_id": "N01",
+      "type": "timing_criterion",
+      "statement": "For substantial deviations from the PEP schedule, assess the immune response with serologic testing 7 to 14 days after the final vaccine dose.",
+      "value": "7 to 14",
+      "unit": "days",
+      "source_ids": [
+        "cdc-yellow-book-rabies"
+      ],
+      "source_location": "Yellow Book Table 4.15.3, note 2",
+      "verified": false,
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-yellow-book-rabies"
+      ]
+    },
+    {
+      "claim_id": "N02",
+      "type": "timing_criterion",
+      "statement": "If exposure occurs more than 3 years after the initial two PrEP doses without an intervening titer or booster, give full PEP including RIG.",
+      "value": "3",
+      "unit": "years",
+      "source_ids": [
+        "cdc-yellow-book-rabies"
+      ],
+      "source_location": "Pre-exposure prophylaxis, text following risk categories",
+      "verified": false,
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-yellow-book-rabies"
+      ]
+    },
+    {
+      "claim_id": "N03",
+      "type": "medication_dose",
+      "statement": "When a wound was insufficiently infiltrated, CDC permits corrective local HRIG if cumulative dosing does not exceed 40 IU/kg. If HRIG and the first vaccine dose were given together at the same site, repeat the vaccine at a distant site. Corrective HRIG may also be needed. Use clinical judgment and keep the total HRIG dose within the same ceiling. In a four-dose series, CDC permits subsequent vaccine doses at the site where HRIG was previously administered.",
+      "value": "40",
+      "unit": "IU/kg",
+      "source_ids": [
+        "cdc-rabies-pep"
+      ],
+      "source_location": "Common errors when administering rabies biologics",
+      "verified": false,
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-rabies-pep"
+      ],
+      "drug": "human rabies immune globulin",
+      "route": "local infiltration",
+      "frequency": "cumulative error-correction ceiling",
+      "population": "patients requiring correction of administration error",
+      "indication": "inadequate wound infiltration"
+    },
+    {
+      "claim_id": "N04",
+      "type": "duration",
+      "statement": "Only dogs, cats and ferrets have an established 10-day observation period. An animal of one of these species that remains healthy throughout the 10 days after the exposure was not infectious at the time.",
+      "value": "10",
+      "unit": "days",
+      "source_ids": [
+        "cdc-yellow-book-rabies"
+      ],
+      "source_location": "Transmission: observation periods",
+      "verified": false,
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-yellow-book-rabies"
+      ]
+    },
+    {
+      "claim_id": "N05",
+      "type": "medication_dose",
+      "statement": "The US HRIG dose is 20 IU/kg once for all ages. Infiltrate as much of the calculated dose into and around the wounds as anatomically feasible. Give the remainder IM at a site distant from vaccine.",
+      "value": "20",
+      "unit": "IU/kg",
+      "source_ids": [
+        "cdc-rabies-pep",
+        "cdc-yellow-book-rabies",
+        "cdc-rabies-biologics"
+      ],
+      "source_location": "HRIG administration",
+      "verified": false,
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-rabies-pep",
+        "cdc-yellow-book-rabies",
+        "cdc-rabies-biologics"
+      ],
+      "drug": "human rabies immune globulin",
+      "route": "wound infiltration, remainder IM",
+      "frequency": "once",
+      "population": "all ages",
+      "indication": "US PEP in formerly unvaccinated people"
+    },
+    {
+      "claim_id": "N06",
+      "type": "timing_criterion",
+      "statement": "If indicated immune globulin is unavailable, start modern cell-culture vaccine promptly. Give immune globulin through day 7 after the first vaccine dose. Do not administer it later.",
+      "value": "7",
+      "unit": "days",
+      "source_ids": [
+        "cdc-yellow-book-rabies"
+      ],
+      "source_location": "Rabies immune globulin: availability and timing",
+      "verified": false,
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-yellow-book-rabies"
+      ]
+    },
+    {
+      "claim_id": "N07",
+      "type": "medication_dose",
+      "statement": "For an immunocompetent, previously unvaccinated person, give HDCV or PCECV 1.0 mL IM on days 0, 3, 7 and 14. Day 0 is the first vaccine dose. Use the deltoid; children may receive it in the anterolateral thigh. Avoid the gluteal area.",
+      "value": "1.0",
+      "unit": "mL",
+      "source_ids": [
+        "cdc-rabies-pep",
+        "cdc-yellow-book-rabies",
+        "cdc-rabies-biologics"
+      ],
+      "source_location": "US PEP without previous rabies vaccination",
+      "verified": false,
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-rabies-pep",
+        "cdc-yellow-book-rabies",
+        "cdc-rabies-biologics"
+      ],
+      "drug": "HDCV or PCECV",
+      "route": "IM",
+      "frequency": "days 0, 3, 7 and 14",
+      "population": "immunocompetent, previously unvaccinated",
+      "indication": "US PEP"
+    },
+    {
+      "claim_id": "N08",
+      "type": "timing_criterion",
+      "statement": "For an immunocompetent, previously unvaccinated person, give HDCV or PCECV 1.0 mL IM on days 0, 3, 7 and 14. Day 0 is the first vaccine dose. Use the deltoid; children may receive it in the anterolateral thigh. Avoid the gluteal area.",
+      "value": "0, 3, 7 and 14",
+      "unit": "days",
+      "source_ids": [
+        "cdc-rabies-pep",
+        "cdc-yellow-book-rabies",
+        "cdc-rabies-biologics"
+      ],
+      "source_location": "US PEP without previous rabies vaccination",
+      "verified": false,
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-rabies-pep",
+        "cdc-yellow-book-rabies",
+        "cdc-rabies-biologics"
+      ]
+    },
+    {
+      "claim_id": "N09",
+      "type": "timing_criterion",
+      "statement": "For an immunocompetent person after a qualifying previous vaccination series, give vaccine on days 0 and 3 with no HRIG. Verify the vaccine and course, and use public health consultation if vaccination history or immune response is uncertain.",
+      "value": "0 and 3",
+      "unit": "days",
+      "source_ids": [
+        "cdc-rabies-pep",
+        "cdc-yellow-book-rabies"
+      ],
+      "source_location": "Previously vaccinated people and Table 4.15.3 footnotes",
+      "verified": false,
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-rabies-pep",
+        "cdc-yellow-book-rabies"
+      ]
+    },
+    {
+      "claim_id": "N10",
+      "type": "timing_criterion",
+      "statement": "Previously unvaccinated immunocompromised patients receive HRIG and a five-dose vaccine course on days 0, 3, 7, 14 and 28. After the course, check rabies virus neutralizing antibodies with public health assistance.",
+      "value": "0, 3, 7, 14 and 28",
+      "unit": "days",
+      "source_ids": [
+        "cdc-rabies-pep",
+        "cdc-yellow-book-rabies"
+      ],
+      "source_location": "Patients who are immunocompromised and dose table",
+      "verified": false,
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-rabies-pep",
+        "cdc-yellow-book-rabies"
+      ]
+    },
+    {
+      "claim_id": "N11",
+      "type": "timing_criterion",
+      "statement": "Treat an infected bite with antibiotics. Reassess for new symptoms or signs of infection, rapid or significant worsening, failure to start improving within 24 to 48 hours of starting treatment, systemic illness, or severe pain out of proportion to the infection.",
+      "value": "24 to 48",
+      "unit": "hours",
+      "source_ids": [
+        "nice-ng184-bites"
+      ],
+      "source_location": "1.1.13–1.1.17",
+      "verified": false,
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "nice-ng184-bites"
+      ]
+    }
+  ],
+  "generated_at": "2026-12-08T00:00:00-07:00",
+  "evidence_through": "2026-12-08",
+  "knowledge_gaps": [
+    "A local public health assessment is needed to decide whether the animal exposure merits prophylaxis. Travel histories can be incomplete and access to biologics varies."
+  ]
+}

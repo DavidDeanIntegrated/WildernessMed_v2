@@ -1,0 +1,21 @@
+{
+  "cost_usd": 0,
+  "criteria_evaluation": null,
+  "critical_errors": [],
+  "deterministic_overrides": [],
+  "guideline_currency_verified": true,
+  "issues": [],
+  "major_errors": [],
+  "minor_errors": [],
+  "model": "session reviewer",
+  "numeric_claims_verified": true,
+  "provider": "codex-session",
+  "publication_allowed": true,
+  "references_verified": true,
+  "request": "d9585e63999761a691fe28fe1da251c4923c60466744424646ecb630a04bc62a",
+  "response_sha256": "b582b785e32b026ac55b1c196087d4af18057db45768fee1763e677ef3b66f1a",
+  "reviewer": "Codex independent primary reader /root/rabies15_primary",
+  "topic_id": "animal-bites-rabies",
+  "verdict": "pass",
+  "verification_matrix": null
+}

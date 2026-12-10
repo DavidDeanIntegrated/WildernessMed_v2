@@ -62,6 +62,17 @@
     "comparisons_sha256": "536c9e7931c7e4600062aec5d2bdad1f35c089d280a52e97efbe86cedccca6bd",
     "eligibility_sha256": "1002d3ca70a50810d3f2bd074751ae2f4d9ae018e5736ef83c3bf9cccef0bf54"
   },
+  "animal-bites-rabies": {
+    "status": "needs_physician_review",
+    "manuscript_sha256": "fc1f53dc4776373807d4fa2c6833460db12d8d08a78424861145ba5923b143eb",
+    "request": "d9585e63999761a691fe28fe1da251c4923c60466744424646ecb630a04bc62a",
+    "reading": "4bbba30a78a025e5dc12e20be350e53ee5dda9ce44200efd46052ab7aecf18aa",
+    "packet_sha256": "4a93ca9ff0502237d202af6bb6f02bf713c41a2780657ac01cee334f1482e145",
+    "comparisons_sha256": "48a3ec49ed774ece2df9c21ae05dffe91a9a231660ca2b8d91bbab23b4c5653d",
+    "eligibility_sha256": "7f5b828c2ba338a63fcda8a2c0ffa1d7f625e702ce24d08c267b171283cc7945",
+    "whole_chapter_comparisons": 63,
+    "independent_comparisons": 52
+  },
   "avalanche-rescue": {
     "status": "original_publication",
     "manuscript_sha256": "afeb57d142950ec16b31c6b95adb2f3994906cf5d40e3c0571ad641811137188",

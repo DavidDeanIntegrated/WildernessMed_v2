@@ -1,0 +1,16 @@
+{
+  "topic_id": "animal-bites-rabies",
+  "accepted": true,
+  "blockers": [],
+  "advisories": [
+    "[coverage_contract:not_applicable] the curriculum declares no mechanism contract for this topic, so no mechanistic coverage was promised",
+    "[numeric:manual_review] 10 days",
+    "[numeric:manual_review] 3 years",
+    "[numeric:manual_review] 7 to 14 days",
+    "[numeric:manual_review] 20 IU/kg",
+    "[numeric:manual_review] 40 IU/kg",
+    "[numeric:manual_review] 24 to 48 hours"
+  ],
+  "not_evaluated": [],
+  "derived_dimension_resolutions": []
+}
