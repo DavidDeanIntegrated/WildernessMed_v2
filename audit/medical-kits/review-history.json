@@ -1,0 +1,77 @@
+[
+  {
+    "revision": "v1",
+    "request": "57d68fb5baa1e64e4eeeaa9a02a4d80fdaf5412581c801b1f247dc19094f8425",
+    "manuscript_sha256": "ec8fbd65d9b6738ec36214f08f06ca9c0832e9d9340378b0a323bf4ca34e8776",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "05547687b911f56f183c78e98eedbb101bb1d172da7a7f32b164ffe1c5b69ef1",
+      "comparisons": 28,
+      "verdict": "fail",
+      "findings": [
+        {
+          "issue_id": "I01",
+          "severity": "critical",
+          "finding_class": "lost_qualification",
+          "location": "clinical_summary/E02/immediate_actions/1; 30-Second Field Summary; packet K05 recommendation"
+        },
+        {
+          "issue_id": "I02",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "clinical_summary/E03/immediate_actions/1; 30-Second Field Summary; Work backward from a clinical decision"
+        },
+        {
+          "issue_id": "I03",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "Personal kit, shared kit and external support / guide prescribing"
+        }
+      ]
+    },
+    "independent": null
+  },
+  {
+    "revision": "v2",
+    "request": "eff2fb4b5853b078f87d7186fab27f23b54982c77b6a1b0fbc149606aaeb1a11",
+    "manuscript_sha256": "1a9ed135b55af92d8527b7ba9bd2d9448a2c60f39a50b6bc3ba78b21a7434cf2",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "8fdd082838a2320412028c29fb99e98a435e4a9eff8c65b8c2c036fa8094fd8c",
+      "comparisons": 40,
+      "verdict": "fail",
+      "findings": [
+        {
+          "issue_id": "I01",
+          "severity": "critical",
+          "finding_class": "unsupported_recommendation",
+          "location": "Work backward from a clinical decision/thermometer example"
+        },
+        {
+          "issue_id": "I02",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "clinical_summary/E03/immediate_actions; 30-Second Field Summary; Work backward from a clinical decision"
+        }
+      ]
+    },
+    "independent": null
+  },
+  {
+    "revision": "v3",
+    "request": "b6d96dd8634dcb2e6c344219c063e1d6b367157bb830c1fbe3c8cc33379e3da6",
+    "manuscript_sha256": "ca413f7bdc6a577e37501c85f7c9cf32392e1cc12559ce52db11dfe641003331",
+    "published_version": true,
+    "primary": {
+      "response_sha256": "7a8c83843dda076d671cda28ef32865c389faee1685f59a70fe802f22383e24e",
+      "comparisons": 49,
+      "verdict": "pass",
+      "findings": []
+    },
+    "independent": {
+      "response_sha256": "ca7c8912159d3d214c8dc5a90a6b09dc03dc756822add5b7d1f21db9d72c4669",
+      "comparisons": 24,
+      "open_instructions": []
+    }
+  }
+]

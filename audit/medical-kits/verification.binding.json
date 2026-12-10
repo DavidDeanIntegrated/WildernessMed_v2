@@ -1,0 +1,15 @@
+{
+  "binding_kind": "direct_evaluation",
+  "candidate_bytes_sha256": "ca413f7bdc6a577e37501c85f7c9cf32392e1cc12559ce52db11dfe641003331",
+  "candidate_identity_sha256": "80f6a25ff70dc6cdbd46ed9fe5f0f4487c593cc7a624fd5956a6589250bad8c3",
+  "evaluation_input_sha256": "dc240d43da015e7e8bdc164d09c9de702a21b16d62bb1fa27c28317e0e1bb00d",
+  "evaluation_run": "codex-local/b6d96dd8634dcb2e6c344219c063e1d6b367157bb830c1fbe3c8cc33379e3da6/7a8c83843dda076d671cda28ef32865c389faee1685f59a70fe802f22383e24e/ca7c8912159d3d214c8dc5a90a6b09dc03dc756822add5b7d1f21db9d72c4669",
+  "evidence_packet_sha256": "83fcd4e932926582f6c402e7e05423dfc17b7db9845040de3c9c9009a6ef72e1",
+  "record": "verification pair binding",
+  "schema_version": 2,
+  "source_binding_sha256": null,
+  "source_verification_sha256": null,
+  "topic_id": "medical-kits",
+  "verification_context_id": null,
+  "verification_sha256": "1ac649701f42aadb5b41fa7d82b1e9b3b9fc99245d6e6f56bb57221065187ac6"
+}

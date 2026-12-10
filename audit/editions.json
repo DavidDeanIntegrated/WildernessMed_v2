@@ -296,6 +296,17 @@
       "knowledge/published/lightning-injury/verification.json": "d050bac943c50469dca8241afcfefd3f335b72d7a5c86216d52fac6933c21853"
     }
   },
+  "medical-kits": {
+    "status": "needs_physician_review",
+    "manuscript_sha256": "ca413f7bdc6a577e37501c85f7c9cf32392e1cc12559ce52db11dfe641003331",
+    "request": "b6d96dd8634dcb2e6c344219c063e1d6b367157bb830c1fbe3c8cc33379e3da6",
+    "reading": "99b01325748cf5445494f5c4edb93148c8799473bc56fdd03ce7006989ead49c",
+    "packet_sha256": "83fcd4e932926582f6c402e7e05423dfc17b7db9845040de3c9c9009a6ef72e1",
+    "comparisons_sha256": "068daea30210cc141e3a385c5096086cba422868933560f025726d14c6206611",
+    "eligibility_sha256": "594e6a4952e0dd93f9d0b427907684a206f22322845867a97687104b2b4caa5e",
+    "whole_chapter_comparisons": 49,
+    "independent_comparisons": 24
+  },
   "nutrition-energy": {
     "status": "original_publication",
     "manuscript_sha256": "b13b2f2fa2c9d1cf35d21d84900dbd8ac8504f769d753463b72c699da1a043ec",

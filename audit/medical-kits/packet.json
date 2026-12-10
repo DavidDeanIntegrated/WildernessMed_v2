@@ -1,0 +1,196 @@
+{
+  "topic_id": "medical-kits",
+  "generated_at": "2026-12-10T00:00:00-07:00",
+  "evidence_through": "2026-12-10",
+  "sources": [
+    {
+      "source_id": "cdc-travel-health-kits-2026",
+      "type": "CDC Yellow Book",
+      "evidence_tier": 2,
+      "note": "Travel Health Kits"
+    },
+    {
+      "source_id": "fphc-wilderness-medical-provision-2019",
+      "type": "Faculty of Pre-Hospital Care guidance",
+      "evidence_tier": 2,
+      "note": "Updated guidance for medical provision for wilderness medicine"
+    },
+    {
+      "source_id": "cdc-adventure-travel-2026",
+      "type": "CDC Yellow Book",
+      "evidence_tier": 2,
+      "note": "Adventure Travel"
+    }
+  ],
+  "claims": [
+    {
+      "id": "K01",
+      "category": "prevention",
+      "claim": "Build the kit for this group and route. Account for the people, activities, trip duration, evacuation options, expertise, carrying method, weight and space.",
+      "source_ids": [
+        "cdc-travel-health-kits-2026"
+      ],
+      "evidence_strength": "Introduction and extended kit",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-travel-health-kits-2026"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "K02",
+      "category": "prevention",
+      "claim": "Carry personal supplies for regular treatment, recurring problems and minor injuries in an accessible, durable, water-resistant container.",
+      "source_ids": [
+        "cdc-travel-health-kits-2026"
+      ],
+      "evidence_strength": "Personal travel health kit",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-travel-health-kits-2026"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "K03",
+      "category": "prevention",
+      "claim": "Assign responsibility for provision, funding and inspection. Check for damaged items, inadequate stock and expired contents. Keep an organized, labeled inventory.",
+      "source_ids": [
+        "fphc-wilderness-medical-provision-2019"
+      ],
+      "evidence_strength": "Medical Kit, pp. 13–14",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "fphc-wilderness-medical-provision-2019"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "K04",
+      "category": "prevention",
+      "claim": "The expedition medic must know each carried drug’s indications and adverse effects. The provider dispensing or giving it must be competent to do so and recognize and promptly treat complications.",
+      "source_ids": [
+        "fphc-wilderness-medical-provision-2019"
+      ],
+      "evidence_strength": "Medical Kit, pp. 14–15",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "fphc-wilderness-medical-provision-2019"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "K05",
+      "category": "prevention",
+      "claim": "Guides and leaders with advanced first-aid training should start with a personal kit, add items suited to their training and trip risks, and carry safety and rescue equipment.",
+      "source_ids": [
+        "cdc-travel-health-kits-2026"
+      ],
+      "evidence_strength": "Extended travel health kit",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-travel-health-kits-2026"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "K06",
+      "category": "prevention",
+      "claim": "Ask what emergency equipment the guide or operator actually provides before departure. Check medical and evacuation coverage, including exclusions for the planned activity.",
+      "source_ids": [
+        "cdc-adventure-travel-2026"
+      ],
+      "evidence_strength": "Adventure travel, Insurance and Travel health kit",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-adventure-travel-2026"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "K07",
+      "category": "prevention",
+      "claim": "Plan adequate supplies of trustworthy medication. Check national import and export restrictions and participants’ allergies, regular medications and potential interactions.",
+      "source_ids": [
+        "fphc-wilderness-medical-provision-2019"
+      ],
+      "evidence_strength": "Medical Kit, pp. 14–15",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "fphc-wilderness-medical-provision-2019"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "K08",
+      "category": "prevention",
+      "claim": "Agree who handles medical kit provision and resupply, specialist advice, records and oversight. Keep the group kit secure.",
+      "source_ids": [
+        "fphc-wilderness-medical-provision-2019"
+      ],
+      "evidence_strength": "Clinical governance and Medical Kit",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "fphc-wilderness-medical-provision-2019"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "K09",
+      "category": "prevention",
+      "claim": "The Faculty advises team members to carry a personal first-aid kit on their person and allows the composition of the group kit to vary with the environment and medical plan.",
+      "source_ids": [
+        "fphc-wilderness-medical-provision-2019"
+      ],
+      "evidence_strength": "Medical Kit, pp. 14–15",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "fphc-wilderness-medical-provision-2019"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "K10",
+      "category": "prevention",
+      "claim": "CDC cautions that third-party prescription use is unlawful in most jurisdictions and advises leaving prescribing for guide stock intended for clients to the guide company medical director.",
+      "source_ids": [
+        "cdc-adventure-travel-2026"
+      ],
+      "evidence_strength": "Adventure travel, Travel health kits",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-adventure-travel-2026"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "K11",
+      "category": "prevention",
+      "claim": "Check equipment and supplies for preparing and administering the medicines being carried.",
+      "source_ids": [
+        "fphc-wilderness-medical-provision-2019"
+      ],
+      "evidence_strength": "Medical kit and consumables",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "fphc-wilderness-medical-provision-2019"
+      ],
+      "wilderness_specific": true
+    }
+  ],
+  "numeric_claims": [],
+  "knowledge_gaps": [
+    "Suggested equipment lists and expert planning frameworks do not establish a universal quantity for a group, a universal scope of practice, or efficacy for every item under field conditions."
+  ]
+}

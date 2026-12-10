@@ -1,0 +1,1102 @@
+{
+  "request": "b6d96dd8634dcb2e6c344219c063e1d6b367157bb830c1fbe3c8cc33379e3da6",
+  "reading": "99b01325748cf5445494f5c4edb93148c8799473bc56fdd03ce7006989ead49c",
+  "primary_response_sha256": "7a8c83843dda076d671cda28ef32865c389faee1685f59a70fe802f22383e24e",
+  "instruction_response_sha256": "ca7c8912159d3d214c8dc5a90a6b09dc03dc756822add5b7d1f21db9d72c4669",
+  "writer": "Codex author for second edition medical-kits",
+  "primary_reader": "Codex sealed whole-chapter reader kits3_primary",
+  "independent_reader": "kits3_exact-independent-69d3421a",
+  "frozen_file_sha256": {
+    "candidate.md": "ca413f7bdc6a577e37501c85f7c9cf32392e1cc12559ce52db11dfe641003331",
+    "corpus.txt": "335360fd66c7cb308da2882b2837c307d32726194cb4c97ba7ec6e124e7cd648",
+    "input.md": "dc240d43da015e7e8bdc164d09c9de702a21b16d62bb1fa27c28317e0e1bb00d",
+    "instructions.md": "44884c31281f351f2ff3826c53a9831e52a18f229f80ba6e64a3e2e686f3dcb4",
+    "packet.json": "83fcd4e932926582f6c402e7e05423dfc17b7db9845040de3c9c9009a6ef72e1",
+    "response-schema.json": "33014aec539dd53b86af397c0c8c48aec38449ea9bb06bc2b98dd289c0351c65",
+    "review.json": "53e37f51d377d7ee69923e3001f3cbbff711c31ffaa792271dbb59476f1ad04a"
+  },
+  "sections_examined": [
+    "S01",
+    "S02",
+    "S03",
+    "S04",
+    "S05",
+    "S06",
+    "S07",
+    "S08",
+    "S09"
+  ],
+  "primary": [
+    {
+      "candidate_quote": "Design for the route",
+      "outcome": "supported",
+      "reason": "CDC Introduction lists local care/evacuation, itinerary/time, people, skills, capacity and transport. A vehicle kit and self-carried kit for the same group can differ. E01 requires consideration, not equal stock.",
+      "section": "S01",
+      "challenge": "Is K01 current across the whole risk assessment?",
+      "sources": [
+        {
+          "source_id": "cdc-travel-health-kits-2026",
+          "passage_sha256": "ae827bc877b5015455aca3a44a52ad0676b3865bd9068dc5e481ea07b36c26b5"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Ask what emergency equipment the guide or operator actually provides before",
+      "outcome": "supported",
+      "reason": "CDC Travel health kits directs the guided traveler to verify provision before departing. With versus without an operator-supported kit, a participant may pack differently. E01 does not guarantee provision.",
+      "section": "S01",
+      "challenge": "Does K06 presume provision?",
+      "sources": [
+        {
+          "source_id": "cdc-adventure-travel-2026",
+          "passage_sha256": "010a5ddbe01e8aca3b69a437f77ac70413262064e2742cb4a7b060224fe73495"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "including exclusions for",
+      "outcome": "supported",
+      "reason": "CDC Insurance explicitly discusses wilderness and activity exclusions. A policy for ordinary travel and one covering a mountaineering objective need separate interpretation.",
+      "section": "S01",
+      "challenge": "Is activity-specific insurance due diligence part of K06?",
+      "sources": [
+        {
+          "source_id": "cdc-adventure-travel-2026",
+          "passage_sha256": "4a92c7c51f1201b1137c923128118811e9ba1b1dd14c475b78d835fe73c506fc"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Carry personal supplies for regular treatment, recurring problems and",
+      "outcome": "supported",
+      "reason": "CDC Personal travel health kit gives three personal purposes and explicit accessible water-resistant storage. A shared box at camp cannot serve a traveler away from camp.",
+      "section": "S01",
+      "challenge": "Does E02/K02 conflate personal stock and shared rescue stock?",
+      "sources": [
+        {
+          "source_id": "cdc-travel-health-kits-2026",
+          "passage_sha256": "632994e2c8a4421e164c48119dd0c309873a510c0b08f0a92e8b9a19e256eba4"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Guides and leaders with advanced first-aid training should start with",
+      "outcome": "supported",
+      "reason": "CDC Expanded travel health kits starts advanced-trained guides with personal supplies, permits additions suited to skills and risks and adds safety/rescue items. The statement does not graduate any guide to a prescriber.",
+      "section": "S01",
+      "challenge": "Who may expand and what else is needed under K05?",
+      "sources": [
+        {
+          "source_id": "cdc-travel-health-kits-2026",
+          "passage_sha256": "23a2554d274cb87557801a6141767000d12fa9b2166c6bbbd1826db02a01dbdd"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Assign responsibility for provision, funding and inspection. Check for",
+      "outcome": "supported",
+      "reason": "Faculty Medical Kit mandates identified provision/payment, regular quality checks, stock level, dating, labeling and inventory. A sealed package can be intact but expired.",
+      "section": "S01",
+      "challenge": "Do K03 and the sign-out item have an explicit governance basis?",
+      "sources": [
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "6a57bf488e98f4996761b2a756371b7f42d66e538ec39a4f02633b9adf3c2ef3"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "The expedition medic must know each carried drug’s indications and adverse",
+      "outcome": "supported",
+      "reason": "Faculty Medical Kit distinguishes the expedition medic’s knowledge of all carried drugs from the administering/dispensing provider’s competence and timely complication response. Supervision cannot transfer personal competence to an untrained administrator.",
+      "section": "S01",
+      "challenge": "Does E03 assign drug and complication duties to the correct people?",
+      "sources": [
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "8ca34c6316478e9ef767de2bdb1e7b9f79a7bbb92eafda61dc3c6a2caa9b5bc2"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Check equipment and supplies for preparing and administering the medicines",
+      "outcome": "supported",
+      "reason": "Faculty Medical Kit point 7 requires means for dilution and administration. An available vial with missing required diluent fails sign-out; the card grants no drug indication.",
+      "section": "S01",
+      "challenge": "Does K11 endorse an injectable treatment or only preparation?",
+      "sources": [
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "a555c1514e0b07670c33dcb9d639b3186eec5f211e1c64cbc81fc6d4cca43940"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Account for the people, activities, trip duration, evacuation options, expertise, carrying method, weight and space.",
+      "outcome": "supported",
+      "reason": "CDC Introduction supports the E01 list. Change a road-adjacent trip to one with delayed evacuation and the amount and composition warrant reassessment; no threshold is invented.",
+      "section": "S02",
+      "challenge": "Does the standalone field summary preserve the selection criteria?",
+      "sources": [
+        {
+          "source_id": "cdc-travel-health-kits-2026",
+          "passage_sha256": "ae827bc877b5015455aca3a44a52ad0676b3865bd9068dc5e481ea07b36c26b5"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Ask what emergency equipment the guide or operator actually provides before departure.",
+      "outcome": "supported",
+      "reason": "CDC Travel health kits instructs guided parties to check ahead. Equipment at a lodge and equipment with a moving party represent different capacities.",
+      "section": "S02",
+      "challenge": "Confirm timing and the provider whose stock is queried.",
+      "sources": [
+        {
+          "source_id": "cdc-adventure-travel-2026",
+          "passage_sha256": "010a5ddbe01e8aca3b69a437f77ac70413262064e2742cb4a7b060224fe73495"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Check medical and evacuation coverage, including exclusions for the planned activity.",
+      "outcome": "supported",
+      "reason": "CDC Insurance specifically distinguishes trip benefits from wilderness-rescue/adventure exclusions. Both a standard policy and one with an activity rider need checking.",
+      "section": "S02",
+      "challenge": "Does coverage for travel imply coverage for rescue?",
+      "sources": [
+        {
+          "source_id": "cdc-adventure-travel-2026",
+          "passage_sha256": "4a92c7c51f1201b1137c923128118811e9ba1b1dd14c475b78d835fe73c506fc"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Carry personal supplies for regular treatment, recurring problems and minor injuries in an accessible, durable, water-resistant container.",
+      "outcome": "supported",
+      "reason": "CDC Personal travel health kit supports the purposes and storage directly. The card retains individual readiness.",
+      "section": "S02",
+      "challenge": "Can a shared stash substitute for personal therapy in the short card?",
+      "sources": [
+        {
+          "source_id": "cdc-travel-health-kits-2026",
+          "passage_sha256": "632994e2c8a4421e164c48119dd0c309873a510c0b08f0a92e8b9a19e256eba4"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Guides and leaders with advanced first-aid training should start with a personal kit, add items suited to their training and trip risks, and carry safety and rescue equipment.",
+      "outcome": "supported",
+      "reason": "CDC Expanded kits gives all three elements and the exact guide population. A leader trained only in basic first aid does not gain advanced privileges from this rule.",
+      "section": "S02",
+      "challenge": "Does the field instruction overextend the CDC expanded table?",
+      "sources": [
+        {
+          "source_id": "cdc-travel-health-kits-2026",
+          "passage_sha256": "23a2554d274cb87557801a6141767000d12fa9b2166c6bbbd1826db02a01dbdd"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Check for damaged items, inadequate stock and expired contents. Keep an organized, labeled inventory.",
+      "outcome": "supported",
+      "reason": "Faculty Medical Kit describes quality, stock and expiry plus organized labels and a contents list. A properly labeled but empty compartment fails.",
+      "section": "S02",
+      "challenge": "Does the card substitute a label check for a true inventory?",
+      "sources": [
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "6a57bf488e98f4996761b2a756371b7f42d66e538ec39a4f02633b9adf3c2ef3"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "The provider dispensing or giving it must be competent to do so and recognize and promptly treat complications.",
+      "outcome": "supported",
+      "reason": "Faculty Medical Kit says any provider must be competent and prepared to identify and treat complications in time. A competent prescriber cannot make a different untrained injector competent.",
+      "section": "S02",
+      "challenge": "Does a second provider administering medicine inherit an exemption?",
+      "sources": [
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "8ca34c6316478e9ef767de2bdb1e7b9f79a7bbb92eafda61dc3c6a2caa9b5bc2"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Check equipment and supplies for preparing and administering the medicines being carried.",
+      "outcome": "supported",
+      "reason": "Faculty point 7 requires adequate dilution and administration means. The summary covers dependencies; the structured block mirrors it. No emergency tags or medication regimens appear.",
+      "section": "S02",
+      "challenge": "Is kit sign-out allowed on drug presence alone?",
+      "sources": [
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "a555c1514e0b07670c33dcb9d639b3186eec5f211e1c64cbc81fc6d4cca43940"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Selecting an item changes what else the team must carry and who must know how to use it.",
+      "outcome": "supported",
+      "reason": "Faculty Medical Kit point 7 gives a clear example of an item dependency. The chapter asks operational questions about supporting care and specifies no fluid amount, dressing schedule or item count.",
+      "section": "S03",
+      "challenge": "Is the worked dressing example a mandatory wound treatment or stock count?",
+      "sources": [
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "a555c1514e0b07670c33dcb9d639b3186eec5f211e1c64cbc81fc6d4cca43940"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Start with likely presentations from this activity and population.",
+      "outcome": "supported",
+      "reason": "Faculty Medical Kit describes demographics, activity, expected illness and basic injuries. Repeated walking-related foot care is a worked example, not an epidemiologic rate.",
+      "section": "S03",
+      "challenge": "Does common illness receive substantive weight?",
+      "sources": [
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "840a600f687f5f7cc68548531a7c8e1859f35221c4040b03ab772bb2daf99118"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "A low-frequency emergency can still warrant a dedicated treatment when it is foreseeable, time-sensitive and within the team’s competence.",
+      "outcome": "supported",
+      "reason": "Faculty planning distinguishes foreseeable morbidity from preparation for unlikely major events. Wording retains discretion. The same uncommon hazard may justify a resource in a trained team but not an unusable intervention on another trip.",
+      "section": "S03",
+      "challenge": "Does the consequence of an unlikely event mandate universal rescue equipment?",
+      "sources": [
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "0da6d267e62d9415ee96dc6064988e7b0e8e91b73057a50b107cfd3817b1aa1d"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "The Faculty advises team members to carry a personal first-aid kit on their person and allows the composition of the group kit to vary with the environment and medical plan.",
+      "outcome": "supported",
+      "reason": "Faculty Medical Kit points 1 and 8 direct medical-plan design and individual on-person carriage at all times. The following day-walk example expressly discourages reliance on the base cache.",
+      "section": "S04",
+      "challenge": "Check K09 issuer and on-person versus base-only availability.",
+      "sources": [
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "0e1e7b7ef05fad769e5113718f4f5f92db74c22da058e6a1de16fc47c62f6afe"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Ask individuals to show how their regular or rescue medicines will remain accessible on the relevant part of the route.",
+      "outcome": "supported",
+      "reason": "CDC Personal kits requires ready access during the journey. Asking how a participant will reach medication applies that requirement; no clearance threshold or conditional denial is added.",
+      "section": "S04",
+      "challenge": "Is showing access a new clinical clearance test?",
+      "sources": [
+        {
+          "source_id": "cdc-travel-health-kits-2026",
+          "passage_sha256": "632994e2c8a4421e164c48119dd0c309873a510c0b08f0a92e8b9a19e256eba4"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Handle health details privately and agree who needs to know about a particular contingency.",
+      "outcome": "supported",
+      "reason": "Faculty Medical Risk asks who has access to confidential information. Group-wide disclosure is not the default; a specific contingency may require a limited informed contact.",
+      "section": "S04",
+      "challenge": "May screening information simply be distributed to all participants?",
+      "sources": [
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "e06f72fed6053a6707fd7a70974cf6e5429510eba0a1ff9cac0054f479fdeb8d"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "A listing in the table is a suggestion for planning.",
+      "outcome": "supported",
+      "reason": "CDC Extended kits explicitly calls its list incomplete and modifiable and distinguishes guide training. A suggested item may be omitted when inappropriate.",
+      "section": "S04",
+      "challenge": "Are the contents a mandatory inventory for all travelers?",
+      "sources": [
+        {
+          "source_id": "cdc-travel-health-kits-2026",
+          "passage_sha256": "c1703cbc3cb1552e4d012744a2346f82d449ea5750949c9488a571cac084f5df"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Review the guide's training and the clinical supervision arranged for this trip.",
+      "outcome": "supported",
+      "reason": "Faculty clinical governance calls for agreement on supervision; its Medical Kit section requires actual dispensing competence. Staffing and training remain separate from contents.",
+      "section": "S04",
+      "challenge": "Can possession or nominal oversight qualify the person?",
+      "sources": [
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "564a429f2832a5ee586da8d12f48a7ae6d85edeb2de3508eb4acb1c526ea416e"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "CDC cautions that third-party prescription use is unlawful in most jurisdictions and advises leaving prescribing for guide stock intended for clients to the guide company medical director.",
+      "outcome": "supported",
+      "reason": "CDC Adventure Travel distinguishes a personal prescription from guide stock intended for clients, notes unlawful use in most jurisdictions and names the guide company medical director. Wording does not claim that referral overrides local law.",
+      "section": "S04",
+      "challenge": "Does K10 generalize a local custom to universal legal authorization?",
+      "sources": [
+        {
+          "source_id": "cdc-adventure-travel-2026",
+          "passage_sha256": "010a5ddbe01e8aca3b69a437f77ac70413262064e2742cb4a7b060224fe73495"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For medicines the guide company medical director lawfully arranges, document who will assess, administer and follow up. Assigning those tasks cannot establish prescribing authority.",
+      "outcome": "supported",
+      "reason": "Faculty annex reproducing BS 8848 specifies venture-specific protocols and training and authorization by a registered medical professional. The proposed documentation is operational; with versus without lawful authorization, listing a person on the plan cannot cure the latter.",
+      "section": "S04",
+      "challenge": "Does an assigned group role itself confer authority to prescribe?",
+      "sources": [
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "223f6168d59bf1659bf0fb14219e5320083e269e56dd78d3898d79fa9d755647"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For a proposed thermometer, check its operating range, how the team will take a measurement, whether the user can interpret the reading and where the batteries will be kept.",
+      "outcome": "supported",
+      "reason": "CDC Expanded kit, miscellaneous equipment table, identifies an extended-range model for fever or hypothermia. Battery placement, technique and interpretation are readiness checks. There is no cutoff or clinical disposition based on a questionable reading.",
+      "section": "S05",
+      "challenge": "Does the thermometer example introduce a threshold or tell a team to defer evacuation?",
+      "sources": [
+        {
+          "source_id": "cdc-travel-health-kits-2026",
+          "passage_sha256": "1cb1ce1cf5ec233606850a605e97befeab1bc0ef5286fdbd9449327f67d133f7"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "These are practical selection questions derived from the requirement to match resources to expertise and access to care.",
+      "outcome": "supported",
+      "reason": "CDC selection factors cover expertise, local care, evacuation, space and weight. Two similar devices can have different utility if users, power, or the possible next action differ. The text clearly labels this an application.",
+      "section": "S05",
+      "challenge": "Does the example claim diagnostic or outcome validation?",
+      "sources": [
+        {
+          "source_id": "cdc-travel-health-kits-2026",
+          "passage_sha256": "ae827bc877b5015455aca3a44a52ad0676b3865bd9068dc5e481ea07b36c26b5"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "The expedition medic must know each carried drug’s indications and adverse effects. The provider dispensing or giving it must be competent to do so and recognize and promptly treat complications.",
+      "outcome": "supported",
+      "reason": "Faculty Medical Kit places indications/side effects with the medic and competence/complication care with any dispensing or administering provider. Can the actual provider treat a complication? That answer matters even when the expedition medic understands the drug.",
+      "section": "S05",
+      "challenge": "Separate responsibility for reference knowledge, administration and side effects.",
+      "sources": [
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "8ca34c6316478e9ef767de2bdb1e7b9f79a7bbb92eafda61dc3c6a2caa9b5bc2"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Ensure the expedition medic has a reliable drug reference available in the field.",
+      "outcome": "supported",
+      "reason": "Faculty Medical Kit gives a formulary app as an example of reference access. A reliable local reference also serves the recommendation.",
+      "section": "S05",
+      "challenge": "Must the chapter mandate a named British app?",
+      "sources": [
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "b9f3a147350dadcf41a9da1d3033d210bf088c84a1ad4d06ea02f51befcc6f3b"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Does the team have the correct formulation and route, any required diluent, equipment to give it, the instructions for the local product and a safe way to discard sharps?",
+      "outcome": "supported",
+      "reason": "Faculty Appendix D specifies that certain intramuscular drugs have specific diluents; Faculty sanitation competencies also address disposal of all waste. This is a check of product-specific dependencies and safe disposal, without choosing a drug, universal dilution, or sharps disposal technique.",
+      "section": "S05",
+      "challenge": "Does the injectable example name a route or diluent that might be wrong for a different formulation?",
+      "sources": [
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "9dbaa469608ccd96493d45e6e975647ca03cf185257582f81e457f081c4fd9a4"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Plan adequate supplies of trustworthy medication. Check national import and export restrictions and participants’ allergies, regular medications and potential interactions.",
+      "outcome": "supported",
+      "reason": "Faculty Medical Kit points 2, 3 and 5 support supply trustworthiness, variable restrictions and interaction/allergy review. A product available locally or normally permitted at home still needs these checks for this trip.",
+      "section": "S05",
+      "challenge": "Are these regulator-specific claims or actionable kit planning under K07?",
+      "sources": [
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "1bc0f38a0bce4b5837a5acb8a6fa0cbb75703f21c995f6e087c6ef69994135f5"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Keep drug-specific dose decisions with the current product information and the relevant clinical protocol.",
+      "outcome": "supported",
+      "reason": "Faculty medical planning expressly allows protocols for emergency medication at kits and its Medical Kit section advises reference access. No drug, route, dose, interval or threshold is selected by this chapter.",
+      "section": "S05",
+      "challenge": "Does the chapter itself authorize a dose or substitute only a formulary for the field protocol?",
+      "sources": [
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "72baeb82d237f187be4c3459cead615680a227ca574719d10cc11595801cf0d0"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Run through the likely duration of care while the patient is delayed, not just the originally advertised rescue time.",
+      "outcome": "supported",
+      "reason": "Faculty planning connects logistical support and evacuation routes with activity and medical support. A storm can extend care on the same route. This illustrates resupply planning and assigns no universal quantity or evacuation deadline.",
+      "section": "S06",
+      "challenge": "Is an advertised transfer time a guaranteed end to consumption?",
+      "sources": [
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "22df2fe4ad1a0ccb88d439cca97013216a90591d0c6861444cee907b2ddbedac"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Agree with the organizer which consumables can be resupplied locally and which need to remain with the group from the start.",
+      "outcome": "supported",
+      "reason": "Faculty governance explicitly names kit provision and supply/resupply. A confirmed field supply route and a closed road lead to different inventories.",
+      "section": "S06",
+      "challenge": "Does projected availability local to base guarantee stock in the field?",
+      "sources": [
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "564a429f2832a5ee586da8d12f48a7ae6d85edeb2de3508eb4acb1c526ea416e"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "If participants will split into parties, map where the trained person and essential equipment will be on each leg.",
+      "outcome": "supported",
+      "reason": "Faculty medical planning explicitly considers separate groups and conditions in the absence of the lead medic. The weather and river examples test actual access. The author allows rather than mandates a heavy central group kit.",
+      "section": "S06",
+      "challenge": "Could a party away from the medic assume the base provides full coverage?",
+      "sources": [
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "917070ddfe21bcd1633de662951d4b2f47bd048a5a81ac26917e5603dbeebcbf"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Assign responsibility for provision, funding and inspection.",
+      "outcome": "supported",
+      "reason": "Faculty Medical Kit requires explicit financial/provision ownership and repeated inspection. Inspection during handover is a practical occasion, with intervals appropriate to the trip, rather than a universal calendar threshold.",
+      "section": "S07",
+      "challenge": "Does delegation relieve the team of checking its kit?",
+      "sources": [
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "6a57bf488e98f4996761b2a756371b7f42d66e538ec39a4f02633b9adf3c2ef3"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Grouping supplies by task is one option. Put an inventory with the kit and make it clear who records removals.",
+      "outcome": "supported",
+      "reason": "Faculty Medical Kit requires organization, labels and a contents list; the chapter explicitly makes task grouping optional. An alternative accessible and labeled layout satisfies the same intent.",
+      "section": "S07",
+      "challenge": "Is one packing system claimed to be a validated standard?",
+      "sources": [
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "6a57bf488e98f4996761b2a756371b7f42d66e538ec39a4f02633b9adf3c2ef3"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Agree who handles medical kit provision and resupply, specialist advice, records and oversight.",
+      "outcome": "supported",
+      "reason": "Faculty governance gives shared agreement on resupply, supervision, specialist advice and records. The organizer can arrange logistics without inheriting clinical prescribing functions.",
+      "section": "S07",
+      "challenge": "Does K08 preserve operational and clinical governance roles?",
+      "sources": [
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "5b420b947be2918e9bf68aef9d8e33a3d0d0e2e6c36ceaf04d957228f03d8829"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Keep the group kit secure.",
+      "outcome": "supported",
+      "reason": "Faculty Medical Kit point 6 calls for secure storage of group kits. Distinguish access by an authorized field user from unregulated access by others.",
+      "section": "S07",
+      "challenge": "Does an accessible personal kit imply that group stock should be unlocked?",
+      "sources": [
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "c5529246e3314a5d0bc71b2148c88048bcb9a8d1cb59d30e13f1431cc76be94d"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "This is a team drill, not a validated performance test.",
+      "outcome": "supported",
+      "reason": "Faculty requires fit-for-purpose organization. Retrieving a dressing in clothing worn on the trip is an illustrative test of access. The text expressly disclaims validation and assigns no stopwatch criterion.",
+      "section": "S07",
+      "challenge": "Is glove retrieval presented as evidence of a measured benefit or a source-mandated time target?",
+      "sources": [
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "6a57bf488e98f4996761b2a756371b7f42d66e538ec39a4f02633b9adf3c2ef3"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Refill from the agreed supply route or revise the plan when a necessary capability has been lost.",
+      "outcome": "supported",
+      "reason": "Faculty governance gives the medic maintenance responsibility and both parties responsibility for reporting and learning from problems. A replaceable consumable permits resupply; when a function cannot be restored, reconsidering the medical plan follows the cited governance.",
+      "section": "S07",
+      "challenge": "Does a missing item mandate cancellation or automatically permit proceeding?",
+      "sources": [
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "c6dd24224f870c9c261d9991678622564a4b428b51600e3ba029cf8b49d9fb59"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Ask specifically who carries an advertised oxygen system, stretcher or AED, who can use it, and where it will be while the team is moving.",
+      "outcome": "supported",
+      "reason": "CDC Travel health kits lists a defibrillator, oxygen and stretcher as examples to ask about before departure. It does not promise any one of them. Location on the route and training affect usable capacity.",
+      "section": "S08",
+      "challenge": "Are listed operator resources actually assured on the route?",
+      "sources": [
+        {
+          "source_id": "cdc-adventure-travel-2026",
+          "passage_sha256": "010a5ddbe01e8aca3b69a437f77ac70413262064e2742cb4a7b060224fe73495"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Establish the route to a higher level of care and confirm what the policy covers.",
+      "outcome": "supported",
+      "reason": "Faculty states that communications, logistical support and evacuation routes are crucial. A phone link without a workable route is different from access to the next clinical facility.",
+      "section": "S08",
+      "challenge": "Is calling for help equivalent to access to referral care?",
+      "sources": [
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "22df2fe4ad1a0ccb88d439cca97013216a90591d0c6861444cee907b2ddbedac"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Avoid treating a scheduled communications check or an insurance card as physical access to supplies.",
+      "outcome": "supported",
+      "reason": "CDC Insurance expressly notes that coverage does not guarantee rescue and that transport may be unauthorized. No promise of evacuation or compensation is made.",
+      "section": "S08",
+      "challenge": "May insurance replace a concrete rescue plan?",
+      "sources": [
+        {
+          "source_id": "cdc-adventure-travel-2026",
+          "passage_sha256": "2d20fd3d80d327e5933e7f7ed17d15de4c83c67e8d29024726320cf5104fbeac"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Compare the inventory with clinical records, near misses and the medical plan before changing the kit for the next trip.",
+      "outcome": "supported",
+      "reason": "Faculty risk assessment addresses recording harm and near misses to inform future expeditions. Rare severe events are a separate planning concern in the same guidance. Retrospective use and prospective risk both govern, without a rule to delete unused supplies.",
+      "section": "S08",
+      "challenge": "Do zero recorded uses prove an emergency item unnecessary?",
+      "sources": [
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "469686075d0c19095296ea2d65fb5d22e95a11f153217fd67f0780d6d5e1a828"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Travel Health Kits",
+      "outcome": "supported",
+      "reason": "CDC Yellow Book 2026; provider guidance on essential kit items. The issuing chapter and title match, with no upgrade to trial evidence.",
+      "section": "S09",
+      "challenge": "Does the CDC kit reference match the edition and type of advice attributed?",
+      "sources": [
+        {
+          "source_id": "cdc-travel-health-kits-2026",
+          "passage_sha256": "ee906c6f1cd2d25083b66d9b4aa29928bc5861011529d2cfb86ad4f7e599c20b"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Updated guidance for medical provision for wilderness medicine",
+      "outcome": "supported",
+      "reason": "The Faculty of Pre-Hospital Care, Royal College of Surgeons of Edinburgh identifies itself in the original. Its recommendations are planning guidance; its annexes do not give worldwide legal force to a UK specification.",
+      "section": "S09",
+      "challenge": "Is the cited expedition-planning guidance the named Faculty document?",
+      "sources": [
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "f8e69f44a6c18a72feed8ce330d77f81ef30eec83c57bc110bf047dd61997c04"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Adventure Travel",
+      "outcome": "supported",
+      "reason": "The original is CDC Yellow Book 2026 Adventure Travel for healthcare providers. No supersession claim appears. Reconciled all nine sections and eleven claims; no medication regimen, quantitative decision boundary, unit, stated numerical efficacy, or unresolved original passage.",
+      "section": "S09",
+      "challenge": "Does the issuing source and edition cover adventure-specific kit and insurance questions?",
+      "sources": [
+        {
+          "source_id": "cdc-adventure-travel-2026",
+          "passage_sha256": "ef07bc38316504e50795934867c3b98dce7c558bf8f26b0fb27f194640939244"
+        }
+      ]
+    }
+  ],
+  "independent": [
+    {
+      "candidate_quote": "**Design for the route.** Build the kit for this group and route. Account for the people, activities, trip duration, evacuation options, expertise, carrying method, weight and space. [@cdc-travel-health-kits-2026]",
+      "outcome": "supported",
+      "reason": "For an extended group itinerary without quick evacuation, both call for matching supplies to the group and carry capacity. The source also names local care, which the chapter addresses under external support. Neither gives a fixed inventory.",
+      "id": "I01",
+      "sources": [
+        {
+          "source_id": "cdc-travel-health-kits-2026",
+          "passage_sha256": "14bbda8fa6e162b6118e001f560d33405ca84e96bd9488e6b0ca9ce09da6ca8b"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Ask what emergency equipment the guide or operator actually provides before departure. Check medical and evacuation coverage, including exclusions for the planned activity. [@cdc-adventure-travel-2026]",
+      "outcome": "supported",
+      "reason": "A guided climber with ordinary travel insurance would verify where the rescue gear is and whether climbing or rescue is excluded before departure under both instructions.",
+      "id": "I02",
+      "sources": [
+        {
+          "source_id": "cdc-adventure-travel-2026",
+          "passage_sha256": "280f516dbcd94b5c53fe7c5e4516fd7f2213fff56b2ae13830691e187107143c"
+        },
+        {
+          "source_id": "cdc-adventure-travel-2026",
+          "passage_sha256": "2c024fc4bdb97760f84df5a534bf1fa6a4011d770ef4f58efda1a9f1a226d243"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "**Personal and group equipment.** Carry personal supplies for regular treatment, recurring problems and minor injuries in an accessible, durable, water-resistant container. [@cdc-travel-health-kits-2026]",
+      "outcome": "supported",
+      "reason": "For a traveler using maintenance and rescue medication, both specify personal supplies kept available and protected during travel.",
+      "id": "I03",
+      "sources": [
+        {
+          "source_id": "cdc-travel-health-kits-2026",
+          "passage_sha256": "31b20dae865d6ef3d98bbf63f14b6e7ddf01af2223562692a09d5ac6197ea302"
+        },
+        {
+          "source_id": "cdc-travel-health-kits-2026",
+          "passage_sha256": "6871d90a6e09d024062f85cef25d13773c66a5c7e684e49f770814b902d7ddf6"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Guides and leaders with advanced first-aid training should start with a personal kit, add items suited to their training and trip risks, and carry safety and rescue equipment. [@cdc-travel-health-kits-2026]",
+      "outcome": "supported",
+      "reason": "An advanced-first-aid leader starts from personal contents, selects additions for training and trip risks, and includes rescue and safety items under either text. This does not assign every expanded-table item to the guide.",
+      "id": "I04",
+      "sources": [
+        {
+          "source_id": "cdc-travel-health-kits-2026",
+          "passage_sha256": "2a110ab3a7e22268409d0e2db3fefc6f411b809b5dde2ae6057b5b816ffdcbe5"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "**Before the kit is signed out.** Assign responsibility for provision, funding and inspection. Check for damaged items, inadequate stock and expired contents. Keep an organized, labeled inventory. [@fphc-wilderness-medical-provision-2019]",
+      "outcome": "supported",
+      "reason": "A medic receiving an understocked or damaged kit would identify the shortfall before handover under either text. The full chapter also retains periodic inspection after sign-out.",
+      "id": "I05",
+      "sources": [
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "26cc48a923b2f16236be0f120dc3d3ff37bc599f8b6b9e7d4acfb67710c520b8"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "The expedition medic must know each carried drug’s indications and adverse effects. The provider dispensing or giving it must be competent to do so and recognize and promptly treat complications. [@fphc-wilderness-medical-provision-2019]",
+      "outcome": "supported",
+      "reason": "If a clinician chooses a drug and someone else gives it, the medic needs knowledge of every carried drug and the actual provider needs competence in administration and managing complications. Both passages preserve that distinction.",
+      "id": "I06",
+      "sources": [
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "414dfb5cef1e61d99bf69d547e2d8160b93cc7d97a0d6c5a01a9734c8bba7fd9"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Check equipment and supplies for preparing and administering the medicines being carried. [@fphc-wilderness-medical-provision-2019]",
+      "outcome": "supported",
+      "reason": "For a carried preparation requiring reconstitution, the pre-sign-out check covers the means to prepare and give it. The detailed chapter explicitly calls for the required diluent. Neither instructs crews to give or stock an injectable regardless of need.",
+      "id": "I07",
+      "sources": [
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "2b214b57c9a7f62e6503c3eb9b3326e400fd78e8a4e3facb9faa7d4d9f650999"
+        },
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "051de78202434be605ebe2c6b44dc052a89795cdcdd7c4ee9419892151cd3622"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Start with likely presentations from this activity and population. An itinerary with frequent foot problems and prolonged walking needs repeated foot and wound care. A low-frequency emergency can still warrant a dedicated treatment when it is foreseeable, time-sensitive and within the team’s competence. A planned approach to both categories is more useful than spending the entire weight allowance on a single striking hazard. The Faculty explicitly notes the frequency of minor illnesses and injuries and the difficulty of planning for uncommon severe events. [@fphc-wilderness-medical-provision-2019]",
+      "outcome": "supported",
+      "reason": "For a walking trip where blister treatment is commonly repeated, both retain resources for routine problems while allowing a reasoned addition for a foreseeable severe event. No probability threshold or mandatory drug is introduced.",
+      "id": "I08",
+      "sources": [
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "32e4705baa54896836fda72ac1cee98a5fef8b4fa88092bd01b718385175d127"
+        },
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "6f6c8ead4b9d3fd3a6f80c06108afed03bcd7adfc4d181e68dc1780dc22a0697"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "The Faculty advises team members to carry a personal first-aid kit on their person and allows the composition of the group kit to vary with the environment and medical plan. [@fphc-wilderness-medical-provision-2019]",
+      "outcome": "supported",
+      "reason": "For a hiker leaving the team base, both direct on-person carriage of a personal kit and permit the shared inventory to reflect the environment. The Faculty explicitly says at all times. The candidate gives no exception to the on-person advice.",
+      "id": "I09",
+      "sources": [
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "4f98fb83fed9b15a2eab0c50ef5361535f2367d735564b5dd42f6bca2038eb6c"
+        },
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "e177e04d906c3ed6c18d99a89ac150b60307c40575c9a21045b4c8aef8358fe8"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "A group cache at base does little for someone separated from it on a day walk. Ask individuals to show how their regular or rescue medicines will remain accessible on the relevant part of the route. Handle health details privately and agree who needs to know about a particular contingency.",
+      "outcome": "supported",
+      "reason": "A hiker separating from base needs accessible medicines. The source supports personal carriage and privacy. The demonstration and discussion of who needs the information are practical ways of implementing those requirements.",
+      "id": "I10",
+      "sources": [
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "4f98fb83fed9b15a2eab0c50ef5361535f2367d735564b5dd42f6bca2038eb6c"
+        },
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "5f9ddfbfa9897ab4ceb5467d1be0bc27dcf345b7ea21c2a5d6639c242364f4a5"
+        },
+        {
+          "source_id": "cdc-travel-health-kits-2026",
+          "passage_sha256": "907a34be1329f94123fe2638490d585973eddb18ec5e263467f812383ea33f04"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "The extended group kit supports multiple people and a different level of care. A licensed clinician and a guide with advanced first aid can use different parts of the CDC extended-kit table. A listing in the table is a suggestion for planning. It does not establish permission to perform a procedure or prescribe for somebody else. Review the guide's training and the clinical supervision arranged for this trip.",
+      "outcome": "supported",
+      "reason": "A first-aid guide finding a prescription drug or procedural instrument listed cannot infer authority to use it on a client. Both CDC texts treat selection as conditional. The Faculty also requires appropriate scope and identifies supervision as a planning responsibility.",
+      "id": "I11",
+      "sources": [
+        {
+          "source_id": "cdc-travel-health-kits-2026",
+          "passage_sha256": "2a110ab3a7e22268409d0e2db3fefc6f411b809b5dde2ae6057b5b816ffdcbe5"
+        },
+        {
+          "source_id": "cdc-travel-health-kits-2026",
+          "passage_sha256": "2caea4ae5d177ef287bdf5b0e71d05671b8f9a633e22b84e924a4454dcd09488"
+        },
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "83ce6a195f3975eedfdb0469e17db2b672e2c8f643f214f117bc91f39f1b040e"
+        },
+        {
+          "source_id": "cdc-adventure-travel-2026",
+          "passage_sha256": "3a6e1d8027e81a42781feb5b37e46e33c462f9f6c24d0e4b7e71b027c9e851ec"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "CDC cautions that third-party prescription use is unlawful in most jurisdictions and advises leaving prescribing for guide stock intended for clients to the guide company medical director. [@cdc-adventure-travel-2026]",
+      "outcome": "supported",
+      "reason": "For client-use guide stock, the CDC cautions a clinician asked to prescribe and prefers the company medical director. The candidate retains “most jurisdictions” and advice rather than a universal prohibition or permission. Neither asserts that medical-director involvement overrides local law.",
+      "id": "I12",
+      "sources": [
+        {
+          "source_id": "cdc-adventure-travel-2026",
+          "passage_sha256": "3a6e1d8027e81a42781feb5b37e46e33c462f9f6c24d0e4b7e71b027c9e851ec"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For medicines the guide company medical director lawfully arranges, document who will assess, administer and follow up. Assigning those tasks cannot establish prescribing authority. [@cdc-adventure-travel-2026] [@cdc-travel-health-kits-2026] [@fphc-wilderness-medical-provision-2019]",
+      "outcome": "supported",
+      "reason": "Once a director has lawfully arranged stock, the trip can record who will assess, give the medicine and follow up. Assigning duties does not authorize the guide to prescribe. The Faculty benchmark requires professional authorization, and CDC guidance on guide-stock prescribing remains applicable.",
+      "id": "I13",
+      "sources": [
+        {
+          "source_id": "cdc-adventure-travel-2026",
+          "passage_sha256": "3a6e1d8027e81a42781feb5b37e46e33c462f9f6c24d0e4b7e71b027c9e851ec"
+        },
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "ba6027e3d1ad2fad3bcd0dc13ca2d6a778c0eba6d6fd2539247aa2c9e333cb7f"
+        },
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "2ba216e9391a987acfad33e7de5adbda80ec5c0545de158b160ab3493ecc9d2b"
+        },
+        {
+          "source_id": "cdc-travel-health-kits-2026",
+          "passage_sha256": "2a110ab3a7e22268409d0e2db3fefc6f411b809b5dde2ae6057b5b816ffdcbe5"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For each likely presentation, identify what observation would change management. For a proposed thermometer, check its operating range, how the team will take a measurement, whether the user can interpret the reading and where the batteries will be kept. For any proposed device, consider the person who will interpret the result, the consequences of an incorrect reading, consumables and power, and what action can actually follow. A diagnostic device can be valuable even when its only useful consequence is a better-informed request for evacuation. It is a poor use of weight when the team cannot get a usable measurement and would take the same action either way. These are practical selection questions derived from the requirement to match resources to expertise and access to care. [@cdc-travel-health-kits-2026] [@fphc-wilderness-medical-provision-2019]",
+      "outcome": "supported",
+      "reason": "For a cold casualty, a thermometer with an unsuitable range cannot produce the intended observation. Both allow a suitable device to be selected for escalation or remote advice. The chapter asks about power, interpretation and feasibility as planning examples. It imposes no treatment or evacuation threshold.",
+      "id": "I14",
+      "sources": [
+        {
+          "source_id": "cdc-travel-health-kits-2026",
+          "passage_sha256": "b3aad8cd977facba518504f5f3f61a684b77372b245c5dea3d8d7a11e287ed66"
+        },
+        {
+          "source_id": "cdc-travel-health-kits-2026",
+          "passage_sha256": "14bbda8fa6e162b6118e001f560d33405ca84e96bd9488e6b0ca9ce09da6ca8b"
+        },
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "c2bc29435baf16b2d6183c14379bf5a27cfd7e8884e653cbd91372a51ed4de03"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Ensure the expedition medic has a reliable drug reference available in the field.",
+      "outcome": "supported",
+      "reason": "A team losing connectivity still needs access to drug information. Both support an accessible field reference. The Faculty gives the BNF app as an example and neither requires that particular format.",
+      "id": "I15",
+      "sources": [
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "00cb00b5125898d58337b4e6af23fc0c277614976133c88672bea79e4e4fa47d"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Consider a proposed injectable medicine. The vial alone cannot deliver a dose. Does the team have the correct formulation and route, any required diluent, equipment to give it, the instructions for the local product and a safe way to discard sharps? Check allergies and interactions before use and confirm that the person responsible can identify and promptly treat complications.",
+      "outcome": "supported",
+      "reason": "Given a route-specific diluent or a known drug allergy, both require competent staff and suitable materials to give the drug safely. Checking the local product and arranging for sharps disposal are practical preparation questions. The chapter supplies no drug, dose or automatic instruction to inject.",
+      "id": "I16",
+      "sources": [
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "2b214b57c9a7f62e6503c3eb9b3326e400fd78e8a4e3facb9faa7d4d9f650999"
+        },
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "051de78202434be605ebe2c6b44dc052a89795cdcdd7c4ee9419892151cd3622"
+        },
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "414dfb5cef1e61d99bf69d547e2d8160b93cc7d97a0d6c5a01a9734c8bba7fd9"
+        },
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "4ca7d448d7221e218db5df24537258da6399d7e6e1c41c4975c133f885f02d95"
+        },
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "541e32aaa590ba8b54f311a9b142974ac37be13962ac3445a2fcaec0b1c6e64a"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Keep drug-specific dose decisions with the current product information and the relevant clinical protocol.",
+      "outcome": "supported",
+      "reason": "This directs the reader elsewhere for dose decisions. The Faculty endorses access to reference material and planning responsibility for protocols. Neither specifies a dose, selects a brand of reference, or directs a clinician to delay urgent care until separate documents are located.",
+      "id": "I17",
+      "sources": [
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "00cb00b5125898d58337b4e6af23fc0c277614976133c88672bea79e4e4fa47d"
+        },
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "47e900dfd1bd1d19d38159ec325e8e05c761b7b05361b8b00f0601d08be3333f"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Plan adequate supplies of trustworthy medication. Check national import and export restrictions and participants’ allergies, regular medications and potential interactions. [@fphc-wilderness-medical-provision-2019]",
+      "outcome": "supported",
+      "reason": "On a cross-border trip with a participant on regular medication, both check supply, drug quality, legal restrictions, allergies and interactions before finalizing stock. Neither promises that a particular medicine may be imported.",
+      "id": "I18",
+      "sources": [
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "7885a473945adc1816bb3b06784a9861a540b703d5bd176610de45d173ad8174"
+        },
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "e04c0f03ac4197653609eb416a76ee66b361bd4c8f0a149d2808a58993e01022"
+        },
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "4ca7d448d7221e218db5df24537258da6399d7e6e1c41c4975c133f885f02d95"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Consumption depends on the number of people, the likelihood of illness or injury, repeated care and time until resupply. A single uncomplicated dressing change near a roadhead and repeated dressing changes for the same patient during a storm place different demands on stock. Run through the likely duration of care while the patient is delayed, not just the originally advertised rescue time. Agree with the organizer which consumables can be resupplied locally and which need to remain with the group from the start. These scenarios illustrate how to use the Faculty's planning criteria; they supply no universal item count. Build the kit for this group and route. Account for the people, activities, trip duration, evacuation options, expertise, carrying method, weight and space. [@cdc-travel-health-kits-2026] [@fphc-wilderness-medical-provision-2019]",
+      "outcome": "supported",
+      "reason": "A delayed evacuation may require several dressing changes. The source leaves the count to the expedition plan. The chapter models a delay and local resupply without mandating a fixed minimum or assuming local restocking.",
+      "id": "I19",
+      "sources": [
+        {
+          "source_id": "cdc-travel-health-kits-2026",
+          "passage_sha256": "14bbda8fa6e162b6118e001f560d33405ca84e96bd9488e6b0ca9ce09da6ca8b"
+        },
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "8c95a3c5c0e0c3d0ffd3ff0636826ce60bc6418be646590a54eedf91ce4782cb"
+        },
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "ff79a5ecdaaba4a1580a7e0c60c25339139d182ad99a473ee0b1b4cfcfed23fd"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "If participants will split into parties, map where the trained person and essential equipment will be on each leg. A lightweight personal kit and a heavier central kit may be reasonable while all parties return to the same staffed base. If a river becomes impassable and separates the base from the hikers, neither the staff nor the equipment is reliably accessible. Reassess the plan before proceeding. Weight that cannot be carried safely and equipment that remains out of reach both limit care. [@cdc-travel-health-kits-2026] [@fphc-wilderness-medical-provision-2019]",
+      "outcome": "supported",
+      "reason": "For hikers whose return to a staffed base depends on a river crossing, both account for possible separation. The central kit is conditional, personal supplies travel with individuals and the chapter calls for reassessment after access changes. No automatic cancellation or evacuation is imposed.",
+      "id": "I20",
+      "sources": [
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "59fe0e24fbd4193b435a033fc27d15d9eee7efeb8be49e99865760e86a102ecd"
+        },
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "4f98fb83fed9b15a2eab0c50ef5361535f2367d735564b5dd42f6bca2038eb6c"
+        },
+        {
+          "source_id": "cdc-travel-health-kits-2026",
+          "passage_sha256": "14bbda8fa6e162b6118e001f560d33405ca84e96bd9488e6b0ca9ce09da6ca8b"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Keep medicines and other supplies protected and readily accessible to authorized users. A secure but inaccessible kit and an unlocked kit whose contents drift are different failures of the same plan. Agree who handles medical kit provision and resupply, specialist advice, records and oversight. Keep the group kit secure. [@fphc-wilderness-medical-provision-2019] [@cdc-travel-health-kits-2026]",
+      "outcome": "supported",
+      "reason": "For a locked group cache, the team must arrange access for the people delivering care and clarify responsibilities. Security accords with Faculty advice, and planning for retrieval reconciles it with use in the field. Neither requires open access for every participant.",
+      "id": "I21",
+      "sources": [
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "acbfa353cab0f4fcf1acc36969cddcb5cb1bf2f6be558031f2cddabc579453ee"
+        },
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "8c95a3c5c0e0c3d0ffd3ff0636826ce60bc6418be646590a54eedf91ce4782cb"
+        },
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "2d651d2ec8996c1db5d7b3950b267840431c8b29f5a53d716fa4e69e0341b6be"
+        },
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "0e83df4f5b0fd85579679ef01e3283c4dc79ba6a6ec11384abc9583ae1f8243b"
+        },
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "ba6027e3d1ad2fad3bcd0dc13ca2d6a778c0eba6d6fd2539247aa2c9e333cb7f"
+        },
+        {
+          "source_id": "cdc-travel-health-kits-2026",
+          "passage_sha256": "907a34be1329f94123fe2638490d585973eddb18ec5e263467f812383ea33f04"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "After an item is used, document what remains and whether the next stage is still supportable. Refill from the agreed supply route or revise the plan when a necessary capability has been lost. The Faculty assigns responsibility for reporting problems and maintaining equipment and supplies. [@fphc-wilderness-medical-provision-2019]",
+      "outcome": "supported",
+      "reason": "If the last necessary item is used, check capacity for the next leg and restore it or change the plan. This implements shared reporting, maintenance and supply responsibilities, leaving the field decision to the team.",
+      "id": "I22",
+      "sources": [
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "e73227df31509180a0f3c3db5aed755b4adfcf94a452c962ffc85cfa619cacb3"
+        },
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "8c95a3c5c0e0c3d0ffd3ff0636826ce60bc6418be646590a54eedf91ce4782cb"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Ask specifically who carries an advertised oxygen system, stretcher or AED, who can use it, and where it will be while the team is moving. On a supported event those answers can reduce unnecessary duplication. On a remote expedition they may reveal that the emergency equipment is available only at a lodge. The insurer, rescue service, operator and clinical team have different roles. Establish the route to a higher level of care and confirm what the policy covers. Avoid treating a scheduled communications check or an insurance card as physical access to supplies. [@cdc-adventure-travel-2026] [@fphc-wilderness-medical-provision-2019]",
+      "outcome": "supported",
+      "reason": "For a trek advertising an AED available only at the lodge, both distinguish nominal provision from usable equipment and an actual evacuation route. Confirming carriage and personnel implements the CDC query; neither guarantees rescue or dictates a device for every trip.",
+      "id": "I23",
+      "sources": [
+        {
+          "source_id": "cdc-adventure-travel-2026",
+          "passage_sha256": "280f516dbcd94b5c53fe7c5e4516fd7f2213fff56b2ae13830691e187107143c"
+        },
+        {
+          "source_id": "cdc-adventure-travel-2026",
+          "passage_sha256": "dc2f72d1d6aeb5994c171e77e64f2b3e63029a21d12128ee9c896302391ee642"
+        },
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "171ab5c6b6df8cc78367dbd1dab22133eb861192c01c20e632a8c44c5c44a599"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "On return, review what was used, what failed and what could not be accessed. An unused emergency item is not automatically unnecessary. A missing item never appears in a consumption count. Compare the inventory with clinical records, near misses and the medical plan before changing the kit for the next trip. This interpretation of the postexpedition review preserves the distinction between usual consumption and preparation for a rare but serious event. [@fphc-wilderness-medical-provision-2019]",
+      "outcome": "supported",
+      "reason": "An unused item for a rare emergency is reviewed alongside risks and records before removal. The guidance supports learning from incidents and planning for uncommon events. The chapter leaves the decision to retain or remove it to the team.",
+      "id": "I24",
+      "sources": [
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "1cb3d635b3eb318a7a5f91d3ab304e9da403afa3fcd2d0bd68e190dc780af544"
+        },
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "32e4705baa54896836fda72ac1cee98a5fef8b4fa88092bd01b718385175d127"
+        },
+        {
+          "source_id": "fphc-wilderness-medical-provision-2019",
+          "passage_sha256": "eec9f20a6aa97b8b85681b8b0a9c011e30150dd0efd0abb901f60a1145052098"
+        }
+      ]
+    }
+  ]
+}
