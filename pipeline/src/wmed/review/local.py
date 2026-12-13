@@ -21,8 +21,8 @@ from wmed.publication.identity import packet_digest, split_frontmatter
 from wmed.verification.binding import direct_binding
 from wmed.verification.context import load_context
 from wmed.verification.preflight import load_source_metadata, run_preflight
-from wmed.verification.units import VerificationUnit, contract_units
-from wmed.verification.verifier import build_verifier_request, postprocess_verifier_response
+from wmed.verification.units import VerificationUnit, contract_units, render_unit_checklist
+from wmed.verification.verifier import postprocess_verifier_response, render_contract, verifier_schema
 
 
 def encode(value):
@@ -132,24 +132,29 @@ def prepare(paths, args):
     missing = set(draft_citations(body)) - included
     if missing:
         raise ValueError("Cited originals missing from the frozen evidence: " + ", ".join(sorted(missing)))
-    req = build_verifier_request(args.topic, draft, packet, corpus,
-        (paths.prompts / "codex-chapter-review.md").read_text(),
-        contract=contract, scope_text=scope, use_matrix=True,
-        units=[*contract_units(contract), *preflight.attention_units])
+    units = [*contract_units(contract), *preflight.attention_units]
+    evidence_index = "\n".join(line for line in corpus.splitlines() if line.startswith('<source id="'))
+    review_input = "\n\n".join((
+        f"# Whole-chapter reading for {args.topic}",
+        "Read candidate.md, packet.json and corpus.txt directly. The source inventory below "
+        "identifies abbreviated representations. A lead or excerpt can support only what it contains.",
+        evidence_index, scope, render_contract(contract), render_unit_checklist(units),
+    ))
+    primary_protocol = (paths.prompts / "codex-chapter-review.md").read_text().format(topic_id=args.topic)
     discrepancy_review = (paths.prompts / "clinical-discrepancy-review.md").read_text()
     note_protocol = (paths.prompts / "physician-review-note.md").read_text()
-    instructions = "\n\n".join((req.instructions, discrepancy_review, note_protocol))
+    instructions = "\n\n".join((primary_protocol, discrepancy_review, note_protocol))
     meta = {"workflow": "codex-clinical-review-v3",
             "instruction_protocol": (paths.prompts / "independent-instruction-check.md").read_text() + "\n\n" + note_protocol,
             "topic": args.topic, "writer": args.writer.strip(),
             "source_context": args.context, "contract": contract.model_dump(mode="json") if contract else None,
-            "units": [u.model_dump(mode="json") for u in req.units],
+            "units": [u.model_dump(mode="json") for u in units],
             "sections": {k: v.splitlines()[0] for k, v in sections(draft).items()}}
     if not meta["writer"]:
         raise ValueError("Name the authoring session or historical draft provenance")
     files = {"candidate.md": candidate, "packet.json": packet_bytes, "corpus.txt": corpus.encode(),
-             "input.md": req.input_text.encode(), "instructions.md": instructions.encode(),
-             "response-schema.json": encode(req.schema_), "review.json": encode(meta)}
+             "input.md": review_input.encode(), "instructions.md": instructions.encode(),
+             "response-schema.json": encode(verifier_schema(units)), "review.json": encode(meta)}
     return store(paths.runs / "local-review" / args.topic / "requests", files)
 
 
