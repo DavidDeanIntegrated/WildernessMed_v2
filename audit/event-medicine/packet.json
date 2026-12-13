@@ -1,0 +1,1529 @@
+{
+  "topic_id": "event-medicine",
+  "generated_at": "2026-12-12T00:00:00-07:00",
+  "evidence_through": "2026-12-12",
+  "sources": [
+    {
+      "source_id": "hoffman-ultrasupport-2020",
+      "type": "Ultramarathon medical support consensus recommendations",
+      "evidence_tier": 2,
+      "note": "Hoffman et al., Recommendations on the Appropriate Level of Medical Support at Ultramarathons (accessed 2026-12-10)"
+    },
+    {
+      "source_id": "hoffman-ultra-remote-2014",
+      "type": "Ultra-endurance medical services consensus recommendations",
+      "evidence_tier": 2,
+      "note": "Hoffman et al., Medical Services at Ultra-Endurance Foot Races in Remote Environments (accessed 2026-12-10)"
+    },
+    {
+      "source_id": "wms-heat-2024",
+      "type": "Wilderness Medical Society heat illness guideline",
+      "evidence_tier": 2,
+      "note": "Wilderness Medical Society Clinical Practice Guidelines for the Prevention and Treatment of Heat Illness: 2024 Update"
+    },
+    {
+      "source_id": "wms-eah-2020-full",
+      "type": "Wilderness Medical Society exercise-associated hyponatremia guideline",
+      "evidence_tier": 2,
+      "note": "Wilderness Medical Society Clinical Practice Guidelines for the Management of Exercise-Associated Hyponatremia: 2019 Update"
+    },
+    {
+      "source_id": "boston-marathon-eah",
+      "type": "Prospective observational marathon cohort",
+      "evidence_tier": 2,
+      "note": "Hyponatremia among Runners in the Boston Marathon"
+    },
+    {
+      "source_id": "hoffman-ultrasupport-2020-figure",
+      "type": "Hoffman 2020 Figure 1, verified branch transcription",
+      "evidence_tier": 2,
+      "note": "Hoffman et al., Recommendations on the Appropriate Level of Medical Support at Ultramarathons — selected figure labels, paths and footnotes (accessed 2026-12-12)"
+    },
+    {
+      "source_id": "wms-heat-2024-figure",
+      "type": "WMS Heat 2024 Figure 1, verified branch transcription",
+      "evidence_tier": 2,
+      "note": "Wilderness Medical Society Clinical Practice Guidelines for the Prevention and Treatment of Heat Illness: 2024 Update — selected figure labels, paths and footnotes (accessed 2026-12-12)"
+    },
+    {
+      "source_id": "wms-eah-2020-branches",
+      "type": "WMS EAH 2019 update field figure, verified branch transcription",
+      "evidence_tier": 2,
+      "note": "Wilderness Medical Society Clinical Practice Guidelines for the Management of Exercise-Associated Hyponatremia: 2019 Update — selected figure labels, paths and footnotes (accessed 2026-12-12)"
+    }
+  ],
+  "claims": [
+    {
+      "id": "E01",
+      "category": "prevention",
+      "claim": "For organized ultras, use Hoffman Fig. 1 (entrants, distance, remoteness, extremes). Level 3 is the floor. Track runners, plan transport, disclose care and meet local and sanctioning rules.",
+      "source_ids": [
+        "hoffman-ultrasupport-2020",
+        "hoffman-ultrasupport-2020-figure"
+      ],
+      "evidence_strength": "§§3–4, Fig. 1 and caption, Table 1",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "hoffman-ultrasupport-2020",
+        "hoffman-ultrasupport-2020-figure"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "E02",
+      "category": "prevention",
+      "claim": "The medical and race directors plan together for a course change, delay or cancellation. Consult permitting agencies and responders about nearby wildfire. Cancel if the race would burden the response.",
+      "source_ids": [
+        "hoffman-ultrasupport-2020"
+      ],
+      "evidence_strength": "§6.2, especially §§6.2.2–6.2.3 and §7.2",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "hoffman-ultrasupport-2020"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "E03",
+      "category": "prevention",
+      "claim": "Assign an EMS contact, plan backup communications and track runners and withdrawals. Match staff and supplies to station roles and anticipated conditions.",
+      "source_ids": [
+        "hoffman-ultra-remote-2014",
+        "hoffman-ultrasupport-2020"
+      ],
+      "evidence_strength": "2014 §§3.3–3.4, 4.3 and 2020 §§3.3–3.5, 3.10, 7.3, 7.5",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "hoffman-ultra-remote-2014",
+        "hoffman-ultrasupport-2020"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "E04",
+      "category": "treatment",
+      "claim": "Stabilize airway, breathing and circulation (ABCs). Cool suspected heat stroke on scene before evacuation when safe and feasible unless another life threat takes priority.",
+      "source_ids": [
+        "wms-heat-2024"
+      ],
+      "evidence_strength": "Field Treatment pp. 116S–117S, Table 3 and footnote b",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-heat-2024"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "E05",
+      "category": "prevention",
+      "claim": "Teach runners and volunteers to avoid overdrinking. Drink to thirst or individualize intake using losses estimated during training.",
+      "source_ids": [
+        "wms-eah-2020-full"
+      ],
+      "evidence_strength": "Prevention p. 54, avoiding overdrinking 1A, intake strategy and education 1C",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-eah-2020-full"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "E06",
+      "category": "diagnosis",
+      "claim": "Overdrinking with bloating or confusion suggests exercise-associated hyponatremia (EAH). Check sodium in symptomatic at-risk runners if available. Otherwise assess intake, losses and signs.",
+      "source_ids": [
+        "wms-eah-2020-full"
+      ],
+      "evidence_strength": "Prehospital Assessment p. 54, grade 1C",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-eah-2020-full"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "E07",
+      "category": "other",
+      "claim": "Under the remote race consensus, the medical director decides medical withdrawal after discussion with the runner and race director. Missing a published time cutoff independently ends competition.",
+      "source_ids": [
+        "hoffman-ultra-remote-2014",
+        "hoffman-ultrasupport-2020"
+      ],
+      "evidence_strength": "2014 §4.9 and 2020 §6.4",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "hoffman-ultra-remote-2014",
+        "hoffman-ultrasupport-2020"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "E08",
+      "category": "prevention",
+      "claim": "Verify licensure and scope in each jurisdiction. Agree on access, transport and receiving facilities with the local services covering each sector.",
+      "source_ids": [
+        "hoffman-ultrasupport-2020",
+        "hoffman-ultra-remote-2014"
+      ],
+      "evidence_strength": "2020 §§3.2, 3.5–3.7, 6.8, 7.1–7.3 and 2014 §§3.1–3.4",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "hoffman-ultrasupport-2020",
+        "hoffman-ultra-remote-2014"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "E09",
+      "category": "epidemiology",
+      "claim": "In this Boston cohort, finish-line weight gain was independently associated with hyponatremia. EAH can also occur in a runner who loses weight.",
+      "source_ids": [
+        "boston-marathon-eah",
+        "wms-eah-2020-full"
+      ],
+      "evidence_strength": "Almond et al., Results and Table 2, WMS EAH Prevention p. 54",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "E10",
+      "category": "other",
+      "claim": "Record every medication given and any significant problem requiring more than a cursory assessment or intervention. Include times, reassessments and disposition. Documenting routine blister care is optional.",
+      "source_ids": [
+        "hoffman-ultra-remote-2014",
+        "hoffman-ultrasupport-2020"
+      ],
+      "evidence_strength": "2014 §3.4 and 2020 §§6.6–6.8, 6.11",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "hoffman-ultra-remote-2014",
+        "hoffman-ultrasupport-2020"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "E11",
+      "category": "treatment",
+      "claim": "Check response and breathing. In suspected arrest call emergency medical services (EMS), start compressions and use an automated external defibrillator. Check glucose in altered collapse if available.",
+      "source_ids": [
+        "hoffman-ultra-remote-2014"
+      ],
+      "evidence_strength": "§§2.5 and 4.4, immediate resuscitation, early AED, glucose for urgent differential",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "hoffman-ultra-remote-2014"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "E12",
+      "category": "treatment",
+      "claim": "Immerse in ice water. Without ice, use the coldest water available. Support the head and protect the airway. If immersion is impractical, wet the whole body and fan.",
+      "source_ids": [
+        "wms-heat-2024"
+      ],
+      "evidence_strength": "Cold Water Immersion Therapy and Evaporative Cooling pp. 118S–119S, strong recommendations, Target Cooling Temperatures p. 121S",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-heat-2024"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "E13",
+      "category": "evacuation",
+      "claim": "Arrange emergency hospital transport now for suspected heat stroke. Activate EMS for inadequate cooling, persistent encephalopathy or suspected organ injury. Cool en route to target.",
+      "source_ids": [
+        "wms-heat-2024-figure",
+        "wms-heat-2024"
+      ],
+      "evidence_strength": "Fig. 1 p. 118S, Table 3 footnote b and Hospital Treatment p. 119S, qualified field release below",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-heat-2024-figure",
+        "wms-heat-2024"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "E14",
+      "category": "treatment",
+      "claim": "If heat stroke and severe EAH may coexist, cool after stabilization while preparing intravenous (IV) hypertonic saline. Test sodium if available.",
+      "source_ids": [
+        "wms-eah-2020-full",
+        "wms-heat-2024"
+      ],
+      "evidence_strength": "EAH Severe EAH p. 57 and Heat Field Treatment pp. 116S–118S",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-eah-2020-full",
+        "wms-heat-2024"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "E15",
+      "category": "treatment",
+      "claim": "In adults with strongly suspected severe EAH, give 100 mL of 3% saline IV now for encephalopathy or for respiratory distress suggesting pulmonary edema without obvious hyperthermia, even if alert.",
+      "source_ids": [
+        "wms-eah-2020-full",
+        "wms-eah-2020-branches"
+      ],
+      "evidence_strength": "Severe EAH p. 57 (encephalopathy with or without pulmonary edema, grade 1C, and pulmonary presentation in detailed text), field figure p. 56",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-eah-2020-full",
+        "wms-eah-2020-branches"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "E16",
+      "category": "evacuation",
+      "claim": "Confusion, ataxia, seizure or respiratory distress in suspected EAH calls for emergency transfer. Alert EMS and hospital to EAH and the danger of hypotonic fluids.",
+      "source_ids": [
+        "wms-eah-2020-full",
+        "wms-eah-2020-branches"
+      ],
+      "evidence_strength": "Tables 2–3, Severe EAH and Appropriate Transfer pp. 55–58, transfer warning 2C",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-eah-2020-full",
+        "wms-eah-2020-branches"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "E17",
+      "category": "treatment",
+      "claim": "Withhold hypotonic drinks in suspected EAH. IV hypotonic fluids are contraindicated in suspected fluid-overload EAH.",
+      "source_ids": [
+        "wms-eah-2020-full"
+      ],
+      "evidence_strength": "Oral Fluid Restriction p. 56 and Intravenous Solutions p. 57, separate grade 1C recommendations",
+      "confidence": "moderate",
+      "recommendation": "against",
+      "recommendation_source_ids": [
+        "wms-eah-2020-full"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "E18",
+      "category": "treatment",
+      "claim": "For an altered child or one in respiratory distress, support ABCs, cool suspected heat stroke and call pediatric-capable transport now. Use pediatric orders or seek dosing advice during rescue.",
+      "source_ids": [
+        "wms-heat-2024",
+        "wms-eah-2020-full",
+        "hoffman-ultrasupport-2020"
+      ],
+      "evidence_strength": "Event application of Heat Field Treatment and Hydration, EAH Severe EAH, Hoffman §§3.8, 6.8, 7.2. No pediatric HTS dose supplied.",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": true
+    },
+    {
+      "id": "E19",
+      "category": "evacuation",
+      "claim": "Consider self-care only for healthy exertional cases adequately cooled under a medically supervised standing protocol, with baseline mentation and mobility within 2 h and a baseline exam at release.",
+      "source_ids": [
+        "wms-heat-2024"
+      ],
+      "evidence_strength": "Cold Water Immersion Therapy and Hospital Treatment p. 119S, release weak, moderate quality, nonexertional or comorbid transfer strong, moderate quality",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-heat-2024"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "E20",
+      "category": "prevention",
+      "claim": "With up to 100 entrants, the minimum is level 3 through 80 km even in remote or extreme conditions. Beyond 80 km, use at least level 2 if remote or extreme and level 3 otherwise.",
+      "source_ids": [
+        "hoffman-ultrasupport-2020-figure",
+        "hoffman-ultrasupport-2020"
+      ],
+      "evidence_strength": "Figure 1, ≤100 participants branch and caption, §4",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "hoffman-ultrasupport-2020-figure",
+        "hoffman-ultrasupport-2020"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "E21",
+      "category": "prevention",
+      "claim": "With 101–500 entrants, use at least level 1 for remote or extreme conditions and level 2 otherwise. Above 500 entrants, level 1 applies throughout. For stages use total race distance.",
+      "source_ids": [
+        "hoffman-ultrasupport-2020-figure",
+        "hoffman-ultrasupport-2020"
+      ],
+      "evidence_strength": "Figure 1, >100 and >500 branches, caption, §4",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "hoffman-ultrasupport-2020-figure",
+        "hoffman-ultrasupport-2020"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "E22",
+      "category": "prevention",
+      "claim": "Level 2 requires a finish station and, for races over 80 km, an on-course station around or after midpoint. At level 1 provide services by about 80 km, every 30–60 km thereafter and at the finish.",
+      "source_ids": [
+        "hoffman-ultrasupport-2020"
+      ],
+      "evidence_strength": "Table 1 Frequency of medical stations, footnote a and §3.4",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "hoffman-ultrasupport-2020"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "E23",
+      "category": "prevention",
+      "claim": "At every level, alert emergency transport and have it on standby or at the event, available within 15–60 min of most checkpoints.",
+      "source_ids": [
+        "hoffman-ultrasupport-2020"
+      ],
+      "evidence_strength": "Table 1 Emergency transport services and §3.5, checkpoint availability",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "hoffman-ultrasupport-2020"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "E24",
+      "category": "diagnosis",
+      "claim": "In a patient with central nervous system changes, the WMS heat figure asks whether core temperature is confirmed or suspected to exceed 40 °C.",
+      "source_ids": [
+        "wms-heat-2024-figure",
+        "wms-heat-2024"
+      ],
+      "evidence_strength": "Fig. 1 p. 118S, temperature branch with CNS alteration. Figure criterion distinct from graded Temperature Measurement recommendation.",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": true
+    },
+    {
+      "id": "E25",
+      "category": "treatment",
+      "claim": "Cool a hot, altered runner with suspected heat stroke at exactly 40 °C rectally, below it or without a reading. Assess other causes concurrently.",
+      "source_ids": [
+        "wms-heat-2024",
+        "wms-heat-2024-figure"
+      ],
+      "evidence_strength": "Temperature Measurement pp. 117S–118S, strong, moderate-quality evidence. Exact equality is a clinical application of the graded advice and Fig. 1.",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": true
+    },
+    {
+      "id": "E26",
+      "category": "treatment",
+      "claim": "Monitor rectal temperature if available. Stop active cooling at 38.3–38.8 °C and continue monitoring.",
+      "source_ids": [
+        "wms-heat-2024"
+      ],
+      "evidence_strength": "Temperature Measurement pp. 117S–118S and Target Cooling Temperatures p. 121S, strong recommendations, moderate-quality evidence",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-heat-2024"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "E27",
+      "category": "evacuation",
+      "claim": "If symptoms persist or worsen, consider other causes. For mild heat illness without improvement at 5 min, reassess from the start of the algorithm. At 15 min without improvement, arrange emergency hospital transport.",
+      "source_ids": [
+        "wms-heat-2024-figure",
+        "wms-heat-2024"
+      ],
+      "evidence_strength": "Figure 1 p. 118S, mild heat illness branch",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-heat-2024-figure",
+        "wms-heat-2024"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "E28",
+      "category": "treatment",
+      "claim": "With mild fluid-overload EAH, restrict oral fluid until diuresis. If alert with minimal nausea and able to swallow, the patient may benefit from a salty snack or oral hypertonic solution.",
+      "source_ids": [
+        "wms-eah-2020-full",
+        "wms-eah-2020-branches"
+      ],
+      "evidence_strength": "Mild EAH pp. 55–56, fluid restriction 1C, oral sodium if tolerated 2B, field figure",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-eah-2020-full",
+        "wms-eah-2020-branches"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "E29",
+      "category": "treatment",
+      "claim": "Restrict oral fluid in mild fluid-overload EAH until diuresis. Observe suspected mild EAH for at least 60 min after exercise. Escalate immediately for deterioration.",
+      "source_ids": [
+        "wms-eah-2020-full"
+      ],
+      "evidence_strength": "Mild EAH pp. 55–57, fluid restriction and observation 1C",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-eah-2020-full"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "E30",
+      "category": "treatment",
+      "claim": "For volume-depleted exertional heat stroke, WMS recommends initial IV isotonic rehydration with 1–2 L in adults or 20 mL/kg estimated body weight in children.",
+      "source_ids": [
+        "wms-heat-2024"
+      ],
+      "evidence_strength": "Hydration p. 118S, IV route strong/moderate, initial isotonic volumes strong/low, Table 3 footnote a",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-heat-2024"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "E31",
+      "category": "diagnosis",
+      "claim": "WMS defines EAH as a serum or plasma sodium below 135 mmol/L during or up to 24 h after prolonged activity. Neurologic and respiratory findings determine field urgency.",
+      "source_ids": [
+        "wms-eah-2020-full"
+      ],
+      "evidence_strength": "Definition p. 50 and Prehospital Treatment, Tables 2–3, pp. 54–57",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "E32",
+      "category": "treatment",
+      "claim": "For mild heat illness with volume loss, have the runner rest in shade. Cool and offer oral electrolyte fluid to comfort if swallowing is safe. Avoid forced drinking and watch for progression.",
+      "source_ids": [
+        "wms-eah-2020-branches",
+        "wms-eah-2020-full",
+        "wms-heat-2024-figure",
+        "wms-heat-2024"
+      ],
+      "evidence_strength": "EAH field figure, heat exhaustion/dehydration and Heat Fig. 1, mild heat illness, Heat Hydration p. 118S",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-eah-2020-branches",
+        "wms-eah-2020-full",
+        "wms-heat-2024-figure",
+        "wms-heat-2024"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "E33",
+      "category": "prevention",
+      "claim": "At level 1, staff each required station with a physician and a second qualified clinician for up to 500 entrants. Add another such pair for each additional block of up to 1000 entrants.",
+      "source_ids": [
+        "hoffman-ultrasupport-2020"
+      ],
+      "evidence_strength": "Table 1 medical personnel row, active and sufficiently rested staff, §§3.2–3.3",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "hoffman-ultrasupport-2020"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "E34",
+      "category": "treatment",
+      "claim": "For an adult with low intake and findings favoring heat stroke, the EAH field figure pairs aggressive cooling with 1–2 L IV normal saline or dextrose in normal saline. It advises considering IV hypertonic saline if severe EAH develops.",
+      "source_ids": [
+        "wms-eah-2020-branches",
+        "wms-eah-2020-full"
+      ],
+      "evidence_strength": "EAH field figure p. 56, heat stroke branch, and Intravenous Solutions pp. 56–57",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": true
+    },
+    {
+      "id": "E35",
+      "category": "other",
+      "claim": "For a remote course accepting children as entrants or pacers, our planning advice is to establish child-specific protocols and authority to treat and transfer before race day.",
+      "source_ids": [
+        "hoffman-ultrasupport-2020",
+        "hoffman-ultra-remote-2014",
+        "wms-heat-2024",
+        "wms-eah-2020-full"
+      ],
+      "evidence_strength": "Event planning application of Hoffman 2020 §§3.8, 6.8, 7.1–7.2, Hoffman 2014 §§3.2–3.4, WMS Heat Hydration and WMS EAH Severe EAH. Local medical direction determines protocols and authority.",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": true
+    },
+    {
+      "id": "E36",
+      "category": "treatment",
+      "claim": "WMS recommends rectal temperature as the preferred field measurement. In a hyperthermic patient with altered sensorium and suspected heat stroke, it recommends active cooling even when core temperature is unknown or below the diagnostic threshold.",
+      "source_ids": [
+        "wms-heat-2024"
+      ],
+      "evidence_strength": "Temperature Measurement pp. 117S–118S, strong recommendation, moderate-quality evidence",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-heat-2024"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "E37",
+      "category": "treatment",
+      "claim": "For an adult unable to tolerate oral treatment of mild EAH because of nausea or vomiting, the EAH figure allows an antiemetic, IV hypertonic saline or both. If heat illness is also a concern, its second footnote allows an antiemetic and/or 1–2 L IV fluid (normal saline or 5% dextrose in 0.9% saline).",
+      "source_ids": [
+        "wms-eah-2020-branches",
+        "wms-eah-2020-full"
+      ],
+      "evidence_strength": "Field figure p. 56, mild EAH footnotes * and ‡, read with adult volume assessment and Intravenous Solutions pp. 56–57",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": true
+    },
+    {
+      "id": "E38",
+      "category": "evacuation",
+      "claim": "When ground access is too slow, consider locally available marine or air transport. Plan how to manage simultaneous patients and how weather could affect access.",
+      "source_ids": [
+        "hoffman-ultrasupport-2020",
+        "hoffman-ultra-remote-2014"
+      ],
+      "evidence_strength": "2020 §3.5 and 2014 §§3.1, 3.4",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "hoffman-ultrasupport-2020",
+        "hoffman-ultra-remote-2014"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "E39",
+      "category": "other",
+      "claim": "The 2020 authors advise disqualification after interventions that may confer an advantage, including oxygen or IV fluid, and under applicable anti-doping rules. Symptom relief without performance benefit need not disqualify.",
+      "source_ids": [
+        "hoffman-ultrasupport-2020"
+      ],
+      "evidence_strength": "§6.4, advisory race policy and exceptions",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "hoffman-ultrasupport-2020"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "E40",
+      "category": "evacuation",
+      "claim": "Give the transport crew the history, serial findings, suspected diagnoses, treatments and response. The crew follows its standing orders. Its medical control may authorize a change.",
+      "source_ids": [
+        "hoffman-ultrasupport-2020"
+      ],
+      "evidence_strength": "§6.8 Transfer of Care",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "hoffman-ultrasupport-2020"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "E41",
+      "category": "prevention",
+      "claim": "For heat illness prevention, the Wilderness Medical Society (WMS) recommends drinking to thirst sufficiently to prevent more than 2% loss of body weight during activity.",
+      "source_ids": [
+        "wms-heat-2024"
+      ],
+      "evidence_strength": "Individual Considerations pp. 115S–116S, strong recommendation, moderate-quality evidence",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-heat-2024"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "E42",
+      "category": "epidemiology",
+      "claim": "In the 2002 Boston Marathon, 766 runners enrolled and 488 runners provided usable finish-line samples. Of those sampled, 13% had sodium at or below the study cutoff of 135 mmol/L.",
+      "source_ids": [
+        "boston-marathon-eah"
+      ],
+      "evidence_strength": "Almond et al., abstract, Methods and Results pp. 1550–1554, study-specific threshold",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "E43",
+      "category": "treatment",
+      "claim": "Give the indicated first bolus without waiting for sodium. Reassess every 10 min. At those intervals the adult bolus may be repeated for persistent neurologic symptoms, up to 3 doses total.",
+      "source_ids": [
+        "wms-eah-2020-full",
+        "wms-eah-2020-branches"
+      ],
+      "evidence_strength": "Severe EAH p. 57, field figure p. 56, repeat dosing until neurologic symptoms subside",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-eah-2020-full",
+        "wms-eah-2020-branches"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "E44",
+      "category": "treatment",
+      "claim": "Volume-loss shock may require isotonic IV resuscitation now. Reassess perfusion, breathing and mentation.",
+      "source_ids": [
+        "wms-eah-2020-full"
+      ],
+      "evidence_strength": "Field Intravenous Solutions and Prehospital Transport p. 57 (clear indication, including cardiovascular instability). Table 4 p. 58 explicitly names hypovolemic shock in hospital. Field application.",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": true
+    },
+    {
+      "id": "E45",
+      "category": "treatment",
+      "claim": "In suspected EAH, weigh the risk of isotonic IV fluid against a clear indication. WMS cites cardiovascular instability and intractable vomiting as examples. Monitor neurologic status closely during infusion.",
+      "source_ids": [
+        "wms-eah-2020-full"
+      ],
+      "evidence_strength": "Intravenous Solutions and Prehospital Transport pp. 56–57",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-eah-2020-full"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "E46",
+      "category": "treatment",
+      "claim": "For moderate or severe hypothermia, add active external rewarming, such as a circulating warm-water blanket, while continuing to prevent heat loss.",
+      "source_ids": [
+        "hoffman-ultra-remote-2014"
+      ],
+      "evidence_strength": "Table 1, hypothermia row, and §2.6",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "hoffman-ultra-remote-2014"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "E47",
+      "category": "prevention",
+      "claim": "Hoffman and colleagues advise counseling runners when the expected course air quality index (AQI) is 51–100. At a forecast 100–150, counsel and consider shortening or canceling. Above 150 with no improvement forecast, they suggest cancellation.",
+      "source_ids": [
+        "hoffman-ultrasupport-2020"
+      ],
+      "evidence_strength": "§6.2.3 Wildfires, Smoke and Air Quality. Expert suggestions for ultramarathons. Both printed ranges include 100.",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "hoffman-ultrasupport-2020"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "E48",
+      "category": "treatment",
+      "claim": "Restrict isotonic fluid in known or suspected severe hypervolemic EAH until urination begins.",
+      "source_ids": [
+        "wms-eah-2020-full"
+      ],
+      "evidence_strength": "Intravenous Solutions p. 57, grade 1C",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-eah-2020-full"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "E49",
+      "category": "evacuation",
+      "claim": "For severe EAH without 3% saline or authorized staff, support ventilation as needed, cool if indicated and evacuate now. Consider an equipped intercept if it brings treatment sooner.",
+      "source_ids": [
+        "wms-eah-2020-full",
+        "hoffman-ultrasupport-2020"
+      ],
+      "evidence_strength": "WMS EAH Severe EAH and Prehospital Transport pp. 57–58, Hoffman 2020 §§3.5, 6.8. An equipped intercept is a local application when it expedites treatment.",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": true
+    },
+    {
+      "id": "E50",
+      "category": "other",
+      "claim": "Consider two 80 km races. At 100 entrants the minimum is level 3 on both routes. At 101 entrants it rises to level 1 on a remote route and level 2 on an urban route without extreme conditions. At 501 entrants both require level 1.",
+      "source_ids": [
+        "hoffman-ultrasupport-2020-figure",
+        "hoffman-ultrasupport-2020"
+      ],
+      "evidence_strength": "Worked example applying Fig. 1 and its caption, with distance and conditions held fixed as enrollment increases.",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "E51",
+      "category": "prevention",
+      "claim": "At level 1, the consensus calls for a defibrillator at the finish and wherever more than 500 spectators may gather. For events with more than 1000 entrants, a finish-line point-of-care analyzer is a consideration.",
+      "source_ids": [
+        "hoffman-ultrasupport-2020"
+      ],
+      "evidence_strength": "Table 1, automated external defibrillator and point-of-care analyzer rows, footnote a, §3.9",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "hoffman-ultrasupport-2020"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "E52",
+      "category": "treatment",
+      "claim": "No core reading? Seek measurement during rescue. Have the clinician guide cooling by serial ABC and mental status checks. Neither elapsed time nor awakening establishes the target.",
+      "source_ids": [
+        "wms-heat-2024"
+      ],
+      "evidence_strength": "Field application of Temperature Measurement pp. 117S–118S and Target Cooling Temperatures p. 121S. No time substitute in that recommendation.",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": true
+    }
+  ],
+  "numeric_claims": [
+    {
+      "claim_id": "N01",
+      "type": "medication_dose",
+      "statement": "In adults with strongly suspected severe EAH, give 100 mL of 3% saline IV now for encephalopathy or for respiratory distress suggesting pulmonary edema without obvious hyperthermia, even if alert.",
+      "source_ids": [
+        "wms-eah-2020-full",
+        "wms-eah-2020-branches"
+      ],
+      "source_location": "Severe EAH p. 57 (encephalopathy with or without pulmonary edema, grade 1C, and pulmonary presentation in detailed text), field figure p. 56",
+      "value": "100",
+      "unit": "mL",
+      "indication": "Immediate adult bolus for strongly suspected severe EAH with encephalopathy, or respiratory distress suggesting pulmonary edema without obvious hyperthermia",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-eah-2020-full",
+        "wms-eah-2020-branches"
+      ],
+      "verified": false,
+      "population": "Adult",
+      "route": "IV",
+      "drug": "3% sodium chloride",
+      "frequency": "Give the indicated first adult bolus immediately. Reassess every 10 min. May repeat at those intervals if neurologic symptoms persist. Stop when they subside or after 3 doses total."
+    },
+    {
+      "claim_id": "N02",
+      "type": "medication_concentration",
+      "statement": "In adults with strongly suspected severe EAH, give 100 mL of 3% saline IV now for encephalopathy or for respiratory distress suggesting pulmonary edema without obvious hyperthermia, even if alert.",
+      "source_ids": [
+        "wms-eah-2020-full",
+        "wms-eah-2020-branches"
+      ],
+      "source_location": "Severe EAH p. 57 (encephalopathy with or without pulmonary edema, grade 1C, and pulmonary presentation in detailed text), field figure p. 56",
+      "value": "3",
+      "unit": "%",
+      "indication": "Immediate adult bolus for strongly suspected severe EAH with encephalopathy, or respiratory distress suggesting pulmonary edema without obvious hyperthermia",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-eah-2020-full",
+        "wms-eah-2020-branches"
+      ],
+      "verified": false,
+      "population": "Adult",
+      "route": "IV",
+      "drug": "3% sodium chloride",
+      "frequency": "Give the indicated first adult bolus immediately. Reassess every 10 min. May repeat at those intervals if neurologic symptoms persist. Stop when they subside or after 3 doses total."
+    },
+    {
+      "claim_id": "N03",
+      "type": "timing_criterion",
+      "statement": "Give the indicated first bolus without waiting for sodium. Reassess every 10 min. At those intervals the adult bolus may be repeated for persistent neurologic symptoms, up to 3 doses total.",
+      "source_ids": [
+        "wms-eah-2020-full",
+        "wms-eah-2020-branches"
+      ],
+      "source_location": "Severe EAH p. 57, field figure p. 56, repeat dosing until neurologic symptoms subside",
+      "value": "10",
+      "unit": "min",
+      "indication": "Reassessment interval at which the adult bolus may be repeated for persistent neurologic symptoms of EAH",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-eah-2020-full",
+        "wms-eah-2020-branches"
+      ],
+      "verified": false,
+      "population": "Adult",
+      "route": "IV",
+      "drug": "3% sodium chloride",
+      "frequency": "Give the indicated first adult bolus immediately. Reassess every 10 min. May repeat at those intervals if neurologic symptoms persist. Stop when they subside or after 3 doses total."
+    },
+    {
+      "claim_id": "N04",
+      "type": "other",
+      "statement": "Give the indicated first bolus without waiting for sodium. Reassess every 10 min. At those intervals the adult bolus may be repeated for persistent neurologic symptoms, up to 3 doses total.",
+      "source_ids": [
+        "wms-eah-2020-full",
+        "wms-eah-2020-branches"
+      ],
+      "source_location": "Severe EAH p. 57, field figure p. 56, repeat dosing until neurologic symptoms subside",
+      "value": "3",
+      "unit": "doses",
+      "indication": "Maximum total adult field HTS doses",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-eah-2020-full",
+        "wms-eah-2020-branches"
+      ],
+      "verified": false,
+      "population": "Adult",
+      "route": "IV",
+      "drug": "3% sodium chloride",
+      "frequency": "Give the indicated first adult bolus immediately. Reassess every 10 min. May repeat at those intervals if neurologic symptoms persist. Stop when they subside or after 3 doses total."
+    },
+    {
+      "claim_id": "N05",
+      "type": "timing_criterion",
+      "statement": "Consider self-care only for healthy exertional cases adequately cooled under a medically supervised standing protocol, with baseline mentation and mobility within 2 h and a baseline exam at release.",
+      "source_ids": [
+        "wms-heat-2024"
+      ],
+      "source_location": "Cold Water Immersion Therapy and Hospital Treatment p. 119S, release weak, moderate quality, nonexertional or comorbid transfer strong, moderate quality",
+      "value": "2",
+      "unit": "h",
+      "indication": "Time for mentation and mobility to return to baseline in an otherwise eligible healthy exertional heat stroke patient. The physical examination must be at baseline at release.",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-heat-2024"
+      ],
+      "verified": false
+    },
+    {
+      "claim_id": "N06",
+      "type": "other",
+      "statement": "With up to 100 entrants, the minimum is level 3 through 80 km even in remote or extreme conditions. Beyond 80 km, use at least level 2 if remote or extreme and level 3 otherwise.",
+      "source_ids": [
+        "hoffman-ultrasupport-2020-figure",
+        "hoffman-ultrasupport-2020"
+      ],
+      "source_location": "Figure 1, ≤100 participants branch and caption, §4",
+      "value": "100",
+      "unit": "entrants",
+      "indication": "Inclusive upper boundary of smallest ultramarathon branch",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "hoffman-ultrasupport-2020-figure",
+        "hoffman-ultrasupport-2020"
+      ],
+      "verified": false
+    },
+    {
+      "claim_id": "N07",
+      "type": "other",
+      "statement": "With up to 100 entrants, the minimum is level 3 through 80 km even in remote or extreme conditions. Beyond 80 km, use at least level 2 if remote or extreme and level 3 otherwise.",
+      "source_ids": [
+        "hoffman-ultrasupport-2020-figure",
+        "hoffman-ultrasupport-2020"
+      ],
+      "source_location": "Figure 1, ≤100 participants branch and caption, §4",
+      "value": "80",
+      "unit": "km",
+      "indication": "Inclusive upper distance of short branch for at most 100 entrants",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "hoffman-ultrasupport-2020-figure",
+        "hoffman-ultrasupport-2020"
+      ],
+      "verified": false
+    },
+    {
+      "claim_id": "N08",
+      "type": "other",
+      "statement": "With 101–500 entrants, use at least level 1 for remote or extreme conditions and level 2 otherwise. Above 500 entrants, level 1 applies throughout. For stages use total race distance.",
+      "source_ids": [
+        "hoffman-ultrasupport-2020-figure",
+        "hoffman-ultrasupport-2020"
+      ],
+      "source_location": "Figure 1, >100 and >500 branches, caption, §4",
+      "value": "500",
+      "unit": "entrants",
+      "indication": "Inclusive upper boundary of middle ultramarathon branch",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "hoffman-ultrasupport-2020-figure",
+        "hoffman-ultrasupport-2020"
+      ],
+      "verified": false
+    },
+    {
+      "claim_id": "N09",
+      "type": "other",
+      "statement": "Level 2 requires a finish station and, for races over 80 km, an on-course station around or after midpoint. At level 1 provide services by about 80 km, every 30–60 km thereafter and at the finish.",
+      "source_ids": [
+        "hoffman-ultrasupport-2020"
+      ],
+      "source_location": "Table 1 Frequency of medical stations, footnote a and §3.4",
+      "value": "80",
+      "unit": "km",
+      "indication": "Level 2 midpoint station condition and approximate first level 1 coverage",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "hoffman-ultrasupport-2020"
+      ],
+      "verified": false
+    },
+    {
+      "claim_id": "N10",
+      "type": "other",
+      "statement": "Level 2 requires a finish station and, for races over 80 km, an on-course station around or after midpoint. At level 1 provide services by about 80 km, every 30–60 km thereafter and at the finish.",
+      "source_ids": [
+        "hoffman-ultrasupport-2020"
+      ],
+      "source_location": "Table 1 Frequency of medical stations, footnote a and §3.4",
+      "value": "30–60",
+      "unit": "km",
+      "indication": "Level 1 service interval after initial on-course coverage",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "hoffman-ultrasupport-2020"
+      ],
+      "verified": false
+    },
+    {
+      "claim_id": "N11",
+      "type": "duration",
+      "statement": "At every level, alert emergency transport and have it on standby or at the event, available within 15–60 min of most checkpoints.",
+      "source_ids": [
+        "hoffman-ultrasupport-2020"
+      ],
+      "source_location": "Table 1 Emergency transport services and §3.5, checkpoint availability",
+      "value": "15–60",
+      "unit": "min",
+      "indication": "Emergency transport availability relative to most checkpoints",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "hoffman-ultrasupport-2020"
+      ],
+      "verified": false
+    },
+    {
+      "claim_id": "N12",
+      "type": "temperature",
+      "statement": "In a patient with central nervous system changes, the WMS heat figure asks whether core temperature is confirmed or suspected to exceed 40 °C.",
+      "source_ids": [
+        "wms-heat-2024-figure",
+        "wms-heat-2024"
+      ],
+      "source_location": "Fig. 1 p. 118S, temperature branch with CNS alteration. Figure criterion distinct from graded Temperature Measurement recommendation.",
+      "value": "40",
+      "unit": "°C",
+      "indication": "Strictly greater than branch in WMS heat figure for confirmed or suspected temperature with CNS alterations",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false
+    },
+    {
+      "claim_id": "N13",
+      "type": "temperature",
+      "statement": "Monitor rectal temperature if available. Stop active cooling at 38.3–38.8 °C and continue monitoring.",
+      "source_ids": [
+        "wms-heat-2024"
+      ],
+      "source_location": "Temperature Measurement pp. 117S–118S and Target Cooling Temperatures p. 121S, strong recommendations, moderate-quality evidence",
+      "value": "38.3–38.8",
+      "unit": "°C",
+      "indication": "Active cooling target for heat stroke",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-heat-2024"
+      ],
+      "verified": false
+    },
+    {
+      "claim_id": "N14",
+      "type": "timing_criterion",
+      "statement": "If symptoms persist or worsen, consider other causes. For mild heat illness without improvement at 5 min, reassess from the start of the algorithm. At 15 min without improvement, arrange emergency hospital transport.",
+      "source_ids": [
+        "wms-heat-2024-figure",
+        "wms-heat-2024"
+      ],
+      "source_location": "Figure 1 p. 118S, mild heat illness branch",
+      "value": "5",
+      "unit": "min",
+      "indication": "Reassess persistent mild heat illness",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-heat-2024-figure",
+        "wms-heat-2024"
+      ],
+      "verified": false
+    },
+    {
+      "claim_id": "N15",
+      "type": "evacuation_threshold",
+      "statement": "If symptoms persist or worsen, consider other causes. For mild heat illness without improvement at 5 min, reassess from the start of the algorithm. At 15 min without improvement, arrange emergency hospital transport.",
+      "source_ids": [
+        "wms-heat-2024-figure",
+        "wms-heat-2024"
+      ],
+      "source_location": "Figure 1 p. 118S, mild heat illness branch",
+      "value": "15",
+      "unit": "min",
+      "indication": "No improvement with mild heat illness care",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-heat-2024-figure",
+        "wms-heat-2024"
+      ],
+      "verified": false
+    },
+    {
+      "claim_id": "N16",
+      "type": "duration",
+      "statement": "Restrict oral fluid in mild fluid-overload EAH until diuresis. Observe suspected mild EAH for at least 60 min after exercise. Escalate immediately for deterioration.",
+      "source_ids": [
+        "wms-eah-2020-full"
+      ],
+      "source_location": "Mild EAH pp. 55–57, fluid restriction and observation 1C",
+      "value": "60",
+      "unit": "min",
+      "indication": "Minimum postexercise observation in suspected EAH",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-eah-2020-full"
+      ],
+      "verified": false
+    },
+    {
+      "claim_id": "N17",
+      "type": "fluid_volume",
+      "statement": "For volume-depleted exertional heat stroke, WMS recommends initial IV isotonic rehydration with 1–2 L in adults or 20 mL/kg estimated body weight in children.",
+      "source_ids": [
+        "wms-heat-2024"
+      ],
+      "source_location": "Hydration p. 118S, IV route strong/moderate, initial isotonic volumes strong/low, Table 3 footnote a",
+      "value": "1–2",
+      "unit": "L",
+      "indication": "Initial adult isotonic IV rehydration for volume-depleted EHS",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-heat-2024"
+      ],
+      "verified": false,
+      "population": "Adult",
+      "route": "IV"
+    },
+    {
+      "claim_id": "N18",
+      "type": "fluid_volume",
+      "statement": "For volume-depleted exertional heat stroke, WMS recommends initial IV isotonic rehydration with 1–2 L in adults or 20 mL/kg estimated body weight in children.",
+      "source_ids": [
+        "wms-heat-2024"
+      ],
+      "source_location": "Hydration p. 118S, IV route strong/moderate, initial isotonic volumes strong/low, Table 3 footnote a",
+      "value": "20",
+      "unit": "mL/kg",
+      "indication": "Initial pediatric isotonic IV rehydration for volume-depleted EHS",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-heat-2024"
+      ],
+      "verified": false,
+      "population": "Child",
+      "route": "IV"
+    },
+    {
+      "claim_id": "N19",
+      "type": "diagnostic_threshold",
+      "statement": "WMS defines EAH as a serum or plasma sodium below 135 mmol/L during or up to 24 h after prolonged activity. Neurologic and respiratory findings determine field urgency.",
+      "source_ids": [
+        "wms-eah-2020-full"
+      ],
+      "source_location": "Definition p. 50 and Prehospital Treatment, Tables 2–3, pp. 54–57",
+      "value": "135",
+      "unit": "mmol/L",
+      "indication": "EAH defined below this sodium concentration",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false
+    },
+    {
+      "claim_id": "N20",
+      "type": "duration",
+      "statement": "WMS defines EAH as a serum or plasma sodium below 135 mmol/L during or up to 24 h after prolonged activity. Neurologic and respiratory findings determine field urgency.",
+      "source_ids": [
+        "wms-eah-2020-full"
+      ],
+      "source_location": "Definition p. 50 and Prehospital Treatment, Tables 2–3, pp. 54–57",
+      "value": "24",
+      "unit": "h",
+      "indication": "Postexertional time window for EAH definition",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false
+    },
+    {
+      "claim_id": "N21",
+      "type": "other",
+      "statement": "At level 1, staff each required station with a physician and a second qualified clinician for up to 500 entrants. Add another such pair for each additional block of up to 1000 entrants.",
+      "source_ids": [
+        "hoffman-ultrasupport-2020"
+      ],
+      "source_location": "Table 1 medical personnel row, active and sufficiently rested staff, §§3.2–3.3",
+      "value": "1000",
+      "unit": "entrants",
+      "indication": "Maximum incremental block per additional level 1 station pair above 500",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "hoffman-ultrasupport-2020"
+      ],
+      "verified": false
+    },
+    {
+      "claim_id": "N22",
+      "type": "fluid_volume",
+      "statement": "For an adult with low intake and findings favoring heat stroke, the EAH field figure pairs aggressive cooling with 1–2 L IV normal saline or dextrose in normal saline. It advises considering IV hypertonic saline if severe EAH develops.",
+      "source_ids": [
+        "wms-eah-2020-branches",
+        "wms-eah-2020-full"
+      ],
+      "source_location": "EAH field figure p. 56, heat stroke branch, and Intravenous Solutions pp. 56–57",
+      "value": "1–2",
+      "unit": "L",
+      "indication": "EAH field figure adult heat-stroke branch, rehydration",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false,
+      "population": "Adult",
+      "route": "IV"
+    },
+    {
+      "claim_id": "N23",
+      "type": "fluid_volume",
+      "statement": "For an adult unable to tolerate oral treatment of mild EAH because of nausea or vomiting, the EAH figure allows an antiemetic, IV hypertonic saline or both. If heat illness is also a concern, its second footnote allows an antiemetic and/or 1–2 L IV fluid (normal saline or 5% dextrose in 0.9% saline).",
+      "source_ids": [
+        "wms-eah-2020-branches",
+        "wms-eah-2020-full"
+      ],
+      "source_location": "Field figure p. 56, mild EAH footnotes * and ‡, read with adult volume assessment and Intravenous Solutions pp. 56–57",
+      "value": "1–2",
+      "unit": "L",
+      "indication": "Figure option for adult unable to tolerate oral treatment due to vomiting, with concern for heat illness",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false,
+      "population": "Adult",
+      "route": "IV"
+    },
+    {
+      "claim_id": "N24",
+      "type": "medication_concentration",
+      "statement": "For an adult unable to tolerate oral treatment of mild EAH because of nausea or vomiting, the EAH figure allows an antiemetic, IV hypertonic saline or both. If heat illness is also a concern, its second footnote allows an antiemetic and/or 1–2 L IV fluid (normal saline or 5% dextrose in 0.9% saline).",
+      "source_ids": [
+        "wms-eah-2020-branches",
+        "wms-eah-2020-full"
+      ],
+      "source_location": "Field figure p. 56, mild EAH footnotes * and ‡, read with adult volume assessment and Intravenous Solutions pp. 56–57",
+      "value": "5",
+      "unit": "%",
+      "indication": "Dextrose component of D5NS option in EAH figure heat-illness footnote",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false,
+      "population": "Adult",
+      "route": "IV",
+      "drug": "D5NS"
+    },
+    {
+      "claim_id": "N25",
+      "type": "medication_concentration",
+      "statement": "For an adult unable to tolerate oral treatment of mild EAH because of nausea or vomiting, the EAH figure allows an antiemetic, IV hypertonic saline or both. If heat illness is also a concern, its second footnote allows an antiemetic and/or 1–2 L IV fluid (normal saline or 5% dextrose in 0.9% saline).",
+      "source_ids": [
+        "wms-eah-2020-branches",
+        "wms-eah-2020-full"
+      ],
+      "source_location": "Field figure p. 56, mild EAH footnotes * and ‡, read with adult volume assessment and Intravenous Solutions pp. 56–57",
+      "value": "0.9",
+      "unit": "%",
+      "indication": "Sodium chloride component of D5NS option in EAH figure heat-illness footnote",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false,
+      "population": "Adult",
+      "route": "IV",
+      "drug": "D5NS"
+    },
+    {
+      "claim_id": "N26",
+      "type": "other",
+      "statement": "For heat illness prevention, the Wilderness Medical Society (WMS) recommends drinking to thirst sufficiently to prevent more than 2% loss of body weight during activity.",
+      "source_ids": [
+        "wms-heat-2024"
+      ],
+      "source_location": "Individual Considerations pp. 115S–116S, strong recommendation, moderate-quality evidence",
+      "value": "2",
+      "unit": "%",
+      "indication": "Body-weight loss to avoid exceeding during activity for heat illness prevention",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-heat-2024"
+      ],
+      "verified": false
+    },
+    {
+      "claim_id": "N27",
+      "type": "other",
+      "statement": "In the 2002 Boston Marathon, 766 runners enrolled and 488 runners provided usable finish-line samples. Of those sampled, 13% had sodium at or below the study cutoff of 135 mmol/L.",
+      "source_ids": [
+        "boston-marathon-eah"
+      ],
+      "source_location": "Almond et al., abstract, Methods and Results pp. 1550–1554, study-specific threshold",
+      "value": "488",
+      "unit": "runners",
+      "indication": "Usable finish-line samples",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false,
+      "population": "2002 Boston Marathon cohort"
+    },
+    {
+      "claim_id": "N28",
+      "type": "other",
+      "statement": "In the 2002 Boston Marathon, 766 runners enrolled and 488 runners provided usable finish-line samples. Of those sampled, 13% had sodium at or below the study cutoff of 135 mmol/L.",
+      "source_ids": [
+        "boston-marathon-eah"
+      ],
+      "source_location": "Almond et al., abstract, Methods and Results pp. 1550–1554, study-specific threshold",
+      "value": "766",
+      "unit": "runners",
+      "indication": "Enrolled Boston runners",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false,
+      "population": "2002 Boston Marathon cohort"
+    },
+    {
+      "claim_id": "N29",
+      "type": "other",
+      "statement": "In the 2002 Boston Marathon, 766 runners enrolled and 488 runners provided usable finish-line samples. Of those sampled, 13% had sodium at or below the study cutoff of 135 mmol/L.",
+      "source_ids": [
+        "boston-marathon-eah"
+      ],
+      "source_location": "Almond et al., abstract, Methods and Results pp. 1550–1554, study-specific threshold",
+      "value": "13",
+      "unit": "%",
+      "indication": "Observed proportion of finish samples meeting study criterion",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false,
+      "population": "2002 Boston Marathon cohort"
+    },
+    {
+      "claim_id": "N30",
+      "type": "other",
+      "statement": "In the 2002 Boston Marathon, 766 runners enrolled and 488 runners provided usable finish-line samples. Of those sampled, 13% had sodium at or below the study cutoff of 135 mmol/L.",
+      "source_ids": [
+        "boston-marathon-eah"
+      ],
+      "source_location": "Almond et al., abstract, Methods and Results pp. 1550–1554, study-specific threshold",
+      "value": "135",
+      "unit": "mmol/L",
+      "indication": "Inclusive upper threshold in Boston cohort only",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false,
+      "population": "2002 Boston Marathon cohort"
+    },
+    {
+      "claim_id": "N31",
+      "type": "other",
+      "statement": "Hoffman and colleagues advise counseling runners when the expected course air quality index (AQI) is 51–100. At a forecast 100–150, counsel and consider shortening or canceling. Above 150 with no improvement forecast, they suggest cancellation.",
+      "source_ids": [
+        "hoffman-ultrasupport-2020"
+      ],
+      "source_location": "§6.2.3 Wildfires, Smoke and Air Quality. Expert suggestions for ultramarathons. Both printed ranges include 100.",
+      "value": "51–100",
+      "unit": "AQI",
+      "indication": "Expected course AQI for counseling",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "hoffman-ultrasupport-2020"
+      ],
+      "verified": false
+    },
+    {
+      "claim_id": "N32",
+      "type": "other",
+      "statement": "Hoffman and colleagues advise counseling runners when the expected course air quality index (AQI) is 51–100. At a forecast 100–150, counsel and consider shortening or canceling. Above 150 with no improvement forecast, they suggest cancellation.",
+      "source_ids": [
+        "hoffman-ultrasupport-2020"
+      ],
+      "source_location": "§6.2.3 Wildfires, Smoke and Air Quality. Expert suggestions for ultramarathons. Both printed ranges include 100.",
+      "value": "100–150",
+      "unit": "AQI",
+      "indication": "Forecast course AQI for counseling and considering shortening or cancellation",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "hoffman-ultrasupport-2020"
+      ],
+      "verified": false
+    },
+    {
+      "claim_id": "N33",
+      "type": "other",
+      "statement": "Hoffman and colleagues advise counseling runners when the expected course air quality index (AQI) is 51–100. At a forecast 100–150, counsel and consider shortening or canceling. Above 150 with no improvement forecast, they suggest cancellation.",
+      "source_ids": [
+        "hoffman-ultrasupport-2020"
+      ],
+      "source_location": "§6.2.3 Wildfires, Smoke and Air Quality. Expert suggestions for ultramarathons. Both printed ranges include 100.",
+      "value": "150",
+      "unit": "AQI",
+      "indication": "Strictly above this course AQI with no forecast improvement, authors suggest cancellation",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "hoffman-ultrasupport-2020"
+      ],
+      "verified": false
+    },
+    {
+      "claim_id": "N34",
+      "type": "other",
+      "statement": "Consider two 80 km races. At 100 entrants the minimum is level 3 on both routes. At 101 entrants it rises to level 1 on a remote route and level 2 on an urban route without extreme conditions. At 501 entrants both require level 1.",
+      "source_ids": [
+        "hoffman-ultrasupport-2020-figure",
+        "hoffman-ultrasupport-2020"
+      ],
+      "source_location": "Worked example applying Fig. 1 and its caption, with distance and conditions held fixed as enrollment increases.",
+      "value": "501",
+      "unit": "entrants",
+      "indication": "First entrant count above the 500-entrant branch in the worked comparison",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false
+    },
+    {
+      "claim_id": "N35",
+      "type": "other",
+      "statement": "Consider two 80 km races. At 100 entrants the minimum is level 3 on both routes. At 101 entrants it rises to level 1 on a remote route and level 2 on an urban route without extreme conditions. At 501 entrants both require level 1.",
+      "source_ids": [
+        "hoffman-ultrasupport-2020-figure",
+        "hoffman-ultrasupport-2020"
+      ],
+      "source_location": "Worked example applying Fig. 1 and its caption, with distance and conditions held fixed as enrollment increases.",
+      "value": "101",
+      "unit": "entrants",
+      "indication": "First entrant count above the 100-entrant branch in the worked comparison",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false
+    },
+    {
+      "claim_id": "N36",
+      "type": "other",
+      "statement": "At level 1, the consensus calls for a defibrillator at the finish and wherever more than 500 spectators may gather. For events with more than 1000 entrants, a finish-line point-of-care analyzer is a consideration.",
+      "source_ids": [
+        "hoffman-ultrasupport-2020"
+      ],
+      "source_location": "Table 1, automated external defibrillator and point-of-care analyzer rows, footnote a, §3.9",
+      "value": "500",
+      "unit": "spectators",
+      "indication": "Above this spectator count, Hoffman recommends level 1 defibrillator coverage at an additional site",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "hoffman-ultrasupport-2020"
+      ],
+      "verified": false
+    },
+    {
+      "claim_id": "N37",
+      "type": "other",
+      "statement": "At level 1, the consensus calls for a defibrillator at the finish and wherever more than 500 spectators may gather. For events with more than 1000 entrants, a finish-line point-of-care analyzer is a consideration.",
+      "source_ids": [
+        "hoffman-ultrasupport-2020"
+      ],
+      "source_location": "Table 1, automated external defibrillator and point-of-care analyzer rows, footnote a, §3.9",
+      "value": "1000",
+      "unit": "entrants",
+      "indication": "Above this entrant count, a finish or stage-end point-of-care analyzer is a consideration at level 1",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "hoffman-ultrasupport-2020"
+      ],
+      "verified": false
+    }
+  ],
+  "knowledge_gaps": [
+    "Support levels reflect expert consensus for organized ultramarathons. Comparative outcomes for remote transport strategies, higher staffing levels and multisport extrapolation are uncertain.",
+    "The EAH field guideline gives no child-specific IV hypertonic dose. Which pediatric order and offline authority apply depends on the treating service and its medical control. Pediatric-capable transport and immediate supportive care proceed during consultation.",
+    "WMS Heat 2024 suggests selective supervised field release after recovery. Hoffman 2014 Table 1 advises hospital transfer after stabilization. The event physician and EMS medical direction define the local pathway.",
+    "Neither WMS guideline specifies a validated empiric hypertonic saline trigger at intermediate suspicion in mixed heat stroke and EAH. The treating clinician reassesses during cooling, preparation of hypertonic saline and urgent transfer."
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "cost_usd": 0,
+  "criteria_evaluation": null,
+  "critical_errors": [],
+  "deterministic_overrides": [],
+  "guideline_currency_verified": true,
+  "issues": [],
+  "major_errors": [],
+  "minor_errors": [],
+  "model": "session reviewer",
+  "numeric_claims_verified": true,
+  "provider": "codex-session",
+  "publication_allowed": false,
+  "references_verified": true,
+  "request": "6ba70bda2e9523e19921af3073ddacb1449ab5bb74dee728498b1e3588e098ff",
+  "response_sha256": "2a6c468f4533eca2e4a401c249998eb9793d54e24e227bf643ddbbacfcb79a52",
+  "reviewer": "5f4da5a14dd444239a406c445bc8ec67",
+  "topic_id": "event-medicine",
+  "verdict": "pass",
+  "verification_matrix": null
+}

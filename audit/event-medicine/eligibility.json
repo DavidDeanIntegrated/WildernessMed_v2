@@ -1,0 +1,33 @@
+{
+  "topic_id": "event-medicine",
+  "accepted": true,
+  "blockers": [],
+  "advisories": [
+    "[semantic:modality_weakened] N31",
+    "[semantic:modality_weakened] N32",
+    "[semantic:modality_weakened] N33",
+    "[semantic:modality_weakened] N34",
+    "[semantic:modality_weakened] N35",
+    "[semantic:modality_weakened] E47",
+    "[coverage_contract:not_applicable] the curriculum declares no mechanism contract for this topic, so no mechanistic coverage was promised",
+    "[numeric:manual_review] 40 °C",
+    "[numeric:manual_review] 10 min",
+    "[numeric:manual_review] 100 entrants",
+    "[numeric:manual_review] 80 km",
+    "[numeric:manual_review] 80 km",
+    "[numeric:manual_review] 101–500 entrants",
+    "[numeric:manual_review] 500 entrants",
+    "[numeric:manual_review] 80 km",
+    "[numeric:manual_review] 100 entrants",
+    "[numeric:manual_review] 101 entrants",
+    "[numeric:manual_review] 501 entrants",
+    "[numeric:manual_review] 80 km",
+    "[numeric:manual_review] 30–60 km",
+    "[numeric:manual_review] 15 min",
+    "[numeric:manual_review] 40 °C",
+    "[numeric:manual_review] 40 °C",
+    "[numeric:manual_review] 10 min"
+  ],
+  "not_evaluated": [],
+  "derived_dimension_resolutions": []
+}

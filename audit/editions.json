@@ -393,6 +393,85 @@
       "knowledge/published/evac-decision/verification.json": "3b40fddc3630df1130e7b2f0a980e7a715cfdcb70091b0110f0b074dfad718b8"
     }
   },
+  "event-medicine": {
+    "status": "needs_physician_review",
+    "manuscript_sha256": "70c46e4356ae7bdb26e580a3812d872f98e74fb64a3e05de20f7414041f797c2",
+    "request": "6ba70bda2e9523e19921af3073ddacb1449ab5bb74dee728498b1e3588e098ff",
+    "reading": "e5a5f9ff0c1cd6f1380627858e4167336042030f3a83e52eb92636d10f0ea19a",
+    "packet_sha256": "dea9692b0ecff6a7b80070445449f1825e87d3c9c827b6d9e0b87ae08112c042",
+    "comparisons_sha256": "e6426a10afa0d4b2e357359b064a09c2116ccb68f3493d48e9a21207f6490d04",
+    "eligibility_sha256": "f221beca2ec760ec6ce6e047656994c50668de5665d459c7d901687fc4ebe0a6",
+    "whole_chapter_comparisons": 92,
+    "independent_comparisons": 79,
+    "workflow": "codex-clinical-review-v3",
+    "physician_questions": [
+      {
+        "question": "How should cooling intensity be adjusted during this carry until core temperature can be measured?",
+        "decision_owner": "Treating clinician in coordination with EMS medical direction",
+        "interim_action_quote": "No core reading? Seek measurement during rescue. Have the clinician guide cooling by serial ABC and mental status checks. Neither elapsed time nor awakening establishes the target."
+      },
+      {
+        "question": "When thermometry remains inaccessible, how should the clinician adjust active cooling as the patient’s airway or neurologic findings change?",
+        "decision_owner": "Treating clinician and receiving EMS medical control",
+        "interim_action_quote": "No core reading? Seek measurement during rescue. Have the clinician guide cooling by serial ABC and mental status checks. Neither elapsed time nor awakening establishes the target."
+      },
+      {
+        "question": "At intermediate suspicion, do the evolving intake history, examination and response justify giving the prepared adult bolus before a sodium result?",
+        "decision_owner": "Treating clinician with EMS medical direction as available",
+        "interim_action_quote": "After stabilization, cool and arrange urgent transfer while checking sodium if available and preparing IV hypertonic saline."
+      },
+      {
+        "question": "Which pediatric hypertonic saline order and offline authority apply to the responding service?",
+        "decision_owner": "The responding service’s pediatric or EMS medical director",
+        "interim_action_quote": "The responding clinician uses the service’s authorized pediatric order, or seeks dosing direction from pediatric or EMS medical control during rescue. If contact fails, continue supportive care and transport."
+      },
+      {
+        "question": "Which stations, if any, can deliver the medically supervised recovery and release protocol in coordination with local EMS?",
+        "decision_owner": "Event physician and EMS medical director",
+        "interim_action_quote": "If the team cannot cool rapidly, encephalopathy persists or organ injury is suspected, activate EMS immediately. Arrange transport at first suspicion while cooling proceeds."
+      },
+      {
+        "decision_owner": "Treating clinician directing field cooling and transfer",
+        "interim_action_quote": "No core reading? Seek measurement during rescue. Have the clinician guide cooling by serial ABC and mental status checks. Neither elapsed time nor awakening establishes the target.",
+        "question": "How should cooling be adjusted during this extraction until core temperature can be measured?"
+      },
+      {
+        "decision_owner": "Responding clinician and pediatric or EMS medical control",
+        "interim_action_quote": "For an altered child or one in respiratory distress, support ABCs, cool suspected heat stroke and call pediatric-capable transport now. Use pediatric orders or seek dosing advice during rescue.",
+        "question": "Which authorized pediatric hypertonic saline order applies to this child?"
+      },
+      {
+        "decision_owner": "Event medical lead and physician responsible for local EMS protocols",
+        "interim_action_quote": "The event medical lead and the physician responsible for local EMS protocols should identify the responding service, trained personnel, equipment, weight-based orders and pediatric-capable destination.",
+        "question": "Which pediatric orders, destination, consent arrangements and backup activation procedure apply on the disconnected sector?"
+      },
+      {
+        "decision_owner": "Treating field clinician coordinating extraction with EMS medical direction",
+        "interim_action_quote": "No core reading? Seek measurement during rescue. Have the clinician guide cooling by serial ABC and mental status checks. Neither elapsed time nor awakening establishes the target.",
+        "question": "How should the treating clinician adjust ongoing cooling when a core reading remains unavailable?"
+      },
+      {
+        "decision_owner": "Treating clinician managing the adult in consultation with EMS medical direction as available",
+        "interim_action_quote": "After stabilization, cool and arrange urgent transfer while checking sodium if available and preparing IV hypertonic saline.",
+        "question": "Do the intake, examination, available sodium and clinical course warrant an empiric bolus now in this mixed presentation?"
+      },
+      {
+        "decision_owner": "Responding clinician under pediatric or EMS medical control",
+        "interim_action_quote": "The responding clinician uses the service’s authorized pediatric order, or seeks dosing direction from pediatric or EMS medical control during rescue. If contact fails, continue supportive care and transport.",
+        "question": "Which pediatric hypertonic saline regimen is authorized for this patient, including during loss of communications?"
+      },
+      {
+        "decision_owner": "Event physician and EMS medical direction",
+        "interim_action_quote": "Arrange transport at first suspicion while cooling proceeds.",
+        "question": "Can this station and its EMS service support a supervised WMS release pathway for selected patients?"
+      },
+      {
+        "decision_owner": "Treating clinician and local service medical direction",
+        "interim_action_quote": "If the runner declines recommended evacuation, explain the risk, record the assessment and disposition, and follow the local service’s consent and refusal procedure. Seek local medical direction promptly if capacity or emergency-treatment authority is in doubt.",
+        "question": "What consent or emergency-treatment authority applies to this runner’s refusal in this jurisdiction?"
+      }
+    ]
+  },
   "exercise-physiology": {
     "status": "original_publication",
     "manuscript_sha256": "6b82a0bd1ef0c5c27b2924d73200b9b1d8f6215bce318ad2e3c41ab4973d9505",

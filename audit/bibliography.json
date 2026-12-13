@@ -5068,6 +5068,24 @@
     "title": "Updated guidance for medical provision for wilderness medicine",
     "url": "https://fphc.rcsed.ac.uk/media/2780/updated-guidance-for-medical-provision-for-wilderness-medicine.pdf"
   },
+  "hoffman-ultra-remote-2014": {
+    "title": "Hoffman et al., Medical Services at Ultra-Endurance Foot Races in Remote Environments",
+    "url": "https://doi.org/10.1007/s40279-014-0189-3",
+    "doi": "10.1007/s40279-014-0189-3"
+  },
+  "hoffman-ultrasupport-2020": {
+    "title": "Hoffman et al., Recommendations on the Appropriate Level of Medical Support at Ultramarathons",
+    "url": "https://doi.org/10.1007/s40279-020-01272-1",
+    "doi": "10.1007/s40279-020-01272-1"
+  },
+  "hoffman-ultrasupport-2020-figure": {
+    "title": "Hoffman et al., Recommendations on the Appropriate Level of Medical Support at Ultramarathons — selected figure labels, paths and footnotes",
+    "url": "https://doi.org/10.1007/s40279-020-01272-1",
+    "doi": "10.1007/s40279-020-01272-1",
+    "artifact": {
+      "completeness": "Selected figure labels and manually traced connections only. Labels reproduced verbatim where possible. Arrows, sentence connections and footnote summaries supplied by reviewer. Check original for layout."
+    }
+  },
   "idsa-diarrhea-2017-fluid-table": {
     "title": "IDSA infectious diarrhea guideline, Table 7, fluid and nutritional management of diarrhea (journal page e70)",
     "url": "https://www.idsociety.org/globalassets/idsa/practice-guidelines/2017-infectious-diseases-society-of-america-clinical-practice-guidelines-for-the-diagnosis-and-management-of-infectious-diarrhea.pdf"
@@ -6660,6 +6678,14 @@
     "doi": "10.1177/10806032241227460",
     "pmid": "38379489"
   },
+  "wms-eah-2020-branches": {
+    "title": "Wilderness Medical Society Clinical Practice Guidelines for the Management of Exercise-Associated Hyponatremia: 2019 Update — selected figure labels, paths and footnotes",
+    "url": "https://static1.squarespace.com/static/5af48f780dbda3e2c3d65074/t/65d50f148d428d1347d51383/1708461845299/Exercise-Associated%2BHyponatremia.pdf",
+    "doi": "10.1016/j.wem.2019.11.003",
+    "artifact": {
+      "completeness": "Selected figure labels and manually traced connections only. Labels reproduced verbatim where possible. Arrows, sentence connections and footnote summaries supplied by reviewer. Check original for layout."
+    }
+  },
   "wms-eah-2020-figure-field": {
     "title": "WMS EAH 2019 update, field treatment figure, severe EAH treatment box",
     "url": "https://static1.squarespace.com/static/5af48f780dbda3e2c3d65074/t/65d50f148d428d1347d51383/1708461845299/Exercise-Associated%2BHyponatremia.pdf",
@@ -6685,6 +6711,14 @@
     "title": "Wilderness Medical Society Clinical Practice Guidelines for the Prevention and Treatment of Heat Illness: 2024 Update",
     "url": "https://doi.org/10.1177/10806032241227924",
     "doi": "10.1177/10806032241227924"
+  },
+  "wms-heat-2024-figure": {
+    "title": "Wilderness Medical Society Clinical Practice Guidelines for the Prevention and Treatment of Heat Illness: 2024 Update — selected figure labels, paths and footnotes",
+    "url": "https://doi.org/10.1177/10806032241227924",
+    "doi": "10.1177/10806032241227924",
+    "artifact": {
+      "completeness": "Selected figure labels and manually traced connections only. Labels reproduced verbatim where possible. Arrows, sentence connections and footnote summaries supplied by reviewer. Check original for layout."
+    }
   },
   "wms-hypothermia-2019-fulltext": {
     "title": "Wilderness Medical Society Clinical Practice Guidelines for the Out-of-Hospital Evaluation and Treatment of Accidental Hypothermia: 2019 Update",

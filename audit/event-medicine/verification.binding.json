@@ -1,0 +1,15 @@
+{
+  "binding_kind": "direct_evaluation",
+  "candidate_bytes_sha256": "70c46e4356ae7bdb26e580a3812d872f98e74fb64a3e05de20f7414041f797c2",
+  "candidate_identity_sha256": "7a5c006cd745a5c2bbd5742b37db1cf53c1479a4f19b2040ba46d172b54b784e",
+  "evaluation_input_sha256": "338ec7503a54ad0636f16efc1c0825e5af6f19b71e6a32b422230cab20e50a38",
+  "evaluation_run": "codex-local/6ba70bda2e9523e19921af3073ddacb1449ab5bb74dee728498b1e3588e098ff/2a6c468f4533eca2e4a401c249998eb9793d54e24e227bf643ddbbacfcb79a52/168ef59805eec36d4b54711990affb53cf8f11fd4df2ad432f04e42afd521643",
+  "evidence_packet_sha256": "dea9692b0ecff6a7b80070445449f1825e87d3c9c827b6d9e0b87ae08112c042",
+  "record": "verification pair binding",
+  "schema_version": 2,
+  "source_binding_sha256": null,
+  "source_verification_sha256": null,
+  "topic_id": "event-medicine",
+  "verification_context_id": null,
+  "verification_sha256": "408f9f2089351c11ec3a808197bc88dc4484c6fbac1f658e8dff824ec66f1f55"
+}

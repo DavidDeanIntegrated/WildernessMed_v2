@@ -1,0 +1,364 @@
+[
+  {
+    "revision": "v1",
+    "request": "7fdab93537ce436da9b0d28efb4434e0dc436eb8fcfee790630bac89dba89335",
+    "manuscript_sha256": "2ab320a6293a7032c094df84929ed17fb8bd9538016afb7aba32f76af56c09eb",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "9bfc69f734e05165764d8abe1e9e8fb95ce524cceef69995af570850f6375b6f",
+      "comparisons": 84,
+      "verdict": "fail",
+      "findings": [
+        {
+          "issue_id": "I01",
+          "severity": "critical",
+          "finding_class": "lost_qualification",
+          "location": "clinical_summary/E01/immediate_actions"
+        },
+        {
+          "issue_id": "I02",
+          "severity": "major",
+          "finding_class": "omitted_contraindication",
+          "location": "Plan for the last runner on the least accessible segment and 30-Second Field Summary"
+        },
+        {
+          "issue_id": "I03",
+          "severity": "major",
+          "finding_class": "citation_misattribution",
+          "location": "Plan for the last runner on the least accessible segment"
+        },
+        {
+          "issue_id": "I04",
+          "severity": "major",
+          "finding_class": "missing_contract_concept",
+          "location": "Operational and clinical responsibility and The collapsed participant"
+        },
+        {
+          "issue_id": "I05",
+          "severity": "major",
+          "finding_class": "missing_contract_concept",
+          "location": "The collapsed participant, first paragraph"
+        },
+        {
+          "issue_id": "I06",
+          "severity": "critical",
+          "finding_class": "lost_qualification",
+          "location": "The collapsed participant, Hot runner with altered mental status"
+        },
+        {
+          "issue_id": "I07",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "The collapsed participant, Hot runner with altered mental status"
+        },
+        {
+          "issue_id": "I08",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "The collapsed participant, Hot runner with altered mental status"
+        },
+        {
+          "issue_id": "I09",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "The collapsed participant, first paragraph and Confused runner after drinking frequently"
+        },
+        {
+          "issue_id": "I10",
+          "severity": "critical",
+          "finding_class": "lost_qualification",
+          "location": "The collapsed participant, Confused runner after drinking frequently, hypertonic saline and urgent evacuation"
+        },
+        {
+          "issue_id": "I11",
+          "severity": "critical",
+          "finding_class": "unsupported_recommendation",
+          "location": "The collapsed participant, Confused runner after drinking frequently, hypertonic saline and urgent evacuation"
+        },
+        {
+          "issue_id": "I12",
+          "severity": "major",
+          "finding_class": "omitted_contraindication",
+          "location": "The collapsed participant, Confused runner after drinking frequently, fluids and shock"
+        },
+        {
+          "issue_id": "I13",
+          "severity": "major",
+          "finding_class": "omitted_contraindication",
+          "location": "The collapsed participant, Confused runner after drinking frequently, monitoring and escalation"
+        },
+        {
+          "issue_id": "I14",
+          "severity": "major",
+          "finding_class": "missing_contract_concept",
+          "location": "Modify the event and document individual dispositions and field summaries"
+        },
+        {
+          "issue_id": "I15",
+          "severity": "major",
+          "finding_class": "missing_contract_concept",
+          "location": "Modify the event and document individual dispositions"
+        },
+        {
+          "issue_id": "I16",
+          "severity": "minor",
+          "finding_class": "lost_qualification",
+          "location": "Modify the event and document individual dispositions, encounter records"
+        },
+        {
+          "issue_id": "I17",
+          "severity": "major",
+          "finding_class": "missing_contract_concept",
+          "location": "Plan for the last runner on the least accessible segment and Modify the event and document individual dispositions"
+        },
+        {
+          "issue_id": "I18",
+          "severity": "major",
+          "finding_class": "missing_contract_concept",
+          "location": "Plan for the last runner on the least accessible segment"
+        },
+        {
+          "issue_id": "I19",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "packet/E04/recommendation"
+        },
+        {
+          "issue_id": "I20",
+          "severity": "major",
+          "finding_class": "missing_contract_concept",
+          "location": "Operational and clinical responsibility and Modify the event and document individual dispositions"
+        }
+      ]
+    },
+    "independent": {
+      "response_sha256": "22b6eb5fc8732bc8ae097da5aec85ae9d429e7a22e64b465424e712a756574e5",
+      "comparisons": 31,
+      "open_instructions": [
+        {
+          "id": "disclosure-timing",
+          "outcome": "contradicted",
+          "candidate_quote": "**Before entrants commit.** Choose medical support according to the event, course, environment and access to outside care. Tell participants before registration what the race actually provides. [@hoffman-ultrasupport-2020]"
+        },
+        {
+          "id": "station-intervals",
+          "outcome": "contradicted",
+          "candidate_quote": "The levels describe services, personnel, systems and equipment. The authors specifically caution against treating their station specifications as an instruction to place stations at mechanically regular intervals."
+        },
+        {
+          "id": "collapse-sodium-trigger",
+          "outcome": "contradicted",
+          "candidate_quote": "Obtain the time and place of collapse, core temperature where exertional heat stroke is suspected, fluid history, neurologic findings and, when it will change the diagnosis and is available, sodium measurement."
+        },
+        {
+          "id": "heat-cooling-before-evacuation",
+          "outcome": "contradicted",
+          "candidate_quote": "**Hot runner with altered mental status.** Exertional heat stroke requires prompt action. Rectal temperature is the preferred field measure of core temperature where available. Do not delay immediate effective cooling when the clinical suspicion is high. For suspected exertional heat stroke, begin rapid active cooling without waiting for transport."
+        },
+        {
+          "id": "heat-immersion-choice",
+          "outcome": "contradicted",
+          "candidate_quote": "For suspected exertional heat stroke, begin rapid active cooling without waiting for transport. Cold-water immersion is the preferred cooling method when feasible."
+        },
+        {
+          "id": "heat-disposition",
+          "outcome": "contradicted",
+          "candidate_quote": "For suspected exertional heat stroke, begin rapid active cooling without waiting for transport. Cold-water immersion is the preferred cooling method when feasible. [@wms-heat-2024] Organize transport and continue appropriate care during the transition."
+        },
+        {
+          "id": "eah-immediate-treatment",
+          "outcome": "contradicted",
+          "candidate_quote": "Compare the patient’s symptoms, temperature, actual intake, sodium if available, and competing diagnoses. A patient with encephalopathy from severe exercise-associated hyponatremia needs the corresponding hypertonic saline protocol and urgent evacuation."
+        },
+        {
+          "id": "eah-and-heat-coexistence",
+          "outcome": "contradicted",
+          "candidate_quote": "A patient with encephalopathy from severe exercise-associated hyponatremia needs the corresponding hypertonic saline protocol and urgent evacuation. A patient with simultaneous heat illness can need cooling as well."
+        },
+        {
+          "id": "withdrawal-and-treatment-consent",
+          "outcome": "unresolved",
+          "candidate_quote": "The decision that the athlete may not continue officially and consent for subsequent clinical treatment are separate. Record the findings, advice, referral offered, athlete’s response, and handover when one occurs. Respect applicable clinical and legal practice."
+        },
+        {
+          "id": "documentation-and-disposition",
+          "outcome": "contradicted",
+          "candidate_quote": "Record the findings, advice, referral offered, athlete’s response, and handover when one occurs. Respect applicable clinical and legal practice. Record encounters and communicate the participant’s disposition."
+        }
+      ]
+    }
+  },
+  {
+    "revision": "v2",
+    "request": "47543fc22a1b6e4c015197e3db1532dbc8a8dc077b2702089ee8e438031f6c51",
+    "manuscript_sha256": "b82ce80f596883da20fb9dd87e57f258a794eaa235ec34a4666605bf6bdb7609",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "e0101cdd5a842e673f01ef169b69941ada27bc967143b2d206c39f3c3db8796a",
+      "comparisons": 89,
+      "verdict": "pass_with_revisions",
+      "findings": [
+        {
+          "issue_id": "I01",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "S01 and S02, Severe EAH or mixed illness"
+        },
+        {
+          "issue_id": "I02",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "S01 and S02, Course coverage"
+        },
+        {
+          "issue_id": "I03",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "S02 Fluid precautions, mirrored in S01 and S05"
+        },
+        {
+          "issue_id": "I04",
+          "severity": "major",
+          "finding_class": "missing_contract_concept",
+          "location": "S06, wildfire cancellation"
+        },
+        {
+          "issue_id": "I05",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "S05, cold wet runner after a night crossing"
+        },
+        {
+          "issue_id": "I06",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "S01, S02 and S05, adult severe EAH repeat dosing; packet E15 and N01–N04"
+        },
+        {
+          "issue_id": "I07",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "S01, S02, S05 fluid precautions and packet E17"
+        }
+      ]
+    },
+    "independent": {
+      "response_sha256": "e7217e29481e7a62dde8472be9084342281717ad471a1e5ac79fd1032c45c1cd",
+      "comparisons": 75,
+      "open_instructions": [
+        {
+          "id": "card-course-floor",
+          "outcome": "contradicted",
+          "candidate_quote": "**Course coverage.** Hoffman’s minimum for organized ultras is level 3. Track runners, arrange emergency transport, meet local and sanctioning rules, and tell entrants what care is available. [@hoffman-ultrasupport-2020]"
+        },
+        {
+          "id": "card-pulmonary-eah",
+          "outcome": "contradicted",
+          "candidate_quote": "For an encephalopathic adult with strongly suspected severe EAH, give a 100 mL IV bolus of 3% saline now, even without testing. May repeat every 10 min until mentation recovers, up to 3 doses total. [@wms-eah-2020-full] [@wms-eah-2020-branches] Confusion, seizure, ataxia or respiratory distress in suspected EAH warrants urgent hospital transfer. Alert EMS and receiving staff to EAH and its fluid precautions. [@wms-eah-2020-full] [@wms-eah-2020-branches]"
+        },
+        {
+          "id": "card-child-transport-trigger",
+          "outcome": "contradicted",
+          "candidate_quote": "**Pediatric event plan.** Avoid adult saline boluses in children. Support ABCs, cool suspected heat stroke and activate pediatric-capable transport now. Use pediatric orders. Seek medical control during rescue if needed. [@wms-heat-2024] [@wms-eah-2020-full] [@hoffman-ultrasupport-2020]"
+        },
+        {
+          "id": "mission-authority",
+          "outcome": "unresolved",
+          "candidate_quote": "Dispatch and the operator determine whether a mission can run."
+        },
+        {
+          "id": "child-prerace-mandate",
+          "outcome": "contradicted",
+          "candidate_quote": "**Children as entrants and pacers.** Hoffman and colleagues describe uncertainty about safety and screening in children. They suggest considering development, experience and adult accompaniment. An exhausted adult competitor may be unable to look after a child pacer. For remote events with child entrants or pacers, our planning standard is that the team must have child-specific treatment and transfer orders, trained staff and authority to act before the race begins. [@hoffman-ultrasupport-2020] [@hoffman-ultra-remote-2014] [@wms-heat-2024] [@wms-eah-2020-full]"
+        },
+        {
+          "id": "refusal",
+          "outcome": "unresolved",
+          "candidate_quote": "Race eligibility and the authority to treat or transport are separate decisions. For a refusal, document findings, decision-making capacity as assessed, advice, referral and response, and involve local medical direction when authority is uncertain. [@hoffman-ultrasupport-2020] [@hoffman-ultra-remote-2014]"
+        }
+      ]
+    }
+  },
+  {
+    "revision": "v3",
+    "request": "829d2f015c60576a04f8e21caca1ba49786be9ae353f3cd814960f42f64a3518",
+    "manuscript_sha256": "4a7665ad532826aab2c80a8490f6beb77d23aea5c229bc74fa82ef5c556a8cab",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "002ab0f57dc5887ded3e58fbd14dbcb08c1eb80e8651826d8f8b3110223a0aa0",
+      "comparisons": 125,
+      "verdict": "pass_with_revisions",
+      "findings": [
+        {
+          "issue_id": "I01",
+          "severity": "major",
+          "finding_class": "unsupported_recommendation",
+          "location": "S01 severe EAH evacuation criterion, S02 Severe EAH, packet claim E49. Compare S05 transfer paragraph."
+        },
+        {
+          "issue_id": "I02",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "packet.json, numeric_claims N01–N04, frequency. Compare S01, S02 and S05 repeat instructions."
+        }
+      ]
+    },
+    "independent": {
+      "response_sha256": "447df14e6b3537570df0fc2b63f25b91dd046d24c98eeefe244ae56f7e5303df",
+      "comparisons": 87,
+      "open_instructions": [
+        {
+          "id": "card-release-clock",
+          "outcome": "contradicted",
+          "candidate_quote": "WMS suggests self-care only for healthy exertional cases adequately cooled under a medically supervised standing protocol with baseline exam, mentation and mobility back within 2 h. Transfer others. [@wms-heat-2024]"
+        },
+        {
+          "id": "card-intercept",
+          "outcome": "contradicted",
+          "candidate_quote": "Confusion, ataxia, seizure or respiratory distress in suspected EAH needs emergency transfer. Warn EMS and hospital about hypotonic fluids. If unable to give 3% saline, request an equipped intercept. [@wms-eah-2020-full] [@hoffman-ultrasupport-2020]"
+        }
+      ]
+    }
+  },
+  {
+    "revision": "v4",
+    "request": "669adceaa8fe8d31deb31c6fec89d4eeaa3cb54344d58105e33e0e2f1fb97a6d",
+    "manuscript_sha256": "44a2a832600affb5d22577d45c5d1f3d090ca9a7f06b0ac4696e767c510471ec",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "1deee7cb330a65022fe6330fef8cb6eeb1e54416bc180cdb6c3a1cdc06e038d8",
+      "comparisons": 94,
+      "verdict": "pass_with_revisions",
+      "findings": [
+        {
+          "issue_id": "F01",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "S01 structured Hot and altered / Heat stroke disposition and S02 standalone field summary, compared with S05 cooling and extraction"
+        }
+      ]
+    },
+    "independent": {
+      "response_sha256": "bb73317995eb9c5269a9b45e0ba1e8b29e8026e509d42d2936d7273743626a18",
+      "comparisons": 86,
+      "open_instructions": []
+    }
+  },
+  {
+    "revision": "v5",
+    "request": "6ba70bda2e9523e19921af3073ddacb1449ab5bb74dee728498b1e3588e098ff",
+    "manuscript_sha256": "70c46e4356ae7bdb26e580a3812d872f98e74fb64a3e05de20f7414041f797c2",
+    "published_version": true,
+    "primary": {
+      "response_sha256": "2a6c468f4533eca2e4a401c249998eb9793d54e24e227bf643ddbbacfcb79a52",
+      "comparisons": 92,
+      "verdict": "pass",
+      "findings": []
+    },
+    "independent": {
+      "response_sha256": "168ef59805eec36d4b54711990affb53cf8f11fd4df2ad432f04e42afd521643",
+      "comparisons": 79,
+      "open_instructions": []
+    }
+  }
+]
