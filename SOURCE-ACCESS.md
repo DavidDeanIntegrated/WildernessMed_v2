@@ -14,6 +14,19 @@ The [WMS guideline index](https://wms.org/WMS/WMS/Research/WEM/CPG.aspx) lists t
 
 The [WMS grant publication list](https://wms.org/WMS/WMS/Research/Grants/Publications.aspx) also identified work on [lung ultrasound during ascent](https://doi.org/10.1089/ham.2018.0123) and [plants for wound cleaning](https://doi.org/10.1016/j.wem.2019.06.002). These are reading leads. The former concerns altitude exposure and cannot establish trauma imaging order. The latter needs direct human outcome and safety evidence before a field recommendation could be justified.
 
+## December 12 evidence checks
+
+The private evidence store now includes these additional sources and selected transcriptions. A transcription covers the specified parts of the original. It does not replace the rest of the document.
+
+| Topic | Evidence available for checking the text |
+|---|---|
+| Fitness to dive | [Jendle et al.](https://pmc.ncbi.nlm.nih.gov/articles/PMC7481121/) and [ISPAD exercise consensus](https://pmc.ncbi.nlm.nih.gov/articles/PMC10107219/) article text. Compare the adult proposals and youth guidance separately with the [DAN/UHMS workshop summary](https://world.dan.org/health-medicine/health-resource/health-safety-guidelines/guidelines-for-diabetes-and-recreational-diving/). |
+| Mass casualties | [AvaLife](https://pmc.ncbi.nlm.nih.gov/articles/PMC9104102/) text and figures 7–9 and [ERC special circumstances](https://www.erc.edu/media/wwufbysp/gl2025-06-spec-circ-e.pdf) figures 13–14. The private notes follow the arrows for different rescue resources and individual patient decisions. |
+| Event medicine | [Hoffman et al.](https://doi.org/10.1007/s40279-020-01272-1) figure 1 and the field flowcharts from the WMS [heat illness](https://doi.org/10.1177/10806032241227924) and [exercise-associated hyponatremia](https://doi.org/10.1016/j.wem.2019.11.003) guidelines, including the fluid-treatment footnotes. |
+| Dental trauma | The [IADT permanent tooth guideline](https://www.aapd.org/globalassets/media/policies_guidelines/e_iadt-fractures.pdf) includes sideways image tables. Selected cells in tables 2–4, 7–8 and 11–13 were checked against the original pages. |
+| Eye emergencies | The [AHA clinical summary](https://professional.heart.org/en/science-news/management-of-central-retinal-artery-occlusion/top-things-to-know) supplies a diagnostic description in item 4. The separate slide deck was inaccessible for local storage. |
+| Snakebite | Selected passages from [UN DHMOSH annexes 1 and 2](https://operationalsupport.un.org/sites/default/files/2026-01/DHMOSH%20Guidance%20for%20the%20Prevention%20and%20Management%20of%20Snakebites%20-%20English.pdf), including the neuromuscular findings and clotting-test footnote. Regional protocols still matter. |
+
 ## Earlier acquisitions
 
 The private library now has the complete original WMS guideline on [tick-borne illness](https://doi.org/10.1016/j.wem.2021.09.001) (21 pages) and the [nonfreezing cold and warm water immersion supplement](https://doi.org/10.1016/j.wem.2023.02.006) (10 pages). The latter excludes chilblains. Use separate evidence for that condition.

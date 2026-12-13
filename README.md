@@ -10,6 +10,10 @@ New requests use the Codex whole-chapter rubric and a separately sealed instruct
 
 When the evidence leaves a decision to clinical judgment, a reader can record a physician question with the exact interim action already taught and the clinician responsible for the decision. A supported comparison and an original source are required. A note cannot clear an open finding. The public comparison record retains these questions. New editions carry **Needs physician review** until the physician explicitly accepts that manuscript. Older signed readings keep their original protocol and verdict.
 
+## What the readers receive
+
+Both readers can search the full local text of every source listed in a new evidence packet. Background sources outside the packet may appear as short leads. Earlier frozen requests retain their original text and checksums. An extraction labeled `full` can still represent selected pages, an abstract or a PDF with image-only tables. Check the original page, including column headers, footnotes and diagram arrows. Record any additional transcriptions as selected passages with the parent source, location and original file hash. Both readers need a new request when the evidence changes.
+
 ## Author and verify a chapter
 
 Use Python 3.12 or later. Create a venv with `python3.12 -m venv .venv`, then install the project with `.venv/bin/python -m pip install -e './pipeline[dev]'`. The review and site build run locally after installing dependencies. Neither needs a model key. The reviewer entry point denies network access, and the inherited provider transport refuses real requests. Authoring and the two fresh Codex readings take place in Codex.
