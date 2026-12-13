@@ -1,4 +1,15 @@
 {
+  "acep-pocus-2023": {
+    "title": "ACEP clinical ultrasound guidelines in medicine, April 2023",
+    "url": "https://www.acep.org/siteassets/new-pdfs/policy-statements/ultrasound-guidelines--emergency-point-of-care-and-clinical-ultrasound-guidelines-in-medicine.pdf"
+  },
+  "acep-prehospital-ultrasound-2026": {
+    "title": "ACEP. Use of Point-of-Care Ultrasound in Prehospital Settings, October 2026",
+    "url": "https://www.acep.org/siteassets/new-pdfs/policy-statements/use-of-point-of-care-ultrasound-in-prehospital-settings.pdf",
+    "artifact": {
+      "completeness": "complete original PDF"
+    }
+  },
   "ada-county-2025-swo-g05-landing-zones": {
     "title": "Ada County-City Emergency Services System, Standing Written Orders of Ada County (combined, effective 1 January 2025), Protocol G-05 Air Medical Response — Landing Zones and Safety through Landing Zone Safety (verbatim section extract of the county's PDF)",
     "url": "https://adacounty.id.gov/paramedics/wp-content/uploads/sites/62/00-SWOsCombined-01Jan25.pdf",
@@ -5088,6 +5099,13 @@
     "title": "Human and animal bites: antimicrobial prescribing",
     "url": "https://www.nice.org.uk/guidance/ng184/chapter/Recommendations"
   },
+  "nice-ng39-trauma-recommendations": {
+    "title": "NICE NG39, Major trauma: assessment and initial management. Selected recommendations from the NICE guidance page, accessed 12 December 2026",
+    "url": "https://www.nice.org.uk/guidance/ng39/chapter/recommendations",
+    "artifact": {
+      "completeness": "selected original recommendations"
+    }
+  },
   "noaa-sarsat-beacon-faq": {
     "title": "Frequently Asked Questions",
     "url": "https://www.sarsat.noaa.gov/faqs/"
@@ -5573,6 +5591,10 @@
     "artifact": {
       "completeness": "abstract"
     }
+  },
+  "prehospital-fast-calendar-trial": {
+    "title": "Prehospital FAST reduces time to admission and operative treatment, multicenter calendar-week comparison",
+    "url": "https://link.springer.com/content/pdf/10.1007/s00068-021-01806-w.pdf"
   },
   "pretaped-i-full": {
     "title": "A Prospective Randomized Blister Prevention Trial Assessing Paper Tape in Endurance Distances",
@@ -6647,5 +6669,9 @@
     "artifact": {
       "completeness": "full_text"
     }
+  },
+  "wses-bowel-injury-2022": {
+    "title": "WSES guidelines on blunt and penetrating bowel injury, 2022",
+    "url": "https://guidance.nattrauma.org/media/tcagzbxb/blunt-penetrating-bowel-injury.pdf"
   }
 }

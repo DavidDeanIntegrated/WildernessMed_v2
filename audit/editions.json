@@ -73,6 +73,45 @@
     "whole_chapter_comparisons": 63,
     "independent_comparisons": 52
   },
+  "austere-ultrasound": {
+    "status": "needs_physician_review",
+    "manuscript_sha256": "fc0c938dd21834e08ace84269a0bb2652ec2c24d8567088f858c9961eacdd96d",
+    "request": "af9f196eacbe17631bb98b7769acbc963071dfb792d21a3fd87c559a23a23005",
+    "reading": "ddcafa6474121cab1888fc6240e5fa03470df57fccb898aa5ea7d560d5934590",
+    "packet_sha256": "ac1e9b5bb403dfb28cada5f0b23c94659c3f805f531d56cb63adcecb181c53be",
+    "comparisons_sha256": "45959fa0f1ef690fee518ba8f1cb76e1ad4a89bb869b8272f0c8290b0a2b9541",
+    "eligibility_sha256": "5260c5dceca5b2d932c76017f7106b62d8523c303e08ce53f54d17def374cf1d",
+    "whole_chapter_comparisons": 58,
+    "independent_comparisons": 44,
+    "workflow": "codex-clinical-review-v3",
+    "physician_questions": [
+      {
+        "question": "Which planned applications can this service safely reprocess with its actual probe and supplies?",
+        "decision_owner": "The local clinical lead, using device instructions and the service's infection-control pathway.",
+        "interim_action_quote": "If the approved reprocessing method for a procedure cannot be established or performed, leave that application out of the field plan."
+      },
+      {
+        "question": "For a stabilized, awake, oriented patient with major blunt abdominal trauma, suspected hemorrhage and an immediate CT decision, which sequence does the regional hospital protocol use?",
+        "decision_owner": "Receiving trauma lead applying the regional hospital protocol.",
+        "interim_action_quote": "The receiving trauma lead should apply the regional hospital protocol without delaying urgent intervention. Neither sequence requires a field scan before evacuation."
+      },
+      {
+        "decision_owner": "Local clinical lead responsible for the ultrasound program, with infection-control support.",
+        "interim_action_quote": "If the approved reprocessing method for a procedure cannot be established or performed, leave that application out of the field plan.",
+        "question": "Which approved reprocessing method is feasible for this device and intended procedure in the field?"
+      },
+      {
+        "decision_owner": "Regional dispatch and medical control with the transport service.",
+        "interim_action_quote": "Coordinate the mode with regional dispatch and medical control based on timely access to needed care and safe transport options.",
+        "question": "Which available mode gets this patient to the required care safely and in time?"
+      },
+      {
+        "decision_owner": "Receiving trauma lead.",
+        "interim_action_quote": "The receiving trauma lead should apply the regional hospital protocol without delaying urgent intervention.",
+        "question": "For this stabilized patient who fits both hospital pathways, which imaging sequence applies under the receiving service’s protocol?"
+      }
+    ]
+  },
   "avalanche-rescue": {
     "status": "original_publication",
     "manuscript_sha256": "afeb57d142950ec16b31c6b95adb2f3994906cf5d40e3c0571ad641811137188",

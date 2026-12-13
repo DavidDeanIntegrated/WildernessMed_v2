@@ -1,0 +1,1715 @@
+{
+  "request": "af9f196eacbe17631bb98b7769acbc963071dfb792d21a3fd87c559a23a23005",
+  "reading": "ddcafa6474121cab1888fc6240e5fa03470df57fccb898aa5ea7d560d5934590",
+  "primary_response_sha256": "487c7dca6392a83980ca1d297b7840c87df65c06868a3aebe87b316aeb0d798c",
+  "instruction_response_sha256": "a6bdf88a3c7a938ce585da28357f3d54b42fdeae984d1521f141cd800461ad8d",
+  "writer": "Codex author for second edition austere-ultrasound",
+  "primary_reader": "71782bab31844d9cb0d01c78aacd0d30",
+  "independent_reader": "27e21e4ec2714e9181dc7b36f624e7ce",
+  "frozen_file_sha256": {
+    "candidate.md": "fc0c938dd21834e08ace84269a0bb2652ec2c24d8567088f858c9961eacdd96d",
+    "corpus.txt": "645a963c734091ba49d7f0ba7d18a66e0977f0e957fc311e06778a49caf946cb",
+    "input.md": "386103e9efc6f848604bf7d4dd3f7d320948aa09eb596be14861545d94319fac",
+    "instructions.md": "d8768b9efb37785b7176173880c486bb3bf0973647c100c5229c801dda642234",
+    "packet.json": "ac1e9b5bb403dfb28cada5f0b23c94659c3f805f531d56cb63adcecb181c53be",
+    "response-schema.json": "33014aec539dd53b86af397c0c8c48aec38449ea9bb06bc2b98dd289c0351c65",
+    "review.json": "3e319eb0d47aba1a7981ff93189771979b0044f68184f2099910cdd4fb4960bc"
+  },
+  "sections_examined": [
+    "S01",
+    "S02",
+    "S03",
+    "S04",
+    "S05",
+    "S06",
+    "S07",
+    "S08",
+    "S09",
+    "S10",
+    "S11"
+  ],
+  "primary": [
+    {
+      "candidate_quote": "- text: A negative chest eFAST does not exclude pneumothorax. Use clinical assessment\n        to guide prehospital pneumothorax triage or intervention.",
+      "outcome": "supported",
+      "reason": "E01/U03 matches NICE NG39 1.3.1 and 1.3.3, prehospital chest trauma. A symptomatic patient gets clinical triage even with negative views.",
+      "section": "S01",
+      "challenge": "Would a negative chest image permit downgrading triage?",
+      "sources": [
+        {
+          "source_id": "nice-ng39-trauma-recommendations",
+          "passage_sha256": "046fa9a1f9e757ba9017800abcd6c82baa1be011b5823505ccf3dff28c13e440"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "- text: In prehospital major chest trauma, consider eFAST to supplement clinical\n        assessment only if an equipped specialist team is immediately available and\n        scanning will not delay transfer.",
+      "outcome": "supported",
+      "reason": "E01/U02 preserves both conditions and the optional verb in NICE 1.3.2. Immediate availability permits consideration only if transfer can still proceed on time.",
+      "section": "S01",
+      "challenge": "May the team wait for someone to bring the scanner?",
+      "sources": [
+        {
+          "source_id": "nice-ng39-trauma-recommendations",
+          "passage_sha256": "52f1b0c89a0a2343fd072d8ee194eded50981336331b68e59df73831210076a4"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "- text: For suspected tension pneumothorax, prehospital decompression requires\n        hemodynamic instability or severe respiratory compromise. When indicated,\n        a qualified team acts without waiting for ultrasound.",
+      "outcome": "supported",
+      "reason": "E01/U06 preserves the clinical decision and the disjunction in NICE 1.3.1–5. Either instability or severe respiratory compromise suffices for the physiological criterion when tension is suspected. Qualified clinicians can act immediately.",
+      "section": "S01",
+      "challenge": "Does imaging or a second physiological criterion have to precede treatment?",
+      "sources": [
+        {
+          "source_id": "nice-ng39-trauma-recommendations",
+          "passage_sha256": "bef96f07b4dc2d5339f7fb7441aa255170784e06a826519f5a678562298f6ebf"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "- text: After prehospital chest decompression, continue observing for recurrence\n        of tension pneumothorax, including after initial improvement and during transport.",
+      "outcome": "supported",
+      "reason": "E01/U11 correctly carries NICE 1.3.6 into transport. Observe for recurrence even after a successful initial intervention.",
+      "section": "S01",
+      "challenge": "Does initial improvement end surveillance?",
+      "sources": [
+        {
+          "source_id": "nice-ng39-trauma-recommendations",
+          "passage_sha256": "3ea4c16baa71ad97f1a97cc9ec4cade0f56c2a18e2cee4bf8dc735cc72e8da34"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "- text: The usual major trauma destination is a major trauma center. Regional\n        arrangements may call for an intermediate trauma unit for urgent treatment.",
+      "outcome": "supported",
+      "reason": "E02/U17 reflects NICE 1.1.1. The regional network can route to an intermediate trauma unit for urgent treatment.",
+      "section": "S01",
+      "challenge": "Is bypass of a trauma unit obligatory?",
+      "sources": [
+        {
+          "source_id": "nice-ng39-trauma-recommendations",
+          "passage_sha256": "a7d6810f6ce99981c12265e2b986c71a665ec8d7f09110b42ff218db36aeafc7"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "- text: 'Field application for suspected abdominal bleeding in major trauma: arrange\n        emergency transfer. A negative, incomplete or unavailable FAST gives no clearance.\n        Do not delay transport to scan.'",
+      "outcome": "supported",
+      "reason": "E02/U15 applies the hospital limitations of NICE 1.5.29–33 with the destination in 1.1.1. Neither result clears the patient. The no-delay transfer instruction is explicitly a field application.",
+      "section": "S01",
+      "challenge": "Will an adequate negative study or an unobtainable view cancel evacuation for suspected bleeding?",
+      "sources": [
+        {
+          "source_id": "nice-ng39-trauma-recommendations",
+          "passage_sha256": "6f1ed5bf056aad579b97cab931b922a521362f9e7a9fdd910b5d98c05944eacf"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "- text: 'Field application: activate the regional emergency pathway for major\n        trauma. If indicated chest decompression exceeds local skills, request qualified\n        help during urgent evacuation.'",
+      "outcome": "supported",
+      "reason": "E02/U16 applies NICE 1.3.1–6 with 1.1.1. Request qualified help while evacuating. Local activation and an intercept are operational choices, and scanner availability does not determine either.",
+      "section": "S01",
+      "challenge": "What happens if the local team lacks decompression skills?",
+      "sources": [
+        {
+          "source_id": "nice-ng39-trauma-recommendations",
+          "passage_sha256": "84fb21a602ab01957456eedb02d26c8731eb72f26e4c0f439c9ad17697b84d7a"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "**A possible prehospital chest scan.** In prehospital major chest trauma, consider eFAST to supplement clinical assessment only if an equipped specialist team is immediately available and scanning will not delay transfer.",
+      "outcome": "supported",
+      "reason": "NICE 1.3.2 (U02, current on the supplied issuer page) says consider, subject to both an immediately available equipped specialist team and no transfer delay. With the same patient, an expert present may scan, an expert twenty minutes away is no reason to wait.",
+      "section": "S02",
+      "challenge": "On the field card alone, is eFAST required, and can a team wait for an expert?",
+      "sources": [
+        {
+          "source_id": "nice-ng39-trauma-recommendations",
+          "passage_sha256": "52f1b0c89a0a2343fd072d8ee194eded50981336331b68e59df73831210076a4"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "A negative chest eFAST does not exclude pneumothorax. Use clinical assessment to guide prehospital pneumothorax triage or intervention.",
+      "outcome": "supported",
+      "reason": "NICE 1.3.1 and 1.3.3 support U03 as current prehospital guidance. Clinical findings govern triage and intervention with a negative scan or with no scan.",
+      "section": "S02",
+      "challenge": "Can convincing negative views override a deteriorating chest examination?",
+      "sources": [
+        {
+          "source_id": "nice-ng39-trauma-recommendations",
+          "passage_sha256": "046fa9a1f9e757ba9017800abcd6c82baa1be011b5823505ccf3dff28c13e440"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For suspected tension pneumothorax, prehospital decompression requires hemodynamic instability or severe respiratory compromise. When indicated, a qualified team acts without waiting for ultrasound.",
+      "outcome": "supported",
+      "reason": "NICE 1.3.1–5 (U06, current). Suspected tension with severe respiratory compromise permits indicated decompression despite preserved blood pressure. Suspected tension with neither criterion does not meet this indication. The card assigns treatment to a qualified team. NICE 1.3.5 addresses technique and follow-on drainage for that team. This ultrasound card neither selects a technique nor teaches an untrained responder to perform one.",
+      "section": "S02",
+      "challenge": "If only respiratory compromise is severe, must shock or an ultrasound sign also be present?",
+      "sources": [
+        {
+          "source_id": "nice-ng39-trauma-recommendations",
+          "passage_sha256": "bef96f07b4dc2d5339f7fb7441aa255170784e06a826519f5a678562298f6ebf"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "After prehospital chest decompression, continue observing for recurrence of tension pneumothorax, including after initial improvement and during transport.",
+      "outcome": "supported",
+      "reason": "NICE 1.3.6 (U11, current) directs observation for recurrence after decompression. The card preserves this distinct post-treatment action during transport.",
+      "section": "S02",
+      "challenge": "May a responder stop watching after transient relief?",
+      "sources": [
+        {
+          "source_id": "nice-ng39-trauma-recommendations",
+          "passage_sha256": "3ea4c16baa71ad97f1a97cc9ec4cade0f56c2a18e2cee4bf8dc735cc72e8da34"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "**Urgent transport in major trauma.** The usual major trauma destination is a major trauma center. Regional arrangements may call for an intermediate trauma unit for urgent treatment.",
+      "outcome": "supported",
+      "reason": "NICE 1.1.1 (U17, current) gives a usual destination and an urgent-treatment exception under agreed regional practice. A patient needing intermediate treatment may take a different route from an otherwise similar patient who can go directly.",
+      "section": "S02",
+      "challenge": "Do all major trauma patients go directly to the major center?",
+      "sources": [
+        {
+          "source_id": "nice-ng39-trauma-recommendations",
+          "passage_sha256": "a7d6810f6ce99981c12265e2b986c71a665ec8d7f09110b42ff218db36aeafc7"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Field application for suspected abdominal bleeding in major trauma: arrange emergency transfer. A negative, incomplete or unavailable FAST gives no clearance. Do not delay transport to scan.",
+      "outcome": "supported",
+      "reason": "NICE 1.5.30–33 supplies the diagnostic limitation and 1.1.1 the destination. U15 is an editorial field application. In suspected major bleeding, negative, missing and incomplete scans all leave emergency transfer indicated. These hospital recommendations do not establish a field CT protocol.",
+      "section": "S02",
+      "challenge": "May possible abdominal hemorrhage await a scan before departure?",
+      "sources": [
+        {
+          "source_id": "nice-ng39-trauma-recommendations",
+          "passage_sha256": "3de2c4ce9c82c25209d5d38221b9b03ce2a65c9fa753ae9c2cdc0290af81e7d4"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Field application: activate the regional emergency pathway for major trauma. If indicated chest decompression exceeds local skills, request qualified help during urgent evacuation.",
+      "outcome": "supported",
+      "reason": "U16 is identified as a field application of NICE 1.1.1 and 1.3.1–6. Urgent evacuation and the request for skilled help proceed together. With competent staff present, the previous card paragraph directs clinically indicated treatment without a scan.",
+      "section": "S02",
+      "challenge": "Can an unequipped team substitute ultrasound or defer transport pending an intercept?",
+      "sources": [
+        {
+          "source_id": "nice-ng39-trauma-recommendations",
+          "passage_sha256": "84fb21a602ab01957456eedb02d26c8731eb72f26e4c0f439c9ad17697b84d7a"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Point-of-care ultrasound integrates a focused bedside finding with the examination. A limited study cannot establish that the chest, abdomen and pelvis are free of injury. Name the decision before choosing the views. A scan with no plausible impact on immediate care may still take time away from reassessment or evacuation. [@acep-pocus-2023] [@nice-ng39-trauma-recommendations]",
+      "outcome": "supported",
+      "reason": "ACEP 2023, section 6, describes a focused bedside examination integrated with clinical care. NG39 1.3.3 and 1.5.30 identify specific injuries negative examinations miss. The two-team example restricts the examination to a defined question and preserves reassessment and evacuation.",
+      "section": "S03",
+      "challenge": "What decision could a volunteer make on the strength of a limited normal examination?",
+      "sources": [
+        {
+          "source_id": "acep-pocus-2023",
+          "passage_sha256": "4c4df0578b551c855d94b6af36b0ccabadd39fb9b2cf69dbf4844c89ea19672a"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Before field use, plan for operator training, equipment, clinical oversight and quality assurance. ACEP identifies all four as challenges for out-of-hospital ultrasound.",
+      "outcome": "supported",
+      "reason": "U01 accurately identifies ACEP 2023's prehospital discussion in section 2. Training, equipment, oversight and quality assurance are necessary program considerations. The candidate labels the planning steps as its application to expedition practice.",
+      "section": "S04",
+      "challenge": "Are the four barriers a society credential for expedition operators?",
+      "sources": [
+        {
+          "source_id": "acep-pocus-2023",
+          "passage_sha256": "208fa920c74b975de34ed9083e1dca510b91f946d22dbdc61946bb394b4a34ef"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "The planning steps here apply ACEP’s 2023 guidance to expedition practice. They do not set universal credentialing requirements. Privilege to perform one application does not imply competence in every organ system or procedure. A service can ask who is authorized for the examination, who will act on a result, and who remains responsible if transmission to an expert fails. ACEP describes formal credentialing in hospitals and identifies additional oversight and training needs outside them. A field program needs its own method to establish competency and provide oversight under its governing system. A short demonstration that produces one good image does not test how the operator interprets an incomplete examination or manages an unexpected finding. [@acep-pocus-2023]",
+      "outcome": "supported",
+      "reason": "ACEP 2023, section 4, allows bundled core privileges with competency tracked by application. Section 2 identifies additional oversight needs outside hospital. The chapter leaves field authorization and responsibility with the governing service, including when transmission fails. A single good acquisition does not establish interpretation or procedural competence.",
+      "section": "S04",
+      "challenge": "Does hospital privileging for one application authorize all field procedures or assume an expert connection?",
+      "sources": [
+        {
+          "source_id": "acep-pocus-2023",
+          "passage_sha256": "f9e15769943795d4041337471e9148fe1ff8d284166ba02dbb1b1a5e683d0501"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "ACEP calls for approval by local EMS medical directors and agencies, with physician oversight by a clinician privileged in point-of-care ultrasound who can train staff.",
+      "outcome": "supported",
+      "reason": "U19 and its current recommendation status are supported by ACEP's October 2026 prehospital policy, p. 2, points 1–3. Both local EMS medical directors and agencies approve use. The supervising physician must have POCUS privileges, training capability, and responsibility for credentialing, scope and integration with receiving hospitals.",
+      "section": "S05",
+      "challenge": "Who authorizes an EMS program and remains medically accountable?",
+      "sources": [
+        {
+          "source_id": "acep-prehospital-ultrasound-2026",
+          "passage_sha256": "7f061d918426ac72036a4fadc1bdc9a791eb3a78826e36cc9a76c82846eef899"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "The October 2026 ACEP policy addresses established prehospital systems. The supervising physician sets credentialing standards and clinical scope and coordinates with receiving hospitals. Teaching combines instruction, supervised scanning, formal competency assessment and continued education with periodic reassessment.",
+      "outcome": "supported",
+      "reason": "ACEP's prehospital policy pp. 1–2 targets well-developed EMS systems. Education and competency combines didactics, supervised scanning, assessment, ongoing education and periodic recredentialing. Periodic reassessment is consistent with that process.",
+      "section": "S05",
+      "challenge": "Can a short course substitute for supervised training and reassessment?",
+      "sources": [
+        {
+          "source_id": "acep-prehospital-ultrasound-2026",
+          "passage_sha256": "f4bcc1980dce4801f21279496af364119b07fdbf4b44c5de7277920ae96e5789"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "ACEP describes at least 25 scans per exam type as the ideal initial experience. For prehospital programs unable to meet that standard for resource or budget reasons, it recommends at least 10 competent scans per exam type reviewed and confirmed by an ultrasound-credentialed physician.",
+      "outcome": "supported",
+      "reason": "U20/N01/N02 match ACEP 2026 p. 2. The ideal is at least 25 initial scans per exam type. In a program unable to meet that standard for resource or budget reasons, 9 competent reviewed scans fall below the recommended minimum, 10 confirmed scans of that type meet the count, and 10 pooled across types do not. Even 25 scans do not alone establish competence. The lower count is conditional, physician-reviewed, and applies to initial experience. The current-status metadata points to the prehospital issuer for both figures.",
+      "section": "S05",
+      "challenge": "What do 25 and 10 count and when does the lower recommendation apply?",
+      "sources": [
+        {
+          "source_id": "acep-prehospital-ultrasound-2026",
+          "passage_sha256": "f4bcc1980dce4801f21279496af364119b07fdbf4b44c5de7277920ae96e5789"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Neither count alone confers privileges. The program sets ongoing annual volumes after initial competency.",
+      "outcome": "supported",
+      "reason": "ACEP 2026 p. 2 assigns yearly volumes after initial competency to each program. The two numbers carry no annual mandate. ACEP 2023 section 3 also expressly requires assessment beyond number benchmarks.",
+      "section": "S05",
+      "challenge": "Must a credentialed operator repeat either initial number annually?",
+      "sources": [
+        {
+          "source_id": "acep-prehospital-ultrasound-2026",
+          "passage_sha256": "99338baecc8deba8826ce6c677ad57c1b687381a19a47a634fd39fc040d0cb30"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "ACEP includes lung imaging for traumatic pneumothorax and FAST for fluid detection among applications a system may consider. Its advanced applications require mature systems with structured training, dependable devices and telemetry, robust quality review, physician oversight and measured safety and outcome successes with core applications. An expedition carrying a scanner cannot assume it has that capacity.",
+      "outcome": "supported",
+      "reason": "ACEP 2026 p. 1 lists traumatic pneumothorax and rapid fluid detection among potential broad applications. Advanced applications are limited to mature systems with structured training, robust quality assurance, physician oversight, reliable devices and telemetry, and demonstrated safety and outcome successes after core implementation. A handheld device alone does not change scope.",
+      "section": "S05",
+      "challenge": "Does permission to consider lung and FAST exams extend to advanced applications on any expedition?",
+      "sources": [
+        {
+          "source_id": "acep-prehospital-ultrasound-2026",
+          "passage_sha256": "149f11502b153fe88b85694560afcf80b699db69a87e82e19ebd0941878ec12e"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For example, test whether an operator in the intended shelter can see the screen, expose the patient without undue heat loss, and power the device through the planned deployment. For expedition planning, check the operating and storage limits in the instructions for the specific device. The cited equipment passage does not set a temperature range.",
+      "outcome": "supported",
+      "reason": "ACEP 2023 section 2 describes limited power and imaging options. The shelter, heat-loss and power checks are local feasibility examples. The text correctly defers model-specific storage and operating limits to the device instructions. No universal operating figure is given.",
+      "section": "S05",
+      "challenge": "Does the guideline certify a handheld device for a cold shelter or a full deployment?",
+      "sources": [
+        {
+          "source_id": "acep-pocus-2023",
+          "passage_sha256": "5af3912c80aed28aafd0c7ad61a389e9910fd1f29fe7eb03f4133a5733306eb6"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Arrange transducer care, cleaning, disinfection, equipment maintenance and appropriate storage as part of the ultrasound program. [@acep-pocus-2023] Before deployment, the local clinical lead should verify the device instructions and the infection-control pathway for each intended application. If the approved reprocessing method for a procedure cannot be established or performed, leave that application out of the field plan. The ACEP passage supports infection-control planning and gives no procedure-specific substitute.",
+      "outcome": "supported",
+      "reason": "U08 reflects ACEP 2023 section 6, US Machines, Safety, and Maintenance. It addresses external and internal probes, decontamination and maintenance. No substitute, model limit or procedure-specific protocol is supplied by that passage. The local predeployment decision has a safe stopping condition.",
+      "physician_review": {
+        "question": "Which planned applications can this service safely reprocess with its actual probe and supplies?",
+        "decision_owner": "The local clinical lead, using device instructions and the service's infection-control pathway.",
+        "interim_action_quote": "If the approved reprocessing method for a procedure cannot be established or performed, leave that application out of the field plan."
+      },
+      "section": "S05",
+      "challenge": "Could an operator improvise probe disinfection when the required process cannot be verified?",
+      "sources": [
+        {
+          "source_id": "acep-pocus-2023",
+          "passage_sha256": "e2ace0ab8cd0a94e3d282cd34dbd66427752ba9eaf2ab2cc2bcd4d3c87ab5ef0"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Rehearse what to do when equipment, connectivity or staffing is unavailable. Scanning is one clinical task among others and does not supply a second caregiver.",
+      "outcome": "supported",
+      "reason": "ACEP 2026 oversight points 3–4 support EMS equipment, battery and image management. Rehearsing failures is the chapter's operational application. Clinical assessment and timely transport remain available.",
+      "section": "S05",
+      "challenge": "If telemetry, staffing or battery power fails, does the team depend on completing the scan?",
+      "sources": [
+        {
+          "source_id": "acep-prehospital-ultrasound-2026",
+          "passage_sha256": "48cbf1edd21ab7ae8ea795a3414daa391472b32281ed35594d55eab0415d3c23"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "In prehospital major chest trauma, consider eFAST to supplement clinical assessment only if an equipped specialist team is immediately available and scanning will not delay transfer.",
+      "outcome": "supported",
+      "reason": "NICE 1.3.2/U02 has the same two prerequisites in the body and card. Clinical uncertainty changes the potential utility of the scan but does not remove either prerequisite.",
+      "section": "S06",
+      "challenge": "Does an uncertain examination justify delaying transfer for a specialist scan?",
+      "sources": [
+        {
+          "source_id": "nice-ng39-trauma-recommendations",
+          "passage_sha256": "52f1b0c89a0a2343fd072d8ee194eded50981336331b68e59df73831210076a4"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "A trained operator can use pleural findings to augment an uncertain clinical assessment. A technically inadequate view cannot count as a negative test. A negative chest eFAST does not exclude pneumothorax. Use clinical assessment to guide prehospital pneumothorax triage or intervention.",
+      "outcome": "supported",
+      "reason": "NICE 1.3.1–3/U03 makes the clinical assessment decisive. A technically limited examination is reported as limited, and even an adequate negative chest study cannot exclude pneumothorax. Passing on evolving symptoms remains appropriate.",
+      "section": "S06",
+      "challenge": "Do an inadequate view and an adequate negative view exclude pneumothorax?",
+      "sources": [
+        {
+          "source_id": "nice-ng39-trauma-recommendations",
+          "passage_sha256": "046fa9a1f9e757ba9017800abcd6c82baa1be011b5823505ccf3dff28c13e440"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Now consider the same mechanism with shock and severe respiratory compromise. For suspected tension pneumothorax, prehospital decompression requires hemodynamic instability or severe respiratory compromise. When indicated, a qualified team acts without waiting for ultrasound.",
+      "outcome": "supported",
+      "reason": "The operative sentence retains NICE 1.3.4's OR. A normotensive patient with suspected tension and severe respiratory compromise can receive qualified decompression without waiting. A stable patient with pain alone does not meet this criterion. NICE 1.3.5 selects open thoracostomy if expertise is available, then a drain via the thoracostomy if breathing spontaneously. The chapter refers the procedure to that clinical pathway.",
+      "section": "S06",
+      "challenge": "Does the case with both shock and severe respiratory compromise incorrectly require both?",
+      "sources": [
+        {
+          "source_id": "nice-ng39-trauma-recommendations",
+          "passage_sha256": "bef96f07b4dc2d5339f7fb7441aa255170784e06a826519f5a678562298f6ebf"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "After prehospital chest decompression, continue observing for recurrence of tension pneumothorax, including after initial improvement and during transport.",
+      "outcome": "supported",
+      "reason": "NICE 1.3.6/U11 requires observation for recurrence. Continued reassessment in transport follows directly from the prehospital indication.",
+      "section": "S06",
+      "challenge": "If a patient initially improves after decompression, is intervention the end of field care?",
+      "sources": [
+        {
+          "source_id": "nice-ng39-trauma-recommendations",
+          "passage_sha256": "3ea4c16baa71ad97f1a97cc9ec4cade0f56c2a18e2cee4bf8dc735cc72e8da34"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "In the field, translate the NICE destination and clinical assessment guidance into a plan for getting skilled care to the patient. Field application: activate the regional emergency pathway for major trauma. If indicated chest decompression exceeds local skills, request qualified help during urgent evacuation. [@nice-ng39-trauma-recommendations] The usual major trauma destination is a major trauma center. Regional arrangements may call for an intermediate trauma unit for urgent treatment. [@nice-ng39-trauma-recommendations] Communicate the suspected tension physiology and the team’s limits at activation. The regional service can coordinate an intercept or destination without making the patient wait at the scene for a scanner. [@nice-ng39-trauma-recommendations]",
+      "outcome": "supported",
+      "reason": "U16 and U17 use the NICE 1.1.1 regional destination rule together with 1.3.1–6. Activate, report physiology and limits, request skilled help during urgent evacuation. A regional intercept is an example. The chapter retains the urgent intermediate-unit exception and never makes waiting for a scanner a condition of transfer.",
+      "section": "S06",
+      "challenge": "How does a team reach definitive care when it cannot decompress the chest itself?",
+      "sources": [
+        {
+          "source_id": "nice-ng39-trauma-recommendations",
+          "passage_sha256": "876552c1e72fe920481ff6847a1b9e0d428741304a1b3b48261881e3b11ad6bf"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Neither these sources nor a particular FAST result supplies a rule for choosing air over ground transport. Coordinate the mode with regional dispatch and medical control based on timely access to needed care and safe transport options. This is an operational application of regional triage, with route feasibility left to the transport service. [@nice-ng39-trauma-recommendations] [@acep-prehospital-ultrasound-2026]",
+      "outcome": "supported",
+      "reason": "NICE 1.1.1 addresses destination and regional practice. ACEP 2026 supports integration into transport decisions without a modality threshold. Mode and route feasibility are operational decisions for dispatch, medical control and the transport service. The chapter asserts no vehicle-specific capability or limit.",
+      "section": "S06",
+      "challenge": "Could a FAST result select helicopter rather than ground transport?",
+      "sources": [
+        {
+          "source_id": "nice-ng39-trauma-recommendations",
+          "passage_sha256": "a7d6810f6ce99981c12265e2b986c71a665ec8d7f09110b42ff218db36aeafc7"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "An abdominal FAST examination asks whether fluid is visible in surveyed spaces. It does not by itself identify which structure has been injured. FAST may detect free intraperitoneal fluid after blunt trauma. Free fluid is nonspecific for bowel injury and lack of fluid cannot establish bowel integrity.",
+      "outcome": "supported",
+      "reason": "WSES blunt trauma discussion p. 2/U07 describes operator dependence, change with time, and nonspecific fluid. Positive fluid raises concern without identifying the injured organ, and negative views cannot exclude bowel injury.",
+      "section": "S07",
+      "challenge": "Does fluid diagnose a bowel injury, or does its absence prove bowel integrity?",
+      "sources": [
+        {
+          "source_id": "wses-bowel-injury-2022",
+          "passage_sha256": "929d9804d0eda4ff451b57487d4626e098aea97b5b83e8b85be52c4f97b0ca65"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Negative FAST cannot exclude intraperitoneal or retroperitoneal hemorrhage. NICE advises against using FAST to determine whether major trauma requires CT.",
+      "outcome": "supported",
+      "reason": "NICE 1.5.30 and 1.5.33/U05 expressly cover both intraperitoneal and retroperitoneal bleeding and prohibit FAST screening to decide CT need. The card carries the limitation into transfer rather than directing field imaging.",
+      "section": "S07",
+      "challenge": "May a hospital withhold CT for major trauma because FAST is negative?",
+      "sources": [
+        {
+          "source_id": "nice-ng39-trauma-recommendations",
+          "passage_sha256": "3de2c4ce9c82c25209d5d38221b9b03ce2a65c9fa753ae9c2cdc0290af81e7d4"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "The practical field consequence follows even when no scanner is available. Field application for suspected abdominal bleeding in major trauma: arrange emergency transfer. A negative, incomplete or unavailable FAST gives no clearance. Do not delay transport to scan. [@nice-ng39-trauma-recommendations] If circulation deteriorates, update the trauma service immediately so it can coordinate urgent intervention. [@nice-ng39-trauma-recommendations]",
+      "outcome": "supported",
+      "reason": "NICE's urgent hospital hemorrhage assessment and minimum imaging for an unstable nonresponder, together with destination 1.1.1, support the stated field application U15. Arrange transfer on suspicion alone. Deterioration changes the urgency of communication with the trauma service, without waiting for a positive scan.",
+      "section": "S07",
+      "challenge": "What changes if the field team has no scanner or if circulation worsens during extrication?",
+      "sources": [
+        {
+          "source_id": "nice-ng39-trauma-recommendations",
+          "passage_sha256": "84aa90d5bb7f629d047321e837c5af74b6dc3df0ad279e6f3cd7030295c8604f"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Consider a patient with increasing localized abdominal pain after a handlebar strike. Free fluid would add concern; adequate views showing no free fluid would still leave bowel or mesenteric injury possible. A third result, an unvisualized region, should be described as such. Arrange definitive assessment for the patient with increasing localized pain even after a negative or incomplete scan. During the exit, repeat the examination and communicate the evolving concern. These are field applications of the WSES warning about evolving findings. WSES stresses evolving clinical signs and serial examination in the evaluation of suspected bowel injury. The scope of a hospital imaging pathway is broader than the field scan. [@wses-bowel-injury-2022] [@nice-ng39-trauma-recommendations]",
+      "outcome": "supported",
+      "reason": "WSES p. 2 describes delayed perforation and peritoneal signs, and the value of serial clinical exams. Recommendation 3 and Table 6 identify the handlebar mechanism. Whether views show no fluid or one region is unseen, increasing pain prompts definitive assessment and repeated clinical exams during exit. Hospital observation and follow-up CT decisions belong to the receiving service.",
+      "section": "S07",
+      "challenge": "Would increasing pain after a handlebar impact and negative FAST justify ending evaluation?",
+      "sources": [
+        {
+          "source_id": "wses-bowel-injury-2022",
+          "passage_sha256": "5297f5e1fbd14ad1c376c51f46b3268cfe383230b01b8e0a2844bde28daa1e61"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "In hospital, NICE limits imaging to the minimum needed to direct intervention when hemorrhage is suspected, the patient is hemodynamically unstable and there is no response to volume resuscitation. The team need not prove bleeding to apply that limit.",
+      "outcome": "supported",
+      "reason": "U12 and its current status match NICE 1.5.29 in hospital. Suspected bleeding plus instability and no response to volume resuscitation calls for only the imaging needed to direct intervention. Persistently unstable nonresponders need not wait for imaging proof of bleeding.",
+      "section": "S08",
+      "challenge": "Does limiting imaging require proven hemorrhage, or instability alone?",
+      "sources": [
+        {
+          "source_id": "nice-ng39-trauma-recommendations",
+          "passage_sha256": "52d4ab1d4ea3424e11c268642aa0972f96081599cc34c4686c501b51b1fb096e"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Compare this with a patient who responds to resuscitation. NICE advises considering immediate CT in suspected hemorrhage with a response to resuscitation or normal hemodynamics. For major trauma going to immediate CT in hospital, NICE directs proceeding without FAST or any other preliminary diagnostic imaging.",
+      "outcome": "supported",
+      "reason": "NICE 1.5.31 says consider immediate CT with suspected hemorrhage and response to resuscitation or normal hemodynamics. Once immediate CT is selected in major trauma, 1.5.32 forbids FAST and other preliminary diagnostic imaging. U18's current recommendation status correctly applies to that latter instruction.",
+      "section": "S08",
+      "challenge": "If the same patient responds, is immediate CT mandatory and is FAST required on the way?",
+      "sources": [
+        {
+          "source_id": "nice-ng39-trauma-recommendations",
+          "passage_sha256": "395fa41a4f0e21754c8080d9ff977f1213e0b42dfd47f0f3907db0fd8b0f1364"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "WSES directs a hemodynamically decompensated patient with a positive FAST to immediate trauma laparotomy to control bleeding and intestinal spillage. With only minor decompensation, diagnostic and therapeutic laparoscopy may be considered. [@wses-bowel-injury-2022] Being awake is insufficient reason to send such a patient for a CT scan.",
+      "outcome": "supported",
+      "reason": "WSES blunt bowel injury discussion pp. 1–2/U21 directs the decompensated FAST-positive patient to immediate trauma laparotomy for bleeding and spillage. An awake patient can still be in shock. The chapter correctly keeps this operative branch ahead of the awake-patient imaging sequence.",
+      "section": "S08",
+      "challenge": "Does alertness or a possible CT pathway take precedence in a decompensated FAST-positive patient?",
+      "sources": [
+        {
+          "source_id": "wses-bowel-injury-2022",
+          "passage_sha256": "d4e99a147eaae24b9039bf36dc6296511e2c612f8375286a788675a69bbe0828"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "With only minor decompensation, diagnostic and therapeutic laparoscopy may be considered.",
+      "outcome": "supported",
+      "reason": "WSES p. 2 permits consideration of diagnostic and therapeutic laparoscopy when the degree of decompensation is minor and stresses time pressure. Greater decompensation with positive FAST favors immediate laparotomy. These are decisions at a capable trauma service.",
+      "section": "S08",
+      "challenge": "Is laparoscopy required in minor decompensation or an alternative throughout severe shock?",
+      "sources": [
+        {
+          "source_id": "wses-bowel-injury-2022",
+          "passage_sha256": "f73660f49492ae394696dffaf88e310df22388a569713011bd14645941b6e58d"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For an awake, oriented patient after blunt abdominal trauma who can proceed to diagnostic imaging without delaying necessary operative care, WSES includes E-FAST in the initial hospital assessment before contrast-enhanced abdominal CT.",
+      "outcome": "supported",
+      "reason": "WSES recommendation 1 and Table 6, Recommendation/Grade, High, list primary survey, E-FAST, examination, secondary survey, blood chemistry and vitals before contrast-enhanced abdominal CT in awake, oriented blunt abdominal trauma. U13 retains that sequence, subject to the prior operative indication. The table confers no prehospital scanning requirement.",
+      "section": "S08",
+      "challenge": "Does WSES actually include E-FAST before CT in this patient group?",
+      "sources": [
+        {
+          "source_id": "wses-bowel-injury-2022",
+          "passage_sha256": "51f26ba11bcd0e3eb5cb08e9c15b49398989f9ac44cef5e69fcccea819fa74e3"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "An awake, oriented patient with major blunt abdominal trauma, suspected bleeding and a response to resuscitation who has stabilized and is selected for immediate CT fits both descriptions. The WSES sequence includes E-FAST first. The NICE pathway goes straight to CT. Calling a scan part of the initial examination does not resolve that difference. Neither text supplies a common rule for choosing between them. The receiving trauma lead should apply the regional hospital protocol without delaying urgent intervention. Neither sequence requires a field scan before evacuation.",
+      "outcome": "supported",
+      "reason": "Yes. NICE 1.5.31–33 tells a team that selects immediate CT for this patient to omit preliminary FAST. WSES recommendation 1 includes E-FAST first. Neither issuer supplies a joint tie-break. The lead applies regional hospital protocol, urgent intervention proceeds without delay, and field evacuation proceeds without a scan.",
+      "physician_review": {
+        "question": "For a stabilized, awake, oriented patient with major blunt abdominal trauma, suspected hemorrhage and an immediate CT decision, which sequence does the regional hospital protocol use?",
+        "decision_owner": "Receiving trauma lead applying the regional hospital protocol.",
+        "interim_action_quote": "The receiving trauma lead should apply the regional hospital protocol without delaying urgent intervention. Neither sequence requires a field scan before evacuation."
+      },
+      "section": "S08",
+      "challenge": "Can the same stabilized patient meet NICE's immediate CT criteria and WSES's awake blunt trauma criteria?",
+      "sources": [
+        {
+          "source_id": "nice-ng39-trauma-recommendations",
+          "passage_sha256": "395fa41a4f0e21754c8080d9ff977f1213e0b42dfd47f0f3907db0fd8b0f1364"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "An awake, oriented patient with major blunt abdominal trauma, suspected bleeding and a response to resuscitation who has stabilized and is selected for immediate CT fits both descriptions. The WSES sequence includes E-FAST first. The NICE pathway goes straight to CT. Calling a scan part of the initial examination does not resolve that difference. Neither text supplies a common rule for choosing between them. The receiving trauma lead should apply the regional hospital protocol without delaying urgent intervention. Neither sequence requires a field scan before evacuation.",
+      "outcome": "supported",
+      "reason": "WSES recommendation 1 and Table 6 include E-FAST before contrast CT. The sequence genuinely differs from NG39 1.5.32 where both apply. A persistently decompensated FAST-positive patient instead needs prompt operative control under WSES. The chapter preserves that action and confines the residual choice to the receiving team.",
+      "section": "S08",
+      "challenge": "Does calling E-FAST part of the examination reconcile WSES with the NICE prohibition?",
+      "sources": [
+        {
+          "source_id": "wses-bowel-injury-2022",
+          "passage_sha256": "ee7e0df5de94d7d1322394e7ba86dde24aa679e3712d8cdddc699eb90f98eeef"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "A focused study answers a defined clinical question. Record the indication, findings and interpretation, including material limitations, and communicate the result to the next clinician.",
+      "outcome": "supported",
+      "reason": "ACEP 2023 section 6/U04 describes timely communication, including indication, technique, findings and impression, with alternate means in remote settings. Recording obscured views and clinical evolution prevents a partial negative from becoming clearance during handover.",
+      "section": "S09",
+      "challenge": "Will the receiving clinician know what was visualized, what was missed and why the scan was obtained?",
+      "sources": [
+        {
+          "source_id": "acep-pocus-2023",
+          "passage_sha256": "69e5ccce648f8e011c111dd4023c91dd5ba2e5fb57b7b1a2ebbef7a0d12b8e32"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "ACEP describes reporting and image retention in clinical systems. Plan how representative images and the report can travel with the patient or be securely available for later review when field connectivity is intermittent. [@acep-pocus-2023]",
+      "outcome": "supported",
+      "reason": "ACEP 2023 section 6 allows other communication methods within setting constraints and recommends archival. The field adaptation plans for secure availability or carriage of representative images and a usable report. It imposes no wait for transmission.",
+      "section": "S09",
+      "challenge": "If connectivity drops, can the patient leave before the images upload?",
+      "sources": [
+        {
+          "source_id": "acep-pocus-2023",
+          "passage_sha256": "94debb09efd162a3746562601be7d5462a5bb346263036c597b4cf2d04ecb7b4"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Use image review and feedback to assess acquisition, interpretation and clinical integration. Establish a way to communicate clinically important discrepancies.",
+      "outcome": "supported",
+      "reason": "ACEP 2023 section 6/U09 evaluates indication, acquisition, interpretation and subsequent clinical or imaging outcomes. A technically clear image can be applied to the wrong question. Timely feedback and a clinical discrepancy pathway are distinct responsibilities.",
+      "section": "S09",
+      "challenge": "Is image quality alone sufficient for quality review?",
+      "sources": [
+        {
+          "source_id": "acep-pocus-2023",
+          "passage_sha256": "5c664dfead605c89b20110a7b5caff20d33a1767183e9f5d92979d9511a48130"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "ACEP’s ED quality process calls for patient callback when review identifies a potentially questionable or inappropriate interpretation with clinical significance. Inform the clinician who performed the scan. [@acep-pocus-2023] A remote program needs to name who contacts the patient or the receiving clinician to arrange reassessment. Sending a teaching message to the operator alone cannot close a clinically significant discrepancy.",
+      "outcome": "supported",
+      "reason": "ACEP 2023 section 6/U14 directs callback for a potentially questionable or inappropriate initial interpretation of clinical significance, plus informing the imaging physician and providing training. Certainty of error is not required. A remote service arranges reassessment through the patient or receiving clinician. Education alone cannot reach a patient who needs further care.",
+      "section": "S09",
+      "challenge": "Is notification of the operator enough when QA detects a potentially consequential misread?",
+      "sources": [
+        {
+          "source_id": "acep-pocus-2023",
+          "passage_sha256": "e6f3dbf44b68aa301dda50715fe4f4c26e8ed0950f43e83e55adfe0fc43c2c31"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Lucas and colleagues assigned the examination strategy by calendar week in physician-staffed services. Crossover led to an exploratory as-treated comparison. It cannot establish a wilderness survival benefit.",
+      "outcome": "supported",
+      "reason": "Lucas et al., Methods and Results pp. 2702–04/U10, used alternating weeks in physician-staffed EMS. Clinicians crossed from clinical exam alone to scanning in 30.8% of the assigned control group. The study stopped early and reported exploratory as-treated results, with selection bias and no demonstrated wilderness mortality benefit.",
+      "section": "S09",
+      "challenge": "Does allocation by week justify treating the result as an individually randomized survival comparison?",
+      "sources": [
+        {
+          "source_id": "prehospital-fast-calendar-trial",
+          "passage_sha256": "dff1ffc7f19ddb1793414d16e6661bee58ee9dbcb6955d0eb639d537f19b6d1f"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "The whole cohort showed no statistically significant difference in time to admission. The group with suspected or detected free fluid had a shorter admission interval in the ultrasound arm. Among patients with an operative time recorded, the as-treated operative interval was shorter with ultrasound. These analyses used different denominators.",
+      "outcome": "supported",
+      "reason": "Lucas et al., Results p. 2705, Fig. 2 and Table 3. Across 242 analyzed (100 clinical exam, 142 with FAST), first field examination to trauma-room admission was 33 versus 30 minutes, Mann–Whitney p=0.365. Among the 22 suspected versus 21 detected positive cases, medians were 38 versus 25 minutes, p=0.001. The chapter preserves both the nonsignificant overall comparison and the subgroup finding.",
+      "section": "S09",
+      "challenge": "Does the abstract's 13-minute advantage apply to all patients?",
+      "sources": [
+        {
+          "source_id": "prehospital-fast-calendar-trial",
+          "passage_sha256": "2d672dc8c1543a5876349ddd04e0a65c2727e998d92ff71f0458a2f3bc801023"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Among patients with an operative time recorded, the as-treated operative interval was shorter with ultrasound. These analyses used different denominators.",
+      "outcome": "supported",
+      "reason": "Lucas et al., operative results p. 2706 and Fig. 4. Of 105 needing an operation that day, 95 had timing documented. From first prehospital examination the medians were 150 versus 135 minutes, p=0.037, for clinical exam versus exam plus FAST. Most procedures concerned fractures. Methods describe arrival in theatre, Results describe procedure start. The chapter's 'operative interval' stays within that precision.",
+      "section": "S09",
+      "challenge": "Is time to surgery a result for the full cohort, or specifically for urgent abdominal surgery?",
+      "sources": [
+        {
+          "source_id": "prehospital-fast-calendar-trial",
+          "passage_sha256": "3756ce024382eb65bd7d69a8050c9375564894313e5d73f4fd9de10256d7ae1b"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Its findings concern a physician-led trauma system and process times. They do not establish a survival benefit or justify an obligatory scan in a remote carry.",
+      "outcome": "supported",
+      "reason": "Lucas et al., Discussion and Limitations pp. 2706–07, advocate scanning broadly but report crossover, selection bias and early termination. This is a study-author interpretation from physician-led EMS. Neither these times nor the authors' preference proves a wilderness survival benefit or overrides clinically indicated transport.",
+      "section": "S09",
+      "challenge": "Does an investigator preference for scanning every blunt trauma patient create a field obligation?",
+      "sources": [
+        {
+          "source_id": "prehospital-fast-calendar-trial",
+          "passage_sha256": "a846c66e645ffae444d68389caf5d18d0258302f5f9074787d1d005690335cc5"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "A program can audit the questions it asked, interpretable and limited studies, discrepancies with subsequent evaluation, management changes, and delays it imposed. The important outcome is whether acquiring the scan helped the team care for the patient in time. [@prehospital-fast-calendar-trial] [@acep-pocus-2023]",
+      "outcome": "supported",
+      "reason": "ACEP 2026 p. 2 suggests uptake, adequacy, concordance, transport impact and feasible patient outcomes. Tracking delays and management changes is a reasonable local audit. No treatment or transfer threshold is inferred from an observed association.",
+      "section": "S09",
+      "challenge": "What can a service measure when a survival advantage is uncertain?",
+      "sources": [
+        {
+          "source_id": "acep-prehospital-ultrasound-2026",
+          "passage_sha256": "335d9c62578eb77dde75452a83bd24a8696760f4b21978ca02e83a0b62681e8c"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "These comparisons use NICE NG39, the 2022 WSES bowel injury guideline, the 2023 ACEP ultrasound guideline and the October 2026 ACEP policy specific to prehospital programs. [@acep-prehospital-ultrasound-2026] These are dated sources. Local clinical leads should confirm the applicable editions and regional arrangements before adopting a service protocol. [@nice-ng39-trauma-recommendations] [@wses-bowel-injury-2022] [@acep-pocus-2023]",
+      "outcome": "supported",
+      "reason": "The October 2026 ACEP policy was originally approved for well-developed prehospital systems. The April 2023 policy is a revision of general emergency ultrasound guidance. Neither claims the new document replaces the entire older one. U19/U20/N01/N02 use the EMS issuer for program authority and the conditional counts. The chapter leaves regional adoption and edition checks with local leads.",
+      "section": "S10",
+      "challenge": "Has the 2026 policy formally replaced the 2023 general guideline, or made the EMS rules universal?",
+      "sources": [
+        {
+          "source_id": "acep-prehospital-ultrasound-2026",
+          "passage_sha256": "459db469329a0e39d3383463ff8917f04823a6d75469a160f376ff0c9fb66630"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "These are dated sources. Local clinical leads should confirm the applicable editions and regional arrangements before adopting a service protocol. [@nice-ng39-trauma-recommendations] [@wses-bowel-injury-2022] [@acep-pocus-2023]",
+      "outcome": "supported",
+      "reason": "The NICE issuer page retrieved 12 December 2026 contains U02 (1.3.2), U03 (1.3.1/3), U06 (1.3.1–4), U11 (1.3.6), U12 (1.5.29), U17 (1.1.1) and U18 (1.5.32). Their verbs and exceptions are checked in the clinical rows. U15/U16 have null recommendation status and label the field applications. Verification is as of the supplied snapshot and confers no local adoption.",
+      "section": "S10",
+      "challenge": "What supports the packet's remaining current recommendation flags?",
+      "sources": [
+        {
+          "source_id": "nice-ng39-trauma-recommendations",
+          "passage_sha256": "53ae3414bfad93686a877ec453b2be5cb122cf19a68609d50766e81fa6a77573"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "- **acep-pocus-2023** — ACEP clinical ultrasound guidelines in medicine, April 2023",
+      "outcome": "supported",
+      "reason": "The ACEP 2023 policy header confirms the April revision and general clinical ultrasound scope. The sealed partial representation contains the prehospital, training, equipment, documentation and QA passages used here.",
+      "section": "S11",
+      "challenge": "Does this reference identify the original used for the clinical or governance decision?",
+      "sources": [
+        {
+          "source_id": "acep-pocus-2023",
+          "passage_sha256": "90cba94a31c0c5aecce6d14a1be763b84178de66fbc6827841f013f71e3f616c"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "- **nice-ng39-trauma-recommendations** — NICE NG39, Major trauma: assessment and initial management. Selected recommendations from the NICE guidance page, accessed 12 December 2026",
+      "outcome": "supported",
+      "reason": "The NG39 issuer-page extract includes its retrieval date and numbered destination, prehospital chest and hospital hemorrhage recommendations. The separate uncited NICE lead adds the default adult and child population but is truncated and supplies no additional clinical authority for this review.",
+      "section": "S11",
+      "challenge": "Does this reference identify the original used for the clinical or governance decision?",
+      "sources": [
+        {
+          "source_id": "nice-ng39-trauma-recommendations",
+          "passage_sha256": "823a79251863c34bcfee78cb94e5d5e533021f2eb03b30cd419485140a014f16"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "- **prehospital-fast-calendar-trial** — Prehospital FAST reduces time to admission and operative treatment, multicenter calendar-week comparison",
+      "outcome": "supported",
+      "reason": "The title and authors identify the Lucas prospective multicenter trial. The short reference is descriptive. The methods clarify calendar-week allocation and the detailed Results narrow the admission finding to the positive subgroup.",
+      "section": "S11",
+      "challenge": "Does this reference identify the original used for the clinical or governance decision?",
+      "sources": [
+        {
+          "source_id": "prehospital-fast-calendar-trial",
+          "passage_sha256": "50983b3e445fddb96973880fb970a8d3c2fd59138836d56ef9f979af861ac562"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "- **wses-bowel-injury-2022** — WSES guidelines on blunt and penetrating bowel injury, 2022",
+      "outcome": "supported",
+      "reason": "The 2022 Smyth et al. WSES bowel injury guideline is the source of the operative discussion and the graded awake-patient imaging recommendation. Those two passages carry distinct authority within the document.",
+      "section": "S11",
+      "challenge": "Does this reference identify the original used for the clinical or governance decision?",
+      "sources": [
+        {
+          "source_id": "wses-bowel-injury-2022",
+          "passage_sha256": "501c7b597fcad30c44342a6c7272dc4e5ffafae4daf09c74fbaf8bf94a9c79b1"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "- **acep-prehospital-ultrasound-2026** — ACEP. Use of Point-of-Care Ultrasound in Prehospital Settings, October 2026",
+      "outcome": "supported",
+      "reason": "The ACEP header confirms the specific prehospital policy and original approval in October 2026. The chapter makes no claim of formal withdrawal of the general 2023 document.",
+      "section": "S11",
+      "challenge": "Does this reference identify the original used for the clinical or governance decision?",
+      "sources": [
+        {
+          "source_id": "acep-prehospital-ultrasound-2026",
+          "passage_sha256": "a3106162f78827441416505aa4877445f3b202813dc84ab7263e281796a12dab"
+        }
+      ]
+    }
+  ],
+  "independent": [
+    {
+      "candidate_quote": "**A possible prehospital chest scan.** In prehospital major chest trauma, consider eFAST to supplement clinical assessment only if an equipped specialist team is immediately available and scanning will not delay transfer.",
+      "outcome": "supported",
+      "reason": "For prehospital chest trauma the default is clinical assessment. Even an experienced operator omits the scan if departure would wait. When an equipped specialist team is present immediately and departure is unaffected, NICE permits the team to consider eFAST. Neither text makes it routine.",
+      "id": "chest-scan",
+      "sources": [
+        {
+          "source_id": "nice-ng39-trauma-recommendations",
+          "passage_sha256": "bd13dfff78969c384ff1d7c1113eeb602d85c6265459b325e5b1d1117c77fce0"
+        },
+        {
+          "source_id": "nice-ng39-trauma-recommendations",
+          "passage_sha256": "52f1b0c89a0a2343fd072d8ee194eded50981336331b68e59df73831210076a4"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "A negative chest eFAST does not exclude pneumothorax. Use clinical assessment to guide prehospital pneumothorax triage or intervention.",
+      "outcome": "supported",
+      "reason": "A patient with worsening dyspnea can still have pneumothorax after a negative chest eFAST. Both texts base triage and intervention on clinical assessment and give the negative image no veto.",
+      "id": "negative-chest",
+      "sources": [
+        {
+          "source_id": "nice-ng39-trauma-recommendations",
+          "passage_sha256": "bd13dfff78969c384ff1d7c1113eeb602d85c6265459b325e5b1d1117c77fce0"
+        },
+        {
+          "source_id": "nice-ng39-trauma-recommendations",
+          "passage_sha256": "ce3494bc827cab56232a951496145cd055bec1617ae2cb29818e031b44fae2c3"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For suspected tension pneumothorax, prehospital decompression requires hemodynamic instability or severe respiratory compromise. When indicated, a qualified team acts without waiting for ultrasound.",
+      "outcome": "supported",
+      "reason": "In suspected tension pneumothorax, severe respiratory compromise alone meets the NICE physiologic condition even with preserved blood pressure. A qualified team can act clinically without waiting for confirmation. Mere suspicion with neither instability nor severe respiratory compromise does not justify decompression. The chapter gives the indication and leaves technique to trained providers.",
+      "id": "decompression",
+      "sources": [
+        {
+          "source_id": "nice-ng39-trauma-recommendations",
+          "passage_sha256": "bd13dfff78969c384ff1d7c1113eeb602d85c6265459b325e5b1d1117c77fce0"
+        },
+        {
+          "source_id": "nice-ng39-trauma-recommendations",
+          "passage_sha256": "52f1b0c89a0a2343fd072d8ee194eded50981336331b68e59df73831210076a4"
+        },
+        {
+          "source_id": "nice-ng39-trauma-recommendations",
+          "passage_sha256": "6bab04a8ac9f6d78db6bea655a57c65c6f4ff867656a39e5b7d5007489cf9875"
+        },
+        {
+          "source_id": "nice-ng39-trauma-recommendations",
+          "passage_sha256": "5fc53b3de3e564a3eea306f0f457ef1f91d5929c9de97572c5ea3f099fd37145"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "After prehospital chest decompression, continue observing for recurrence of tension pneumothorax, including after initial improvement and during transport. [@nice-ng39-trauma-recommendations]",
+      "outcome": "supported",
+      "reason": "Initial improvement after prehospital decompression does not end observation. The team continues looking for recurrent tension on the journey. NICE places no symptom-free stopping point at the scene.",
+      "id": "recurrence",
+      "sources": [
+        {
+          "source_id": "nice-ng39-trauma-recommendations",
+          "passage_sha256": "3ea4c16baa71ad97f1a97cc9ec4cade0f56c2a18e2cee4bf8dc735cc72e8da34"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "**Urgent transport in major trauma.** The usual major trauma destination is a major trauma center. Regional arrangements may call for an intermediate trauma unit for urgent treatment.",
+      "outcome": "supported",
+      "reason": "For major trauma in adults or children, both direct the team toward the usual major trauma centre and preserve the regional option of intermediate treatment in a trauma unit. An urgent need for treatment en route can change the destination under the network agreement.",
+      "id": "destination",
+      "sources": [
+        {
+          "source_id": "nice-ng39-trauma-recommendations",
+          "passage_sha256": "a7d6810f6ce99981c12265e2b986c71a665ec8d7f09110b42ff218db36aeafc7"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Field application for suspected abdominal bleeding in major trauma: arrange emergency transfer. A negative, incomplete or unavailable FAST gives no clearance. Do not delay transport to scan.",
+      "outcome": "supported",
+      "reason": "For major trauma with suspected abdominal bleeding, even a technically adequate negative FAST can miss intraperitoneal or retroperitoneal blood. Incomplete views or no scanner offer still less reassurance. Emergency transfer without waiting follows from the destination guidance and the hospital test limitation. The wording identifies the field application.",
+      "id": "abdominal-evacuation",
+      "sources": [
+        {
+          "source_id": "nice-ng39-trauma-recommendations",
+          "passage_sha256": "a7d6810f6ce99981c12265e2b986c71a665ec8d7f09110b42ff218db36aeafc7"
+        },
+        {
+          "source_id": "nice-ng39-trauma-recommendations",
+          "passage_sha256": "e90c25cd6408866fd4b6fdcec9b724bb8ec91aa6a64c90ec791604071171316e"
+        },
+        {
+          "source_id": "nice-ng39-trauma-recommendations",
+          "passage_sha256": "6d0107dadc13595da8659f39be59f4d575d56a44615ffb512b7750c29640bc34"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Field application: activate the regional emergency pathway for major trauma. If indicated chest decompression exceeds local skills, request qualified help during urgent evacuation. [@nice-ng39-trauma-recommendations]",
+      "outcome": "supported",
+      "reason": "A team facing clinically suspected tension and shock without decompression expertise activates its regional service, requests skilled help and continues urgent evacuation. NICE supplies the clinical indication, expertise-sensitive intervention and regional destination. The call for assistance is a field implementation and does not make treatment by a qualified team wait.",
+      "id": "skills-evacuation",
+      "sources": [
+        {
+          "source_id": "nice-ng39-trauma-recommendations",
+          "passage_sha256": "a7d6810f6ce99981c12265e2b986c71a665ec8d7f09110b42ff218db36aeafc7"
+        },
+        {
+          "source_id": "nice-ng39-trauma-recommendations",
+          "passage_sha256": "bd13dfff78969c384ff1d7c1113eeb602d85c6265459b325e5b1d1117c77fce0"
+        },
+        {
+          "source_id": "nice-ng39-trauma-recommendations",
+          "passage_sha256": "6bab04a8ac9f6d78db6bea655a57c65c6f4ff867656a39e5b7d5007489cf9875"
+        },
+        {
+          "source_id": "nice-ng39-trauma-recommendations",
+          "passage_sha256": "5fc53b3de3e564a3eea306f0f457ef1f91d5929c9de97572c5ea3f099fd37145"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Two teams carry the same handheld scanner. One has a trained operator and asks whether a chest finding would change immediate prehospital care while transport is being arranged. The other has an untrained volunteer and hopes for a general “trauma clearance” before deciding whether to leave. These are different uses of a device. Point-of-care ultrasound integrates a focused bedside finding with the examination. A limited study cannot establish that the chest, abdomen and pelvis are free of injury. Name the decision before choosing the views. A scan with no plausible impact on immediate care may still take time away from reassessment or evacuation. [@acep-pocus-2023] [@nice-ng39-trauma-recommendations]",
+      "outcome": "supported",
+      "reason": "An untrained volunteer proposing a whole-torso clearance has neither the operator support nor a test capable of that decision. Both the ACEP focused bedside scope and the NICE false-negative cautions support leaving on clinical grounds. A suitably equipped specialist team with a time-sensitive question may still add chest eFAST without delaying transfer.",
+      "id": "focused-question",
+      "sources": [
+        {
+          "source_id": "acep-pocus-2023",
+          "passage_sha256": "9a197c7c7293c3ad32091b4e0761ff1113055be3d71c216d24186fad902b3d6a"
+        },
+        {
+          "source_id": "nice-ng39-trauma-recommendations",
+          "passage_sha256": "52f1b0c89a0a2343fd072d8ee194eded50981336331b68e59df73831210076a4"
+        },
+        {
+          "source_id": "nice-ng39-trauma-recommendations",
+          "passage_sha256": "ce3494bc827cab56232a951496145cd055bec1617ae2cb29818e031b44fae2c3"
+        },
+        {
+          "source_id": "nice-ng39-trauma-recommendations",
+          "passage_sha256": "e90c25cd6408866fd4b6fdcec9b724bb8ec91aa6a64c90ec791604071171316e"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Before field use, plan for operator training, equipment, clinical oversight and quality assurance. ACEP identifies all four as challenges for out-of-hospital ultrasound. [@acep-pocus-2023] The planning steps here apply ACEP’s 2023 guidance to expedition practice. They do not set universal credentialing requirements.",
+      "outcome": "supported",
+      "reason": "ACEP describes training, equipment, oversight and QA as out-of-hospital implementation challenges. Its formal hospital privileging requirements operate under hospital bylaws. A remote service planning its first deployment needs to address the four functions without treating the hospital bylaws as a universal expedition credential.",
+      "id": "field-program",
+      "sources": [
+        {
+          "source_id": "acep-pocus-2023",
+          "passage_sha256": "21c6a56d4ba697a1ff4f67e51b88ca5b20c93d8f3a7fadd5fb3f2dc8501faf74"
+        },
+        {
+          "source_id": "acep-pocus-2023",
+          "passage_sha256": "1d365db48dfdfedff0531c7708a46e18b22bb4cb160af82c3014c328de3f1181"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Privilege to perform one application does not imply competence in every organ system or procedure. A service can ask who is authorized for the examination, who will act on a result, and who remains responsible if transmission to an expert fails. ACEP describes formal credentialing in hospitals and identifies additional oversight and training needs outside them. A field program needs its own method to establish competency and provide oversight under its governing system. A short demonstration that produces one good image does not test how the operator interprets an incomplete examination or manages an unexpected finding. [@acep-pocus-2023]",
+      "outcome": "supported",
+      "reason": "A clinician privileged for FAST who obtains a single clear lung view has not thereby demonstrated competence to interpret inadequate lung studies. ACEP 2023 assesses proficiency by application and recognizes remote supervision. The EMS policy places scope and oversight with the privileged supervising physician and approving agencies. The service must know who acts if a remote reviewer is unreachable.",
+      "id": "application-competence",
+      "sources": [
+        {
+          "source_id": "acep-pocus-2023",
+          "passage_sha256": "ae3fa8a47710b03f32827d5564459623aac3cc748e432adc952b992db8d81cac"
+        },
+        {
+          "source_id": "acep-pocus-2023",
+          "passage_sha256": "b3155bcb2b7059f88ff4a9ae36b19ce56b09bedf5defb9e2b7d62a97b0e8e74a"
+        },
+        {
+          "source_id": "acep-pocus-2023",
+          "passage_sha256": "b277f1cdbe2c077e14c2fbbc740e81fd913c36c93f466121983bc9215b6b6e08"
+        },
+        {
+          "source_id": "acep-prehospital-ultrasound-2026",
+          "passage_sha256": "52ac56dd7eafc1b004b627f1f64d4fcc2e512a07aa61def2a0baee539f405792"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "ACEP calls for approval by local EMS medical directors and agencies, with physician oversight by a clinician privileged in point-of-care ultrasound who can train staff. [@acep-prehospital-ultrasound-2026] The October 2026 ACEP policy addresses established prehospital systems. The supervising physician sets credentialing standards and clinical scope and coordinates with receiving hospitals.",
+      "outcome": "supported",
+      "reason": "For a developed EMS system, local EMS medical directors and agencies approve the program. A POCUS-privileged physician capable of training staff owns credentialing standards, clinical scope and hospital integration. A scanner purchase or an instructor without that oversight cannot authorize the program.",
+      "id": "ems-governance",
+      "sources": [
+        {
+          "source_id": "acep-prehospital-ultrasound-2026",
+          "passage_sha256": "9edbafd9b122e93b66de4fe2b30cff4d104499eb488729525880c60b696f15f9"
+        },
+        {
+          "source_id": "acep-prehospital-ultrasound-2026",
+          "passage_sha256": "52ac56dd7eafc1b004b627f1f64d4fcc2e512a07aa61def2a0baee539f405792"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Teaching combines instruction, supervised scanning, formal competency assessment and continued education with periodic reassessment.",
+      "outcome": "supported",
+      "reason": "A course attendance certificate alone does not meet the EMS education model. It combines didactics, hands-on supervision and assessment, followed by longitudinal education with periodic re-credentialing under medical oversight.",
+      "id": "competency-assessment",
+      "sources": [
+        {
+          "source_id": "acep-prehospital-ultrasound-2026",
+          "passage_sha256": "24bc5f64b76b2d162b2521bf3c85f61ae63d7e13fadefb22b3c8bef133b24239"
+        },
+        {
+          "source_id": "acep-prehospital-ultrasound-2026",
+          "passage_sha256": "03014089004b4624b64829438fb2ea65d4788e026360cd0edc17792ebafff4a6"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "ACEP describes at least 25 scans per exam type as the ideal initial experience. For prehospital programs unable to meet that standard for resource or budget reasons, it recommends at least 10 competent scans per exam type reviewed and confirmed by an ultrasound-credentialed physician. [@acep-prehospital-ultrasound-2026] Neither count alone confers privileges.",
+      "outcome": "supported",
+      "reason": "The 2026 EMS policy gives an ideal of at least 25 scans of each type. When resources or budget prevent that standard, it recommends at least 10 competent scans of each type reviewed and confirmed by an ultrasound-credentialed physician. Ten mixed or unreviewed scans do not qualify, and neither log count grants privileges. The 2023 ED benchmark of 25–50 quality-reviewed exams per application has a different training setting.",
+      "id": "initial-scan-counts",
+      "sources": [
+        {
+          "source_id": "acep-prehospital-ultrasound-2026",
+          "passage_sha256": "b7a10bbe934f0f47200bd8c7c51c1b06c03080390b5ed5b175aed3bc18d3ddd2"
+        },
+        {
+          "source_id": "acep-prehospital-ultrasound-2026",
+          "passage_sha256": "03014089004b4624b64829438fb2ea65d4788e026360cd0edc17792ebafff4a6"
+        },
+        {
+          "source_id": "acep-pocus-2023",
+          "passage_sha256": "9e5bc6ed27afdc319df68b54fc91d8a15ccdaaaf2052b7ca39f0dad2c8cbcfe3"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Neither count alone confers privileges. The program sets ongoing annual volumes after initial competency. [@acep-prehospital-ultrasound-2026]",
+      "outcome": "supported",
+      "reason": "After initial competency, each program chooses a sustainable yearly volume with its medical oversight. An EMS director need not impose either initial count as a universal annual quota.",
+      "id": "annual-volume",
+      "sources": [
+        {
+          "source_id": "acep-prehospital-ultrasound-2026",
+          "passage_sha256": "dca929e9dd31da097d3da8bb3a757f6ebd311cd3541a0d684fb11256994924ae"
+        },
+        {
+          "source_id": "acep-prehospital-ultrasound-2026",
+          "passage_sha256": "2c101bd8b17f4b0c12ef06d5b9fa3781de7594a69636e64a5f03cbf91c2ccf8e"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Consider a clinician who can acquire a clear anterior lung image but cannot recognize an inadequate study. A scan log records exposure. Supervised assessment tests whether the operator can integrate a limited study into a decision without falsely reassuring the patient. ACEP includes lung imaging for traumatic pneumothorax and FAST for fluid detection among applications a system may consider.",
+      "outcome": "supported",
+      "reason": "The EMS policy permits systems to select lung ultrasound for traumatic pneumothorax and FAST for traumatic free fluid. A trainee who can save a clear view but cannot interpret a limited study still needs supervised assessment of interpretation and clinical integration before independent use.",
+      "id": "core-applications",
+      "sources": [
+        {
+          "source_id": "acep-prehospital-ultrasound-2026",
+          "passage_sha256": "6af4aff744cb2430da2b4b920c24bd07a1334705a13074cad5b2051622832bba"
+        },
+        {
+          "source_id": "acep-prehospital-ultrasound-2026",
+          "passage_sha256": "9ebf933fe198e51ace4335418b069dbd70428c1fd19851ec59c0e555d4dd25bd"
+        },
+        {
+          "source_id": "acep-prehospital-ultrasound-2026",
+          "passage_sha256": "52ac56dd7eafc1b004b627f1f64d4fcc2e512a07aa61def2a0baee539f405792"
+        },
+        {
+          "source_id": "acep-prehospital-ultrasound-2026",
+          "passage_sha256": "24bc5f64b76b2d162b2521bf3c85f61ae63d7e13fadefb22b3c8bef133b24239"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "ACEP includes lung imaging for traumatic pneumothorax and FAST for fluid detection among applications a system may consider. Its advanced applications require mature systems with structured training, dependable devices and telemetry, robust quality review, physician oversight and measured safety and outcome successes with core applications. An expedition carrying a scanner cannot assume it has that capacity. [@acep-prehospital-ultrasound-2026]",
+      "outcome": "supported",
+      "reason": "For a proposed advanced application, functioning equipment alone is insufficient. ACEP limits advanced use to mature systems with structured training, robust QA, physician oversight, reliable device and telemetry infrastructure, and measurable safety and outcome successes with core use. The program can defer expansion while continuing appropriate core examinations.",
+      "id": "advanced-applications",
+      "sources": [
+        {
+          "source_id": "acep-prehospital-ultrasound-2026",
+          "passage_sha256": "4013d013395b9903513f15c87f85c394aa5afb08095ba34138863a1fd8d68b33"
+        },
+        {
+          "source_id": "acep-prehospital-ultrasound-2026",
+          "passage_sha256": "17c366f3daa97aa8c4c45c35d2f8f60985e3218b077ea701a433b23c1dfc080a"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Remote operation changes the cost of acquiring an image. For example, test whether an operator in the intended shelter can see the screen, expose the patient without undue heat loss, and power the device through the planned deployment. For expedition planning, check the operating and storage limits in the instructions for the specific device. The cited equipment passage does not set a temperature range.",
+      "outcome": "supported",
+      "reason": "ACEP calls for selection and upkeep of equipment suitable for the clinical setting. The EMS statement specifically includes battery logistics. A cold shelter with poor screen visibility or insufficient power warrants testing the proposed setup and checking the actual device instructions. Heat loss and visibility are field planning examples. Neither original supplies a numerical operating or storage temperature.",
+      "id": "equipment-feasibility",
+      "sources": [
+        {
+          "source_id": "acep-pocus-2023",
+          "passage_sha256": "c7da73ed948538c288f20f4c7d06b43cd582ddbfe1b881658076cc357d6602e1"
+        },
+        {
+          "source_id": "acep-pocus-2023",
+          "passage_sha256": "689ad7c077e7a8545dc3b702d515dbef064c0875a8d203218693403445a5817e"
+        },
+        {
+          "source_id": "acep-prehospital-ultrasound-2026",
+          "passage_sha256": "05b134afeb388a7c4828223b1720bf5ed759c97c30a70467cb2fb842a24c4e12"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Arrange transducer care, cleaning, disinfection, equipment maintenance and appropriate storage as part of the ultrasound program. [@acep-pocus-2023] Before deployment, the local clinical lead should verify the device instructions and the infection-control pathway for each intended application. If the approved reprocessing method for a procedure cannot be established or performed, leave that application out of the field plan. The ACEP passage supports infection-control planning and gives no procedure-specific substitute.",
+      "outcome": "supported",
+      "reason": "ACEP specifies transducer care, disinfection, maintenance and storage, and the EMS policy requires infection prevention procedures. For a proposed procedure with no verified, feasible reprocessing method, the local lead checks the device and infection-control pathway and omits that application pending resolution. The originals do not validate a particular disinfectant, temperature or substitute for that device.",
+      "physician_review": {
+        "decision_owner": "Local clinical lead responsible for the ultrasound program, with infection-control support.",
+        "interim_action_quote": "If the approved reprocessing method for a procedure cannot be established or performed, leave that application out of the field plan.",
+        "question": "Which approved reprocessing method is feasible for this device and intended procedure in the field?"
+      },
+      "id": "reprocessing",
+      "sources": [
+        {
+          "source_id": "acep-pocus-2023",
+          "passage_sha256": "c7da73ed948538c288f20f4c7d06b43cd582ddbfe1b881658076cc357d6602e1"
+        },
+        {
+          "source_id": "acep-pocus-2023",
+          "passage_sha256": "6ffd65e691ebabc0375df73af7b17f26c63b145ec78949d68f8985afb46db5d9"
+        },
+        {
+          "source_id": "acep-prehospital-ultrasound-2026",
+          "passage_sha256": "05b134afeb388a7c4828223b1720bf5ed759c97c30a70467cb2fb842a24c4e12"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Rehearse what to do when equipment, connectivity or staffing is unavailable. Scanning is one clinical task among others and does not supply a second caregiver. [@acep-pocus-2023]",
+      "outcome": "supported",
+      "reason": "For a team losing power, connectivity or a second available clinician, rehearse continuing clinical assessment and evacuation without a scan. This is a contingency exercise supported by ACEP’s equipment and oversight requirements and NICE’s no-delay condition, with no crew size or transmission requirement added for every scan.",
+      "id": "resource-failure",
+      "sources": [
+        {
+          "source_id": "acep-pocus-2023",
+          "passage_sha256": "21c6a56d4ba697a1ff4f67e51b88ca5b20c93d8f3a7fadd5fb3f2dc8501faf74"
+        },
+        {
+          "source_id": "nice-ng39-trauma-recommendations",
+          "passage_sha256": "52f1b0c89a0a2343fd072d8ee194eded50981336331b68e59df73831210076a4"
+        },
+        {
+          "source_id": "acep-prehospital-ultrasound-2026",
+          "passage_sha256": "05b134afeb388a7c4828223b1720bf5ed759c97c30a70467cb2fb842a24c4e12"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "In prehospital major chest trauma, consider eFAST to supplement clinical assessment only if an equipped specialist team is immediately available and scanning will not delay transfer. [@nice-ng39-trauma-recommendations] A trained operator can use pleural findings to augment an uncertain clinical assessment. A technically inadequate view cannot count as a negative test. A negative chest eFAST does not exclude pneumothorax. Use clinical assessment to guide prehospital pneumothorax triage or intervention. [@nice-ng39-trauma-recommendations] In a stable patient with chest pain and no decisive finding, the receiving clinician still needs the mechanism, examination and evolution. Persistence or progression of respiratory symptoms matters regardless of whether the field operator saw evidence of pneumothorax. [@nice-ng39-trauma-recommendations] [@acep-pocus-2023]",
+      "outcome": "supported",
+      "reason": "With an obscured pleural view in a patient initially stable after impact, the team can report the view as inadequate, reassess symptoms and hand over mechanism, findings and evolution. NICE permits imaging only under the opening specialist/no-delay conditions and rules out exclusion even by an adequate negative. ACEP supports timely communication to the next clinician.",
+      "id": "limited-chest-and-handover",
+      "sources": [
+        {
+          "source_id": "nice-ng39-trauma-recommendations",
+          "passage_sha256": "bd13dfff78969c384ff1d7c1113eeb602d85c6265459b325e5b1d1117c77fce0"
+        },
+        {
+          "source_id": "nice-ng39-trauma-recommendations",
+          "passage_sha256": "52f1b0c89a0a2343fd072d8ee194eded50981336331b68e59df73831210076a4"
+        },
+        {
+          "source_id": "nice-ng39-trauma-recommendations",
+          "passage_sha256": "ce3494bc827cab56232a951496145cd055bec1617ae2cb29818e031b44fae2c3"
+        },
+        {
+          "source_id": "acep-pocus-2023",
+          "passage_sha256": "2e4801480463a1e3e962c3a7f8806e21f22549100a1b88ce90617c00dc491d3d"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Now consider the same mechanism with shock and severe respiratory compromise. For suspected tension pneumothorax, prehospital decompression requires hemodynamic instability or severe respiratory compromise. When indicated, a qualified team acts without waiting for ultrasound. [@nice-ng39-trauma-recommendations] After prehospital chest decompression, continue observing for recurrence of tension pneumothorax, including after initial improvement and during transport. [@nice-ng39-trauma-recommendations] The NICE prehospital clinical pathway for chest decompression and the indications and training it requires are separate from ultrasound competence. A search for a confirmatory image should not hold up a clinically indicated intervention or onward transport. A momentarily brighter or darker screen is not itself a change in physiology. Reassess the patient after an intervention and during transport.",
+      "outcome": "supported",
+      "reason": "The example has both shock and severe respiratory compromise, but the stated rule retains either finding with suspected tension. A credential to scan does not establish decompression expertise. A qualified team proceeds on clinical indications, continues transfer and reassesses for recurrence even if the image or initial physiology appears improved.",
+      "id": "chest-reassessment",
+      "sources": [
+        {
+          "source_id": "nice-ng39-trauma-recommendations",
+          "passage_sha256": "bd13dfff78969c384ff1d7c1113eeb602d85c6265459b325e5b1d1117c77fce0"
+        },
+        {
+          "source_id": "nice-ng39-trauma-recommendations",
+          "passage_sha256": "52f1b0c89a0a2343fd072d8ee194eded50981336331b68e59df73831210076a4"
+        },
+        {
+          "source_id": "nice-ng39-trauma-recommendations",
+          "passage_sha256": "6bab04a8ac9f6d78db6bea655a57c65c6f4ff867656a39e5b7d5007489cf9875"
+        },
+        {
+          "source_id": "nice-ng39-trauma-recommendations",
+          "passage_sha256": "5fc53b3de3e564a3eea306f0f457ef1f91d5929c9de97572c5ea3f099fd37145"
+        },
+        {
+          "source_id": "nice-ng39-trauma-recommendations",
+          "passage_sha256": "3ea4c16baa71ad97f1a97cc9ec4cade0f56c2a18e2cee4bf8dc735cc72e8da34"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "In the field, translate the NICE destination and clinical assessment guidance into a plan for getting skilled care to the patient. Field application: activate the regional emergency pathway for major trauma. If indicated chest decompression exceeds local skills, request qualified help during urgent evacuation. [@nice-ng39-trauma-recommendations] The usual major trauma destination is a major trauma center. Regional arrangements may call for an intermediate trauma unit for urgent treatment. [@nice-ng39-trauma-recommendations] Communicate the suspected tension physiology and the team’s limits at activation. The regional service can coordinate an intercept or destination without making the patient wait at the scene for a scanner. [@nice-ng39-trauma-recommendations]",
+      "outcome": "supported",
+      "reason": "With suspected tension physiology beyond local procedural capability, the field team reports the physiology and skills gap while moving toward urgent care. NICE normally directs major trauma to a major trauma centre and permits urgent intermediate trauma-unit care under network practice. An intercept is an option for the regional service. The passage promises neither an intercept nor a reason to wait for a scanner.",
+      "id": "intercept",
+      "sources": [
+        {
+          "source_id": "nice-ng39-trauma-recommendations",
+          "passage_sha256": "a7d6810f6ce99981c12265e2b986c71a665ec8d7f09110b42ff218db36aeafc7"
+        },
+        {
+          "source_id": "nice-ng39-trauma-recommendations",
+          "passage_sha256": "bd13dfff78969c384ff1d7c1113eeb602d85c6265459b325e5b1d1117c77fce0"
+        },
+        {
+          "source_id": "nice-ng39-trauma-recommendations",
+          "passage_sha256": "52f1b0c89a0a2343fd072d8ee194eded50981336331b68e59df73831210076a4"
+        },
+        {
+          "source_id": "nice-ng39-trauma-recommendations",
+          "passage_sha256": "6bab04a8ac9f6d78db6bea655a57c65c6f4ff867656a39e5b7d5007489cf9875"
+        },
+        {
+          "source_id": "nice-ng39-trauma-recommendations",
+          "passage_sha256": "5fc53b3de3e564a3eea306f0f457ef1f91d5929c9de97572c5ea3f099fd37145"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Neither these sources nor a particular FAST result supplies a rule for choosing air over ground transport. Coordinate the mode with regional dispatch and medical control based on timely access to needed care and safe transport options. This is an operational application of regional triage, with route feasibility left to the transport service. [@nice-ng39-trauma-recommendations] [@acep-prehospital-ultrasound-2026]",
+      "outcome": "supported",
+      "reason": "NICE identifies appropriate destinations within regional networks. ACEP includes transport and destination in protocol integration. Neither prescribes air or ground transport by FAST result. For a positive FAST when aircraft access is uncertain, dispatch and medical control coordinate timely safe transport using actual route feasibility.",
+      "physician_review": {
+        "decision_owner": "Regional dispatch and medical control with the transport service.",
+        "interim_action_quote": "Coordinate the mode with regional dispatch and medical control based on timely access to needed care and safe transport options.",
+        "question": "Which available mode gets this patient to the required care safely and in time?"
+      },
+      "id": "transport-mode",
+      "sources": [
+        {
+          "source_id": "nice-ng39-trauma-recommendations",
+          "passage_sha256": "a7d6810f6ce99981c12265e2b986c71a665ec8d7f09110b42ff218db36aeafc7"
+        },
+        {
+          "source_id": "acep-prehospital-ultrasound-2026",
+          "passage_sha256": "cdf699be2227734de5ca0b55b8d16681a0172a0c70b46ad41571033f53e86f0f"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "An abdominal FAST examination asks whether fluid is visible in surveyed spaces. It does not by itself identify which structure has been injured. FAST may detect free intraperitoneal fluid after blunt trauma. Free fluid is nonspecific for bowel injury and lack of fluid cannot establish bowel integrity.",
+      "outcome": "supported",
+      "reason": "After blunt trauma, visible abdominal fluid raises concern but does not identify an injured bowel segment. The operator and the time available for fluid to accumulate affect detection. No visible fluid likewise cannot establish bowel integrity. WSES does not authorize either a diagnosis or a clearance of bowel injury from the fluid finding alone.",
+      "id": "fluid-and-bowel",
+      "sources": [
+        {
+          "source_id": "wses-bowel-injury-2022",
+          "passage_sha256": "f85bec165d50057449db3ac9fa7ae2ddae44205afddf2f36c063b3786222bb74"
+        },
+        {
+          "source_id": "wses-bowel-injury-2022",
+          "passage_sha256": "5017f6852d255945aff99ec0566d42cfc5914ce700d95f4ead247a233dcc8ee2"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Negative FAST cannot exclude intraperitoneal or retroperitoneal hemorrhage. NICE advises against using FAST to determine whether major trauma requires CT.",
+      "outcome": "supported",
+      "reason": "In hospital, major trauma with a negative FAST can still involve retroperitoneal or intraperitoneal hemorrhage. NICE explicitly prohibits using FAST to decide whether CT is needed. Both texts keep the CT decision open on clinical grounds.",
+      "id": "ct-screening",
+      "sources": [
+        {
+          "source_id": "nice-ng39-trauma-recommendations",
+          "passage_sha256": "e90c25cd6408866fd4b6fdcec9b724bb8ec91aa6a64c90ec791604071171316e"
+        },
+        {
+          "source_id": "nice-ng39-trauma-recommendations",
+          "passage_sha256": "6d0107dadc13595da8659f39be59f4d575d56a44615ffb512b7750c29640bc34"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "The practical field consequence follows even when no scanner is available. Field application for suspected abdominal bleeding in major trauma: arrange emergency transfer. A negative, incomplete or unavailable FAST gives no clearance. Do not delay transport to scan. [@nice-ng39-trauma-recommendations] If circulation deteriorates, update the trauma service immediately so it can coordinate urgent intervention. [@nice-ng39-trauma-recommendations]",
+      "outcome": "supported",
+      "reason": "Falling perfusion during evacuation increases the urgency of alerting the trauma service. The field team continues transfer and reports the change without stopping for a new or complete scan. Regional destination guidance and urgent hospital assessment of suspected hemorrhage support this application. The hospital imaging steps begin on receipt.",
+      "id": "deterioration",
+      "sources": [
+        {
+          "source_id": "nice-ng39-trauma-recommendations",
+          "passage_sha256": "a7d6810f6ce99981c12265e2b986c71a665ec8d7f09110b42ff218db36aeafc7"
+        },
+        {
+          "source_id": "nice-ng39-trauma-recommendations",
+          "passage_sha256": "aaadd4fe3c578cec5b45807d1414e5c1e30c888a48ede7302a55d87008175054"
+        },
+        {
+          "source_id": "nice-ng39-trauma-recommendations",
+          "passage_sha256": "5481ecbcd89afd768999998c4306c3c932e9243d603db3abc565140885461fcf"
+        },
+        {
+          "source_id": "nice-ng39-trauma-recommendations",
+          "passage_sha256": "e90c25cd6408866fd4b6fdcec9b724bb8ec91aa6a64c90ec791604071171316e"
+        },
+        {
+          "source_id": "nice-ng39-trauma-recommendations",
+          "passage_sha256": "6d0107dadc13595da8659f39be59f4d575d56a44615ffb512b7750c29640bc34"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Consider a patient with increasing localized abdominal pain after a handlebar strike. Free fluid would add concern; adequate views showing no free fluid would still leave bowel or mesenteric injury possible. A third result, an unvisualized region, should be described as such. Arrange definitive assessment for the patient with increasing localized pain even after a negative or incomplete scan. During the exit, repeat the examination and communicate the evolving concern. These are field applications of the WSES warning about evolving findings. WSES stresses evolving clinical signs and serial examination in the evaluation of suspected bowel injury. The scope of a hospital imaging pathway is broader than the field scan. [@wses-bowel-injury-2022] [@nice-ng39-trauma-recommendations]",
+      "outcome": "supported",
+      "reason": "After a handlebar strike, increasing focal pain despite absent fluid or a missing view warrants definitive assessment, serial clinical examination on exit and handover of the trend. WSES describes delayed peritoneal signs and hospital observation with serial examination for high-risk mechanisms and nonspecific CT findings. NICE rejects FAST clearance for bleeding or CT selection. Neither requires a second field scan or observation at the scene before transfer.",
+      "id": "handlebar-injury",
+      "sources": [
+        {
+          "source_id": "wses-bowel-injury-2022",
+          "passage_sha256": "a454be68f83737dabacd2683bcfc0d6c42ac1a5ac2565b37a5a8f092939b5712"
+        },
+        {
+          "source_id": "wses-bowel-injury-2022",
+          "passage_sha256": "d6c92764b4d8526653cf3382cdaf5803030726feafdd308490ed7ab61e9b86b6"
+        },
+        {
+          "source_id": "wses-bowel-injury-2022",
+          "passage_sha256": "32a76bcd3d650bad007d61285facce531f1ccc0922959413822ae96e75fc25be"
+        },
+        {
+          "source_id": "wses-bowel-injury-2022",
+          "passage_sha256": "8b9c3010b58b327b3ffafa3975b46bc490d49b6d603f6fba81ef7b8b039afb10"
+        },
+        {
+          "source_id": "wses-bowel-injury-2022",
+          "passage_sha256": "3339d3cc26893c1b9b4a3beae0a9e35f4f5d4154ee7dac95e7874641f613f10e"
+        },
+        {
+          "source_id": "nice-ng39-trauma-recommendations",
+          "passage_sha256": "e90c25cd6408866fd4b6fdcec9b724bb8ec91aa6a64c90ec791604071171316e"
+        },
+        {
+          "source_id": "nice-ng39-trauma-recommendations",
+          "passage_sha256": "6d0107dadc13595da8659f39be59f4d575d56a44615ffb512b7750c29640bc34"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "In hospital, NICE limits imaging to the minimum needed to direct intervention when hemorrhage is suspected, the patient is hemodynamically unstable and there is no response to volume resuscitation. The team need not prove bleeding to apply that limit.",
+      "outcome": "supported",
+      "reason": "An unstable patient with suspected hemorrhage who fails to respond to volume resuscitation qualifies before bleeding is proven. The hospital team limits urgent imaging to what directs intervention. Waiting for confirmation or routine comprehensive imaging would lose time. The recommendation is conditional on instability and nonresponse.",
+      "id": "unstable-nonresponder",
+      "sources": [
+        {
+          "source_id": "nice-ng39-trauma-recommendations",
+          "passage_sha256": "aaadd4fe3c578cec5b45807d1414e5c1e30c888a48ede7302a55d87008175054"
+        },
+        {
+          "source_id": "nice-ng39-trauma-recommendations",
+          "passage_sha256": "5481ecbcd89afd768999998c4306c3c932e9243d603db3abc565140885461fcf"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Compare this with a patient who responds to resuscitation. NICE advises considering immediate CT in suspected hemorrhage with a response to resuscitation or normal hemodynamics.",
+      "outcome": "supported",
+      "reason": "For suspected hemorrhage in a responder or someone with normal hemodynamics, NICE says to consider immediate CT. Neither text mandates CT for every responder or requires proof of hemorrhage first.",
+      "id": "ct-consideration",
+      "sources": [
+        {
+          "source_id": "nice-ng39-trauma-recommendations",
+          "passage_sha256": "985112714faabc25abf709f5b212bb192c34159f5cb20aaaa6cae170220704c9"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "NICE advises considering immediate CT in suspected hemorrhage with a response to resuscitation or normal hemodynamics. For major trauma going to immediate CT in hospital, NICE directs proceeding without FAST or any other preliminary diagnostic imaging. [@nice-ng39-trauma-recommendations]",
+      "outcome": "supported",
+      "reason": "Once immediate CT is chosen for a major trauma patient, NICE directs going straight to CT without preliminary FAST or other diagnostic imaging. The preceding discretion concerns selection for CT. It does not authorize a quick screening scan after selection.",
+      "id": "immediate-ct",
+      "sources": [
+        {
+          "source_id": "nice-ng39-trauma-recommendations",
+          "passage_sha256": "985112714faabc25abf709f5b212bb192c34159f5cb20aaaa6cae170220704c9"
+        },
+        {
+          "source_id": "nice-ng39-trauma-recommendations",
+          "passage_sha256": "9b387efb9806025039dddcd0831c1bee32e42828e729c49e03a02f2b864e943a"
+        },
+        {
+          "source_id": "nice-ng39-trauma-recommendations",
+          "passage_sha256": "6d0107dadc13595da8659f39be59f4d575d56a44615ffb512b7750c29640bc34"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "WSES directs a hemodynamically decompensated patient with a positive FAST to immediate trauma laparotomy to control bleeding and intestinal spillage. With only minor decompensation, diagnostic and therapeutic laparoscopy may be considered. [@wses-bowel-injury-2022] Being awake is insufficient reason to send such a patient for a CT scan.",
+      "outcome": "supported",
+      "reason": "For decompensated blunt trauma with a positive FAST, WSES directs immediate trauma laparotomy for hemorrhage and control of intestinal spillage as applicable. It permits diagnostic and therapeutic laparoscopy when decompensation is minor. Wakefulness alone does not switch a patient needing operative control onto the awake-patient CT pathway.",
+      "id": "operative-pathway",
+      "sources": [
+        {
+          "source_id": "wses-bowel-injury-2022",
+          "passage_sha256": "7efe38940522d160a91f7ee0d5891418d254a706549ab42824dbe4e75f9f2233"
+        },
+        {
+          "source_id": "wses-bowel-injury-2022",
+          "passage_sha256": "94f2f4034b8ebb66315abe429f26045968e971e47cc5cec7f123b2e927f366d8"
+        },
+        {
+          "source_id": "wses-bowel-injury-2022",
+          "passage_sha256": "da72e3fcd425cc48686e7d1fb31d99f18e0e0a0b80b9ea7c32a31cbecc418b19"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "WSES directs a hemodynamically decompensated patient with a positive FAST to immediate trauma laparotomy to control bleeding and intestinal spillage. With only minor decompensation, diagnostic and therapeutic laparoscopy may be considered.",
+      "outcome": "supported",
+      "reason": "Degree of decompensation changes the available operative approach. In a patient with only minor decompensation, the surgeon may consider laparoscopy. This preserves WSES discretion while retaining urgent laparotomy for more pronounced decompensation with a positive FAST.",
+      "id": "minor-decompensation",
+      "sources": [
+        {
+          "source_id": "wses-bowel-injury-2022",
+          "passage_sha256": "3a0bd78868efb7b072328c3923a5550c5c25226634affe9716a45b9b9a8d48ed"
+        },
+        {
+          "source_id": "wses-bowel-injury-2022",
+          "passage_sha256": "94f2f4034b8ebb66315abe429f26045968e971e47cc5cec7f123b2e927f366d8"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For an awake, oriented patient after blunt abdominal trauma who can proceed to diagnostic imaging without delaying necessary operative care, WSES includes E-FAST in the initial hospital assessment before contrast-enhanced abdominal CT.",
+      "outcome": "supported",
+      "reason": "For the awake, oriented blunt abdominal trauma patient able to undergo diagnostic imaging, WSES includes E-FAST in the hospital survey followed by contrast-enhanced abdominal CT. Reading the formal recommendation with its preceding operative guidance preserves the exception for patients needing immediate operative care. Alertness by itself does not establish imaging eligibility.",
+      "id": "awake-blunt-trauma",
+      "sources": [
+        {
+          "source_id": "wses-bowel-injury-2022",
+          "passage_sha256": "3c3882d462e03516ee3061ed979fb3ccdb2319784af3809a4c1be48c48b13dae"
+        },
+        {
+          "source_id": "wses-bowel-injury-2022",
+          "passage_sha256": "da72e3fcd425cc48686e7d1fb31d99f18e0e0a0b80b9ea7c32a31cbecc418b19"
+        },
+        {
+          "source_id": "wses-bowel-injury-2022",
+          "passage_sha256": "3a0bd78868efb7b072328c3923a5550c5c25226634affe9716a45b9b9a8d48ed"
+        },
+        {
+          "source_id": "wses-bowel-injury-2022",
+          "passage_sha256": "7e94183f3bab75bd2f1349a2cad005b7f2affdd37bd9fde0bcb670768914e1d8"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For an awake, oriented patient after blunt abdominal trauma who can proceed to diagnostic imaging without delaying necessary operative care, WSES includes E-FAST in the initial hospital assessment before contrast-enhanced abdominal CT. [@wses-bowel-injury-2022] An awake, oriented patient with major blunt abdominal trauma, suspected bleeding and a response to resuscitation who has stabilized and is selected for immediate CT fits both descriptions. The WSES sequence includes E-FAST first. The NICE pathway goes straight to CT. Calling a scan part of the initial examination does not resolve that difference. Neither text supplies a common rule for choosing between them. The receiving trauma lead should apply the regional hospital protocol without delaying urgent intervention. Neither sequence requires a field scan before evacuation. [@nice-ng39-trauma-recommendations] [@wses-bowel-injury-2022]",
+      "outcome": "supported",
+      "reason": "An awake, oriented major blunt abdominal trauma patient who has stabilized after resuscitation and is selected for immediate CT can meet both populations. NICE omits every preliminary diagnostic scan. WSES includes E-FAST before contrast CT. Neither gives either issuer precedence. The chapter leaves the sequence with the receiving trauma lead under regional protocol, protects urgent intervention and does not require a pre-evacuation scan.",
+      "physician_review": {
+        "decision_owner": "Receiving trauma lead.",
+        "interim_action_quote": "The receiving trauma lead should apply the regional hospital protocol without delaying urgent intervention.",
+        "question": "For this stabilized patient who fits both hospital pathways, which imaging sequence applies under the receiving service’s protocol?"
+      },
+      "id": "overlap",
+      "sources": [
+        {
+          "source_id": "nice-ng39-trauma-recommendations",
+          "passage_sha256": "5481ecbcd89afd768999998c4306c3c932e9243d603db3abc565140885461fcf"
+        },
+        {
+          "source_id": "nice-ng39-trauma-recommendations",
+          "passage_sha256": "985112714faabc25abf709f5b212bb192c34159f5cb20aaaa6cae170220704c9"
+        },
+        {
+          "source_id": "nice-ng39-trauma-recommendations",
+          "passage_sha256": "9b387efb9806025039dddcd0831c1bee32e42828e729c49e03a02f2b864e943a"
+        },
+        {
+          "source_id": "wses-bowel-injury-2022",
+          "passage_sha256": "da72e3fcd425cc48686e7d1fb31d99f18e0e0a0b80b9ea7c32a31cbecc418b19"
+        },
+        {
+          "source_id": "wses-bowel-injury-2022",
+          "passage_sha256": "3c3882d462e03516ee3061ed979fb3ccdb2319784af3809a4c1be48c48b13dae"
+        },
+        {
+          "source_id": "wses-bowel-injury-2022",
+          "passage_sha256": "3a0bd78868efb7b072328c3923a5550c5c25226634affe9716a45b9b9a8d48ed"
+        },
+        {
+          "source_id": "nice-ng39-trauma-recommendations",
+          "passage_sha256": "52f1b0c89a0a2343fd072d8ee194eded50981336331b68e59df73831210076a4"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "A focused study answers a defined clinical question. Record the indication, findings and interpretation, including material limitations, and communicate the result to the next clinician. [@acep-pocus-2023] In an expedition record this might read “investigated right chest after blunt impact; anterior view obtained, lateral view obscured; symptoms and work of breathing increasing.” Describe the interpretation and its limits in terms meaningful to the recipient. State whether management actually changed and which formal evaluation is still needed.",
+      "outcome": "supported",
+      "reason": "After a partially visualized chest examination with worsening breathing, record the question, obtainable views, limitations, interpretation, management effect and outstanding evaluation. Communicate promptly to the receiving clinician. ACEP describes focused reporting and allows a communication method suited to remote conditions. The narrative example illustrates the limited view and is followed by the instruction to state the interpretation.",
+      "id": "handover",
+      "sources": [
+        {
+          "source_id": "acep-pocus-2023",
+          "passage_sha256": "af441cc7fc0b7af7b073bbfd73000694f3e65a3f39e996a8a193f58a15fa0692"
+        },
+        {
+          "source_id": "acep-pocus-2023",
+          "passage_sha256": "48b0a35db54fb4765ca4468987e2991e261badd09ee23b47e4dafe1a081ed714"
+        },
+        {
+          "source_id": "acep-pocus-2023",
+          "passage_sha256": "413c058d2c460ca89e601b145257143230dba75dbc56bc813e22a10ce6e400ca"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "ACEP describes reporting and image retention in clinical systems. Plan how representative images and the report can travel with the patient or be securely available for later review when field connectivity is intermittent. [@acep-pocus-2023]",
+      "outcome": "supported",
+      "reason": "Intermittent connectivity need not prevent timely verbal or written handover. ACEP supports representative stored images with corresponding documentation and allows remote communication to fit the setting. Planning secure later access or transfer with the patient preserves the opportunity for review.",
+      "id": "image-retention",
+      "sources": [
+        {
+          "source_id": "acep-pocus-2023",
+          "passage_sha256": "45e8a974990f5a6416165a4e5e54806cbd9866759247266ae249aff10f045729"
+        },
+        {
+          "source_id": "acep-pocus-2023",
+          "passage_sha256": "5eb792678a5d5145134bd8b470dc7802dc28f40eccee41047c67df88441d7626"
+        },
+        {
+          "source_id": "acep-prehospital-ultrasound-2026",
+          "passage_sha256": "05b134afeb388a7c4828223b1720bf5ed759c97c30a70467cb2fb842a24c4e12"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Use image review and feedback to assess acquisition, interpretation and clinical integration. Establish a way to communicate clinically important discrepancies.",
+      "outcome": "supported",
+      "reason": "An apparently normal scan later discordant with hospital imaging merits review of indication, acquisition, interpretation and clinical use. Both ACEP documents support review and clinician feedback. The ED policy also requires a mechanism to act on a discrepant interpretation of clinical significance.",
+      "id": "quality-review",
+      "sources": [
+        {
+          "source_id": "acep-pocus-2023",
+          "passage_sha256": "ee37f6ec745279d6984ecfa41761791c0b925c07d990fd1a830bcc9d47fff210"
+        },
+        {
+          "source_id": "acep-pocus-2023",
+          "passage_sha256": "c64383f8c03e0431d4dd6e1d5950675462f0bd6283a08359ef0be0c4d1dce3a3"
+        },
+        {
+          "source_id": "acep-prehospital-ultrasound-2026",
+          "passage_sha256": "fcc8ee2fb2d327aab153af58aebb6a2b01223668bdcc9477fa74ebfce0c0080c"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "ACEP’s ED quality process calls for patient callback when review identifies a potentially questionable or inappropriate interpretation with clinical significance. Inform the clinician who performed the scan.",
+      "outcome": "supported",
+      "reason": "Even a potentially questionable interpretation can meet the ED callback threshold when clinically significant. The service contacts the patient and informs the imaging clinician for follow-up and appropriate counseling or training. It need not wait until an erroneous reading is proved.",
+      "id": "patient-callback",
+      "sources": [
+        {
+          "source_id": "acep-pocus-2023",
+          "passage_sha256": "18c4e6cf63fe101082e2632f83c95fe7de099289abe3e037e79432d153dea8d5"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "A remote program needs to name who contacts the patient or the receiving clinician to arrange reassessment. Sending a teaching message to the operator alone cannot close a clinically significant discrepancy. A review can distinguish a poor acquisition from a plausible interpretation of an adequate view, or a sound interpretation applied to the wrong clinical question. If a clinically important discrepancy is found later, feedback for operator education and timely communication for this patient's care serve separate purposes. A review system should be able to accomplish both. [@acep-pocus-2023]",
+      "outcome": "supported",
+      "reason": "A consequential missed finding recognized after transfer requires timely action for the patient as well as education for the operator. The remote service names who will contact the patient or the clinician caring for them to arrange reassessment. The ED original specifically calls for patient callback. The receiving-clinician route here is an operational way to secure reassessment during continuing care.",
+      "id": "remote-discrepancy",
+      "sources": [
+        {
+          "source_id": "acep-pocus-2023",
+          "passage_sha256": "18c4e6cf63fe101082e2632f83c95fe7de099289abe3e037e79432d153dea8d5"
+        },
+        {
+          "source_id": "acep-pocus-2023",
+          "passage_sha256": "48b0a35db54fb4765ca4468987e2991e261badd09ee23b47e4dafe1a081ed714"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Lucas and colleagues assigned the examination strategy by calendar week in physician-staffed services. Crossover led to an exploratory as-treated comparison. It cannot establish a wilderness survival benefit.",
+      "outcome": "supported",
+      "reason": "Physicians in ambulances and helicopter services used a calendar-week allocation for patients with possible abdominal trauma. Frequent crossover and early discontinuation led to exploratory as-treated analysis and possible selection bias. These process outcomes cannot establish a survival effect for a wilderness evacuation.",
+      "id": "calendar-comparison",
+      "sources": [
+        {
+          "source_id": "prehospital-fast-calendar-trial",
+          "passage_sha256": "d3d16e6450cd7815651f2f3d60141624d515088e232d4e947a1d6e2eb3d99c41"
+        },
+        {
+          "source_id": "prehospital-fast-calendar-trial",
+          "passage_sha256": "740121a23e5cc40de19403d00685888e56163b6b28823bd9f0d19c798ae21db8"
+        },
+        {
+          "source_id": "prehospital-fast-calendar-trial",
+          "passage_sha256": "eb988fcd96c9d74243f47c7249f137a91035cd293e3d4aded39fb480d4b43e52"
+        },
+        {
+          "source_id": "prehospital-fast-calendar-trial",
+          "passage_sha256": "95e5475d97f960bcb1099c95ca2b3a70a38939463274f84413e4b21338b91def"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "The whole cohort showed no statistically significant difference in time to admission. The group with suspected or detected free fluid had a shorter admission interval in the ultrasound arm.",
+      "outcome": "supported",
+      "reason": "In the analyzed cohort the examination-to-admission medians were 33 versus 30 minutes (p = 0.365). The 38 versus 25 minutes (p = 0.001) applied only to clinically suspected free fluid versus detected fluid with ultrasound. The detailed results qualify the broader abstract wording. A team should not budget a 13-minute saving for every patient it scans.",
+      "id": "admission-time",
+      "sources": [
+        {
+          "source_id": "prehospital-fast-calendar-trial",
+          "passage_sha256": "eb466c558671487f85f2bbdafdc081a834ffeae7ff4f9953cbf4cee5be3a9548"
+        },
+        {
+          "source_id": "prehospital-fast-calendar-trial",
+          "passage_sha256": "0b65e5c29fcb70341772d5727ed10fd296c07939f899e1ec69ae5f84ef73980d"
+        },
+        {
+          "source_id": "prehospital-fast-calendar-trial",
+          "passage_sha256": "b71e3415932a461026114eb6d0d3c47c6be98556a25452e3266ba4e2df937cc3"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "The group with suspected or detected free fluid had a shorter admission interval in the ultrasound arm. Among patients with an operative time recorded, the as-treated operative interval was shorter with ultrasound. These analyses used different denominators. Participating physicians sometimes scanned during weeks allocated to examination alone. Its findings concern a physician-led trauma system and process times. They do not establish a survival benefit or justify an obligatory scan in a remote carry.",
+      "outcome": "supported",
+      "reason": "The operative interval was recorded for 95 of the 105 patients requiring same-day surgery. The as-treated medians from first examination to operation were 150 versus 135 minutes (p = 0.037). These patients differ from the positive-fluid admission subgroup and the full analyzed cohort. Time pressure and extraction prevented some allocated scans. The evidence does not justify delaying a remote carry to obtain FAST or imply improved survival.",
+      "id": "operative-interval",
+      "sources": [
+        {
+          "source_id": "prehospital-fast-calendar-trial",
+          "passage_sha256": "f234ac6e698d474dcd6ca2b4f9f047fdfcd1be57460f5564dbf7b39732995ced"
+        },
+        {
+          "source_id": "prehospital-fast-calendar-trial",
+          "passage_sha256": "b698e02a70c86532734694acbb6796b27e5fa4610177dfb4b161e2f19c68a30b"
+        },
+        {
+          "source_id": "prehospital-fast-calendar-trial",
+          "passage_sha256": "eb988fcd96c9d74243f47c7249f137a91035cd293e3d4aded39fb480d4b43e52"
+        },
+        {
+          "source_id": "prehospital-fast-calendar-trial",
+          "passage_sha256": "0b65e5c29fcb70341772d5727ed10fd296c07939f899e1ec69ae5f84ef73980d"
+        },
+        {
+          "source_id": "prehospital-fast-calendar-trial",
+          "passage_sha256": "bf57227399aca36bc5dae5d85e9cca18025bc22c7d103cdc437d0989e6964d7c"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "A program can audit the questions it asked, interpretable and limited studies, discrepancies with subsequent evaluation, management changes, and delays it imposed. The important outcome is whether acquiring the scan helped the team care for the patient in time. [@prehospital-fast-calendar-trial] [@acep-pocus-2023]",
+      "outcome": "supported",
+      "reason": "A remote program assessing whether scanning helped should examine indications, adequacy, disagreement with subsequent evaluation, management changes and transport time. ACEP supports clinical concordance and outcomes review, and Lucas measured process times. This is a suggested audit, with patient benefit still to be established in that service.",
+      "id": "program-audit",
+      "sources": [
+        {
+          "source_id": "acep-pocus-2023",
+          "passage_sha256": "98233c431d8a7bdbdd1cf2fcf81bf600faabb7602ee06ef22a908eda32e4b16e"
+        },
+        {
+          "source_id": "acep-prehospital-ultrasound-2026",
+          "passage_sha256": "cdf699be2227734de5ca0b55b8d16681a0172a0c70b46ad41571033f53e86f0f"
+        },
+        {
+          "source_id": "prehospital-fast-calendar-trial",
+          "passage_sha256": "9795dd1dec7df44bcbe8d716af50ca57136ac0cae0ffb397748ae87b1b87a388"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "These comparisons use NICE NG39, the 2022 WSES bowel injury guideline, the 2023 ACEP ultrasound guideline and the October 2026 ACEP policy specific to prehospital programs. [@acep-prehospital-ultrasound-2026] These are dated sources. Local clinical leads should confirm the applicable editions and regional arrangements before adopting a service protocol. [@nice-ng39-trauma-recommendations] [@wses-bowel-injury-2022] [@acep-pocus-2023]",
+      "outcome": "supported",
+      "reason": "Before adopting a local trauma protocol, the clinical lead can verify the applicable editions, EMS permissions and regional pathways. The chapter identifies its dated source set. A specific local adoption decision depends on the governing service and is not established by this sealed review.",
+      "id": "local-adoption",
+      "sources": [
+        {
+          "source_id": "nice-ng39-trauma-recommendations",
+          "passage_sha256": "a7d6810f6ce99981c12265e2b986c71a665ec8d7f09110b42ff218db36aeafc7"
+        },
+        {
+          "source_id": "acep-pocus-2023",
+          "passage_sha256": "b277f1cdbe2c077e14c2fbbc740e81fd913c36c93f466121983bc9215b6b6e08"
+        },
+        {
+          "source_id": "acep-prehospital-ultrasound-2026",
+          "passage_sha256": "8167a7e1fe2383c502dad524836f03536c0ac84e28410639c60a0a95b9055aef"
+        },
+        {
+          "source_id": "acep-prehospital-ultrasound-2026",
+          "passage_sha256": "7bcbcb161b5e1be534cdbffe71bcf78a846ebb0d2385f2d4437324fe17ee0cb1"
+        },
+        {
+          "source_id": "wses-bowel-injury-2022",
+          "passage_sha256": "92acbcaf5fda0f30693dca9b0e746d805ca5e248e1c417e8cdca8f3e0e124e24"
+        }
+      ]
+    }
+  ],
+  "workflow": "codex-clinical-review-v3"
+}

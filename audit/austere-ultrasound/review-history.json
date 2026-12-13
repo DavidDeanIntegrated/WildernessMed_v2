@@ -1,0 +1,259 @@
+[
+  {
+    "revision": "v1",
+    "request": "92180806962e72a5b900dfe7a5adeabd557e1e6a565d564f9fd7b991ef9bfcfe",
+    "manuscript_sha256": "5f1678e6d833d550eedcc4ff2792ba83c6ccc486cb2fe9d2979915b534c047ff",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "577e242f177bc08c456f936baf3c731088d8df6f39a03538604a5ca0be335792",
+      "comparisons": 69,
+      "verdict": "pass_with_revisions",
+      "findings": [
+        {
+          "issue_id": "I01",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "clinical_summary/E02/immediate_actions"
+        },
+        {
+          "issue_id": "I02",
+          "severity": "major",
+          "finding_class": "omitted_contraindication",
+          "location": "S02"
+        },
+        {
+          "issue_id": "I03",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "S05"
+        },
+        {
+          "issue_id": "I04",
+          "severity": "major",
+          "finding_class": "omitted_contraindication",
+          "location": "S05"
+        },
+        {
+          "issue_id": "I05",
+          "severity": "major",
+          "finding_class": "omitted_contraindication",
+          "location": "S06"
+        },
+        {
+          "issue_id": "I06",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "S06"
+        },
+        {
+          "issue_id": "I07",
+          "severity": "major",
+          "finding_class": "citation_misattribution",
+          "location": "S07"
+        },
+        {
+          "issue_id": "I08",
+          "severity": "major",
+          "finding_class": "factual_error",
+          "location": "packet/claims/U10/wilderness_specific"
+        },
+        {
+          "issue_id": "I09",
+          "severity": "minor",
+          "finding_class": "citation_misattribution",
+          "location": "S04"
+        }
+      ]
+    },
+    "independent": {
+      "response_sha256": "5828855a4a4ebae38358b4ed09887a556c8e86436ae05eaed6951947864e6e50",
+      "comparisons": 22,
+      "open_instructions": [
+        {
+          "id": "device-deployment-limits",
+          "outcome": "unresolved",
+          "candidate_quote": "Remote operation changes the cost of acquiring an image. For example, test whether an operator in the intended shelter can see the screen, expose the patient without undue heat loss, and power the device through the planned deployment. Device-specific temperature and cleaning limits come from the manufacturer. Arrange transducer care, cleaning, disinfection, equipment maintenance and appropriate storage as part of the ultrasound program. [@acep-pocus-2023]"
+        },
+        {
+          "id": "procedure-probe-reprocessing",
+          "outcome": "unresolved",
+          "candidate_quote": "For a procedure, use the applicable infection-control pathway for that probe and use; cleaning used for intact-skin scanning is not a universal procedure for invasive applications."
+        },
+        {
+          "id": "post-decompression-recurrence",
+          "outcome": "contradicted",
+          "candidate_quote": "Now consider the same mechanism with shock and severe respiratory compromise. For suspected tension pneumothorax with hemodynamic instability or severe respiratory compromise, the trained prehospital service can base intervention on clinical findings without waiting for a sonographic sign. [@nice-ng39-selected] The NICE prehospital clinical pathway for chest decompression and the indications and training it requires are separate from ultrasound competence. A search for a confirmatory image should not hold up a clinically indicated intervention or onward transport. A momentarily brighter or darker screen is not itself a change in physiology. Reassess the patient after an intervention and during transport. [@nice-ng39-selected]"
+        },
+        {
+          "id": "clinically-significant-review-callback",
+          "outcome": "contradicted",
+          "candidate_quote": "Use image review and feedback to assess acquisition, interpretation and clinical integration. Establish a way to communicate clinically important discrepancies. [@acep-pocus-2023] A review can distinguish a poor acquisition from a plausible interpretation of an adequate view, or a sound interpretation applied to the wrong clinical question. If a clinically important discrepancy is found later, feedback for operator education and timely communication for this patient's care serve separate purposes. A review system should be able to accomplish both. [@acep-pocus-2023]"
+        }
+      ]
+    }
+  },
+  {
+    "revision": "v2",
+    "request": "c11cb58fbf13ae0c8d31ac48ca240423b4c8f535ce8ebcd3816eb6497374947d",
+    "manuscript_sha256": "509feb1f9c2475d63348219228e4109d56f8eeb431aa046d081e52004a2b1dcf",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "5645edc9a90aea24b258c2d7555134888fdbe0c14313d721147f3f26ea9d555a",
+      "comparisons": 53,
+      "verdict": "pass_with_revisions",
+      "findings": [
+        {
+          "issue_id": "I01",
+          "severity": "major",
+          "finding_class": "missing_contract_concept",
+          "location": "S01 E02, S02 chest summary, S05–S06 transfer decision"
+        },
+        {
+          "issue_id": "I02",
+          "severity": "major",
+          "finding_class": "missing_contract_concept",
+          "location": "S01 clinical_summary and S02 30-Second Field Summary"
+        },
+        {
+          "issue_id": "I03",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "S06 NICE hospital imaging and packet U12"
+        },
+        {
+          "issue_id": "I04",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "S06 comparison of NICE and WSES"
+        },
+        {
+          "issue_id": "I05",
+          "severity": "minor",
+          "finding_class": "evidence_inadequate",
+          "location": "S01 metadata and S08, packet recommendation status fields"
+        },
+        {
+          "issue_id": "I06",
+          "severity": "minor",
+          "finding_class": "factual_error",
+          "location": "S07 trial design and packet U10"
+        }
+      ]
+    },
+    "independent": {
+      "response_sha256": "f1174df80cdba51ebafc24baf71afa6e43d8d60b8ea8eadf06f939e79ffbfdc5",
+      "comparisons": 25,
+      "open_instructions": [
+        {
+          "id": "abdominal-nonresponder",
+          "outcome": "contradicted",
+          "candidate_quote": "In unstable hemorrhage unresponsive to volume resuscitation, limit imaging to what directs intervention. [@nice-ng39-selected]"
+        },
+        {
+          "id": "abdominal-pathways-overlap",
+          "outcome": "contradicted",
+          "candidate_quote": "When immediate CT is indicated for major trauma, NICE directs proceeding directly to CT without preparatory FAST or other imaging. In unstable hemorrhage unresponsive to volume resuscitation, limit imaging to what directs intervention. [@nice-ng39-selected] WSES includes E-FAST in the initial assessment of an awake, oriented patient after blunt abdominal trauma, alongside clinical examination and assessment leading to contrast CT. Evolving clinical suspicion still needs definitive evaluation. [@wses-bowel-injury-2022] These pathways start at different decision points. WSES describes the initial abdominal trauma work-up. NICE addresses a major-trauma patient already selected for immediate CT, for whom another preliminary scan can add delay."
+        }
+      ]
+    }
+  },
+  {
+    "revision": "v3",
+    "request": "22d989119230f86121eaac6271e5bcabbb68c73f7895411c922f64435b8336c7",
+    "manuscript_sha256": "c68337dd7368d418babf1d753560db8e9e6c0ca8be32791c2f6155166047d9ca",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "9490785212bbdff5b3eb77f1efdd56af292f35b18422e87457ea90235aa63496",
+      "comparisons": 61,
+      "verdict": "pass_with_revisions",
+      "findings": [
+        {
+          "issue_id": "WSES-EXCEPTION",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "S07, opening WSES sentence and packet U13"
+        },
+        {
+          "issue_id": "U15-STATUS",
+          "severity": "major",
+          "finding_class": "citation_misattribution",
+          "location": "S01 E02, S02, S06 and packet U15"
+        },
+        {
+          "issue_id": "U16-STATUS",
+          "severity": "major",
+          "finding_class": "citation_misattribution",
+          "location": "S01 E02, S02, S05 and packet U16"
+        },
+        {
+          "issue_id": "TRANSPORT-MODE",
+          "severity": "minor",
+          "finding_class": "missing_contract_concept",
+          "location": "S05, activation and regional coordination paragraph"
+        }
+      ]
+    },
+    "independent": {
+      "response_sha256": "b31264356b32cd301ff60605565d35e148547817381906d8ffa75c8a3771b0b0",
+      "comparisons": 38,
+      "open_instructions": [
+        {
+          "id": "DEVICE",
+          "outcome": "unresolved",
+          "candidate_quote": "Remote operation changes the cost of acquiring an image. For example, test whether an operator in the intended shelter can see the screen, expose the patient without undue heat loss, and power the device through the planned deployment. For expedition planning, check the operating and storage limits in the instructions for the specific device; ACEP supplies no universal temperature range."
+        },
+        {
+          "id": "NONRESPONSE",
+          "outcome": "contradicted",
+          "candidate_quote": "In hospital, if bleeding is suspected and the patient remains hemodynamically unstable despite volume resuscitation, NICE limits imaging to the minimum needed to direct intervention. Confirmation of bleeding is unnecessary to apply that limit. [@nice-ng39-trauma-recommendations] Compare this with a patient who responds to resuscitation. NICE advises considering immediate CT in suspected hemorrhage with a response to resuscitation or normal hemodynamics."
+        },
+        {
+          "id": "WSES-SEQUENCE",
+          "outcome": "contradicted",
+          "candidate_quote": "For an awake, oriented patient with blunt abdominal trauma, WSES includes E-FAST in the initial hospital assessment, followed by contrast-enhanced abdominal CT. [@wses-bowel-injury-2022]"
+        }
+      ]
+    }
+  },
+  {
+    "revision": "v4",
+    "request": "83f972b63f31dc715fd7e259904764d5658cd6c39cfd76062ee84d25f94f7386",
+    "manuscript_sha256": "fc0c938dd21834e08ace84269a0bb2652ec2c24d8567088f858c9961eacdd96d",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "38faf006fdf38fc676e334e9542bfb76c26ee626f88d3e77ac6e2790b2170c38",
+      "comparisons": 52,
+      "verdict": "pass_with_revisions",
+      "findings": [
+        {
+          "issue_id": "AU-01",
+          "severity": "major",
+          "finding_class": "citation_misattribution",
+          "location": "packet.json, U19 and U20, wilderness_specific; associated text in S05"
+        }
+      ]
+    },
+    "independent": {
+      "response_sha256": "4a6e5b1cd399a821c1422bee888981d8c372b707051bb0a98cf6e181e4156bde",
+      "comparisons": 47,
+      "open_instructions": []
+    }
+  },
+  {
+    "revision": "v5",
+    "request": "af9f196eacbe17631bb98b7769acbc963071dfb792d21a3fd87c559a23a23005",
+    "manuscript_sha256": "fc0c938dd21834e08ace84269a0bb2652ec2c24d8567088f858c9961eacdd96d",
+    "published_version": true,
+    "primary": {
+      "response_sha256": "487c7dca6392a83980ca1d297b7840c87df65c06868a3aebe87b316aeb0d798c",
+      "comparisons": 58,
+      "verdict": "pass",
+      "findings": []
+    },
+    "independent": {
+      "response_sha256": "a6bdf88a3c7a938ce585da28357f3d54b42fdeae984d1521f141cd800461ad8d",
+      "comparisons": 44,
+      "open_instructions": []
+    }
+  }
+]

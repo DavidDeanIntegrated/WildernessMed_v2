@@ -1,0 +1,21 @@
+{
+  "cost_usd": 0,
+  "criteria_evaluation": null,
+  "critical_errors": [],
+  "deterministic_overrides": [],
+  "guideline_currency_verified": true,
+  "issues": [],
+  "major_errors": [],
+  "minor_errors": [],
+  "model": "session reviewer",
+  "numeric_claims_verified": true,
+  "provider": "codex-session",
+  "publication_allowed": false,
+  "references_verified": true,
+  "request": "af9f196eacbe17631bb98b7769acbc963071dfb792d21a3fd87c559a23a23005",
+  "response_sha256": "487c7dca6392a83980ca1d297b7840c87df65c06868a3aebe87b316aeb0d798c",
+  "reviewer": "71782bab31844d9cb0d01c78aacd0d30",
+  "topic_id": "austere-ultrasound",
+  "verdict": "pass",
+  "verification_matrix": null
+}

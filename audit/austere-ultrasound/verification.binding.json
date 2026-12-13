@@ -1,0 +1,15 @@
+{
+  "binding_kind": "direct_evaluation",
+  "candidate_bytes_sha256": "fc0c938dd21834e08ace84269a0bb2652ec2c24d8567088f858c9961eacdd96d",
+  "candidate_identity_sha256": "faee575533fd069d70a7d09b4420cc2031779fb89bb2edfeec2de08a1cc7a162",
+  "evaluation_input_sha256": "386103e9efc6f848604bf7d4dd3f7d320948aa09eb596be14861545d94319fac",
+  "evaluation_run": "codex-local/af9f196eacbe17631bb98b7769acbc963071dfb792d21a3fd87c559a23a23005/487c7dca6392a83980ca1d297b7840c87df65c06868a3aebe87b316aeb0d798c/a6bdf88a3c7a938ce585da28357f3d54b42fdeae984d1521f141cd800461ad8d",
+  "evidence_packet_sha256": "ac1e9b5bb403dfb28cada5f0b23c94659c3f805f531d56cb63adcecb181c53be",
+  "record": "verification pair binding",
+  "schema_version": 2,
+  "source_binding_sha256": null,
+  "source_verification_sha256": null,
+  "topic_id": "austere-ultrasound",
+  "verification_context_id": null,
+  "verification_sha256": "d9cee8d3ec7c60b366cac79d0ed6ffddd9845ad9b1d437333eee3a3136dc28b2"
+}
