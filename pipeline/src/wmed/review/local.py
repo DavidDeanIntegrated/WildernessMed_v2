@@ -17,6 +17,7 @@ from wmed.evidence.corpus_assembly import relevant_corpus
 from wmed.models.evidence import EvidencePacket, validate_packet
 from wmed.paths import RepoPaths, find_root
 from wmed.review import instruction_check
+from wmed.review.pdf_index import with_pdf_index
 from wmed.publication.identity import packet_digest, split_frontmatter
 from wmed.verification.binding import direct_binding
 from wmed.verification.context import load_context
@@ -121,10 +122,10 @@ def prepare(paths, args):
         with TemporaryDirectory() as temp:
             frozen = Path(temp) / "evidence.json"
             frozen.write_bytes(packet_bytes)
-            assembled, _, _, _ = relevant_corpus(paths, cfg, curr, args.topic, frozen, complete_packet=True)
+            assembled, _, _, texts = relevant_corpus(paths, cfg, curr, args.topic, frozen, complete_packet=True)
         if assembled.diagnostics.failures:
             raise ValueError("Evidence assembly: " + " | ".join(assembled.diagnostics.failures))
-        corpus = assembled.text
+        corpus = with_pdf_index(assembled.text, paths.evidence, texts)
     check_packet_corpus(packet, corpus)
     if not corpus.strip():
         raise ValueError("Missing source corpus")

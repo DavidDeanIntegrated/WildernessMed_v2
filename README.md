@@ -12,7 +12,7 @@ When the evidence leaves a decision to clinical judgment, a reader can record a 
 
 ## What the readers receive
 
-Both readers can search the full local text of every source listed in a new evidence packet. Background sources outside the packet may appear as short leads. Earlier frozen requests retain their original text and checksums. An extraction labeled `full` can still represent selected pages, an abstract or a PDF with image-only tables. Check the original page, including column headers, footnotes and diagram arrows. Record any additional transcriptions as selected passages with the parent source, location and original file hash. Both readers need a new request when the evidence changes.
+Both readers can search the full local text of every source listed in a new evidence packet. Background sources outside the packet may appear as short leads. For complete PDF extractions, a navigation index at the end of the evidence file maps physical PDF pages to line ranges when the page text matches exactly after whitespace normalization. Printed numbers may be at the end of a page. The index is outside the source blocks and cannot serve as a quotation. Earlier frozen requests retain their original text and checksums. An extraction labeled `full` can still represent selected pages, an abstract or a PDF with image-only tables. Check the original page, including column headers, footnotes and diagram arrows. Record any additional transcriptions as selected passages with the parent source, location and original file hash. Both readers need a new request when the evidence changes.
 
 ## Author and verify a chapter
 
