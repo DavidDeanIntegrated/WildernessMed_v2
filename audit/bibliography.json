@@ -5085,6 +5085,17 @@
       "completeness": "full_text"
     }
   },
+  "ifrc-code-currency-20261212": {
+    "title": "IFRC, Code of Conduct for the Movement and NGOs, current listing and principles",
+    "url": "https://www.ifrc.org/our-promise/do-good/code-conduct-movement-ngos",
+    "artifact": {
+      "completeness": "Selected issuer catalogue and link checks. Verbatim article text restricted to marked phrases. Not a clinical recommendation."
+    }
+  },
+  "ifrc-icrc-disaster-relief-code": {
+    "title": "Code of Conduct for the International Red Cross and Red Crescent Movement and NGOs in Disaster Relief",
+    "url": "https://www.icrc.org/sites/default/files/external/doc/en/assets/files/publications/icrc-001-1067.pdf"
+  },
   "istm-travelers-diarrhea-2017-fulltext": {
     "title": "Guidelines for the prevention and treatment of travelers' diarrhea: a graded expert panel report (International Society of Travel Medicine, 2017; body text extracted from PMC5731448)",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5731448/",
@@ -6605,6 +6616,24 @@
   "who-bec-abcde": {
     "title": "WHO–ICRC Basic Emergency Care: ABCDE and SAMPLE history approach",
     "url": "https://cdn.who.int/media/docs/default-source/integrated-health-services-(ihs)/csy/bec-slides/bec/bec-abcde-approach.pptx?sfvrsn=a37650c3_6"
+  },
+  "who-emt-2021-field-standards": {
+    "title": "WHO EMT Blue Book, selected original pages on ethics, coordination, transfer, reporting and closure",
+    "url": "https://extranet.who.int/emt/sites/default/files/BlueBook2021.pdf"
+  },
+  "who-emt-2021-transfer-layout": {
+    "title": "WHO Classification and minimum standards for emergency medical teams, 2021 — selected figure labels, paths and footnotes",
+    "url": "https://extranet.who.int/emt/sites/default/files/BlueBook2021.pdf",
+    "artifact": {
+      "completeness": "Selected figure labels and manually traced connections only. Labels reproduced verbatim where possible. Arrows, sentence connections and footnote summaries supplied by reviewer. Check original for layout."
+    }
+  },
+  "who-emt-currency-20261212": {
+    "title": "WHO Emergency Medical Teams, Minimum Standards and linked Blue Book",
+    "url": "https://extranet.who.int/emt/content/classification-and-minimum-standards-emergency-medical-teams",
+    "artifact": {
+      "completeness": "Selected issuer catalogue and link checks. Verbatim article text restricted to marked phrases. Not a clinical recommendation."
+    }
   },
   "who-treatment-of-diarrhoea-manual-sections": {
     "title": "The Treatment of Diarrhoea: A manual for physicians and other senior health workers (World Health Organization, 4th revision) — sections 2-4 (definitions, assessment of dehydration, treatment plans A-C) and Annex 2 (ORS solution composition), extracted from the WHO IRIS PDF",

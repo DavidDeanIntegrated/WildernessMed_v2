@@ -1,0 +1,397 @@
+[
+  {
+    "revision": "v1",
+    "request": "c28407788fecc49540967d23eff961964f086a2451a4d001977cf019e39c9749",
+    "manuscript_sha256": "72f5a71da749503fbb9d1899cd807c763f6d3d2f8069e43e2656ddb809a8b1ef",
+    "published_version": false,
+    "primary": null,
+    "independent": null
+  },
+  {
+    "revision": "v2",
+    "request": "ac4711fb9f5f3df4e0a1ba99a9758ca93b8e77570cf11ac720da2db6b489aa24",
+    "manuscript_sha256": "72f5a71da749503fbb9d1899cd807c763f6d3d2f8069e43e2656ddb809a8b1ef",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "3fb7b11ac76af08e5a577243b450455020e41a05e95c97fe44fad4eec7e7480b",
+      "comparisons": 63,
+      "verdict": "fail",
+      "findings": [
+        {
+          "issue_id": "I01",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "clinical_summary/E01/immediate_actions"
+        },
+        {
+          "issue_id": "I02",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "30-Second Field Summary and Deploy under the affected authority"
+        },
+        {
+          "issue_id": "I03",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "Deploy under the affected authority / deployment readiness"
+        },
+        {
+          "issue_id": "I04",
+          "severity": "major",
+          "finding_class": "omitted_contraindication",
+          "location": "Clinical priorities at a temporary facility / triage"
+        },
+        {
+          "issue_id": "I05",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "Clinical priorities at a temporary facility / transfer documentation"
+        },
+        {
+          "issue_id": "I06",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "Clinical priorities at a temporary facility / responsibility in transfer"
+        },
+        {
+          "issue_id": "I07",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "Clinical priorities at a temporary facility / transfer consent"
+        },
+        {
+          "issue_id": "I08",
+          "severity": "critical",
+          "finding_class": "omitted_contraindication",
+          "location": "Clinical priorities at a temporary facility / pretransfer clinical safety"
+        },
+        {
+          "issue_id": "I09",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "Clinical priorities at a temporary facility / transport staffing"
+        },
+        {
+          "issue_id": "I10",
+          "severity": "major",
+          "finding_class": "missing_contract_concept",
+          "location": "Clinical priorities at a temporary facility / patients awaiting transport"
+        },
+        {
+          "issue_id": "I11",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "Dignity, consent and useful records / procedure consent"
+        },
+        {
+          "issue_id": "I12",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "Dignity, consent and useful records / consent for media"
+        },
+        {
+          "issue_id": "I13",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "Dignity, consent and useful records and Close without interrupting treatment / reporting"
+        },
+        {
+          "issue_id": "I14",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "Dignity, consent and useful records / research consent"
+        },
+        {
+          "issue_id": "I15",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "Dignity, consent and useful records / use of national health service information"
+        },
+        {
+          "issue_id": "I16",
+          "severity": "major",
+          "finding_class": "missing_contract_concept",
+          "location": "The safety of the team is part of its capability / escalation"
+        },
+        {
+          "issue_id": "I17",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "The safety of the team is part of its capability / incident reporting"
+        },
+        {
+          "issue_id": "I18",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "The safety of the team is part of its capability / feedback channels"
+        },
+        {
+          "issue_id": "I19",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "Close without interrupting treatment / authority of the seven-day timing"
+        },
+        {
+          "issue_id": "I20",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "Close without interrupting treatment / phased shutdown"
+        },
+        {
+          "issue_id": "I21",
+          "severity": "major",
+          "finding_class": "missing_contract_concept",
+          "location": "Close without interrupting treatment / outcomes_evidence"
+        }
+      ]
+    },
+    "independent": {
+      "response_sha256": "4f064a432788f8db4eb1215efc5dce1ff27b6c0fa644253ba2b82814ffeeff5f",
+      "comparisons": 33,
+      "open_instructions": [
+        {
+          "id": "needs-alone",
+          "outcome": "contradicted",
+          "candidate_quote": "**Assess local capacity.** Base priorities on need and on what the affected community and health services can already do. Involve people receiving assistance in planning and delivering it. [@ifrc-icrc-disaster-relief-code]"
+        },
+        {
+          "id": "triage-all-presentations",
+          "outcome": "contradicted",
+          "candidate_quote": "Triage urgent illness and injury on arrival, while establishing a route for lower-acuity patients and continuing care."
+        },
+        {
+          "id": "pretransfer-preparation-and-documentation",
+          "outcome": "contradicted",
+          "candidate_quote": "Integrate into the local referral network. Agree on the destination, transport, communication, clinical handover and transfer documentation with the receiving service. [@who-emt-2021-field-standards] A destination name on the radio does not confirm a bed, transport or the necessary staff. Before sending a patient, communicate the working diagnosis, urgency, treatment, change in condition and support required on the journey. Agree who is accepting the patient and relay whether an accompanying person, medicine or device is essential."
+        },
+        {
+          "id": "transfer-consent",
+          "outcome": "contradicted",
+          "candidate_quote": "Explain the transfer to the patient or family and seek consent."
+        },
+        {
+          "id": "responsibility-until-handover",
+          "outcome": "contradicted",
+          "candidate_quote": "Agree who is accepting the patient and relay whether an accompanying person, medicine or device is essential. Explain the transfer to the patient or family and seek consent. If the route closes, keep responsibility for care clear while another destination or means of transport is arranged."
+        },
+        {
+          "id": "procedural-informed-consent",
+          "outcome": "contradicted",
+          "candidate_quote": "Seek informed consent for medical procedures unless this is plainly impossible. Keep participants’ information confidential and protect the dignity of people represented in communications."
+        },
+        {
+          "id": "activity-reporting",
+          "outcome": "contradicted",
+          "candidate_quote": "Protect patient confidentiality and offer a record of care to each patient. Report activity to local health authorities using national forms or the agreed minimum data set when national forms are unavailable."
+        },
+        {
+          "id": "surveillance-and-alerting",
+          "outcome": "contradicted",
+          "candidate_quote": "Use regular clinical activity reporting and surveillance to inform the affected health authority. Each patient should receive a treatment record and a referral for follow-up when needed. [@who-emt-2021-field-standards] A rise in presentations from one shelter is a reason to alert the designated local surveillance service, which can compare sites and investigate. It does not by itself establish an outbreak."
+        },
+        {
+          "id": "field-research-approval",
+          "outcome": "contradicted",
+          "candidate_quote": "Do not conduct research without appropriate patient consent and ethical approval from the national authorities. Clinical and public-health reporting has different purposes."
+        },
+        {
+          "id": "isolation-and-notification",
+          "outcome": "unresolved",
+          "candidate_quote": "Isolation and notification of an ill patient should fit the health authority’s plan."
+        },
+        {
+          "id": "incident-and-complaint-reporting",
+          "outcome": "contradicted",
+          "candidate_quote": "Maintain a route for reporting adverse events and for correcting problems identified by patients, community representatives or staff. Accountability includes telling those who raised a concern what action was possible. [@who-emt-2021-field-standards] [@ifrc-icrc-disaster-relief-code]"
+        },
+        {
+          "id": "demobilization-seven-day-rule",
+          "outcome": "contradicted",
+          "candidate_quote": "Plan demobilization as deployment is considered. Coordinate handover of services, supplies and equipment with local health authorities or their EMT coordination cell at least seven days before shutdown."
+        },
+        {
+          "id": "predeployment-disposition",
+          "outcome": "contradicted",
+          "candidate_quote": "Explain closure and alternative services to the community well in advance. Decide before deployment what will be returned, reused, donated or discarded, and manage waste safely."
+        }
+      ]
+    }
+  },
+  {
+    "revision": "v3",
+    "request": "441b289653ac7271f7858507f384564fcabc0c03e516e130264b4f07771b6f6a",
+    "manuscript_sha256": "12b1f58b483552e4f26894613dc0bda151391a567aec7ccd6d2c39a303703da5",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "7d937133e1ecc8009e42fa0cc765d22e0ca05d4615ef096a957bd40bf8ae65d7",
+      "comparisons": 79,
+      "verdict": "pass_with_revisions",
+      "findings": [
+        {
+          "issue_id": "DR-01",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "S06, ward staffing paragraph and H32"
+        },
+        {
+          "issue_id": "DR-02",
+          "severity": "minor",
+          "finding_class": "citation_misattribution",
+          "location": "S10, second paragraph and packet H10"
+        }
+      ]
+    },
+    "independent": {
+      "response_sha256": "82c68e5f459fb1fe356b81d3297b905d1b81efbb209246c16a608d1909256b39",
+      "comparisons": 78,
+      "open_instructions": [
+        {
+          "id": "outbreak-decision",
+          "outcome": "contradicted",
+          "candidate_quote": "A rise in presentations from a shelter is a signal to relay through the designated system. The public health authority assesses it against local alert criteria and other sites' findings before determining whether an outbreak exists."
+        },
+        {
+          "id": "advance-exit-planning",
+          "outcome": "contradicted",
+          "candidate_quote": "For optimal care, WHO recommends planning before deployment for items that may be returned, reused, donated or discarded, and explaining alternative services to the community well before closure."
+        }
+      ]
+    }
+  },
+  {
+    "revision": "v4",
+    "request": "90ece8eb05afc32efbc06a9017a719d27fee7ebc9a50e002e9ac9d5712b59716",
+    "manuscript_sha256": "2b24856edbe1b3141e4dc516866845689535e5d8eff85926b34017c0b05664a5",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "c21a65ba68ca5d7e81090e7d00b42cfc935f01cd051d6008dcdd9775ce650ec7",
+      "comparisons": 58,
+      "verdict": "pass",
+      "findings": []
+    },
+    "independent": {
+      "response_sha256": "f0a85ca9bcbfa37e810312a1fe8f4fa37eae335edf1a4fb7a3515671cd1ffdad",
+      "comparisons": 70,
+      "open_instructions": [
+        {
+          "id": "receiving-clinician",
+          "outcome": "contradicted",
+          "candidate_quote": "Confirm the receiving clinician, service and capacity."
+        }
+      ]
+    }
+  },
+  {
+    "revision": "v5",
+    "request": "279b62c4ee02ebcdf5de323f6963ba28659e5a774086b71342e9727c4961f1e0",
+    "manuscript_sha256": "9a13b16a11dea4bc2290b7520d7d933863d475d71731ae3d3ed68b6329b574c9",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "5487e68ea9f9e61d1a424044fac04fc918e6eade8408e61b1f60448c70163490",
+      "comparisons": 84,
+      "verdict": "pass",
+      "findings": []
+    },
+    "independent": {
+      "response_sha256": "63bb5df5c6bb91d9fb8d34a005f2cb32db9c671f9bbf2ec1dab383a8721d792e",
+      "comparisons": 68,
+      "open_instructions": [
+        {
+          "id": "supply-monitoring",
+          "outcome": "contradicted",
+          "candidate_quote": "Keep an inventory in both paper and electronic form, track consumption, protect supplies from heat and moisture, monitor the cold chain during transport and arrange a reliable oxygen supply."
+        },
+        {
+          "id": "instrument-processing-interruption",
+          "outcome": "contradicted",
+          "candidate_quote": "For example, if clean instrument processing fails during a shift, the clinical lead should identify which procedures can still be delivered safely, suspend those that depend on sterile instruments and alert the coordination cell and referring clinics immediately. Arrange continuing care at the site or a safe alternative for patients already there. When essential conditions change again, the clinical and operational leads reassess capacity with the health authority before offering the service again. [@who-emt-2021-field-standards]"
+        }
+      ]
+    }
+  },
+  {
+    "revision": "v6",
+    "request": "a3e85ae1d8e1a466ab69034b87b7d91ed401ea5beca6c432f0b4e99eab066f5b",
+    "manuscript_sha256": "bbaef15726956fe05fa9efce5900131918774d754ba626befbfcf9ea7fa7360b",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "5c5468ef27edb0684ecc94a458abb4a22ae184d74518e7bd8c65f79d16b59389",
+      "comparisons": 72,
+      "verdict": "pass",
+      "findings": []
+    },
+    "independent": {
+      "response_sha256": "370430215c41daa94198871c60425504fdcfd8593083b1260e37801c3b1e2303",
+      "comparisons": 78,
+      "open_instructions": [
+        {
+          "id": "wider-needs-reporting",
+          "outcome": "contradicted",
+          "candidate_quote": "Report unmet water, sanitation and other public health needs to the authority and coordinate with the agencies able to address them. [@who-emt-2021-field-standards] [@ifrc-icrc-disaster-relief-code]"
+        },
+        {
+          "id": "restart-after-processing-failure",
+          "outcome": "contradicted",
+          "candidate_quote": "When essential conditions change again, the clinical and operational leads reassess capacity with the health authority before offering the service again. [@who-emt-2021-field-standards]"
+        }
+      ]
+    }
+  },
+  {
+    "revision": "v7",
+    "request": "e857001dfbabe6d25c95e3a3ffd864ecd9229c05501aa237115d05bdbcf2c351",
+    "manuscript_sha256": "c6daee2c4d2d365a9a521cf128302236b33dd29063cb95ecba413f2398030ad9",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "0e32dad041a59628d41f1c103f2cbeec9895d9dbda90101bf78c94689a53d900",
+      "comparisons": 78,
+      "verdict": "pass",
+      "findings": []
+    },
+    "independent": {
+      "response_sha256": "a6c83c1a64d7fc25da4d672e1748b060d1cdb3d532294ade267aa522cb91e68a",
+      "comparisons": 81,
+      "open_instructions": []
+    }
+  },
+  {
+    "revision": "v8",
+    "request": "4bf15735b09780476e823577fd5275bafb1e9e75f4468294699ba91448f69aac",
+    "manuscript_sha256": "eb6ae36af0a72f6a9b8dd76103d0a18d2841ba534e624cf751dccc2315d411bb",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "5cabd722b6f4f0aa4723753c4a1e2a8315da393b14a4ae7da8465833406453c4",
+      "comparisons": 89,
+      "verdict": "pass",
+      "findings": []
+    },
+    "independent": {
+      "response_sha256": "eb4a6cb616b772364a729e3805d20b50ff4af57668b63274af93497c779c068d",
+      "comparisons": 69,
+      "open_instructions": [
+        {
+          "id": "outcome-evidence-limit",
+          "outcome": "unresolved",
+          "candidate_quote": "WHO's EMT standards and the humanitarian Code describe how a response should operate. Neither gives comparative patient-outcome estimates for deploying a mobile versus a fixed team, choosing a transport mode or timing closure. A count of consultations can describe workload. Even a count of completed transfers cannot tell the district how survival or disability would have differed with another feasible response. [@who-emt-2021-field-standards] [@ifrc-icrc-disaster-relief-code]"
+        }
+      ]
+    }
+  },
+  {
+    "revision": "v9",
+    "request": "f8881217807e1e6ec3d942d3f29804fb940c56b9b51a5113c3e97df7348f78c5",
+    "manuscript_sha256": "5bb08ab89d2def7a2d7f9b64fec657d1c1731776e9dacb62cd5bea0081261918",
+    "published_version": true,
+    "primary": {
+      "response_sha256": "111b2b7c8649bdcd34cdf236471fd9ab00b5c83d826f03948e41698919c680cd",
+      "comparisons": 89,
+      "verdict": "pass",
+      "findings": []
+    },
+    "independent": {
+      "response_sha256": "5ee9331e3f93b153b2650d47435af76121d3773b74c631e9b83c019f0f19d575",
+      "comparisons": 80,
+      "open_instructions": []
+    }
+  }
+]

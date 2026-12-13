@@ -1,0 +1,21 @@
+{
+  "cost_usd": 0,
+  "criteria_evaluation": null,
+  "critical_errors": [],
+  "deterministic_overrides": [],
+  "guideline_currency_verified": true,
+  "issues": [],
+  "major_errors": [],
+  "minor_errors": [],
+  "model": "session reviewer",
+  "numeric_claims_verified": true,
+  "provider": "codex-session",
+  "publication_allowed": false,
+  "references_verified": true,
+  "request": "f8881217807e1e6ec3d942d3f29804fb940c56b9b51a5113c3e97df7348f78c5",
+  "response_sha256": "111b2b7c8649bdcd34cdf236471fd9ab00b5c83d826f03948e41698919c680cd",
+  "reviewer": "e9fceb65cb6e484fa8e77e69c067536d",
+  "topic_id": "disaster-response",
+  "verdict": "pass",
+  "verification_matrix": null
+}

@@ -1,0 +1,15 @@
+{
+  "binding_kind": "direct_evaluation",
+  "candidate_bytes_sha256": "5bb08ab89d2def7a2d7f9b64fec657d1c1731776e9dacb62cd5bea0081261918",
+  "candidate_identity_sha256": "7fa11cc616656b48dc73991f95e0f9d96bdf8d38739bb734ca2a72cb52012a90",
+  "evaluation_input_sha256": "494427ed726977ab77a1b3aa95cca8a0fb6d0417ca7fc4a3f44c1794b4da4157",
+  "evaluation_run": "codex-local/f8881217807e1e6ec3d942d3f29804fb940c56b9b51a5113c3e97df7348f78c5/111b2b7c8649bdcd34cdf236471fd9ab00b5c83d826f03948e41698919c680cd/5ee9331e3f93b153b2650d47435af76121d3773b74c631e9b83c019f0f19d575",
+  "evidence_packet_sha256": "1f1a5a1165fa589fb66ccc5eb9254839deacbed9f42ea3bcd50ec3a9d808b77c",
+  "record": "verification pair binding",
+  "schema_version": 2,
+  "source_binding_sha256": null,
+  "source_verification_sha256": null,
+  "topic_id": "disaster-response",
+  "verification_context_id": null,
+  "verification_sha256": "12e04f26804bc4a32388ffadf4ad4e2df3069e19086587bbde58577d939c42ec"
+}

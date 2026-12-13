@@ -229,6 +229,95 @@
     "whole_chapter_comparisons": 31,
     "independent_comparisons": 27
   },
+  "disaster-response": {
+    "status": "needs_physician_review",
+    "manuscript_sha256": "5bb08ab89d2def7a2d7f9b64fec657d1c1731776e9dacb62cd5bea0081261918",
+    "request": "f8881217807e1e6ec3d942d3f29804fb940c56b9b51a5113c3e97df7348f78c5",
+    "reading": "145c9f41b58496bc15787b576396f8563412333e2c16a90c1428eb49a02fbef9",
+    "packet_sha256": "1f1a5a1165fa589fb66ccc5eb9254839deacbed9f42ea3bcd50ec3a9d808b77c",
+    "comparisons_sha256": "94cae1eded5ffaecb7e683ad7fea937b0852adc797a3c08e0e6d2ebe60f72afa",
+    "eligibility_sha256": "ac47adcc56438c7198c8dc3129bdd78491dc11d88571cda8dc9edc04d591c6fe",
+    "whole_chapter_comparisons": 89,
+    "independent_comparisons": 80,
+    "workflow": "codex-clinical-review-v3",
+    "physician_questions": [
+      {
+        "question": "Which emergency pathway applies if obtaining a signature would delay necessary transfer?",
+        "decision_owner": "Responsible senior clinician under the host emergency-consent protocol",
+        "interim_action_quote": "For incapacity without a surrogate, stabilize and\n        consult the senior clinician now under host rules."
+      },
+      {
+        "question": "Under the host’s emergency protocol, who can authorize transfer of this patient and what documentation is required?",
+        "decision_owner": "Responsible senior clinician using the host emergency-consent protocol",
+        "interim_action_quote": "For incapacity without a surrogate, stabilize and consult the senior clinician now under host rules."
+      },
+      {
+        "question": "Does this presentation meet the host definition for isolation, urgent notification or specialized referral?",
+        "decision_owner": "Host surveillance and infection-control leads with the treating clinician",
+        "interim_action_quote": "Contact them promptly if the criteria or route are unclear while continuing necessary care."
+      },
+      {
+        "question": "Can this team and escort sustain the airway on the available route, or is additional support needed before departure?",
+        "decision_owner": "Sending clinician and referral service with the transport team",
+        "interim_action_quote": "A threatened airway at a mobile clinic warrants immediate support within competence and an urgent call for a team that can manage the airway during transfer and at the destination."
+      },
+      {
+        "question": "Under the host emergency-consent protocol, can this time-critical transfer proceed without a signature, and who records the decision?",
+        "decision_owner": "Responsible senior clinician applying the host emergency-consent protocol",
+        "interim_action_quote": "If a patient is unconscious and no authorized relative can be reached, continue urgent stabilization and escalate at once to the responsible senior clinician under the host emergency-consent protocol."
+      },
+      {
+        "question": "After the failure, which procedures are safe now and what verification and host review are needed to resume the others?",
+        "decision_owner": "Clinical lead with the host authority designated by the applicable protocol",
+        "interim_action_quote": "Arrange continuing care at the site or a safe alternative for patients already there."
+      },
+      {
+        "question": "Given the current threat, which patients and services must relocate now, with what receiving and escort arrangements?",
+        "decision_owner": "Designated incident authority and team leads with the local health authority",
+        "interim_action_quote": "If a threat makes continued care unsafe sooner, activate the safety plan and contact the health authority immediately."
+      },
+      {
+        "decision_owner": "Responsible senior clinician working under the host emergency-consent protocol",
+        "interim_action_quote": "For incapacity without a surrogate, stabilize and consult the senior clinician now under host rules.",
+        "question": "Who can authorize this urgent transfer under the applicable host protocol when no surrogate is available?"
+      },
+      {
+        "decision_owner": "Host surveillance and infection-control leads, with the treating clinician",
+        "interim_action_quote": "Contact them promptly if the criteria or route are unclear while continuing necessary care.",
+        "question": "Does this presentation meet the host case definition for isolation, immediate notification or specialized referral?"
+      },
+      {
+        "decision_owner": "Sending clinician and referral service",
+        "interim_action_quote": "A threatened airway at a mobile clinic warrants immediate support within competence and an urgent call for a team that can manage the airway during transfer and at the destination.",
+        "question": "Can this airway be sustained during the proposed journey, or is additional skilled support needed before departure?"
+      },
+      {
+        "decision_owner": "Transport operator for operational feasibility, with the sending and transport clinicians for patient requirements",
+        "interim_action_quote": "For each journey, check with the transport service what the crew can monitor or treat, which supplies and equipment can accompany the patient, and which conditions would prevent departure.",
+        "question": "Can this crew and vehicle safely provide the monitoring and interventions the patient needs on this route?"
+      },
+      {
+        "decision_owner": "Responsible senior clinician under the host emergency-consent protocol",
+        "interim_action_quote": "If a patient is unconscious and no authorized relative can be reached, continue urgent stabilization and escalate at once to the responsible senior clinician under the host emergency-consent protocol. Document capacity, efforts to reach an authorized decision-maker, urgency and the decision.",
+        "question": "Under the applicable emergency-consent law and protocol, who can authorize transfer now and how should that decision be recorded?"
+      },
+      {
+        "decision_owner": "Public health authority responsible for the local early-warning system",
+        "interim_action_quote": "A rise in presentations from a shelter is a signal to relay through the designated system.",
+        "question": "Does the shelter signal meet the local threshold for immediate public health investigation or action?"
+      },
+      {
+        "decision_owner": "Site clinical lead working under host infection-control and service authorization requirements",
+        "interim_action_quote": "If instrument processing fails during a shift, the clinical lead should identify which procedures can still be delivered safely, suspend those for which sterility or another essential safety condition cannot be assured and alert the coordination cell and referring clinics immediately. An intact sterile single-use kit may allow a procedure to continue safely. Arrange continuing care at the site or a safe alternative for patients already there.",
+        "question": "Which procedures remain safe with available sterile stock, and what verification or host review is required before resuming the affected procedures?"
+      },
+      {
+        "decision_owner": "Designated incident authority with the team clinical and operational leads",
+        "interim_action_quote": "If a threat makes continued care unsafe sooner, activate the safety plan and contact the health authority immediately. The team leads and authority must decide which services can safely continue, where patients will go and how they will be accompanied and handed over. Ask the designated incident authority to resolve urgent relocation or closure under its plan while the team maintains continuity.",
+        "question": "Which services can continue safely, and where and how should patients be relocated if the site must close early?"
+      }
+    ]
+  },
   "diving-dcs": {
     "status": "original_publication",
     "manuscript_sha256": "90cfc09e994a8ce7aba852b8c90a830c558b03edbce0a260d5383619c0095fa7",
