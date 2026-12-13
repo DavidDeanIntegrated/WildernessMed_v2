@@ -121,7 +121,7 @@ def prepare(paths, args):
         with TemporaryDirectory() as temp:
             frozen = Path(temp) / "evidence.json"
             frozen.write_bytes(packet_bytes)
-            assembled, _, _, _ = relevant_corpus(paths, cfg, curr, args.topic, frozen)
+            assembled, _, _, _ = relevant_corpus(paths, cfg, curr, args.topic, frozen, complete_packet=True)
         if assembled.diagnostics.failures:
             raise ValueError("Evidence assembly: " + " | ".join(assembled.diagnostics.failures))
         corpus = assembled.text

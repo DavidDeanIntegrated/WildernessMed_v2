@@ -336,6 +336,7 @@ def plan_corpus(
     tier3_order: Sequence[str] | None = None,
     derived: Mapping[str, str] | None = None,
     pinned: Sequence[Mapping] | None = None,
+    *, complete_packet: bool = False,
 ) -> RelevantCorpus:
     """Deterministic plan + rendering. Pure: same inputs, same bytes.
 
@@ -347,6 +348,17 @@ def plan_corpus(
     corpus plan, is a FAILURE, never a silent drop."""
     cfg = cfg or CorpusPolicyConfig()
     derived = derived or {}
+    packet_ids = {s.source_id for s in packet.sources}
+    if complete_packet:
+        # File-based review can search the entire extraction. Retrieval priority
+        # is separate from the clinical evidence grades recorded in the packet.
+        tiers = dict(tiers)
+        for sid in packet_ids:
+            if tiers.get(sid) is not Tier.TIER1:
+                tiers[sid] = Tier.TIER2
+        limit = max((len(texts.get(s) or "") for s, t in tiers.items() if t is not Tier.TIER3), default=0)
+        cfg = cfg.model_copy(update={"per_source_cap": max(limit, cfg.per_source_cap),
+                                     "tier1_cap": max(limit, cfg.tier1_cap)})
     req = required_passages(artifact, texts, cfg.merge_gap, cfg.min_grade)
     pin_failures: list[str] = []
     for pin in pinned or ():
@@ -401,6 +413,13 @@ def plan_corpus(
     # Tier-2 minimum (excerpt-only) is reserved for everyone before tier 1
     # is sized: a required passage outranks a guideline's uncited tail.
     minimum: dict[str, int] = {sid: size_of(sid, Representation.EXCERPT_ONLY) + SEP for sid in t2}
+    if complete_packet:
+        # Reserve whole blocks including titles, derived table indexes and separators.
+        # The original total allowance is still available for background leads.
+        minimum = {sid: size_of(sid, Representation.FULL) + SEP for sid in t2}
+        budget = cfg.total_cap + sum(minimum.values()) + sum(size_of(s, Representation.FULL) + SEP for s in t1)
+        cfg = cfg.model_copy(update={"total_cap": budget})
+        diag.total_budget = budget
     reserve = sum(minimum.values())
     # Pass 1: tier-1 full where it fits; a tier-1 source larger than the
     # tier-1 limit, or one whose full text would push required tier-2
@@ -504,6 +523,10 @@ def plan_corpus(
         plan[sid] = PlannedSource(source_id=sid, tier=Tier.TIER3, representation=Representation.LEAD, chars=len(block),
                                   full_chars=len(texts[sid] or ""), truncated=len(block) < len(texts[sid] or ""))
 
+    if complete_packet:
+        for sid in sorted(packet_ids):
+            if not (texts.get(sid) or "").strip() or plan[sid].representation is not Representation.FULL:
+                diag.failures.append(f"{sid}: missing complete local extraction for packet source")
     order = [*t1, *t2, *t3]
     text = "\n\n".join(blocks[s] for s in order if s in blocks)
     for p in plan.values():

@@ -108,7 +108,7 @@ def pinned_passages(paths: RepoPaths, topic_id: str) -> list[dict]:
 
 
 def relevant_corpus(paths: RepoPaths, cfg, cur, topic_id: str, packet_file: Path | None = None,
-                     extra_pins: list[dict] | None = None):
+                     extra_pins: list[dict] | None = None, *, complete_packet: bool = False):
     """The Phase 4 relevance-aware corpus for a topic's packet (offline).
 
     Returns (RelevantCorpus, packet, artifact, texts). Tier 1 = current
@@ -160,6 +160,7 @@ def relevant_corpus(paths: RepoPaths, cfg, cur, topic_id: str, packet_file: Path
     corpus = plan_corpus(
         packet, art, texts, titles, tiers, policy, tier3_order=order,
         derived=load_derived_indexes(store, ids),
+        complete_packet=complete_packet,
         pinned=[*pinned_passages(paths, topic_id), *(extra_pins or [])],
     )
     return corpus, packet, art, texts

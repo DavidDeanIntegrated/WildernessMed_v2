@@ -226,3 +226,29 @@ def test_supported_uncertainty_is_distinct_from_an_open_instruction():
             validate_physician_note(dict(row, outcome=outcome), candidate)
     with pytest.raises(ValueError):
         validate_physician_note(row, 'Wait here.')
+
+
+def test_local_packet_includes_uncited_late_pages_and_preserves_background_limits():
+    from types import SimpleNamespace as NS
+    from wmed.evidence.corpus_policy import CorpusPolicyConfig, Tier, plan_corpus
+
+    packet = NS(sources=[NS(source_id=s) for s in ("guide", "manual")],
+                claims=[], numeric_claims=[], mechanistic_claims=[])
+    artifact = NS(excerpts=[], mappings=[])
+    texts = {"guide": "a" * 500 + " Late table", "manual": "b" * 400 + " Regional annex",
+             "background": "c" * 400 + " Outside packet"}
+    tiers = {"guide": Tier.TIER1, "manual": Tier.TIER3, "background": Tier.TIER3}
+    cfg = CorpusPolicyConfig(per_source_cap=80, tier1_cap=100, total_cap=800, tier3_lead_chars=40)
+    args = (packet, artifact, texts, {}, tiers, cfg)
+    archived = plan_corpus(*args)
+    assert "Regional annex" not in archived.text
+    full = plan_corpus(*args, complete_packet=True, derived={"manual": "Table header index"})
+    assert not full.diagnostics.failures
+    assert texts["guide"] in full.text and texts["manual"] in full.text
+    assert "Table header index" in full.text and "Outside packet" not in full.text
+    assert tiers["manual"] is Tier.TIER3 and cfg.total_cap == 800
+    assert plan_corpus(*args).text == archived.text
+    stale = dict(source_id="manual", start=0, end=4, text="xxxx")
+    assert plan_corpus(*args, complete_packet=True, pinned=[stale]).diagnostics.failures
+    texts["manual"] = None
+    assert plan_corpus(*args, complete_packet=True).diagnostics.failures
