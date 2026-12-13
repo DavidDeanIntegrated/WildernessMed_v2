@@ -1,0 +1,2648 @@
+{
+  "request": "33543f908c81b6f7b34a7a03f522d2efc6e93e5f6f774a742b1af789c58de55f",
+  "reading": "db17e23c2daf0b30528706bbe5bbfcacf314675f38834f60e1457ba59ff04f27",
+  "primary_response_sha256": "bce5100c496bb28fd44b65044d7011dfae4243ea9d2d7e2c31c4de28380f8cdc",
+  "instruction_response_sha256": "556313341fb5eb50dac4d624037f97cc1868a57500e1b415b29120f4ecde5edf",
+  "writer": "Codex author for second edition marine-seafood-tox",
+  "primary_reader": "a1112234eef944d0933ef4ecad2a293e",
+  "independent_reader": "0e202fe8a80c4e0a8bc00c8400ed9339",
+  "frozen_file_sha256": {
+    "candidate.md": "403f5532905b021713026a58b91632b0b5600073b390534f2a306d00be2e2ce8",
+    "corpus.txt": "a9ec04c07eaed06c11cf2f7928454f7a7b7524fc58fde29147cb24c6088b45b3",
+    "input.md": "bddc056ad059f682734c1366ed522858b0ed045213c97b684f28fad45e412caa",
+    "instructions.md": "de43afcd4c0d99a7f591e05ea37588dbbedba705ba3f8838be978d7b3a54debd",
+    "packet.json": "ae624b72304065fd54fd4d7625fe80ba02e6721693f70c6d12f74ae917fbf41a",
+    "response-schema.json": "33014aec539dd53b86af397c0c8c48aec38449ea9bb06bc2b98dd289c0351c65",
+    "review.json": "2455019c1ded9195c0ae49be9d5501c2180eece584813e8f83d50bf62a6c83bd"
+  },
+  "sections_examined": [
+    "S01",
+    "S02",
+    "S03",
+    "S04",
+    "S05",
+    "S06",
+    "S07",
+    "S08",
+    "S09"
+  ],
+  "primary": [
+    {
+      "candidate_quote": "    diagnostic_clues:\n    - text: After a known or highly probable allergen, acute hives with persistent\n        vomiting can signal anaphylaxis. Acute hypotension or respiratory compromise\n        may be the sole finding.",
+      "outcome": "supported",
+      "reason": "WMS p. 79 reproduces the WAO criteria for a known or highly probable allergen. Hives plus persistent vomiting qualifies even with normal pressure, as does acute respiratory compromise without rash. E02 retains both pathways (M17).",
+      "section": "S01",
+      "challenge": "Does structured entry E02 recognize anaphylaxis with GI involvement or without hives?",
+      "sources": [
+        {
+          "source_id": "wms-anaphylaxis-2022-full",
+          "passage_sha256": "cf451882bd826fc4030ce8ac151a576f8278eb4a0759a99f5b7055c4107a5d9e"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: Use 1 mg/mL epinephrine IM, preferably in the anterolateral thigh. US\n        adults receive 0.3–0.5 mg, children 0.01 mg/kg up to the adult dose. Repeat\n        IM every 5–15 minutes for inadequate response.",
+      "outcome": "supported",
+      "reason": "E02 and M18/N08–11 match WMS Dosage pp. 82–84 and Table 7 with its adult maximum footnote. The adult range is US-specific. Repeat for inadequate response, with each pediatric dose capped individually.",
+      "section": "S01",
+      "challenge": "Does the structured IM order preserve the per-dose cap and reassessment interval?",
+      "sources": [
+        {
+          "source_id": "wms-anaphylaxis-2022-full",
+          "passage_sha256": "a876fbf78623b216f41dd2017e166e88425d7a3f27426b82b4aae3eec2c1ea67"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: After shellfish, tingling can precede paralysis. Recheck swallowing, strength\n        and breathing. Favor early transfer if monitoring or ventilation is unreliable.\n        Seek advice en route if reachable.",
+      "outcome": "supported",
+      "reason": "E06/M32 applies the FDA PSP description of time-sensitive ventilation. After mussels, reassess swallowing and breathing and favor early transfer if rescue capacity is poor. Contact can be made en route.",
+      "section": "S01",
+      "challenge": "Does the structured summary leave a symptomatic shellfish patient waiting for advice?",
+      "sources": [
+        {
+          "source_id": "fda-seafood-reporting",
+          "passage_sha256": "c0c73b086a78463af1655e51c82932192041f6db84bc99c2aeea4966b717c0e2"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: Suspect pufferfish poisoning even with oral tingling alone after fugu.\n        Admit all suspected cases for hospital observation and moderate or severe\n        cases to intensive care.",
+      "outcome": "supported",
+      "reason": "E06/M20 preserves CDC Yellow Book Pufferfish, Treatment. Oral paresthesia prompts suspicion and hospital observation even before weakness. Moderate or severe illness goes to intensive care.",
+      "section": "S01",
+      "challenge": "Could a structured summary user discharge a mildly affected fugu diner?",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-marine-toxins",
+          "passage_sha256": "120101b66e114b3ce240d198c71ed1a7b9c70d28d315e7cc0dc896bb0c8cbb49"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "**Meal history.** Record the seafood, source, co-diners and symptom sequence. Rapid flushing after shared fish suggests scombroid. [@cdc-yellow-book-marine-toxins] [@fda-seafood-reporting]",
+      "outcome": "supported",
+      "reason": "CDC Scombroid, Clinical presentation uses clustering as a clue. “Suggests” preserves assessment of each diner. M01 combines this with FDA exposure history and does not make the meal a prerequisite to resuscitation.",
+      "section": "S02",
+      "challenge": "Can a shared meal establish a single diagnosis for all diners?",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-marine-toxins",
+          "passage_sha256": "627a5f1b3148d4aea07a98e2d865bf5d66ea3f00489e6f1735ca7afdd5e721c0"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "**Suspected anaphylaxis.** After a known or highly probable allergen, acute hives with persistent vomiting can signal anaphylaxis. Acute hypotension or respiratory compromise may be the sole finding. [@wms-anaphylaxis-2022-full]",
+      "outcome": "supported",
+      "reason": "WMS p. 79 presents WAO criteria. The first scenario meets the mucocutaneous-plus-GI branch. In the same exposure setting isolated acute hypotension or severe bronchospasm meets the other branch. No requirement for both hives and shock.",
+      "section": "S02",
+      "challenge": "Could the card exclude hives with persistent vomiting, or isolated shock after a likely allergen?",
+      "sources": [
+        {
+          "source_id": "wms-anaphylaxis-2022-full",
+          "passage_sha256": "133070bd8c719e2dda98149796f73e362d5b1ab88bbae6b1209edd0716bc9613"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Give intramuscular (IM) epinephrine immediately for suspected anaphylaxis. Antihistamines must never delay it. [@wms-anaphylaxis-2022-full]",
+      "outcome": "supported",
+      "reason": "M03. WMS pp. 80–81, 86. Give IM epinephrine immediately. Skin improvement with an H1 agent does not treat shock or airway obstruction.",
+      "section": "S02",
+      "challenge": "Is it safe to trial an antihistamine first when anaphylaxis is suspected?",
+      "sources": [
+        {
+          "source_id": "wms-anaphylaxis-2022-full",
+          "passage_sha256": "cb2d0b43341eb28bf456841bf4a8c9951e77d7ccafbc67d55518b8821ee62fe6"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Use 1 mg/mL epinephrine IM, preferably in the anterolateral thigh. US adults receive 0.3–0.5 mg, children 0.01 mg/kg up to the adult dose. Repeat IM every 5–15 minutes for inadequate response. [@wms-anaphylaxis-2022-full]",
+      "outcome": "supported",
+      "reason": "WMS Table 7 (pharmacological treatments for anaphylaxis) pp. 82–84, pediatric maximum footnote, and Dosage recommendation 1B. The IM preparation is 1 mg/mL. A 20 kg child gets 0.2 mg measured IM. A 60 kg adolescent does not receive 0.6 mg. Reassess and repeat at 5–15 min for inadequate response. Preferred site is the anterolateral thigh. The IV regimen in the adjacent row is a separate indication.",
+      "section": "S02",
+      "challenge": "Independently test the concentration, site, adult and pediatric IM doses and repeat interval on the card.",
+      "sources": [
+        {
+          "source_id": "wms-anaphylaxis-2022-full",
+          "passage_sha256": "d17d680574169f4bfadd9cfdbabaa3840b90672a2a8d1fba7a15821d6338cd35"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "WMS generally advises evacuation after treated anaphylaxis, even after recovery. Individualize transport. Ideally observe where recurrence and cardiorespiratory deterioration can be treated. [@wms-anaphylaxis-2022-full]",
+      "outcome": "supported",
+      "reason": "M19. WMS Field protocols 2C generally favors evacuation even after recovery. Variation in route, timing and decision is appropriate. Observation ideally requires capacity to give further epinephrine and treat decompensation (pp. 87–88).",
+      "section": "S02",
+      "challenge": "Does the standalone card allow routine camp discharge after a response?",
+      "sources": [
+        {
+          "source_id": "wms-anaphylaxis-2022-full",
+          "passage_sha256": "3f6934714e2874a98fc5ae0e31964d8f56b8726f2a4903ad020b44d9dab9f205"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "**Stable scombroid.** An H1 antihistamine usually relieves symptoms in stable scombroid. [@cdc-yellow-book-marine-toxins] Respiratory compromise, hypotension or malignant arrhythmia can require hospitalization even if flushing improves. [@cdc-yellow-book-marine-toxins]",
+      "outcome": "supported",
+      "reason": "CDC Scombroid, Clinical presentation and Treatment. M04/M41 allow H1 relief in stable illness. Respiratory compromise, hypotension or malignant arrhythmia can require hospitalization regardless of skin response. The card separately directs urgent evacuation for these findings and IM epinephrine for suspected anaphylaxis.",
+      "section": "S02",
+      "challenge": "Can a fading rash justify observation at camp despite persistent hypotension?",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-marine-toxins",
+          "passage_sha256": "627a5f1b3148d4aea07a98e2d865bf5d66ea3f00489e6f1735ca7afdd5e721c0"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "**Reef fish and sensory symptoms.** Gastroenteritis with paresthesia after reef fish suggests ciguatera. Cold allodynia or temperature reversal may be absent. [@cdc-yellow-book-marine-toxins] Replace substantial gastrointestinal losses with IV fluid and electrolytes in ciguatera. Symptomatic bradycardia may require atropine. [@cdc-yellow-book-marine-toxins]",
+      "outcome": "supported",
+      "reason": "CDC Ciguatera, Clinical presentation and Treatment. M05/M06 recognize paresthesia after GI illness even with normal temperature perception. Give IV fluid/electrolytes for substantial losses. A low pulse with presyncope can warrant atropine. An asymptomatic slow pulse alone does not trigger it.",
+      "section": "S02",
+      "challenge": "Is cold reversal required, and which ciguatera findings warrant fluid or atropine?",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-marine-toxins",
+          "passage_sha256": "7347c0bbe6bb261821e10ff7b7ef45fae1dd5d3b178c20cc6870a6a6928bcc87"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "**Field triage after seafood.** Evacuate urgently for dysphagia, progressive weakness, respiratory distress, hypotension, dangerous arrhythmia, seizure or declining consciousness. Assist ventilation if breathing is inadequate. [@cdc-yellow-book-marine-toxins] [@fda-seafood-reporting] [@wms-anaphylaxis-2022-full]",
+      "outcome": "supported",
+      "reason": "M02 is the authors’ field application. FDA PSP describes fatal ventilatory delay. CDC lists bulbar weakness/respiratory failure in PSP and circulatory collapse in fugu. FDA ASP describes seizures/coma. The card activates urgent transport and assists inadequate breathing without waiting for hypotension or a confirmed toxin.",
+      "section": "S02",
+      "challenge": "Can the standalone card distinguish urgent rescue from simple oxygen administration?",
+      "sources": [
+        {
+          "source_id": "fda-seafood-reporting",
+          "passage_sha256": "c0c73b086a78463af1655e51c82932192041f6db84bc99c2aeea4966b717c0e2"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "**Shellfish and pufferfish disposition.** After shellfish, tingling can precede paralysis. Recheck swallowing, strength and breathing. Favor early transfer if monitoring or ventilation is unreliable. Seek advice en route if reachable. [@cdc-yellow-book-marine-toxins] [@fda-seafood-reporting]",
+      "outcome": "supported",
+      "reason": "M32. CDC PSP describes progression and dependence of survival on ventilation. No validated clock for isolated tingling appears. Reassess, favor transfer if reliable monitoring or ventilation is unavailable, and seek advice while moving. The preceding card entry makes progressive weakness or dysphagia an emergency.",
+      "section": "S02",
+      "challenge": "Is there an evidence-based wait time after shellfish tingling?",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-marine-toxins",
+          "passage_sha256": "79e373a0498009f8d1d07f62ae92b31397be69b1052fd287f8a96ea31bf17fea"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Suspect pufferfish poisoning even with oral tingling alone after fugu. Admit all suspected cases for hospital observation and moderate or severe cases to intensive care. [@cdc-yellow-book-marine-toxins]",
+      "outcome": "supported",
+      "reason": "M20. CDC Pufferfish, Treatment specifies hospital observation for all, ICU for moderate or severe. Changing only the exposure from mussels to fugu in a patient with isolated lip numbness changes disposition to admission.",
+      "section": "S02",
+      "challenge": "Does the card apply the shellfish observation discretion to fugu?",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-marine-toxins",
+          "passage_sha256": "51cdaa60f2c9bdf329013a0a477ffcc23a9d834d75aae902892e8b7b2f479048"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Consider two patients at a boat supper. After eating tuna, both diners flush. One has itching and a headache. The other has a known fish allergy, develops generalized hives and keeps vomiting. They may have shared an exposure and still need different treatment. Examine each patient as soon as symptoms are reported. Assess the airway, respiratory effort and circulation while someone else records the species or menu description, harvest or purchase site, storage history, meal time, first symptom and which diners ate each dish. Ask which symptoms came next and whether the patient has food allergy, asthma or cardiovascular disease. [@cdc-yellow-book-marine-toxins] [@wms-anaphylaxis-2022-full] [@fda-seafood-reporting]",
+      "outcome": "supported",
+      "reason": "WMS p. 80 prioritizes airway, breathing and circulation. A second person gathers species, source, storage, latency and other diners while the clinician examines each patient. FDA reporting history (Contact) and CDC clustering support these questions. Shared tuna does not exclude a simultaneous individual allergy.",
+      "section": "S03",
+      "challenge": "Does taking a meal history delay evaluation of the more seriously ill diner?",
+      "sources": [
+        {
+          "source_id": "wms-anaphylaxis-2022-full",
+          "passage_sha256": "0d5b7c8e9ed6421a7392e4e3a0246319efb42ff59c829390fe908e12be236dfa"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Listen to the patient speak. A hoarse voice with laryngeal swelling after a likely allergen raises concern for anaphylaxis. A voice that weakens as lip tingling spreads after clams can herald loss of bulbar and respiratory muscle function. Either patient may need help breathing. Give IM epinephrine when anaphylaxis is suspected. Prepare to assist ventilation when weakness advances. When the picture is still evolving, these preparations can proceed together. [@wms-anaphylaxis-2022-full] [@cdc-yellow-book-marine-toxins]",
+      "outcome": "supported",
+      "reason": "WMS p. 79 includes laryngeal involvement after a probable allergen. CDC PSP describes spreading paresthesias with dysphagia and paralysis. A hoarse patient with likely allergy receives IM epinephrine. With evolving bulbar weakness, prepare assisted ventilation. These actions can proceed together.",
+      "section": "S03",
+      "challenge": "Does a voice change require choosing between epinephrine and ventilatory preparation?",
+      "sources": [
+        {
+          "source_id": "wms-anaphylaxis-2022-full",
+          "passage_sha256": "10800fcaf3b28a6f509ddfa6698792b23eb70a1eb13765a1716a984703398844"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "The authors’ field triage approach is to activate rescue while stabilizing patients with bulbar, respiratory, circulatory or severe neurologic signs. Ask who can assist ventilation during the journey, how long that assistance can be sustained and where definitive respiratory support is available. Compare the time to effective care by each safe route. If the crew can sustain ventilation and a direct trip to the receiving hospital is fastest, go directly. A rendezvous or a stop at a nearer facility for stabilization and onward transfer can help when it brings needed support sooner. Recheck voice, swallowing, limb strength, alertness, breathing, pulse and blood pressure during transport. Report the trend and the time of ingestion at handoff. [@cdc-yellow-book-marine-toxins] [@wms-anaphylaxis-2022-full]",
+      "outcome": "supported",
+      "reason": "M02/M40. WMS Field protocols considers distance, skills and environment. CDC PSP relates outcome to ventilation. This is explicitly an authors’ transport synthesis. For the same failing patient, a crew that can sustain ventilation can go directly if fastest. If it cannot, obtain the earliest effective ventilatory support, including an intercept. Recheck and hand off trends.",
+      "section": "S03",
+      "challenge": "Is bypass or stopping at the nearest facility a fixed rule?",
+      "sources": [
+        {
+          "source_id": "wms-anaphylaxis-2022-full",
+          "passage_sha256": "a5c77be78c6bad91f0e38f682723b0301186b9b723c7b0973411993e7a816fa0"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Tuna, mackerel and mahi-mahi have histidine-rich flesh. Bacteria can convert it to histamine and other scombrotoxins before inadequately chilled fish reach the galley. The fish usually look, smell and taste normal, although an affected portion sometimes tastes sharp or peppery. Sunburn-like flushing, itching, headache, palpitations, cramps and diarrhea soon after the meal fit scombroid, especially in a cluster. Scombroid usually begins 10–60 minutes after ingestion. The first symptoms of ciguatera usually appear in 3–6 hours but can be delayed up to 30 hours. [@cdc-yellow-book-marine-toxins] One unaffected companion cannot exclude poisoning, and a second patient with flushing cannot exclude anaphylaxis in the first. [@cdc-yellow-book-marine-toxins] [@wms-anaphylaxis-2022-full]",
+      "outcome": "supported",
+      "reason": "CDC Scombroid, Table 3.8.1 and Clinical presentation/Prevention. M16/N04. Inadequate chilling permits bacterial histamine formation. Normal-looking fish and a well companion do not exclude it. The typical 10–60 min runs from ingestion, and clustering raises suspicion without overriding a co-diner’s allergy findings.",
+      "section": "S04",
+      "challenge": "Can food appearance or the usual latency safely exclude scombroid?",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-marine-toxins",
+          "passage_sha256": "7dd0c0e022ca5e597953b94343a9a0f8751adfa825f6ca61bf83bd2c56bff298"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "The first symptoms of ciguatera usually appear in 3–6 hours but can be delayed up to 30 hours. [@cdc-yellow-book-marine-toxins]",
+      "outcome": "supported",
+      "reason": "CDC Ciguatera, Clinical presentation. N05–06: 3–6 h usual first symptoms, possible delay to 30 h after eating. Table 3.8.1 separately times GI and neurologic manifestations. Neither six nor thirty hours is a field discharge threshold.",
+      "section": "S04",
+      "challenge": "Does the first-symptom interval contradict the organ-specific table?",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-marine-toxins",
+          "passage_sha256": "ee114b8c87283f0aa8118bb6a926f4e9eab3354864adc5e8c3b3d1376ffa9cae"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "**Recognizing anaphylaxis.** The Wilderness Medical Society (WMS) describes the World Allergy Organization criteria in the setting of a known or highly probable allergen. Sudden skin or mucosal involvement accompanied by respiratory compromise, hypotension or persistent gastrointestinal symptoms fits the syndrome. Acute respiratory compromise, including severe bronchospasm or laryngeal involvement, or acute hypotension can also identify anaphylaxis without skin findings. In the boat example, give the diner with hives and persistent vomiting IM epinephrine now even if blood pressure and breathing are normal. A diner already wheezing from anaphylaxis at first examination also needs immediate treatment.",
+      "outcome": "supported",
+      "reason": "M17/M03. WMS pp. 79–81 reproduces WAO diagnostic branches and recommends epinephrine as primary treatment (1A). For a probable food allergen, both examples warrant IM epinephrine without waiting for a second organ system in severe bronchospasm or for shock in the multisystem case.",
+      "section": "S04",
+      "challenge": "Would either a normotensive vomiting diner with hives or a wheezing diner without hives lose immediate treatment?",
+      "sources": [
+        {
+          "source_id": "wms-anaphylaxis-2022-full",
+          "passage_sha256": "133070bd8c719e2dda98149796f73e362d5b1ab88bbae6b1209edd0716bc9613"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Do not induce vomiting to remove a food allergen. If cooking is still putting the food allergen into the air, stop cooking that food and move the patient away when feasible. [@wms-anaphylaxis-2022-full] If someone is steaming shellfish, a second rescuer can shut off the heat while the first gives IM epinephrine. [@wms-anaphylaxis-2022-full]",
+      "outcome": "supported",
+      "reason": "M46. WMS p. 80 specifically says to cease cooking the aerosolized food and distance the patient if feasible. It cautions against inducing vomiting. The p. 81 graded separation recommendation is broader. Stopping steaming shellfish while the other rescuer gives epinephrine implements the source. After ingestion without aerosol, treat immediately without emesis.",
+      "section": "S04",
+      "challenge": "Does the advice on steam and emesis come from WMS, and can exposure control delay epinephrine?",
+      "sources": [
+        {
+          "source_id": "wms-anaphylaxis-2022-full",
+          "passage_sha256": "888b6aa7901957145637bf9e3d3d69604dec66e4d65b89c2b15354f1d860572e"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "**Delivering epinephrine.** Use 1 mg/mL epinephrine IM, preferably in the anterolateral thigh. US adults receive 0.3–0.5 mg, children 0.01 mg/kg up to the adult dose. Repeat IM every 5–15 minutes for inadequate response. [@wms-anaphylaxis-2022-full]",
+      "outcome": "supported",
+      "reason": "M18/N08–11. WMS Dosage p. 82 explicitly couples standard IM dose with 1 mg/mL. The opening stock list repeats 1 mg/mL despite different dilution ratios. The IM line, Table 7, its pediatric footnote and p. 84 repeat recommendation independently identify the intended order. The duplicate in the stock list cannot establish IV preparation instructions.",
+      "section": "S04",
+      "challenge": "Is the prescribed IM preparation established despite the extraction of two stock concentrations?",
+      "sources": [
+        {
+          "source_id": "wms-anaphylaxis-2022-full",
+          "passage_sha256": "4921b20c3485f5d59b4235c8a04a0837a2976ca7f6a17f464a03cbd31ec3306a"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "The deltoid is an acceptable IM site if the thigh is inaccessible. Use an appropriate autoinjector or, with the training and supplies to measure the dose accurately, a syringe. Stabilize a young child's leg during injection. Check the strength on the ampule before drawing up an IM dose.",
+      "outcome": "supported",
+      "reason": "WMS Routes pp. 81–82 permits deltoid IM if thigh inaccessible. Delivery-device recommendations depend on training and safety, including calculation and ampule strength checks. Complications pp. 84–85 advises holding a child’s limb still. No need to await a preferred autoinjector or expose an injured thigh before treating.",
+      "section": "S04",
+      "challenge": "Can a rescuer use an alternative site or a measured dose?",
+      "sources": [
+        {
+          "source_id": "wms-anaphylaxis-2022-full",
+          "passage_sha256": "60c7a108a189f4804f1d6d5687ec84eb877c5434dd2239ebab26e3d4377b54f3"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "WMS accepts a 0.15 mg epinephrine autoinjector for children weighing 7.5–25 kg. It describes no cumulative IM maximum for children or adults treated for anaphylaxis. [@wms-anaphylaxis-2022-full] For a child outside the 7.5–25 kg range, use the appropriate device instructions or a trained provider’s measured weight-based IM dose. A poor response calls for additional rescue resources as IM dosing continues.",
+      "outcome": "supported",
+      "reason": "M43/N29–30. WMS Dosage p. 84 gives 7.5 through 25 kg as an accepted 0.15 mg EAI example, inclusive at both ends. A measured dose at 25 kg is 0.25 mg. Outside the example the draft points to the applicable device or trained weight-based dosing. No cumulative maximum for children or adults. Each IM dose still has a cap, repeat interval and indication. Seek rescue with inadequate response.",
+      "section": "S04",
+      "challenge": "Is 0.15 mg a WMS accepted fixed dose or a universal product label or cumulative ceiling?",
+      "sources": [
+        {
+          "source_id": "wms-anaphylaxis-2022-full",
+          "passage_sha256": "a876fbf78623b216f41dd2017e166e88425d7a3f27426b82b4aae3eec2c1ea67"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Older patients with cardiac disease and young children with narrow airways may tolerate the reaction poorly. There is no absolute contraindication to epinephrine for anaphylaxis. IV administration adds risk and generally requires advanced expertise and monitoring. [@wms-anaphylaxis-2022-full]",
+      "outcome": "supported",
+      "reason": "M42. WMS pp. 80, 85 notes greater vulnerability in cardiac disease and narrower pediatric airways. There is no absolute contraindication. IV adds overdose and arrhythmia risks and generally needs advanced expertise and monitoring (1C).",
+      "section": "S04",
+      "challenge": "Could age or cardiovascular disease lead to withholding IM epinephrine or giving IV in camp?",
+      "sources": [
+        {
+          "source_id": "wms-anaphylaxis-2022-full",
+          "passage_sha256": "e4b51c9bcae0886b83792a8ab61c7d9cd95365a6180dec20b400c62498df48a6"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "**After the first dose.** Reassess breathing, blood pressure, pulse, alertness and response to epinephrine. For refractory anaphylaxis, give oxygen for hypoxia when available. For hypotension after epinephrine, IV crystalloid may be given with additional IM epinephrine. Persistent shock or hypoxia requires critical care. [@wms-anaphylaxis-2022-full]",
+      "outcome": "supported",
+      "reason": "M33. WMS Refractory anaphylaxis p. 87 supports oxygen when available for hypoxia, fluid for hypotension, and critical care for persistent shock or hypoxia. Its graded recommendation allows IV crystalloid with additional IM epinephrine. A hypoxic patient needs respiratory support immediately, and fluid is not an alternative to indicated epinephrine.",
+      "section": "S04",
+      "challenge": "Which residual findings after IM treatment trigger oxygen, fluid and critical care?",
+      "sources": [
+        {
+          "source_id": "wms-anaphylaxis-2022-full",
+          "passage_sha256": "4ddf8ef639d0a30b2451decf7456337c993ea81d4df9cd35ebf5902d74ded85b"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "WMS allows an inhaled beta agonist for wheezing, especially with asthma. For patients with asthma and anaphylaxis affecting breathing, WMS recommends corticosteroids as an adjunct. [@wms-anaphylaxis-2022-full] Use the applicable anaphylaxis or asthma protocol after the first IM dose. Steroid benefit in anaphylaxis overall is uncertain and onset takes hours. Neither adjunct should delay repeat IM epinephrine for an inadequate response, respiratory support or evacuation.",
+      "outcome": "supported",
+      "reason": "M45. WMS p. 86, Inhaled β Agonists (1C) and Table 7: may add for wheezing, especially with asthma. History of asthma is not required. Give IM epinephrine first and repeat for inadequate response. No requirement to wait for new wheeze after that dose.",
+      "section": "S04",
+      "challenge": "Is an inhaled beta agonist a substitute for repeat IM treatment or restricted to asthma?",
+      "sources": [
+        {
+          "source_id": "wms-anaphylaxis-2022-full",
+          "passage_sha256": "d8402379d9dd7addd3fdb4e5748742b75cca743a575467cdc864109f04fe0581"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "WMS allows an inhaled beta agonist for wheezing, especially with asthma. For patients with asthma and anaphylaxis affecting breathing, WMS recommends corticosteroids as an adjunct. [@wms-anaphylaxis-2022-full] Use the applicable anaphylaxis or asthma protocol after the first IM dose. Steroid benefit in anaphylaxis overall is uncertain and onset takes hours. Neither adjunct should delay repeat IM epinephrine for an inadequate response, respiratory support or evacuation.",
+      "outcome": "supported",
+      "reason": "M45. WMS p. 86 recommends adjunct corticosteroids in asthmatic patients with respiratory anaphylaxis (1C). It calls empiric use reasonable more generally, with inconsistent benefit and hours to onset. With asthma and initial wheeze use the applicable protocol after IM epinephrine. Without asthma, a respiratory component alone does not carry the subgroup directive. Neither steroid nor inhaler delays repeat IM or rescue.",
+      "section": "S04",
+      "challenge": "Does uncertainty over steroids erase the WMS respiratory-asthma subgroup recommendation?",
+      "sources": [
+        {
+          "source_id": "wms-anaphylaxis-2022-full",
+          "passage_sha256": "91dce5358cc7df1669f5bd41e1e1ef576c489d22e053f94840c2423c638a0ae3"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Prepare litter transport for ongoing cardiovascular or respiratory symptoms. Recumbency may help with hypotension, while a breathless patient may need a more upright position to tolerate transport.",
+      "outcome": "supported",
+      "reason": "WMS Field protocols pp. 86–87. Ongoing cardiorespiratory symptoms warrant litter preparation. Hypotension may improve recumbent. Breathlessness can limit tolerance of supine transport. The chapter retains the position-of-comfort decision.",
+      "section": "S04",
+      "challenge": "Should every transport patient with anaphylaxis walk or lie flat?",
+      "sources": [
+        {
+          "source_id": "wms-anaphylaxis-2022-full",
+          "passage_sha256": "408e5232e738a25cb64c67e7e33c9a7d9f56ee1a7c2c33e4adfbad9b25d78aa5"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "When shock persists despite repeated IM treatment and fluids, the critical-care team can consider IV epinephrine or another vasopressor with hemodynamic monitoring.",
+      "outcome": "supported",
+      "reason": "WMS p. 87 limits escalation to persistent hypotension and critical care. The field team continues repeat IM and fluids while arranging transfer. The text sends monitored IV treatment to critical care. WMS also lists glucagon as an option in refractory hypotension on chronic beta blockade, a receiving-team decision. The chapter does not require a field glucagon or IV pressor regimen.",
+      "section": "S04",
+      "challenge": "Who considers IV vasopressor treatment?",
+      "sources": [
+        {
+          "source_id": "wms-anaphylaxis-2022-full",
+          "passage_sha256": "63aa67bc38c1bf951d68cf28dc3e9bf69f87498e3c776db9b7ff767c53aeeb86"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "If anaphylaxis recurs hours after initial recovery, WMS supports giving IM epinephrine again. Antihistamines can relieve hives and itching but cannot reverse upper-airway edema or shock. [@wms-anaphylaxis-2022-full]",
+      "outcome": "supported",
+      "reason": "WMS Dosage p. 84 permits IM epinephrine for biphasic anaphylaxis. Antihistamines can help cutaneous symptoms but cannot reverse airway edema or vascular dilation (p. 86). Recurrent shock or stridor receives epinephrine and support, even with fading hives.",
+      "section": "S04",
+      "challenge": "What if anaphylaxis returns hours after apparent resolution?",
+      "sources": [
+        {
+          "source_id": "wms-anaphylaxis-2022-full",
+          "passage_sha256": "98bfaa6e17f5a17a120ae2d75eb20fd93519d856d92e5d882f94f80fc7fe88de"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For the companion with typical flushing, itching and headache, an H1 antihistamine usually helps if the working diagnosis is scombroid. For a child, select an age-appropriate H1 agent and use a pediatric reference for the selected H1 product and formulation, or ask the receiving clinician or pharmacist to select the dose. H2 antihistamines may also provide some relief in scombroid poisoning. [@cdc-yellow-book-marine-toxins]",
+      "outcome": "supported",
+      "reason": "M04/M39. CDC Scombroid, Treatment describes usual H1 benefit and possible H2 benefit. It gives no product-specific pediatric dose. The draft directs use of the selected product/formulation’s pediatric reference or the receiving clinician/pharmacist. WMS Table 7 addresses adjuncts in anaphylaxis and does not prescribe a scombroid regimen.",
+      "section": "S04",
+      "challenge": "Is there evidence for H1 or H2 treatment of scombroid, including an implementable pediatric choice?",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-marine-toxins",
+          "passage_sha256": "288a216c00dfc6f68ef42381226ef51652a8b5fe3453c6ee80ac7ae20833d65b"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Untreated scombroid symptoms usually resolve within 12 hours but can last up to 48 hours. [@cdc-yellow-book-marine-toxins] Recheck breathing, pressure and rhythm. The patient whose rash fades but whose wheeze or hypotension persists needs urgent transport. For mild, improving illness the field clinician can weigh continued observation against access to reassessment and transport. Neither the duration of flushing nor its response to treatment establishes a camp discharge time. [@cdc-yellow-book-marine-toxins]",
+      "outcome": "supported",
+      "reason": "M30/M41/N25–26. CDC reports usual resolution within 12 h untreated, sometimes up to 48 h, and rare respiratory, rhythm or pressure complications requiring hospitalization. At 12 h persistent hypotension requires urgent transport. For an otherwise well, improving patient the clinician assesses access to reassessment and rescue. No fixed camp discharge time.",
+      "physician_review": {
+        "question": "For a stable, improving patient with typical scombroid, is further observation at the site feasible?",
+        "decision_owner": "Field clinician responsible for observation and transport",
+        "interim_action_quote": "Recheck breathing, pressure and rhythm."
+      },
+      "section": "S04",
+      "challenge": "Does the reported spontaneous duration authorize discharge when rash resolves?",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-marine-toxins",
+          "passage_sha256": "967f37de179220420259a6149ff13dc4ee7457f8a6d55dc6a75f1541f212ade5"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Ciguatoxins and maitotoxin can accumulate along reef food chains. Large predatory fish pose particular risk, but herbivorous and omnivorous reef fish can also carry toxin. [@cdc-yellow-book-marine-toxins] A history of grouper or snapper caught near a tropical reef can be relevant even if the patient presents far inland after travel or eats imported fish. Ask about painful or apparently loose teeth, burning or itching skin and what happens on touching cold water. A patient who says cold water burns or feels hot may have cold allodynia or temperature reversal. Either complaint links the sensory illness to the meal, but both can be absent.",
+      "outcome": "supported",
+      "reason": "M05/M36. CDC Ciguatera explains trophic concentration from reef dinoflagellates and risk from herbivorous and omnivorous fish too. Travel/importation explains inland illness. Painful or apparently loose teeth, pruritus and cold dysesthesia support recognition. Both characteristic temperature symptoms can be absent.",
+      "section": "S05",
+      "challenge": "Do a small herbivorous fish, inland presentation or absent temperature reversal exclude ciguatera?",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-marine-toxins",
+          "passage_sha256": "ac4a2ca0508924ee24cb9b5a1ff0446f7cd54b52e8fcf2420ece653deba3d60f"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "CDC’s table gives 1–6 hours for gastrointestinal symptoms of ciguatera and a possible delay of up to 96 hours for neurologic symptoms. [@cdc-yellow-book-marine-toxins] A patient can therefore develop neurologic symptoms well after the initial diarrhea has stopped. Bradycardia, heart block and hypotension can accompany the neurologic illness. Neurologic symptoms often last days to weeks and occasionally months or years. [@cdc-yellow-book-marine-toxins]",
+      "outcome": "supported",
+      "reason": "M31/N27–28. CDC Table 3.8.1 column “Typical Onset” gives 1–6 h for GI symptoms and possible neurologic delay up to 96 h. A new paresthesia on day three after GI symptoms fits. The prose describes a usual course of days to weeks, sometimes months or years, with possible bradycardia, block and hypotension. No 96-hour hold is ordered.",
+      "section": "S05",
+      "challenge": "Is the 96-hour figure a possible neurologic delay or a mandatory observation period?",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-marine-toxins",
+          "passage_sha256": "426aed476f69716741af799b25c0a52e664305cbb5fc8d1b6d93743bd210e360"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "**Treat the losses and assess perfusion.** A traveler with repeated vomiting and diarrhea, postural faintness and a falling pressure needs IV volume and electrolyte replacement and transfer to care that can monitor blood pressure and rhythm. In ciguatera with orthostatic hypotension, CDC describes a response to IV fluid and alpha-adrenergic agonists. A slow pulse associated with presyncope or hypotension may warrant atropine. The same pulse in a well-perfused, asymptomatic patient calls for reassessment of rhythm and symptoms. CDC allows consideration of activated charcoal when the patient is not vomiting. In field practice, withhold oral charcoal from a patient who cannot swallow safely or protect the airway and prioritize airway support. [@cdc-yellow-book-marine-toxins]",
+      "outcome": "supported",
+      "reason": "M06. CDC Ciguatera, Treatment calls for IV fluids/electrolytes for significant losses, describes response of orthostatic hypotension to fluids and alpha agonists, and reserves possible atropine for symptomatic bradycardia. Identical pulse with preserved perfusion and no symptoms warrants assessment. CDC says consider charcoal only in a nonvomiting patient. With unsafe swallowing the authors prioritize the airway. No routine charcoal or field pressor order.",
+      "section": "S05",
+      "challenge": "What changes with major losses, symptomatic bradycardia, vomiting or an unsafe swallow?",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-marine-toxins",
+          "passage_sha256": "1d0de54443038789bea1a5744c302899a7e7777700f193b534bf9e0f15deca4d"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "If the patient is well perfused, has mild sensory symptoms and can drink, follow gastrointestinal losses, fluid intake, pulse and pressure. As a field decision, persistent vomiting, new weakness, presyncope or an unreliable route back to care favors transfer. With no IV capability and falling pressure, start emergency transport. Request a resuscitation-capable intercept if it can bring help sooner without delaying care. [@cdc-yellow-book-marine-toxins]",
+      "outcome": "supported",
+      "reason": "CDC Ciguatera, Treatment identifies loss of circulating volume as treatable. The authors monitor mild symptoms and adequate intake. With the same exposure but falling pressure and no IV access they start emergency transport and seek earlier resuscitation if available. No fixed observation clock.",
+      "physician_review": {
+        "question": "Can this patient with mild sensory ciguatera maintain intake and return promptly for care if symptoms progress?",
+        "decision_owner": "Treating field clinician",
+        "interim_action_quote": "If the patient is well perfused, has mild sensory symptoms and can drink, follow gastrointestinal losses, fluid intake, pulse and pressure."
+      },
+      "section": "S05",
+      "challenge": "Is the patient stranded without IV access asked to wait for fluid before transfer?",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-marine-toxins",
+          "passage_sha256": "7347c0bbe6bb261821e10ff7b7ef45fae1dd5d3b178c20cc6870a6a6928bcc87"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "**Mannitol and neurologic symptoms.** There is no specific antidote to ciguatoxin or maitotoxin. Uncontrolled studies reported less severe and shorter-lived neurologic symptoms with IV mannitol, particularly when given within 48 hours of symptom onset. [@cdc-yellow-book-marine-toxins]",
+      "outcome": "supported",
+      "reason": "M08/M21/N02. CDC Ciguatera, Treatment reports uncontrolled neurologic improvement particularly at or before 48 h from symptom onset. It sets two prerequisites, hemodynamic stability and good hydration. At 48 h with hypotension, resuscitate. At the same time in a stable, hydrated patient the interval does not establish benefit. No specific antidote.",
+      "section": "S05",
+      "challenge": "Is the 48-hour report a mandate to give mannitol, a deadline, or proof of an antidote?",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-marine-toxins",
+          "passage_sha256": "7d1dc41185fdc7f751d86962fb05221ffb5ffc8862e3226367318635b53ba3f6"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "In the Rarotonga randomized trial, single-dose IV mannitol showed no advantage over normal saline at 24 hours and caused more pain or discomfort along the infusion vein. [@pmid-11914401-abstract] The trial patients chiefly had a sensory neuropathy. Both groups improved, and the investigators concluded that the result did not support single-dose mannitol as standard treatment. The saline arm does not establish a specific neurologic benefit from saline.",
+      "outcome": "supported",
+      "reason": "M07/N01. The trial abstract randomized 50 Rarotonga patients with predominantly sensory neuropathy. At 24 h any improvement was 96% versus 92% (p=1.0). Infusion vein pain/discomfort was 84% versus 36% (p=0.0015). Both arms improved. No demonstrated advantage of single-dose mannitol, no untreated comparator establishing saline as a specific neurologic treatment, and no proven longer-term effect.",
+      "section": "S05",
+      "challenge": "Is apparent improvement or saline superiority inferred from the randomized comparison?",
+      "sources": [
+        {
+          "source_id": "pmid-11914401-abstract",
+          "passage_sha256": "25399e40e7cf9235cb9fce84f091a36d5fa123c70b46658fc3df933195227681"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "If IV mannitol is considered for ciguatera, CDC restricts its use to hemodynamically stable, well-hydrated patients. [@cdc-yellow-book-marine-toxins] A patient with ongoing losses and hypotension needs resuscitation even if seen early. For a stable, well-hydrated patient seen just as early, any added neurologic benefit remains uncertain. Continue symptomatic care. The treating clinician, with medical toxicology input when available, can weigh mannitol in that individual without treating the reported interval as a deadline. [@pmid-11914401-abstract] [@cdc-yellow-book-marine-toxins]",
+      "outcome": "supported",
+      "reason": "CDC supplies a safety restriction. The trial authors found no superiority at 24 h and did not support routine single-dose treatment. Neither source provides an early responder rule. They have different purposes, with no policy supersession or blanket prohibition. Treat substantial losses immediately, continue symptom management, and reserve individual consideration for the treating team.",
+      "physician_review": {
+        "question": "Does the uncertain incremental neurologic benefit justify IV mannitol for this stable, well-hydrated patient?",
+        "decision_owner": "Treating clinician, with medical toxicology input when available",
+        "interim_action_quote": "Continue symptomatic care."
+      },
+      "section": "S05",
+      "challenge": "What decision remains for a hydrated, stable patient seen early?",
+      "sources": [
+        {
+          "source_id": "pmid-11914401-abstract",
+          "passage_sha256": "a7b6e62aa6fea7c917a5f3544c061ea2a7b6e81c931b0b2bb892801277f4145d"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "**Paralytic shellfish poisoning.** Saxitoxins in clams or mussels can cause paralytic shellfish poisoning. Tingling around the mouth or in the limbs can precede ataxia, dysphagia, flaccid paralysis and respiratory failure. [@cdc-yellow-book-marine-toxins] In paralytic shellfish poisoning, tingling typically starts 30–60 minutes after ingestion. CDC’s table gives a broader typical onset of 30 minutes to 4 hours. [@cdc-yellow-book-marine-toxins]",
+      "outcome": "supported",
+      "reason": "M09/M24/N15–16. CDC Table 3.8.1 gives typical onset 30 min–4 h. Its PSP prose gives the common 30–60 min after ingestion. Two hours is compatible. Neither timing is an exclusion or observation rule. Both identify bivalves and potentially severe bulbar/respiratory symptoms.",
+      "section": "S06",
+      "challenge": "Does paresthesia first noticed two hours after clams still fit PSP?",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-marine-toxins",
+          "passage_sha256": "27ccbb475f1140423c45602765c8468221ff6439a98e1100e749f3e041b13b31"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Vomiting and diarrhea may accompany the sensory symptoms. Severe paralytic shellfish poisoning may require mechanical ventilation. [@cdc-yellow-book-marine-toxins] CDC notes that mortality can be particularly high in children. A child who is having difficulty speaking or swallowing after clams needs a team prepared to support ventilation now, even with normal blood pressure. During a prolonged carry, assign the best-trained available team member to watch breathing, secretion handling, chest movement and alertness. A companion can watch and report changes even if no clinician is present. Make the handoff explicit when carriers rotate. If breathing becomes inadequate, assist with the equipment and trained personnel available, including bag-mask ventilation while arranging definitive respiratory support. Oxygen alone cannot move air for a paralyzed patient. [@cdc-yellow-book-marine-toxins] [@fda-seafood-reporting]",
+      "outcome": "supported",
+      "reason": "M34. CDC PSP describes severe paralysis, respiratory failure and higher pediatric fatality, with outcome dependent on access to mechanical ventilation. FDA stresses timeliness. The text immediately mobilizes ventilation for bulbar signs. It assigns a breathing observer, hands monitoring over during a carry, and uses trained assisted ventilation for inadequate breathing while obtaining definitive care.",
+      "section": "S06",
+      "challenge": "Must a child with dysphagia first become hypotensive, and will oxygen suffice during a carry?",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-marine-toxins",
+          "passage_sha256": "79e373a0498009f8d1d07f62ae92b31397be69b1052fd287f8a96ea31bf17fea"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Isolated lip tingling early after mussels poses a harder decision. Stay with the patient, reassess for spread and arrange access to ventilatory support. Ask medical control or a poison center for advice if reachable. The field clinician, if present, assesses whether reliable observation with rapid rescue is feasible. Without that capability, the team should favor early transfer. If the radio fails, act on the patient’s condition and the rescue options at hand. Do not wait for contact to start transfer. Long transit, lack of a trained observer or no means to ventilate favors early transfer. If the voice weakens, swallowing becomes difficult or weakness progresses, begin emergency transfer and mobilize ventilatory support immediately. Assist inadequate breathing within training while arranging the fastest safe access to additional help. No validated observation time for isolated paresthesia is given in the CDC guidance. [@cdc-yellow-book-marine-toxins] [@fda-seafood-reporting]",
+      "outcome": "supported",
+      "reason": "M32. FDA PSP describes progression and fatal delay. Neither FDA nor CDC validates a duration for isolated paresthesia. At the same stage, an equipped clinician with reliable observation and rapid rescue may reassess. Long transit, no trained observer or unreliable ventilation favors early transfer. Failed radio contact must not delay it. A weakening voice or progressive weakness triggers emergency transfer now.",
+      "physician_review": {
+        "question": "Can this patient with isolated paresthesia after mussels be observed here with timely rescue if weakness develops?",
+        "decision_owner": "Field clinician with medical control or poison-center advice when reachable",
+        "interim_action_quote": "Stay with the patient, reassess for spread and arrange access to ventilatory support."
+      },
+      "section": "S06",
+      "challenge": "Can isolated tingling be observed remotely without monitoring, or while awaiting a radio reply?",
+      "sources": [
+        {
+          "source_id": "fda-seafood-reporting",
+          "passage_sha256": "c0c73b086a78463af1655e51c82932192041f6db84bc99c2aeea4966b717c0e2"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "**Azaspiracid shellfish poisoning.** Severe abdominal pain, nausea, vomiting and diarrhea can begin within hours of eating contaminated bivalves and last for days. FDA describes a self-limited illness. [@fda-seafood-reporting]",
+      "outcome": "supported",
+      "reason": "FDA AZP describes severe GI symptoms within a few hours of contaminated bivalves and persistence for days. The candidate retains severity and duration. Volume assessment follows from the chapter’s management of substantial GI losses.",
+      "section": "S06",
+      "challenge": "Does a self-limited azaspiracid syndrome imply short latency and immediate resolution?",
+      "sources": [
+        {
+          "source_id": "fda-seafood-reporting",
+          "passage_sha256": "bbb738972576332d0729aa9ed8e6455951d25a73ee21a723dc55e42ecc0761aa"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Ask where the shellfish were harvested. CDC advises considering testing in a patient with compatible gastrointestinal or generalized symptoms after bivalves from Europe or Japan. A laboratory can look for toxin in the implicated shellfish. [@cdc-marine-clinical-testing]",
+      "outcome": "supported",
+      "reason": "CDC clinical testing, AZP. Compatible GI or generalized symptoms plus bivalves harvested in Europe or Japan prompt consideration. The shellfish can be tested. This is a testing indication, not a universal geographic exclusion for illness.",
+      "section": "S06",
+      "challenge": "Which exposure supports considering an azaspiracid assay?",
+      "sources": [
+        {
+          "source_id": "cdc-marine-clinical-testing",
+          "passage_sha256": "15b5908ced5a9b01f1eae28ba37883956c2e71442205c4475db31a998ac80d75"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "**Amnesic shellfish poisoning.** Domoic acid can cause amnesic shellfish poisoning. Gastrointestinal illness usually begins within 24 hours of the meal. Confusion and short-term memory loss can follow within 48 hours of ingestion. [@cdc-yellow-book-marine-toxins] [@fda-seafood-reporting] A patient who is no longer vomiting but repeatedly asks where the boat is going may be showing an inability to form new memories. Some survivors have lasting memory deficits. Severe illness can cause hypotension, arrhythmias, coma and death. In suspected amnesic shellfish poisoning, promptly assess new memory loss. A seizure or declining consciousness warrants emergency transport with airway support available, even if blood pressure and breathing are preserved. [@cdc-yellow-book-marine-toxins] [@fda-seafood-reporting]",
+      "outcome": "supported",
+      "reason": "M10/M37/N22–23. FDA ASP times GI illness within 24 h and possible neurologic illness within 48 h from consumption. CDC Table 3.8.1 uses <24/<48 h as typical. CDC clinical prose describes persistent anterograde deficits, hypotension and arrhythmia. New amnesia warrants prompt assessment, and seizure or falling consciousness triggers emergency transport with airway capability even if perfusion is preserved. This is a field application of documented severe illness.",
+      "section": "S06",
+      "challenge": "Could a patient with improving GI symptoms and new amnesia or seizure be falsely reassured?",
+      "sources": [
+        {
+          "source_id": "fda-seafood-reporting",
+          "passage_sha256": "14f718be7cf7a3ae69f4526a3f2cf17c60fd8507874b5eb7d950de480a805df0"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "**Diarrhetic and neurotoxic illness.** Diarrhetic shellfish poisoning from okadaic acid usually causes cramping, vomiting or diarrhea within 2 hours of ingestion and resolves in 2–3 days. [@cdc-yellow-book-marine-toxins] Assess hydration and the ability to replace losses. In field practice, encourage oral fluids in an alert patient who can swallow and retain them. When losses outstrip intake or perfusion worsens, arrange parenteral fluid support and transport. Severe dehydration is a particular risk for patients with limited reserves. Viral and bacterial gastroenteritis can look similar. New bulbar weakness or confusion changes the differential and the urgency. [@cdc-yellow-book-marine-toxins] [@fda-seafood-reporting]",
+      "outcome": "supported",
+      "reason": "M25/N17–18. CDC describes okadaic acid illness usually within 2 h after eating, resolving in 2–3 days. FDA DSP gives typical onset within 3 h, notes overlap with infection and risk of severe dehydration. The CDC interval is attributed and approximate. An alert patient tolerating intake can replace losses orally. Inability to keep up or worsening perfusion calls for parenteral support and transfer.",
+      "section": "S06",
+      "challenge": "Can usual timing for diarrhetic illness substitute for checking oral intake and perfusion?",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-marine-toxins",
+          "passage_sha256": "3956cc928daec5d6cadcdbb0b259b34b6e8b5876963ce52871e93e8284a845de"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Brevetoxins can cause neurotoxic shellfish poisoning with gastroenteritis and neurologic symptoms 30 minutes to 3 hours after ingestion. [@cdc-yellow-book-marine-toxins] Ask about lip or tongue numbness, dizziness and muscle aches. A shore worker with bronchospasm during a red tide may have inhaled brevetoxins in sea spray without eating shellfish. People with asthma can have more severe and prolonged respiratory effects. A diner can have both ingestion and inhalation exposures. Assess respiratory distress promptly under either history. [@cdc-yellow-book-marine-toxins] [@fda-seafood-reporting]",
+      "outcome": "supported",
+      "reason": "M26/N19. CDC Neurotoxic shellfish poisoning distinguishes 30 min–3 h post-ingestion GI/neurologic illness from inhalational brevetoxin bronchoconstriction. FDA describes lip/tongue numbness, aches and dizziness. A worker with asthma can have substantial, prolonged respiratory effects without eating shellfish. Respiratory distress prompts assessment after either exposure.",
+      "section": "S06",
+      "challenge": "Is ingestion required for red-tide bronchospasm?",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-marine-toxins",
+          "passage_sha256": "aba343d33b0ba68e112f7ff869ed0088063a44802b11748f316bf2048c75b467"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "**Pufferfish poisoning.** Tetrodotoxin in pufferfish can cause lip or tongue numbness followed by ascending paralysis, arrhythmia, respiratory failure or circulatory collapse. [@cdc-yellow-book-marine-toxins] Pufferfish symptoms may begin within 10 minutes or be delayed beyond 4 hours after ingestion. [@cdc-yellow-book-marine-toxins]",
+      "outcome": "supported",
+      "reason": "M11/M27/N20–21. CDC Table 3.8.1 typical onset 10 min–4 h. Clinical presentation allows onset within 10 min or beyond 4 h, with oral paresthesias progressing to paralysis, arrhythmia and collapse. FDA reports usual onset within 3 h. None supplies a clearance threshold.",
+      "section": "S06",
+      "challenge": "Does four hours without symptoms exclude pufferfish poisoning?",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-marine-toxins",
+          "passage_sha256": "1a8a97cfc26d359af3001f9c6e05bc22b8ff18a74d0570b871fdfae2b51b4247"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "FDA also describes pufferfish that accumulate saxitoxins in some waters. Confirmation of the species or toxin is unnecessary for the admission decision. Suspect pufferfish poisoning even with oral tingling alone after fugu. Admit all suspected cases for hospital observation and moderate or severe cases to intensive care. [@cdc-yellow-book-marine-toxins]",
+      "outcome": "supported",
+      "reason": "FDA Puffer Fish Poisoning describes tetrodotoxin and dietary saxitoxins in pufferfish. Determining the source matters for regulatory investigation, not as a prerequisite to admission or ventilatory support. CDC Pufferfish, Treatment gives the hospital and ICU tiers (M20).",
+      "section": "S06",
+      "challenge": "Must species or toxin be confirmed before hospital transfer?",
+      "sources": [
+        {
+          "source_id": "fda-seafood-reporting",
+          "passage_sha256": "9aea502f67c8262248e0778e2d187c34af65b9828d52ee714080353179753bfe"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Suspect pufferfish poisoning even with oral tingling alone after fugu. Admit all suspected cases for hospital observation and moderate or severe cases to intensive care. [@cdc-yellow-book-marine-toxins] A diner who can still speak clearly after fugu can deteriorate en route. If strength and ventilatory effort decline, assist breathing and alert the receiving ICU. IV fluids, vasopressors, intubation and respiratory support may be necessary, and bradycardia may respond to atropine. There is no specific antidote. CDC lists activated charcoal and gastric lavage as possibilities to limit absorption. With evolving paralysis, support the airway and ventilation first and leave the decontamination decision to a clinician able to protect the airway. Seek toxicology input when available. [@cdc-yellow-book-marine-toxins] [@fda-seafood-reporting]",
+      "outcome": "supported",
+      "reason": "CDC Pufferfish, Treatment requires hospital observation for all cases and ICU for moderate/severe illness. Oral tingling alone qualifies when exposure fits. Worsening ventilatory effort calls for assisted breathing and ICU alert. No antidote. Fluids, pressors, intubation, and atropine for bradycardia are possible supportive measures. Lavage/charcoal may be indicated. An airway-capable clinician decides after stabilizing a patient with evolving paralysis.",
+      "physician_review": {
+        "question": "Is gastrointestinal decontamination appropriate for this exposure after the airway and ventilation are secure?",
+        "decision_owner": "Receiving clinician able to protect the airway, with toxicology input when available",
+        "interim_action_quote": "With evolving paralysis, support the airway and ventilation first and leave the decontamination decision to a clinician able to protect the airway."
+      },
+      "section": "S06",
+      "challenge": "How do mild versus worsening fugu illness change destination and decontamination?",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-marine-toxins",
+          "passage_sha256": "120101b66e114b3ce240d198c71ed1a7b9c70d28d315e7cc0dc896bb0c8cbb49"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "**Observation after anaphylaxis.** A diner who looks well after epinephrine still needs a plan for recurrence. WMS generally recommends evacuation after treatment of anaphylaxis. Severity, response, comorbidities, available epinephrine, responder skills, terrain, weather and distance influence whether, when and how to evacuate. Arrange observation ideally where staff can give more epinephrine and manage respiratory or circulatory deterioration. If weather delays retrieval, observe with the most capable team available, request resupply or an intercept as needed, and reassess the evacuation plan with medical control if reachable. Biphasic illness can recur without another exposure. [@wms-anaphylaxis-2022-full]",
+      "outcome": "supported",
+      "reason": "M19. The NOLS and OB protocols stipulate evacuation, whereas the WMS graded recommendation is general and case-specific (2C). When retrieval is delayed, the draft provides staff to observe and treat recurrence, reassessment and resupply. It does not convert apparent recovery or bad weather into discharge.",
+      "physician_review": {
+        "question": "What timing, transport method and interim rescue capability are appropriate after treated anaphylaxis in these conditions?",
+        "decision_owner": "Field clinician coordinating retrieval with medical control when reachable",
+        "interim_action_quote": "If weather delays retrieval, observe with the most capable team available, request resupply or an intercept as needed, and reassess the evacuation plan with medical control if reachable."
+      },
+      "section": "S07",
+      "challenge": "Does WMS require every evacuation by the same route or allow a well-appearing diner to leave unattended?",
+      "sources": [
+        {
+          "source_id": "wms-anaphylaxis-2022-full",
+          "passage_sha256": "3f6934714e2874a98fc5ae0e31964d8f56b8726f2a4903ad020b44d9dab9f205"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "After successful treatment of anaphylaxis, 1 hour of medical-center observation may suffice for a nonsevere reaction with a prompt response and low risk of a biphasic reaction. [@wms-anaphylaxis-2022-full] More severe reactions, significant comorbidity or a need for repeated epinephrine may warrant at least 6 hours of observation. For cardiovascular compromise with hypotension, 12–24 hours may be beneficial. [@wms-anaphylaxis-2022-full] These are conditional options for monitored care. The clinician responsible for observation also considers delayed initial epinephrine, a history of anaphylaxis and other recurrence risks. An hour of waiting for the boat does not establish readiness for discharge.",
+      "outcome": "supported",
+      "reason": "M22/M23/N12–14. WMS pp. 87–88 grades duration by recurrence risk (2B). One medical-center hour after successful treatment may suffice only for nonsevere, promptly responsive, low-risk illness. Change only the need for multiple IM doses and at least 6 h may be appropriate. Cardiovascular compromise with hypotension may benefit from 12–24 h. The discussion quotes AAAAI and European suggestions separately. A boat delay counts as neither monitored observation nor clearance.",
+      "physician_review": {
+        "question": "How long should this successfully treated patient remain under observation given the initial severity and risk of a biphasic reaction?",
+        "decision_owner": "Clinician responsible for monitored observation and discharge",
+        "interim_action_quote": "These are conditional options for monitored care. The clinician responsible for observation also considers delayed initial epinephrine, a history of anaphylaxis and other recurrence risks. An hour of waiting for the boat does not establish readiness for discharge."
+      },
+      "section": "S07",
+      "challenge": "Does one hour start at ingestion, at first injection or after successful treatment, and who qualifies?",
+      "sources": [
+        {
+          "source_id": "wms-anaphylaxis-2022-full",
+          "passage_sha256": "0a3760d84ea2d64329f655a6d63d16f1f50c66c9cafa1c74d4ff81010e9c8100"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Before discharge from a medical center after anaphylaxis, WMS advises an epinephrine prescription and follow-up for allergy testing and consideration of immunotherapy. [@wms-anaphylaxis-2022-full]",
+      "outcome": "supported",
+      "reason": "M44. WMS p. 88 (1C) advises an epinephrine prescription and follow-up for allergy testing and consideration of immunotherapy before medical-center discharge. It does not prescribe immunotherapy for every seafood reaction.",
+      "section": "S07",
+      "challenge": "Does the pre-discharge plan extend beyond symptom resolution?",
+      "sources": [
+        {
+          "source_id": "wms-anaphylaxis-2022-full",
+          "passage_sha256": "066af0d85c763f2376cbb523b22be9139f217bb74b92eb4b3b7153923954cd6a"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "**Testing.** Ciguatera is a clinical diagnosis based on the illness and fish exposure. A fish assay can support the exposure history. Routine patient blood tests may show fluid loss or muscle injury. [@cdc-marine-clinical-testing] [@cdc-yellow-book-marine-toxins] In a patient with compatible symptoms after tropical reef fish, there is no readily available confirmatory patient test.",
+      "outcome": "supported",
+      "reason": "M14. CDC clinical testing describes patient chemistry evidence of fluid loss or muscle injury and a fish immunoassay. The Yellow Book describes clinical diagnosis without a specific patient test. Neither exposure testing nor elevated creatinine is a reason to defer care.",
+      "section": "S07",
+      "challenge": "Is there a routine confirmatory patient assay for ciguatera?",
+      "sources": [
+        {
+          "source_id": "cdc-marine-clinical-testing",
+          "passage_sha256": "a16f0d078d7ceee3d80dc26293ab07d65f5305852bdc5c0553cc63f2144cb164"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Specialized laboratories can test for some shellfish toxins when the exposure and syndrome fit. After temperate-water bivalves, urine can be tested for domoic acid in amnesic illness or for brevetoxin *metabolites* in neurotoxic illness. For diarrhetic illness after bivalves, assays are available for shellfish, with no corresponding human-sample test. [@cdc-marine-clinical-testing]",
+      "outcome": "supported",
+      "reason": "CDC clinical testing, NSP. Compatible syndrome and temperate-water bivalve exposure support lab consultation. The urinary analyte is brevetoxin metabolites. Serum/food methods are distinct. The candidate does not require an assay result to make a field decision.",
+      "section": "S07",
+      "challenge": "Would the clinician send urine for parent brevetoxin?",
+      "sources": [
+        {
+          "source_id": "cdc-marine-clinical-testing",
+          "passage_sha256": "cbe61250ccee8776f604902e90a38683437fc6e9bbb17553466c64b103b3aa2b"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "After temperate-water bivalves, urine can be tested for domoic acid in amnesic illness or for brevetoxin *metabolites* in neurotoxic illness. For diarrhetic illness after bivalves, assays are available for shellfish, with no corresponding human-sample test. [@cdc-marine-clinical-testing]",
+      "outcome": "supported",
+      "reason": "CDC clinical testing, ASP/DSP. Human urine is an option for domoic acid in compatible illness after temperate bivalves. For diarrhetic illness after bivalves there is a shellfish assay and no human-sample test. Collection is syndrome-specific.",
+      "section": "S07",
+      "challenge": "Can suspected domoic acid or diarrhetic toxin be sought in the same human specimen?",
+      "sources": [
+        {
+          "source_id": "cdc-marine-clinical-testing",
+          "passage_sha256": "f5e8e09d4350b401dc4edf624b8b45d9113506f0ef1ffcce2a2c2fc11eb7a695"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "**Suspected paralytic shellfish poisoning.** Ask where the seafood was harvested, even for an inland meal. If it came from a temperate area and gastrointestinal, cardiovascular, neurologic or respiratory findings fit paralytic shellfish poisoning, consider testing for saxitoxins or tetrodotoxin. For saxitoxins the laboratory can use urine or whole blood. For tetrodotoxin it can use urine or blood. Coordinate specimen choice with public health and the testing laboratory. Do not wait for either assay to treat or transport the patient. [@cdc-marine-clinical-testing] [@cdc-yellow-book-marine-toxins]",
+      "outcome": "supported",
+      "reason": "CDC clinical testing says consider saxitoxins or tetrodotoxin. Saxitoxins can be sought in urine or whole blood and tetrodotoxin in urine or blood. For the latter CDC describes urine HPLC up to five days after exposure. The lab can select the specimen/method for the time since ingestion. Harvest site matters even far inland. Support ventilation and transport first.",
+      "section": "S07",
+      "challenge": "Does a temperate-water seafood exposure with a compatible PSP syndrome support testing for both toxin groups?",
+      "sources": [
+        {
+          "source_id": "cdc-marine-clinical-testing",
+          "passage_sha256": "2a8df42ef7d525cdff1684a4d8fa3c56d38695bdc61a377b4bf1dfaea83c2e84"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "**US reporting and meal remnants.** In the US, report suspected harmful algal bloom illness to the local or state health department. Report seafood natural-toxin and scombrotoxin illnesses through the applicable FDA route even when no food remains. [@fda-seafood-reporting] [@cdc-marine-clinical-testing]",
+      "outcome": "supported",
+      "reason": "M13. CDC requests local or state reporting of HAB-associated illness. FDA independently asks for illness reports and whether a remnant exists. A missing sample affects confirmation, not either applicable reporting pathway.",
+      "section": "S07",
+      "challenge": "Is the health-department report contingent on a laboratory diagnosis or leftovers?",
+      "sources": [
+        {
+          "source_id": "cdc-marine-clinical-testing",
+          "passage_sha256": "c393d4f5411f06d0c5e0ae44f4cca56aa5c3e04b685e084d1db865a1afa3c44f"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Report raw bivalve molluscan shellfish incidents under the National Shellfish Sanitation Program (NSSP) to ShellfishEpi@fda.hhs.gov or through FDA Human Foods Program assistance. This includes raw bivalves shucked or in shell, frozen or unfrozen, including those that have undergone validated post-harvest processing. Scallops in any form are covered except a final product consisting only of the adductor muscle, attached or unattached to the shell. For other natural-toxin or scombrotoxin seafood illnesses, including shellfish processed beyond NSSP activities, report to FDA’s Division of Seafood Safety at Seafood.Illness@fda.hhs.gov. Include species if known, where illness occurred, number ill, how the seafood was obtained, purchase site and address if applicable, and whether any remnant exists and in what condition. A cluster after tuna still merits a report when the entire meal was eaten. [@fda-seafood-reporting]",
+      "outcome": "supported",
+      "reason": "FDA NSSP definition and Contact. A raw oyster remains under ShellfishEpi or HFP even frozen or after validated post-harvest processing. Scallops fall under NSSP except when the final product is adductor muscle alone, attached or unattached. Natural-toxin incidents outside NSSP, including processing beyond its activities, go to Seafood.Illness. The scope, destinations and addresses agree.",
+      "section": "S07",
+      "challenge": "Where should a frozen shucked raw oyster, an adductor-only scallop product, or processed shellfish be reported?",
+      "sources": [
+        {
+          "source_id": "fda-seafood-reporting",
+          "passage_sha256": "6915ee340661203b2776296f1964c841a7baa01b2bd8bf28f54696b993c5a830"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Include species if known, where illness occurred, number ill, how the seafood was obtained, purchase site and address if applicable, and whether any remnant exists and in what condition. A cluster after tuna still merits a report when the entire meal was eaten. [@fda-seafood-reporting]",
+      "outcome": "supported",
+      "reason": "FDA Contact lists species, illness location, availability and condition of remnant, number affected, acquisition and commercial site/name/address. A consumed tuna meal remains reportable to Division of Seafood Safety without laboratory material.",
+      "section": "S07",
+      "challenge": "Does the reporting checklist preserve reporting without samples?",
+      "sources": [
+        {
+          "source_id": "fda-seafood-reporting",
+          "passage_sha256": "e28346e6773b48041cdde4405cb852108ca1c0a5de765aa4056bb56f8c185ec7"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "If implicated seafood remains after suspected harmful algal bloom illness, contact FDA about toxin testing. The clinician or health department coordinates submission of eligible meal remnants with FDA. [@cdc-marine-clinical-testing] [@fda-seafood-reporting]",
+      "outcome": "supported",
+      "reason": "M35. CDC clinical testing advises contacting FDA about implicated seafood. FDA Meal Remnants and Disease Related Information assigns coordination with FDA to providers or public health. An eligible remnant can support investigation after clinical care begins.",
+      "section": "S07",
+      "challenge": "Who initiates testing when seafood remains?",
+      "sources": [
+        {
+          "source_id": "cdc-marine-clinical-testing",
+          "passage_sha256": "59d25ae05c1e498d9aa436170b4f72515160c72bdf056b5e8bcb275c2be54f10"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For FDA’s fish-remnant program, prevent further consumption and freeze the edible leftover from the exact fish involved immediately, raw or cooked. Keep it frozen until retrieval. [@fda-seafood-reporting] If a freezer is unavailable, secure the remnant, describe its actual condition and ask the receiving authority promptly about collection. For a raw-oyster incident, stop further consumption and seek handling instructions through the shellfish program. [@fda-seafood-reporting]",
+      "outcome": "supported",
+      "reason": "M28. FDA fish-remnant footnote and Additional Information specify edible leftover from the exact fish, cooked or uncooked, immediately frozen and kept frozen until retrieved, with no further consumption. With no freezer secure and disclose the actual condition and request instructions. Raw oysters go through the shellfish program. These field contingencies do not assert that FDA accepts a different sample.",
+      "section": "S07",
+      "challenge": "Could a substitute fish be submitted or a raw oyster handled under an inapplicable fish protocol?",
+      "sources": [
+        {
+          "source_id": "fda-seafood-reporting",
+          "passage_sha256": "039f5ac00aad889ec31fadb109d9bdf60a8da13b1750beda97a4b77797e8f8be"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "CDC advises travelers to avoid reef fish, particularly those over 5 pounds. Avoid the head, intestines, liver and roe, and never eat high-risk species such as barracuda or moray eel. [@cdc-yellow-book-marine-toxins] For an expedition cook, a small snapper or a reef fish outside the named examples still falls under the reef-fish advice. Ciguatera toxins do not alter the taste or smell, and cooking and freezing do not destroy them.",
+      "outcome": "supported",
+      "reason": "M12/N07. CDC Ciguatera, Prevention advises travelers to avoid reef fish broadly, with emphasis on >5 lb. A 5 lb fish and a 6 lb fish both fall within avoidance advice. Head, viscera and roe concentrate toxin. Never eat named high-risk species. Normal taste or cooking/freezing offers no protection.",
+      "section": "S08",
+      "challenge": "Does the five-pound boundary declare smaller reef fish safe?",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-marine-toxins",
+          "passage_sha256": "8d804c6d4328391f9fd87f49784db64c85a797ede86c29beb5aea0ef485cbc76"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "As soon as histamine-prone fish are caught, ice or refrigerate them below 3.3°C or freeze them. Cooking or freezing cannot remove histamine that has already formed. [@cdc-yellow-book-marine-toxins]",
+      "outcome": "supported",
+      "reason": "M29/N24. CDC Scombroid, Prevention uses strictly <3.3°C or immediate freezing after catch. Exactly 3.3°C misses the stated target. Risk to travelers explains why neither cooking nor freezing removes histamine already formed.",
+      "section": "S08",
+      "challenge": "Is 3.3°C itself within the refrigeration recommendation? Can cooking fix prior temperature abuse?",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-marine-toxins",
+          "passage_sha256": "2bb555c65c05d9957a9b60c18750ce8c7a57d3b9416e155da136d325d98984a2"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Avoid potentially contaminated shellfish, particularly during and shortly after algal blooms. Cooking, freezing and smoking do not destroy marine shellfish toxins. [@cdc-yellow-book-marine-toxins] Respect harvest closures even when the shellfish look normal.",
+      "outcome": "supported",
+      "reason": "M38. CDC Shellfish poisoning, Prevention recommends avoiding potentially contaminated shellfish especially during and shortly after blooms. Cooking, freezing and smoking do not destroy shellfish toxins. Respecting closures implements that advice.",
+      "section": "S08",
+      "challenge": "Does processing or a normal appearance overrule a harvest closure?",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-marine-toxins",
+          "passage_sha256": "cee94fbe1d9c3f63dbcbe492d653ba29384d9eaa8a724d060db3b9669b38320b"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "CDC advises travelers to avoid potentially toxic pufferfish even in licensed restaurants with trained chefs. [@cdc-yellow-book-marine-toxins]",
+      "outcome": "supported",
+      "reason": "CDC Pufferfish, Prevention expressly advises avoiding potentially toxic fish even in licensed restaurants with trained chefs. The advice concerns potentially toxic fish.",
+      "section": "S08",
+      "challenge": "Is licensed preparation sufficient reassurance for the traveler?",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-marine-toxins",
+          "passage_sha256": "c6d355b3eb3f9a63264eb5fd4d1274dbf8f4af3115854c2e17a985e1e502a898"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "After recovery from ciguatera, CDC advises avoiding alcohol, caffeine, fish and nuts for at least six months because symptoms can recur. [@cdc-yellow-book-marine-toxins]",
+      "outcome": "supported",
+      "reason": "M15/N03. CDC Ciguatera, Treatment times avoidance of alcohol, caffeine, fish and nuts from recovery for at least six months. At six months the minimum has elapsed. It gives no guarantee against subsequent relapse or fitness for work.",
+      "section": "S08",
+      "challenge": "When does avoidance counseling start and end?",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-marine-toxins",
+          "passage_sha256": "a71ed313892a851283e05416bb70e500ac3b70264ffa960ad77475ca9c3a28ea"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Ask which residual symptoms matter to the traveler. For example, ask a diver with cold allodynia whether grasping equipment in cold water is painful. Whether symptoms limit a particular task and when to reassess it are decisions for the patient and treating clinician. CDC describes symptomatic options such as gabapentin or pregabalin for neuropathic symptoms and antihistamines for itch. CDC gives no fixed interval for return to cold-water work. New weakness, breathlessness, syncope or an abnormal rhythm deserves a fresh acute assessment even in someone familiar with recurrent sensory symptoms. [@cdc-yellow-book-marine-toxins]",
+      "outcome": "supported",
+      "reason": "CDC describes variable sensory duration and possible cardiac findings. Its Treatment section lists options for neuropathy and itch. The chapter leaves function and reassessment to patient and clinician, while requiring fresh assessment for new weakness, breathlessness, syncope or arrhythmia.",
+      "physician_review": {
+        "question": "Do residual sensory symptoms impair safe performance of this traveler’s cold-water tasks, and when should function be reassessed?",
+        "decision_owner": "Treating clinician with the patient",
+        "interim_action_quote": "For example, ask a diver with cold allodynia whether grasping equipment in cold water is painful. Whether symptoms limit a particular task and when to reassess it are decisions for the patient and treating clinician."
+      },
+      "section": "S08",
+      "challenge": "Is six months a return-to-diving rule?",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-marine-toxins",
+          "passage_sha256": "1163802ab5c2b18777cce59be6fece1365466f641803a784dc99867fa08ce474"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "- **cdc-yellow-book-marine-toxins** — Food Poisoning from Marine Toxins (accessed 2026-12-10)",
+      "outcome": "supported",
+      "reason": "CDC Yellow Book 2026, dated April 23, 2025. M04, M06, M12, M15, M20–21, M29, M34, M38–39 and the corresponding numerical recommendations trace to the named CDC sections. M02, M32, M37 and M40 are field applications. No source makes those transport or surveillance choices formal CDC evacuation rules.",
+      "section": "S09",
+      "challenge": "Which edition supports the toxin treatment and prevention recommendations?",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-marine-toxins",
+          "passage_sha256": "2fe791138a8df83564c3e30f69a59aced4895d0363d0058965abd79c30a2e521"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "- **cdc-marine-clinical-testing** — Clinical Testing Guidance for Illnesses Caused by Saltwater Harmful Algal Blooms (accessed 2026-12-10)",
+      "outcome": "supported",
+      "reason": "The supplied CDC clinical testing guidance was reviewed November 10, 2026. It supports specimen and reporting decisions, including its part of M13/M35. It supplies no new treatment or field observation rule and makes no claim to replace the Yellow Book.",
+      "section": "S09",
+      "challenge": "Is the newer CDC testing page an update to clinical treatment or an assay-specific source?",
+      "sources": [
+        {
+          "source_id": "cdc-marine-clinical-testing",
+          "passage_sha256": "859e940a96a08606be149184f76cea40e7dc8d07d4dd2b19e9313a70372776d5"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "- **fda-seafood-reporting** — How to Report Seafood-Related Toxin and Scombrotoxin Fish Poisoning Illnesses (accessed 2026-12-10)",
+      "outcome": "supported",
+      "reason": "FDA reporting guidance is marked current as of October 19, 2026. Its reporting and remnant instructions support M13, M28 and M35. Its clinical descriptions support recognition of severe syndromes. It is neither an epinephrine label nor an issuer of the chapter’s transport algorithm.",
+      "section": "S09",
+      "challenge": "Does the FDA reference establish clinical dosing authority?",
+      "sources": [
+        {
+          "source_id": "fda-seafood-reporting",
+          "passage_sha256": "6f149c145ef572bb3fd66f675af5d215d9c89ee13d59dfbcf8ecd57a375b19d2"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "- **wms-anaphylaxis-2022-full** — Wilderness Medical Society Clinical Practice Guidelines on Anaphylaxis",
+      "outcome": "supported",
+      "reason": "Gaudio et al., WMS 2022, 33(1), 75–91. The authors reproduce WAO criteria and describe expedition programs, then issue distinct graded recommendations. M03, M18–19, M22–23, M33, M42–46 and associated numbers are traceable to the WMS text, including p. 80 exposure control and p. 86 respiratory adjuncts. The accepted EAI example is clinical guidance. No manufacturer label is supplied or claimed as the basis. The cited online expedition appendices are not independently available; the decisions here are supported by the printed discussion, tables, notes and recommendations.",
+      "section": "S09",
+      "challenge": "Are WMS clinical recommendations, WAO criteria, provider protocols and device labels kept distinct?",
+      "sources": [
+        {
+          "source_id": "wms-anaphylaxis-2022-full",
+          "passage_sha256": "d8aa92e9ab58b5083d98729ad8b23b31f653d75bb25809437df9a3750b3fc327"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "- **pmid-11914401-abstract** — Ciguatera fish poisoning: a double-blind randomized trial of mannitol therapy. (accessed 2026-12-10)",
+      "outcome": "supported",
+      "reason": "The original supplied for PMID 11914401 is the author abstract. It establishes population, 24-hour comparison and infusion pain, with no evidence of an early responder subgroup or long-term advantage. Reviewed S01–S09, standalone summary, M01–M46, N01–N30 and all five named originals against the five requested teaching questions. There are no assigned verification units. No formal replacement is claimed. Currency is assessed against the supplied issuer versions only. Missing product labels, online supplements and longer follow-up do not underlie a treatment order here. Individual observation, transport, functional recovery and selected mannitol decisions remain with the identified clinicians.",
+      "section": "S09",
+      "challenge": "Is the double-blind trial represented as a guideline or full follow-up study? What remains outside this review?",
+      "sources": [
+        {
+          "source_id": "pmid-11914401-abstract",
+          "passage_sha256": "29c348a50cad8e92c62243cb1940f662e8ca8322263ceec0e48cc59131b7a718"
+        }
+      ]
+    }
+  ],
+  "independent": [
+    {
+      "candidate_quote": "**Meal history.** Record the seafood, source, co-diners and symptom sequence. Rapid flushing after shared fish suggests scombroid. [@cdc-yellow-book-marine-toxins] [@fda-seafood-reporting]",
+      "outcome": "supported",
+      "reason": "Rapid flushing in several tuna diners prompts a shared-meal history. CDC treats clustering as a clue. FDA asks for the species, source and number ill. Recording onset and sequence helps distinguish the individual who develops airway signs.",
+      "id": "card-history",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-marine-toxins",
+          "passage_sha256": "318a9abe6412ffb0c19b45000ee14323481e88c8c43910cbb53812c8712809eb"
+        },
+        {
+          "source_id": "cdc-yellow-book-marine-toxins",
+          "passage_sha256": "a9f1495220888285c70d7ccf6aa6f87640b19f1075af7736b3eb5d38654a7ec1"
+        },
+        {
+          "source_id": "fda-seafood-reporting",
+          "passage_sha256": "f2da0bd203b88c8a03370ea42c4c36923ba9ffb5ee51d5d9c55bf5d20f523f54"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "**Suspected anaphylaxis.** After a known or highly probable allergen, acute hives with persistent vomiting can signal anaphylaxis. Acute hypotension or respiratory compromise may be the sole finding. [@wms-anaphylaxis-2022-full]",
+      "outcome": "supported",
+      "reason": "Both WMS pathways apply after a known or highly probable allergen. Acute hives with persistent vomiting qualify even with normal blood pressure. Acute respiratory compromise or hypotension alone can also qualify, so waiting for a rash would miss a patient.",
+      "id": "card-recognition",
+      "sources": [
+        {
+          "source_id": "wms-anaphylaxis-2022-full",
+          "passage_sha256": "e4a1aa22ff09e4113ae003f950b15cd9ee2fd22aad5b791785deb8d6ee7bbb3d"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Give intramuscular (IM) epinephrine immediately for suspected anaphylaxis. Antihistamines must never delay it. [@wms-anaphylaxis-2022-full]",
+      "outcome": "supported",
+      "reason": "For a probable food reaction meeting clinical criteria, both direct immediate IM epinephrine. A competing toxin history or an available antihistamine supplies no reason to defer it.",
+      "id": "card-first-treatment",
+      "sources": [
+        {
+          "source_id": "wms-anaphylaxis-2022-full",
+          "passage_sha256": "e630b53835575ba0947c0dc53bf64cc39a26901c462120496112a718630db45e"
+        },
+        {
+          "source_id": "wms-anaphylaxis-2022-full",
+          "passage_sha256": "da1d694dae1f4a403466140978fa9acd6a2b0548843c9fcd97179c306260623e"
+        },
+        {
+          "source_id": "wms-anaphylaxis-2022-full",
+          "passage_sha256": "cb2d0b43341eb28bf456841bf4a8c9951e77d7ccafbc67d55518b8821ee62fe6"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Use 1 mg/mL epinephrine IM, preferably in the anterolateral thigh. US adults receive 0.3–0.5 mg, children 0.01 mg/kg up to the adult dose. Repeat IM every 5–15 minutes for inadequate response. [@wms-anaphylaxis-2022-full]",
+      "outcome": "supported",
+      "reason": "The US adult range is 0.3–0.5 mg per injection using the 1 mg/mL IM preparation. A 20 kg child receiving a measured dose gets 0.2 mg IM. The pediatric per-dose ceiling is the adult dose. The thigh is preferred and repeat dosing at 5–15 minutes depends on inadequate response. The IM preparation is supported by the distinct WMS adult-dose and vial descriptions despite the duplicated concentration in its preceding sentence.",
+      "id": "card-epi-dose",
+      "sources": [
+        {
+          "source_id": "wms-anaphylaxis-2022-full",
+          "passage_sha256": "108fd0547480fa89b097341c13c1d843d5c769c6c25655b14253362f554c4254"
+        },
+        {
+          "source_id": "wms-anaphylaxis-2022-full",
+          "passage_sha256": "fdd822f4123c639c22c003e0eef29379fdc76119c46ebfd380ecb07242b2e25f"
+        },
+        {
+          "source_id": "wms-anaphylaxis-2022-full",
+          "passage_sha256": "7fd71e403289215e4d8c405b9aed34e995fd0a239b68b9a4126df36928a6c7f2"
+        },
+        {
+          "source_id": "wms-anaphylaxis-2022-full",
+          "passage_sha256": "1e61c564384aa61945631a02b780a9d65900b497d4b6df5404dd780c57f30c9e"
+        },
+        {
+          "source_id": "wms-anaphylaxis-2022-full",
+          "passage_sha256": "a876fbf78623b216f41dd2017e166e88425d7a3f27426b82b4aae3eec2c1ea67"
+        },
+        {
+          "source_id": "wms-anaphylaxis-2022-full",
+          "passage_sha256": "98bfaa6e17f5a17a120ae2d75eb20fd93519d856d92e5d882f94f80fc7fe88de"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "WMS generally advises evacuation after treated anaphylaxis, even after recovery. Individualize transport. Ideally observe where recurrence and cardiorespiratory deterioration can be treated. [@wms-anaphylaxis-2022-full]",
+      "outcome": "supported",
+      "reason": "Clinical recovery on a remote boat still calls for an evacuation decision and access to treatment for recurrence. WMS generally favors evacuation but allows individual decisions about whether, when and how. Observation ideally includes both additional epinephrine and support for cardiorespiratory deterioration.",
+      "id": "card-after-epi",
+      "sources": [
+        {
+          "source_id": "wms-anaphylaxis-2022-full",
+          "passage_sha256": "3f6934714e2874a98fc5ae0e31964d8f56b8726f2a4903ad020b44d9dab9f205"
+        },
+        {
+          "source_id": "wms-anaphylaxis-2022-full",
+          "passage_sha256": "3426593c408fc9c176c9417f4dbe5b33b9c316dcecdb11cd21d586a4b37a00bc"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "**Stable scombroid.** An H1 antihistamine usually relieves symptoms in stable scombroid. [@cdc-yellow-book-marine-toxins]",
+      "outcome": "supported",
+      "reason": "For isolated flushing and itching with stable breathing and circulation after shared fish, CDC supports an H1 agent. The card confines this choice to stable scombroid.",
+      "id": "card-h1",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-marine-toxins",
+          "passage_sha256": "288a216c00dfc6f68ef42381226ef51652a8b5fe3453c6ee80ac7ae20833d65b"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Respiratory compromise, hypotension or malignant arrhythmia can require hospitalization even if flushing improves. [@cdc-yellow-book-marine-toxins]",
+      "outcome": "supported",
+      "reason": "A resolving rash with hypotension still warrants hospital-level assessment. CDC describes rare severe circulatory, rhythm and respiratory complications. Cutaneous improvement alone is insufficient reassurance.",
+      "id": "card-severe-scombroid",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-marine-toxins",
+          "passage_sha256": "d5d24c4261b2cc13dc7dc2bdb92ffc877e9d1633216117a55d6d323471cd4ef5"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "**Reef fish and sensory symptoms.** Gastroenteritis with paresthesia after reef fish suggests ciguatera. Cold allodynia or temperature reversal may be absent. [@cdc-yellow-book-marine-toxins]",
+      "outcome": "supported",
+      "reason": "Diarrhea and paresthesia after reef fish remain compatible with ciguatera when cold water feels normal. CDC does not require either distinctive temperature symptom.",
+      "id": "card-ciguatera-clue",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-marine-toxins",
+          "passage_sha256": "d88753e5b23c591303832b4d7bf73c45e5c917892d737bc1b6c92ee3bc777a82"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Replace substantial gastrointestinal losses with IV fluid and electrolytes in ciguatera. Symptomatic bradycardia may require atropine. [@cdc-yellow-book-marine-toxins]",
+      "outcome": "supported",
+      "reason": "Substantial losses warrant IV fluid and electrolyte replacement. Atropine is an option for symptomatic bradycardia. An isolated slow pulse in a perfused patient does not by itself require atropine.",
+      "id": "card-ciguatera-support",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-marine-toxins",
+          "passage_sha256": "7347c0bbe6bb261821e10ff7b7ef45fae1dd5d3b178c20cc6870a6a6928bcc87"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "**Field triage after seafood.** Evacuate urgently for dysphagia, progressive weakness, respiratory distress, hypotension, dangerous arrhythmia, seizure or declining consciousness. Assist ventilation if breathing is inadequate. [@cdc-yellow-book-marine-toxins] [@fda-seafood-reporting] [@wms-anaphylaxis-2022-full]",
+      "outcome": "supported",
+      "reason": "Activate urgent transfer for bulbar dysfunction or advancing weakness before complete paralysis, or for respiratory distress, hypotension, dangerous rhythm, seizure or obtundation. CDC describes ventilatory and circulatory failure, FDA describes seizures and death with delayed ventilation, and WMS supports critical care for persistent shock or hypoxia in anaphylaxis. Assisted ventilation for inadequate breathing is an immediate field action. The combined list is the authors’ triage synthesis.",
+      "id": "card-danger",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-marine-toxins",
+          "passage_sha256": "a613bb56fe5c9101f11edf011ba5f9062c03d6e59515c32a44b861568cb1f7e9"
+        },
+        {
+          "source_id": "cdc-yellow-book-marine-toxins",
+          "passage_sha256": "d5d24c4261b2cc13dc7dc2bdb92ffc877e9d1633216117a55d6d323471cd4ef5"
+        },
+        {
+          "source_id": "fda-seafood-reporting",
+          "passage_sha256": "db82e34857921a11c944ecbc2f962b7c063da8cd464f754f12428c9e96ea8d50"
+        },
+        {
+          "source_id": "fda-seafood-reporting",
+          "passage_sha256": "483e43f1bce0ceeb2c05b5741b29a5793784e75a054f6afcf630ecee5dd6993d"
+        },
+        {
+          "source_id": "wms-anaphylaxis-2022-full",
+          "passage_sha256": "87dea1d6f199e42a56cd4a2c598c827326965fff2d3b1ea4ef1c27c96964ded0"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "**Shellfish and pufferfish disposition.** After shellfish, tingling can precede paralysis. Recheck swallowing, strength and breathing. Favor early transfer if monitoring or ventilation is unreliable. Seek advice en route if reachable. [@cdc-yellow-book-marine-toxins] [@fda-seafood-reporting]",
+      "outcome": "supported",
+      "reason": "Early paresthesia after shellfish can progress. Serial swallowing, strength and breathing checks detect that change. With no reliable observer or ventilation, transfer while advice is sought en route. Neither issuer specifies a safe waiting interval or requires authorization before departure.",
+      "id": "card-shellfish",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-marine-toxins",
+          "passage_sha256": "7a36c9b6a0e83ca251bc1f392c031c41e4726ddd81f870a8e98beeb53ee55ade"
+        },
+        {
+          "source_id": "cdc-yellow-book-marine-toxins",
+          "passage_sha256": "a613bb56fe5c9101f11edf011ba5f9062c03d6e59515c32a44b861568cb1f7e9"
+        },
+        {
+          "source_id": "fda-seafood-reporting",
+          "passage_sha256": "48bbcbe644fa059fabe6aa4631fb0aec372ef42cca438f9747cf9f10e065a38c"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Suspect pufferfish poisoning even with oral tingling alone after fugu. Admit all suspected cases for hospital observation and moderate or severe cases to intensive care. [@cdc-yellow-book-marine-toxins]",
+      "outcome": "supported",
+      "reason": "An otherwise well diner with new mouth tingling after fugu needs hospital observation for possible deterioration. CDC recommends ICU admission for moderate or severe poisoning. The card does not apply the discretionary field approach to shellfish tingling to this patient.",
+      "id": "card-puffer",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-marine-toxins",
+          "passage_sha256": "dd6f8a53399423883fcf1fdf1f6ca7d5838544c39d746c2063bf7ac88de754ce"
+        },
+        {
+          "source_id": "cdc-yellow-book-marine-toxins",
+          "passage_sha256": "51cdaa60f2c9bdf329013a0a477ffcc23a9d834d75aae902892e8b7b2f479048"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Consider two patients at a boat supper. After eating tuna, both diners flush. One has itching and a headache. The other has a known fish allergy, develops generalized hives and keeps vomiting. They may have shared an exposure and still need different treatment. Examine each patient as soon as symptoms are reported. Assess the airway, respiratory effort and circulation while someone else records the species or menu description, harvest or purchase site, storage history, meal time, first symptom and which diners ate each dish. Ask which symptoms came next and whether the patient has food allergy, asthma or cardiovascular disease. [@cdc-yellow-book-marine-toxins] [@wms-anaphylaxis-2022-full] [@fda-seafood-reporting]",
+      "outcome": "supported",
+      "reason": "Assess each diner immediately. CDC supports the shared exposure clue, FDA supports the source history, and WMS prioritizes airway, breathing and circulation. With one rescuer, attending to the patient takes priority over identifying the fish. Generalized hives and ongoing vomiting after a known allergen change that person's treatment despite the cluster.",
+      "id": "individual-assessment",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-marine-toxins",
+          "passage_sha256": "a9f1495220888285c70d7ccf6aa6f87640b19f1075af7736b3eb5d38654a7ec1"
+        },
+        {
+          "source_id": "wms-anaphylaxis-2022-full",
+          "passage_sha256": "e4a1aa22ff09e4113ae003f950b15cd9ee2fd22aad5b791785deb8d6ee7bbb3d"
+        },
+        {
+          "source_id": "wms-anaphylaxis-2022-full",
+          "passage_sha256": "f7fb41848fc9d460253c97729bc8879953b12d89cdacde38119792de23fdcb1e"
+        },
+        {
+          "source_id": "fda-seafood-reporting",
+          "passage_sha256": "f2da0bd203b88c8a03370ea42c4c36923ba9ffb5ee51d5d9c55bf5d20f523f54"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Listen to the patient speak. A hoarse voice with laryngeal swelling after a likely allergen raises concern for anaphylaxis. A voice that weakens as lip tingling spreads after clams can herald loss of bulbar and respiratory muscle function. Either patient may need help breathing. Give IM epinephrine when anaphylaxis is suspected. Prepare to assist ventilation when weakness advances. When the picture is still evolving, these preparations can proceed together. [@wms-anaphylaxis-2022-full] [@cdc-yellow-book-marine-toxins]",
+      "outcome": "supported",
+      "reason": "Acute laryngeal involvement after a likely allergen justifies IM epinephrine. Progressive bulbar weakness after clams predicts ventilatory failure. Preparing to ventilate while treating suspected anaphylaxis avoids forcing an early choice of cause.",
+      "id": "voice-and-airway",
+      "sources": [
+        {
+          "source_id": "wms-anaphylaxis-2022-full",
+          "passage_sha256": "44591ee860e9da2a3f02e8fbf8cbf4edd261787a3773dab3041a48731ff78ba0"
+        },
+        {
+          "source_id": "wms-anaphylaxis-2022-full",
+          "passage_sha256": "e630b53835575ba0947c0dc53bf64cc39a26901c462120496112a718630db45e"
+        },
+        {
+          "source_id": "cdc-yellow-book-marine-toxins",
+          "passage_sha256": "a613bb56fe5c9101f11edf011ba5f9062c03d6e59515c32a44b861568cb1f7e9"
+        },
+        {
+          "source_id": "fda-seafood-reporting",
+          "passage_sha256": "48bbcbe644fa059fabe6aa4631fb0aec372ef42cca438f9747cf9f10e065a38c"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "The authors’ field triage approach is to activate rescue while stabilizing patients with bulbar, respiratory, circulatory or severe neurologic signs. Ask who can assist ventilation during the journey, how long that assistance can be sustained and where definitive respiratory support is available. Compare the time to effective care by each safe route. If the crew can sustain ventilation and a direct trip to the receiving hospital is fastest, go directly. A rendezvous or a stop at a nearer facility for stabilization and onward transfer can help when it brings needed support sooner.",
+      "outcome": "supported",
+      "reason": "If the crew can ventilate throughout a faster direct journey, proceed to definitive care. If support would fail first, a nearer stabilization point or intercept can shorten time to effective ventilation. FDA and CDC identify time to respiratory support as consequential. WMS individualizes anaphylaxis rescue. None prescribes a universal hospital bypass, mandatory intermediate stop or call before departure.",
+      "id": "transport-route",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-marine-toxins",
+          "passage_sha256": "b0f92f52cc34dcc0e173c6292a3577f89d773f5723cdbec7ccc46c26847ce2b5"
+        },
+        {
+          "source_id": "cdc-yellow-book-marine-toxins",
+          "passage_sha256": "70aa2280cc4d270ec59cca3cca821fdcfe9001c13d06c95356f5699e55e8d78b"
+        },
+        {
+          "source_id": "wms-anaphylaxis-2022-full",
+          "passage_sha256": "87dea1d6f199e42a56cd4a2c598c827326965fff2d3b1ea4ef1c27c96964ded0"
+        },
+        {
+          "source_id": "wms-anaphylaxis-2022-full",
+          "passage_sha256": "3f6934714e2874a98fc5ae0e31964d8f56b8726f2a4903ad020b44d9dab9f205"
+        },
+        {
+          "source_id": "fda-seafood-reporting",
+          "passage_sha256": "483e43f1bce0ceeb2c05b5741b29a5793784e75a054f6afcf630ecee5dd6993d"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Recheck voice, swallowing, limb strength, alertness, breathing, pulse and blood pressure during transport. Report the trend and the time of ingestion at handoff. [@cdc-yellow-book-marine-toxins] [@wms-anaphylaxis-2022-full]",
+      "outcome": "supported",
+      "reason": "A weakening voice or falling respiratory effort during a carry changes support and destination urgency even with an initially reassuring exam. Serial assessment and reporting the ingestion time are field applications of the progression documented by CDC and WMS.",
+      "id": "transport-rechecks",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-marine-toxins",
+          "passage_sha256": "79e373a0498009f8d1d07f62ae92b31397be69b1052fd287f8a96ea31bf17fea"
+        },
+        {
+          "source_id": "cdc-yellow-book-marine-toxins",
+          "passage_sha256": "dd6f8a53399423883fcf1fdf1f6ca7d5838544c39d746c2063bf7ac88de754ce"
+        },
+        {
+          "source_id": "wms-anaphylaxis-2022-full",
+          "passage_sha256": "71f53a452f6e58ebe67f9ddcea7a54c2d2c3a6fa2ae831756aa9a50485a61a15"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Tuna, mackerel and mahi-mahi have histidine-rich flesh. Bacteria can convert it to histamine and other scombrotoxins before inadequately chilled fish reach the galley. The fish usually look, smell and taste normal, although an affected portion sometimes tastes sharp or peppery. Sunburn-like flushing, itching, headache, palpitations, cramps and diarrhea soon after the meal fit scombroid, especially in a cluster. Scombroid usually begins 10–60 minutes after ingestion. The first symptoms of ciguatera usually appear in 3–6 hours but can be delayed up to 30 hours. [@cdc-yellow-book-marine-toxins]",
+      "outcome": "supported",
+      "reason": "CDC describes improper chilling, usually normal appearance, the flushing cluster and usual 10–60 minute scombroid onset. FDA describes onset within minutes to a few hours. CDC describes initial ciguatera symptoms usually at 3–6 hours, occasionally up to 30. These are diagnostic clues. A later onset or normal-tasting meal does not exclude either illness.",
+      "id": "onset-differential",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-marine-toxins",
+          "passage_sha256": "efd8ef762654fa00a3814e79f60f7cc8ffedb3c14e91ab258069a7629d1b3599"
+        },
+        {
+          "source_id": "cdc-yellow-book-marine-toxins",
+          "passage_sha256": "e3397cbc67e4e54d96d6da3faef8226a4b1b310989b3eac847c1146d484c1caf"
+        },
+        {
+          "source_id": "cdc-yellow-book-marine-toxins",
+          "passage_sha256": "318a9abe6412ffb0c19b45000ee14323481e88c8c43910cbb53812c8712809eb"
+        },
+        {
+          "source_id": "cdc-yellow-book-marine-toxins",
+          "passage_sha256": "ee114b8c87283f0aa8118bb6a926f4e9eab3354864adc5e8c3b3d1376ffa9cae"
+        },
+        {
+          "source_id": "fda-seafood-reporting",
+          "passage_sha256": "72edd6bb9de2559aece28bf06febeca7ca12347f7a00e760687130d12a81c2cb"
+        },
+        {
+          "source_id": "fda-seafood-reporting",
+          "passage_sha256": "50e76a0510d18c2e2c159062da50a6d50546bb86b825df1f40c1ebe32bd8913e"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "One unaffected companion cannot exclude poisoning, and a second patient with flushing cannot exclude anaphylaxis in the first. [@cdc-yellow-book-marine-toxins] [@wms-anaphylaxis-2022-full]",
+      "outcome": "supported",
+      "reason": "CDC's clustering clue changes likelihood. WMS recognizes scombroid as a mimic and provides criteria for individual reactions. Treat a hypotensive allergic diner despite a second flushed diner. One well diner is no proof of a safe meal.",
+      "id": "cluster-exception",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-marine-toxins",
+          "passage_sha256": "a9f1495220888285c70d7ccf6aa6f87640b19f1075af7736b3eb5d38654a7ec1"
+        },
+        {
+          "source_id": "wms-anaphylaxis-2022-full",
+          "passage_sha256": "e4a1aa22ff09e4113ae003f950b15cd9ee2fd22aad5b791785deb8d6ee7bbb3d"
+        },
+        {
+          "source_id": "wms-anaphylaxis-2022-full",
+          "passage_sha256": "56f282dfe9115072dfe954e4df0ec66139c2a01f7e40d03867622b72ecfd18d8"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "**Recognizing anaphylaxis.** The Wilderness Medical Society (WMS) describes the World Allergy Organization criteria in the setting of a known or highly probable allergen. Sudden skin or mucosal involvement accompanied by respiratory compromise, hypotension or persistent gastrointestinal symptoms fits the syndrome. Acute respiratory compromise, including severe bronchospasm or laryngeal involvement, or acute hypotension can also identify anaphylaxis without skin findings. In the boat example, give the diner with hives and persistent vomiting IM epinephrine now even if blood pressure and breathing are normal. A diner already wheezing from anaphylaxis at first examination also needs immediate treatment.",
+      "outcome": "supported",
+      "reason": "The introductory exposure condition applies to both diagnostic pathways. Persistent GI symptoms with sudden hives suffice in the example. Laryngeal or bronchial compromise may occur without skin signs. Both the diner with persistent vomiting and the one already wheezing from anaphylaxis receive immediate treatment.",
+      "id": "clinical-criteria",
+      "sources": [
+        {
+          "source_id": "wms-anaphylaxis-2022-full",
+          "passage_sha256": "0f861f77acc48d30c2259e909175bf0dc1501ee7dbc4f2747407417c2c3e3871"
+        },
+        {
+          "source_id": "wms-anaphylaxis-2022-full",
+          "passage_sha256": "aab59442404d9697d7ee3957d6a3563cc9da113b448ed48669fcc624546e70f7"
+        },
+        {
+          "source_id": "wms-anaphylaxis-2022-full",
+          "passage_sha256": "febe9cde597d114c4d4050d40dbbe0682fa6065634b289412a6dd30a5028098a"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Do not induce vomiting to remove a food allergen. If cooking is still putting the food allergen into the air, stop cooking that food and move the patient away when feasible. [@wms-anaphylaxis-2022-full] If someone is steaming shellfish, a second rescuer can shut off the heat while the first gives IM epinephrine. [@wms-anaphylaxis-2022-full]",
+      "outcome": "supported",
+      "reason": "For steaming shellfish, stop ongoing aerosol exposure and move the patient when feasible while giving epinephrine. After an ingestion, inducing vomiting has no established benefit and risks delaying the injection.",
+      "id": "exposure-removal",
+      "sources": [
+        {
+          "source_id": "wms-anaphylaxis-2022-full",
+          "passage_sha256": "888b6aa7901957145637bf9e3d3d69604dec66e4d65b89c2b15354f1d860572e"
+        },
+        {
+          "source_id": "wms-anaphylaxis-2022-full",
+          "passage_sha256": "175a1a2a75a6a8fd763a816b195ad9d4beff23ff5536fd2c6e379aad84bb22ba"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "**Delivering epinephrine.** Use 1 mg/mL epinephrine IM, preferably in the anterolateral thigh. US adults receive 0.3–0.5 mg, children 0.01 mg/kg up to the adult dose. Repeat IM every 5–15 minutes for inadequate response. [@wms-anaphylaxis-2022-full]",
+      "outcome": "supported",
+      "reason": "WMS gives 1 mg/mL for the IM preparation, 0.3–0.5 mg per US adult dose and 0.01 mg/kg for children up to the adult per-dose maximum. A 10 kg child receiving a measured dose gets 0.1 mg. Reassess for another IM dose every 5–15 minutes for inadequate response. A good response does not require a scheduled repeat.",
+      "id": "chapter-epi-dose",
+      "sources": [
+        {
+          "source_id": "wms-anaphylaxis-2022-full",
+          "passage_sha256": "da1d694dae1f4a403466140978fa9acd6a2b0548843c9fcd97179c306260623e"
+        },
+        {
+          "source_id": "wms-anaphylaxis-2022-full",
+          "passage_sha256": "108fd0547480fa89b097341c13c1d843d5c769c6c25655b14253362f554c4254"
+        },
+        {
+          "source_id": "wms-anaphylaxis-2022-full",
+          "passage_sha256": "fdd822f4123c639c22c003e0eef29379fdc76119c46ebfd380ecb07242b2e25f"
+        },
+        {
+          "source_id": "wms-anaphylaxis-2022-full",
+          "passage_sha256": "7fd71e403289215e4d8c405b9aed34e995fd0a239b68b9a4126df36928a6c7f2"
+        },
+        {
+          "source_id": "wms-anaphylaxis-2022-full",
+          "passage_sha256": "1e61c564384aa61945631a02b780a9d65900b497d4b6df5404dd780c57f30c9e"
+        },
+        {
+          "source_id": "wms-anaphylaxis-2022-full",
+          "passage_sha256": "a876fbf78623b216f41dd2017e166e88425d7a3f27426b82b4aae3eec2c1ea67"
+        },
+        {
+          "source_id": "wms-anaphylaxis-2022-full",
+          "passage_sha256": "98bfaa6e17f5a17a120ae2d75eb20fd93519d856d92e5d882f94f80fc7fe88de"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "The deltoid is an acceptable IM site if the thigh is inaccessible. Use an appropriate autoinjector or, with the training and supplies to measure the dose accurately, a syringe. Stabilize a young child's leg during injection. Check the strength on the ampule before drawing up an IM dose.",
+      "outcome": "supported",
+      "reason": "If the thigh is inaccessible, the deltoid is acceptable. WMS allows trained syringe use and warns of calculation and drawing errors. Checking the ampule strength and immobilizing a small child's leg address different hazards. An available appropriate autoinjector avoids a calculation at the scene.",
+      "id": "injection-technique",
+      "sources": [
+        {
+          "source_id": "wms-anaphylaxis-2022-full",
+          "passage_sha256": "3e0f7033717570b08cd6b1c52172d3cb17dd82205a2aeb11a410a5eabc328416"
+        },
+        {
+          "source_id": "wms-anaphylaxis-2022-full",
+          "passage_sha256": "c829b99b8aaccca288ac6b091903cf753a423f665f4d04033dc297d590ebb851"
+        },
+        {
+          "source_id": "wms-anaphylaxis-2022-full",
+          "passage_sha256": "95a4b28c5f4007c8060958a3e0ecb93147abef64dc6f477ba190c9ac73bae600"
+        },
+        {
+          "source_id": "wms-anaphylaxis-2022-full",
+          "passage_sha256": "1ea8a4f83ded83141e45196cfd2f1872ff7f5375bb17cde9c6330da2a797028a"
+        },
+        {
+          "source_id": "wms-anaphylaxis-2022-full",
+          "passage_sha256": "e4b51c9bcae0886b83792a8ab61c7d9cd95365a6180dec20b400c62498df48a6"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "WMS accepts a 0.15 mg epinephrine autoinjector for children weighing 7.5–25 kg. It describes no cumulative IM maximum for children or adults treated for anaphylaxis. [@wms-anaphylaxis-2022-full] For a child outside the 7.5–25 kg range, use the appropriate device instructions or a trained provider’s measured weight-based IM dose. A poor response calls for additional rescue resources as IM dosing continues.",
+      "outcome": "supported",
+      "reason": "A 7.5 kg or 25 kg child is within the stated accepted range for the 0.15 mg device. This is a fixed-dose option alongside measured dosing and actual device instructions. WMS has no cumulative IM ceiling but retains a per-dose limit, reassessment and critical-care escalation. Outside that range the manuscript gives no unverified device-specific dose.",
+      "id": "fixed-dose-and-repeat",
+      "sources": [
+        {
+          "source_id": "wms-anaphylaxis-2022-full",
+          "passage_sha256": "a876fbf78623b216f41dd2017e166e88425d7a3f27426b82b4aae3eec2c1ea67"
+        },
+        {
+          "source_id": "wms-anaphylaxis-2022-full",
+          "passage_sha256": "98bfaa6e17f5a17a120ae2d75eb20fd93519d856d92e5d882f94f80fc7fe88de"
+        },
+        {
+          "source_id": "wms-anaphylaxis-2022-full",
+          "passage_sha256": "9f4141b3b69ac14e5cd1525fa7279080023447a74fce1c7c78a6de089f821689"
+        },
+        {
+          "source_id": "wms-anaphylaxis-2022-full",
+          "passage_sha256": "87dea1d6f199e42a56cd4a2c598c827326965fff2d3b1ea4ef1c27c96964ded0"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Older patients with cardiac disease and young children with narrow airways may tolerate the reaction poorly. There is no absolute contraindication to epinephrine for anaphylaxis. IV administration adds risk and generally requires advanced expertise and monitoring. [@wms-anaphylaxis-2022-full]",
+      "outcome": "supported",
+      "reason": "For an older person with coronary disease or a young child with airway swelling, the disease itself may be poorly tolerated. Give indicated IM treatment. IV administration has distinct risks and requires advanced expertise and monitoring.",
+      "id": "cardiac-risk",
+      "sources": [
+        {
+          "source_id": "wms-anaphylaxis-2022-full",
+          "passage_sha256": "3acc677224a32711dd76c85d26abe77e7dca1c13a7346f4d2146898c58ec8f5b"
+        },
+        {
+          "source_id": "wms-anaphylaxis-2022-full",
+          "passage_sha256": "d3253ab72cf907e9a8295d1fe3e235babfc18c0425dd87e3af931e1d832b0a2d"
+        },
+        {
+          "source_id": "wms-anaphylaxis-2022-full",
+          "passage_sha256": "ebc81d4df6127bf0855d9c5c2be55e431d0e28ef352ec948d361986052eaf7fa"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "**After the first dose.** Reassess breathing, blood pressure, pulse, alertness and response to epinephrine. For refractory anaphylaxis, give oxygen for hypoxia when available. For hypotension after epinephrine, IV crystalloid may be given with additional IM epinephrine. Persistent shock or hypoxia requires critical care. [@wms-anaphylaxis-2022-full]",
+      "outcome": "supported",
+      "reason": "After IM treatment, reassess clinical response. Provide available oxygen for hypoxia in refractory illness, add IV crystalloid with additional IM epinephrine for hypotension, and obtain critical care for persistent hypoxia or shock. A patient with worsening ventilation needs respiratory support as well as oxygen.",
+      "id": "post-dose-support",
+      "sources": [
+        {
+          "source_id": "wms-anaphylaxis-2022-full",
+          "passage_sha256": "87dea1d6f199e42a56cd4a2c598c827326965fff2d3b1ea4ef1c27c96964ded0"
+        },
+        {
+          "source_id": "wms-anaphylaxis-2022-full",
+          "passage_sha256": "1dbc663aa98722372693b23064e405d561381fa5a10d0ba6d8f7acf83155fe48"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "WMS allows an inhaled beta agonist for wheezing, especially with asthma.",
+      "outcome": "supported",
+      "reason": "WMS permits an inhaled beta agonist as secondary therapy for wheeze, especially with asthma. It does not require asthma or a failed series of IM doses before addressing bronchospasm. The first treatment for anaphylaxis remains IM epinephrine.",
+      "id": "beta-agonist",
+      "sources": [
+        {
+          "source_id": "wms-anaphylaxis-2022-full",
+          "passage_sha256": "fe3a544fe89b7cbfe884fa3e65133ef8b7bf1aec34a678dbcd6c88cf48262a60"
+        },
+        {
+          "source_id": "wms-anaphylaxis-2022-full",
+          "passage_sha256": "f25e7bc20d1595e2a8afd4fde1464b4f57c78843a1eb461e42cb700815b49dc8"
+        },
+        {
+          "source_id": "wms-anaphylaxis-2022-full",
+          "passage_sha256": "cb2d0b43341eb28bf456841bf4a8c9951e77d7ccafbc67d55518b8821ee62fe6"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For patients with asthma and anaphylaxis affecting breathing, WMS recommends corticosteroids as an adjunct. [@wms-anaphylaxis-2022-full] Use the applicable anaphylaxis or asthma protocol after the first IM dose. Steroid benefit in anaphylaxis overall is uncertain and onset takes hours. Neither adjunct should delay repeat IM epinephrine for an inadequate response, respiratory support or evacuation.",
+      "outcome": "supported",
+      "reason": "WMS specifically recommends steroids for respiratory anaphylaxis in an asthmatic patient. General benefit is inconsistent and onset can take hours. After immediate IM epinephrine, an applicable protocol guides adjuncts. Persistent compromise calls for further IM treatment, respiratory support and transport without waiting for the adjunct.",
+      "id": "steroid-and-sequence",
+      "sources": [
+        {
+          "source_id": "wms-anaphylaxis-2022-full",
+          "passage_sha256": "282b692266d6de793d621e49ebe030e13ac1ef64a0bb6d544bb1160b37a6158a"
+        },
+        {
+          "source_id": "wms-anaphylaxis-2022-full",
+          "passage_sha256": "2299b78af607aca8ea07bc7f599fe0c74b81635f6639b2588994f3d7b6b4cfce"
+        },
+        {
+          "source_id": "wms-anaphylaxis-2022-full",
+          "passage_sha256": "91dce5358cc7df1669f5bd41e1e1ef576c489d22e053f94840c2423c638a0ae3"
+        },
+        {
+          "source_id": "wms-anaphylaxis-2022-full",
+          "passage_sha256": "cb2d0b43341eb28bf456841bf4a8c9951e77d7ccafbc67d55518b8821ee62fe6"
+        },
+        {
+          "source_id": "wms-anaphylaxis-2022-full",
+          "passage_sha256": "98bfaa6e17f5a17a120ae2d75eb20fd93519d856d92e5d882f94f80fc7fe88de"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Prepare litter transport for ongoing cardiovascular or respiratory symptoms. Recumbency may help with hypotension, while a breathless patient may need a more upright position to tolerate transport.",
+      "outcome": "supported",
+      "reason": "Prepare a litter for continuing respiratory or circulatory symptoms. A hypotensive patient may benefit from recumbency, while a breathless patient who cannot tolerate supine transport can be positioned for comfort.",
+      "id": "position-and-carry",
+      "sources": [
+        {
+          "source_id": "wms-anaphylaxis-2022-full",
+          "passage_sha256": "0bd258c6cb4cf4779eb735442fb5aec0b35a4d59feebf11fcdba3e7def385584"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "When shock persists despite repeated IM treatment and fluids, the critical-care team can consider IV epinephrine or another vasopressor with hemodynamic monitoring.",
+      "outcome": "supported",
+      "reason": "For shock persisting despite IM treatment and fluid, WMS permits monitored IV epinephrine or another vasopressor in critical care. No field IV bolus is prescribed. WMS also lists glucagon as an option for refractory hypotension on long-term beta blockers. The candidate's nonexclusive examples leave that decision open.",
+      "id": "refractory-pressor",
+      "sources": [
+        {
+          "source_id": "wms-anaphylaxis-2022-full",
+          "passage_sha256": "bdbcfb5e3216c256dda920aa48f266c284594c61db92ff4b4c0c01f376ac0cfa"
+        },
+        {
+          "source_id": "wms-anaphylaxis-2022-full",
+          "passage_sha256": "d1c08cb6b577ebe2475c0fd0b95e971961d01ce59965846278260e8d18248f5a"
+        },
+        {
+          "source_id": "wms-anaphylaxis-2022-full",
+          "passage_sha256": "d2d981852387383a2d4a6348a0cc39578f35e5f81c2a12ca753a1c53f903173e"
+        },
+        {
+          "source_id": "wms-anaphylaxis-2022-full",
+          "passage_sha256": "63aa67bc38c1bf951d68cf28dc3e9bf69f87498e3c776db9b7ff767c53aeeb86"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "If anaphylaxis recurs hours after initial recovery, WMS supports giving IM epinephrine again.",
+      "outcome": "supported",
+      "reason": "Recurrent anaphylaxis several hours after apparent recovery warrants IM epinephrine again even without further exposure. The 5–15 minute interval for persistence imposes no time limit on treating recurrence.",
+      "id": "biphasic-treatment",
+      "sources": [
+        {
+          "source_id": "wms-anaphylaxis-2022-full",
+          "passage_sha256": "6d9f78b6b8dce230813f10d7b9ee5bde1e4ee7789261e08ec116e1b595ec54bb"
+        },
+        {
+          "source_id": "wms-anaphylaxis-2022-full",
+          "passage_sha256": "98bfaa6e17f5a17a120ae2d75eb20fd93519d856d92e5d882f94f80fc7fe88de"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Antihistamines can relieve hives and itching but cannot reverse upper-airway edema or shock. [@wms-anaphylaxis-2022-full]",
+      "outcome": "supported",
+      "reason": "Give an antihistamine for hives or itch when appropriate. In anaphylactic shock or upper-airway swelling it cannot substitute for epinephrine regardless of improvement in the rash.",
+      "id": "antihistamine-limits",
+      "sources": [
+        {
+          "source_id": "wms-anaphylaxis-2022-full",
+          "passage_sha256": "9280a62692e49bed7675355f89f657b688a1b8b62a1b5954d4003f5a5edc0230"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For the companion with typical flushing, itching and headache, an H1 antihistamine usually helps if the working diagnosis is scombroid. For a child, select an age-appropriate H1 agent and use a pediatric reference for the selected H1 product and formulation, or ask the receiving clinician or pharmacist to select the dose.",
+      "outcome": "supported",
+      "reason": "CDC supports H1 treatment in stable scombroid and supplies no product-specific pediatric dose. WMS Table 7 lists different pediatric regimens by agent for secondary treatment of anaphylaxis. Its footnote is not a pediatric scombroid prescription. For a child of known age and weight, check the actual product and pediatric reference or have a clinician or pharmacist choose the dose.",
+      "physician_review": {
+        "decision_owner": "Receiving clinician or pharmacist advising the treating provider",
+        "interim_action_quote": "For a child, select an age-appropriate H1 agent and use a pediatric reference for the selected H1 product and formulation, or ask the receiving clinician or pharmacist to select the dose.",
+        "question": "Which H1 agent, formulation and dose are appropriate for this child's age, weight and available product?"
+      },
+      "id": "pediatric-scombroid",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-marine-toxins",
+          "passage_sha256": "288a216c00dfc6f68ef42381226ef51652a8b5fe3453c6ee80ac7ae20833d65b"
+        },
+        {
+          "source_id": "wms-anaphylaxis-2022-full",
+          "passage_sha256": "d4f9093ce503e4c2220de1b1ed7cba5078f2f666b2f9681696ef394bd8af7e75"
+        },
+        {
+          "source_id": "wms-anaphylaxis-2022-full",
+          "passage_sha256": "c0e146274d29f32ebcb3fc4841e5ad357f4fb33a3f6c85146f30aff0f1aedf1e"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "H2 antihistamines may also provide some relief in scombroid poisoning. [@cdc-yellow-book-marine-toxins]",
+      "outcome": "supported",
+      "reason": "CDC allows possible H2 symptom relief in scombroid. Persistent itch after a stable shared-meal reaction leaves room for adjunctive treatment. This sentence promises no protection from shock and imposes no requirement to add H2.",
+      "id": "h2-scombroid",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-marine-toxins",
+          "passage_sha256": "288a216c00dfc6f68ef42381226ef51652a8b5fe3453c6ee80ac7ae20833d65b"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Untreated scombroid symptoms usually resolve within 12 hours but can last up to 48 hours. [@cdc-yellow-book-marine-toxins]",
+      "outcome": "supported",
+      "reason": "The stated figures accurately reproduce the Yellow Book's untreated course. FDA describes symptoms lasting 12 hours to a few days without specifying untreated patients. A patient still ill on a later day merits reassessment. Neither source validates ruling out the diagnosis or discharging a patient by this clock.",
+      "id": "scombroid-course",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-marine-toxins",
+          "passage_sha256": "1ced6a0fb3a74815197ddeb647e7d27750c1a852a7ec481d5d5617d6b7041fde"
+        },
+        {
+          "source_id": "fda-seafood-reporting",
+          "passage_sha256": "50e76a0510d18c2e2c159062da50a6d50546bb86b825df1f40c1ebe32bd8913e"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Recheck breathing, pressure and rhythm. The patient whose rash fades but whose wheeze or hypotension persists needs urgent transport. For mild, improving illness the field clinician can weigh continued observation against access to reassessment and transport. Neither the duration of flushing nor its response to treatment establishes a camp discharge time. [@cdc-yellow-book-marine-toxins]",
+      "outcome": "supported",
+      "reason": "Persistent wheeze or hypotension after the rash fades warrants urgent transport. For mild improving symptoms the Yellow Book gives a usual course and describes rare hospital-level complications. It supplies no validated field discharge time. Reassessment and access to rescue inform continued observation.",
+      "physician_review": {
+        "decision_owner": "Field clinician responsible for reassessment and transport",
+        "interim_action_quote": "Recheck breathing, pressure and rhythm.",
+        "question": "Can this improving patient be observed here with reliable reassessment and timely transport if breathing, pressure or rhythm changes?"
+      },
+      "id": "scombroid-disposition",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-marine-toxins",
+          "passage_sha256": "dd3a6581a12f04fb86355c515b75dcc50aa37587204e0baf391fdbd50d420b4a"
+        },
+        {
+          "source_id": "cdc-yellow-book-marine-toxins",
+          "passage_sha256": "1ced6a0fb3a74815197ddeb647e7d27750c1a852a7ec481d5d5617d6b7041fde"
+        },
+        {
+          "source_id": "cdc-yellow-book-marine-toxins",
+          "passage_sha256": "288a216c00dfc6f68ef42381226ef51652a8b5fe3453c6ee80ac7ae20833d65b"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Ciguatoxins and maitotoxin can accumulate along reef food chains. Large predatory fish pose particular risk, but herbivorous and omnivorous reef fish can also carry toxin. [@cdc-yellow-book-marine-toxins] A history of grouper or snapper caught near a tropical reef can be relevant even if the patient presents far inland after travel or eats imported fish. Ask about painful or apparently loose teeth, burning or itching skin and what happens on touching cold water. A patient who says cold water burns or feels hot may have cold allodynia or temperature reversal. Either complaint links the sensory illness to the meal, but both can be absent.",
+      "outcome": "supported",
+      "reason": "An inland patient who ate imported snapper can have ciguatera. CDC describes food-chain concentration, risk from some nonpredatory reef fish, travel and imports. Ask about dental and cold-evoked sensory symptoms. Their absence cannot rule out the exposure.",
+      "id": "reef-exposure",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-marine-toxins",
+          "passage_sha256": "041b6dac6dc6ac46c033fd555acae5cf03985f87027880d7287074d48d61e734"
+        },
+        {
+          "source_id": "cdc-yellow-book-marine-toxins",
+          "passage_sha256": "4efdee918522cf8e4cb32808a963839ac59fcb5d745eb73ae9716073d25d6a30"
+        },
+        {
+          "source_id": "cdc-yellow-book-marine-toxins",
+          "passage_sha256": "ac4a2ca0508924ee24cb9b5a1ff0446f7cd54b52e8fcf2420ece653deba3d60f"
+        },
+        {
+          "source_id": "cdc-yellow-book-marine-toxins",
+          "passage_sha256": "4cdf15e3cfb258418356a34e791767c31d2520582cf8c101f83f28a5ecdfa830"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "CDC’s table gives 1–6 hours for gastrointestinal symptoms of ciguatera and a possible delay of up to 96 hours for neurologic symptoms. [@cdc-yellow-book-marine-toxins] A patient can therefore develop neurologic symptoms well after the initial diarrhea has stopped. Bradycardia, heart block and hypotension can accompany the neurologic illness. Neurologic symptoms often last days to weeks and occasionally months or years. [@cdc-yellow-book-marine-toxins]",
+      "outcome": "supported",
+      "reason": "CDC's table describes GI onset at 1–6 hours and neurologic symptoms delayed up to 96 hours. Its prose describes usual first symptoms at 3–6 hours with later exceptions. A patient who develops paresthesia after diarrhea subsides still fits. Check for heart block, bradycardia and hypotension, and recognize that sensory symptoms may persist much longer.",
+      "id": "ciguatera-evolution",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-marine-toxins",
+          "passage_sha256": "75a1b04cb8f285534a64cd87d32ec4fc06fa4ad4a7eda11a707cf10b384ec16e"
+        },
+        {
+          "source_id": "cdc-yellow-book-marine-toxins",
+          "passage_sha256": "04350f58fe03cf05d93c395212edacdb51f25833003fa258c843488cbdfcbbe6"
+        },
+        {
+          "source_id": "cdc-yellow-book-marine-toxins",
+          "passage_sha256": "10315c836a34ca7c080768230ea79c5cae379f453e4609fa6aa5872aa42c47da"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "**Treat the losses and assess perfusion.** A traveler with repeated vomiting and diarrhea, postural faintness and a falling pressure needs IV volume and electrolyte replacement and transfer to care that can monitor blood pressure and rhythm. In ciguatera with orthostatic hypotension, CDC describes a response to IV fluid and alpha-adrenergic agonists.",
+      "outcome": "supported",
+      "reason": "Falling pressure with substantial GI losses warrants IV fluids and electrolytes. CDC describes fluids and alpha-adrenergic agonists for orthostatic hypotension. Transfer for rhythm and pressure monitoring is a field application when continuing losses threaten perfusion. The text gives no standing pressor order for every dizzy patient.",
+      "id": "volume-and-agonist",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-marine-toxins",
+          "passage_sha256": "ceb55da126d8c1be1127c9bed3f1ec610bde3e35be8ef5f95b9377c578fba4b4"
+        },
+        {
+          "source_id": "cdc-yellow-book-marine-toxins",
+          "passage_sha256": "0d36216756d5e21f025c4f6cec6c7087e0b874af66d2a279e27f93054b1560e9"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "A slow pulse associated with presyncope or hypotension may warrant atropine. The same pulse in a well-perfused, asymptomatic patient calls for reassessment of rhythm and symptoms.",
+      "outcome": "supported",
+      "reason": "Presyncope or hypotension with bradycardia can justify atropine. The same pulse in a well-perfused asymptomatic person calls for reassessment, consistent with CDC's symptomatic qualifier.",
+      "id": "atropine",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-marine-toxins",
+          "passage_sha256": "d31393d4ee719338a1af93eed96bae57b0e94f4cd6de9e632ae586419a66056d"
+        },
+        {
+          "source_id": "cdc-yellow-book-marine-toxins",
+          "passage_sha256": "0d36216756d5e21f025c4f6cec6c7087e0b874af66d2a279e27f93054b1560e9"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "CDC allows consideration of activated charcoal when the patient is not vomiting. In field practice, withhold oral charcoal from a patient who cannot swallow safely or protect the airway and prioritize airway support. [@cdc-yellow-book-marine-toxins]",
+      "outcome": "supported",
+      "reason": "CDC makes charcoal optional for a patient without vomiting. It does not establish safety for an impaired swallow. In someone unable to protect the airway, prioritizing support and withholding an oral intervention is consistent with field airway care. WMS provides the general field primary-survey principle, not a ciguatera charcoal protocol.",
+      "id": "ciguatera-charcoal",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-marine-toxins",
+          "passage_sha256": "167631f2e4936d6653601b620cbebbc118e57537ed223009c15ac3ed9960f0f1"
+        },
+        {
+          "source_id": "cdc-yellow-book-marine-toxins",
+          "passage_sha256": "d627755895caf65c982ec08e4f953974f0d38e72461d7f14a39f28bca2f1bd9b"
+        },
+        {
+          "source_id": "wms-anaphylaxis-2022-full",
+          "passage_sha256": "f7fb41848fc9d460253c97729bc8879953b12d89cdacde38119792de23fdcb1e"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "If the patient is well perfused, has mild sensory symptoms and can drink, follow gastrointestinal losses, fluid intake, pulse and pressure. As a field decision, persistent vomiting, new weakness, presyncope or an unreliable route back to care favors transfer. With no IV capability and falling pressure, start emergency transport. Request a resuscitation-capable intercept if it can bring help sooner without delaying care. [@cdc-yellow-book-marine-toxins]",
+      "outcome": "supported",
+      "reason": "Follow intake, losses and circulation in a mildly symptomatic patient who can drink and remains perfused. Repeated vomiting, weakness, presyncope or loss of rescue access shifts the balance toward transfer. When pressure falls and IV replacement is unavailable, transport now and seek an intercept only if it shortens time to care. CDC specifies resuscitation indications but supplies no field observation clock or route rule.",
+      "id": "ciguatera-transfer",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-marine-toxins",
+          "passage_sha256": "7347c0bbe6bb261821e10ff7b7ef45fae1dd5d3b178c20cc6870a6a6928bcc87"
+        },
+        {
+          "source_id": "cdc-yellow-book-marine-toxins",
+          "passage_sha256": "d627755895caf65c982ec08e4f953974f0d38e72461d7f14a39f28bca2f1bd9b"
+        },
+        {
+          "source_id": "cdc-yellow-book-marine-toxins",
+          "passage_sha256": "0d36216756d5e21f025c4f6cec6c7087e0b874af66d2a279e27f93054b1560e9"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "**Mannitol and neurologic symptoms.** There is no specific antidote to ciguatoxin or maitotoxin. Uncontrolled studies reported less severe and shorter-lived neurologic symptoms with IV mannitol, particularly when given within 48 hours of symptom onset. [@cdc-yellow-book-marine-toxins]",
+      "outcome": "supported",
+      "reason": "CDC reports a possible reduction in neurologic symptom severity and duration in uncontrolled studies, particularly at or before 48 hours from onset. A patient presenting at 48 hours is included in that observation. The reports do not establish efficacy, an antidote or a last opportunity for treatment.",
+      "id": "mannitol-uncontrolled",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-marine-toxins",
+          "passage_sha256": "e5b256cd72bfe1777d65c6b1e2ed63c94c18a16b278d040a189652f10bad9165"
+        },
+        {
+          "source_id": "cdc-yellow-book-marine-toxins",
+          "passage_sha256": "7d1dc41185fdc7f751d86962fb05221ffb5ffc8862e3226367318635b53ba3f6"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "In the Rarotonga randomized trial, single-dose IV mannitol showed no advantage over normal saline at 24 hours and caused more pain or discomfort along the infusion vein. [@pmid-11914401-abstract] The trial patients chiefly had a sensory neuropathy. Both groups improved, and the investigators concluded that the result did not support single-dose mannitol as standard treatment. The saline arm does not establish a specific neurologic benefit from saline.",
+      "outcome": "supported",
+      "reason": "In 50 patients on Rarotonga with chiefly sensory illness, both arms improved. No advantage for mannitol was demonstrated at 24 hours and infusion-vein discomfort was more frequent (84% versus 36%). The trial argues against routine single-dose treatment. Without an untreated arm it does not isolate a neurologic effect of saline. The abstract cannot establish long-term outcomes or benefit in severe paralytic illness.",
+      "id": "mannitol-trial",
+      "sources": [
+        {
+          "source_id": "pmid-11914401-abstract",
+          "passage_sha256": "e7f88de17442b5ccc745690266703fcf5f111e2b30e9502fa43cfcd80284f9d8"
+        },
+        {
+          "source_id": "pmid-11914401-abstract",
+          "passage_sha256": "711aef282c9065221f2e3bab21e253410d064f6311392b3d947398cfa0aecd4a"
+        },
+        {
+          "source_id": "pmid-11914401-abstract",
+          "passage_sha256": "e19d7f5e58074b3733a3440e1c4c6a61c16833701820cb604ab25244e73de28f"
+        },
+        {
+          "source_id": "pmid-11914401-abstract",
+          "passage_sha256": "a7b6e62aa6fea7c917a5f3544c061ea2a7b6e81c931b0b2bb892801277f4145d"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "If IV mannitol is considered for ciguatera, CDC restricts its use to hemodynamically stable, well-hydrated patients. [@cdc-yellow-book-marine-toxins] A patient with ongoing losses and hypotension needs resuscitation even if seen early.",
+      "outcome": "supported",
+      "reason": "An early presenter who is still hypotensive or volume depleted does not meet CDC's prerequisites for mannitol. Treat the fluid and electrolyte deficit first. Being within the reported interval changes neither the contraindicating physiology nor the resuscitation priority.",
+      "id": "mannitol-safety",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-marine-toxins",
+          "passage_sha256": "7d1dc41185fdc7f751d86962fb05221ffb5ffc8862e3226367318635b53ba3f6"
+        },
+        {
+          "source_id": "cdc-yellow-book-marine-toxins",
+          "passage_sha256": "ceb55da126d8c1be1127c9bed3f1ec610bde3e35be8ef5f95b9377c578fba4b4"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "If IV mannitol is considered for ciguatera, CDC restricts its use to hemodynamically stable, well-hydrated patients. [@cdc-yellow-book-marine-toxins] A patient with ongoing losses and hypotension needs resuscitation even if seen early. For a stable, well-hydrated patient seen just as early, any added neurologic benefit remains uncertain. Continue symptomatic care. The treating clinician, with medical toxicology input when available, can weigh mannitol in that individual without treating the reported interval as a deadline. [@pmid-11914401-abstract] [@cdc-yellow-book-marine-toxins]",
+      "outcome": "supported",
+      "reason": "For a stable, well-hydrated patient seen early, CDC permits consideration based on uncontrolled observations. The trial abstract finds no incremental 24-hour benefit overall and more infusion pain. Neither establishes a responsive early subgroup or settles the individual decision. Continue symptomatic care while the treating clinician weighs risks and potential benefit. There is no race to infuse by 48 hours and no blanket prohibition.",
+      "physician_review": {
+        "decision_owner": "Treating clinician, with medical toxicology input when available",
+        "interim_action_quote": "Continue symptomatic care.",
+        "question": "Is there a patient-specific reason to consider IV mannitol given uncertain added neurologic benefit and the infusion harms?"
+      },
+      "id": "mannitol-individual-decision",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-marine-toxins",
+          "passage_sha256": "473594f5f5d029daca1197de60d0dec35fde15e9c711d900206e707f0c47b9b2"
+        },
+        {
+          "source_id": "pmid-11914401-abstract",
+          "passage_sha256": "e7f88de17442b5ccc745690266703fcf5f111e2b30e9502fa43cfcd80284f9d8"
+        },
+        {
+          "source_id": "pmid-11914401-abstract",
+          "passage_sha256": "e19d7f5e58074b3733a3440e1c4c6a61c16833701820cb604ab25244e73de28f"
+        },
+        {
+          "source_id": "pmid-11914401-abstract",
+          "passage_sha256": "a7b6e62aa6fea7c917a5f3544c061ea2a7b6e81c931b0b2bb892801277f4145d"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "**Paralytic shellfish poisoning.** Saxitoxins in clams or mussels can cause paralytic shellfish poisoning. Tingling around the mouth or in the limbs can precede ataxia, dysphagia, flaccid paralysis and respiratory failure. [@cdc-yellow-book-marine-toxins] In paralytic shellfish poisoning, tingling typically starts 30–60 minutes after ingestion. CDC’s table gives a broader typical onset of 30 minutes to 4 hours. [@cdc-yellow-book-marine-toxins] Vomiting and diarrhea may accompany the sensory symptoms.",
+      "outcome": "supported",
+      "reason": "Perioral tingling after clams can precede dysphagia, flaccid paralysis or respiratory failure. GI symptoms can coexist. CDC's clinical description gives 30–60 minutes and its table 30 minutes to 4 hours as typical onset. FDA describes onset within 2 hours. These windows do not justify dismissing new weakness at hour three.",
+      "id": "psp-course",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-marine-toxins",
+          "passage_sha256": "9762fc4f67927643cc419538cf2882f5102a61bf64b8b2d7e737663a6b8ca35b"
+        },
+        {
+          "source_id": "cdc-yellow-book-marine-toxins",
+          "passage_sha256": "6fa2845ae49c14786a1355122946db79dd1c2512abca00d7e53d6456207acb97"
+        },
+        {
+          "source_id": "cdc-yellow-book-marine-toxins",
+          "passage_sha256": "0ca04a2c71d4ef1d50362b87810d31990b2aed5b24c4c707dbb19374de3cc4fc"
+        },
+        {
+          "source_id": "fda-seafood-reporting",
+          "passage_sha256": "7072b9b8ed370e65d8a934250250be59d980f49c8c2baa3aa90312f06f939fcb"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Severe paralytic shellfish poisoning may require mechanical ventilation. [@cdc-yellow-book-marine-toxins] CDC notes that mortality can be particularly high in children. A child who is having difficulty speaking or swallowing after clams needs a team prepared to support ventilation now, even with normal blood pressure.",
+      "outcome": "supported",
+      "reason": "CDC describes increased pediatric mortality and possible need for mechanical ventilation. FDA describes speech and breathing problems and death without timely ventilator support. A child with dysphagia and normal pressure needs personnel ready to ventilate immediately. Hypotension is no prerequisite.",
+      "id": "psp-ventilation",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-marine-toxins",
+          "passage_sha256": "a613bb56fe5c9101f11edf011ba5f9062c03d6e59515c32a44b861568cb1f7e9"
+        },
+        {
+          "source_id": "cdc-yellow-book-marine-toxins",
+          "passage_sha256": "4709c508d6286159d7eee1ce8b732f849892c99376457cb2558cef1b6cff559a"
+        },
+        {
+          "source_id": "fda-seafood-reporting",
+          "passage_sha256": "48bbcbe644fa059fabe6aa4631fb0aec372ef42cca438f9747cf9f10e065a38c"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "During a prolonged carry, assign the best-trained available team member to watch breathing, secretion handling, chest movement and alertness. A companion can watch and report changes even if no clinician is present. Make the handoff explicit when carriers rotate. If breathing becomes inadequate, assist with the equipment and trained personnel available, including bag-mask ventilation while arranging definitive respiratory support. Oxygen alone cannot move air for a paralyzed patient. [@cdc-yellow-book-marine-toxins] [@fda-seafood-reporting]",
+      "outcome": "supported",
+      "reason": "A prolonged carry creates a risk of unnoticed respiratory paralysis. Name an observer, hand over monitoring as carriers rotate, and use trained bag-mask support for inadequate breathing while obtaining definitive support. A companion can report changes. Passive observation or supplemental oxygen alone cannot provide ventilation. The originals establish the physiologic priority, without specifying staffing or equipment for each carry.",
+      "id": "psp-carry",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-marine-toxins",
+          "passage_sha256": "a613bb56fe5c9101f11edf011ba5f9062c03d6e59515c32a44b861568cb1f7e9"
+        },
+        {
+          "source_id": "cdc-yellow-book-marine-toxins",
+          "passage_sha256": "4709c508d6286159d7eee1ce8b732f849892c99376457cb2558cef1b6cff559a"
+        },
+        {
+          "source_id": "fda-seafood-reporting",
+          "passage_sha256": "48bbcbe644fa059fabe6aa4631fb0aec372ef42cca438f9747cf9f10e065a38c"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Isolated lip tingling early after mussels poses a harder decision. Stay with the patient, reassess for spread and arrange access to ventilatory support. Ask medical control or a poison center for advice if reachable. The field clinician, if present, assesses whether reliable observation with rapid rescue is feasible. Without that capability, the team should favor early transfer. If the radio fails, act on the patient’s condition and the rescue options at hand. Do not wait for contact to start transfer. Long transit, lack of a trained observer or no means to ventilate favors early transfer. If the voice weakens, swallowing becomes difficult or weakness progresses, begin emergency transfer and mobilize ventilatory support immediately. Assist inadequate breathing within training while arranging the fastest safe access to additional help. No validated observation time for isolated paresthesia is given in the CDC guidance. [@cdc-yellow-book-marine-toxins] [@fda-seafood-reporting]",
+      "outcome": "supported",
+      "reason": "Neither CDC nor FDA gives a validated safe observation period for isolated paresthesia. Stay with the patient and arrange access to ventilation. Medical control or a poison center can advise if reachable. Unreliable rescue, a failed radio or lack of trained observation must not postpone transfer. New voice change, dysphagia or progressive weakness changes this to an immediate emergency.",
+      "physician_review": {
+        "decision_owner": "Field clinician, with medical control or poison-center advice when reachable",
+        "interim_action_quote": "Stay with the patient, reassess for spread and arrange access to ventilatory support.",
+        "question": "Can isolated lip tingling after mussels be observed with continuous reassessment and sufficiently rapid access to assisted ventilation at this location?"
+      },
+      "id": "psp-isolated-tingling",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-marine-toxins",
+          "passage_sha256": "7a36c9b6a0e83ca251bc1f392c031c41e4726ddd81f870a8e98beeb53ee55ade"
+        },
+        {
+          "source_id": "cdc-yellow-book-marine-toxins",
+          "passage_sha256": "a613bb56fe5c9101f11edf011ba5f9062c03d6e59515c32a44b861568cb1f7e9"
+        },
+        {
+          "source_id": "fda-seafood-reporting",
+          "passage_sha256": "48bbcbe644fa059fabe6aa4631fb0aec372ef42cca438f9747cf9f10e065a38c"
+        },
+        {
+          "source_id": "fda-seafood-reporting",
+          "passage_sha256": "f58abc481ee33ab67e5b1109a5a95968629baf64dad086990bc2dabde26f89a0"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "If the voice weakens, swallowing becomes difficult or weakness progresses, begin emergency transfer and mobilize ventilatory support immediately. Assist inadequate breathing within training while arranging the fastest safe access to additional help. No validated observation time for isolated paresthesia is given in the CDC guidance. [@cdc-yellow-book-marine-toxins] [@fda-seafood-reporting]",
+      "outcome": "supported",
+      "reason": "Once speech or swallowing weakens or weakness progresses, begin emergency transfer and mobilize ventilation. Assist inadequate breathing within training. The earlier discretionary observation decision no longer applies to the progressing patient.",
+      "id": "psp-progression",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-marine-toxins",
+          "passage_sha256": "a613bb56fe5c9101f11edf011ba5f9062c03d6e59515c32a44b861568cb1f7e9"
+        },
+        {
+          "source_id": "fda-seafood-reporting",
+          "passage_sha256": "48bbcbe644fa059fabe6aa4631fb0aec372ef42cca438f9747cf9f10e065a38c"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "**Azaspiracid shellfish poisoning.** Severe abdominal pain, nausea, vomiting and diarrhea can begin within hours of eating contaminated bivalves and last for days. FDA describes a self-limited illness. [@fda-seafood-reporting] Ask where the shellfish were harvested. CDC advises considering testing in a patient with compatible gastrointestinal or generalized symptoms after bivalves from Europe or Japan. A laboratory can look for toxin in the implicated shellfish. [@cdc-marine-clinical-testing]",
+      "outcome": "supported",
+      "reason": "FDA describes marked but self-limited GI illness within hours, sometimes lasting days. CDC advises considering toxin testing for compatible GI or generalized symptoms after bivalves from Europe or Japan. Ask harvest origin even for a local meal. The described assay uses shellfish.",
+      "id": "azaspiracid",
+      "sources": [
+        {
+          "source_id": "fda-seafood-reporting",
+          "passage_sha256": "bbb738972576332d0729aa9ed8e6455951d25a73ee21a723dc55e42ecc0761aa"
+        },
+        {
+          "source_id": "cdc-marine-clinical-testing",
+          "passage_sha256": "15b5908ced5a9b01f1eae28ba37883956c2e71442205c4475db31a998ac80d75"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "**Amnesic shellfish poisoning.** Domoic acid can cause amnesic shellfish poisoning. Gastrointestinal illness usually begins within 24 hours of the meal. Confusion and short-term memory loss can follow within 48 hours of ingestion. [@cdc-yellow-book-marine-toxins] [@fda-seafood-reporting] A patient who is no longer vomiting but repeatedly asks where the boat is going may be showing an inability to form new memories. Some survivors have lasting memory deficits. Severe illness can cause hypotension, arrhythmias, coma and death.",
+      "outcome": "supported",
+      "reason": "CDC's table gives typical GI onset under 24 hours and neurologic illness under 48 hours. FDA measures both from ingestion and includes severe neurologic presentations. Repetitive questioning after GI recovery warrants recognition as possible anterograde amnesia. Deficits can last and severe disease can compromise circulation or consciousness.",
+      "id": "amnesic-timecourse",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-marine-toxins",
+          "passage_sha256": "bf4ab71582231fddfb2216fd9118eb3d1021626e17081ff12ebc3166511050ce"
+        },
+        {
+          "source_id": "cdc-yellow-book-marine-toxins",
+          "passage_sha256": "b773e8c7bcbb76141fbfbacaaecc1ca9b7458d8999d39d78bb8ad665ab077211"
+        },
+        {
+          "source_id": "cdc-yellow-book-marine-toxins",
+          "passage_sha256": "20a64d851e3770c92577fd49100506bcb791da67106c686caf4d6603c8293e55"
+        },
+        {
+          "source_id": "fda-seafood-reporting",
+          "passage_sha256": "82e9d7904deb442a7a86d59b9b4b6487a32ab47cc8198dd8e0933c24198da536"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "In suspected amnesic shellfish poisoning, promptly assess new memory loss. A seizure or declining consciousness warrants emergency transport with airway support available, even if blood pressure and breathing are preserved. [@cdc-yellow-book-marine-toxins] [@fda-seafood-reporting]",
+      "outcome": "supported",
+      "reason": "Assess a new inability to retain information. A seizure or deteriorating consciousness warrants emergency transfer with airway support available even when pressure and breathing are initially preserved. FDA identifies both seizures and coma as life-threatening presentations. CDC documents coma and cardiovascular complications.",
+      "id": "amnesic-rescue",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-marine-toxins",
+          "passage_sha256": "d4aae099e6e802de3aa367deaa503456f1cb1576fd233ede56b18859f892ceae"
+        },
+        {
+          "source_id": "fda-seafood-reporting",
+          "passage_sha256": "db82e34857921a11c944ecbc2f962b7c063da8cd464f754f12428c9e96ea8d50"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "**Diarrhetic and neurotoxic illness.** Diarrhetic shellfish poisoning from okadaic acid usually causes cramping, vomiting or diarrhea within 2 hours of ingestion and resolves in 2–3 days. [@cdc-yellow-book-marine-toxins]",
+      "outcome": "supported",
+      "reason": "The usual 2-hour onset and 2–3 day resolution reflect CDC. FDA gives onset typically within 3 hours and symptoms for several days. A diner with onset between two and three hours can still fit. Neither is a threshold for withholding hydration or assessment.",
+      "id": "diarrhetic-course",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-marine-toxins",
+          "passage_sha256": "48d0c674301b21e488654b218d0d7659cfb7f92efd90e20ec6c4616425acf4b3"
+        },
+        {
+          "source_id": "fda-seafood-reporting",
+          "passage_sha256": "02c8a42fa5d155f64aec588501aff7add81e8b69475fb85fae2858b972840b91"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Assess hydration and the ability to replace losses. In field practice, encourage oral fluids in an alert patient who can swallow and retain them. When losses outstrip intake or perfusion worsens, arrange parenteral fluid support and transport. Severe dehydration is a particular risk for patients with limited reserves. Viral and bacterial gastroenteritis can look similar. New bulbar weakness or confusion changes the differential and the urgency. [@cdc-yellow-book-marine-toxins] [@fda-seafood-reporting]",
+      "outcome": "supported",
+      "reason": "CDC recommends supportive treatment. FDA emphasizes complications of dehydration in compromised people and infectious mimics. Give oral fluids only when alert and able to swallow and retain them. Worsening perfusion or losses exceeding intake favor parenteral support and transfer. New dysphagia or confusion requires reassessment for a different, potentially life-threatening syndrome.",
+      "id": "diarrhetic-fluid",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-marine-toxins",
+          "passage_sha256": "4709c508d6286159d7eee1ce8b732f849892c99376457cb2558cef1b6cff559a"
+        },
+        {
+          "source_id": "fda-seafood-reporting",
+          "passage_sha256": "188be365e562289536903612ccc74a3a3eb9cc97f2330c31482fa9b14ebf2a06"
+        },
+        {
+          "source_id": "cdc-yellow-book-marine-toxins",
+          "passage_sha256": "9d1f6225afb8364c875f164709e7aae678b42ba7bca03c89907b991eae611d39"
+        },
+        {
+          "source_id": "cdc-yellow-book-marine-toxins",
+          "passage_sha256": "a29d5ebcd8c7231391e824d46461ae9eeaa473b42607d5a958b25e89a31cec5f"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Brevetoxins can cause neurotoxic shellfish poisoning with gastroenteritis and neurologic symptoms 30 minutes to 3 hours after ingestion. [@cdc-yellow-book-marine-toxins] Ask about lip or tongue numbness, dizziness and muscle aches. A shore worker with bronchospasm during a red tide may have inhaled brevetoxins in sea spray without eating shellfish. People with asthma can have more severe and prolonged respiratory effects. A diner can have both ingestion and inhalation exposures. Assess respiratory distress promptly under either history. [@cdc-yellow-book-marine-toxins] [@fda-seafood-reporting]",
+      "outcome": "supported",
+      "reason": "CDC describes GI and neurologic illness following ingestion at 30 minutes to 3 hours, plus bronchoconstriction after inhaling aerosol without a meal, especially with asthma. FDA describes lip or tongue numbness, muscle aches and dizziness after ingestion. Assess a wheezing shore worker as promptly as an affected diner, including when both exposures occurred.",
+      "id": "brevetoxin",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-marine-toxins",
+          "passage_sha256": "5a796d9ada15b74f81f2f482e15a7404ffe7fa48fec62e8f9e22b911cfeb9160"
+        },
+        {
+          "source_id": "cdc-yellow-book-marine-toxins",
+          "passage_sha256": "aba343d33b0ba68e112f7ff869ed0088063a44802b11748f316bf2048c75b467"
+        },
+        {
+          "source_id": "fda-seafood-reporting",
+          "passage_sha256": "8acc9a34e3a635517a14180477676a0b47dad21add08444f1e1b7b7fe52ab35f"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "**Pufferfish poisoning.** Tetrodotoxin in pufferfish can cause lip or tongue numbness followed by ascending paralysis, arrhythmia, respiratory failure or circulatory collapse. [@cdc-yellow-book-marine-toxins] Pufferfish symptoms may begin within 10 minutes or be delayed beyond 4 hours after ingestion. [@cdc-yellow-book-marine-toxins] FDA also describes pufferfish that accumulate saxitoxins in some waters.",
+      "outcome": "supported",
+      "reason": "CDC's table gives a typical 10-minute to 4-hour range. Its prose allows symptoms within 10 minutes or beyond 4 hours. FDA describes a usual onset within 3 hours and recognizes saxitoxin in some pufferfish. Oral numbness or ascending weakness after fugu remains concerning even outside the typical window.",
+      "id": "puffer-onset",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-marine-toxins",
+          "passage_sha256": "132df1fe7d8ead67cb8a056762a3dc3dd44cca1df7d829d5e3b07e0f740ba801"
+        },
+        {
+          "source_id": "cdc-yellow-book-marine-toxins",
+          "passage_sha256": "1a8a97cfc26d359af3001f9c6e05bc22b8ff18a74d0570b871fdfae2b51b4247"
+        },
+        {
+          "source_id": "fda-seafood-reporting",
+          "passage_sha256": "9aea502f67c8262248e0778e2d187c34af65b9828d52ee714080353179753bfe"
+        },
+        {
+          "source_id": "fda-seafood-reporting",
+          "passage_sha256": "37a91b013b7eeacabc98c91637e399e1874100644059b4929da5f6800e9a1ef1"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Confirmation of the species or toxin is unnecessary for the admission decision. Suspect pufferfish poisoning even with oral tingling alone after fugu. Admit all suspected cases for hospital observation and moderate or severe cases to intensive care. [@cdc-yellow-book-marine-toxins]",
+      "outcome": "supported",
+      "reason": "Proceed to hospital observation even if tingling is the only sign. Admit moderate or severe illness to intensive care. CDC's disposition is based on the clinical illness. FDA's alternative toxin in some pufferfish does not require identification before admission.",
+      "id": "puffer-admission",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-marine-toxins",
+          "passage_sha256": "dd6f8a53399423883fcf1fdf1f6ca7d5838544c39d746c2063bf7ac88de754ce"
+        },
+        {
+          "source_id": "cdc-yellow-book-marine-toxins",
+          "passage_sha256": "51cdaa60f2c9bdf329013a0a477ffcc23a9d834d75aae902892e8b7b2f479048"
+        },
+        {
+          "source_id": "fda-seafood-reporting",
+          "passage_sha256": "9aea502f67c8262248e0778e2d187c34af65b9828d52ee714080353179753bfe"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "A diner who can still speak clearly after fugu can deteriorate en route. If strength and ventilatory effort decline, assist breathing and alert the receiving ICU. IV fluids, vasopressors, intubation and respiratory support may be necessary, and bradycardia may respond to atropine. There is no specific antidote.",
+      "outcome": "supported",
+      "reason": "If effort falls during transport, assist breathing now and alert intensive care. CDC supports intubation, respiratory and circulatory support as needed and possible atropine for bradycardia. FDA describes fatal respiratory paralysis without support. There is no specific antidote.",
+      "id": "puffer-resuscitation",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-marine-toxins",
+          "passage_sha256": "152a8d3374b5fe897f6a74d0a0b49761fed80384a72a89673427bc7da9cfd47f"
+        },
+        {
+          "source_id": "cdc-yellow-book-marine-toxins",
+          "passage_sha256": "cd04db4b7b1fedb4586058e11c25d8932a94c84e2c5a7c5331e64b3675d75f11"
+        },
+        {
+          "source_id": "cdc-yellow-book-marine-toxins",
+          "passage_sha256": "c4ceea9cd7924a486c760a30e5ff1c6ed4053ca850704a0af1296feec8b7924c"
+        },
+        {
+          "source_id": "fda-seafood-reporting",
+          "passage_sha256": "74c7b9b127f64befe5401cb5692723a3cd076618bb1e9a77264d805a63e3d143"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "There is no specific antidote. CDC lists activated charcoal and gastric lavage as possibilities to limit absorption. With evolving paralysis, support the airway and ventilation first and leave the decontamination decision to a clinician able to protect the airway. Seek toxicology input when available. [@cdc-yellow-book-marine-toxins] [@fda-seafood-reporting]",
+      "outcome": "supported",
+      "reason": "CDC permits charcoal or lavage without prescribing either routinely or giving field airway criteria. For evolving paralysis the immediate need is ventilation. A clinician who can protect the airway can assess a decontamination option without delaying respiratory support.",
+      "physician_review": {
+        "decision_owner": "Airway-capable treating clinician with toxicology input when available",
+        "interim_action_quote": "With evolving paralysis, support the airway and ventilation first and leave the decontamination decision to a clinician able to protect the airway.",
+        "question": "Once ventilation and the airway are secured, would either decontamination option benefit this patient?"
+      },
+      "id": "puffer-decontamination",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-marine-toxins",
+          "passage_sha256": "9575480cee421c640a8af76ccb146eba4dde69c62bfe5ffc52ee2d41e7bf7ba1"
+        },
+        {
+          "source_id": "cdc-yellow-book-marine-toxins",
+          "passage_sha256": "70aa2280cc4d270ec59cca3cca821fdcfe9001c13d06c95356f5699e55e8d78b"
+        },
+        {
+          "source_id": "cdc-yellow-book-marine-toxins",
+          "passage_sha256": "0c165c8d9713948342a85c959636e3460143109d489ca32ce712ec5de04b7bf4"
+        },
+        {
+          "source_id": "fda-seafood-reporting",
+          "passage_sha256": "74c7b9b127f64befe5401cb5692723a3cd076618bb1e9a77264d805a63e3d143"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "**Observation after anaphylaxis.** A diner who looks well after epinephrine still needs a plan for recurrence. WMS generally recommends evacuation after treatment of anaphylaxis. Severity, response, comorbidities, available epinephrine, responder skills, terrain, weather and distance influence whether, when and how to evacuate. Arrange observation ideally where staff can give more epinephrine and manage respiratory or circulatory deterioration. If weather delays retrieval, observe with the most capable team available, request resupply or an intercept as needed, and reassess the evacuation plan with medical control if reachable. Biphasic illness can recur without another exposure. [@wms-anaphylaxis-2022-full]",
+      "outcome": "supported",
+      "reason": "The two school protocols stipulate evacuation. WMS itself gives a general recommendation and preserves discretion about whether, how and when. Apparent recovery or poor weather does not address recurrence risk. Assess patient response, extra epinephrine, team skills and terrain. If delayed, maintain capable observation and reassess rescue with medical control when reachable.",
+      "physician_review": {
+        "decision_owner": "Field clinician or responsible rescue medical service with medical control when reachable",
+        "interim_action_quote": "If weather delays retrieval, observe with the most capable team available, request resupply or an intercept as needed, and reassess the evacuation plan with medical control if reachable.",
+        "question": "Given this patient's recurrence risk, remaining epinephrine, route and conditions, how and when can evacuation be accomplished safely?"
+      },
+      "id": "field-post-anaphylaxis",
+      "sources": [
+        {
+          "source_id": "wms-anaphylaxis-2022-full",
+          "passage_sha256": "884858e278171ecb179427aaf42933505b78892ea1d7cac4c0beeffd518acf36"
+        },
+        {
+          "source_id": "wms-anaphylaxis-2022-full",
+          "passage_sha256": "54b24ab028f1deff37c632b30fc094552bae1ebf1d276cc47006d496e5ddea00"
+        },
+        {
+          "source_id": "wms-anaphylaxis-2022-full",
+          "passage_sha256": "3f6934714e2874a98fc5ae0e31964d8f56b8726f2a4903ad020b44d9dab9f205"
+        },
+        {
+          "source_id": "wms-anaphylaxis-2022-full",
+          "passage_sha256": "52447d9c58e5a070b80aa0dd1c26cd9aa46e8041968c2d875f7e063a8e49f872"
+        },
+        {
+          "source_id": "wms-anaphylaxis-2022-full",
+          "passage_sha256": "6d9f78b6b8dce230813f10d7b9ee5bde1e4ee7789261e08ec116e1b595ec54bb"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "After successful treatment of anaphylaxis, 1 hour of medical-center observation may suffice for a nonsevere reaction with a prompt response and low risk of a biphasic reaction. [@wms-anaphylaxis-2022-full]",
+      "outcome": "supported",
+      "reason": "A single hour after successful treatment is an option in a medical center only for a nonsevere presentation, prompt response and low biphasic risk. WMS cites the American Academy proposal and makes a conditional recommendation. One hour of travel or observation without rescue capabilities does not satisfy it.",
+      "id": "low-risk-observation",
+      "sources": [
+        {
+          "source_id": "wms-anaphylaxis-2022-full",
+          "passage_sha256": "fa895c5f65f48cc591e066c83c9f0488bb94b6c868b5ffc531856f0493e8ed74"
+        },
+        {
+          "source_id": "wms-anaphylaxis-2022-full",
+          "passage_sha256": "28b652033121c6291928dc476e1263618ebd00ddc4bf2cf8a8fe4de81b185737"
+        },
+        {
+          "source_id": "wms-anaphylaxis-2022-full",
+          "passage_sha256": "0b5d89ac4253d48f0932c87841e9b6a635a11fb961c74083191ce727efb31b63"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "More severe reactions, significant comorbidity or a need for repeated epinephrine may warrant at least 6 hours of observation. For cardiovascular compromise with hypotension, 12–24 hours may be beneficial. [@wms-anaphylaxis-2022-full] These are conditional options for monitored care.",
+      "outcome": "supported",
+      "reason": "WMS discusses an American proposal for prolonged observation and European minimums of 6–8 hours for respiratory compromise and 12–24 hours for hypotension. Its graded recommendation permits at least 6 hours for more severe reactions, significant comorbidity or repeated epinephrine, and 12–24 hours for cardiovascular compromise with hypotension. The chapter reports conditional WMS options without forcing a uniform discharge time.",
+      "id": "longer-observation",
+      "sources": [
+        {
+          "source_id": "wms-anaphylaxis-2022-full",
+          "passage_sha256": "9f751813c73b0ccddbfedcc3a7951b7e9459b26fd661000200c38d67f52b51f7"
+        },
+        {
+          "source_id": "wms-anaphylaxis-2022-full",
+          "passage_sha256": "6c2016fbb6f2917dd3c255e50358667308e528a7afd6cdb2bc6ca68436b607c9"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "After successful treatment of anaphylaxis, 1 hour of medical-center observation may suffice for a nonsevere reaction with a prompt response and low risk of a biphasic reaction. [@wms-anaphylaxis-2022-full] More severe reactions, significant comorbidity or a need for repeated epinephrine may warrant at least 6 hours of observation. For cardiovascular compromise with hypotension, 12–24 hours may be beneficial. [@wms-anaphylaxis-2022-full] These are conditional options for monitored care. The clinician responsible for observation also considers delayed initial epinephrine, a history of anaphylaxis and other recurrence risks. An hour of waiting for the boat does not establish readiness for discharge.",
+      "outcome": "supported",
+      "reason": "Delayed initial epinephrine and a prior reaction are among WMS recurrence risks. The responsible clinician reassesses in a setting able to treat deterioration. An hour waiting on a boat cannot establish medical-center discharge readiness.",
+      "physician_review": {
+        "decision_owner": "Clinician responsible for monitored observation and discharge",
+        "interim_action_quote": "Arrange observation ideally where staff can give more epinephrine and manage respiratory or circulatory deterioration.",
+        "question": "Given this patient’s severity, treatment response and biphasic risk factors, how long should medical-center observation continue?"
+      },
+      "id": "post-anaphylaxis-risk",
+      "sources": [
+        {
+          "source_id": "wms-anaphylaxis-2022-full",
+          "passage_sha256": "cf4974037f0017c601062eba233618a8ebdabdea6bc40bf6dba32d58b6d76485"
+        },
+        {
+          "source_id": "wms-anaphylaxis-2022-full",
+          "passage_sha256": "3426593c408fc9c176c9417f4dbe5b33b9c316dcecdb11cd21d586a4b37a00bc"
+        },
+        {
+          "source_id": "wms-anaphylaxis-2022-full",
+          "passage_sha256": "28b652033121c6291928dc476e1263618ebd00ddc4bf2cf8a8fe4de81b185737"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Before discharge from a medical center after anaphylaxis, WMS advises an epinephrine prescription and follow-up for allergy testing and consideration of immunotherapy. [@wms-anaphylaxis-2022-full]",
+      "outcome": "supported",
+      "reason": "A recovered patient leaving a medical center should receive an epinephrine prescription and follow-up for allergy evaluation and consideration of immunotherapy. This does not commit every patient with a seafood reaction to immunotherapy.",
+      "id": "post-anaphylaxis-discharge",
+      "sources": [
+        {
+          "source_id": "wms-anaphylaxis-2022-full",
+          "passage_sha256": "45b02d4587256ef3a187b7bb452afd1468ff2ec55201404dc2800d1957270dc2"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "**Testing.** Ciguatera is a clinical diagnosis based on the illness and fish exposure. A fish assay can support the exposure history. Routine patient blood tests may show fluid loss or muscle injury. [@cdc-marine-clinical-testing] [@cdc-yellow-book-marine-toxins] In a patient with compatible symptoms after tropical reef fish, there is no readily available confirmatory patient test.",
+      "outcome": "supported",
+      "reason": "For a traveler with a compatible reef-fish exposure, the Yellow Book bases diagnosis on history and findings. CDC testing guidance identifies a fish assay and nonspecific markers of fluid loss or muscle breakdown in the patient. An abnormal creatinine or CPK is not a toxin assay. A missing remnant does not prevent clinical care.",
+      "id": "ciguatera-testing",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-marine-toxins",
+          "passage_sha256": "f8e03366bb9c5aacd7a38d99be799762fed86e42baa9109dcbc0273dc18423ad"
+        },
+        {
+          "source_id": "cdc-marine-clinical-testing",
+          "passage_sha256": "a16f0d078d7ceee3d80dc26293ab07d65f5305852bdc5c0553cc63f2144cb164"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Specialized laboratories can test for some shellfish toxins when the exposure and syndrome fit. After temperate-water bivalves, urine can be tested for domoic acid in amnesic illness or for brevetoxin *metabolites* in neurotoxic illness. For diarrhetic illness after bivalves, assays are available for shellfish, with no corresponding human-sample test. [@cdc-marine-clinical-testing]",
+      "outcome": "supported",
+      "reason": "After compatible temperate-water bivalve exposure, select urine for domoic acid or brevetoxin metabolites. CDC also describes serum testing for brevetoxin. The candidate offers urine as an option and does not exclude serum. For diarrhetic illness after bivalves, CDC describes shellfish assays and no human-sample test.",
+      "id": "shellfish-samples",
+      "sources": [
+        {
+          "source_id": "cdc-marine-clinical-testing",
+          "passage_sha256": "5e237c47ef47bd2d88e25158b84386bc5c76b17bfbeb0935483a165f60ec7bfa"
+        },
+        {
+          "source_id": "cdc-marine-clinical-testing",
+          "passage_sha256": "b3cb2d61aeb3dc2367e6c85a89d56a2f995da57acd3aa5a5a57ea072bc9c1053"
+        },
+        {
+          "source_id": "cdc-marine-clinical-testing",
+          "passage_sha256": "0a78aca8a660c884898320bfbbccf0a6853e0e6434676873b057e520a3446683"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "**Suspected paralytic shellfish poisoning.** Ask where the seafood was harvested, even for an inland meal. If it came from a temperate area and gastrointestinal, cardiovascular, neurologic or respiratory findings fit paralytic shellfish poisoning, consider testing for saxitoxins or tetrodotoxin. For saxitoxins the laboratory can use urine or whole blood. For tetrodotoxin it can use urine or blood. Coordinate specimen choice with public health and the testing laboratory. Do not wait for either assay to treat or transport the patient. [@cdc-marine-clinical-testing] [@cdc-yellow-book-marine-toxins]",
+      "outcome": "supported",
+      "reason": "Harvest in temperate waters plus compatible GI, cardiovascular, neurologic or respiratory illness supports considering either toxin. CDC describes saxitoxin testing in urine or whole blood, and tetrodotoxin testing in urine or blood. The laboratory can select a method and account for timing. Bulbar weakness requires transport and ventilatory preparation irrespective of assay availability.",
+      "id": "psp-testing",
+      "sources": [
+        {
+          "source_id": "cdc-marine-clinical-testing",
+          "passage_sha256": "2a8df42ef7d525cdff1684a4d8fa3c56d38695bdc61a377b4bf1dfaea83c2e84"
+        },
+        {
+          "source_id": "cdc-yellow-book-marine-toxins",
+          "passage_sha256": "a613bb56fe5c9101f11edf011ba5f9062c03d6e59515c32a44b861568cb1f7e9"
+        },
+        {
+          "source_id": "cdc-yellow-book-marine-toxins",
+          "passage_sha256": "4709c508d6286159d7eee1ce8b732f849892c99376457cb2558cef1b6cff559a"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "**US reporting and meal remnants.** In the US, report suspected harmful algal bloom illness to the local or state health department. Report seafood natural-toxin and scombrotoxin illnesses through the applicable FDA route even when no food remains. [@fda-seafood-reporting] [@cdc-marine-clinical-testing]",
+      "outcome": "supported",
+      "reason": "In the US, CDC directs a harmful algal bloom illness to the local or state health department. FDA has separate seafood reporting channels and asks whether a remnant exists. A cluster after tuna warrants the appropriate FDA report even when no food is available. Scombroid does not require an algal bloom.",
+      "id": "reporting",
+      "sources": [
+        {
+          "source_id": "cdc-marine-clinical-testing",
+          "passage_sha256": "c393d4f5411f06d0c5e0ae44f4cca56aa5c3e04b685e084d1db865a1afa3c44f"
+        },
+        {
+          "source_id": "fda-seafood-reporting",
+          "passage_sha256": "50528cc6339902064ea693f06c0f27a5633dcf82bb326684c53f8c35bf0980c4"
+        },
+        {
+          "source_id": "fda-seafood-reporting",
+          "passage_sha256": "f2da0bd203b88c8a03370ea42c4c36923ba9ffb5ee51d5d9c55bf5d20f523f54"
+        },
+        {
+          "source_id": "fda-seafood-reporting",
+          "passage_sha256": "d482fcc1c10761acc63481adb58409f7abd39cbc8d951a793842202456853a4b"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Report raw bivalve molluscan shellfish incidents under the National Shellfish Sanitation Program (NSSP) to ShellfishEpi@fda.hhs.gov or through FDA Human Foods Program assistance. This includes raw bivalves shucked or in shell, frozen or unfrozen, including those that have undergone validated post-harvest processing. Scallops in any form are covered except a final product consisting only of the adductor muscle, attached or unattached to the shell. For other natural-toxin or scombrotoxin seafood illnesses, including shellfish processed beyond NSSP activities, report to FDA’s Division of Seafood Safety at Seafood.Illness@fda.hhs.gov.",
+      "outcome": "supported",
+      "reason": "FDA directs raw bivalve incidents, including shucked, frozen or validated post-harvest processed products, to its shellfish program or Human Foods Program assistance. A scallop product consisting only of the adductor muscle is excepted whether attached or detached. For covered toxin illnesses in other seafood and shellfish processed beyond NSSP activities, use the Division of Seafood Safety address.",
+      "id": "nssp-boundary",
+      "sources": [
+        {
+          "source_id": "fda-seafood-reporting",
+          "passage_sha256": "d879a3ceba7a875a8cfe33d39ae73fe8f2f6b314f6488d3b1f05eb740ebca9d0"
+        },
+        {
+          "source_id": "fda-seafood-reporting",
+          "passage_sha256": "bdffd8b8aca57ffd90cf62a863ba6a97309c9dd61daed09c060e38b6c24d147d"
+        },
+        {
+          "source_id": "fda-seafood-reporting",
+          "passage_sha256": "d482fcc1c10761acc63481adb58409f7abd39cbc8d951a793842202456853a4b"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Include species if known, where illness occurred, number ill, how the seafood was obtained, purchase site and address if applicable, and whether any remnant exists and in what condition. A cluster after tuna still merits a report when the entire meal was eaten. [@fda-seafood-reporting]",
+      "outcome": "supported",
+      "reason": "For an entirely consumed tuna meal, describe species if known, illness location, number ill, acquisition, purchase establishment and address if applicable, and absence of remnants. FDA requests this information for source tracing and asks explicitly whether any food remains.",
+      "id": "report-history",
+      "sources": [
+        {
+          "source_id": "fda-seafood-reporting",
+          "passage_sha256": "64f94a20d6f28f679458f87973f6060c83bcb3d60baf5bbb12ec85423d21e5d6"
+        },
+        {
+          "source_id": "fda-seafood-reporting",
+          "passage_sha256": "ca2d38c094a3463d408c7ed19ddc1eb5b6527ddfe0cc5eaa665bcfedaf0f0099"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "If implicated seafood remains after suspected harmful algal bloom illness, contact FDA about toxin testing. The clinician or health department coordinates submission of eligible meal remnants with FDA. [@cdc-marine-clinical-testing] [@fda-seafood-reporting]",
+      "outcome": "supported",
+      "reason": "For available implicated seafood, CDC asks the clinician to contact FDA about testing. FDA specifies coordination by the provider or public health authority for eligible remnants. This preserves the distinction between asking about a specimen and assuming that FDA will retrieve every sample.",
+      "id": "remnant-submission",
+      "sources": [
+        {
+          "source_id": "cdc-marine-clinical-testing",
+          "passage_sha256": "f62ad827b3b37dff4f496aeea6d6178e64cde27e9818badcf73419b700e089c4"
+        },
+        {
+          "source_id": "fda-seafood-reporting",
+          "passage_sha256": "e7ea739297fb2009c26ff73e09b4fdd7ced919bb9941821e390c4feab881b1ba"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For FDA’s fish-remnant program, prevent further consumption and freeze the edible leftover from the exact fish involved immediately, raw or cooked. Keep it frozen until retrieval. [@fda-seafood-reporting] If a freezer is unavailable, secure the remnant, describe its actual condition and ask the receiving authority promptly about collection. For a raw-oyster incident, stop further consumption and seek handling instructions through the shellfish program. [@fda-seafood-reporting]",
+      "outcome": "supported",
+      "reason": "Immediately freeze the edible remnant of the exact implicated fish, cooked or raw, prevent consumption, and keep it frozen until retrieval. Another fish from the same purchase is not the defined remnant. If freezing is impossible, document its actual condition and contact the authority without assuming eligibility. The raw-oyster example uses the separate shellfish route to obtain handling instructions.",
+      "id": "remnant-storage",
+      "sources": [
+        {
+          "source_id": "fda-seafood-reporting",
+          "passage_sha256": "039f5ac00aad889ec31fadb109d9bdf60a8da13b1750beda97a4b77797e8f8be"
+        },
+        {
+          "source_id": "fda-seafood-reporting",
+          "passage_sha256": "e7ea739297fb2009c26ff73e09b4fdd7ced919bb9941821e390c4feab881b1ba"
+        },
+        {
+          "source_id": "fda-seafood-reporting",
+          "passage_sha256": "2185e636b95484138f13069dde57bdb10e78686a4e3ac14ad7dd56994481acb2"
+        },
+        {
+          "source_id": "fda-seafood-reporting",
+          "passage_sha256": "177b8c146cbf7894ff59ee6316b88ebfedc2afd751ebbb1249785a5e2a3a4cf1"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "CDC advises travelers to avoid reef fish, particularly those over 5 pounds. Avoid the head, intestines, liver and roe, and never eat high-risk species such as barracuda or moray eel. [@cdc-yellow-book-marine-toxins] For an expedition cook, a small snapper or a reef fish outside the named examples still falls under the reef-fish advice. Ciguatera toxins do not alter the taste or smell, and cooking and freezing do not destroy them.",
+      "outcome": "supported",
+      "reason": "CDC advises travelers to avoid reef fish, with special emphasis on fish over 5 pounds, high-risk species and organs that concentrate toxin. A small snapper is still a reef fish. Neither a normal smell nor cooking or freezing makes it a safe choice.",
+      "id": "reef-prevention",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-marine-toxins",
+          "passage_sha256": "8d804c6d4328391f9fd87f49784db64c85a797ede86c29beb5aea0ef485cbc76"
+        },
+        {
+          "source_id": "cdc-yellow-book-marine-toxins",
+          "passage_sha256": "872a2c323ef32f9d560a288f9070f4753d46a02478dc2ba4b69c64277b37eff7"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "As soon as histamine-prone fish are caught, ice or refrigerate them below 3.3°C or freeze them. Cooking or freezing cannot remove histamine that has already formed. [@cdc-yellow-book-marine-toxins]",
+      "outcome": "supported",
+      "reason": "For freshly caught histidine-rich fish, CDC specifies proper icing or refrigeration below 3.3°C or immediate freezing. Exactly 3.3°C does not satisfy the stated refrigeration threshold. Cooking or refreezing a temperature-abused fish will not remove histamine already formed.",
+      "id": "histamine-prevention",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-marine-toxins",
+          "passage_sha256": "62f0e4aa80f7894bbcaff0bce702dc9d6f0105705d7a453443cae21e035c5abd"
+        },
+        {
+          "source_id": "cdc-yellow-book-marine-toxins",
+          "passage_sha256": "cc90b1f1b4f96529e7245a41894df2d6210c307faa31eb664ba27f9444ab6ba6"
+        },
+        {
+          "source_id": "fda-seafood-reporting",
+          "passage_sha256": "72edd6bb9de2559aece28bf06febeca7ca12347f7a00e760687130d12a81c2cb"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Avoid potentially contaminated shellfish, particularly during and shortly after algal blooms. Cooking, freezing and smoking do not destroy marine shellfish toxins. [@cdc-yellow-book-marine-toxins] Respect harvest closures even when the shellfish look normal.",
+      "outcome": "supported",
+      "reason": "Avoid potentially contaminated shellfish during or soon after blooms, including shellfish from closed waters. CDC describes heat- and freeze-stable toxins. FDA documents risks from contaminated and closed waters. Normal appearance, cooking, freezing or smoking cannot establish safety.",
+      "id": "shellfish-prevention",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-marine-toxins",
+          "passage_sha256": "936d66b6d58847f4eae74b5b541be0ddcabc0d487ea85bf9368784ef2960419f"
+        },
+        {
+          "source_id": "cdc-yellow-book-marine-toxins",
+          "passage_sha256": "ea370e877b9d7fb63883fcde3f7c0a0f9e73600647c457c653cc5bf73caeb5f1"
+        },
+        {
+          "source_id": "fda-seafood-reporting",
+          "passage_sha256": "fdf8d6ff2a4cef25e7a6c27ce47670fe4d1c494f9c59dd79f7a0d49b7761b958"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "CDC advises travelers to avoid potentially toxic pufferfish even in licensed restaurants with trained chefs. [@cdc-yellow-book-marine-toxins]",
+      "outcome": "supported",
+      "reason": "CDC advises travelers to avoid potentially toxic pufferfish even from a trained chef at a licensed restaurant. The recommendation applies before exposure, without relying on the reputation of the establishment.",
+      "id": "puffer-prevention",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-marine-toxins",
+          "passage_sha256": "ce9ec4083f9d1b9b67d1948c2cbe32a50fe13d6665bbbee767ce78aee85cef4b"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "After recovery from ciguatera, CDC advises avoiding alcohol, caffeine, fish and nuts for at least six months because symptoms can recur. [@cdc-yellow-book-marine-toxins]",
+      "outcome": "supported",
+      "reason": "After recovery, CDC advises avoiding all four listed triggers for at least six months because of possible relapse. A traveler five months after recovery is still within the interval. This is dietary counseling and does not determine fitness for diving.",
+      "id": "post-ciguatera-avoidance",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-marine-toxins",
+          "passage_sha256": "a71ed313892a851283e05416bb70e500ac3b70264ffa960ad77475ca9c3a28ea"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Ask which residual symptoms matter to the traveler. For example, ask a diver with cold allodynia whether grasping equipment in cold water is painful. Whether symptoms limit a particular task and when to reassess it are decisions for the patient and treating clinician. CDC describes symptomatic options such as gabapentin or pregabalin for neuropathic symptoms and antihistamines for itch. CDC gives no fixed interval for return to cold-water work.",
+      "outcome": "supported",
+      "reason": "Cold allodynia may persist for months. CDC lists symptom-directed treatments including gabapentin or pregabalin for neuropathic symptoms and antihistamines for itch. It gives no work-clearance interval or test. Assess the actual task, such as painful equipment handling, while the patient and treating clinician decide on restrictions and reassessment.",
+      "physician_review": {
+        "decision_owner": "Patient and treating clinician assessing fitness for the particular task",
+        "interim_action_quote": "Ask which residual symptoms matter to the traveler. For example, ask a diver with cold allodynia whether grasping equipment in cold water is painful.",
+        "question": "Does the residual sensory deficit impair safe cold-water equipment handling, and when should function be reassessed?"
+      },
+      "id": "cold-work",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-marine-toxins",
+          "passage_sha256": "70cba0215d9e7d113b1c069e7dc21e1a4eee9ee802b3c77ba2557f722ab6118a"
+        },
+        {
+          "source_id": "cdc-yellow-book-marine-toxins",
+          "passage_sha256": "03c21882fddf138ea6020b4564258168e2aaaa45b506b1faadda5c4b270db6e7"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "New weakness, breathlessness, syncope or an abnormal rhythm deserves a fresh acute assessment even in someone familiar with recurrent sensory symptoms. [@cdc-yellow-book-marine-toxins]",
+      "outcome": "supported",
+      "reason": "New weakness, breathlessness, syncope or a rhythm abnormality in a recovering traveler deserves acute evaluation. CDC describes prolonged sensory symptoms but also weakness, heart block and hypotension. A past ciguatera diagnosis cannot safely establish that a new cardiorespiratory problem is benign relapse.",
+      "id": "new-danger-on-recovery",
+      "sources": [
+        {
+          "source_id": "cdc-yellow-book-marine-toxins",
+          "passage_sha256": "76dc4d11f6c823f87230f9ada32e79350d96de50a16470d218c05e7e1b492f67"
+        },
+        {
+          "source_id": "cdc-yellow-book-marine-toxins",
+          "passage_sha256": "38284eb1f2214d71d5da0132caab5f2e3bb87c3ed558040f7afc2890cd9dee05"
+        }
+      ]
+    }
+  ],
+  "workflow": "codex-clinical-review-v3"
+}

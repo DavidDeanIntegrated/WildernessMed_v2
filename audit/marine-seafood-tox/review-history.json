@@ -1,0 +1,355 @@
+[
+  {
+    "revision": "v1",
+    "request": "98f70bad027c1546387d3b6033535227d39deaa9331f6c874d260d8971d2d815",
+    "manuscript_sha256": "88351f0a6080c78679d321da10c41f5546fe331ead0fe346947eb9251af3994e",
+    "published_version": false,
+    "primary": null,
+    "independent": null
+  },
+  {
+    "revision": "v2",
+    "request": "eaaf4e50f326f72fcef9e8006d275331516e6318e3f71c41d75048aea41cc440",
+    "manuscript_sha256": "88351f0a6080c78679d321da10c41f5546fe331ead0fe346947eb9251af3994e",
+    "published_version": false,
+    "primary": null,
+    "independent": null
+  },
+  {
+    "revision": "v3",
+    "request": "663a3bc60d36e649d225e933a35df9db4194281d3591113ca38b18ef7628b717",
+    "manuscript_sha256": "814b0d67fa00425a495c3ba6f168a9877f6a5f8a0692c9211d4dae3bbb87318f",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "94075efea88453ebcbe2bf030212b2f8b0a266ed78cdaa18341fe67c840c4aaf",
+      "comparisons": 55,
+      "verdict": "fail",
+      "findings": [
+        {
+          "issue_id": "I01",
+          "severity": "critical",
+          "finding_class": "lost_qualification",
+          "location": "S04/Scombroid and the immediate allergy decision/epinephrine transition"
+        },
+        {
+          "issue_id": "I02",
+          "severity": "critical",
+          "finding_class": "citation_misattribution",
+          "location": "clinical_summary/E02/immediate_actions"
+        },
+        {
+          "issue_id": "I03",
+          "severity": "major",
+          "finding_class": "omitted_contraindication",
+          "location": "S02 and S07/Disposition after treatment of suspected anaphylaxis"
+        },
+        {
+          "issue_id": "I04",
+          "severity": "major",
+          "finding_class": "omitted_contraindication",
+          "location": "S02/30-Second Field Summary/pufferfish disposition"
+        },
+        {
+          "issue_id": "I05",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "S06/Shellfish and rapidly evolving weakness/pufferfish disposition"
+        },
+        {
+          "issue_id": "I06",
+          "severity": "major",
+          "finding_class": "omitted_contraindication",
+          "location": "S06/Shellfish and rapidly evolving weakness/amnesic shellfish poisoning"
+        },
+        {
+          "issue_id": "I07",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "S07/Diagnosis, disposition and public health/reporting without a food remnant"
+        },
+        {
+          "issue_id": "I08",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "S07/Diagnosis, disposition and public health/leftover handling"
+        },
+        {
+          "issue_id": "I09",
+          "severity": "major",
+          "finding_class": "epistemic_overstatement",
+          "location": "packet/M08 and numeric_claims/N02/recommendation"
+        },
+        {
+          "issue_id": "I10",
+          "severity": "major",
+          "finding_class": "missing_contract_concept",
+          "location": "S05–S06/Agent and clinical time-course teaching"
+        },
+        {
+          "issue_id": "I11",
+          "severity": "critical",
+          "finding_class": "unsupported_recommendation",
+          "location": "S08/Prevention and recovery/follow-up criterion"
+        }
+      ]
+    },
+    "independent": {
+      "response_sha256": "b3ef90ec97489d89f5561fd569610889d89b0e992e4865f922ec44da8f0a15b5",
+      "comparisons": 30,
+      "open_instructions": [
+        {
+          "id": "field-epinephrine-under-compromise-heading",
+          "outcome": "contradicted",
+          "candidate_quote": "**Respiratory or circulatory compromise.** Arrange urgent transport for progressive weakness, dysphagia, respiratory distress, shock or important rhythm disturbance after seafood. Be prepared to assist ventilation if paralysis progresses. [@cdc-yellow-book-marine-toxins] When anaphylaxis is suspected, give intramuscular epinephrine promptly. Antihistamines cannot replace it for a threatened airway, impaired breathing or circulatory compromise. [@wms-anaphylaxis-2022-full]"
+        },
+        {
+          "id": "chapter-epinephrine-trigger",
+          "outcome": "contradicted",
+          "candidate_quote": "For an otherwise stable patient with scombroid poisoning, an H1 antihistamine usually helps. Monitor for rare respiratory or cardiovascular deterioration. [@cdc-yellow-book-marine-toxins] If the patient develops new airway symptoms, impaired breathing or shock and anaphylaxis is suspected, When anaphylaxis is suspected, give intramuscular epinephrine promptly. Antihistamines cannot replace it for a threatened airway, impaired breathing or circulatory compromise. [@wms-anaphylaxis-2022-full]"
+        },
+        {
+          "id": "expedition-anaphylaxis-protocol",
+          "outcome": "unresolved",
+          "candidate_quote": "Follow the expedition's anaphylaxis protocol, prepare transport and reassess the response."
+        },
+        {
+          "id": "reporting-without-meal-remnant",
+          "outcome": "contradicted",
+          "candidate_quote": "Record co-diners' exposures and keep identifying information about the meal if available. If the implicated seafood is available, contact public health or FDA about appropriate testing and reporting. US raw bivalve molluscan shellfish incidents have a distinct FDA reporting pathway. [@fda-seafood-reporting]"
+        },
+        {
+          "id": "leftover-preservation",
+          "outcome": "contradicted",
+          "candidate_quote": "If the implicated seafood is available, contact public health or FDA about appropriate testing and reporting. US raw bivalve molluscan shellfish incidents have a distinct FDA reporting pathway. [@fda-seafood-reporting] For a US illness associated with raw bivalve molluscan shellfish, follow the National Shellfish Sanitation Program reporting route identified by FDA. Ask the receiving public-health authority how to handle any leftovers. [@cdc-marine-clinical-testing] [@fda-seafood-reporting]"
+        },
+        {
+          "id": "reef-fish-prevention-scope",
+          "outcome": "contradicted",
+          "candidate_quote": "Avoid high-risk reef fish and shellfish from closed or suspect harvest areas. Maintain a cold chain for histamine-prone fish. Cooking does not reliably make an already toxic portion safe. [@cdc-yellow-book-marine-toxins] Refrigerating fish promptly helps prevent scombroid poisoning. Once histamine has accumulated, cooking or freezing cannot undo the exposure. Ciguatera prevention depends on avoiding high-risk reef fish such as barracuda and respecting local advice."
+        },
+        {
+          "id": "post-ciguatera-functional-follow-up",
+          "outcome": "unresolved",
+          "candidate_quote": "Persistent sensory symptoms can affect work in cold water and the ability to tolerate gear or travel. Arrange follow-up for ongoing pain, functional limitation or recurrence."
+        }
+      ]
+    }
+  },
+  {
+    "revision": "v4",
+    "request": "fd293f4b1a287f12fac6f23e1ed92ff0a8befc083a9e3485e9b1e6007890158e",
+    "manuscript_sha256": "e660365e92311fca51f10ec786c8e41eec2a21a03e2905a5fdc3b6d0053ee201",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "446cd61cc647f14828b655939e27306d853fe76512cec9bdd886aec0ecda5e93",
+      "comparisons": 79,
+      "verdict": "pass_with_revisions",
+      "findings": [
+        {
+          "issue_id": "I01",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "S04, After the first dose"
+        },
+        {
+          "issue_id": "I02",
+          "severity": "minor",
+          "finding_class": "stylistic_preference",
+          "location": "S04, Delivering epinephrine and following paragraph"
+        }
+      ]
+    },
+    "independent": {
+      "response_sha256": "bfc7c6c5d91e751932c0d0e5fcbf928042e1ba6f623a603add579be5eff97335",
+      "comparisons": 75,
+      "open_instructions": [
+        {
+          "id": "fugu-decontamination",
+          "outcome": "contradicted",
+          "candidate_quote": "There is no specific antidote. CDC lists activated charcoal and gastric lavage as possibilities to limit absorption. With evolving paralysis, support the airway and ventilation first and leave the decontamination decision to a clinician able to protect the airway, in consultation with toxicology. [@cdc-yellow-book-marine-toxins] [@fda-seafood-reporting]"
+        }
+      ]
+    }
+  },
+  {
+    "revision": "v5",
+    "request": "4e667c05892d04a314507e819116d7d3c3565c7e12f9d1c8df54f12120fade3a",
+    "manuscript_sha256": "08c94f9904c3e97aaea12640aff93c68d13ad53e72a7e6d05eebe7b6aed37d6e",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "79bf3c63864bd38d7bbf547080fcb11121f8b5373bebc740d63a7ca7d7490a56",
+      "comparisons": 78,
+      "verdict": "pass_with_revisions",
+      "findings": [
+        {
+          "issue_id": "F01",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "S04, Recognizing anaphylaxis, final decontamination instruction"
+        },
+        {
+          "issue_id": "F02",
+          "severity": "minor",
+          "finding_class": "missing_contract_concept",
+          "location": "S06, Diarrhetic and neurotoxic illness, and S07, Testing"
+        },
+        {
+          "issue_id": "F03",
+          "severity": "minor",
+          "finding_class": "citation_misattribution",
+          "location": "packet.json, M45 evidence_strength, linked to S04 and S09"
+        }
+      ]
+    },
+    "independent": {
+      "response_sha256": "d79993927fbb7ca8aad5efe55c367bc58005cb96f90ad6b5208034acfa139efc",
+      "comparisons": 68,
+      "open_instructions": [
+        {
+          "id": "saxitoxin-exposure-geography",
+          "outcome": "contradicted",
+          "candidate_quote": "After compatible seafood exposure in temperate waters, saxitoxins may be detected in urine or whole blood."
+        }
+      ]
+    }
+  },
+  {
+    "revision": "v6",
+    "request": "05149d0fbb3a6783721472172e9bb03fce44845b6122999140d79d4d925d7036",
+    "manuscript_sha256": "479caedb5b2fc450d0dc06b405a8897f70843f80ab758e3cdc4b0d2ccc7274c8",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "a7119c08c05bb3e9ce8aa34645f66613f241b585679a13b9e84f1a187cfec465",
+      "comparisons": 99,
+      "verdict": "pass",
+      "findings": [
+        {
+          "issue_id": "WMS-pagination",
+          "severity": "minor",
+          "finding_class": "citation_placement_unambiguous",
+          "location": "packet.json WMS evidence_strength and source_location fields; candidate S04, S07 and S09"
+        }
+      ]
+    },
+    "independent": {
+      "response_sha256": "a6fa65997a4f8a995252959151b6a7b899adf0d100fda5f15a26f21b12252da7",
+      "comparisons": 78,
+      "open_instructions": []
+    }
+  },
+  {
+    "revision": "v7",
+    "request": "e614c70edcdee027e03d1ae315b93d14418ac18f95cfaeac4fb084eb28c33df0",
+    "manuscript_sha256": "479caedb5b2fc450d0dc06b405a8897f70843f80ab758e3cdc4b0d2ccc7274c8",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "8ef2687fdf9aaa4d07a9ebb294028e698e6cb70b0e785861d5c951cb84cb8d64",
+      "comparisons": 89,
+      "verdict": "pass",
+      "findings": [
+        {
+          "issue_id": "C01",
+          "severity": "minor",
+          "finding_class": "citation_placement_unambiguous",
+          "location": "packet.json, numeric_claims N29 and N30, source_location"
+        }
+      ]
+    },
+    "independent": {
+      "response_sha256": "848c7db0ac316019507c3eb358bead9fbe0891fa7b80cda45b2ad8ed3435b358",
+      "comparisons": 76,
+      "open_instructions": []
+    }
+  },
+  {
+    "revision": "v8",
+    "request": "1adbca2115ad07f3d29b765ffe4bfdae866a944dcf9f63b25194c0b7e6a3b3fb",
+    "manuscript_sha256": "479caedb5b2fc450d0dc06b405a8897f70843f80ab758e3cdc4b0d2ccc7274c8",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "0338d131ebc470d044c484892109740a1e00057143f8dba89ebecdba27ee0b1b",
+      "comparisons": 88,
+      "verdict": "pass",
+      "findings": []
+    },
+    "independent": {
+      "response_sha256": "ba72958f055a23071a65eef67fd906d33fa1a8590b5c1a93885e81b1572f7fc7",
+      "comparisons": 75,
+      "open_instructions": [
+        {
+          "id": "testing-transition-to-saxitoxins",
+          "outcome": "contradicted",
+          "candidate_quote": "Specialized laboratories can test for some shellfish toxins when the exposure and syndrome fit. After temperate-water bivalves, urine can be tested for domoic acid in amnesic illness or for brevetoxin *metabolites* in neurotoxic illness. For a patient with compatible symptoms after eating seafood from a temperate area, consider testing urine or whole blood for saxitoxins. Ask about the harvest site even when the meal was served inland. For diarrhetic illness after bivalves, assays are available for shellfish, with no corresponding human-sample test."
+        }
+      ]
+    }
+  },
+  {
+    "revision": "v9",
+    "request": "c69dbdbac67b82aa05fe519d499d7c6ce30416ffafa1f20309d6b20f400f5c9e",
+    "manuscript_sha256": "100bfe0bdf1659cbf8644069dacfbcd773c1dda94b3a935bedaf4c7e8f744403",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "0d402b63bde8487be88475454b16dc43d9c2f02ca2745818985e77b093ebe5cf",
+      "comparisons": 108,
+      "verdict": "pass",
+      "findings": []
+    },
+    "independent": {
+      "response_sha256": "3f56448cd2a6898d6d7d26ca6bf64c4f56229f262971d5ada00b9aaf6f4e302c",
+      "comparisons": 87,
+      "open_instructions": [
+        {
+          "id": "transport-route",
+          "outcome": "contradicted",
+          "candidate_quote": "The authors’ field triage approach is to activate rescue while stabilizing patients with bulbar, respiratory, circulatory or severe neurologic signs. Ask who can assist ventilation during the journey, how long that assistance can be sustained and where definitive respiratory support is available. If the advanced team cannot reach camp promptly, arrange a rendezvous or a nearer facility capable of stabilization with onward transfer."
+        },
+        {
+          "id": "psp-unreachable-control",
+          "outcome": "contradicted",
+          "candidate_quote": "Stay with the patient, reassess for spread, and contact medical control or a poison center while arranging access to ventilatory support. The field clinician and medical control must decide whether reliable observation with rapid rescue is feasible or whether to move immediately. Long transit, lack of a trained observer or no means to ventilate favors early transfer. If the voice weakens, swallowing becomes difficult or weakness progresses, begin emergency transfer with ventilatory support available."
+        }
+      ]
+    }
+  },
+  {
+    "revision": "v10",
+    "request": "500028520a6d36df9c712288cb9362959232dd7b0afc7c48f8cb38f99b6d3f81",
+    "manuscript_sha256": "96bf6b37ba8f5430c5a9648a7d0d9ca4c47983cdd29d28a42a8338ff2f318302",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "4ebd3b89a1e65674f136575828e7eacc1d67cd5edbbe130f7c4d3a559018c11c",
+      "comparisons": 76,
+      "verdict": "pass",
+      "findings": []
+    },
+    "independent": {
+      "response_sha256": "20219eb7920d9194ba295a2624d7739af6fc840d9a5e713e2c44512b67bcc76a",
+      "comparisons": 75,
+      "open_instructions": [
+        {
+          "id": "observer-on-prolonged-carry",
+          "outcome": "contradicted",
+          "candidate_quote": "A child who is having difficulty speaking or swallowing after clams needs a team prepared to support ventilation now, even with normal blood pressure. During a prolonged carry, assign a clinician to watch secretion handling, chest movement and alertness. If breathing becomes inadequate, assist with the equipment and trained personnel available, including bag-mask ventilation while arranging definitive respiratory support."
+        }
+      ]
+    }
+  },
+  {
+    "revision": "v11",
+    "request": "33543f908c81b6f7b34a7a03f522d2efc6e93e5f6f774a742b1af789c58de55f",
+    "manuscript_sha256": "403f5532905b021713026a58b91632b0b5600073b390534f2a306d00be2e2ce8",
+    "published_version": true,
+    "primary": {
+      "response_sha256": "bce5100c496bb28fd44b65044d7011dfae4243ea9d2d7e2c31c4de28380f8cdc",
+      "comparisons": 74,
+      "verdict": "pass",
+      "findings": []
+    },
+    "independent": {
+      "response_sha256": "556313341fb5eb50dac4d624037f97cc1868a57500e1b415b29120f4ecde5edf",
+      "comparisons": 80,
+      "open_instructions": []
+    }
+  }
+]

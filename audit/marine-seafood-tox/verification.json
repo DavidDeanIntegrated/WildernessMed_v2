@@ -1,0 +1,21 @@
+{
+  "cost_usd": 0,
+  "criteria_evaluation": null,
+  "critical_errors": [],
+  "deterministic_overrides": [],
+  "guideline_currency_verified": true,
+  "issues": [],
+  "major_errors": [],
+  "minor_errors": [],
+  "model": "session reviewer",
+  "numeric_claims_verified": true,
+  "provider": "codex-session",
+  "publication_allowed": false,
+  "references_verified": true,
+  "request": "33543f908c81b6f7b34a7a03f522d2efc6e93e5f6f774a742b1af789c58de55f",
+  "response_sha256": "bce5100c496bb28fd44b65044d7011dfae4243ea9d2d7e2c31c4de28380f8cdc",
+  "reviewer": "a1112234eef944d0933ef4ecad2a293e",
+  "topic_id": "marine-seafood-tox",
+  "verdict": "pass",
+  "verification_matrix": null
+}

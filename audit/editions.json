@@ -625,6 +625,100 @@
       "knowledge/published/lightning-injury/verification.json": "d050bac943c50469dca8241afcfefd3f335b72d7a5c86216d52fac6933c21853"
     }
   },
+  "marine-seafood-tox": {
+    "status": "needs_physician_review",
+    "manuscript_sha256": "403f5532905b021713026a58b91632b0b5600073b390534f2a306d00be2e2ce8",
+    "request": "33543f908c81b6f7b34a7a03f522d2efc6e93e5f6f774a742b1af789c58de55f",
+    "reading": "db17e23c2daf0b30528706bbe5bbfcacf314675f38834f60e1457ba59ff04f27",
+    "packet_sha256": "ae624b72304065fd54fd4d7625fe80ba02e6721693f70c6d12f74ae917fbf41a",
+    "comparisons_sha256": "5726e01b827e03a6bb7c6b5161dcaa96c3cd6cda0f02f2021d1e1e7de927d737",
+    "eligibility_sha256": "d47690ecfcc919f5b7a6f55d56435103497ba140323bda11c7a3ef48a61fb1f2",
+    "whole_chapter_comparisons": 74,
+    "independent_comparisons": 80,
+    "workflow": "codex-clinical-review-v3",
+    "physician_questions": [
+      {
+        "question": "For a stable, improving patient with typical scombroid, is further observation at the site feasible?",
+        "decision_owner": "Field clinician responsible for observation and transport",
+        "interim_action_quote": "Recheck breathing, pressure and rhythm."
+      },
+      {
+        "question": "Can this patient with mild sensory ciguatera maintain intake and return promptly for care if symptoms progress?",
+        "decision_owner": "Treating field clinician",
+        "interim_action_quote": "If the patient is well perfused, has mild sensory symptoms and can drink, follow gastrointestinal losses, fluid intake, pulse and pressure."
+      },
+      {
+        "question": "Does the uncertain incremental neurologic benefit justify IV mannitol for this stable, well-hydrated patient?",
+        "decision_owner": "Treating clinician, with medical toxicology input when available",
+        "interim_action_quote": "Continue symptomatic care."
+      },
+      {
+        "question": "Can this patient with isolated paresthesia after mussels be observed here with timely rescue if weakness develops?",
+        "decision_owner": "Field clinician with medical control or poison-center advice when reachable",
+        "interim_action_quote": "Stay with the patient, reassess for spread and arrange access to ventilatory support."
+      },
+      {
+        "question": "Is gastrointestinal decontamination appropriate for this exposure after the airway and ventilation are secure?",
+        "decision_owner": "Receiving clinician able to protect the airway, with toxicology input when available",
+        "interim_action_quote": "With evolving paralysis, support the airway and ventilation first and leave the decontamination decision to a clinician able to protect the airway."
+      },
+      {
+        "question": "What timing, transport method and interim rescue capability are appropriate after treated anaphylaxis in these conditions?",
+        "decision_owner": "Field clinician coordinating retrieval with medical control when reachable",
+        "interim_action_quote": "If weather delays retrieval, observe with the most capable team available, request resupply or an intercept as needed, and reassess the evacuation plan with medical control if reachable."
+      },
+      {
+        "question": "How long should this successfully treated patient remain under observation given the initial severity and risk of a biphasic reaction?",
+        "decision_owner": "Clinician responsible for monitored observation and discharge",
+        "interim_action_quote": "These are conditional options for monitored care. The clinician responsible for observation also considers delayed initial epinephrine, a history of anaphylaxis and other recurrence risks. An hour of waiting for the boat does not establish readiness for discharge."
+      },
+      {
+        "question": "Do residual sensory symptoms impair safe performance of this traveler’s cold-water tasks, and when should function be reassessed?",
+        "decision_owner": "Treating clinician with the patient",
+        "interim_action_quote": "For example, ask a diver with cold allodynia whether grasping equipment in cold water is painful. Whether symptoms limit a particular task and when to reassess it are decisions for the patient and treating clinician."
+      },
+      {
+        "decision_owner": "Receiving clinician or pharmacist advising the treating provider",
+        "interim_action_quote": "For a child, select an age-appropriate H1 agent and use a pediatric reference for the selected H1 product and formulation, or ask the receiving clinician or pharmacist to select the dose.",
+        "question": "Which H1 agent, formulation and dose are appropriate for this child's age, weight and available product?"
+      },
+      {
+        "decision_owner": "Field clinician responsible for reassessment and transport",
+        "interim_action_quote": "Recheck breathing, pressure and rhythm.",
+        "question": "Can this improving patient be observed here with reliable reassessment and timely transport if breathing, pressure or rhythm changes?"
+      },
+      {
+        "decision_owner": "Treating clinician, with medical toxicology input when available",
+        "interim_action_quote": "Continue symptomatic care.",
+        "question": "Is there a patient-specific reason to consider IV mannitol given uncertain added neurologic benefit and the infusion harms?"
+      },
+      {
+        "decision_owner": "Field clinician, with medical control or poison-center advice when reachable",
+        "interim_action_quote": "Stay with the patient, reassess for spread and arrange access to ventilatory support.",
+        "question": "Can isolated lip tingling after mussels be observed with continuous reassessment and sufficiently rapid access to assisted ventilation at this location?"
+      },
+      {
+        "decision_owner": "Airway-capable treating clinician with toxicology input when available",
+        "interim_action_quote": "With evolving paralysis, support the airway and ventilation first and leave the decontamination decision to a clinician able to protect the airway.",
+        "question": "Once ventilation and the airway are secured, would either decontamination option benefit this patient?"
+      },
+      {
+        "decision_owner": "Field clinician or responsible rescue medical service with medical control when reachable",
+        "interim_action_quote": "If weather delays retrieval, observe with the most capable team available, request resupply or an intercept as needed, and reassess the evacuation plan with medical control if reachable.",
+        "question": "Given this patient's recurrence risk, remaining epinephrine, route and conditions, how and when can evacuation be accomplished safely?"
+      },
+      {
+        "decision_owner": "Clinician responsible for monitored observation and discharge",
+        "interim_action_quote": "Arrange observation ideally where staff can give more epinephrine and manage respiratory or circulatory deterioration.",
+        "question": "Given this patient’s severity, treatment response and biphasic risk factors, how long should medical-center observation continue?"
+      },
+      {
+        "decision_owner": "Patient and treating clinician assessing fitness for the particular task",
+        "interim_action_quote": "Ask which residual symptoms matter to the traveler. For example, ask a diver with cold allodynia whether grasping equipment in cold water is painful.",
+        "question": "Does the residual sensory deficit impair safe cold-water equipment handling, and when should function be reassessed?"
+      }
+    ]
+  },
   "medical-kits": {
     "status": "needs_physician_review",
     "manuscript_sha256": "ca413f7bdc6a577e37501c85f7c9cf32392e1cc12559ce52db11dfe641003331",

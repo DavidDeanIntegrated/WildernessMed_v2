@@ -1,0 +1,15 @@
+{
+  "binding_kind": "direct_evaluation",
+  "candidate_bytes_sha256": "403f5532905b021713026a58b91632b0b5600073b390534f2a306d00be2e2ce8",
+  "candidate_identity_sha256": "5c78196ef07da38666178baf541cd6bbf2c74736c4d22ea98d135b7e71d3b914",
+  "evaluation_input_sha256": "bddc056ad059f682734c1366ed522858b0ed045213c97b684f28fad45e412caa",
+  "evaluation_run": "codex-local/33543f908c81b6f7b34a7a03f522d2efc6e93e5f6f774a742b1af789c58de55f/bce5100c496bb28fd44b65044d7011dfae4243ea9d2d7e2c31c4de28380f8cdc/556313341fb5eb50dac4d624037f97cc1868a57500e1b415b29120f4ecde5edf",
+  "evidence_packet_sha256": "ae624b72304065fd54fd4d7625fe80ba02e6721693f70c6d12f74ae917fbf41a",
+  "record": "verification pair binding",
+  "schema_version": 2,
+  "source_binding_sha256": null,
+  "source_verification_sha256": null,
+  "topic_id": "marine-seafood-tox",
+  "verification_context_id": null,
+  "verification_sha256": "1dc786d19df0f014ac2b3055789c4e50a9289cb0acf3422c4cfb03d9fb87e648"
+}

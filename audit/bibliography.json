@@ -251,6 +251,10 @@
     "title": "Malaria",
     "url": "https://www.cdc.gov/yellow-book/hcp/travel-associated-infections-diseases/malaria.html"
   },
+  "cdc-marine-clinical-testing": {
+    "title": "Clinical Testing Guidance for Illnesses Caused by Saltwater Harmful Algal Blooms",
+    "url": "https://www.cdc.gov/harmful-algal-blooms/hcp/diagnosis-testing/clinical-testing-saltwater-harmful-algal-blooms.html"
+  },
   "cdc-mmwr-gastroenteritis-2003-physiology": {
     "title": "Managing Acute Gastroenteritis Among Children — Physiologic Basis for Using Oral Rehydration Solutions (excerpt)",
     "url": "https://www.cdc.gov/mmwr/preview/mmwrhtml/rr5216a1.htm",
@@ -319,6 +323,10 @@
   "cdc-yellow-book-leptospirosis": {
     "title": "Leptospirosis, CDC Yellow Book",
     "url": "https://www.cdc.gov/yellow-book/hcp/travel-associated-infections-diseases/leptospirosis.html"
+  },
+  "cdc-yellow-book-marine-toxins": {
+    "title": "Food Poisoning from Marine Toxins",
+    "url": "https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/food-poisoning-from-marine-toxins.html"
   },
   "cdc-yellow-book-norovirus": {
     "title": "Norovirus",
@@ -5060,6 +5068,10 @@
       "completeness": "partial_text"
     }
   },
+  "fda-seafood-reporting": {
+    "title": "How to Report Seafood-Related Toxin and Scombrotoxin Fish Poisoning Illnesses",
+    "url": "https://www.fda.gov/food/outbreaks-foodborne-illness/how-report-seafood-related-toxin-and-scombrotoxin-fish-poisoning-illnesses"
+  },
   "fema-ics-foundations-functions": {
     "title": "FEMA ICS Training Reference Guide, incident command structure and functions (PDF pp. 17–25)",
     "url": "https://training.fema.gov/emiweb/is/icsresource/assets/ics_training_reference_guide.pdf"
@@ -5213,6 +5225,15 @@
     "doi": "10.1016/s1201-9712(00)90102-4",
     "pmid": "10737847",
     "published": "2000",
+    "artifact": {
+      "completeness": "abstract"
+    }
+  },
+  "pmid-11914401-abstract": {
+    "title": "Ciguatera fish poisoning: a double-blind randomized trial of mannitol therapy.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/11914401/",
+    "pmid": "11914401",
+    "published": "2002",
     "artifact": {
       "completeness": "abstract"
     }
@@ -6663,6 +6684,14 @@
   "wms-altitude-2024-fulltext": {
     "title": "WMS CPG Acute Altitude Illness 2024 Update (full text)",
     "url": "https://doi.org/10.1016/j.wem.2023.05.013"
+  },
+  "wms-anaphylaxis-2022-full": {
+    "title": "Wilderness Medical Society Clinical Practice Guidelines on Anaphylaxis",
+    "url": "https://img1.wsimg.com/blobby/go/7ddd2767-0c49-4c90-9916-fbfff0acc937/downloads/WMS%20Treatment%20of%20Anaphylaxsis.pdf?ver=1795212491615",
+    "doi": "10.1016/j.wem.2021.11.009",
+    "artifact": {
+      "completeness": "full_text"
+    }
   },
   "wms-avalanche-2024": {
     "title": "Wilderness Medical Society Clinical Practice Guidelines for Prevention and Management of Avalanche and Nonavalanche Snow Burial Accidents: 2024 Update",

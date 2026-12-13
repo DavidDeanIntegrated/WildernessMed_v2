@@ -1,0 +1,1200 @@
+{
+  "topic_id": "marine-seafood-tox",
+  "generated_at": "2026-12-12T00:00:00-07:00",
+  "evidence_through": "2026-12-10",
+  "sources": [
+    {
+      "source_id": "cdc-yellow-book-marine-toxins",
+      "type": "CDC Yellow Book",
+      "evidence_tier": 2,
+      "note": "Food Poisoning from Marine Toxins (accessed 2026-12-10)"
+    },
+    {
+      "source_id": "cdc-marine-clinical-testing",
+      "type": "CDC clinician testing guidance",
+      "evidence_tier": 2,
+      "note": "Clinical Testing Guidance for Illnesses Caused by Saltwater Harmful Algal Blooms (accessed 2026-12-10)"
+    },
+    {
+      "source_id": "fda-seafood-reporting",
+      "type": "US Food and Drug Administration reporting guidance",
+      "evidence_tier": 2,
+      "note": "How to Report Seafood-Related Toxin and Scombrotoxin Fish Poisoning Illnesses (accessed 2026-12-10)"
+    },
+    {
+      "source_id": "wms-anaphylaxis-2022-full",
+      "type": "WMS anaphylaxis guideline",
+      "evidence_tier": 2,
+      "note": "Wilderness Medical Society Clinical Practice Guidelines on Anaphylaxis"
+    },
+    {
+      "source_id": "pmid-11914401-abstract",
+      "type": "Double-blind randomized controlled trial, author abstract",
+      "evidence_tier": 2,
+      "note": "Ciguatera fish poisoning: a double-blind randomized trial of mannitol therapy. (accessed 2026-12-10)"
+    }
+  ],
+  "claims": [
+    {
+      "id": "M01",
+      "category": "diagnosis",
+      "claim": "Record the seafood, source, co-diners and symptom sequence. Rapid flushing after shared fish suggests scombroid.",
+      "source_ids": [
+        "cdc-yellow-book-marine-toxins",
+        "fda-seafood-reporting"
+      ],
+      "evidence_strength": "Table 3.8.1 and Scombroid, Clinical presentation. Meal history is a field application of the FDA reporting history.",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "M02",
+      "category": "evacuation",
+      "claim": "Evacuate urgently for dysphagia, progressive weakness, respiratory distress, hypotension, dangerous arrhythmia, seizure or declining consciousness. Assist ventilation if breathing is inadequate.",
+      "source_ids": [
+        "cdc-yellow-book-marine-toxins",
+        "fda-seafood-reporting",
+        "wms-anaphylaxis-2022-full"
+      ],
+      "evidence_strength": "Authors’ transport synthesis from PSP, pufferfish, ciguatera, ASP and scombroid severity and treatment. FDA, ASP seizures and PSP need for timely ventilation. WMS, General considerations and Refractory anaphylaxis, for airway and circulatory support.",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "M03",
+      "category": "treatment",
+      "claim": "Give intramuscular (IM) epinephrine immediately for suspected anaphylaxis. Antihistamines must never delay it.",
+      "source_ids": [
+        "wms-anaphylaxis-2022-full"
+      ],
+      "evidence_strength": "pp. 80–81 General considerations, Epinephrine (1A), Routes (1B), p. 86 Supplementary treatments",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-anaphylaxis-2022-full"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "M04",
+      "category": "treatment",
+      "claim": "An H1 antihistamine usually relieves symptoms in stable scombroid.",
+      "source_ids": [
+        "cdc-yellow-book-marine-toxins"
+      ],
+      "evidence_strength": "Scombroid, Clinical presentation and Treatment",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-yellow-book-marine-toxins"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "M05",
+      "category": "diagnosis",
+      "claim": "Gastroenteritis with paresthesia after reef fish suggests ciguatera. Cold allodynia or temperature reversal may be absent.",
+      "source_ids": [
+        "cdc-yellow-book-marine-toxins"
+      ],
+      "evidence_strength": "Ciguatera, Clinical presentation",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "M06",
+      "category": "treatment",
+      "claim": "Replace substantial gastrointestinal losses with IV fluid and electrolytes in ciguatera. Symptomatic bradycardia may require atropine.",
+      "source_ids": [
+        "cdc-yellow-book-marine-toxins"
+      ],
+      "evidence_strength": "Ciguatera, Treatment",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-yellow-book-marine-toxins"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "M07",
+      "category": "treatment",
+      "claim": "In the Rarotonga randomized trial, single-dose IV mannitol showed no advantage over normal saline at 24 hours and caused more pain or discomfort along the infusion vein.",
+      "source_ids": [
+        "pmid-11914401-abstract"
+      ],
+      "evidence_strength": "Abstract, Methods, Results and Conclusion (predominantly sensory illness)",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "M08",
+      "category": "treatment",
+      "claim": "Uncontrolled studies reported less severe and shorter-lived neurologic symptoms with IV mannitol, particularly when given within 48 hours of symptom onset.",
+      "source_ids": [
+        "cdc-yellow-book-marine-toxins"
+      ],
+      "evidence_strength": "Ciguatera, Treatment (uncontrolled reports, inclusive interval)",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "M09",
+      "category": "diagnosis",
+      "claim": "Saxitoxins in clams or mussels can cause paralytic shellfish poisoning. Tingling around the mouth or in the limbs can precede ataxia, dysphagia, flaccid paralysis and respiratory failure.",
+      "source_ids": [
+        "cdc-yellow-book-marine-toxins"
+      ],
+      "evidence_strength": "Table 3.8.1 and Paralytic shellfish poisoning, Clinical presentation",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "M10",
+      "category": "diagnosis",
+      "claim": "Domoic acid can cause amnesic shellfish poisoning. Gastrointestinal illness usually begins within 24 hours of the meal. Confusion and short-term memory loss can follow within 48 hours of ingestion.",
+      "source_ids": [
+        "cdc-yellow-book-marine-toxins",
+        "fda-seafood-reporting"
+      ],
+      "evidence_strength": "Table 3.8.1 and Amnesic shellfish poisoning. FDA, ASP manifestations.",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "M11",
+      "category": "diagnosis",
+      "claim": "Tetrodotoxin in pufferfish can cause lip or tongue numbness followed by ascending paralysis, arrhythmia, respiratory failure or circulatory collapse.",
+      "source_ids": [
+        "cdc-yellow-book-marine-toxins"
+      ],
+      "evidence_strength": "Pufferfish, Clinical presentation",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "M12",
+      "category": "prevention",
+      "claim": "CDC advises travelers to avoid reef fish, particularly those over 5 pounds. Avoid the head, intestines, liver and roe, and never eat high-risk species such as barracuda or moray eel.",
+      "source_ids": [
+        "cdc-yellow-book-marine-toxins"
+      ],
+      "evidence_strength": "Ciguatera, Prevention (>5 lb is an emphasis within broader reef-fish avoidance)",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-yellow-book-marine-toxins"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "M13",
+      "category": "prevention",
+      "claim": "In the US, report suspected harmful algal bloom illness to the local or state health department. Report seafood natural-toxin and scombrotoxin illnesses through the applicable FDA route even when no food remains.",
+      "source_ids": [
+        "fda-seafood-reporting",
+        "cdc-marine-clinical-testing"
+      ],
+      "evidence_strength": "Introduction, Contact and remnant footnote. CDC testing guidance, Reporting cases.",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-marine-clinical-testing",
+        "fda-seafood-reporting"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "M14",
+      "category": "diagnosis",
+      "claim": "Ciguatera is a clinical diagnosis based on the illness and fish exposure. A fish assay can support the exposure history. Routine patient blood tests may show fluid loss or muscle injury.",
+      "source_ids": [
+        "cdc-marine-clinical-testing",
+        "cdc-yellow-book-marine-toxins"
+      ],
+      "evidence_strength": "Testing, Ciguatera. Yellow Book, Ciguatera clinical presentation.",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "M15",
+      "category": "prevention",
+      "claim": "After recovery from ciguatera, CDC advises avoiding alcohol, caffeine, fish and nuts for at least six months because symptoms can recur.",
+      "source_ids": [
+        "cdc-yellow-book-marine-toxins"
+      ],
+      "evidence_strength": "Ciguatera, Treatment, final sentence",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-yellow-book-marine-toxins"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "M16",
+      "category": "diagnosis",
+      "claim": "Scombroid usually begins 10–60 minutes after ingestion. The first symptoms of ciguatera usually appear in 3–6 hours but can be delayed up to 30 hours.",
+      "source_ids": [
+        "cdc-yellow-book-marine-toxins"
+      ],
+      "evidence_strength": "Scombroid and Ciguatera, Clinical presentation (first symptoms)",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "M17",
+      "category": "diagnosis",
+      "claim": "After a known or highly probable allergen, acute hives with persistent vomiting can signal anaphylaxis. Acute hypotension or respiratory compromise may be the sole finding.",
+      "source_ids": [
+        "wms-anaphylaxis-2022-full"
+      ],
+      "evidence_strength": "pp. 79–80 Clinical manifestations, WAO criteria as reproduced by WMS",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": true
+    },
+    {
+      "id": "M18",
+      "category": "treatment",
+      "claim": "Use 1 mg/mL epinephrine IM, preferably in the anterolateral thigh. US adults receive 0.3–0.5 mg, children 0.01 mg/kg up to the adult dose. Repeat IM every 5–15 minutes for inadequate response.",
+      "source_ids": [
+        "wms-anaphylaxis-2022-full"
+      ],
+      "evidence_strength": "pp. 81–84 Routes, Dosage, Table 7 and pediatric maximum footnote, Dosage recommendation (1B)",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-anaphylaxis-2022-full"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "M19",
+      "category": "evacuation",
+      "claim": "WMS generally advises evacuation after treated anaphylaxis, even after recovery. Individualize transport. Ideally observe where recurrence and cardiorespiratory deterioration can be treated.",
+      "source_ids": [
+        "wms-anaphylaxis-2022-full"
+      ],
+      "evidence_strength": "pp. 86–88 Field protocols (2C) and Post-treatment observation (1C), ideal setting",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-anaphylaxis-2022-full"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "M20",
+      "category": "evacuation",
+      "claim": "Suspect pufferfish poisoning even with oral tingling alone after fugu. Admit all suspected cases for hospital observation and moderate or severe cases to intensive care.",
+      "source_ids": [
+        "cdc-yellow-book-marine-toxins"
+      ],
+      "evidence_strength": "Pufferfish, Treatment (all cases and ICU tier)",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-yellow-book-marine-toxins"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "M21",
+      "category": "treatment",
+      "claim": "If IV mannitol is considered for ciguatera, CDC restricts its use to hemodynamically stable, well-hydrated patients.",
+      "source_ids": [
+        "cdc-yellow-book-marine-toxins"
+      ],
+      "evidence_strength": "Ciguatera, Treatment, conditional safety restriction",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-yellow-book-marine-toxins"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "M22",
+      "category": "evacuation",
+      "claim": "After successful treatment of anaphylaxis, 1 hour of medical-center observation may suffice for a nonsevere reaction with a prompt response and low risk of a biphasic reaction.",
+      "source_ids": [
+        "wms-anaphylaxis-2022-full"
+      ],
+      "evidence_strength": "pp. 87–88 Post-treatment observation, setting and WMS recommendations (2B)",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-anaphylaxis-2022-full"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "M23",
+      "category": "evacuation",
+      "claim": "More severe reactions, significant comorbidity or a need for repeated epinephrine may warrant at least 6 hours of observation. For cardiovascular compromise with hypotension, 12–24 hours may be beneficial.",
+      "source_ids": [
+        "wms-anaphylaxis-2022-full"
+      ],
+      "evidence_strength": "pp. 87–88 Post-treatment observation, WMS graded recommendation (2B)",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-anaphylaxis-2022-full"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "M24",
+      "category": "diagnosis",
+      "claim": "In paralytic shellfish poisoning, tingling typically starts 30–60 minutes after ingestion. CDC’s table gives a broader typical onset of 30 minutes to 4 hours.",
+      "source_ids": [
+        "cdc-yellow-book-marine-toxins"
+      ],
+      "evidence_strength": "PSP, Clinical presentation and Table 3.8.1, Typical onset",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "M25",
+      "category": "prognosis",
+      "claim": "Diarrhetic shellfish poisoning from okadaic acid usually causes cramping, vomiting or diarrhea within 2 hours of ingestion and resolves in 2–3 days.",
+      "source_ids": [
+        "cdc-yellow-book-marine-toxins"
+      ],
+      "evidence_strength": "Diarrheic shellfish poisoning, Clinical presentation",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "M26",
+      "category": "diagnosis",
+      "claim": "Brevetoxins can cause neurotoxic shellfish poisoning with gastroenteritis and neurologic symptoms 30 minutes to 3 hours after ingestion.",
+      "source_ids": [
+        "cdc-yellow-book-marine-toxins"
+      ],
+      "evidence_strength": "Neurotoxic shellfish poisoning, Clinical presentation and Table 3.8.1",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "M27",
+      "category": "diagnosis",
+      "claim": "Pufferfish symptoms may begin within 10 minutes or be delayed beyond 4 hours after ingestion.",
+      "source_ids": [
+        "cdc-yellow-book-marine-toxins"
+      ],
+      "evidence_strength": "Pufferfish, Clinical presentation, onset within 10 minutes or delayed beyond 4 hours, compared with Table 3.8.1 typical onset",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "M28",
+      "category": "prevention",
+      "claim": "For FDA’s fish-remnant program, prevent further consumption and freeze the edible leftover from the exact fish involved immediately, raw or cooked. Keep it frozen until retrieval.",
+      "source_ids": [
+        "fda-seafood-reporting"
+      ],
+      "evidence_strength": "Meal-remnant footnote, Additional Information, Meal Remnants and Disease Related Information",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "fda-seafood-reporting"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "M29",
+      "category": "prevention",
+      "claim": "As soon as histamine-prone fish are caught, ice or refrigerate them below 3.3°C or freeze them. Cooking or freezing cannot remove histamine that has already formed.",
+      "source_ids": [
+        "cdc-yellow-book-marine-toxins"
+      ],
+      "evidence_strength": "Scombroid, Risk to travelers and Prevention (strict upper temperature bound)",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-yellow-book-marine-toxins"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "M30",
+      "category": "prognosis",
+      "claim": "Untreated scombroid symptoms usually resolve within 12 hours but can last up to 48 hours.",
+      "source_ids": [
+        "cdc-yellow-book-marine-toxins"
+      ],
+      "evidence_strength": "Scombroid, Clinical presentation (natural history)",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "M31",
+      "category": "diagnosis",
+      "claim": "CDC’s table gives 1–6 hours for gastrointestinal symptoms of ciguatera and a possible delay of up to 96 hours for neurologic symptoms.",
+      "source_ids": [
+        "cdc-yellow-book-marine-toxins"
+      ],
+      "evidence_strength": "Table 3.8.1, Ciguatera, Typical onset (organ-specific presentations)",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "M32",
+      "category": "evacuation",
+      "claim": "After shellfish, tingling can precede paralysis. Recheck swallowing, strength and breathing. Favor early transfer if monitoring or ventilation is unreliable. Seek advice en route if reachable.",
+      "source_ids": [
+        "cdc-yellow-book-marine-toxins",
+        "fda-seafood-reporting"
+      ],
+      "evidence_strength": "Field application of PSP clinical presentation and treatment. FDA, PSP and timely ventilatory support.",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "M33",
+      "category": "treatment",
+      "claim": "For refractory anaphylaxis, give oxygen for hypoxia when available. For hypotension after epinephrine, IV crystalloid may be given with additional IM epinephrine. Persistent shock or hypoxia requires critical care.",
+      "source_ids": [
+        "wms-anaphylaxis-2022-full"
+      ],
+      "evidence_strength": "p. 87 Refractory anaphylaxis, text and recommendations (1C)",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-anaphylaxis-2022-full"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "M34",
+      "category": "treatment",
+      "claim": "Severe paralytic shellfish poisoning may require mechanical ventilation.",
+      "source_ids": [
+        "cdc-yellow-book-marine-toxins"
+      ],
+      "evidence_strength": "PSP, Clinical presentation and Shellfish poisoning, Treatment",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-yellow-book-marine-toxins"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "M35",
+      "category": "prevention",
+      "claim": "If implicated seafood remains after suspected harmful algal bloom illness, contact FDA about toxin testing. The clinician or health department coordinates submission of eligible meal remnants with FDA.",
+      "source_ids": [
+        "cdc-marine-clinical-testing",
+        "fda-seafood-reporting"
+      ],
+      "evidence_strength": "Testing, FDA can test seafood for toxins. FDA, Meal Remnants and Disease Related Information.",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-marine-clinical-testing",
+        "fda-seafood-reporting"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "M36",
+      "category": "pathophysiology",
+      "claim": "Ciguatoxins and maitotoxin can accumulate along reef food chains. Large predatory fish pose particular risk, but herbivorous and omnivorous reef fish can also carry toxin.",
+      "source_ids": [
+        "cdc-yellow-book-marine-toxins"
+      ],
+      "evidence_strength": "Ciguatera fish poisoning and Risk to travelers",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "M37",
+      "category": "evacuation",
+      "claim": "In suspected amnesic shellfish poisoning, promptly assess new memory loss. A seizure or declining consciousness warrants emergency transport with airway support available, even if blood pressure and breathing are preserved.",
+      "source_ids": [
+        "cdc-yellow-book-marine-toxins",
+        "fda-seafood-reporting"
+      ],
+      "evidence_strength": "Field application of ASP severe neurologic disease, including FDA ASP seizure description.",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "M38",
+      "category": "prevention",
+      "claim": "Avoid potentially contaminated shellfish, particularly during and shortly after algal blooms. Cooking, freezing and smoking do not destroy marine shellfish toxins.",
+      "source_ids": [
+        "cdc-yellow-book-marine-toxins"
+      ],
+      "evidence_strength": "Shellfish poisoning, Prevention",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-yellow-book-marine-toxins"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "M39",
+      "category": "treatment",
+      "claim": "H2 antihistamines may also provide some relief in scombroid poisoning.",
+      "source_ids": [
+        "cdc-yellow-book-marine-toxins"
+      ],
+      "evidence_strength": "Scombroid, Clinical presentation and Treatment",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-yellow-book-marine-toxins"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "M40",
+      "category": "evacuation",
+      "claim": "Recheck voice, swallowing, limb strength, alertness, breathing, pulse and blood pressure during transport. Report the trend and the time of ingestion at handoff.",
+      "source_ids": [
+        "cdc-yellow-book-marine-toxins",
+        "wms-anaphylaxis-2022-full"
+      ],
+      "evidence_strength": "Field application of shellfish, ciguatera, scombroid and pufferfish manifestations, with WMS primary evaluation.",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "M41",
+      "category": "evacuation",
+      "claim": "Respiratory compromise, hypotension or malignant arrhythmia can require hospitalization even if flushing improves.",
+      "source_ids": [
+        "cdc-yellow-book-marine-toxins"
+      ],
+      "evidence_strength": "Field reassessment based on Scombroid, Clinical presentation",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "M42",
+      "category": "treatment",
+      "claim": "There is no absolute contraindication to epinephrine for anaphylaxis. IV administration adds risk and generally requires advanced expertise and monitoring.",
+      "source_ids": [
+        "wms-anaphylaxis-2022-full"
+      ],
+      "evidence_strength": "p. 85 Complications, recommendations (1C)",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-anaphylaxis-2022-full"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "M43",
+      "category": "treatment",
+      "claim": "WMS accepts a 0.15 mg epinephrine autoinjector for children weighing 7.5–25 kg. It describes no cumulative IM maximum for children or adults treated for anaphylaxis.",
+      "source_ids": [
+        "wms-anaphylaxis-2022-full"
+      ],
+      "evidence_strength": "p. 84 Dosage, pediatric fixed-dose example and repeat IM treatment",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-anaphylaxis-2022-full"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "M44",
+      "category": "prevention",
+      "claim": "Before discharge from a medical center after anaphylaxis, WMS advises an epinephrine prescription and follow-up for allergy testing and consideration of immunotherapy.",
+      "source_ids": [
+        "wms-anaphylaxis-2022-full"
+      ],
+      "evidence_strength": "p. 88 Post-treatment observation, discharge recommendation (1C)",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-anaphylaxis-2022-full"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "M45",
+      "category": "treatment",
+      "claim": "WMS allows an inhaled beta agonist for wheezing, especially with asthma. For patients with asthma and anaphylaxis affecting breathing, WMS recommends corticosteroids as an adjunct.",
+      "source_ids": [
+        "wms-anaphylaxis-2022-full"
+      ],
+      "evidence_strength": "PDF p. 12, printed p. 86 (folio at end of extracted page), right column, Inhaled β Agonists and Corticosteroids, both 1C",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-anaphylaxis-2022-full"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "M46",
+      "category": "treatment",
+      "claim": "If cooking is still putting the food allergen into the air, stop cooking that food and move the patient away when feasible.",
+      "source_ids": [
+        "wms-anaphylaxis-2022-full"
+      ],
+      "evidence_strength": "PDF p. 6, printed p. 80, removal of inciting allergen and steaming shellfish example",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-anaphylaxis-2022-full"
+      ],
+      "wilderness_specific": true
+    }
+  ],
+  "numeric_claims": [
+    {
+      "claim_id": "N01",
+      "type": "duration",
+      "statement": "In the Rarotonga randomized trial, single-dose IV mannitol showed no advantage over normal saline at 24 hours and caused more pain or discomfort along the infusion vein.",
+      "source_ids": [
+        "pmid-11914401-abstract"
+      ],
+      "source_location": "Abstract, Methods, Results and Conclusion (predominantly sensory illness)",
+      "value": "24",
+      "unit": "hours",
+      "indication": "endpoint of trial comparison",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false
+    },
+    {
+      "claim_id": "N02",
+      "type": "timing_criterion",
+      "statement": "Uncontrolled studies reported less severe and shorter-lived neurologic symptoms with IV mannitol, particularly when given within 48 hours of symptom onset.",
+      "source_ids": [
+        "cdc-yellow-book-marine-toxins"
+      ],
+      "source_location": "Ciguatera, Treatment (uncontrolled reports, inclusive interval)",
+      "value": "48",
+      "unit": "hours",
+      "indication": "onset-to-treatment interval discussed for uncontrolled reports, not a deadline or routine indication",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false
+    },
+    {
+      "claim_id": "N03",
+      "type": "duration",
+      "statement": "After recovery from ciguatera, CDC advises avoiding alcohol, caffeine, fish and nuts for at least six months because symptoms can recur.",
+      "source_ids": [
+        "cdc-yellow-book-marine-toxins"
+      ],
+      "source_location": "Ciguatera, Treatment, final sentence",
+      "value": "6",
+      "unit": "months",
+      "indication": "minimum post-recovery avoidance interval in CDC counseling",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-yellow-book-marine-toxins"
+      ],
+      "verified": false
+    },
+    {
+      "claim_id": "N04",
+      "type": "timing_criterion",
+      "statement": "Scombroid usually begins 10–60 minutes after ingestion. The first symptoms of ciguatera usually appear in 3–6 hours but can be delayed up to 30 hours.",
+      "source_ids": [
+        "cdc-yellow-book-marine-toxins"
+      ],
+      "source_location": "Scombroid and Ciguatera, Clinical presentation (first symptoms)",
+      "value": "10–60",
+      "unit": "minutes",
+      "indication": "usual onset after histamine-contaminated fish",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false
+    },
+    {
+      "claim_id": "N05",
+      "type": "timing_criterion",
+      "statement": "Scombroid usually begins 10–60 minutes after ingestion. The first symptoms of ciguatera usually appear in 3–6 hours but can be delayed up to 30 hours.",
+      "source_ids": [
+        "cdc-yellow-book-marine-toxins"
+      ],
+      "source_location": "Scombroid and Ciguatera, Clinical presentation (first symptoms)",
+      "value": "3–6",
+      "unit": "hours",
+      "indication": "usual initial ciguatera symptom onset",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false
+    },
+    {
+      "claim_id": "N06",
+      "type": "timing_criterion",
+      "statement": "Scombroid usually begins 10–60 minutes after ingestion. The first symptoms of ciguatera usually appear in 3–6 hours but can be delayed up to 30 hours.",
+      "source_ids": [
+        "cdc-yellow-book-marine-toxins"
+      ],
+      "source_location": "Scombroid and Ciguatera, Clinical presentation (first symptoms)",
+      "value": "30",
+      "unit": "hours",
+      "indication": "reported delayed ciguatera onset beyond typical window",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false
+    },
+    {
+      "claim_id": "N07",
+      "type": "other",
+      "statement": "CDC advises travelers to avoid reef fish, particularly those over 5 pounds. Avoid the head, intestines, liver and roe, and never eat high-risk species such as barracuda or moray eel.",
+      "source_ids": [
+        "cdc-yellow-book-marine-toxins"
+      ],
+      "source_location": "Yellow Book, Ciguatera, Prevention, reef fish weighing >5 pounds",
+      "value": ">5",
+      "unit": "lb",
+      "indication": "reef fish size singled out for particular avoidance",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-yellow-book-marine-toxins"
+      ],
+      "verified": false,
+      "population": "Travelers"
+    },
+    {
+      "claim_id": "N08",
+      "type": "medication_dose",
+      "statement": "Use 1 mg/mL epinephrine IM, preferably in the anterolateral thigh. US adults receive 0.3–0.5 mg, children 0.01 mg/kg up to the adult dose. Repeat IM every 5–15 minutes for inadequate response.",
+      "source_ids": [
+        "wms-anaphylaxis-2022-full"
+      ],
+      "source_location": "pp. 81–84 Routes, Dosage, Table 7 and pediatric maximum footnote, Dosage recommendation (1B)",
+      "value": "0.3–0.5",
+      "unit": "mg",
+      "indication": "US adult IM epinephrine per dose for anaphylaxis",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-anaphylaxis-2022-full"
+      ],
+      "verified": false,
+      "drug": "epinephrine",
+      "population": "US adults",
+      "route": "IM",
+      "frequency": "Per IM dose"
+    },
+    {
+      "claim_id": "N09",
+      "type": "medication_dose",
+      "statement": "Use 1 mg/mL epinephrine IM, preferably in the anterolateral thigh. US adults receive 0.3–0.5 mg, children 0.01 mg/kg up to the adult dose. Repeat IM every 5–15 minutes for inadequate response.",
+      "source_ids": [
+        "wms-anaphylaxis-2022-full"
+      ],
+      "source_location": "pp. 81–84 Routes, Dosage, Table 7 and pediatric maximum footnote, Dosage recommendation (1B)",
+      "value": "0.01",
+      "unit": "mg/kg",
+      "indication": "pediatric IM epinephrine per dose, capped at the adult dose",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-anaphylaxis-2022-full"
+      ],
+      "verified": false,
+      "drug": "epinephrine",
+      "population": "children",
+      "route": "IM",
+      "frequency": "Per IM dose"
+    },
+    {
+      "claim_id": "N10",
+      "type": "timing_criterion",
+      "statement": "Use 1 mg/mL epinephrine IM, preferably in the anterolateral thigh. US adults receive 0.3–0.5 mg, children 0.01 mg/kg up to the adult dose. Repeat IM every 5–15 minutes for inadequate response.",
+      "source_ids": [
+        "wms-anaphylaxis-2022-full"
+      ],
+      "source_location": "pp. 81–84 Routes, Dosage, Table 7 and pediatric maximum footnote, Dosage recommendation (1B)",
+      "value": "5–15",
+      "unit": "minutes",
+      "indication": "repeat standard IM dose as needed for inadequate response",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-anaphylaxis-2022-full"
+      ],
+      "verified": false,
+      "drug": "epinephrine",
+      "route": "IM",
+      "frequency": "Every 5–15 minutes as needed for inadequate response"
+    },
+    {
+      "claim_id": "N11",
+      "type": "medication_concentration",
+      "statement": "Use 1 mg/mL epinephrine IM, preferably in the anterolateral thigh. US adults receive 0.3–0.5 mg, children 0.01 mg/kg up to the adult dose. Repeat IM every 5–15 minutes for inadequate response.",
+      "source_ids": [
+        "wms-anaphylaxis-2022-full"
+      ],
+      "source_location": "pp. 81–84 Routes, Dosage, Table 7 and pediatric maximum footnote, Dosage recommendation (1B)",
+      "value": "1",
+      "unit": "mg/mL",
+      "indication": "IM epinephrine preparation for anaphylaxis",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-anaphylaxis-2022-full"
+      ],
+      "verified": false,
+      "drug": "epinephrine",
+      "route": "IM"
+    },
+    {
+      "claim_id": "N12",
+      "type": "duration",
+      "statement": "After successful treatment of anaphylaxis, 1 hour of medical-center observation may suffice for a nonsevere reaction with a prompt response and low risk of a biphasic reaction.",
+      "source_ids": [
+        "wms-anaphylaxis-2022-full"
+      ],
+      "source_location": "pp. 87–88 Post-treatment observation, setting and WMS recommendations (2B)",
+      "value": "1",
+      "unit": "hour",
+      "indication": "possible observation after successful treatment in a medical center with all low-risk criteria",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-anaphylaxis-2022-full"
+      ],
+      "verified": false
+    },
+    {
+      "claim_id": "N13",
+      "type": "duration",
+      "statement": "More severe reactions, significant comorbidity or a need for repeated epinephrine may warrant at least 6 hours of observation. For cardiovascular compromise with hypotension, 12–24 hours may be beneficial.",
+      "source_ids": [
+        "wms-anaphylaxis-2022-full"
+      ],
+      "source_location": "pp. 87–88 Post-treatment observation, WMS graded recommendation (2B)",
+      "value": "≥6",
+      "unit": "hours",
+      "indication": "possible minimum observation for a more severe reaction, significant comorbidities or multiple epinephrine doses",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-anaphylaxis-2022-full"
+      ],
+      "verified": false
+    },
+    {
+      "claim_id": "N14",
+      "type": "duration",
+      "statement": "More severe reactions, significant comorbidity or a need for repeated epinephrine may warrant at least 6 hours of observation. For cardiovascular compromise with hypotension, 12–24 hours may be beneficial.",
+      "source_ids": [
+        "wms-anaphylaxis-2022-full"
+      ],
+      "source_location": "pp. 87–88 Post-treatment observation, WMS graded recommendation (2B)",
+      "value": "12–24",
+      "unit": "hours",
+      "indication": "observation that may benefit patients with cardiovascular compromise and hypotension",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-anaphylaxis-2022-full"
+      ],
+      "verified": false
+    },
+    {
+      "claim_id": "N15",
+      "type": "timing_criterion",
+      "statement": "In paralytic shellfish poisoning, tingling typically starts 30–60 minutes after ingestion. CDC’s table gives a broader typical onset of 30 minutes to 4 hours.",
+      "source_ids": [
+        "cdc-yellow-book-marine-toxins"
+      ],
+      "source_location": "PSP, Clinical presentation and Table 3.8.1, Typical onset",
+      "value": "30–60",
+      "unit": "minutes",
+      "indication": "usual PSP onset from ingestion, clinical presentation",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false
+    },
+    {
+      "claim_id": "N16",
+      "type": "timing_criterion",
+      "statement": "In paralytic shellfish poisoning, tingling typically starts 30–60 minutes after ingestion. CDC’s table gives a broader typical onset of 30 minutes to 4 hours.",
+      "source_ids": [
+        "cdc-yellow-book-marine-toxins"
+      ],
+      "source_location": "PSP, Clinical presentation and Table 3.8.1, Typical onset",
+      "value": "0.5–4",
+      "unit": "hours",
+      "indication": "typical PSP onset from ingestion, table",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false
+    },
+    {
+      "claim_id": "N17",
+      "type": "timing_criterion",
+      "statement": "Diarrhetic shellfish poisoning from okadaic acid usually causes cramping, vomiting or diarrhea within 2 hours of ingestion and resolves in 2–3 days.",
+      "source_ids": [
+        "cdc-yellow-book-marine-toxins"
+      ],
+      "source_location": "Diarrheic shellfish poisoning, Clinical presentation",
+      "value": "≤2",
+      "unit": "hours",
+      "indication": "usual onset of diarrhetic shellfish illness",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false
+    },
+    {
+      "claim_id": "N18",
+      "type": "duration",
+      "statement": "Diarrhetic shellfish poisoning from okadaic acid usually causes cramping, vomiting or diarrhea within 2 hours of ingestion and resolves in 2–3 days.",
+      "source_ids": [
+        "cdc-yellow-book-marine-toxins"
+      ],
+      "source_location": "Diarrheic shellfish poisoning, Clinical presentation",
+      "value": "2–3",
+      "unit": "days",
+      "indication": "usual course of diarrhetic shellfish illness",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false
+    },
+    {
+      "claim_id": "N19",
+      "type": "timing_criterion",
+      "statement": "Brevetoxins can cause neurotoxic shellfish poisoning with gastroenteritis and neurologic symptoms 30 minutes to 3 hours after ingestion.",
+      "source_ids": [
+        "cdc-yellow-book-marine-toxins"
+      ],
+      "source_location": "Neurotoxic shellfish poisoning, Clinical presentation and Table 3.8.1",
+      "value": "0.5–3",
+      "unit": "hours",
+      "indication": "typical neurotoxic shellfish illness onset from ingestion",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false
+    },
+    {
+      "claim_id": "N20",
+      "type": "timing_criterion",
+      "statement": "Pufferfish symptoms may begin within 10 minutes or be delayed beyond 4 hours after ingestion.",
+      "source_ids": [
+        "cdc-yellow-book-marine-toxins"
+      ],
+      "source_location": "Pufferfish, Clinical presentation, onset within 10 minutes or delayed beyond 4 hours, compared with Table 3.8.1 typical onset",
+      "value": "10",
+      "unit": "minutes",
+      "indication": "possible early pufferfish illness onset",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false
+    },
+    {
+      "claim_id": "N21",
+      "type": "timing_criterion",
+      "statement": "Pufferfish symptoms may begin within 10 minutes or be delayed beyond 4 hours after ingestion.",
+      "source_ids": [
+        "cdc-yellow-book-marine-toxins"
+      ],
+      "source_location": "Pufferfish, Clinical presentation, onset within 10 minutes or delayed beyond 4 hours, compared with Table 3.8.1 typical onset",
+      "value": ">4",
+      "unit": "hours",
+      "indication": "possible delayed pufferfish illness onset",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false
+    },
+    {
+      "claim_id": "N22",
+      "type": "timing_criterion",
+      "statement": "Domoic acid can cause amnesic shellfish poisoning. Gastrointestinal illness usually begins within 24 hours of the meal. Confusion and short-term memory loss can follow within 48 hours of ingestion.",
+      "source_ids": [
+        "cdc-yellow-book-marine-toxins",
+        "fda-seafood-reporting"
+      ],
+      "source_location": "FDA, Amnesic Shellfish Poisoning, and Yellow Book, ASP clinical presentation (within 24 h). Yellow Book Table 3.8.1 gives <24 h as typical.",
+      "value": "≤24",
+      "unit": "hours",
+      "indication": "usual onset of gastrointestinal symptoms after domoic acid ingestion",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false
+    },
+    {
+      "claim_id": "N23",
+      "type": "timing_criterion",
+      "statement": "Domoic acid can cause amnesic shellfish poisoning. Gastrointestinal illness usually begins within 24 hours of the meal. Confusion and short-term memory loss can follow within 48 hours of ingestion.",
+      "source_ids": [
+        "cdc-yellow-book-marine-toxins",
+        "fda-seafood-reporting"
+      ],
+      "source_location": "FDA, Amnesic Shellfish Poisoning (neurologic symptoms may occur within 48 h). Yellow Book Table 3.8.1 gives <48 h as typical.",
+      "value": "≤48",
+      "unit": "hours",
+      "indication": "possible neurologic manifestations after domoic acid ingestion",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false
+    },
+    {
+      "claim_id": "N24",
+      "type": "temperature",
+      "statement": "As soon as histamine-prone fish are caught, ice or refrigerate them below 3.3°C or freeze them. Cooking or freezing cannot remove histamine that has already formed.",
+      "source_ids": [
+        "cdc-yellow-book-marine-toxins"
+      ],
+      "source_location": "Scombroid, Risk to travelers and Prevention (strict upper temperature bound)",
+      "value": "<3.3",
+      "unit": "°C",
+      "indication": "cold storage of freshly caught histamine-prone fish",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-yellow-book-marine-toxins"
+      ],
+      "verified": false
+    },
+    {
+      "claim_id": "N25",
+      "type": "duration",
+      "statement": "Untreated scombroid symptoms usually resolve within 12 hours but can last up to 48 hours.",
+      "source_ids": [
+        "cdc-yellow-book-marine-toxins"
+      ],
+      "source_location": "Scombroid, Clinical presentation (natural history)",
+      "value": "≤12",
+      "unit": "hours",
+      "indication": "usual spontaneous resolution of untreated scombroid",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false
+    },
+    {
+      "claim_id": "N26",
+      "type": "duration",
+      "statement": "Untreated scombroid symptoms usually resolve within 12 hours but can last up to 48 hours.",
+      "source_ids": [
+        "cdc-yellow-book-marine-toxins"
+      ],
+      "source_location": "Scombroid, Clinical presentation (natural history)",
+      "value": "≤48",
+      "unit": "hours",
+      "indication": "possible duration of untreated scombroid symptoms",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false
+    },
+    {
+      "claim_id": "N27",
+      "type": "timing_criterion",
+      "statement": "CDC’s table gives 1–6 hours for gastrointestinal symptoms of ciguatera and a possible delay of up to 96 hours for neurologic symptoms.",
+      "source_ids": [
+        "cdc-yellow-book-marine-toxins"
+      ],
+      "source_location": "Table 3.8.1, Ciguatera, Typical onset (organ-specific presentations)",
+      "value": "1–6",
+      "unit": "hours",
+      "indication": "typical gastrointestinal onset in ciguatera, table",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false
+    },
+    {
+      "claim_id": "N28",
+      "type": "timing_criterion",
+      "statement": "CDC’s table gives 1–6 hours for gastrointestinal symptoms of ciguatera and a possible delay of up to 96 hours for neurologic symptoms.",
+      "source_ids": [
+        "cdc-yellow-book-marine-toxins"
+      ],
+      "source_location": "Table 3.8.1, Ciguatera, Typical onset (organ-specific presentations)",
+      "value": "≤96",
+      "unit": "hours",
+      "indication": "possible delayed neurologic symptoms of ciguatera, table",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false
+    },
+    {
+      "claim_id": "N29",
+      "type": "medication_dose",
+      "statement": "WMS accepts a 0.15 mg epinephrine autoinjector for children weighing 7.5–25 kg. It describes no cumulative IM maximum for children or adults treated for anaphylaxis.",
+      "source_ids": [
+        "wms-anaphylaxis-2022-full"
+      ],
+      "source_location": "p. 84 Dosage, pediatric fixed-dose example and repeat IM treatment",
+      "value": "0.15",
+      "unit": "mg",
+      "indication": "accepted fixed pediatric autoinjector dose for a child weighing 7.5–25 kg in WMS guidance",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-anaphylaxis-2022-full"
+      ],
+      "verified": false,
+      "drug": "epinephrine",
+      "population": "children",
+      "route": "IM"
+    },
+    {
+      "claim_id": "N30",
+      "type": "other",
+      "statement": "WMS accepts a 0.15 mg epinephrine autoinjector for children weighing 7.5–25 kg. It describes no cumulative IM maximum for children or adults treated for anaphylaxis.",
+      "source_ids": [
+        "wms-anaphylaxis-2022-full"
+      ],
+      "source_location": "p. 84 Dosage, pediatric fixed-dose example and repeat IM treatment",
+      "value": "7.5–25",
+      "unit": "kg",
+      "indication": "child weight range for the WMS 0.15 mg autoinjector example",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-anaphylaxis-2022-full"
+      ],
+      "verified": false,
+      "drug": "epinephrine",
+      "population": "children",
+      "route": "IM"
+    }
+  ],
+  "knowledge_gaps": [
+    "No validated field observation duration for isolated paresthesia after shellfish, stable scombroid or mild ciguatera is given in these sources. Immediate disposition depends on the evolving examination and access to rescue.",
+    "The mannitol abstract does not establish an incremental benefit for an early stable subgroup or a longer-term effect.",
+    "WMS gives case-specific field and medical-center guidance. Individual expedition protocols, product-specific labels and local receiving capabilities are not specified."
+  ]
+}
