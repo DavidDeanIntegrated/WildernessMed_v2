@@ -1,21 +1,26 @@
 # Source access for the second edition
 
-Checked December 7–8, 2026 against the Wilderness Medical Society's CPG index, the journal or issuing body's article page, and the original project's local evidence inventory. This first pass covers the core WMS collection and selected papers for the chapters in production. The distinction that matters for review is whether a fresh reader receives the pertinent original passages, including table headings and footnotes, in a frozen request. A publisher page can be readable online while the local library holds only its abstract. [WMS index](https://www.wms.org/WMS/Research/WEM/Clinical-Practice-Guidelines.aspx)
+## December 12, 2026
 
-## WMS guidelines still needed as complete local copies
+The [WMS guideline index](https://wms.org/WMS/WMS/Research/WEM/CPG.aspx) lists the two guideline editions that were missing from the private collection. Both publisher PDFs and the eye supplement are now available for independent review. Neither remains an outstanding request. The private copies stay outside this repository. A complete local copy still requires checking which passages the reviewers received.
 
-Publisher text or paginated publication was visible for the following guidelines. A usable PDF or complete author manuscript, supplied privately, would close these acquisition gaps. Please keep publisher files out of the public repository. The items below are acquisition requests, not a claim that the papers are paywalled.
-
-| Guideline | Original source | What the inherited local library held |
+| Source | Material checked | Relevance |
 |---|---|---|
-| Care of Burns in the Wilderness | [2025 guideline](https://doi.org/10.1177/10806032251345768) | Bibliographic record |
-| Eye Injuries and Illnesses | [2024 guideline](https://doi.org/10.1177/10806032231223008) | Abstract |
+| [WMS burns, 2025](https://doi.org/10.1177/10806032251345768) | 10 pages, 549–558. Checked the discussion and graded recommendations on pp. 552–553 and both columns of p. 554. | The ABA discussion includes the 20% boundary for IV resuscitation. The graded WMS statements use strict inequalities. Distinguish route selection, volume, wilderness evacuation and burn-center consultation. |
+| [WMS eye injuries, 2024](https://doi.org/10.1177/10806032231223008) | 11 pages, 67S–77S, and the separate grading table. Checked the original columns of Tables 1 and 2, pp. 68S and 75S. | Compare the urgency in the narrative against each evacuation column. Read the treatment section separately from the equipment list. |
+| [WMS pit viper correction](https://doi.org/10.1177/10806032261498706) | Read the correction alongside the entry for the [2026 guideline](https://doi.org/10.1177/10806032261451823). | The correction revises the declaration of conflicts of interest. Retain it for appraisal of authority. It does not revise treatment. |
+| [ACEP prehospital ultrasound policy, October 2026](https://www.acep.org/siteassets/new-pdfs/policy-statements/use-of-point-of-care-ultrasound-in-prehospital-settings.pdf) | Three pages. Checked p. 2 for scope, oversight, competency and implementation. ACEP still lists the [April 2023 ultrasound guideline](https://www.acep.org/patient-care/policy-statements/ultrasound-guidelines-emergency-point-of--care-and-clinical-ultrasound-guidelines-in-medicine). | The new policy specifically addresses well-developed EMS systems. Preserve the separate resource-limited pathway and avoid transferring EMS privileges to an expedition. |
+| [Steins, swimming-induced pulmonary edema, 2026](https://doi.org/10.1177/10806032251414379) | Full 19-page scoping review. Followed reference 4 to the [SPUMS and UKDMC diving statement](https://pmc.ncbi.nlm.nih.gov/articles/PMC11779524/). | The review supports physiology in swimmers. Use the original diving statement for diver rescue and follow-up. |
+
+The [WMS grant publication list](https://wms.org/WMS/WMS/Research/Grants/Publications.aspx) also identified work on [lung ultrasound during ascent](https://doi.org/10.1089/ham.2018.0123) and [plants for wound cleaning](https://doi.org/10.1016/j.wem.2019.06.002). These are reading leads. The former concerns altitude exposure and cannot establish trauma imaging order. The latter needs direct human outcome and safety evidence before a field recommendation could be justified.
+
+## Earlier acquisitions
 
 The private library now has the complete original WMS guideline on [tick-borne illness](https://doi.org/10.1016/j.wem.2021.09.001) (21 pages) and the [nonfreezing cold and warm water immersion supplement](https://doi.org/10.1016/j.wem.2023.02.006) (10 pages). The latter excludes chilblains. Use separate evidence for that condition.
 
 I recovered and checked the complete 13-page WMS exercise-associated hyponatremia guideline, including its tables, from another copy after the first PDF link failed. It is now held privately for review. [Journal record](https://doi.org/10.1016/j.wem.2019.11.003)
 
-I also located complete PDFs of the 2024 spinal protection update (16 pages), the 2022 anaphylaxis guideline (17 pages) and the 2014 basic wound management update (16 pages). The eye guideline at the same location was the 2014 edition, so the 2024 update remains on the list. [Source collection](https://mcvfoa.org/wpsfa-course)
+I also located complete PDFs of the 2024 spinal protection update (16 pages), the 2022 anaphylaxis guideline (17 pages) and the 2014 basic wound management update (16 pages). The eye guideline at that location was the 2014 edition. The 2024 edition has since been retrieved directly from the publisher. [Source collection](https://mcvfoa.org/wpsfa-course)
 
 The original library already holds full material for acute altitude illness, frostbite, accidental hypothermia, drowning, heat illness, lightning, avalanche, pit viper envenomation, acute pain, water treatment and search and rescue. The diabetes guideline is also available in an open full-text edition. These sources still need a chapter-specific currency and passage check. [Diabetes guideline](https://pmc.ncbi.nlm.nih.gov/articles/PMC7510348/) · [Water treatment guideline](https://pmc.ncbi.nlm.nih.gov/articles/PMC10961906/)
 
