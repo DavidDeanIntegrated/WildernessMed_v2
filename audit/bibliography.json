@@ -219,6 +219,10 @@
     "title": "Water Treatment Options When Hiking, Camping or Traveling",
     "url": "https://www.cdc.gov/drinking-water/prevention/water-treatment-hiking-camping-traveling.html"
   },
+  "cdc-diving-2026": {
+    "title": "CDC Yellow Book: Scuba Diving, Decompression Illness and Other Dive-Related Injuries",
+    "url": "https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/scuba-diving-decompression-illness-and-other-dive-related-injuries.html"
+  },
   "cdc-grand-canyon-2022": {
     "title": "Outbreak of Acute Gastroenteritis Among Rafters and Backpackers in the Backcountry of Grand Canyon National Park",
     "url": "https://www.cdc.gov/mmwr/volumes/71/wr/mm7138a2.htm"
@@ -346,6 +350,22 @@
   "dailymed-neurontin-9793": {
     "title": "Neurontin, US prescribing information (selected label passages)",
     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=97935fd9-1d4a-43b6-a5d9-de994591187b"
+  },
+  "dan-breathing-gases": {
+    "title": "Divers Alert Network: Breathing Gases",
+    "url": "https://dan.org/alert-diver/article/breathing-gases/"
+  },
+  "dan-dcs-gas-uptake": {
+    "title": "Divers Alert Network: Introduction to Decompression Sickness",
+    "url": "https://world.dan.org/health-medicine/health-resource/dive-medical-reference-books/decompression-sickness/introduction/"
+  },
+  "dan-lung-expansion": {
+    "title": "Divers Alert Network: Lung Expansion Injuries",
+    "url": "https://dan.org/alert-diver/article/lung-expansion-injuries/"
+  },
+  "dan-oxygen-toxicity": {
+    "title": "Divers Alert Network: Oxygen Toxicity",
+    "url": "https://dan.org/health-medicine/health-resources/diseases-conditions/oxygen-toxicity/"
   },
   "doi-10-1001-jamadermatol-2018-3465": {
     "title": "Evaluation of Prevention Interventions for Taxane-Induced Dermatologic Adverse Events: A Systematic Review",
@@ -5703,6 +5723,21 @@
     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ff61b237-be8e-461b-8114-78c52a8ad0ae",
     "artifact": {
       "completeness": "full_text"
+    }
+  },
+  "spums-ukdmc-ipo-2024": {
+    "title": "Banham et al. Joint position statement on immersion pulmonary oedema and diving from SPUMS and UKDMC, 2024",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11779524/",
+    "artifact": {
+      "completeness": "Original article text from abstract through statements"
+    }
+  },
+  "steins-sipe-2026": {
+    "title": "Steins. Swimming-induced pulmonary edema, scoping review. Wilderness & Environmental Medicine 37(4), 2026",
+    "url": "https://doi.org/10.1177/10806032251414379",
+    "doi": "10.1177/10806032251414379",
+    "artifact": {
+      "completeness": "complete original PDF"
     }
   },
   "tintinalli-ch13-fullbook": {

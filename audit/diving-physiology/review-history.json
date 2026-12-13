@@ -1,0 +1,432 @@
+[
+  {
+    "revision": "v1",
+    "request": "ab0abc4fb41bec54d2219cd3b5bc57b19305264fe15cc43c5c5c51a1997f6485",
+    "manuscript_sha256": "ecd93fb30f9b457592a65e85c7e4b91d41a8c3615bfd206dfff7b552fef63718",
+    "published_version": false,
+    "primary": null,
+    "independent": null
+  },
+  {
+    "revision": "v2",
+    "request": "2abc2d8fa777b4484ce1d9f53416fdc23383d62e0a33f66ec124adeb4afc5279",
+    "manuscript_sha256": "ecd93fb30f9b457592a65e85c7e4b91d41a8c3615bfd206dfff7b552fef63718",
+    "published_version": false,
+    "primary": null,
+    "independent": null
+  },
+  {
+    "revision": "v3",
+    "request": "a2ca3a7e573297c7433fe3d4d13b4929f27e04ab6e5610df61ba24dca33433a1",
+    "manuscript_sha256": "37d85616be8ec761efd3ec33975b8876a5500093302dfbe0024c27e324bf127c",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "bc06515e6dc8e66bcf91a9ed54cd8b42924cbf1215f3912952ee50fcb3bde932",
+      "comparisons": 53,
+      "verdict": "fail",
+      "findings": [
+        {
+          "issue_id": "I01",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "clinical_summary/E02/immediate_actions"
+        },
+        {
+          "issue_id": "I02",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "30-Second Field Summary/Collapse at the surface"
+        },
+        {
+          "issue_id": "I03",
+          "severity": "major",
+          "finding_class": "omitted_contraindication",
+          "location": "30-Second Field Summary/Ascending on compressed gas"
+        },
+        {
+          "issue_id": "I04",
+          "severity": "minor",
+          "finding_class": "factual_error",
+          "location": "packet/numeric_claims/N01–N02/recommendation"
+        },
+        {
+          "issue_id": "I05",
+          "severity": "major",
+          "finding_class": "omitted_contraindication",
+          "location": "Pressure changes two different things / pulmonary injury and clinical consequences"
+        },
+        {
+          "issue_id": "I06",
+          "severity": "major",
+          "finding_class": "missing_contract_concept",
+          "location": "Pressure changes two different things / barotrauma on descent"
+        },
+        {
+          "issue_id": "I07",
+          "severity": "major",
+          "finding_class": "evidence_inadequate",
+          "location": "Breathing mixtures at depth / verification of cited decompression-stress chapter"
+        },
+        {
+          "issue_id": "I08",
+          "severity": "critical",
+          "finding_class": "unsupported_recommendation",
+          "location": "Breathing mixtures at depth / mixture-specific training and planning"
+        },
+        {
+          "issue_id": "I09",
+          "severity": "critical",
+          "finding_class": "unsupported_recommendation",
+          "location": "Uptake, washout and the limitations of a computer / profile and interval advice"
+        },
+        {
+          "issue_id": "I10",
+          "severity": "critical",
+          "finding_class": "unsupported_recommendation",
+          "location": "From mechanism to the first clinical decision / charting and serial findings"
+        },
+        {
+          "issue_id": "I11",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "From mechanism to the first clinical decision / setting of immediate oxygen"
+        },
+        {
+          "issue_id": "I12",
+          "severity": "critical",
+          "finding_class": "unsupported_recommendation",
+          "location": "From mechanism to the first clinical decision / immersion pulmonary edema workup"
+        },
+        {
+          "issue_id": "I13",
+          "severity": "critical",
+          "finding_class": "lost_qualification",
+          "location": "Remote decisions and travel after diving / remote no-recompression exception"
+        },
+        {
+          "issue_id": "I14",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "packet/claims/D13/recommendation"
+        },
+        {
+          "issue_id": "I15",
+          "severity": "critical",
+          "finding_class": "unsupported_recommendation",
+          "location": "Remote decisions and travel after diving / receiving clinician handoff"
+        },
+        {
+          "issue_id": "I16",
+          "severity": "major",
+          "finding_class": "omitted_contraindication",
+          "location": "Remote decisions and travel after diving / confirmed DCI and altitude"
+        }
+      ]
+    },
+    "independent": {
+      "response_sha256": "24569d5651873fccf338e9dd6770b5320fd334a051dfdb870139f7947324275f",
+      "comparisons": 24,
+      "open_instructions": [
+        {
+          "id": "C18",
+          "outcome": "contradicted",
+          "candidate_quote": "Selected remote divers with mild, stable or improving symptoms may be managed without recompression with a qualified dive physician, serial neurologic examinations and explicit consideration of evacuation risks. [@cdc-diving-2026] This exception applies to selected mild presentations, such as stable limb pain or limited sensory symptoms. It requires a qualified physician's judgment about the consequences of foregoing recompression and the hazards of reaching it. A diver who appears well after loss of consciousness from suspected arterial gas embolism is a different case."
+        },
+        {
+          "id": "C19",
+          "outcome": "unresolved",
+          "candidate_quote": "Give the receiving clinician the dive profile, breathing mixture, preceding dives, circumstances of ascent and observed recovery. [@cdc-diving-2026]"
+        },
+        {
+          "id": "C21",
+          "outcome": "contradicted",
+          "candidate_quote": "A symptomatic diver needs evaluation for decompression illness before any ascent to altitude or flight. A routine post-dive waiting interval applies only to an asymptomatic diver. [@cdc-diving-2026] A team that plans its last dive and its route home together can avoid discovering at the dock that its only scheduled exit requires ascent while a symptomatic diver still needs assessment. [@cdc-diving-2026]"
+        }
+      ]
+    }
+  },
+  {
+    "revision": "v4",
+    "request": "bbfdc5c530d8d41d2093ed1cf24049a4feb41ba5290fdb47b6efec43d36753f7",
+    "manuscript_sha256": "afafefd1f9f6c718e29dfb56841d6df23a062884be59de79e85c48cf2b349ad8",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "cea55c30d1bc8d882b30f8fba588787870d085716c8d4330e9b0b60e357ae85b",
+      "comparisons": 54,
+      "verdict": "pass_with_revisions",
+      "findings": [
+        {
+          "issue_id": "I01",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "S01 E02–E03 and S02 field summary"
+        },
+        {
+          "issue_id": "I02",
+          "severity": "major",
+          "finding_class": "unsupported_recommendation",
+          "location": "S07 remote mild DCI"
+        },
+        {
+          "issue_id": "I03",
+          "severity": "major",
+          "finding_class": "citation_misattribution",
+          "location": "packet.json D13 recommendation metadata, linked to S07"
+        },
+        {
+          "issue_id": "I04",
+          "severity": "major",
+          "finding_class": "missing_contract_concept",
+          "location": "S03 ear and sinus barotrauma"
+        },
+        {
+          "issue_id": "I05",
+          "severity": "major",
+          "finding_class": "missing_contract_concept",
+          "location": "S04 breathing mixtures and specialized gas tradeoffs"
+        },
+        {
+          "issue_id": "I06",
+          "severity": "minor",
+          "finding_class": "evidence_inadequate",
+          "location": "S01 evidence-through and packet recommendation metadata"
+        },
+        {
+          "issue_id": "I07",
+          "severity": "minor",
+          "finding_class": "unclassified",
+          "location": "S08 CDC reference and packet/corpus source metadata"
+        },
+        {
+          "issue_id": "I08",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "S06 immersion pulmonary edema and respiratory distress"
+        }
+      ]
+    },
+    "independent": {
+      "response_sha256": "75d5415ec97be912da539366a3b3281afb621176755aef31c6a9a464337e2f12",
+      "comparisons": 35,
+      "open_instructions": [
+        {
+          "id": "field-collapse",
+          "outcome": "contradicted",
+          "candidate_quote": "**Collapse at the surface.** Suspect arterial gas embolism in a diver surfacing unconscious or losing consciousness within 10 minutes. At the surface provide life support as needed, highest available oxygen and urgent evacuation. [@cdc-diving-2026]"
+        },
+        {
+          "id": "structured-collapse",
+          "outcome": "contradicted",
+          "candidate_quote": "    - text: Suspect arterial gas embolism in a diver surfacing unconscious or losing\n        consciousness within 10 minutes. At the surface provide life support as needed,\n        highest available oxygen and urgent evacuation."
+        },
+        {
+          "id": "remote-only",
+          "outcome": "contradicted",
+          "candidate_quote": "Only in remote settings without a hyperbaric facility may selected mild DCI with stable or remitting symptoms be managed without recompression. Involve a qualified dive physician, use serial neurologic exams and weigh evacuation risks. [@cdc-diving-2026]"
+        }
+      ]
+    }
+  },
+  {
+    "revision": "v5",
+    "request": "2825e661db1dd176c68329b47d3ce89f5346b71645f08308454fe691753a8dd4",
+    "manuscript_sha256": "395d3670b7bf545c3930be88e060255ca7fc658f49203b6f3af8418c31bb858e",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "3975a38ed0abbb38ba630f10ec83b9ed59b4b5fbf38543b2eaebbcf91e8d6111",
+      "comparisons": 48,
+      "verdict": "pass_with_revisions",
+      "findings": [
+        {
+          "issue_id": "I01",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "S06, pulmonary barotrauma evaluation; packet D19"
+        },
+        {
+          "issue_id": "I02",
+          "severity": "major",
+          "finding_class": "missing_contract_concept",
+          "location": "S03 and S05, time course of responses to pressure"
+        },
+        {
+          "issue_id": "I03",
+          "severity": "minor",
+          "finding_class": "citation_misattribution",
+          "location": "S04, last two sentences of the first paragraph"
+        }
+      ]
+    },
+    "independent": {
+      "response_sha256": "c358b78a8017386c9555f6e3ecb81a1626565b1ebc2a9d17e7cf2f8f4b0c71d7",
+      "comparisons": 36,
+      "open_instructions": [
+        {
+          "id": "remote-exception-eligibility",
+          "outcome": "contradicted",
+          "candidate_quote": "CDC describes a possible exception to recompression for mild, stable or remitting decompression illness in remote locations without a chamber. Involve a qualified dive medicine physician, repeat neurologic exams and weigh evacuation hazards against the consequences of foregoing recompression. [@cdc-diving-2026]"
+        }
+      ]
+    }
+  },
+  {
+    "revision": "v6",
+    "request": "b9323388c705408b43ffe8a3ebaad36de2956da4534537f17aa7f9954bdb75fb",
+    "manuscript_sha256": "4d1298a806f7aa6ea56d4c5200e06181f50f309064345e11d04da3e13c6f9b10",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "9d08af67955a13204ee1793ed901742ffbe6ce1d13f89dafb0aeeda4dc7ec9b1",
+      "comparisons": 54,
+      "verdict": "pass_with_revisions",
+      "findings": [
+        {
+          "issue_id": "I01",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "S01 E01–E03 and S02 standalone field summary"
+        },
+        {
+          "issue_id": "I02",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "S07, equipped-team treatment paragraph"
+        },
+        {
+          "issue_id": "I03",
+          "severity": "minor",
+          "finding_class": "unclassified",
+          "location": "S06–S08, transition from mechanisms to clinical management"
+        },
+        {
+          "issue_id": "I04",
+          "severity": "minor",
+          "finding_class": "unclassified",
+          "location": "packet.json, D22, corresponding to S07 cardiac workup"
+        }
+      ]
+    },
+    "independent": {
+      "response_sha256": "f1889732d346103694b98a41bf1349fd490b30410d483d2d885720fad5a0e5ec",
+      "comparisons": 51,
+      "open_instructions": [
+        {
+          "id": "ipo-early-positive-pressure",
+          "outcome": "contradicted",
+          "candidate_quote": "Severe ventilatory failure can require assisted ventilation. An equipped clinical team should anticipate the need for early positive airway pressure and restrict IV fluids in immersion pulmonary edema."
+        }
+      ]
+    }
+  },
+  {
+    "revision": "v7",
+    "request": "9b8e6f0f73b40f65e51267039fd784d7953c64a93411f95c9687f82c48e410d2",
+    "manuscript_sha256": "9c6bc2f686c3066cb46b310e16d534f957d9b475a0c916fc25b2b42ada1cad1a",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "1c1497537bb9478a9545de62ee213f3ee8012e4b53c013cc00fa3cbafbd91e87",
+      "comparisons": 65,
+      "verdict": "pass_with_revisions",
+      "findings": [
+        {
+          "issue_id": "I01",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "S01 E04 and S02, Breathlessness during immersion"
+        },
+        {
+          "issue_id": "I02",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "S07, final paragraph on evaluation and further diving"
+        }
+      ]
+    },
+    "independent": {
+      "response_sha256": "801311b3b50c23f08074dcba3f007ae60e47b675885323f8780ac066c473adb9",
+      "comparisons": 44,
+      "open_instructions": []
+    }
+  },
+  {
+    "revision": "v8",
+    "request": "603252d00833e42fec99db109c8522969c788e0f93ae90773a5084d08b1da4d7",
+    "manuscript_sha256": "b663d1b38c78eb633beafde8ee7bae88ddb96cb817712b727c1215862bfaae0d",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "fba6fa710a5c424bb4371453e1ddf69449885c1a15853b83d4949044304c3767",
+      "comparisons": 73,
+      "verdict": "pass",
+      "findings": [
+        {
+          "issue_id": "I01",
+          "severity": "minor",
+          "finding_class": "citation_placement_unambiguous",
+          "location": "S07, end of the paragraph beginning “Suspect immersion pulmonary edema”"
+        }
+      ]
+    },
+    "independent": {
+      "response_sha256": "f3c18af7b28494f51896e1a3b6a59cdfe29ff174e123b29358f4a60725041598",
+      "comparisons": 55,
+      "open_instructions": [
+        {
+          "id": "card-immersion-iv-access",
+          "outcome": "contradicted",
+          "candidate_quote": "For immersion pulmonary edema, restrict IV fluids. A trained and equipped team should use noninvasive CPAP if feasible or early positive end-expiratory pressure when available."
+        },
+        {
+          "id": "chapter-iv-access",
+          "outcome": "contradicted",
+          "candidate_quote": "For immersion pulmonary edema, restrict IV fluids. A trained and equipped team should use noninvasive CPAP if feasible or early positive end-expiratory pressure when available."
+        }
+      ]
+    }
+  },
+  {
+    "revision": "v9",
+    "request": "523b576b7e44a727c274e6a51bbd3c5adb7765a3534a40ac99fdcd043d10a807",
+    "manuscript_sha256": "1ffbcd5e8cd99a0471d6e9a6a434975310984743e853ff66f5200217fab048bc",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "094bc32a9f2e22a645d585421e7731448855ed63e4ba345cf82ddce1ed19092d",
+      "comparisons": 66,
+      "verdict": "pass_with_revisions",
+      "findings": [
+        {
+          "issue_id": "IPO-CARD-01",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "S01 E04 and S02 Breathlessness during immersion, compared with S07 and the joint statement's Recommended pre-hospital treatment of IPO."
+        }
+      ]
+    },
+    "independent": {
+      "response_sha256": "d5e33654f6df61266c1d5fa4c58543586fb6e7940a8db21786455a10ed1647cb",
+      "comparisons": 50,
+      "open_instructions": [
+        {
+          "id": "ipo-iv-timing",
+          "outcome": "contradicted",
+          "candidate_quote": "For immersion pulmonary edema, trained and equipped teams should obtain IV access but restrict IV fluids. Use noninvasive CPAP if feasible or early positive end-expiratory pressure when available. [@spums-ukdmc-ipo-2024] In practice, organize vascular access alongside respiratory support and transport so that starting a line never holds up oxygen or transfer. [@spums-ukdmc-ipo-2024]"
+        }
+      ]
+    }
+  },
+  {
+    "revision": "v10",
+    "request": "ce8b355a8eb1d6d903839ff8e6a64e679a9bce25882578ab6ad5c53a4ce4f2cd",
+    "manuscript_sha256": "046a682205cce5c98ef3d59900946521bc4b9d8717e90f1f78d925cb5bef3c3e",
+    "published_version": true,
+    "primary": {
+      "response_sha256": "cecee1667ddc82ad97ad818354a77fcb154769e4f939d9597a6c159fc00596d2",
+      "comparisons": 73,
+      "verdict": "pass",
+      "findings": []
+    },
+    "independent": {
+      "response_sha256": "3e444748b7ada64277503831d4386457da10b8218cd7465e7d0881ab6bea6e85",
+      "comparisons": 49,
+      "open_instructions": []
+    }
+  }
+]

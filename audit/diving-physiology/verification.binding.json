@@ -1,0 +1,15 @@
+{
+  "binding_kind": "direct_evaluation",
+  "candidate_bytes_sha256": "046a682205cce5c98ef3d59900946521bc4b9d8717e90f1f78d925cb5bef3c3e",
+  "candidate_identity_sha256": "99f06c0e10948e4ea9351aa64e140e393865b97cfdea5bb5e15ba5a0f7de9f4a",
+  "evaluation_input_sha256": "4eb07f0f3e68857a1dcfcca4dab87dd6d2e9191b68e7c30a83314beef1eba39e",
+  "evaluation_run": "codex-local/ce8b355a8eb1d6d903839ff8e6a64e679a9bce25882578ab6ad5c53a4ce4f2cd/cecee1667ddc82ad97ad818354a77fcb154769e4f939d9597a6c159fc00596d2/3e444748b7ada64277503831d4386457da10b8218cd7465e7d0881ab6bea6e85",
+  "evidence_packet_sha256": "878320f3db590db5bcf242ca357e64cb31b9aadefe1e493061972a4a91dbcfb7",
+  "record": "verification pair binding",
+  "schema_version": 2,
+  "source_binding_sha256": null,
+  "source_verification_sha256": null,
+  "topic_id": "diving-physiology",
+  "verification_context_id": null,
+  "verification_sha256": "25e2fc59ec354280eaebf03ee770a03dd910c3e556128df6913cfd635166f16d"
+}

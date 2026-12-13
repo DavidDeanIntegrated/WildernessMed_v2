@@ -246,6 +246,40 @@
       "knowledge/published/diving-dcs/verification.json": "d81b738157c7be5813392a06b5425feed93963ab92722d9665a87bd017bc0bbf"
     }
   },
+  "diving-physiology": {
+    "status": "needs_physician_review",
+    "manuscript_sha256": "046a682205cce5c98ef3d59900946521bc4b9d8717e90f1f78d925cb5bef3c3e",
+    "request": "ce8b355a8eb1d6d903839ff8e6a64e679a9bce25882578ab6ad5c53a4ce4f2cd",
+    "reading": "a5f1684be6cea5383dc596c26688bbf696bc7f2d9d9657f72513b0e80cb5d527",
+    "packet_sha256": "878320f3db590db5bcf242ca357e64cb31b9aadefe1e493061972a4a91dbcfb7",
+    "comparisons_sha256": "38b3e6a506c7d56754b025036ec1dfd04cce509eae57825c06a8029a9f3a03bd",
+    "eligibility_sha256": "c51608ac2f2dffc0be5a0f6a23c871d48c16740b1c32ab1916a2198795094ab2",
+    "whole_chapter_comparisons": 73,
+    "independent_comparisons": 49,
+    "workflow": "codex-clinical-review-v3",
+    "physician_questions": [
+      {
+        "question": "When vascular access, oxygenation and prompt transport compete for the same trained provider, when should access be attempted relative to departure?",
+        "decision_owner": "The treating prehospital clinician responsible for respiratory support and transfer",
+        "interim_action_quote": "If these tasks compete, the treating clinician determines the sequence while maintaining oxygenation and arranging prompt transfer."
+      },
+      {
+        "question": "For this stable or improving mild presentation, do serial findings and the hazards of evacuation justify foregoing recompression?",
+        "decision_owner": "The treating clinician with a qualified dive medicine physician",
+        "interim_action_quote": "Involve a qualified dive medicine physician, repeat neurologic exams and weigh evacuation hazards against the consequences of foregoing recompression."
+      },
+      {
+        "decision_owner": "The treating clinician directing the prehospital diving emergency, in coordination with the transporting team.",
+        "interim_action_quote": "If these tasks compete, the treating clinician determines the sequence while maintaining oxygenation and arranging prompt transfer.",
+        "question": "When respiratory support, transport and difficult IV access compete, when should the team attempt or reattempt access for this patient?"
+      },
+      {
+        "decision_owner": "The managing clinician with a qualified dive medicine physician.",
+        "interim_action_quote": "Involve a qualified dive medicine physician, repeat neurologic exams and weigh evacuation hazards against the consequences of foregoing recompression.",
+        "question": "For this remote diver with mild stable or remitting symptoms, do the serial neurologic findings and evacuation hazards favor transfer for recompression?"
+      }
+    ]
+  },
   "drowning-submersion": {
     "status": "original_publication",
     "manuscript_sha256": "f77ab0f897726da4349034a8de4a82ff9fe254afa4963d843ca1e6a31eed8393",

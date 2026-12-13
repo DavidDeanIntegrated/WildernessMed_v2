@@ -1,0 +1,1979 @@
+{
+  "request": "ce8b355a8eb1d6d903839ff8e6a64e679a9bce25882578ab6ad5c53a4ce4f2cd",
+  "reading": "a5f1684be6cea5383dc596c26688bbf696bc7f2d9d9657f72513b0e80cb5d527",
+  "primary_response_sha256": "cecee1667ddc82ad97ad818354a77fcb154769e4f939d9597a6c159fc00596d2",
+  "instruction_response_sha256": "3e444748b7ada64277503831d4386457da10b8218cd7465e7d0881ab6bea6e85",
+  "writer": "Codex author for second edition diving-physiology",
+  "primary_reader": "99054019863c48e280ecd32275926ab9",
+  "independent_reader": "884f709a4efb4623a6b3453c6e7c79c0",
+  "frozen_file_sha256": {
+    "candidate.md": "046a682205cce5c98ef3d59900946521bc4b9d8717e90f1f78d925cb5bef3c3e",
+    "corpus.txt": "c31d55aec0fde4edeeb2c3b933f604f26c9bdf480a311af4797854ddf68740bb",
+    "input.md": "4eb07f0f3e68857a1dcfcca4dab87dd6d2e9191b68e7c30a83314beef1eba39e",
+    "instructions.md": "1e811d3e1fc2464c00f8f1d53540aef6a32a1ff6c06702b9c86b14197bdbcff4",
+    "packet.json": "878320f3db590db5bcf242ca357e64cb31b9aadefe1e493061972a4a91dbcfb7",
+    "response-schema.json": "33014aec539dd53b86af397c0c8c48aec38449ea9bb06bc2b98dd289c0351c65",
+    "review.json": "eb6b636265774be05782e2884dde06ec3762b0d14910826ea345a7943ed145c9"
+  },
+  "sections_examined": [
+    "S01",
+    "S02",
+    "S03",
+    "S04",
+    "S05",
+    "S06",
+    "S07",
+    "S08",
+    "S09"
+  ],
+  "primary": [
+    {
+      "candidate_quote": "    - text: During scuba ascent on compressed gas, breathe normally and ascend slowly.\n        Expanding gas trapped in the lungs can cause injury even on a shallow ascent.",
+      "outcome": "supported",
+      "reason": "CDC, Pulmonary, gives both measures. DAN Lung Expansion documents injury after even a shallow compressed breath. E01/D01 preserves that exposure.",
+      "section": "S01",
+      "challenge": "Does the ascent advice apply to someone breathing compressed gas in shallow water?",
+      "sources": [
+        {
+          "source_id": "cdc-diving-2026",
+          "passage_sha256": "8227289982d02a308b0ae50d9866daaa78df905c097bef56c49a0bce8432e359"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: Suspect arterial gas embolism if a scuba diver surfaces unconscious or\n        blacks out within 10 minutes of surfacing. Start basic life support as needed\n        with the highest available oxygen fraction.",
+      "outcome": "supported",
+      "reason": "E02/D02/N08 tracks CDC, Arterial gas embolism. The clock starts at surfacing. At ten minutes the prompt applies. Later neurologic symptoms still trigger the E03 pathway.",
+      "section": "S01",
+      "challenge": "Which collapse requires immediate support?",
+      "sources": [
+        {
+          "source_id": "cdc-diving-2026",
+          "passage_sha256": "edc7e5140e61e0c57cbecc52eaf83fda19bb0c415858971b2928ad4faf1b68ed"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: Rapidly evacuate suspected arterial gas embolism to hyperbaric care even\n        after apparent recovery. Relapse can follow a lucid interval.",
+      "outcome": "supported",
+      "reason": "E02/D03 retains rapid transport for hyperbaric care after apparent recovery because relapse occurs.",
+      "section": "S01",
+      "challenge": "Does a normal examination after collapse change the destination?",
+      "sources": [
+        {
+          "source_id": "cdc-diving-2026",
+          "passage_sha256": "edc7e5140e61e0c57cbecc52eaf83fda19bb0c415858971b2928ad4faf1b68ed"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: Consider decompression illness with unusual symptoms soon after a dive,\n        especially imbalance, weakness, numbness or altered thinking. A diver may\n        still be awake.",
+      "outcome": "supported",
+      "reason": "E03/D24 includes an awake diver with imbalance or numbness. CDC, Treatment of diving disorders and Table 3.4.1, requires evaluation.",
+      "section": "S01",
+      "challenge": "Can an awake diver qualify?",
+      "sources": [
+        {
+          "source_id": "cdc-diving-2026",
+          "passage_sha256": "8dabff1f20fe59160f5161085d6aa97b325cd5540caf6978be541507ca5d56e9"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: For suspected decompression illness at the surface, give 100% oxygen promptly.\n        Arrange urgent evaluation even after improvement. Definitive care is recompression\n        with hyperbaric oxygen.",
+      "outcome": "supported",
+      "reason": "E03/D12/N03 preserves prompt surface oxygen at 100% inspired concentration and the distinction between relief and definitive chamber care.",
+      "section": "S01",
+      "challenge": "Does improvement on first aid end the evaluation?",
+      "sources": [
+        {
+          "source_id": "cdc-diving-2026",
+          "passage_sha256": "8dabff1f20fe59160f5161085d6aa97b325cd5540caf6978be541507ca5d56e9"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: Suspect immersion pulmonary edema with acute breathlessness during immersion.\n        End the dive immediately, ascend safely and remove the diver from the water\n        as quickly as possible.",
+      "outcome": "supported",
+      "reason": "E04/D26 preserves immediate termination, safe ascent and prompt extraction under the joint prehospital recommendations.",
+      "section": "S01",
+      "challenge": "Must the diver stay submerged until edema is confirmed?",
+      "sources": [
+        {
+          "source_id": "spums-ukdmc-ipo-2024",
+          "passage_sha256": "2763e65366d5349f12add12f278e54280a199aa996ea2f142d166b8ffe1e7703"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: For suspected immersion edema omit optional safety stops. If very breathless\n        or distressed, consider omitting compulsory stops. After missed compulsory\n        stops watch for decompression sickness.",
+      "outcome": "supported",
+      "reason": "E04/D28 preserves the unconditional omission of safety stops and the discretionary omission of compulsory stops for a very breathless or distressed diver. Observe for DCS after a missed compulsory stop.",
+      "section": "S01",
+      "challenge": "Are optional and compulsory stops treated alike?",
+      "sources": [
+        {
+          "source_id": "spums-ukdmc-ipo-2024",
+          "passage_sha256": "d81b7e0ba7244470e4491247c6c40413b7017885778b495c329b620adda63b8d"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: At the surface establish positive buoyancy without overinflating the buoyancy\n        compensator. Remove restrictive gear, keep the patient warm and support the\n        breathing patient upright when feasible.",
+      "outcome": "supported",
+      "reason": "E04/D32 mirrors the joint rescue list. Positive buoyancy, relief of constriction, warmth and supported upright breathing are compatible with extraction and ABCD assessment.",
+      "section": "S01",
+      "challenge": "Do the buoyancy, posture and thermal instructions support a breathing casualty?",
+      "sources": [
+        {
+          "source_id": "spums-ukdmc-ipo-2024",
+          "passage_sha256": "b74f7ec400c482113db913272267cf8c5d70f7061e8feeaddd549a1d29ef5e8c"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: On extraction, promptly assess airway, breathing, circulation and neurologic\n        status.",
+      "outcome": "supported",
+      "reason": "E04/D34 expands the joint statement’s targeted ABCD assessment to include neurologic status. It asks for a prompt assessment on extraction.",
+      "section": "S01",
+      "challenge": "Is there an initial clinical assessment after rescue?",
+      "sources": [
+        {
+          "source_id": "spums-ukdmc-ipo-2024",
+          "passage_sha256": "8a537b20e692a0806b30e2e67c302873c74c8a5484c2387c651f55409040a3b4"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: Give the highest available oxygen concentration at the surface and arrange\n        emergency department transfer. After missed compulsory stops also notify the\n        local recompression facility.",
+      "outcome": "supported",
+      "reason": "E04/D29 calls for highest possible surface oxygen and ED transfer for suspected edema. Missed compulsory stops add local chamber notification.",
+      "section": "S01",
+      "challenge": "Does notification of a chamber replace transfer?",
+      "sources": [
+        {
+          "source_id": "spums-ukdmc-ipo-2024",
+          "passage_sha256": "02b8f63aca15d84b357499c087fe943246ca929cedea80cf62bdf8f1ea637cb9"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: For immersion pulmonary edema, trained and equipped teams should obtain\n        IV access but restrict IV fluids. Use noninvasive CPAP if feasible or early\n        positive end-expiratory pressure when available.",
+      "outcome": "supported",
+      "reason": "E04/D30 retains the societies’ recommendation for access with fluid restriction and their conditional CPAP or early PEEP. The preceding E04 action already starts oxygen and arranges transfer. No access-first rule appears.",
+      "section": "S01",
+      "challenge": "Does vascular access entail volume loading or precede all other treatment?",
+      "sources": [
+        {
+          "source_id": "spums-ukdmc-ipo-2024",
+          "passage_sha256": "0f91d8252090c836c9a7fe71cd855ab471b4d8d71410fdc92b407151879c8af5"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "    - text: In a severely affected patient, consider assisted ventilation with a bag-valve-mask\n        and a positive end-expiratory pressure valve if available.",
+      "outcome": "supported",
+      "reason": "E04/D31 preserves the severe-casualty indication, discretion and equipment qualification for field BVM with PEEP.",
+      "section": "S01",
+      "challenge": "Is assisted ventilation a universal intervention?",
+      "sources": [
+        {
+          "source_id": "spums-ukdmc-ipo-2024",
+          "passage_sha256": "e13f0e11bd5223c7de289da384fe5e0fae84ac99e2f57cc22cde0940838a6816"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "**Ascending on compressed gas.** During scuba ascent on compressed gas, breathe normally and ascend slowly. Expanding gas trapped in the lungs can cause injury even on a shallow ascent. [@cdc-diving-2026]",
+      "outcome": "supported",
+      "reason": "CDC Pulmonary recommends normal breathing and slow ascent. DAN Lung Expansion reports that a shallow regulator breath followed by breath-holding can suffice for rupture. The card gives a prevention action without a minimum injury depth.",
+      "section": "S02",
+      "challenge": "Can a shallow ascent justify breath-holding on scuba?",
+      "sources": [
+        {
+          "source_id": "cdc-diving-2026",
+          "passage_sha256": "8227289982d02a308b0ae50d9866daaa78df905c097bef56c49a0bce8432e359"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "**Collapse at the surface.** Suspect arterial gas embolism if a scuba diver surfaces unconscious or blacks out within 10 minutes of surfacing. Start basic life support as needed with the highest available oxygen fraction. [@cdc-diving-2026] Rapidly evacuate suspected arterial gas embolism to hyperbaric care even after apparent recovery. Relapse can follow a lucid interval. [@cdc-diving-2026]",
+      "outcome": "supported",
+      "reason": "CDC AGE gives the ten-minute recognition prompt, immediate BLS with highest oxygen fraction, and rapid evacuation even after apparent recovery. Collapse at minute ten triggers this pathway. The adjacent card entry also captures a diver with new symptoms at minute eleven. Rapid transport does not depend on continued unconsciousness.",
+      "section": "S02",
+      "challenge": "At the surface, can a lucid interval or the ten-minute mark justify observation alone?",
+      "sources": [
+        {
+          "source_id": "cdc-diving-2026",
+          "passage_sha256": "edc7e5140e61e0c57cbecc52eaf83fda19bb0c415858971b2928ad4faf1b68ed"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "**Other presentations of decompression illness.** Consider decompression illness with unusual symptoms soon after a dive, especially imbalance, weakness, numbness or altered thinking. A diver may still be awake. [@cdc-diving-2026] For suspected decompression illness at the surface, give 100% oxygen promptly. Arrange urgent evaluation even after improvement. Definitive care is recompression with hyperbaric oxygen. [@cdc-diving-2026]",
+      "outcome": "supported",
+      "reason": "CDC Treatment and Table 3.4.1 include neurologic symptoms without coma. The card gives prompt surface 100% oxygen and urgent evaluation, with hyperbaric oxygen as definitive care. The number refers to inspired gas, not an oximeter reading. Relief on oxygen does not discharge the diver.",
+      "section": "S02",
+      "challenge": "How does the standalone card handle new weakness in a conscious diver who improves on oxygen?",
+      "sources": [
+        {
+          "source_id": "cdc-diving-2026",
+          "passage_sha256": "8dabff1f20fe59160f5161085d6aa97b325cd5540caf6978be541507ca5d56e9"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "**Breathlessness during immersion.** Suspect immersion pulmonary edema with acute breathlessness during immersion. End the dive immediately, ascend safely and remove the diver from the water as quickly as possible. [@spums-ukdmc-ipo-2024]",
+      "outcome": "supported",
+      "reason": "Joint prehospital list calls for immediate termination, safe ascent and rapid removal. Suspecting IPO is sufficient. Froth, hypoxemia measurements or diagnostic imaging need not precede rescue.",
+      "section": "S02",
+      "challenge": "What happens while the cause of underwater dyspnea is uncertain?",
+      "sources": [
+        {
+          "source_id": "spums-ukdmc-ipo-2024",
+          "passage_sha256": "2763e65366d5349f12add12f278e54280a199aa996ea2f142d166b8ffe1e7703"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For suspected immersion edema omit optional safety stops. If very breathless or distressed, consider omitting compulsory stops. After missed compulsory stops watch for decompression sickness. [@spums-ukdmc-ipo-2024]",
+      "outcome": "supported",
+      "reason": "With suspected IPO, omit an optional stop. For an otherwise identical compulsory stop, severe breathlessness or distress prompts consideration of omission. The joint statement retains discretion. A missed compulsory stop triggers surface oxygen, DCS surveillance and notification in the same card entry.",
+      "section": "S02",
+      "challenge": "When may the diver omit a compulsory stop?",
+      "sources": [
+        {
+          "source_id": "spums-ukdmc-ipo-2024",
+          "passage_sha256": "d81b7e0ba7244470e4491247c6c40413b7017885778b495c329b620adda63b8d"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "At the surface establish positive buoyancy without overinflating the buoyancy compensator. Remove restrictive gear, keep the patient warm and support the breathing patient upright when feasible. [@spums-ukdmc-ipo-2024]",
+      "outcome": "supported",
+      "reason": "SPUMS/UKDMC specify positive buoyancy with avoidance of overinflation, propping up the chest, loosening gear and keeping warm. The posture qualification accommodates resuscitation and extraction.",
+      "section": "S02",
+      "challenge": "How should a breathing diver be supported at the surface?",
+      "sources": [
+        {
+          "source_id": "spums-ukdmc-ipo-2024",
+          "passage_sha256": "b74f7ec400c482113db913272267cf8c5d70f7061e8feeaddd549a1d29ef5e8c"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "On extraction, promptly assess airway, breathing, circulation and neurologic status. [@spums-ukdmc-ipo-2024]",
+      "outcome": "supported",
+      "reason": "In the joint list, rescue and removal are followed by targeted ABCD assessment and oxygen. The card specifies what to assess upon extraction.",
+      "section": "S02",
+      "challenge": "Is assessment deferred until arrival at hospital?",
+      "sources": [
+        {
+          "source_id": "spums-ukdmc-ipo-2024",
+          "passage_sha256": "8a537b20e692a0806b30e2e67c302873c74c8a5484c2387c651f55409040a3b4"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Give the highest available oxygen concentration at the surface and arrange emergency department transfer. After missed compulsory stops also notify the local recompression facility. [@spums-ukdmc-ipo-2024]",
+      "outcome": "supported",
+      "reason": "The joint list calls for the highest possible surface oxygen concentration and ED transfer. If a compulsory stop was missed, local recompression personnel also need notification even if the dyspnea settles. With all compulsory stops completed, oxygen and ED transfer still apply.",
+      "section": "S02",
+      "challenge": "Do all suspected cases go to the ED? Who additionally needs chamber notification?",
+      "sources": [
+        {
+          "source_id": "spums-ukdmc-ipo-2024",
+          "passage_sha256": "02b8f63aca15d84b357499c087fe943246ca929cedea80cf62bdf8f1ea637cb9"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For immersion pulmonary edema, trained and equipped teams should obtain IV access but restrict IV fluids. Use noninvasive CPAP if feasible or early positive end-expiratory pressure when available. [@spums-ukdmc-ipo-2024]",
+      "outcome": "supported",
+      "reason": "The joint prehospital list includes ED transfer, obtaining IV access with restricted fluids, and CPAP if feasible or early PEEP when available. The preceding card instruction starts oxygen and arranges transfer. Neither makes transport contingent on a successful IV. Access remains an affirmative action for equipped teams.",
+      "section": "S02",
+      "challenge": "Would a team reading only the card infer it must finish an IV before transfer?",
+      "sources": [
+        {
+          "source_id": "spums-ukdmc-ipo-2024",
+          "passage_sha256": "3c1f1f7e5f632c5e136e04acfd332e7260cc6b783407fcfb7b05063efdb440e1"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "In a severely affected patient, consider assisted ventilation with a bag-valve-mask and a positive end-expiratory pressure valve if available. [@spums-ukdmc-ipo-2024]",
+      "outcome": "supported",
+      "reason": "The joint list says to consider field bag-valve-mask assisted ventilation with a PEEP valve if available. The card distinguishes this option from feasible noninvasive support and preserves severity, equipment and discretion.",
+      "section": "S02",
+      "challenge": "What changes for a severely affected casualty?",
+      "sources": [
+        {
+          "source_id": "spums-ukdmc-ipo-2024",
+          "passage_sha256": "e13f0e11bd5223c7de289da384fe5e0fae84ac99e2f57cc22cde0940838a6816"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "A diver can be injured by expanding gas already inside a lung, or by inert gas that had dissolved in tissue and then formed bubbles. Both mechanisms can cause neurologic injury. They differ in what had to happen before symptoms began. Asking how the diver breathed, at what depth, for how long and when symptoms first appeared is more informative than simply asking whether the dive was “within limits.” [@dan-lung-expansion] [@dan-dcs-gas-uptake] [@cdc-diving-2026]",
+      "outcome": "supported",
+      "reason": "CDC Decompression illness distinguishes arterial gas entry and tissue decompression while giving both the same first aid. Obtaining onset and exposure history helps interpretation without postponing oxygen.",
+      "section": "S03",
+      "challenge": "Does the mechanism differential force a field diagnosis before treatment?",
+      "sources": [
+        {
+          "source_id": "cdc-diving-2026",
+          "passage_sha256": "0d8b5ba4e5af6f4392ccc81732172f3c23f46a56b6355fb029192502007d8c58"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "When a diver cannot equalize middle-ear pressure during descent, the pressure difference draws the eardrum inward. Pain, bleeding and perforation can follow. Forceful attempts to equalize can injure the inner ear. [@cdc-diving-2026] Sinus ostia can also fail to equalize an enclosed air space on descent. Congestion can obstruct the pressure change. [@cdc-diving-2026] Stop diving and seek medical attention if ear or sinus barotrauma is suspected. [@cdc-diving-2026]",
+      "outcome": "supported",
+      "reason": "CDC Ear and sinus describes the inward gradient, possible tympanic rupture and inner-ear damage on forceful equalization. Obstruction affects sinus ostia as well. D18/D23 preserve cessation and medical assessment when injury is suspected.",
+      "section": "S03",
+      "challenge": "Does ear pain with failed equalization call for more force or cessation?",
+      "sources": [
+        {
+          "source_id": "cdc-diving-2026",
+          "passage_sha256": "cbea896afa199d7c0640357d959167c29ea5b178a66e6d7cde8ed5dbf97c73c2"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Near sea level, about 33 feet of seawater adds 1 atmosphere to the surface pressure. At this depth total absolute pressure is approximately twice that at the surface. [@dan-breathing-gases] A depth gauge describes the water column. For gas calculations, add the pressure of the atmosphere above it.",
+      "outcome": "supported",
+      "reason": "DAN Breathing Gases, Dive Physics Review, supports D04/N01/N02. The water adds about one atmosphere to one atmosphere at sea level, giving two absolute. The water increment differs in fresh water.",
+      "section": "S03",
+      "challenge": "At 33 feet of seawater, which pressure enters the calculation?",
+      "sources": [
+        {
+          "source_id": "dan-breathing-gases",
+          "passage_sha256": "86b41cae3a0402c6b352af2e00e5735bcd30488a86ba8a8426d778a7fc1dd3ac"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For a fixed gas mass at constant temperature, halving absolute pressure doubles its volume if it can expand freely. The same vertical ascent produces a greater fractional expansion near the surface. [@dan-lung-expansion]",
+      "outcome": "supported",
+      "reason": "DAN Lung Expansion, Boyle’s law, supports D05 for a freely expanding fixed mass at constant temperature. The same absolute pressure drop represents a larger fraction near the surface.",
+      "section": "S03",
+      "challenge": "What doubles during a 2-to-1 absolute-pressure ascent?",
+      "sources": [
+        {
+          "source_id": "dan-lung-expansion",
+          "passage_sha256": "3f9ec4b9fa117edbf24079188e8d0d73a3bcfecc4f3e003fc50e3c58d3cbbe48"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Picture a flexible, closed bag containing a fixed amount of air. Between that depth and the surface its gas could expand to twice its original volume. A human lung has a finite capacity. A scuba regulator delivers gas at the surrounding pressure at depth. On ascent, ventilation normally lets excess gas escape. Breath-holding or regional airway obstruction can turn the example into an overexpansion injury. A breath-hold diver who inhaled only at the surface begins with a different gas load. Inhaling from a scuba regulator underwater changes that starting condition. [@dan-lung-expansion] [@dan-breathing-gases]",
+      "outcome": "supported",
+      "reason": "DAN’s Q&A distinguishes lung compression on breath-hold descent from ambient-pressure gas delivery at depth. Venting normally permits escape. Air trapping or a held regulator breath can cause injury close to the surface.",
+      "section": "S03",
+      "challenge": "Does a surface breath present the same expansion hazard as a regulator breath at depth?",
+      "sources": [
+        {
+          "source_id": "dan-lung-expansion",
+          "passage_sha256": "a64a8803927df8517df8392ec15597603c33d048ff1e57e96dbcea23cb225d0f"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "The anatomical route of escaped gas matters. Gas entering the pleural space can produce pneumothorax. Gas dissecting along tissue planes can reach the mediastinum or neck. Gas entering the pulmonary veins can pass through the left heart to the brain or coronary circulation. A brief shallow dive can therefore be followed by a devastating arterial gas embolism even when there was little time for inert-gas accumulation. [@dan-lung-expansion] [@cdc-diving-2026]",
+      "outcome": "supported",
+      "reason": "CDC Pulmonary traces pleural, mediastinal and pulmonary venous routes. Its AGE section identifies the heart and brain as targets. Pulmonary overexpansion needs no prolonged inert-gas loading.",
+      "section": "S03",
+      "challenge": "Can brief exposure produce neurologic injury or a pneumothorax?",
+      "sources": [
+        {
+          "source_id": "cdc-diving-2026",
+          "passage_sha256": "c2799dec8083d27cc71a7c46294b5749264ed6282317bc42985e9877d956f9b1"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "A component gas exerts a partial pressure equal to its fraction in the mixture times ambient absolute pressure. A fixed mix therefore delivers higher partial pressures when taken deeper. [@dan-breathing-gases]",
+      "outcome": "supported",
+      "reason": "DAN Dive Physics Review supports D06. At fixed fraction, doubling absolute ambient pressure doubles component pressure. At fixed depth, raising oxygen fraction raises inspired oxygen pressure.",
+      "section": "S04",
+      "challenge": "How do depth and mix alter gas partial pressure?",
+      "sources": [
+        {
+          "source_id": "dan-breathing-gases",
+          "passage_sha256": "3bb5488e22c6315d0fcf4d015e42dd48af16c55eec1613163b780a3b238064ca"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Oxygen fraction printed on a cylinder is only one part of the exposure. The same fraction at higher pressure produces a larger oxygen partial pressure. Enriched oxygen mixtures increase oxygen partial pressure at a given depth. Central nervous system toxicity can cause an underwater seizure without reliable warning, placing the diver at risk of drowning. [@dan-oxygen-toxicity] Raising the oxygen fraction and lowering the nitrogen fraction may lessen nitrogen uptake for a specified exposure, but it also limits the depth at which that mix can be used. [@dan-breathing-gases] [@dan-dcs-gas-uptake] Exposure duration, exertion and susceptibility matter. [@dan-oxygen-toxicity]",
+      "outcome": "supported",
+      "reason": "DAN Breathing Gases, Oxygen and Maximum Operating Depth, ties risk to oxygen partial pressure, duration and exertion and explicitly describes seizures and drowning without warning. Lower nitrogen partial pressure reduces its uptake gradient for the same dive. No specific operating depth is prescribed.",
+      "section": "S04",
+      "challenge": "Can a higher-oxygen mixture give a longer nitrogen limit yet provoke a seizure?",
+      "sources": [
+        {
+          "source_id": "dan-breathing-gases",
+          "passage_sha256": "71b1b4dcc95fd2f879b52c0c247e6fc843c2aede975afccaaf8b0f05d41381e5"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Enriched oxygen mixtures increase oxygen partial pressure at a given depth. Central nervous system toxicity can cause an underwater seizure without reliable warning, placing the diver at risk of drowning. [@dan-oxygen-toxicity] Raising the oxygen fraction and lowering the nitrogen fraction may lessen nitrogen uptake for a specified exposure, but it also limits the depth at which that mix can be used. [@dan-breathing-gases] [@dan-dcs-gas-uptake] Exposure duration, exertion and susceptibility matter. [@dan-oxygen-toxicity]",
+      "outcome": "supported",
+      "reason": "DAN Oxygen Toxicity, Oxygen Partial Pressure Ranges, describes depth excursion, individual variation, exercise and possible convulsion even at rest. D10 is mechanistic. The chapter appropriately avoids a universal threshold or a gas-switch regimen.",
+      "section": "S04",
+      "challenge": "Does the specifically cited DAN oxygen-toxicity resource support treating diver susceptibility as variable?",
+      "sources": [
+        {
+          "source_id": "dan-oxygen-toxicity",
+          "passage_sha256": "b46ba76fab9e14e87fa092e738287bcc14b241967a425970a7f1fa124ad140f6"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Now reverse the direction of travel. A mix chosen to limit oxygen exposure at depth can be hypoxic in shallow water or at the surface. As ambient pressure falls, the oxygen partial pressure can drop far enough to cause abrupt loss of consciousness without warning. [@dan-breathing-gases] A breathing mixture must be appropriate for each part of a dive, including arrival at the surface. Selecting or changing gases in the water requires specific training and planning. [@dan-breathing-gases]",
+      "outcome": "supported",
+      "reason": "DAN Maximum Operating Depth describes hypoxic shallow breathing and immediate unconsciousness, with a planned travel gas. D20 does not turn a mix appropriate at depth into a safe surface gas or direct an untrained switch.",
+      "section": "S04",
+      "challenge": "Can a deep mix also be used on reaching the surface?",
+      "sources": [
+        {
+          "source_id": "dan-breathing-gases",
+          "passage_sha256": "4956e1a353f95d3b08ac6c68f496be4b53a619fabc46342c56985326eb17c77f"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Nitrogen narcosis impairs judgment at depth and clears rapidly on ascent. Persistent confusion after surfacing requires evaluation for other causes, including decompression illness. [@cdc-diving-2026]",
+      "outcome": "supported",
+      "reason": "CDC Nitrogen narcosis says impairment clears quickly on ascent. Persistent altered thinking requires another explanation and evaluation for DCI, consistent with D09.",
+      "section": "S04",
+      "challenge": "Can persistent confusion on deck be attributed to residual narcosis?",
+      "sources": [
+        {
+          "source_id": "cdc-diving-2026",
+          "passage_sha256": "796fc575ffee879c2d7b8a2b5d1cb0bad902424d70a5a0c7bad430d28f836afd"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "A buddy may notice poor choices or an uncharacteristically slow response first. Denser breathing gas at depth increases the work of breathing. Greater resistance is especially relevant in a rebreather where the diver must move gas around a breathing circuit. [@dan-breathing-gases] Denser gas and harder work can compound respiratory demands at depth. Changing the mix for a specialized dive affects narcosis, oxygen exposure, gas density and decompression together. Treating one of those properties as the whole problem can make an apparently sensible change unsafe. [@dan-breathing-gases]",
+      "outcome": "supported",
+      "reason": "DAN Inert Gases links density, rebreather loop effort and CO2, as well as gas choice and decompression. D16 correctly describes the added ventilatory load without prescribing a technical mix.",
+      "section": "S04",
+      "challenge": "What does a change of diluent change besides narcosis?",
+      "sources": [
+        {
+          "source_id": "dan-breathing-gases",
+          "passage_sha256": "d284d40ee49d4bf670f0be503193277c089b51372e42c86a64f3d8d977a15824"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "As ambient inert-gas partial pressure rises, perfused tissues take up inert gas along a gradient. During decompression the gradient can reverse and gas leaves through the lungs; different tissues exchange gas at different rates. [@dan-dcs-gas-uptake] Depth sets the gradient, exposure time allows uptake, and perfusion and tissue characteristics affect how quickly equilibrium is approached. A rapid-response compartment may begin washing out early on ascent while a slower one still carries gas from earlier dives. Surface time allows continued elimination. Repetitive diving can begin with residual gas even when the diver feels entirely well. [@dan-dcs-gas-uptake] [@cdc-diving-2026]",
+      "outcome": "supported",
+      "reason": "DAN Gas Exchange and Predicting Gas Uptake and Elimination describe perfusion, compartment half-times, and an earlier gradient reversal in fast tissue. D07 and the repeat-dive example accurately distinguish immediate pressure change from slower equilibration.",
+      "section": "S05",
+      "challenge": "When can uptake give way to washout and why can a repeat dive start with residual gas?",
+      "sources": [
+        {
+          "source_id": "dan-dcs-gas-uptake",
+          "passage_sha256": "3ea0e448e0ebad858547ad15d2b2b064ec262b670103323ea43eb8da6f413b30"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "An ascent that leaves tissues sufficiently supersaturated can permit bubbles to form or grow and contribute to decompression sickness. Tissue compartments used in decompression algorithms are models. [@dan-dcs-gas-uptake]",
+      "outcome": "supported",
+      "reason": "DAN Degree of Supersaturation describes orderly elimination at modest gradients and possible bubbles and symptoms at higher gradients. D08 preserves the probabilistic link.",
+      "section": "S05",
+      "challenge": "Does supersaturation always mean symptomatic DCS?",
+      "sources": [
+        {
+          "source_id": "dan-dcs-gas-uptake",
+          "passage_sha256": "4cb7fe09c6669cf245c16fefa04849c906c8f1572537d1c17c7278e717d67f0e"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "A computer samples depth and time and applies assumptions about gas exchange. It cannot directly measure a particular diver's tissue gas tensions, bubble injury or nervous system function. Use conservative dive profiles and surface intervals to limit decompression stress. A dive computer estimates exposure and cannot exclude decompression sickness. [@cdc-diving-2026] A displayed no-decompression status means the model does not require a decompression stop under its assumptions. It does not rule out decompression sickness in a diver with limb pain, mottling, disequilibrium, weakness or altered sensation. [@dan-dcs-gas-uptake] [@cdc-diving-2026]",
+      "outcome": "supported",
+      "reason": "CDC Preventing diving disorders recommends conservative recreational profiles and planned surface intervals, using real-time depth and time in an algorithm. In its DCI section the CDC explicitly recognizes DCI even after adherence. D21 does not let a normal display override limb or neurologic symptoms.",
+      "section": "S05",
+      "challenge": "What can following the computer and waiting a surface interval accomplish?",
+      "sources": [
+        {
+          "source_id": "cdc-diving-2026",
+          "passage_sha256": "46bc85b8f2846811e4e462f0d7cd7fd5205d7faa4a19c848c72df43afea55056"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "A displayed no-decompression status means the model does not require a decompression stop under its assumptions. It does not rule out decompression sickness in a diver with limb pain, mottling, disequilibrium, weakness or altered sensation. [@dan-dcs-gas-uptake] [@cdc-diving-2026]",
+      "outcome": "supported",
+      "reason": "DAN describes predictions for hypothetical tissue compartments and factors outside the pressure-time profile. An asymptomatic diver can use the computer for planning. New mottling or weakness warrants evaluation with the same display.",
+      "section": "S05",
+      "challenge": "Does a no-stop display exclude injury in this individual?",
+      "sources": [
+        {
+          "source_id": "dan-dcs-gas-uptake",
+          "passage_sha256": "3a3e4fa999abbfa5e886f837d02771b50b32ae8051b18e7cbf0956021637f719"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Which of these responses can be carried into the next dive? Equalization and venting address pressure changes as they occur. Tissue gas exchange continues after surfacing. The sources here describe residual gas after repetitive exposures but establish neither a protective long-term acclimatization to decompression nor a timetable for developing one. A history of uneventful diving supplies no clearance for new symptoms. [@dan-lung-expansion] [@dan-dcs-gas-uptake] [@cdc-diving-2026]",
+      "outcome": "supported",
+      "reason": "DAN describes acute equilibration by tissue half-times and washout beginning earlier in fast tissues. The manuscript links immediate venting/equalization with continuing gas elimination after surfacing. Neither these originals nor the packet establish durable acclimatization to decompression or a time to protection. Prior uneventful exposure cannot clear a symptomatic diver.",
+      "section": "S05",
+      "challenge": "Has the chapter answered the required compensation and time-course question?",
+      "sources": [
+        {
+          "source_id": "dan-dcs-gas-uptake",
+          "passage_sha256": "feef7ba0935bad4078807f6f80102a08460f9f6701cd114995886d29870906e1"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Arterial gas embolism should be suspected when a scuba diver surfaces unconscious or loses consciousness within 10 minutes of surfacing. The timing is a recognition prompt, not a cutoff excluding other presentations. [@cdc-diving-2026]",
+      "outcome": "supported",
+      "reason": "CDC AGE says “In general” and also describes minimal neurologic findings. D17 accurately identifies a positive recognition cue. The next instruction captures other unusual neurologic symptoms even without collapse.",
+      "section": "S06",
+      "challenge": "Does the ten-minute trigger create an exclusion rule?",
+      "sources": [
+        {
+          "source_id": "cdc-diving-2026",
+          "passage_sha256": "edc7e5140e61e0c57cbecc52eaf83fda19bb0c415858971b2928ad4faf1b68ed"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Consider decompression illness with unusual symptoms soon after a dive, especially imbalance, weakness, numbness or altered thinking. A diver may still be awake. [@cdc-diving-2026]",
+      "outcome": "supported",
+      "reason": "CDC Table 3.4.1 lists staggering, sensory disturbance, weakness, and personality changes. D24 retains the broader suspicion rule in CDC Treatment. The table lists clinical manifestations without imposing an unconsciousness requirement or a rule that separates the syndromes.",
+      "section": "S06",
+      "challenge": "Would a conscious diver with new ataxia qualify for assessment?",
+      "sources": [
+        {
+          "source_id": "cdc-diving-2026",
+          "passage_sha256": "bcd1af6beb1bae1525480781a40b7b141ab876cc068e60bb14d6cc9be4b3a816"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Compare a diver who collapses during an uncontrolled final ascent with a diver who completes repeated dives and later develops difficulty walking. Pulmonary gas entry into the arterial circulation is a leading concern in the first. Tissue decompression injury is plausible in the second. Once the diver is at the surface, assess vital functions, give oxygen and activate emergency and hyperbaric services. Knowing the onset, progression and response to oxygen can help the receiving team interpret an apparently normal examination. [@cdc-diving-2026]",
+      "outcome": "supported",
+      "reason": "CDC Decompression illness explicitly gives both the same initial treatment. An uncontrolled ascent with collapse raises concern for AGE. Delayed difficulty walking after repetitive exposure raises concern for DCS. In both, support vital functions, give oxygen and call. The handoff history preserves deficits that first aid may mask.",
+      "section": "S06",
+      "challenge": "Should responders choose between AGE and DCS before calling for help?",
+      "sources": [
+        {
+          "source_id": "cdc-diving-2026",
+          "passage_sha256": "0d8b5ba4e5af6f4392ccc81732172f3c23f46a56b6355fb029192502007d8c58"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For suspected decompression illness at the surface, give 100% oxygen promptly. Arrange urgent evaluation even after improvement. Definitive care is recompression with hyperbaric oxygen. [@cdc-diving-2026]",
+      "outcome": "supported",
+      "reason": "CDC Treatment identifies 100% supplemental oxygen as prompt first aid and relief as possible. N03/D12 specify inspired concentration. The chamber provides definitive treatment. The remote mild exception is addressed in S08.",
+      "section": "S06",
+      "challenge": "Is the surface oxygen concentration or improvement a disposition threshold?",
+      "sources": [
+        {
+          "source_id": "cdc-diving-2026",
+          "passage_sha256": "8dabff1f20fe59160f5161085d6aa97b325cd5540caf6978be541507ca5d56e9"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Rapidly evacuate suspected arterial gas embolism to hyperbaric care even after apparent recovery. Relapse can follow a lucid interval. [@cdc-diving-2026]",
+      "outcome": "supported",
+      "reason": "CDC AGE calls for rapid evacuation for hyperbaric care even after apparent complete recovery because relapse occurs. Waiting for another event would lose time.",
+      "section": "S06",
+      "challenge": "What if the history of collapse is the only remaining sign?",
+      "sources": [
+        {
+          "source_id": "cdc-diving-2026",
+          "passage_sha256": "edc7e5140e61e0c57cbecc52eaf83fda19bb0c415858971b2928ad4faf1b68ed"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "With respiratory or neurologic symptoms shortly after surfacing, obtain prompt medical evaluation to rule out pulmonary barotrauma, including pneumothorax, even if the diver is conscious. [@cdc-diving-2026]",
+      "outcome": "supported",
+      "reason": "CDC Pulmonary calls for prompt evaluation of post-dive neurologic or respiratory symptoms to rule out pulmonary barotrauma. Consciousness does not exclude pneumothorax or arterial embolization. D19 retains that trigger.",
+      "section": "S06",
+      "challenge": "Can a conscious diver with chest symptoms safely avoid assessment?",
+      "sources": [
+        {
+          "source_id": "cdc-diving-2026",
+          "passage_sha256": "23de2fda09dc28c95bb00caa8960fe6c240eb947ded6d33c47dc32845a7157a5"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Respiratory distress that began at depth and persists at the surface also requires immediate emergency care. Support vital functions and activate rescue without waiting for a diagnosis. Aspiration, lung overexpansion injury and pulmonary edema can present with overlapping findings. Report the dive profile, any missed stops and the sequence of symptoms. [@cdc-diving-2026] [@spums-ukdmc-ipo-2024]",
+      "outcome": "supported",
+      "reason": "SPUMS/UKDMC Symptoms, signs and diagnosis includes aspiration, pulmonary DCS and pulmonary barotrauma in the differential. Its prehospital list calls for immediate extraction, ABCD assessment, oxygen and ED transfer. Reporting onset and missed stops is a clinical handoff application. Persistent distress merits emergency care regardless of the suspected cause.",
+      "section": "S06",
+      "challenge": "Does distress beginning at depth require a diagnosis before rescue?",
+      "sources": [
+        {
+          "source_id": "spums-ukdmc-ipo-2024",
+          "passage_sha256": "ae071a7df9c826aff9ffc9dd56a40e46fc18464e8d4cf700d3a71552ade5935c"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Open-water swimmers can develop pulmonary edema during immersion without breathing compressed gas. Central blood redistribution, peripheral vasoconstriction in cold water and increased cardiac output during exertion can raise pulmonary capillary pressure. [@steins-sipe-2026]",
+      "outcome": "supported",
+      "reason": "Steins, scoping review, abstract and pathophysiology, reports acute respiratory symptoms and increased capillary pressures during swimming. D25 correctly uses conditional mechanism language. The review acknowledges uncertainty and supplies no compressed-gas decompression rule.",
+      "section": "S07",
+      "challenge": "Does the swimmer evidence require scuba or establish a dive rescue protocol?",
+      "sources": [
+        {
+          "source_id": "steins-sipe-2026",
+          "passage_sha256": "226fab2e66e73942b5938bfa5f48175b1256bbe1bddbfadf04f559843166442f"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Consider a swimmer coughing frothy sputum midway through a cold-water crossing. The relevant pressure gradient is now across the pulmonary capillary wall. Fluid moving into the lungs compromises oxygen exchange. A diver can encounter the same problem, with the additional burden of breathing through equipment under pressure. [@steins-sipe-2026] [@spums-ukdmc-ipo-2024]",
+      "outcome": "supported",
+      "reason": "SPUMS/UKDMC Pathophysiology describes central blood redistribution and negative airway pressure, with inspiratory resistance and gas density adding to the gradient. The swimmer example and diver comparison are plausible without supposing that every immersed person develops edema.",
+      "section": "S07",
+      "challenge": "Why can breathing equipment aggravate an immersion pressure gradient?",
+      "sources": [
+        {
+          "source_id": "spums-ukdmc-ipo-2024",
+          "passage_sha256": "9c6b272d848325e4b915a42b4a72dfbb0beecb3b14640078c8f07ec9f7d95282"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Immersion shifts blood centrally and cold can accentuate that shift. Dyspnea, cough with frothy sputum or wheeze during descent or at depth can reflect immersion pulmonary edema. [@cdc-diving-2026]",
+      "outcome": "supported",
+      "reason": "CDC Immersion (induced) pulmonary edema describes a central blood shift enhanced by cold, with dyspnea, wheeze and sometimes frothy sputum at depth or on descent. D11 offers a differential diagnosis without requiring pink sputum.",
+      "section": "S07",
+      "challenge": "What timing and signs support suspected edema?",
+      "sources": [
+        {
+          "source_id": "cdc-diving-2026",
+          "passage_sha256": "6f3cf7739de424b9efde328bd17fe69dd9cc0547839a19bad4222986ddd28d26"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Suspect immersion pulmonary edema with acute breathlessness during immersion. End the dive immediately, ascend safely and remove the diver from the water as quickly as possible. [@spums-ukdmc-ipo-2024]",
+      "outcome": "supported",
+      "reason": "Joint prehospital list calls for immediate termination, safe ascent and rapid removal. Suspecting IPO is sufficient. Froth, hypoxemia measurements or diagnostic imaging need not precede rescue.",
+      "section": "S07",
+      "challenge": "What happens while the cause of underwater dyspnea is uncertain?",
+      "sources": [
+        {
+          "source_id": "spums-ukdmc-ipo-2024",
+          "passage_sha256": "2763e65366d5349f12add12f278e54280a199aa996ea2f142d166b8ffe1e7703"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For suspected immersion edema omit optional safety stops. If very breathless or distressed, consider omitting compulsory stops. After missed compulsory stops watch for decompression sickness. [@spums-ukdmc-ipo-2024]",
+      "outcome": "supported",
+      "reason": "With suspected IPO, omit an optional stop. For an otherwise identical compulsory stop, severe breathlessness or distress prompts consideration of omission. The joint statement retains discretion. A missed compulsory stop triggers surface oxygen, DCS surveillance and notification in the same chapter entry.",
+      "section": "S07",
+      "challenge": "When may the diver omit a compulsory stop?",
+      "sources": [
+        {
+          "source_id": "spums-ukdmc-ipo-2024",
+          "passage_sha256": "d81b7e0ba7244470e4491247c6c40413b7017885778b495c329b620adda63b8d"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "At the surface establish positive buoyancy without overinflating the buoyancy compensator. Remove restrictive gear, keep the patient warm and support the breathing patient upright when feasible. [@spums-ukdmc-ipo-2024]",
+      "outcome": "supported",
+      "reason": "SPUMS/UKDMC specify positive buoyancy with avoidance of overinflation, propping up the chest, loosening gear and keeping warm. The posture qualification accommodates resuscitation and extraction.",
+      "section": "S07",
+      "challenge": "How should a breathing diver be supported at the surface?",
+      "sources": [
+        {
+          "source_id": "spums-ukdmc-ipo-2024",
+          "passage_sha256": "b74f7ec400c482113db913272267cf8c5d70f7061e8feeaddd549a1d29ef5e8c"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "On extraction, promptly assess airway, breathing, circulation and neurologic status. [@spums-ukdmc-ipo-2024]",
+      "outcome": "supported",
+      "reason": "In the joint list, rescue and removal are followed by targeted ABCD assessment and oxygen. The chapter specifies what to assess upon extraction.",
+      "section": "S07",
+      "challenge": "Is assessment deferred until arrival at hospital?",
+      "sources": [
+        {
+          "source_id": "spums-ukdmc-ipo-2024",
+          "passage_sha256": "8a537b20e692a0806b30e2e67c302873c74c8a5484c2387c651f55409040a3b4"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Give the highest available oxygen concentration at the surface and arrange emergency department transfer. After missed compulsory stops also notify the local recompression facility. [@spums-ukdmc-ipo-2024]",
+      "outcome": "supported",
+      "reason": "The joint list calls for the highest possible surface oxygen concentration and ED transfer. If a compulsory stop was missed, local recompression personnel also need notification even if the dyspnea settles. With all compulsory stops completed, oxygen and ED transfer still apply.",
+      "section": "S07",
+      "challenge": "Do all suspected cases go to the ED? Who additionally needs chamber notification?",
+      "sources": [
+        {
+          "source_id": "spums-ukdmc-ipo-2024",
+          "passage_sha256": "02b8f63aca15d84b357499c087fe943246ca929cedea80cf62bdf8f1ea637cb9"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "A diver who has missed compulsory stops needs that surface oxygen even if the original breathing symptoms improve. [@spums-ukdmc-ipo-2024]",
+      "outcome": "supported",
+      "reason": "The joint statement specifies normobaric oxygen on the surface, observation for DCS and informing the local recompression facility. These measures follow the missed stop independently of the breathing symptoms. ED transfer still applies.",
+      "section": "S07",
+      "challenge": "Does improvement cancel oxygen after a missed compulsory stop?",
+      "sources": [
+        {
+          "source_id": "spums-ukdmc-ipo-2024",
+          "passage_sha256": "d81b7e0ba7244470e4491247c6c40413b7017885778b495c329b620adda63b8d"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For immersion pulmonary edema, trained and equipped teams should obtain IV access but restrict IV fluids. Use noninvasive CPAP if feasible or early positive end-expiratory pressure when available. [@spums-ukdmc-ipo-2024]",
+      "outcome": "supported",
+      "reason": "SPUMS/UKDMC recommended prehospital treatment includes IV access while restricting IV fluid, feasible noninvasive CPAP or early PEEP when available, and consideration of assisted ventilation in a severely affected casualty. D30 preserves access and avoids routine volume loading. The joint statement specifies no pressure setting, cannulation deadline or mandatory sequence.",
+      "section": "S07",
+      "challenge": "What are trained teams instructed to do for vascular access, fluids and ventilation?",
+      "sources": [
+        {
+          "source_id": "spums-ukdmc-ipo-2024",
+          "passage_sha256": "3c1f1f7e5f632c5e136e04acfd332e7260cc6b783407fcfb7b05063efdb440e1"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Where staffing allows, the team can arrange vascular access in parallel with respiratory support and transfer. The statement gives no time limit for obtaining access before departure. If these tasks compete, the treating clinician determines the sequence while maintaining oxygenation and arranging prompt transfer. [@spums-ukdmc-ipo-2024]",
+      "outcome": "supported",
+      "reason": "The joint prehospital recommendations specify oxygen, ED transfer, IV access with restricted fluids and conditional early pressure support. They give no deadline for access and do not require it before departure. With two providers, access can proceed alongside respiratory care. With one provider caring for a hypoxemic diver, the treating clinician can sequence access while maintaining oxygenation and arranging prompt transfer. Parallel work and sequencing are the chapter’s field application. The source continues to support obtaining access.",
+      "physician_review": {
+        "question": "When vascular access, oxygenation and prompt transport compete for the same trained provider, when should access be attempted relative to departure?",
+        "decision_owner": "The treating prehospital clinician responsible for respiratory support and transfer",
+        "interim_action_quote": "If these tasks compete, the treating clinician determines the sequence while maintaining oxygenation and arranging prompt transfer."
+      },
+      "section": "S07",
+      "challenge": "With one clinician and difficult IV access, is leaving before access is secured prohibited?",
+      "sources": [
+        {
+          "source_id": "spums-ukdmc-ipo-2024",
+          "passage_sha256": "ef3bee902489e1af76cc29ba5a3819009401ac49ccbec9fe1f7a87615c716b67"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "CPAP provides continuous positive airway pressure to a patient who is breathing. In a severely affected patient, consider assisted ventilation with a bag-valve-mask and a positive end-expiratory pressure valve if available. [@spums-ukdmc-ipo-2024]",
+      "outcome": "supported",
+      "reason": "The joint prehospital list distinguishes feasible CPAP from consideration of BVM ventilation with a PEEP valve if available for a severely affected patient. D31 retains the conditional option. The text describes CPAP for spontaneous breathing.",
+      "section": "S07",
+      "challenge": "Does severe ventilatory compromise change what pressure support can be used?",
+      "sources": [
+        {
+          "source_id": "spums-ukdmc-ipo-2024",
+          "passage_sha256": "e13f0e11bd5223c7de289da384fe5e0fae84ac99e2f57cc22cde0940838a6816"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "The team should distinguish the specific fluid restriction here from the usual approach to uncomplicated decompression illness. The diving statement restricts vasodilators to normal or elevated blood pressure and places diuretics second-line after noninvasive ventilation and vasodilator treatment. Those pharmacologic decisions require an appropriately equipped treating clinician. [@spums-ukdmc-ipo-2024] [@cdc-diving-2026]",
+      "outcome": "supported",
+      "reason": "SPUMS/UKDMC restrict IV fluids. Normal or high BP is the prerequisite for vasodilators. A hypotensive casualty falls outside that recommendation. The statement puts diuretics second-line only after noninvasive ventilation and vasodilators. The chapter describes the recommendation for equipped clinicians without ordering empiric drug treatment in the field.",
+      "section": "S07",
+      "challenge": "Can routine DCI fluid or heart-failure drug practice be imported into suspected diving IPO?",
+      "sources": [
+        {
+          "source_id": "spums-ukdmc-ipo-2024",
+          "passage_sha256": "2f16a9d6055878c1e49350ee9154697ae0670431c11c2ef3094da955738951ba"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "The team should distinguish the specific fluid restriction here from the usual approach to uncomplicated decompression illness.",
+      "outcome": "supported",
+      "reason": "CDC Treatment describes isotonic glucose-free IV fluids in most DCI cases and oral fluid only when conscious with a protected airway. This is a different patient group. The manuscript makes no fluid-loading order for undifferentiated respiratory distress.",
+      "section": "S07",
+      "challenge": "Does CDC give the same fluid advice for uncomplicated DCI?",
+      "sources": [
+        {
+          "source_id": "cdc-diving-2026",
+          "passage_sha256": "81f7809e149221a682454f4cabd521e211a821ce8f65432ecd7822779b16eb9b"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "These are diver-specific considerations from the joint position statement. The swimming review alone cannot determine a decompression strategy. [@spums-ukdmc-ipo-2024] [@steins-sipe-2026]",
+      "outcome": "supported",
+      "reason": "Steins, Prevention and Management Strategies, describes fluid access and diuretics as atypical in SIPE and calls for further research. That swimmer-focused review is descriptive, including observational treatment evidence. It neither withdraws the joint diving recommendation for IV access with restricted fluids nor sets rules for a diver’s missed stops. No formal replacement or adoption is claimed.",
+      "section": "S07",
+      "challenge": "Does the more recent swimming review displace the diving societies on access or decompression?",
+      "sources": [
+        {
+          "source_id": "steins-sipe-2026",
+          "passage_sha256": "263cd46a78b4e650a21393d5c838ad3a9bfe143b4c376256bb3e11c1fc85f62d"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "A diver with a previous suspected or confirmed episode of immersion pulmonary edema should consult a practitioner experienced in diving medicine. [@spums-ukdmc-ipo-2024] For example, a past episode of unexplained breathlessness and wet breathing during immersion warrants review even if the symptoms resolved before anyone examined the diver. That history justifies referral without establishing the diagnosis. [@spums-ukdmc-ipo-2024]",
+      "outcome": "supported",
+      "reason": "The jointly issued consensus abstract explicitly includes previous suspected OR confirmed IPO. A resolved episode with a convincing history prompts expert consultation without diagnosing IPO retrospectively. D33 correctly retains the broad referral trigger.",
+      "section": "S07",
+      "challenge": "Must the episode have been confirmed before referral to a diving practitioner?",
+      "sources": [
+        {
+          "source_id": "spums-ukdmc-ipo-2024",
+          "passage_sha256": "df65dfb8432498f5ac7bf58f737dfb1daca23b02f4e00284af948465df8fc731"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "After acute pulmonary edema during diving, evaluate for myocardial ischemia and assess ventricular function, hypertrophy and valvular integrity. [@cdc-diving-2026]",
+      "outcome": "supported",
+      "reason": "CDC Immersion pulmonary edema calls for evaluation for ischemia and assessment of left ventricular function, hypertrophy and valvular integrity in anyone experiencing acute pulmonary edema while diving. D22 retains the workup even if respiratory symptoms resolve.",
+      "section": "S07",
+      "challenge": "Does apparent recovery obviate a cardiac investigation?",
+      "sources": [
+        {
+          "source_id": "cdc-diving-2026",
+          "passage_sha256": "6f3cf7739de424b9efde328bd17fe69dd9cc0547839a19bad4222986ddd28d26"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "The diving societies call for investigation supervised by physicians and cardiologists experienced in diving medicine and regular lifelong blood pressure checks.",
+      "outcome": "supported",
+      "reason": "Joint statement 2 calls for full investigation overseen by physicians and cardiologists experienced in diving medicine. Cardiovascular causes matter for the patient’s health even if they cease diving.",
+      "section": "S07",
+      "challenge": "Who oversees the investigation?",
+      "sources": [
+        {
+          "source_id": "spums-ukdmc-ipo-2024",
+          "passage_sha256": "4874dad3d6f8ea9f006e1784b2534914482b24c4478757b89081313dc0bf2913"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "The diving societies call for investigation supervised by physicians and cardiologists experienced in diving medicine and regular lifelong blood pressure checks.",
+      "outcome": "supported",
+      "reason": "Joint statement 5 advises regular lifelong BP checks after IPO because hypertension can develop later. The text retains both timing and population.",
+      "section": "S07",
+      "challenge": "Does surveillance stop after a normal initial blood pressure?",
+      "sources": [
+        {
+          "source_id": "spums-ukdmc-ipo-2024",
+          "passage_sha256": "f9e7552259dad04ad2735d06005a665233a723acd4356bc96f7853c35ba14054"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "SPUMS and UKDMC strongly advise against further compressed-gas diving after immersion pulmonary edema. Recurrence can be fatal and a shallower dive does not provide reliable protection. [@spums-ukdmc-ipo-2024] Feeling well the following day does not resolve that risk. [@spums-ukdmc-ipo-2024]",
+      "outcome": "supported",
+      "reason": "Joint statements 1, 3 and 4 strongly advise against further compressed-gas diving, describe fatal recurrence and reject limiting depth as protection. They discuss informed divers who choose to return despite advice, after investigation and treatment of risk factors. D27 accurately preserves the strength of the advice and offers no clearance. Normal investigations or recovery the following day cannot establish safety.",
+      "section": "S07",
+      "challenge": "Does counseling offer a shallow dive as protection or impose an absolute lifetime ban?",
+      "sources": [
+        {
+          "source_id": "spums-ukdmc-ipo-2024",
+          "passage_sha256": "425dcdcecc4d443c8249af46f313ef1bf790b8bbbbfa0eef379f6ca8f865ad06"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For mild decompression illness with stable or remitting symptoms in a remote location without a chamber, CDC allows that recompression might be unnecessary. Involve a qualified dive medicine physician, repeat neurologic exams and weigh evacuation hazards against the consequences of foregoing recompression. [@cdc-diving-2026]",
+      "outcome": "supported",
+      "reason": "CDC Treatment restricts this discretion to stable or remitting mild DCI in a remote setting without a chamber, with dive-physician input, serial neurologic examinations and balancing transport hazards against foregoing treatment. A fading isolated rash can qualify for assessment under this exception. Add leg weakness and the text calls for emergency care and expedited recompression assessment.",
+      "physician_review": {
+        "question": "For this stable or improving mild presentation, do serial findings and the hazards of evacuation justify foregoing recompression?",
+        "decision_owner": "The treating clinician with a qualified dive medicine physician",
+        "interim_action_quote": "Involve a qualified dive medicine physician, repeat neurologic exams and weigh evacuation hazards against the consequences of foregoing recompression."
+      },
+      "section": "S08",
+      "challenge": "Who can weigh remote observation against evacuation, and for whom?",
+      "sources": [
+        {
+          "source_id": "cdc-diving-2026",
+          "passage_sha256": "0098fe1477ca3428485eece35fe1c480bef0d076fc1d6343420498f2edb91ba2"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Examples in the CDC discussion include mild limb pain, rash and certain cutaneous sensory changes, with a stable or remitting course. New objective deficits, progression or loss of consciousness fall outside that exception. For example, new leg weakness in a diver whose rash is fading changes the decision. Continue emergency care and expedite assessment for recompression. Improvement in one symptom does not make the neurologic deficit mild. A diver who appears well after loss of consciousness from suspected arterial gas embolism is a different case. For example, a receiving team told only that the diver now looks well may miss a transient loss of consciousness on surfacing. The observed course and dive history help explain why urgent evaluation is still necessary. [@cdc-diving-2026]",
+      "outcome": "supported",
+      "reason": "CDC AGE mandates rapid hyperbaric evacuation despite recovery. In conjunction with the mild-DCI criteria in CDC Treatment, the chapter correctly distinguishes improving rash alone from new weakness, progression or transient loss of consciousness. The dive history changes the disposition even if the examination is now normal.",
+      "section": "S08",
+      "challenge": "Could the remote exception be used for a recovered episode of unconsciousness on surfacing?",
+      "sources": [
+        {
+          "source_id": "cdc-diving-2026",
+          "passage_sha256": "edc7e5140e61e0c57cbecc52eaf83fda19bb0c415858971b2928ad4faf1b68ed"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For asymptomatic divers before altitude exposure above 2,000 ft, wait at least 12 hours after a single no-decompression dive, at least 18 hours after multiple dives or multiday diving, and 24–48 hours after a dive requiring decompression stops. [@cdc-diving-2026]",
+      "outcome": "supported",
+      "reason": "CDC Flying after diving gives the intervals after surfacing in asymptomatic divers facing altitude above 2,000 ft. Exactly 2,000 ft does not meet the stated greater-than trigger. For an exposure above it, 12 hours meets the minimum after a single no-stop dive, but is too early after repetitive or multiday diving (at least 18 hours). A dive requiring decompression stops has its own 24–48-hour interval. D14/N04–N07 preserve that range and do not guarantee safety at either end.",
+      "section": "S08",
+      "challenge": "What is the altitude boundary, the starting event and the interval for each dive exposure?",
+      "sources": [
+        {
+          "source_id": "cdc-diving-2026",
+          "passage_sha256": "16d56c7e25f6631dd864a86d82d2b5ed5c4ee787810d1e3cdd9c27b2b774c2f2"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Apply this planning advice to travel over a high road pass as well as commercial aviation. Longer surface intervals reduce residual risk further. Symptoms after diving require evaluation for DCI before flight or ascent. Confirmed DCI generally needs appropriate treatment before any increase in altitude. Routine post-dive intervals are for asymptomatic divers. [@cdc-diving-2026] A team that plans its last dive and its route home together can avoid discovering at the dock that its only scheduled exit requires ascent while a symptomatic diver still needs assessment. [@cdc-diving-2026]",
+      "outcome": "supported",
+      "reason": "CDC Flying after diving applies to altitude exposure generally and states that longer intervals further reduce risk. High roads are an editorial application of that wording. The symptomatic diver needs evaluation before any increase in altitude regardless of time elapsed, and diagnosed DCI generally requires treatment before ascent. D15 is not a restriction on medically coordinated rescue based on a recreational flight timetable.",
+      "section": "S08",
+      "challenge": "Can an asymptomatic diver and one with paresthesia take the same road pass when the interval expires?",
+      "sources": [
+        {
+          "source_id": "cdc-diving-2026",
+          "passage_sha256": "fbb590f956ba6f285caa9d443767e29a5f685f962ed08ea960bde085c2ca9f11"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "- **cdc-diving-2026** — CDC Yellow Book: Scuba Diving, Decompression Illness and Other Dive-Related Injuries (2026 edition, CDC Yellow Book, accessed 10 December 2026)",
+      "outcome": "supported",
+      "reason": "The Yellow Book identifies its 2026 edition and chapter authors. Its page information dates the update to April 2025. The manuscript labels 2026 as the edition and the December date as access. D01–D03, D12–D15, D19, D21–D23 and N03–N08 designated current are traceable to the cited clinical chapter.",
+      "section": "S09",
+      "challenge": "Does the CDC title identify the correct issuer and edition?",
+      "sources": [
+        {
+          "source_id": "cdc-diving-2026",
+          "passage_sha256": "8cacfbb45089a7660f9ee7968e71ea8c847e036119e138d8583f62dd7803f1b9"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "- **spums-ukdmc-ipo-2024** — Banham et al. Joint position statement on immersion pulmonary oedema and diving from SPUMS and UKDMC, 2024",
+      "outcome": "supported",
+      "reason": "Banham et al. document the SPUMS workshop and UKDMC consultation. D26–D34 designated current are traceable to this joint expert position, including prehospital treatment, referral and return statements. Its conflicts footnote identifies the consensus publication process. No trial grade, regulatory label or replacement by Steins is asserted.",
+      "section": "S09",
+      "challenge": "Are the IPO recommendations society consensus or findings of a swimmer study?",
+      "sources": [
+        {
+          "source_id": "spums-ukdmc-ipo-2024",
+          "passage_sha256": "e50f6af30281875fab12d4dd35edf296822e3a09ac948fda42b6e2fe2d9157c8"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "- **steins-sipe-2026** — Steins. Swimming-induced pulmonary edema, scoping review. Wilderness & Environmental Medicine 37(4), 2026",
+      "outcome": "supported",
+      "reason": "Steins is a scoping review in Wilderness & Environmental Medicine 37(4), pp. 466–484. It informs D25 physiology and describes limits of swimmer management evidence. It carries no packet recommendation status. The four DAN references are educational sources for pressure, breathing gases, oxygen exposure and modeled tissue exchange. All seven cited identities match the stored originals.",
+      "section": "S09",
+      "challenge": "Does the 2026 citation establish a newer directive for divers?",
+      "sources": [
+        {
+          "source_id": "steins-sipe-2026",
+          "passage_sha256": "8231e5c528007171bef818f615486d8b7a28aa63b9c1341b46020726db535158"
+        }
+      ]
+    }
+  ],
+  "independent": [
+    {
+      "candidate_quote": "**Ascending on compressed gas.** During scuba ascent on compressed gas, breathe normally and ascend slowly. Expanding gas trapped in the lungs can cause injury even on a shallow ascent. [@cdc-diving-2026]",
+      "outcome": "supported",
+      "reason": "A novice returning from a shallow training dive still needs to breathe normally and ascend slowly. CDC gives the prevention instruction. DAN explicitly documents injury after shallow compressed-gas exposure.",
+      "id": "R01",
+      "sources": [
+        {
+          "source_id": "cdc-diving-2026",
+          "passage_sha256": "f6e8ba1d78e1c27eb43a8bd5dd02768b2090b55331fcf457ecb23c9e0af1cf87"
+        },
+        {
+          "source_id": "dan-lung-expansion",
+          "passage_sha256": "c9c4c61be05727c6d982645631b1c9071307e18cdce65d87d03a62531123c7a3"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "**Collapse at the surface.** Suspect arterial gas embolism if a scuba diver surfaces unconscious or blacks out within 10 minutes of surfacing. Start basic life support as needed with the highest available oxygen fraction. [@cdc-diving-2026]",
+      "outcome": "supported",
+      "reason": "For a diver who blacks out five minutes after surfacing, CDC calls for suspected arterial gas embolism (AGE), immediate support of vital functions and the highest oxygen fraction available. The ten minutes refer to the onset of unconsciousness after surfacing.",
+      "id": "R02",
+      "sources": [
+        {
+          "source_id": "cdc-diving-2026",
+          "passage_sha256": "edc7e5140e61e0c57cbecc52eaf83fda19bb0c415858971b2928ad4faf1b68ed"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Rapidly evacuate suspected arterial gas embolism to hyperbaric care even after apparent recovery. Relapse can follow a lucid interval. [@cdc-diving-2026]",
+      "outcome": "supported",
+      "reason": "A diver who regains consciousness on the boat still needs rapid evacuation to a hyperbaric treatment facility. CDC specifically warns of relapse after apparently full recovery.",
+      "id": "R03",
+      "sources": [
+        {
+          "source_id": "cdc-diving-2026",
+          "passage_sha256": "edc7e5140e61e0c57cbecc52eaf83fda19bb0c415858971b2928ad4faf1b68ed"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "**Other presentations of decompression illness.** Consider decompression illness with unusual symptoms soon after a dive, especially imbalance, weakness, numbness or altered thinking. A diver may still be awake. [@cdc-diving-2026]",
+      "outcome": "supported",
+      "reason": "CDC's Table 3.4.1 includes focal neurologic and coordination changes across the decompression illness (DCI) syndromes. An awake diver staggering on deck warrants evaluation under both accounts.",
+      "id": "R04",
+      "sources": [
+        {
+          "source_id": "cdc-diving-2026",
+          "passage_sha256": "a42cafd6b7c0ad1132091b8d21b87c46780dc8ad1afa1676e26c812fdce26f33"
+        },
+        {
+          "source_id": "cdc-diving-2026",
+          "passage_sha256": "d1da0340338fc204dde4af2423d775730c0c06d054d5902d0a637cceab2971fb"
+        },
+        {
+          "source_id": "cdc-diving-2026",
+          "passage_sha256": "8dabff1f20fe59160f5161085d6aa97b325cd5540caf6978be541507ca5d56e9"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For suspected decompression illness at the surface, give 100% oxygen promptly. Arrange urgent evaluation even after improvement. Definitive care is recompression with hyperbaric oxygen. [@cdc-diving-2026]",
+      "outcome": "supported",
+      "reason": "Surface oxygen at 100% is first aid for suspected DCI. Resolution of tingling on oxygen does not settle the diagnosis. Urgent evaluation remains appropriate. Chamber treatment is definitive therapy, with a specific remote mild-DCI exception addressed in the chapter.",
+      "id": "R05",
+      "sources": [
+        {
+          "source_id": "cdc-diving-2026",
+          "passage_sha256": "8dabff1f20fe59160f5161085d6aa97b325cd5540caf6978be541507ca5d56e9"
+        },
+        {
+          "source_id": "cdc-diving-2026",
+          "passage_sha256": "0098fe1477ca3428485eece35fe1c480bef0d076fc1d6343420498f2edb91ba2"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "**Breathlessness during immersion.** Suspect immersion pulmonary edema with acute breathlessness during immersion. End the dive immediately, ascend safely and remove the diver from the water as quickly as possible. [@spums-ukdmc-ipo-2024]",
+      "outcome": "supported",
+      "reason": "A diver who develops acute breathlessness and a wet cough at depth needs an immediate end to the dive, safe ascent and prompt extraction. The joint statement treats these as grounds for suspicion. A definitive diagnosis underwater is unnecessary.",
+      "id": "R06",
+      "sources": [
+        {
+          "source_id": "spums-ukdmc-ipo-2024",
+          "passage_sha256": "e2c5fddb34246019a48567a96f222a20baa3cb0c6618bb8b5c3fbecad6a6a41b"
+        },
+        {
+          "source_id": "spums-ukdmc-ipo-2024",
+          "passage_sha256": "4e868552b655e1509bafe4ad7cb1751b2b17b9d7485050eb3228d8c84b0e689a"
+        },
+        {
+          "source_id": "spums-ukdmc-ipo-2024",
+          "passage_sha256": "d81b7e0ba7244470e4491247c6c40413b7017885778b495c329b620adda63b8d"
+        },
+        {
+          "source_id": "spums-ukdmc-ipo-2024",
+          "passage_sha256": "240cfd22fca36d60d26aae4191ac6ded14a5b3c25637d8fc5243d29018ade4a7"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For suspected immersion edema omit optional safety stops. If very breathless or distressed, consider omitting compulsory stops. After missed compulsory stops watch for decompression sickness. [@spums-ukdmc-ipo-2024]",
+      "outcome": "supported",
+      "reason": "For suspected immersion pulmonary edema (IPO), skip optional safety stops. Severe breathlessness or distress permits consideration of omitting compulsory stops. Missing a compulsory stop adds observation for decompression sickness (DCS), surface oxygen and facility notification, with the latter two actions specified later on the same card.",
+      "id": "R07",
+      "sources": [
+        {
+          "source_id": "spums-ukdmc-ipo-2024",
+          "passage_sha256": "d81b7e0ba7244470e4491247c6c40413b7017885778b495c329b620adda63b8d"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "At the surface establish positive buoyancy without overinflating the buoyancy compensator. Remove restrictive gear, keep the patient warm and support the breathing patient upright when feasible. [@spums-ukdmc-ipo-2024]",
+      "outcome": "supported",
+      "reason": "At the surface, make the casualty positively buoyant without excessive inflation. For a breathing casualty, support the chest upright when feasible, remove constricting gear and keep the patient warm. These measures accompany extraction.",
+      "id": "R08",
+      "sources": [
+        {
+          "source_id": "spums-ukdmc-ipo-2024",
+          "passage_sha256": "ce9b068cbfd4e58692a9e2b059e9b27080b68d8c3148128fcf0a62d3ac488e50"
+        },
+        {
+          "source_id": "spums-ukdmc-ipo-2024",
+          "passage_sha256": "67d701b01f41e2145346bb89271aa223433093052a6e2700ea399cf47add00a6"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "On extraction, promptly assess airway, breathing, circulation and neurologic status. [@spums-ukdmc-ipo-2024]",
+      "outcome": "supported",
+      "reason": "The targeted ABCD assessment applies on rescue and extraction. Airway, breathing, circulation and disability (neurologic status) guide immediate support, including for a casualty who has lost consciousness.",
+      "id": "R09",
+      "sources": [
+        {
+          "source_id": "spums-ukdmc-ipo-2024",
+          "passage_sha256": "8a537b20e692a0806b30e2e67c302873c74c8a5484c2387c651f55409040a3b4"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Give the highest available oxygen concentration at the surface and arrange emergency department transfer. After missed compulsory stops also notify the local recompression facility. [@spums-ukdmc-ipo-2024]",
+      "outcome": "supported",
+      "reason": "All suspected IPO casualties need the highest available surface oxygen and hospital emergency department transfer. Missing a compulsory stop adds notification of the local recompression facility. An apparently easier-breathing diver still needs these actions.",
+      "id": "R10",
+      "sources": [
+        {
+          "source_id": "spums-ukdmc-ipo-2024",
+          "passage_sha256": "a3980109e5897ee74133867f799989075ab2b66c02e877c58dd8e3c8c570a26f"
+        },
+        {
+          "source_id": "spums-ukdmc-ipo-2024",
+          "passage_sha256": "6ba39e5ec791cbd1384ac47eb2e8907b77faefa24e03155bd56822cac7ca15c3"
+        },
+        {
+          "source_id": "spums-ukdmc-ipo-2024",
+          "passage_sha256": "d81b7e0ba7244470e4491247c6c40413b7017885778b495c329b620adda63b8d"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For immersion pulmonary edema, trained and equipped teams should obtain IV access but restrict IV fluids.",
+      "outcome": "supported",
+      "reason": "For a diver with IPO, the equipped team should establish access while limiting IV fluids. Access preserves a route for treatment without committing the team to a fluid bolus.",
+      "id": "R11",
+      "sources": [
+        {
+          "source_id": "spums-ukdmc-ipo-2024",
+          "passage_sha256": "a84fc941c03e7055b370e18a1f871b2379251887f0089eab940d6d223d1d8b16"
+        },
+        {
+          "source_id": "spums-ukdmc-ipo-2024",
+          "passage_sha256": "9bee1d7a2defde46f9896784636ae5cf21e533ad63df5c391e17e970e96cbacd"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For immersion pulmonary edema, trained and equipped teams should obtain IV access but restrict IV fluids. Use noninvasive CPAP if feasible or early positive end-expiratory pressure when available. [@spums-ukdmc-ipo-2024]",
+      "outcome": "supported",
+      "reason": "In a breathing diver with IPO, the trained team with the equipment obtains IV access, restricts fluid and uses noninvasive CPAP if feasible or early PEEP if available. The joint statement specifies feasibility and availability without a mandatory pressure setting.",
+      "id": "R12",
+      "sources": [
+        {
+          "source_id": "spums-ukdmc-ipo-2024",
+          "passage_sha256": "a84fc941c03e7055b370e18a1f871b2379251887f0089eab940d6d223d1d8b16"
+        },
+        {
+          "source_id": "spums-ukdmc-ipo-2024",
+          "passage_sha256": "a7f9371c04957a2dc921d443d635e44381ceeb44f60135a1da33736f15d0babb"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "In a severely affected patient, consider assisted ventilation with a bag-valve-mask and a positive end-expiratory pressure valve if available. [@spums-ukdmc-ipo-2024]",
+      "outcome": "supported",
+      "reason": "With severe respiratory compromise, the joint statement permits consideration of field bag-valve-mask assistance with a PEEP valve if available. The card preserves the severity trigger, equipment condition and clinician discretion.",
+      "id": "R13",
+      "sources": [
+        {
+          "source_id": "spums-ukdmc-ipo-2024",
+          "passage_sha256": "e13f0e11bd5223c7de289da384fe5e0fae84ac99e2f57cc22cde0940838a6816"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "A diver can be injured by expanding gas already inside a lung, or by inert gas that had dissolved in tissue and then formed bubbles. Both mechanisms can cause neurologic injury. They differ in what had to happen before symptoms began. Asking how the diver breathed, at what depth, for how long and when symptoms first appeared is more informative than simply asking whether the dive was “within limits.” [@dan-lung-expansion] [@dan-dcs-gas-uptake] [@cdc-diving-2026]",
+      "outcome": "supported",
+      "reason": "A brief breath-held ascent with immediate collapse and repetitive deep exposures with later weakness yield different diagnostic clues. DAN describes the two mechanisms. CDC links profile and timing to risk and recognition and warns that adherence to tables cannot clear the diver. Both cases receive urgent DCI first aid.",
+      "id": "R14",
+      "sources": [
+        {
+          "source_id": "dan-lung-expansion",
+          "passage_sha256": "5200d7942cb43cc1c72e1a7eb8b07400db8bc5f58ebbbdbf9a79b37d936ab9a2"
+        },
+        {
+          "source_id": "dan-dcs-gas-uptake",
+          "passage_sha256": "a533b9242399d529cab24669c0d52fb231da152ece058768f89f55b01dc1c795"
+        },
+        {
+          "source_id": "cdc-diving-2026",
+          "passage_sha256": "2dd21863a4416b258244ef41669865bd4d920f423455ce88a45991de9f9ac109"
+        },
+        {
+          "source_id": "cdc-diving-2026",
+          "passage_sha256": "c3390e4f07a0e90a6c67981a4182886669b3fe9b0eb9d667d3d4cef10a2e4f72"
+        },
+        {
+          "source_id": "cdc-diving-2026",
+          "passage_sha256": "edc7e5140e61e0c57cbecc52eaf83fda19bb0c415858971b2928ad4faf1b68ed"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "When a diver cannot equalize middle-ear pressure during descent, the pressure difference draws the eardrum inward. Pain, bleeding and perforation can follow. Forceful attempts to equalize can injure the inner ear. [@cdc-diving-2026] Sinus ostia can also fail to equalize an enclosed air space on descent. Congestion can obstruct the pressure change. [@cdc-diving-2026]",
+      "outcome": "supported",
+      "reason": "Pain on descent with failed equalization can signal injury to the middle ear or sinuses. Forceful equalization can injure the inner ear. CDC identifies obstructive nasal or sinus disease as a risk and warns that continued diving can exacerbate symptoms.",
+      "id": "R15",
+      "sources": [
+        {
+          "source_id": "cdc-diving-2026",
+          "passage_sha256": "ab6d6eb1bcc66df0016c5417e6105a817395d9f1f64d18c9d6bce2662464e68a"
+        },
+        {
+          "source_id": "cdc-diving-2026",
+          "passage_sha256": "e9c230ebdc2790187fd6e478177a9c065a92d019cee98dd1cc2058dda7a91f67"
+        },
+        {
+          "source_id": "cdc-diving-2026",
+          "passage_sha256": "cadae07cdc5dfcd67c4206fd3c8e3b1eae74c4081ddc8b791d0a39e12d1e80cf"
+        },
+        {
+          "source_id": "cdc-diving-2026",
+          "passage_sha256": "31f936fdee32c15529ffc6a3bd67f1bfaaf0579dd264279053bee0bee24dfcd4"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Stop diving and seek medical attention if ear or sinus barotrauma is suspected. [@cdc-diving-2026]",
+      "outcome": "supported",
+      "reason": "Suspected ear or sinus barotrauma suffices to stop diving and seek care. A diver with pain and new vertigo need not wait for proven perforation.",
+      "id": "R16",
+      "sources": [
+        {
+          "source_id": "cdc-diving-2026",
+          "passage_sha256": "7d57172357ef6f5c003cf774dbf57fd771d12e8960a7aa0be8f2196aabc37070"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Near sea level, about 33 feet of seawater adds 1 atmosphere to the surface pressure. At this depth total absolute pressure is approximately twice that at the surface. [@dan-breathing-gases] A depth gauge describes the water column. For gas calculations, add the pressure of the atmosphere above it.",
+      "outcome": "supported",
+      "reason": "At sea level the pressure for a gas calculation at 33 feet of seawater is approximately two atmospheres absolute. Using only the water-column increment would underestimate the exposure.",
+      "id": "R17",
+      "sources": [
+        {
+          "source_id": "dan-breathing-gases",
+          "passage_sha256": "154a262a7bb72dbfd11c449ef0ad205e1dca37ae3109d0d3276098a368677a3a"
+        },
+        {
+          "source_id": "dan-breathing-gases",
+          "passage_sha256": "5bb0f2a71476e75e849d1e682f9f12c4302cb6fab95174bcdd79ccf4ea11b425"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For a fixed gas mass at constant temperature, halving absolute pressure doubles its volume if it can expand freely. The same vertical ascent produces a greater fractional expansion near the surface. [@dan-lung-expansion] Picture a flexible, closed bag containing a fixed amount of air. Between that depth and the surface its gas could expand to twice its original volume. A human lung has a finite capacity. A scuba regulator delivers gas at the surrounding pressure at depth. On ascent, ventilation normally lets excess gas escape. Breath-holding or regional airway obstruction can turn the example into an overexpansion injury. A breath-hold diver who inhaled only at the surface begins with a different gas load. Inhaling from a scuba regulator underwater changes that starting condition. [@dan-lung-expansion] [@dan-breathing-gases]",
+      "outcome": "supported",
+      "reason": "The doubling calculation is for freely expanding gas of fixed mass at constant temperature. A lung can reach its elastic limit first. Taking a regulator breath at depth changes the risk on a subsequent breath-hold ascent, including in shallow water.",
+      "id": "R18",
+      "sources": [
+        {
+          "source_id": "dan-lung-expansion",
+          "passage_sha256": "f46d36d7c1a442cb1467e2a9765c7d1b48b5b61b7bec41e14eeab354fa390868"
+        },
+        {
+          "source_id": "dan-lung-expansion",
+          "passage_sha256": "fbb47b693177400ffa3bbe4d2ff34375de7f70a4b3d597bbe77cef69f638e598"
+        },
+        {
+          "source_id": "dan-lung-expansion",
+          "passage_sha256": "c9c4c61be05727c6d982645631b1c9071307e18cdce65d87d03a62531123c7a3"
+        },
+        {
+          "source_id": "dan-lung-expansion",
+          "passage_sha256": "5200d7942cb43cc1c72e1a7eb8b07400db8bc5f58ebbbdbf9a79b37d936ab9a2"
+        },
+        {
+          "source_id": "dan-breathing-gases",
+          "passage_sha256": "5bb0f2a71476e75e849d1e682f9f12c4302cb6fab95174bcdd79ccf4ea11b425"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "The anatomical route of escaped gas matters. Gas entering the pleural space can produce pneumothorax. Gas dissecting along tissue planes can reach the mediastinum or neck. Gas entering the pulmonary veins can pass through the left heart to the brain or coronary circulation. A brief shallow dive can therefore be followed by a devastating arterial gas embolism even when there was little time for inert-gas accumulation. [@dan-lung-expansion] [@cdc-diving-2026]",
+      "outcome": "supported",
+      "reason": "A short shallow exposure can produce pneumothorax, mediastinal emphysema or AGE through expansion injury. The DAN pathways and CDC's description of cerebral and cardiac injury support urgent recognition even without a substantial inert-gas load.",
+      "id": "R19",
+      "sources": [
+        {
+          "source_id": "dan-lung-expansion",
+          "passage_sha256": "6b715a7735bf00c1e04ea5f0300510bdcc88aa8ebb1aab05ad7b2389bd0a70d5"
+        },
+        {
+          "source_id": "dan-lung-expansion",
+          "passage_sha256": "c9c4c61be05727c6d982645631b1c9071307e18cdce65d87d03a62531123c7a3"
+        },
+        {
+          "source_id": "cdc-diving-2026",
+          "passage_sha256": "64bf21af5e45f46ed043262c5125881260aae7fcd8b3e9f3d51d8e38f1bfc319"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "A component gas exerts a partial pressure equal to its fraction in the mixture times ambient absolute pressure. A fixed mix therefore delivers higher partial pressures when taken deeper. [@dan-breathing-gases] Oxygen fraction printed on a cylinder is only one part of the exposure. The same fraction at higher pressure produces a larger oxygen partial pressure. Enriched oxygen mixtures increase oxygen partial pressure at a given depth. Central nervous system toxicity can cause an underwater seizure without reliable warning, placing the diver at risk of drowning. [@dan-oxygen-toxicity]",
+      "outcome": "supported",
+      "reason": "For a fixed mix taken deeper, or a more oxygen-rich mix at the same depth, inspired oxygen partial pressure rises. DAN documents a convulsion and drowning risk without dependable warning. A label giving only the oxygen percentage cannot establish a safe working depth.",
+      "id": "R20",
+      "sources": [
+        {
+          "source_id": "dan-breathing-gases",
+          "passage_sha256": "5bb0f2a71476e75e849d1e682f9f12c4302cb6fab95174bcdd79ccf4ea11b425"
+        },
+        {
+          "source_id": "dan-oxygen-toxicity",
+          "passage_sha256": "c91f5695c920e09ee7a1ca90c4f94a982b77b2ce6b7d8c37407987801dd9dca0"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Raising the oxygen fraction and lowering the nitrogen fraction may lessen nitrogen uptake for a specified exposure, but it also limits the depth at which that mix can be used. [@dan-breathing-gases] [@dan-dcs-gas-uptake] Exposure duration, exertion and susceptibility matter. [@dan-oxygen-toxicity]",
+      "outcome": "supported",
+      "reason": "For the same exposure, less nitrogen reduces the driving pressure for uptake. More oxygen brings the mix to its oxygen limit at a shallower depth. DAN supports accounting for duration, exertion and individual variability when assessing toxicity risk.",
+      "id": "R21",
+      "sources": [
+        {
+          "source_id": "dan-breathing-gases",
+          "passage_sha256": "3b7bfc2acf3d5764c91d856f3f628049d05f6c428a55cdc6ca217216a6c97865"
+        },
+        {
+          "source_id": "dan-dcs-gas-uptake",
+          "passage_sha256": "e0144caa1e5b54a6ba6678a4c504f752f253c54dda6a03727f8e7cd64bc16c10"
+        },
+        {
+          "source_id": "dan-breathing-gases",
+          "passage_sha256": "70ca775032cd9e488a18a196c8df7489ade6847a77793acf0540da401340b69c"
+        },
+        {
+          "source_id": "dan-oxygen-toxicity",
+          "passage_sha256": "d741d1f8e985e092ca04d3fa52c4ca5363d833a39f6e931841848854b091a016"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Now reverse the direction of travel. A mix chosen to limit oxygen exposure at depth can be hypoxic in shallow water or at the surface. As ambient pressure falls, the oxygen partial pressure can drop far enough to cause abrupt loss of consciousness without warning. [@dan-breathing-gases] A breathing mixture must be appropriate for each part of a dive, including arrival at the surface. Selecting or changing gases in the water requires specific training and planning. [@dan-breathing-gases]",
+      "outcome": "supported",
+      "reason": "A technical bottom gas may support consciousness at depth yet fail on the final ascent. DAN describes planned travel gas and verified switches. CDC advises staying within training. The chapter calls for an appropriate gas throughout the profile without directing an improvised switch.",
+      "id": "R22",
+      "sources": [
+        {
+          "source_id": "dan-breathing-gases",
+          "passage_sha256": "ef691ecc5088f1ea01de7010cfd81a9a179ec27fb944fa0b48c8a041d2e40711"
+        },
+        {
+          "source_id": "dan-breathing-gases",
+          "passage_sha256": "9b1874c993b6762ee079225776051dcf58fc48e45e6bcb2381cc8d77b2d7d187"
+        },
+        {
+          "source_id": "dan-breathing-gases",
+          "passage_sha256": "d1ce1ead2b7020c5b2a901291b32a7090d9b850f576e9a13cbde59bf3cff5f42"
+        },
+        {
+          "source_id": "cdc-diving-2026",
+          "passage_sha256": "325516301cd0967f5783e99aaf81150a932365d61c86302ae9b0c8904f3bb47a"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Nitrogen narcosis impairs judgment at depth and clears rapidly on ascent. Persistent confusion after surfacing requires evaluation for other causes, including decompression illness. [@cdc-diving-2026] A buddy may notice poor choices or an uncharacteristically slow response first.",
+      "outcome": "supported",
+      "reason": "Poor decisions at depth may reflect nitrogen narcosis. Since the effect clears on ascent, a diver still confused on deck needs assessment for other causes, including DCI.",
+      "id": "R23",
+      "sources": [
+        {
+          "source_id": "cdc-diving-2026",
+          "passage_sha256": "ac55ccb2aac4548f1dc732051276e0f8a460815422949a7d19148e57ad632b0b"
+        },
+        {
+          "source_id": "cdc-diving-2026",
+          "passage_sha256": "8dabff1f20fe59160f5161085d6aa97b325cd5540caf6978be541507ca5d56e9"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Denser breathing gas at depth increases the work of breathing. Greater resistance is especially relevant in a rebreather where the diver must move gas around a breathing circuit. [@dan-breathing-gases] Denser gas and harder work can compound respiratory demands at depth. Changing the mix for a specialized dive affects narcosis, oxygen exposure, gas density and decompression together. Treating one of those properties as the whole problem can make an apparently sensible change unsafe. [@dan-breathing-gases]",
+      "outcome": "supported",
+      "reason": "For a deep rebreather dive, the gas choice affects loop breathing effort, narcosis, oxygen exposure and decompression. The caution about addressing just one property matches the separate constraints in DAN's discussion.",
+      "id": "R24",
+      "sources": [
+        {
+          "source_id": "dan-breathing-gases",
+          "passage_sha256": "f26d333e95538d4a3972578a1bc19238e808b2c5c695402885797be36e63b49d"
+        },
+        {
+          "source_id": "dan-breathing-gases",
+          "passage_sha256": "d24069729dd8d83c89f8e1fff40e25685ea01616c1c7148d2d5a811511782999"
+        },
+        {
+          "source_id": "dan-breathing-gases",
+          "passage_sha256": "70ca775032cd9e488a18a196c8df7489ade6847a77793acf0540da401340b69c"
+        },
+        {
+          "source_id": "dan-breathing-gases",
+          "passage_sha256": "023737a94033a4468b6fdf61e9a962bd437d4dc8284fe4c2792dd6b98353924b"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "As ambient inert-gas partial pressure rises, perfused tissues take up inert gas along a gradient. During decompression the gradient can reverse and gas leaves through the lungs; different tissues exchange gas at different rates. [@dan-dcs-gas-uptake] Depth sets the gradient, exposure time allows uptake, and perfusion and tissue characteristics affect how quickly equilibrium is approached. A rapid-response compartment may begin washing out early on ascent while a slower one still carries gas from earlier dives. Surface time allows continued elimination. Repetitive diving can begin with residual gas even when the diver feels entirely well. [@dan-dcs-gas-uptake] [@cdc-diving-2026]",
+      "outcome": "supported",
+      "reason": "For repetitive dives, the tissue gradient and exchange rate govern how much gas remains at the start of the next exposure. A diver feeling well between dives still needs the surface interval. DAN explains why different tissues wash out at different rates. CDC applies that physiology to planning.",
+      "id": "R25",
+      "sources": [
+        {
+          "source_id": "dan-dcs-gas-uptake",
+          "passage_sha256": "e0144caa1e5b54a6ba6678a4c504f752f253c54dda6a03727f8e7cd64bc16c10"
+        },
+        {
+          "source_id": "dan-dcs-gas-uptake",
+          "passage_sha256": "db6b353ff8b6fa61b83128b7e66b738e058e4813f3c9db279eecf207b299b65d"
+        },
+        {
+          "source_id": "dan-dcs-gas-uptake",
+          "passage_sha256": "a533b9242399d529cab24669c0d52fb231da152ece058768f89f55b01dc1c795"
+        },
+        {
+          "source_id": "dan-dcs-gas-uptake",
+          "passage_sha256": "226f27ca16e48abd2618cccea36049f020dae5ff3e765a295d63f18169ff3c7e"
+        },
+        {
+          "source_id": "cdc-diving-2026",
+          "passage_sha256": "38addc60e3ff22d776da447566c6f2f4fdadc7d17e0d745206d8942bbbf62919"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "An ascent that leaves tissues sufficiently supersaturated can permit bubbles to form or grow and contribute to decompression sickness. Tissue compartments used in decompression algorithms are models. [@dan-dcs-gas-uptake] A computer samples depth and time and applies assumptions about gas exchange. It cannot directly measure a particular diver's tissue gas tensions, bubble injury or nervous system function. Use conservative dive profiles and surface intervals to limit decompression stress. A dive computer estimates exposure and cannot exclude decompression sickness. [@cdc-diving-2026]",
+      "outcome": "supported",
+      "reason": "DAN describes bubble formation with sufficient supersaturation and a computer's estimates for hypothetical compartments. CDC advises conservative profiles and surface intervals. A diver still needs that margin even when the computer shows remaining no-decompression time.",
+      "id": "R26",
+      "sources": [
+        {
+          "source_id": "dan-dcs-gas-uptake",
+          "passage_sha256": "226f27ca16e48abd2618cccea36049f020dae5ff3e765a295d63f18169ff3c7e"
+        },
+        {
+          "source_id": "dan-dcs-gas-uptake",
+          "passage_sha256": "db6b353ff8b6fa61b83128b7e66b738e058e4813f3c9db279eecf207b299b65d"
+        },
+        {
+          "source_id": "dan-dcs-gas-uptake",
+          "passage_sha256": "2cd0dcec1f4ac70e6a3c7dec2825519790857b7dfbed8f23d2527f9811a6f16a"
+        },
+        {
+          "source_id": "dan-dcs-gas-uptake",
+          "passage_sha256": "38974e7316bec68b4b54c154f8748d33ae73436c721c28d44ba1528918b86a41"
+        },
+        {
+          "source_id": "cdc-diving-2026",
+          "passage_sha256": "38addc60e3ff22d776da447566c6f2f4fdadc7d17e0d745206d8942bbbf62919"
+        },
+        {
+          "source_id": "cdc-diving-2026",
+          "passage_sha256": "c3390e4f07a0e90a6c67981a4182886669b3fe9b0eb9d667d3d4cef10a2e4f72"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "A displayed no-decompression status means the model does not require a decompression stop under its assumptions. It does not rule out decompression sickness in a diver with limb pain, mottling, disequilibrium, weakness or altered sensation. [@dan-dcs-gas-uptake] [@cdc-diving-2026]",
+      "outcome": "supported",
+      "reason": "A diver with new pain, mottling or weakness after a within-limits dive still needs DCI assessment. DAN describes what the device computes. CDC documents both disease despite adherence and these manifestations in Table 3.4.1.",
+      "id": "R27",
+      "sources": [
+        {
+          "source_id": "dan-dcs-gas-uptake",
+          "passage_sha256": "38974e7316bec68b4b54c154f8748d33ae73436c721c28d44ba1528918b86a41"
+        },
+        {
+          "source_id": "cdc-diving-2026",
+          "passage_sha256": "c3390e4f07a0e90a6c67981a4182886669b3fe9b0eb9d667d3d4cef10a2e4f72"
+        },
+        {
+          "source_id": "cdc-diving-2026",
+          "passage_sha256": "d29f5b4d4005e9c7475775ad355848c9089198cd505a3a55cd215cb6eb618c05"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Which of these responses can be carried into the next dive? Equalization and venting address pressure changes as they occur. Tissue gas exchange continues after surfacing. The sources here describe residual gas after repetitive exposures but establish neither a protective long-term acclimatization to decompression nor a timetable for developing one. A history of uneventful diving supplies no clearance for new symptoms. [@dan-lung-expansion] [@dan-dcs-gas-uptake] [@cdc-diving-2026]",
+      "outcome": "supported",
+      "reason": "DAN describes gas venting and inert-gas gradients. CDC describes residual loading and the need to evaluate new symptoms. None of the cited passages establishes durable protection or a timetable for it. A veteran diver with new weakness gets the same assessment as a novice.",
+      "id": "R28",
+      "sources": [
+        {
+          "source_id": "dan-lung-expansion",
+          "passage_sha256": "6b715a7735bf00c1e04ea5f0300510bdcc88aa8ebb1aab05ad7b2389bd0a70d5"
+        },
+        {
+          "source_id": "dan-dcs-gas-uptake",
+          "passage_sha256": "a533b9242399d529cab24669c0d52fb231da152ece058768f89f55b01dc1c795"
+        },
+        {
+          "source_id": "dan-dcs-gas-uptake",
+          "passage_sha256": "226f27ca16e48abd2618cccea36049f020dae5ff3e765a295d63f18169ff3c7e"
+        },
+        {
+          "source_id": "cdc-diving-2026",
+          "passage_sha256": "38addc60e3ff22d776da447566c6f2f4fdadc7d17e0d745206d8942bbbf62919"
+        },
+        {
+          "source_id": "cdc-diving-2026",
+          "passage_sha256": "c3390e4f07a0e90a6c67981a4182886669b3fe9b0eb9d667d3d4cef10a2e4f72"
+        },
+        {
+          "source_id": "cdc-diving-2026",
+          "passage_sha256": "8dabff1f20fe59160f5161085d6aa97b325cd5540caf6978be541507ca5d56e9"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Arterial gas embolism should be suspected when a scuba diver surfaces unconscious or loses consciousness within 10 minutes of surfacing. The timing is a recognition prompt, not a cutoff excluding other presentations. [@cdc-diving-2026]",
+      "outcome": "supported",
+      "reason": "CDC gives near-surfacing unconsciousness as a strong recognition prompt and describes AGE with minimal or focal signs. An alert diver with sudden weakness still warrants assessment. Ten minutes is not an exclusion threshold.",
+      "id": "R29",
+      "sources": [
+        {
+          "source_id": "cdc-diving-2026",
+          "passage_sha256": "64bf21af5e45f46ed043262c5125881260aae7fcd8b3e9f3d51d8e38f1bfc319"
+        },
+        {
+          "source_id": "cdc-diving-2026",
+          "passage_sha256": "edc7e5140e61e0c57cbecc52eaf83fda19bb0c415858971b2928ad4faf1b68ed"
+        },
+        {
+          "source_id": "cdc-diving-2026",
+          "passage_sha256": "349a9b0645f2e076e53e442201c3f29df8d4bf7fe3a0dd4543c9a442efdad352"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Compare a diver who collapses during an uncontrolled final ascent with a diver who completes repeated dives and later develops difficulty walking. Pulmonary gas entry into the arterial circulation is a leading concern in the first. Tissue decompression injury is plausible in the second. Once the diver is at the surface, assess vital functions, give oxygen and activate emergency and hyperbaric services. Knowing the onset, progression and response to oxygen can help the receiving team interpret an apparently normal examination. [@cdc-diving-2026]",
+      "outcome": "supported",
+      "reason": "Immediate collapse on ascent raises concern for AGE. Gait difficulty after repetitive exposures raises concern for DCS. CDC supports oxygen, attention to vital functions and prompt access to emergency and hyperbaric advice in either case. Relaying the initial deficit and its course matters when the diver has improved before handoff.",
+      "id": "R30",
+      "sources": [
+        {
+          "source_id": "cdc-diving-2026",
+          "passage_sha256": "edc7e5140e61e0c57cbecc52eaf83fda19bb0c415858971b2928ad4faf1b68ed"
+        },
+        {
+          "source_id": "cdc-diving-2026",
+          "passage_sha256": "1840132f58964c46a60e7b983bc28947b24ecad6a44097044852688691dbfad8"
+        },
+        {
+          "source_id": "cdc-diving-2026",
+          "passage_sha256": "c3390e4f07a0e90a6c67981a4182886669b3fe9b0eb9d667d3d4cef10a2e4f72"
+        },
+        {
+          "source_id": "cdc-diving-2026",
+          "passage_sha256": "8dabff1f20fe59160f5161085d6aa97b325cd5540caf6978be541507ca5d56e9"
+        },
+        {
+          "source_id": "cdc-diving-2026",
+          "passage_sha256": "b0706eb6572d3ad90fda3be28e90d83af09696060256c03fa0c18d046502063b"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "With respiratory or neurologic symptoms shortly after surfacing, obtain prompt medical evaluation to rule out pulmonary barotrauma, including pneumothorax, even if the diver is conscious. [@cdc-diving-2026]",
+      "outcome": "supported",
+      "reason": "CDC calls for prompt evaluation of respiratory or neurologic symptoms shortly after surfacing. An awake diver with chest symptoms can have a pneumothorax requiring specific treatment.",
+      "id": "R31",
+      "sources": [
+        {
+          "source_id": "cdc-diving-2026",
+          "passage_sha256": "f6e8ba1d78e1c27eb43a8bd5dd02768b2090b55331fcf457ecb23c9e0af1cf87"
+        },
+        {
+          "source_id": "cdc-diving-2026",
+          "passage_sha256": "5639241f982c1efcb6292c305bfa801557a6621d8178667e10b7ac165ff7ac7d"
+        },
+        {
+          "source_id": "cdc-diving-2026",
+          "passage_sha256": "0acb043a4b5c0e272213e3e991c3e469dd34f3be1711527b787d756c65f45112"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Respiratory distress that began at depth and persists at the surface also requires immediate emergency care. Support vital functions and activate rescue without waiting for a diagnosis. Aspiration, lung overexpansion injury and pulmonary edema can present with overlapping findings. Report the dive profile, any missed stops and the sequence of symptoms. [@cdc-diving-2026] [@spums-ukdmc-ipo-2024]",
+      "outcome": "supported",
+      "reason": "A diver still in respiratory distress on deck needs immediate rescue activation and support even if the team cannot distinguish aspiration, IPO or barotrauma. CDC supports urgent evaluation and the significance of the profile. The joint statement identifies overlapping presentations, the importance of onset during immersion and the consequences of omitted stops.",
+      "id": "R32",
+      "sources": [
+        {
+          "source_id": "spums-ukdmc-ipo-2024",
+          "passage_sha256": "ae071a7df9c826aff9ffc9dd56a40e46fc18464e8d4cf700d3a71552ade5935c"
+        },
+        {
+          "source_id": "spums-ukdmc-ipo-2024",
+          "passage_sha256": "132914e7e49201ff1657652e7f1515bddfc5be3d554341d4e60fc6d6d652ef93"
+        },
+        {
+          "source_id": "spums-ukdmc-ipo-2024",
+          "passage_sha256": "d81b7e0ba7244470e4491247c6c40413b7017885778b495c329b620adda63b8d"
+        },
+        {
+          "source_id": "spums-ukdmc-ipo-2024",
+          "passage_sha256": "8a537b20e692a0806b30e2e67c302873c74c8a5484c2387c651f55409040a3b4"
+        },
+        {
+          "source_id": "spums-ukdmc-ipo-2024",
+          "passage_sha256": "6ba39e5ec791cbd1384ac47eb2e8907b77faefa24e03155bd56822cac7ca15c3"
+        },
+        {
+          "source_id": "cdc-diving-2026",
+          "passage_sha256": "0acb043a4b5c0e272213e3e991c3e469dd34f3be1711527b787d756c65f45112"
+        },
+        {
+          "source_id": "cdc-diving-2026",
+          "passage_sha256": "2dd21863a4416b258244ef41669865bd4d920f423455ce88a45991de9f9ac109"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Open-water swimmers can develop pulmonary edema during immersion without breathing compressed gas. Central blood redistribution, peripheral vasoconstriction in cold water and increased cardiac output during exertion can raise pulmonary capillary pressure. [@steins-sipe-2026] Consider a swimmer coughing frothy sputum midway through a cold-water crossing. The relevant pressure gradient is now across the pulmonary capillary wall. Fluid moving into the lungs compromises oxygen exchange. A diver can encounter the same problem, with the additional burden of breathing through equipment under pressure. [@steins-sipe-2026] [@spums-ukdmc-ipo-2024] Immersion shifts blood centrally and cold can accentuate that shift. Dyspnea, cough with frothy sputum or wheeze during descent or at depth can reflect immersion pulmonary edema. [@cdc-diving-2026]",
+      "outcome": "supported",
+      "reason": "Frothy sputum and acute dyspnea during a cold swim can reflect edema without compressed-gas exposure. Steins describes central pooling, vasoconstriction and exercise-related cardiac output. The joint statement adds breathing-equipment effects in divers. CDC describes the shift and respiratory findings on descent or at depth. These findings raise suspicion without proving the mechanism in an individual.",
+      "id": "R33",
+      "sources": [
+        {
+          "source_id": "steins-sipe-2026",
+          "passage_sha256": "4c060dfb52d50b03397bc77441803147665203aa5526732d8b337704eb9bb62d"
+        },
+        {
+          "source_id": "spums-ukdmc-ipo-2024",
+          "passage_sha256": "21e6a0e542ec456b65c78b2065a6a695cbba1bf05636bae671586819b904a200"
+        },
+        {
+          "source_id": "spums-ukdmc-ipo-2024",
+          "passage_sha256": "68cac8a78897fa7dac30827d9bf0b43e2b62b5ace99c562878f963b3ed7c3c85"
+        },
+        {
+          "source_id": "spums-ukdmc-ipo-2024",
+          "passage_sha256": "48bd6ed14aa3ed91d5cc46fa5053b2b3aad03d64d2c9ffef46878f7e02bc8ed1"
+        },
+        {
+          "source_id": "cdc-diving-2026",
+          "passage_sha256": "6f3cf7739de424b9efde328bd17fe69dd9cc0547839a19bad4222986ddd28d26"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Give the highest available oxygen concentration at the surface and arrange emergency department transfer. After missed compulsory stops also notify the local recompression facility. [@spums-ukdmc-ipo-2024] A diver who has missed compulsory stops needs that surface oxygen even if the original breathing symptoms improve. [@spums-ukdmc-ipo-2024]",
+      "outcome": "supported",
+      "reason": "Improving respiratory symptoms after an omitted compulsory stop do not cancel surface oxygen, observation for DCS, notification or emergency department transfer. The statement attaches the additional DCS precautions to the omitted compulsory stop, independently of how well the diver now appears.",
+      "id": "R34",
+      "sources": [
+        {
+          "source_id": "spums-ukdmc-ipo-2024",
+          "passage_sha256": "d81b7e0ba7244470e4491247c6c40413b7017885778b495c329b620adda63b8d"
+        },
+        {
+          "source_id": "spums-ukdmc-ipo-2024",
+          "passage_sha256": "a3980109e5897ee74133867f799989075ab2b66c02e877c58dd8e3c8c570a26f"
+        },
+        {
+          "source_id": "spums-ukdmc-ipo-2024",
+          "passage_sha256": "6ba39e5ec791cbd1384ac47eb2e8907b77faefa24e03155bd56822cac7ca15c3"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Where staffing allows, the team can arrange vascular access in parallel with respiratory support and transfer. The statement gives no time limit for obtaining access before departure. If these tasks compete, the treating clinician determines the sequence while maintaining oxygenation and arranging prompt transfer. [@spums-ukdmc-ipo-2024]",
+      "outcome": "supported",
+      "reason": "For a breathless diver ready for transfer with a difficult IV, the joint statement calls for oxygen, hospital transfer, venous access with restricted fluids and respiratory support as available. It gives no predeparture deadline, required order or number of attempts. The chapter permits parallel care when staffed and leaves competing tasks to the treating clinician while oxygenation and transfer arrangements continue.",
+      "physician_review": {
+        "decision_owner": "The treating clinician directing the prehospital diving emergency, in coordination with the transporting team.",
+        "interim_action_quote": "If these tasks compete, the treating clinician determines the sequence while maintaining oxygenation and arranging prompt transfer.",
+        "question": "When respiratory support, transport and difficult IV access compete, when should the team attempt or reattempt access for this patient?"
+      },
+      "id": "R35",
+      "sources": [
+        {
+          "source_id": "spums-ukdmc-ipo-2024",
+          "passage_sha256": "a3980109e5897ee74133867f799989075ab2b66c02e877c58dd8e3c8c570a26f"
+        },
+        {
+          "source_id": "spums-ukdmc-ipo-2024",
+          "passage_sha256": "3c1f1f7e5f632c5e136e04acfd332e7260cc6b783407fcfb7b05063efdb440e1"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "CPAP provides continuous positive airway pressure to a patient who is breathing. In a severely affected patient, consider assisted ventilation with a bag-valve-mask and a positive end-expiratory pressure valve if available. [@spums-ukdmc-ipo-2024]",
+      "outcome": "supported",
+      "reason": "The joint statement distinguishes noninvasive positive pressure for a breathing casualty from possible assisted bag-valve-mask ventilation for a severely affected casualty. It specifically allows a PEEP valve when available.",
+      "id": "R36",
+      "sources": [
+        {
+          "source_id": "spums-ukdmc-ipo-2024",
+          "passage_sha256": "a7f9371c04957a2dc921d443d635e44381ceeb44f60135a1da33736f15d0babb"
+        },
+        {
+          "source_id": "spums-ukdmc-ipo-2024",
+          "passage_sha256": "e13f0e11bd5223c7de289da384fe5e0fae84ac99e2f57cc22cde0940838a6816"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "The team should distinguish the specific fluid restriction here from the usual approach to uncomplicated decompression illness.",
+      "outcome": "supported",
+      "reason": "The joint statement restricts IV fluid in IPO. CDC describes isotonic glucose-free IV fluids in most DCI cases and oral fluids when safe. A dyspneic diver with suspected edema should not automatically receive the usual DCI fluid regimen. These are different clinical indications. Neither issuer supplies a universal fluid prescription for a mixed presentation.",
+      "id": "R37",
+      "sources": [
+        {
+          "source_id": "spums-ukdmc-ipo-2024",
+          "passage_sha256": "a84fc941c03e7055b370e18a1f871b2379251887f0089eab940d6d223d1d8b16"
+        },
+        {
+          "source_id": "spums-ukdmc-ipo-2024",
+          "passage_sha256": "9bee1d7a2defde46f9896784636ae5cf21e533ad63df5c391e17e970e96cbacd"
+        },
+        {
+          "source_id": "cdc-diving-2026",
+          "passage_sha256": "81f7809e149221a682454f4cabd521e211a821ce8f65432ecd7822779b16eb9b"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "The diving statement restricts vasodilators to normal or elevated blood pressure and places diuretics second-line after noninvasive ventilation and vasodilator treatment. Those pharmacologic decisions require an appropriately equipped treating clinician. [@spums-ukdmc-ipo-2024] [@cdc-diving-2026]",
+      "outcome": "supported",
+      "reason": "A hypotensive IPO casualty falls outside the joint statement's condition for vasodilator use. Even with normal or elevated pressure, diuresis is only a second-line consideration after noninvasive ventilation and vasodilators. The text leaves those choices with an equipped treating clinician and gives no field drug dose.",
+      "id": "R38",
+      "sources": [
+        {
+          "source_id": "spums-ukdmc-ipo-2024",
+          "passage_sha256": "c97317e7510056deb46170c77b49cb200b2ccd5227dfa5a2e7e64e92a0820de9"
+        },
+        {
+          "source_id": "spums-ukdmc-ipo-2024",
+          "passage_sha256": "9bee1d7a2defde46f9896784636ae5cf21e533ad63df5c391e17e970e96cbacd"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "The diving statement restricts vasodilators to normal or elevated blood pressure and places diuretics second-line after noninvasive ventilation and vasodilator treatment. Those pharmacologic decisions require an appropriately equipped treating clinician. [@spums-ukdmc-ipo-2024] [@cdc-diving-2026] These are diver-specific considerations from the joint position statement. The swimming review alone cannot determine a decompression strategy. [@spums-ukdmc-ipo-2024] [@steins-sipe-2026]",
+      "outcome": "supported",
+      "reason": "The joint statement directly addresses a compressed-gas diver's optional and compulsory stops, missed-stop precautions and prehospital IPO care. Steins describes supportive care in swimming, with limited evidence about fluid access and drugs, and identifies a gap concerning hyperbaric exposure after SIPE. It provides no algorithm for a distressed diver's compulsory stops. The distinction is clinical scope, without a rule that one issuer always prevails. In the diver-specific statement, vasodilators require normal or high blood pressure, and diuretics are second-line after ventilation and vasodilators.",
+      "id": "R39",
+      "sources": [
+        {
+          "source_id": "spums-ukdmc-ipo-2024",
+          "passage_sha256": "d81b7e0ba7244470e4491247c6c40413b7017885778b495c329b620adda63b8d"
+        },
+        {
+          "source_id": "spums-ukdmc-ipo-2024",
+          "passage_sha256": "c97317e7510056deb46170c77b49cb200b2ccd5227dfa5a2e7e64e92a0820de9"
+        },
+        {
+          "source_id": "spums-ukdmc-ipo-2024",
+          "passage_sha256": "a84fc941c03e7055b370e18a1f871b2379251887f0089eab940d6d223d1d8b16"
+        },
+        {
+          "source_id": "spums-ukdmc-ipo-2024",
+          "passage_sha256": "9bee1d7a2defde46f9896784636ae5cf21e533ad63df5c391e17e970e96cbacd"
+        },
+        {
+          "source_id": "steins-sipe-2026",
+          "passage_sha256": "226fab2e66e73942b5938bfa5f48175b1256bbe1bddbfadf04f559843166442f"
+        },
+        {
+          "source_id": "steins-sipe-2026",
+          "passage_sha256": "715242e5aab7a8238b72983ed793a8c31749c285070bcb7d0a21e716a5208438"
+        },
+        {
+          "source_id": "steins-sipe-2026",
+          "passage_sha256": "b18e8da1fb7953d6b5c3a099885cf2aca1d4590d66ba34d5729614e4ddca2dd1"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "A diver with a previous suspected or confirmed episode of immersion pulmonary edema should consult a practitioner experienced in diving medicine. [@spums-ukdmc-ipo-2024] For example, a past episode of unexplained breathlessness and wet breathing during immersion warrants review even if the symptoms resolved before anyone examined the diver. That history justifies referral without establishing the diagnosis. [@spums-ukdmc-ipo-2024]",
+      "outcome": "supported",
+      "reason": "A past episode of wet breathing and unexplained dyspnea in the water warrants diving-medicine assessment even if the diver recovered before examination. The joint statement expressly includes suspected episodes. Referral does not establish a retrospective diagnosis.",
+      "id": "R40",
+      "sources": [
+        {
+          "source_id": "spums-ukdmc-ipo-2024",
+          "passage_sha256": "f645a05a3b9e837d4dfcbad627ae1b4036b7c83c1a30a3c35ad33fdf854125d7"
+        },
+        {
+          "source_id": "spums-ukdmc-ipo-2024",
+          "passage_sha256": "b64b154afd23ecf593181cde3c563d1a76c436ce7346c0e71fbdd45580abdb8a"
+        },
+        {
+          "source_id": "spums-ukdmc-ipo-2024",
+          "passage_sha256": "e2c5fddb34246019a48567a96f222a20baa3cb0c6618bb8b5c3fbecad6a6a41b"
+        },
+        {
+          "source_id": "spums-ukdmc-ipo-2024",
+          "passage_sha256": "ca43381e29a5017552907ff693d2018c4ec373b92094463960389dd6b2672807"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "After acute pulmonary edema during diving, evaluate for myocardial ischemia and assess ventricular function, hypertrophy and valvular integrity. [@cdc-diving-2026]",
+      "outcome": "supported",
+      "reason": "CDC calls for cardiac investigation for anyone with acute pulmonary edema while diving. Even after apparent recovery, assess for ischemia, left ventricular function and hypertrophy, and valvular disease.",
+      "id": "R41",
+      "sources": [
+        {
+          "source_id": "cdc-diving-2026",
+          "passage_sha256": "68bd47cc2e3e7217581560e7bfa558053dfdb808ff887cad3f2f5ff0443a5b45"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "The diving societies call for investigation supervised by physicians and cardiologists experienced in diving medicine and regular lifelong blood pressure checks.",
+      "outcome": "supported",
+      "reason": "SPUMS/UKDMC calls for a full investigation supervised by physicians and cardiologists experienced in diving medicine and lifelong regular blood pressure checks. A diver who retires from diving still needs follow-up for underlying disease and subsequent hypertension.",
+      "id": "R42",
+      "sources": [
+        {
+          "source_id": "spums-ukdmc-ipo-2024",
+          "passage_sha256": "03453551945e01230198c28b3c7ecd7d29716b1d9bb9be65227a71656ee38a24"
+        },
+        {
+          "source_id": "spums-ukdmc-ipo-2024",
+          "passage_sha256": "796ae7f4cd7281af8e8ebdadfb3c3fb046ef65602b042321dac943639611e95c"
+        },
+        {
+          "source_id": "spums-ukdmc-ipo-2024",
+          "passage_sha256": "f9a19a577585bf89a3ca822c7f20a25171d4fc2affaec153abf8a509ca83da7c"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "SPUMS and UKDMC strongly advise against further compressed-gas diving after immersion pulmonary edema. Recurrence can be fatal and a shallower dive does not provide reliable protection. [@spums-ukdmc-ipo-2024] Feeling well the following day does not resolve that risk. [@spums-ukdmc-ipo-2024]",
+      "outcome": "supported",
+      "reason": "After an IPO episode, the societies strongly advise against further compressed-gas diving. They explicitly address individuals who choose to dive again after full investigation, counseling and treatment of identified risks. The candidate preserves the strength of the advice without promising clearance. A symptom-free day or a planned shallower dive offers no reliable protection against fatal recurrence.",
+      "id": "R43",
+      "sources": [
+        {
+          "source_id": "spums-ukdmc-ipo-2024",
+          "passage_sha256": "dd69559f2b3df42c46cfefcef02be5d712694e55e03b15b586f4bd7edaa6db12"
+        },
+        {
+          "source_id": "spums-ukdmc-ipo-2024",
+          "passage_sha256": "a2796b0071beb3838d0d4fc6ea1f5600059f6185434708716da9b3c85e0b4a0f"
+        },
+        {
+          "source_id": "spums-ukdmc-ipo-2024",
+          "passage_sha256": "d80f284b2b377375bce48a11463ca7d87feb61d70343673e249c651fedf59646"
+        },
+        {
+          "source_id": "spums-ukdmc-ipo-2024",
+          "passage_sha256": "35e8ad7437835d76c22dc95d20eec4ed035db42534f531b2814aa1c1690438a3"
+        },
+        {
+          "source_id": "spums-ukdmc-ipo-2024",
+          "passage_sha256": "bd135181a13113d5bfd4809a5cf9da4f29f30d6d164a1f7c19120ddb6654621b"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For mild decompression illness with stable or remitting symptoms in a remote location without a chamber, CDC allows that recompression might be unnecessary. Involve a qualified dive medicine physician, repeat neurologic exams and weigh evacuation hazards against the consequences of foregoing recompression. [@cdc-diving-2026] Examples in the CDC discussion include mild limb pain, rash and certain cutaneous sensory changes, with a stable or remitting course.",
+      "outcome": "supported",
+      "reason": "With mild, stable or remitting limb pain in a remote location without a chamber, CDC allows that recompression may be unnecessary. Serial neurologic examinations, dive-physician input and a balance of transport hazards against the consequences of withholding recompression are essential. The chapter retains discretion for the individual case.",
+      "physician_review": {
+        "decision_owner": "The managing clinician with a qualified dive medicine physician.",
+        "interim_action_quote": "Involve a qualified dive medicine physician, repeat neurologic exams and weigh evacuation hazards against the consequences of foregoing recompression.",
+        "question": "For this remote diver with mild stable or remitting symptoms, do the serial neurologic findings and evacuation hazards favor transfer for recompression?"
+      },
+      "id": "R44",
+      "sources": [
+        {
+          "source_id": "cdc-diving-2026",
+          "passage_sha256": "0098fe1477ca3428485eece35fe1c480bef0d076fc1d6343420498f2edb91ba2"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Examples in the CDC discussion include mild limb pain, rash and certain cutaneous sensory changes, with a stable or remitting course. New objective deficits, progression or loss of consciousness fall outside that exception. For example, new leg weakness in a diver whose rash is fading changes the decision. Continue emergency care and expedite assessment for recompression. Improvement in one symptom does not make the neurologic deficit mild.",
+      "outcome": "supported",
+      "reason": "The remote exception depends on mild symptoms and a stable or improving course. A new motor deficit despite a fading rash calls for continued emergency care and expedited assessment for recompression. The isolated improvement does not justify withholding escalation.",
+      "id": "R45",
+      "sources": [
+        {
+          "source_id": "cdc-diving-2026",
+          "passage_sha256": "0098fe1477ca3428485eece35fe1c480bef0d076fc1d6343420498f2edb91ba2"
+        },
+        {
+          "source_id": "cdc-diving-2026",
+          "passage_sha256": "8dabff1f20fe59160f5161085d6aa97b325cd5540caf6978be541507ca5d56e9"
+        },
+        {
+          "source_id": "cdc-diving-2026",
+          "passage_sha256": "a42cafd6b7c0ad1132091b8d21b87c46780dc8ad1afa1676e26c812fdce26f33"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "A diver who appears well after loss of consciousness from suspected arterial gas embolism is a different case. For example, a receiving team told only that the diver now looks well may miss a transient loss of consciousness on surfacing. The observed course and dive history help explain why urgent evaluation is still necessary. [@cdc-diving-2026]",
+      "outcome": "supported",
+      "reason": "When the receiving team sees a normal examination, the witnessed loss of consciousness on surfacing still supports suspected AGE. CDC directs rapid evacuation in this circumstance. Reporting that history prevents accidental use of the mild-DCI exception.",
+      "id": "R46",
+      "sources": [
+        {
+          "source_id": "cdc-diving-2026",
+          "passage_sha256": "64bf21af5e45f46ed043262c5125881260aae7fcd8b3e9f3d51d8e38f1bfc319"
+        },
+        {
+          "source_id": "cdc-diving-2026",
+          "passage_sha256": "edc7e5140e61e0c57cbecc52eaf83fda19bb0c415858971b2928ad4faf1b68ed"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For asymptomatic divers before altitude exposure above 2,000 ft, wait at least 12 hours after a single no-decompression dive, at least 18 hours after multiple dives or multiday diving, and 24–48 hours after a dive requiring decompression stops. [@cdc-diving-2026]",
+      "outcome": "supported",
+      "reason": "For an asymptomatic diver before exposure above 2,000 ft, CDC specifies at least 12 hours after one no-decompression dive, at least 18 after multiple dives or days, and 24–48 after a required-stop dive. An asymptomatic diver who completed required stops still uses the latter category.",
+      "id": "R47",
+      "sources": [
+        {
+          "source_id": "cdc-diving-2026",
+          "passage_sha256": "16d56c7e25f6631dd864a86d82d2b5ed5c4ee787810d1e3cdd9c27b2b774c2f2"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "For asymptomatic divers before altitude exposure above 2,000 ft, wait at least 12 hours after a single no-decompression dive, at least 18 hours after multiple dives or multiday diving, and 24–48 hours after a dive requiring decompression stops. [@cdc-diving-2026] Apply this planning advice to travel over a high road pass as well as commercial aviation. Longer surface intervals reduce residual risk further.",
+      "outcome": "supported",
+      "reason": "The CDC threshold applies to any altitude exposure above 2,000 ft, including a high road pass as well as most commercial cabins. Longer intervals reduce residual DCS risk without eliminating it.",
+      "id": "R48",
+      "sources": [
+        {
+          "source_id": "cdc-diving-2026",
+          "passage_sha256": "16d56c7e25f6631dd864a86d82d2b5ed5c4ee787810d1e3cdd9c27b2b774c2f2"
+        },
+        {
+          "source_id": "cdc-diving-2026",
+          "passage_sha256": "fbb590f956ba6f285caa9d443767e29a5f685f962ed08ea960bde085c2ca9f11"
+        }
+      ]
+    },
+    {
+      "candidate_quote": "Symptoms after diving require evaluation for DCI before flight or ascent. Confirmed DCI generally needs appropriate treatment before any increase in altitude. Routine post-dive intervals are for asymptomatic divers. [@cdc-diving-2026] A team that plans its last dive and its route home together can avoid discovering at the dock that its only scheduled exit requires ascent while a symptomatic diver still needs assessment. [@cdc-diving-2026]",
+      "outcome": "supported",
+      "reason": "New post-dive symptoms require assessment before altitude exposure, even if the scheduled waiting interval has elapsed. Confirmed DCI generally needs appropriate treatment before flight or road ascent. CDC retains the clinical qualifier 'generally'.",
+      "id": "R49",
+      "sources": [
+        {
+          "source_id": "cdc-diving-2026",
+          "passage_sha256": "fbb590f956ba6f285caa9d443767e29a5f685f962ed08ea960bde085c2ca9f11"
+        }
+      ]
+    }
+  ],
+  "workflow": "codex-clinical-review-v3"
+}

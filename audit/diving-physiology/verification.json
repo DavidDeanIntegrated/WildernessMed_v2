@@ -1,0 +1,21 @@
+{
+  "cost_usd": 0,
+  "criteria_evaluation": null,
+  "critical_errors": [],
+  "deterministic_overrides": [],
+  "guideline_currency_verified": true,
+  "issues": [],
+  "major_errors": [],
+  "minor_errors": [],
+  "model": "session reviewer",
+  "numeric_claims_verified": true,
+  "provider": "codex-session",
+  "publication_allowed": false,
+  "references_verified": true,
+  "request": "ce8b355a8eb1d6d903839ff8e6a64e679a9bce25882578ab6ad5c53a4ce4f2cd",
+  "response_sha256": "cecee1667ddc82ad97ad818354a77fcb154769e4f939d9597a6c159fc00596d2",
+  "reviewer": "99054019863c48e280ecd32275926ab9",
+  "topic_id": "diving-physiology",
+  "verdict": "pass",
+  "verification_matrix": null
+}
