@@ -266,6 +266,22 @@ def check_instruction(handoff, response_path):
     return instruction_check.validate(files, answer, [])
 
 
+def paired_review_holds(summary):
+    """Explain why a paired review cannot advance, independently of the model verdict."""
+    holds = []
+    if summary.get("status") != "pass":
+        holds.append("reading status " + str(summary.get("status", "missing")))
+    for field, title in (("open_challenges", "open chapter challenges"),
+                         ("open_instruction_ids", "open instruction checks"),
+                         ("unreviewed_sections", "unreviewed sections")):
+        values = summary.get(field)
+        if not isinstance(values, list):
+            holds.append("missing or malformed " + field)
+        elif values:
+            holds.append(title + " " + ", ".join(map(str, values)))
+    return holds
+
+
 def finish(directory, response_path, instruction_response=None):
     files = read_bundle(directory, FILES)
     meta = json.loads(files["review.json"])

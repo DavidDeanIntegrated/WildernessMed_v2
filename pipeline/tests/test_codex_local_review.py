@@ -252,3 +252,17 @@ def test_local_packet_includes_uncited_late_pages_and_preserves_background_limit
     assert plan_corpus(*args, complete_packet=True, pinned=[stale]).diagnostics.failures
     texts["manual"] = None
     assert plan_corpus(*args, complete_packet=True).diagnostics.failures
+
+
+def test_release_requires_complete_empty_lists_even_if_verdict_passes():
+    from wmed.review.local import paired_review_holds
+
+    clear = dict(status="pass", open_challenges=[], open_instruction_ids=[], unreviewed_sections=[])
+    assert paired_review_holds(clear) == []
+    assert paired_review_holds(dict(clear, status="partial review"))
+    for field in ("open_challenges", "open_instruction_ids", "unreviewed_sections"):
+        assert paired_review_holds({k: v for k, v in clear.items() if k != field})
+        assert paired_review_holds(dict(clear, **{field: None}))
+    assert paired_review_holds(dict(clear, open_challenges=["S03"], open_instruction_ids=["H09"])) == [
+        "open chapter challenges S03", "open instruction checks H09"
+    ]

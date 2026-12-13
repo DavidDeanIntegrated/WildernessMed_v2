@@ -15,7 +15,7 @@ from wmed.publication.numeric import check_numeric_preservation
 from wmed.publication.semantics import check_semantic_preservation
 from wmed.publication.strict_gate import load_policy, strict_gate_reasons
 from wmed.review.instruction_check import physician_questions
-from wmed.review.local import FILES, check_packet_corpus, finish, read_bundle
+from wmed.review.local import FILES, check_packet_corpus, finish, paired_review_holds, read_bundle
 from wmed.verification.acceptance import evaluate
 from wmed.verification.binding import binding_digest, resolve_binding
 from wmed.verification.units import contract_units
@@ -58,8 +58,9 @@ def private_to_public(request, primary_path, independent_path, root, write):
         raise ValueError('A new review edition requires a two-reader request.')
     reading = finish(request, primary_path, independent_path)
     summary = json.loads((reading/'summary.json').read_bytes())
-    if summary['status'] != 'pass' or any(summary.get(k) for k in ('open_challenges','open_instruction_ids','unreviewed_sections')):
-        raise ValueError(f"Review held: {summary['status']}. See {reading}")
+    holds = paired_review_holds(summary)
+    if holds:
+        raise ValueError(f"Review held: {' | '.join(holds)}. See {reading}")
     paths = RepoPaths(root)
     topic = meta['topic']
     draft = files['candidate.md'].decode()
