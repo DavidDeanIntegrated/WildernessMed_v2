@@ -280,3 +280,26 @@ def test_curriculum_identity_requires_current_domain():
             check_curriculum_identity(curr, topic.id, fm)
     with pytest.raises(ValueError, match="Unknown curriculum topic"):
         check_curriculum_identity(curr, "other", valid)
+
+
+def test_explicit_corpus_lines_must_be_within_a_cited_source():
+    from wmed.models.evidence import EvidencePacket
+    from wmed.review.local import check_packet_corpus
+
+    packet = EvidencePacket.model_validate(dict(
+        topic_id="test", generated_at="2026-01-01T00:00:00Z", evidence_through="2026-01-01",
+        sources=[dict(source_id="a", type="guideline", evidence_tier=1)],
+        claims=[dict(id="A", category="diagnosis", claim="Observation", source_ids=["a"],
+                     evidence_strength="Table 12, corpus 2–3, 1C.", confidence="high")],
+        numeric_claims=[dict(claim_id="N", type="other", statement="Count", source_ids=["a"],
+                             source_location="Corpus.txt lines L2-L3")]))
+    corpus = '<source id="a">\nFirst\nSecond\n</source>\n<source id="b">\nOther\n</source>'
+    check_packet_corpus(packet, corpus)
+    packet.numeric_claims[0].source_location = "corpus 2, 3 and 6"
+    with pytest.raises(ValueError, match="N: corpus 6 outside"):
+        check_packet_corpus(packet, corpus)
+    packet.numeric_claims[0].source_location = "Chapter 11, pages 6–10"
+    for invalid in ("3–6", "6", "0", "3–2", "9", "1"):
+        packet.claims[0].evidence_strength = f"corpus {invalid}"
+        with pytest.raises(ValueError, match="A: corpus .* outside"):
+            check_packet_corpus(packet, corpus)

@@ -76,9 +76,41 @@ FILES = {"candidate.md", "packet.json", "corpus.txt", "instructions.md", "input.
          "response-schema.json", "review.json"}
 
 
+# Explicit, one-based references to the assembled corpus can drift on reassembly.
+_LINE_RANGE = r"L?\d+(?:\s*[-–—]\s*L?\d+)?\b"
+_CORPUS_LINES = re.compile(
+    rf"\bcorpus(?:\.txt)?(?:\s+lines?)?[: ]+({_LINE_RANGE}(?:\s*(?:,|\band\b)\s*{_LINE_RANGE})*)", re.I
+)
+
+
+def misplaced_locators(packet: EvidencePacket, corpus: str) -> list[str]:
+    """Check source boundaries, leaving interpretation of the passage to both readers."""
+    entries = [(c.id, c.evidence_strength, c.source_ids) for c in packet.claims]
+    entries.extend((c.claim_id, c.source_location or "", c.source_ids) for c in packet.numeric_claims)
+    refs = [(key, item.strip(), sources) for key, text, sources in entries
+            for m in _CORPUS_LINES.finditer(text) for item in re.findall(_LINE_RANGE, m[1], re.I)]
+    if not refs:
+        return []
+    spans = []
+    source = None
+    for number, line in enumerate(corpus.split("\n"), 1):
+        if match := re.match(r'^<source id="([^"]+)"', line):
+            source, start = match[1], number + 1
+        elif line.strip() == "</source>" and source:
+            spans.append((source, start, number - 1))
+            source = None
+    problems = []
+    for key, ref, sources in refs:
+        numbers = [int(n) for n in re.findall(r"\d+", ref)]
+        if not any(s in sources and low <= numbers[0] <= numbers[-1] <= high for s, low, high in spans):
+            problems.append(f"{key}: corpus {ref} outside cited source text")
+    return problems
+
+
 def check_packet_corpus(packet, corpus):
     source_ids = set(re.findall(r'^<source id="([^"]+)"', corpus, re.M))
     problems = validate_packet(packet, source_ids)
+    problems.extend(misplaced_locators(packet, corpus))
     if problems:
         raise ValueError("Evidence packet: " + " | ".join(problems))
 
