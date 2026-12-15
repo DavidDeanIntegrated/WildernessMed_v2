@@ -1,0 +1,26 @@
+{
+  "topic_id": "tox-arthropods",
+  "accepted": true,
+  "blockers": [],
+  "advisories": [
+    "[semantic:modality_escalated] N90",
+    "[semantic:negation_added] A108",
+    "[semantic:modality_escalated] A147",
+    "[coverage_contract:not_applicable] the curriculum declares no mechanism contract for this topic, so no mechanistic coverage was promised",
+    "[numeric:manual_review] 40 °C",
+    "[numeric:manual_review] 3 vials",
+    "[numeric:manual_review] 10 minutes",
+    "[numeric:manual_review] 4 hours",
+    "[numeric:manual_review] 5 years",
+    "[numeric:manual_review] 60 years",
+    "[numeric:manual_review] 60 years",
+    "[numeric:manual_review] 30 minutes",
+    "[numeric:manual_review] 12 years",
+    "[numeric:manual_review] 12 years",
+    "[numeric:manual_review] 4 hours",
+    "[numeric:manual_review] 20 weeks",
+    "[numeric:manual_review] 10 days"
+  ],
+  "not_evaluated": [],
+  "derived_dimension_resolutions": []
+}

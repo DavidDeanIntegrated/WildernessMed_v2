@@ -1,0 +1,15 @@
+{
+  "binding_kind": "direct_evaluation",
+  "candidate_bytes_sha256": "c02bea98e005b5fffb89693eaf073221329fa8fababe0f014dbc122c5c97f670",
+  "candidate_identity_sha256": "9f7d8a15302cf5540d0edd602e056bbcd8bce3d2a3b3ec7c434ddc35fdb1ae46",
+  "evaluation_input_sha256": "a04f08796e7fcb054f190e90bb7de511c23615821c38c17940e0422dcf628ee5",
+  "evaluation_run": "codex-local/a327ed00d4282e97bb0bb4169c4c65836f474d5678b79f11af91704faa85d5a3/1b354ab83e4d29e4aa63f8de45871ce1b9d8f6db7b0e656dc34893c8f5ccd54c/300f982c19745b4be67bdd4f48f010a284c39d1720c06dac7511e4412f0ec1ee",
+  "evidence_packet_sha256": "8e65d6b70de7d71108019d9556e29b643ddce195904831c91b0f5e2f67f51e16",
+  "record": "verification pair binding",
+  "schema_version": 2,
+  "source_binding_sha256": null,
+  "source_verification_sha256": null,
+  "topic_id": "tox-arthropods",
+  "verification_context_id": null,
+  "verification_sha256": "1ef5f644bfcaac999078969dc665eaa4f09bc68ff0149e95f96a0b86bf484edd"
+}

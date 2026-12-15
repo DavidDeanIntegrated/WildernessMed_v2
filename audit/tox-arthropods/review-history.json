@@ -1,0 +1,445 @@
+[
+  {
+    "revision": "v1",
+    "request": "60912787a4362a390b3c2e08495dd5fb545c8291b24b86847456d14f29723a81",
+    "manuscript_sha256": "ae44bf606d2e2f81e7a15a0fb21434c1c8a3831c9458e1c421afde93deeea305",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "1c9ac2ac1d360b1c0e21e69a220f96d597a58cfa77ce95dc3d16c8f475776da2",
+      "comparisons": 83,
+      "verdict": "fail",
+      "findings": [
+        {
+          "issue_id": "I01",
+          "severity": "major",
+          "finding_class": "evidence_inadequate",
+          "location": "clinical_summary/E01/immediate_actions"
+        },
+        {
+          "issue_id": "I02",
+          "severity": "major",
+          "finding_class": "evidence_inadequate",
+          "location": "clinical_summary/E03/immediate_actions"
+        },
+        {
+          "issue_id": "I03",
+          "severity": "major",
+          "finding_class": "omitted_contraindication",
+          "location": "clinical_summary/E03/immediate_actions"
+        },
+        {
+          "issue_id": "I04",
+          "severity": "critical",
+          "finding_class": "unsupported_recommendation",
+          "location": "Hymenoptera/local symptom relief"
+        },
+        {
+          "issue_id": "I05",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "Hymenoptera/Same bee, different physiology"
+        },
+        {
+          "issue_id": "I06",
+          "severity": "critical",
+          "finding_class": "unsupported_recommendation",
+          "location": "Hymenoptera/IM epinephrine lead-in"
+        },
+        {
+          "issue_id": "I07",
+          "severity": "critical",
+          "finding_class": "lost_qualification",
+          "location": "Hymenoptera/IM injection site and packet A12"
+        },
+        {
+          "issue_id": "I08",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "Hymenoptera/repeat IM epinephrine and packet A12/N10"
+        },
+        {
+          "issue_id": "I09",
+          "severity": "critical",
+          "finding_class": "lost_qualification",
+          "location": "Hymenoptera/WMS field evacuation"
+        },
+        {
+          "issue_id": "I10",
+          "severity": "major",
+          "finding_class": "missing_contract_concept",
+          "location": "Hymenoptera/post-treatment observation"
+        },
+        {
+          "issue_id": "I11",
+          "severity": "critical",
+          "finding_class": "unsupported_recommendation",
+          "location": "Bark scorpion/minor sting care"
+        },
+        {
+          "issue_id": "I12",
+          "severity": "critical",
+          "finding_class": "unsupported_recommendation",
+          "location": "Bark scorpion/topical lidocaine"
+        },
+        {
+          "issue_id": "I13",
+          "severity": "major",
+          "finding_class": "omitted_contraindication",
+          "location": "Bark scorpion/Anascorp special populations"
+        },
+        {
+          "issue_id": "I14",
+          "severity": "major",
+          "finding_class": "omitted_contraindication",
+          "location": "Bark scorpion/delayed hypersensitivity counseling"
+        },
+        {
+          "issue_id": "I15",
+          "severity": "major",
+          "finding_class": "citation_misattribution",
+          "location": "Packet/A06–A09, A14 and N01–N07 recommendation provenance"
+        },
+        {
+          "issue_id": "I16",
+          "severity": "major",
+          "finding_class": "missing_contract_concept",
+          "location": "Spider syndromes/widow time course"
+        },
+        {
+          "issue_id": "I17",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "Spider syndromes/widow escalation"
+        },
+        {
+          "issue_id": "I18",
+          "severity": "critical",
+          "finding_class": "unsupported_recommendation",
+          "location": "Spider syndromes/bite washing"
+        },
+        {
+          "issue_id": "I19",
+          "severity": "critical",
+          "finding_class": "unsupported_recommendation",
+          "location": "Spider syndromes/widow antivenom and ED management"
+        },
+        {
+          "issue_id": "I20",
+          "severity": "major",
+          "finding_class": "missing_contract_concept",
+          "location": "Spider syndromes/recluse field care and follow-up"
+        },
+        {
+          "issue_id": "I21",
+          "severity": "critical",
+          "finding_class": "unsupported_recommendation",
+          "location": "Follow-up and prevention/venom immunotherapy and emergency medication"
+        }
+      ]
+    },
+    "independent": {
+      "response_sha256": "eec1a959b4aeefbf029f60bc88e42f6bc63ca8ad32b83dc57961bb7bff3be771",
+      "comparisons": 48,
+      "open_instructions": [
+        {
+          "id": "field-hymenoptera-washing",
+          "outcome": "unresolved",
+          "candidate_quote": "Wash the site with soap and water."
+        },
+        {
+          "id": "local-hymenoptera-symptom-relief",
+          "outcome": "unresolved",
+          "candidate_quote": "A cold pack may help local pain. Oral antihistamine or a topical corticosteroid can help local itching. The AHA and Red Cross present these as symptom-relief options. They do not treat a threatened airway or shock. [@aha-redcross-2024-first-aid-full]"
+        },
+        {
+          "id": "epinephrine-who-can-use-vials",
+          "outcome": "contradicted",
+          "candidate_quote": "For trained clinicians using an authorized medication supply, For anaphylaxis use IM epinephrine in the anterolateral thigh. WMS describes 0.3–0.5 mg for adults and 0.01 mg/kg in children up to the adult dose; repeat every 5–15 minutes if response is inadequate. [@wms-anaphylaxis-2022-full]"
+        },
+        {
+          "id": "epinephrine-injection-site",
+          "outcome": "contradicted",
+          "candidate_quote": "For trained clinicians using an authorized medication supply, For anaphylaxis use IM epinephrine in the anterolateral thigh. WMS describes 0.3–0.5 mg for adults and 0.01 mg/kg in children up to the adult dose; repeat every 5–15 minutes if response is inadequate. [@wms-anaphylaxis-2022-full]"
+        },
+        {
+          "id": "epinephrine-repeat-discretion",
+          "outcome": "contradicted",
+          "candidate_quote": "For trained clinicians using an authorized medication supply, For anaphylaxis use IM epinephrine in the anterolateral thigh. WMS describes 0.3–0.5 mg for adults and 0.01 mg/kg in children up to the adult dose; repeat every 5–15 minutes if response is inadequate. [@wms-anaphylaxis-2022-full]"
+        },
+        {
+          "id": "anaphylaxis-evacuation-decision",
+          "outcome": "contradicted",
+          "candidate_quote": "WMS recommends medical evacuation after field treatment for anaphylaxis while recognizing that timing and method involve clinical and environmental judgment. [@wms-anaphylaxis-2022-full]"
+        },
+        {
+          "id": "anaphylaxis-post-treatment-observation",
+          "outcome": "contradicted",
+          "candidate_quote": "Record dose, route, time and clinical response. A recurrence after an initial response can require repeat treatment. WMS recommends medical evacuation after field treatment for anaphylaxis while recognizing that timing and method involve clinical and environmental judgment. [@wms-anaphylaxis-2022-full]"
+        },
+        {
+          "id": "topical-lidocaine",
+          "outcome": "unresolved",
+          "candidate_quote": "AHA and Red Cross list topical lidocaine as a local pain option only on intact skin."
+        },
+        {
+          "id": "anascorp-pregnancy-and-lactation",
+          "outcome": "contradicted",
+          "candidate_quote": "**US antivenom in a monitored service.** Use Anascorp as soon as possible for clinically important signs of scorpion envenomation, including abnormal eye movements, loss of muscle control, excessive secretions or respiratory distress. [@dailymed-anascorp-2025]"
+        },
+        {
+          "id": "anascorp-preparation",
+          "outcome": "contradicted",
+          "candidate_quote": "Reconstitute each vial with 5 mL sterile normal saline, swirling gently. Dilute the initial combined dose or each additional dose to 50 mL total with sterile normal saline. [@dailymed-anascorp-2025]"
+        },
+        {
+          "id": "anascorp-infusion-preparedness",
+          "outcome": "contradicted",
+          "candidate_quote": "Monitor closely during and up to 60 minutes after each Anascorp infusion for resolution of clinically important signs. If anaphylaxis occurs during infusion, stop the infusion at once and give emergency care. [@dailymed-anascorp-2025] The label gives response-based additional doses and specifies no fixed cumulative ceiling. Monitoring to judge venom effects and readiness to treat an immediate allergic reaction serve different purposes. Known horse-protein allergy or prior equine antivenom exposure increases concern for hypersensitivity. The US insert lists no formal contraindication."
+        },
+        {
+          "id": "anascorp-serum-sickness-disposition",
+          "outcome": "contradicted",
+          "candidate_quote": "At follow-up after Anascorp, assess for delayed allergic reactions or serum sickness, including rash, fever, muscle pain and joint pain. [@dailymed-anascorp-2025]"
+        },
+        {
+          "id": "widow-first-aid-and-poison-center",
+          "outcome": "contradicted",
+          "candidate_quote": "Wash the bite area."
+        },
+        {
+          "id": "widow-refractory-pain-disposition",
+          "outcome": "contradicted",
+          "candidate_quote": "Generalized rigidity or other systemic illness warrants emergency services. Seek medical care for an open wound, systemic symptoms, or pain that spreads beyond the bite or sting, becomes severe and resists over-the-counter analgesia. [@aha-redcross-2024-first-aid-full]"
+        },
+        {
+          "id": "widow-antivenom-threshold",
+          "outcome": "contradicted",
+          "candidate_quote": "Widow antivenom is a different product from scorpion antivenom, and stock varies. Its potential benefit in an individual patient must be weighed against hypersensitivity risk with poison-center or toxicology input. [@poisoncontrol-black-widow] [@aha-redcross-2024-first-aid-full]"
+        },
+        {
+          "id": "recluse-early-triage",
+          "outcome": "contradicted",
+          "candidate_quote": "A credible exposure followed by a worsening lesion still requires wound evaluation. No specific US antidote is established for a brown recluse bite in the poison center guidance. Report systemic illness during transfer and communicate what was actually witnessed. [@poisoncontrol-recluse] [@aha-redcross-2024-first-aid-full]"
+        }
+      ]
+    }
+  },
+  {
+    "revision": "v2",
+    "request": "4abedc1d767b6a2f489653c66d0b5b44b49d80e6abdc708edb8c8aeadaab1027",
+    "manuscript_sha256": "c2c39b98e6a57aa80b924ab5a73cdfcafea7037659ef0d325d59fe29f435a15b",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "4d492527fda52bc2f2f54533d4344624c86c5a828b3ac2cd89dd8113ac6834be",
+      "comparisons": 214,
+      "verdict": "pass_with_revisions",
+      "findings": [
+        {
+          "issue_id": "I01",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "S01 E01 and S02 Sting anaphylaxis"
+        },
+        {
+          "issue_id": "I02",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "S01 E01/E03, S02 and S04 Local injury and multiple stings"
+        },
+        {
+          "issue_id": "I03",
+          "severity": "major",
+          "finding_class": "unsupported_recommendation",
+          "location": "S06 Merck widow antivenin in emergency care, Sensitization and Response and reactions"
+        },
+        {
+          "issue_id": "I04",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "S08 Oral analgesia for local pain, Ibuprofen"
+        },
+        {
+          "issue_id": "I05",
+          "severity": "minor",
+          "finding_class": "citation_misattribution",
+          "location": "S06 widow antivenin unavailable and packet A46 evidence_strength/source_ids"
+        },
+        {
+          "issue_id": "I06",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "S08 HEB precautions, paragraphs beginning WMS advises and Diuretic use"
+        }
+      ]
+    },
+    "independent": {
+      "response_sha256": "ccb4d6af25f1d7e86c26506a69bd2b3a83f0e05ec77d10393aa8ab5bd5844e89",
+      "comparisons": 142,
+      "open_instructions": [
+        {
+          "id": "mass-envenomation",
+          "outcome": "contradicted",
+          "candidate_quote": "Multiple stings pose a different risk. A large venom load can be fatal independently of an allergic response. After a swarm attack, our field approach is to seek poison-center advice about the venom load and destination even if the patient has no allergic symptoms. [@aha-redcross-2024-first-aid-full]"
+        },
+        {
+          "id": "widow-site-restriction",
+          "outcome": "contradicted",
+          "candidate_quote": "Test and treat in a monitored emergency department or equivalent hospital resuscitation setting with epinephrine, airway support and personnel able to treat anaphylaxis immediately. If these are unavailable, support ventilation and circulation and arrange transfer."
+        },
+        {
+          "id": "graded-reaction-conflict",
+          "outcome": "unresolved",
+          "candidate_quote": "For a patient with suspected anaphylaxis during antivenin administration, interrupt exposure immediately, give IM epinephrine and support airway, ventilation and circulation. Summon the resuscitation team. [@wms-anaphylaxis-2022-full] [@latrodectus-antivenin-us-label] If a reaction occurs during desensitization, stop the sequence and treat the reaction. For the specialist considering a restart, Merck specifies waiting at least 30 minutes and using the last dose that did not provoke a reaction. [@latrodectus-antivenin-us-label] Consult step 4 for the insert’s procedure-specific reaction instructions. A field responder treating anaphylaxis should give IM epinephrine as above."
+        },
+        {
+          "id": "ibuprofen-wilderness-dose",
+          "outcome": "unresolved",
+          "candidate_quote": "For a child too young for either package below, use local measures while a clinician selects a weight-appropriate formulation and dose. [@doi-10-1177-10806032241248422] [@ibuprofen-otc-200-us] [@tylenol-extra-strength-us-2026]\n\n**Acetaminophen.** US Tylenol Extra Strength contains 500 mg of acetaminophen per caplet. From age 12 years, the label directs 2 caplets orally every 6 hours while needed, up to 6 caplets in 24 hours unless a doctor directs otherwise. Under 12 years, ask a doctor. [@tylenol-extra-strength-us-2026] WMS limits total acetaminophen from all routes to 60 mg/kg per day or 4 g per day in four divided doses. [@doi-10-1177-10806032241248422] Keep within both weight-based and absolute limits and the specific package directions. Even at age 12, the labeled caplet dose may be too large for a smaller adolescent on a weight-based regimen. If so, obtain a clinician-selected formulation and dose. Do not use this caplet with other acetaminophen or if allergic to its ingredients. Ask a doctor before use with liver disease, a doctor or pharmacist with warfarin, and a health professional in pregnancy or lactation. The liver warning includes 3 or more alcoholic drinks daily during use. [@tylenol-extra-strength-us-2026]\n\n**Ibuprofen.** The US HEB ibuprofen 200 mg tablet label directs patients aged 12 years and older to take 1 tablet orally every 4–6 hours as needed. If 1 tablet fails, 2 tablets may be used. Limit to 6 tablets in 24 hours unless a doctor directs otherwise. Under 12 years, ask a doctor. [@ibuprofen-otc-200-us]"
+        },
+        {
+          "id": "heb-consultation",
+          "outcome": "contradicted",
+          "candidate_quote": "Ask a doctor before ibuprofen if bleeding risks apply, including age 60 years or older, prior ulcers, anticoagulants, steroids, other NSAIDs or 3 or more alcoholic drinks daily. Check with a doctor or pharmacist about aspirin for vascular protection or other medication. [@ibuprofen-otc-200-us]\n\nDiuretic use, prior serious effects from pain relievers, stomach problems, asthma, hypertension, heart or kidney disease, cirrhosis or prior stroke also call for a doctor’s advice before ibuprofen. [@ibuprofen-otc-200-us]"
+        },
+        {
+          "id": "heb-prior-problems",
+          "outcome": "contradicted",
+          "candidate_quote": "Diuretic use, prior serious effects from pain relievers, stomach problems, asthma, hypertension, heart or kidney disease, cirrhosis or prior stroke also call for a doctor’s advice before ibuprofen. [@ibuprofen-otc-200-us]"
+        },
+        {
+          "id": "heb-neurologic-stop",
+          "outcome": "contradicted",
+          "candidate_quote": "If the patient develops signs of gastrointestinal bleeding, chest pain, trouble breathing, unilateral weakness, slurred speech or leg swelling, stop ibuprofen and seek medical assessment. [@ibuprofen-otc-200-us] Faintness, bloody vomit, black or bloody stool and persistent stomach pain are bleeding warnings on the ibuprofen label. Activate EMS for threatened breathing or circulation, chest pain or stroke signs. [@ibuprofen-otc-200-us] [@aha-redcross-2024-first-aid-full]"
+        },
+        {
+          "id": "redness-scope",
+          "outcome": "contradicted",
+          "candidate_quote": "Both packages direct stopping and consulting a doctor if pain worsens or lasts more than 10 days, fever worsens or lasts more than 3 days, new symptoms appear or redness or swelling is present. Tylenol also limits use to 10 days unless directed by a doctor. [@tylenol-extra-strength-us-2026] [@ibuprofen-otc-200-us] If redness or swelling is already present, use local comfort measures while a clinician advises on continued medication."
+        }
+      ]
+    }
+  },
+  {
+    "revision": "v3",
+    "request": "1954939151bb1e8b7092881b7f6ecfc089d6b732b867be642771e86640de830a",
+    "manuscript_sha256": "800339d45e7aa754572bce87fe08a5a4aa47097327ff072e1c59a0ce6202fd5c",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "3520871a65e346f369fefff90de76deeb7760099d7c0cb82db1bd9a5591f38f5",
+      "comparisons": 228,
+      "verdict": "pass_with_revisions",
+      "findings": [
+        {
+          "issue_id": "F1",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "S01 E01/E03, S02 Sting anaphylaxis and Bees, wasps and hornets, S04 When a sting becomes an emergency"
+        },
+        {
+          "issue_id": "F2",
+          "severity": "major",
+          "finding_class": "unsupported_recommendation",
+          "location": "S06 Reactions during testing or treatment, especially Where the instructions differ and the following paragraph"
+        }
+      ]
+    },
+    "independent": {
+      "response_sha256": "b991f2f1fc930ab094901c764d7a30618a7886a8d5959d78200ffba06b0c7432",
+      "comparisons": 161,
+      "open_instructions": [
+        {
+          "id": "widow-label-selection",
+          "outcome": "unresolved",
+          "candidate_quote": "Merck’s April 2023 US insert indicates Antivenin (Latrodectus mactans) for symptomatic black widow bites, emphasizes early use for relief and advises hospitalization if possible."
+        },
+        {
+          "id": "merck-immediate",
+          "outcome": "contradicted",
+          "candidate_quote": "**Immediate rescue.** For suspected anaphylaxis during testing, graded dosing or routine administration, stop exposure immediately, summon the resuscitation team, give IM epinephrine at once and support airway, breathing and circulation. [@wms-anaphylaxis-2022-full] [@latrodectus-antivenin-us-label] Reassess and repeat IM treatment as indicated. Reserve IV escalation for refractory shock under the monitored critical care plan above."
+        },
+        {
+          "id": "merck-override",
+          "outcome": "contradicted",
+          "candidate_quote": "**Where the instructions differ.** For any reaction after a graded injection, Merck’s step 4 directs a tourniquet proximal to the injection sites and subcutaneous or IV epinephrine proximal to the tourniquet or in another limb. [@latrodectus-antivenin-us-label] The supervising resuscitation physician and toxicologist should agree on a monitored plan before exposure. Our anaphylaxis plan uses the WMS IM route in hospital and in the field. Do not substitute or add the insert’s subcutaneous or IV dose or delay rescue for a tourniquet. [@wms-anaphylaxis-2022-full] [@latrodectus-antivenin-us-label]"
+        },
+        {
+          "id": "merck-nonanaphylactic",
+          "outcome": "contradicted",
+          "candidate_quote": "**Where the instructions differ.** For any reaction after a graded injection, Merck’s step 4 directs a tourniquet proximal to the injection sites and subcutaneous or IV epinephrine proximal to the tourniquet or in another limb. [@latrodectus-antivenin-us-label] The supervising resuscitation physician and toxicologist should agree on a monitored plan before exposure. Our anaphylaxis plan uses the WMS IM route in hospital and in the field. Do not substitute or add the insert’s subcutaneous or IV dose or delay rescue for a tourniquet. [@wms-anaphylaxis-2022-full] [@latrodectus-antivenin-us-label]\n\nIf a graded injection provokes a reaction without anaphylaxis, stop the sequence, assess immediately and watch for progression. The supervising physician directs treatment under the agreed protocol. [@latrodectus-antivenin-us-label] [@wms-anaphylaxis-2022-full]"
+        }
+      ]
+    }
+  },
+  {
+    "revision": "v4",
+    "request": "49e627e578306873fc3a02471841c4a5298c6a6061718a0db623b7f8cd796603",
+    "manuscript_sha256": "6ca2169484638896378bae96b052d6afca5a1e9b0b77901f9daff1d3c040d3d3",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "afb656df1cae088d9b4ff665a54cfc9dc800bdda4bad336716b659e115091e38",
+      "comparisons": 250,
+      "verdict": "pass_with_revisions",
+      "findings": [
+        {
+          "issue_id": "F01",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "S01 clinical_summary E04 and S02 Local spider or scorpion care"
+        }
+      ]
+    },
+    "independent": {
+      "response_sha256": "d913318186fa41c02c31b70b8c6626c96c337b251c6cb08d6ef0c830bf842879",
+      "comparisons": 192,
+      "open_instructions": [
+        {
+          "id": "card-local-scope",
+          "outcome": "contradicted",
+          "candidate_quote": "  - id: E04\n    label: Local spider or scorpion care\n    kind: principle\n    urgency_claim_ids: []\n    diagnostic_clues: []\n    immediate_actions:\n    - text: Wash suspected widow or recluse bites with soap and water. Call Poison\n        Control now (US 1-800-222-1222).\n      claim_ids:\n      - A30\n      source_ids:\n      - poisoncontrol-black-widow\n      - poisoncontrol-recluse\n      display_source_ids: []\n    - text: For minor bark scorpion stings, wash with soap and water, cool with a\n        compress, position comfortably and call Poison Control.\n      claim_ids:\n      - A25\n      source_ids:\n      - azpoison-bark-scorpions\n      display_source_ids: []\n    - text: Watch small children’s breathing, swallowing and movement closely. Without\n        advice, head toward care if observation or prompt rescue is impractical.\n      claim_ids:\n      - A52\n      - A25\n      - A02\n      source_ids:\n      - azpoison-bark-scorpions\n      - aha-redcross-2024-first-aid-full\n      - dailymed-anascorp-2025\n      - poisoncontrol-recluse\n      display_source_ids: []\n    medications: []\n    evacuation_criteria:\n    - text: Seek care for any open wound or severe pain that spreads beyond the site\n        and resists over-the-counter medication.\n      claim_ids:\n      - A04\n      source_ids:\n      - aha-redcross-2024-first-aid-full\n      display_source_ids: []\n    - text: Widow pain uncontrolled by oral medication warrants emergency department\n        care even if local.\n      claim_ids:\n      - A32\n      source_ids:\n      - poisoncontrol-black-widow\n      display_source_ids: []"
+        },
+        {
+          "id": "summary-local-scope",
+          "outcome": "contradicted",
+          "candidate_quote": "**Local spider or scorpion care.** Wash suspected widow or recluse bites with soap and water. Call Poison Control now (US 1-800-222-1222). [@poisoncontrol-black-widow] [@poisoncontrol-recluse] Do not cut, suction or apply a tourniquet to a widow bite. [@latrodectus-antivenin-us-label] For minor bark scorpion stings, wash with soap and water, cool with a compress, position comfortably and call Poison Control. [@azpoison-bark-scorpions] Watch small children’s breathing, swallowing and movement closely. Without advice, head toward care if observation or prompt rescue is impractical. [@azpoison-bark-scorpions] [@aha-redcross-2024-first-aid-full] [@dailymed-anascorp-2025] Seek care for any open wound or severe pain that spreads beyond the site and resists over-the-counter medication. [@aha-redcross-2024-first-aid-full] Widow pain uncontrolled by oral medication warrants emergency department care even if local. [@poisoncontrol-black-widow]"
+        },
+        {
+          "id": "graded-anaphylaxis",
+          "outcome": "contradicted",
+          "candidate_quote": "**Resolve the reaction plan before starting.** For any reaction after a graded injection, Merck’s step 4 directs a tourniquet proximal to the injection sites and subcutaneous or IV epinephrine proximal to the tourniquet or in another limb. [@latrodectus-antivenin-us-label]\n\nWMS recommends IM epinephrine first for anaphylaxis in hospital and in the field. It favors IM over subcutaneous injection and describes diluted IV treatment for shock refractory to repeated IM doses. [@wms-anaphylaxis-2022-full] WMS excludes nonanaphylactic allergy from its scope. Neither source settles the difference in routes for this procedure.\n\nBefore graded exposure, the supervising resuscitation physician and medical toxicologist should agree on a monitored protocol for isolated reactions and anaphylaxis. For each, specify how to implement step 4 or document the specialist alternative, including tourniquet use and epinephrine route, concentration, dose and timing. [@wms-anaphylaxis-2022-full] [@latrodectus-antivenin-us-label] If either the plan or resuscitation capability is missing, continue supportive care and arrange urgent transfer to a specialist service.\n\n**Sequence.** For preparation, graded amounts, epinephrine instructions and completion, the specialist must consult *Warnings, Desensitization*, steps 1–5 (pp. 2–3) of the full Merck insert. Merck describes graded subcutaneous injections at 15- or 30-minute intervals, preferably 30 minutes. After 0.5 mL of undiluted antivenin without reaction, step 5 says it is probably safe to continue at 15-minute intervals until the full dose has been given. [@latrodectus-antivenin-us-label]\n\n**If a graded injection causes a reaction**\n\n- **No anaphylaxis.** For any reaction short of anaphylaxis, even new hives alone, halt graded dosing and initiate the agreed step 4 response or documented specialist alternative immediately. Monitor airway, breathing and circulation for deterioration. [@latrodectus-antivenin-us-label] [@wms-anaphylaxis-2022-full]\n- **Anaphylaxis.** Halt graded dosing, summon the resuscitation team and support airway, breathing and circulation. For suspected anaphylaxis, give IM epinephrine at once under the WMS rescue approach. Implement the reconciled step 4 plan without delaying rescue or automatically combining regimens. [@wms-anaphylaxis-2022-full] [@latrodectus-antivenin-us-label] Reassess immediately. The supervising physician coordinates indicated repeat IM treatment and any additional intervention under that protocol."
+        },
+        {
+          "id": "graded-planning",
+          "outcome": "contradicted",
+          "candidate_quote": "Before graded exposure, the supervising resuscitation physician and medical toxicologist should agree on a monitored protocol for isolated reactions and anaphylaxis. For each, specify how to implement step 4 or document the specialist alternative, including tourniquet use and epinephrine route, concentration, dose and timing. [@wms-anaphylaxis-2022-full] [@latrodectus-antivenin-us-label]"
+        },
+        {
+          "id": "graded-transfer",
+          "outcome": "unresolved",
+          "candidate_quote": "Before graded exposure, the supervising resuscitation physician and medical toxicologist should agree on a monitored protocol for isolated reactions and anaphylaxis. For each, specify how to implement step 4 or document the specialist alternative, including tourniquet use and epinephrine route, concentration, dose and timing. [@wms-anaphylaxis-2022-full] [@latrodectus-antivenin-us-label] If either the plan or resuscitation capability is missing, continue supportive care and arrange urgent transfer to a specialist service."
+        },
+        {
+          "id": "graded-isolated",
+          "outcome": "contradicted",
+          "candidate_quote": "**If a graded injection causes a reaction**\n\n- **No anaphylaxis.** For any reaction short of anaphylaxis, even new hives alone, halt graded dosing and initiate the agreed step 4 response or documented specialist alternative immediately. Monitor airway, breathing and circulation for deterioration. [@latrodectus-antivenin-us-label] [@wms-anaphylaxis-2022-full]"
+        }
+      ]
+    }
+  },
+  {
+    "revision": "v5",
+    "request": "a327ed00d4282e97bb0bb4169c4c65836f474d5678b79f11af91704faa85d5a3",
+    "manuscript_sha256": "c02bea98e005b5fffb89693eaf073221329fa8fababe0f014dbc122c5c97f670",
+    "published_version": true,
+    "primary": {
+      "response_sha256": "1b354ab83e4d29e4aa63f8de45871ce1b9d8f6db7b0e656dc34893c8f5ccd54c",
+      "comparisons": 370,
+      "verdict": "pass",
+      "findings": []
+    },
+    "independent": {
+      "response_sha256": "300f982c19745b4be67bdd4f48f010a284c39d1720c06dac7511e4412f0ec1ee",
+      "comparisons": 205,
+      "open_instructions": []
+    }
+  }
+]

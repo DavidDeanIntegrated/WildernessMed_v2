@@ -821,6 +821,285 @@
       "knowledge/published/thermoregulation/verification.json": "fdd6de1b43305424ebe155b71bf7d0907fd9eff3af3c8cee69a9a3dc01045e87"
     }
   },
+  "tox-arthropods": {
+    "status": "needs_physician_review",
+    "manuscript_sha256": "c02bea98e005b5fffb89693eaf073221329fa8fababe0f014dbc122c5c97f670",
+    "request": "a327ed00d4282e97bb0bb4169c4c65836f474d5678b79f11af91704faa85d5a3",
+    "reading": "e4e25109549ffa1d04eb149fe1ae808bd1920274d5147dc007b38d4cf0bffc92",
+    "packet_sha256": "8e65d6b70de7d71108019d9556e29b643ddce195904831c91b0f5e2f67f51e16",
+    "comparisons_sha256": "b03c6e4f5a38da0b457ac2122209aea3e8ff1414a6ad5c1877507dc91f484bfd",
+    "eligibility_sha256": "24bfa28dba14a887b727741813fe0a14e771ade99f884d7ac6927585458f7d97",
+    "whole_chapter_comparisons": 370,
+    "independent_comparisons": 205,
+    "workflow": "codex-clinical-review-v3",
+    "physician_questions": [
+      {
+        "question": "How should the service apply the first-aid repeat condition when the announced arrival lies within the stated range?",
+        "decision_owner": "Service medical director or on-line medical control",
+        "interim_action_quote": "Continue support and evacuation. Even if contact fails or EMS is close, give indicated protocol doses without delay."
+      },
+      {
+        "question": "After full response, is the risk of this evacuation greater than staying with competent observation and rescue capability?",
+        "decision_owner": "Responsible field clinician with medical control",
+        "interim_action_quote": "WMS generally advises evacuation after field treatment."
+      },
+      {
+        "question": "Do distance and pediatric rescue capacity favor travel now despite isolated pain?",
+        "decision_owner": "Poison Control and the receiving clinician",
+        "interim_action_quote": "Watch the child’s breathing, swallowing and movement. If advice is unreachable and close observation or prompt rescue is impractical, we favor moving toward care."
+      },
+      {
+        "question": "Do these equivocal signs warrant immediate Anascorp?",
+        "decision_owner": "Emergency clinician and poison specialist",
+        "interim_action_quote": "If signs are equivocal, the emergency clinician and poison specialist judge their importance while supportive care continues."
+      },
+      {
+        "question": "Does persistent emesis warrant another vial after reassessing other toxicity and hypersensitivity signs?",
+        "decision_owner": "Emergency physician and medical toxicologist",
+        "interim_action_quote": "If vomiting persists, we would check respiratory and motor findings with toxicology before attributing it to uncontrolled envenomation."
+      },
+      {
+        "question": "Can infusion safely resume after isolated hives with no progression?",
+        "decision_owner": "Emergency physician and toxicologist",
+        "interim_action_quote": "For a suspected allergic reaction short of anaphylaxis, we would pause exposure, assess immediately and keep rescue treatment ready."
+      },
+      {
+        "question": "Is this product appropriate for likely L. hesperus or uncertain species in this patient?",
+        "decision_owner": "Emergency physician and medical toxicologist",
+        "interim_action_quote": "Continue emergency care and symptom control without waiting for identification."
+      },
+      {
+        "question": "Given age, severity, response and horse-serum risk, does early antivenin offer more benefit than continued symptom control?",
+        "decision_owner": "Emergency physician and medical toxicologist",
+        "interim_action_quote": "Maintain supportive care as pharmacy verifies the exact product, stock, storage and lot expiry."
+      },
+      {
+        "question": "Does lifesaving need justify further exposure after a strongly positive test, and with what safeguards?",
+        "decision_owner": "Treating physician and medical toxicologist",
+        "interim_action_quote": "Continue supportive treatment while the physician and toxicologist decide whether the need is lifesaving and how to proceed safely."
+      },
+      {
+        "question": "After isolated generalized hives outside graded dosing, can testing or treatment safely proceed?",
+        "decision_owner": "Supervising physician and toxicologist",
+        "interim_action_quote": "For new generalized hives alone during testing or routine therapy, we would halt further exposure, assess immediately for anaphylaxis and watch for progression."
+      },
+      {
+        "question": "For graded-dose anaphylaxis, which immediate route, tourniquet decision, patient-specific preparation and escalation sequence should be agreed before starting?",
+        "decision_owner": "Supervising resuscitation physician and medical toxicologist with pharmacy",
+        "interim_action_quote": "If a plan is lacking, resolve it immediately on site while continuing symptom control and respiratory support. Arrange urgent transfer with support if safe treatment cannot be provided in time."
+      },
+      {
+        "question": "Is any further exposure defensible after a first-step reaction, and if so how?",
+        "decision_owner": "Supervising physician and medical toxicologist",
+        "interim_action_quote": "Maintain support and obtain a specialist plan before further exposure."
+      },
+      {
+        "question": "Is a second whole vial warranted, and when and by which route?",
+        "decision_owner": "Emergency physician and medical toxicologist",
+        "interim_action_quote": "Continue symptom control and respiratory support meanwhile."
+      },
+      {
+        "question": "Does wound depth or infection risk justify antibiotics or surgical review now?",
+        "decision_owner": "Examining clinician",
+        "interim_action_quote": "Arrange medical assessment for an open or worsening wound even if pain is mild."
+      },
+      {
+        "question": "Is rectal analgesia appropriate and what preparation and dose fit the patient and prior exposure?",
+        "decision_owner": "Treating clinician under the service protocol",
+        "interim_action_quote": "If the patient cannot take oral medication safely, protect the airway and withhold oral drugs. Use local measures while the treating clinician determines whether another route is needed."
+      },
+      {
+        "question": "Does this pre-existing redness or swelling warrant continued withholding of the specific product?",
+        "decision_owner": "Treating physician",
+        "interim_action_quote": "If the relevant finding is present at baseline, we would use local measures while seeking medical advice before starting or resuming the drug."
+      },
+      {
+        "question": "Which formulation and dose fit the adolescent’s weight and total exposure?",
+        "decision_owner": "Treating clinician",
+        "interim_action_quote": "Use local measures while the clinician selects an appropriate dose and formulation."
+      },
+      {
+        "question": "Which dose, interval and daily cap fit this patient when weight or the applicable schedule is uncertain?",
+        "decision_owner": "Treating physician",
+        "interim_action_quote": "If weight, formulation or timing makes a dose uncertain, we would defer that dose and use local measures until the treating physician can select the preparation, dose, interval and daily limit."
+      },
+      {
+        "decision_owner": "Field clinician and service medical control",
+        "interim_action_quote": "EMS delay sets no single cutoff or dosing interval. Follow protocol. Seek\n        direction if unsure while continuing support. Never delay indicated doses.",
+        "question": "Which repeat timing applies if the EMS estimate falls within the range and protocol interpretation is uncertain?"
+      },
+      {
+        "decision_owner": "Field clinician and service medical control",
+        "interim_action_quote": "Follow protocol. Seek direction if unsure while continuing support. Never delay indicated doses.",
+        "question": "Which protocol governs if response is partial or the EMS arrival estimate is ambiguous?"
+      },
+      {
+        "decision_owner": "Field clinician and service medical control",
+        "interim_action_quote": "Follow protocol. Seek direction if unsure while continuing support. Never delay indicated doses.",
+        "question": "Which repeat timing applies if the EMS estimate falls within the range and protocol interpretation is uncertain?"
+      },
+      {
+        "decision_owner": "Field clinician and service medical control",
+        "interim_action_quote": "Continue support and evacuation. Even if contact fails or EMS is close, give indicated protocol doses without delay.",
+        "question": "How should an ambiguous arrival estimate be handled for this team and patient?"
+      },
+      {
+        "decision_owner": "Critical care physician",
+        "interim_action_quote": "If ventilation is inadequate, assist it now and request advanced airway care. Without advanced monitoring or expertise, we would continue indicated IM doses and available respiratory and circulatory support during urgent evacuation to critical care.",
+        "question": "What monitored IV preparation and titration are appropriate for this patient, particularly a small child?"
+      },
+      {
+        "decision_owner": "Field clinician and service medical control",
+        "interim_action_quote": "Generally evacuate after treatment, weighing risks and resources. Ideally observe where epinephrine, airway care and shock treatment are available.",
+        "question": "Can this team safely observe during a hazardous evacuation delay under its own protocol?"
+      },
+      {
+        "decision_owner": "Receiving clinician with Poison Control",
+        "interim_action_quote": "Watch the child’s breathing, swallowing and movement. If advice is unreachable and close observation or prompt rescue is impractical, we favor moving toward care.",
+        "question": "Does a child with isolated pain need facility assessment given observation and travel constraints?"
+      },
+      {
+        "decision_owner": "Emergency clinician and poison specialist",
+        "interim_action_quote": "Pain alone generally calls for local care and poison triage. If signs are equivocal, the emergency clinician and poison specialist judge their importance while supportive care continues.",
+        "question": "Do isolated pain or equivocal findings amount to clinically important toxicity in this patient?"
+      },
+      {
+        "decision_owner": "Emergency physician with toxicology",
+        "interim_action_quote": "If vomiting persists, we would check respiratory and motor findings with toxicology before attributing it to uncontrolled envenomation.",
+        "question": "Does persistent vomiting indicate continuing venom effect, an adverse event or another cause?"
+      },
+      {
+        "decision_owner": "Emergency physician and medical toxicologist",
+        "interim_action_quote": "For a suspected allergic reaction short of anaphylaxis, we would pause exposure, assess immediately and keep rescue treatment ready.",
+        "question": "After isolated hives resolve, can infusion safely continue and is it still indicated?"
+      },
+      {
+        "decision_owner": "Treating physician",
+        "interim_action_quote": "With incomplete records or a booster exactly at that boundary, continue wound care and contact the treating clinician to determine prophylaxis.",
+        "question": "Do the wound and verified immunization dates require prophylaxis?"
+      },
+      {
+        "decision_owner": "Emergency physician and medical toxicologist",
+        "interim_action_quote": "Continue emergency care and symptom control without waiting for identification.",
+        "question": "Does this product have a justified role for the suspected species?"
+      },
+      {
+        "decision_owner": "Emergency physician and medical toxicologist",
+        "interim_action_quote": "Maintain supportive care as pharmacy verifies the exact product, stock, storage and lot expiry.",
+        "question": "How should the endpoints of the deferral language be applied to this patient?"
+      },
+      {
+        "decision_owner": "Emergency physician and medical toxicologist",
+        "interim_action_quote": "Maintain supportive care as pharmacy verifies the exact product, stock, storage and lot expiry.",
+        "question": "Does expected benefit from early antivenin outweigh horse-serum risk despite effective symptom control?"
+      },
+      {
+        "decision_owner": "Emergency physician and medical toxicologist",
+        "interim_action_quote": "Maintain supportive care as pharmacy verifies the exact product, stock, storage and lot expiry.",
+        "question": "At this age and severity, does progression risk warrant early antivenin or continued observation?"
+      },
+      {
+        "decision_owner": "Medical control and medical toxicology",
+        "interim_action_quote": "If monitoring, expertise, epinephrine or airway support is missing, stabilize with available resources and arrange immediate transfer for a patient needing antivenin.",
+        "question": "Is earlier treatment outside the ED justified and is the team equipped to manage anaphylaxis?"
+      },
+      {
+        "decision_owner": "Emergency physician and medical toxicologist",
+        "interim_action_quote": "Continue supportive treatment while the physician and toxicologist decide whether the need is lifesaving and how to proceed safely.",
+        "question": "Is treatment lifesaving and can it proceed safely after a strong positive result?"
+      },
+      {
+        "decision_owner": "Emergency physician and medical toxicologist",
+        "interim_action_quote": "For new generalized hives alone during testing or routine therapy, we would halt further exposure, assess immediately for anaphylaxis and watch for progression.",
+        "question": "Can testing or routine treatment safely proceed after generalized hives without anaphylaxis?"
+      },
+      {
+        "decision_owner": "Supervising physician with medical toxicology and pharmacy",
+        "interim_action_quote": "We would have the supervising physician settle patient-specific preparation and dosing with toxicology and pharmacy before graded exposure.",
+        "question": "What patient-specific dosing, preparation, rate and monitoring are needed if step 4 is invoked?"
+      },
+      {
+        "decision_owner": "Supervising resuscitation physician and medical toxicologist",
+        "interim_action_quote": "We advise the supervising resuscitation physician and medical toxicologist to agree before exposure on one immediate rescue sequence for each presentation.",
+        "question": "Which immediate anaphylaxis rescue sequence can safely be implemented for this graded procedure?"
+      },
+      {
+        "decision_owner": "Supervising resuscitation physician and medical toxicologist",
+        "interim_action_quote": "Specify tourniquet use, epinephrine route, concentration, dose and timing for this patient, including progression after an initial dose.",
+        "question": "How should the team handle the tourniquet, initial route, dosing and progression without duplicating treatment?"
+      },
+      {
+        "decision_owner": "Supervising resuscitation physician and medical toxicologist",
+        "interim_action_quote": "If a plan is lacking, resolve it immediately on site while continuing symptom control and respiratory support. Arrange urgent transfer with support if safe treatment cannot be provided in time.",
+        "question": "Can safe treatment and rescue be made available locally in time?"
+      },
+      {
+        "decision_owner": "Supervising resuscitation physician and medical toxicologist",
+        "interim_action_quote": "For anaphylaxis at presentation, give epinephrine immediately by the preselected route. For progression to anaphylaxis after step 4 treatment, start the agreed escalation sequence at once, accounting for the dose and time already given.",
+        "question": "How should the team implement its immediate rescue sequence as symptoms change after the first dose?"
+      },
+      {
+        "decision_owner": "Supervising resuscitation physician and medical toxicologist",
+        "interim_action_quote": "Stop graded dosing, summon the resuscitation team and support airway, breathing and circulation. For anaphylaxis at presentation, give epinephrine immediately by the preselected route. For progression to anaphylaxis after step 4 treatment, start the agreed escalation sequence at once, accounting for the dose and time already given.",
+        "question": "Which immediate sequence applies at onset and after progression despite a step 4 dose?"
+      },
+      {
+        "decision_owner": "Supervising resuscitation physician and medical toxicologist",
+        "interim_action_quote": "Maintain support and obtain a specialist plan before further exposure.",
+        "question": "After reaction to the first injection, is further exposure justified and how could it be attempted?"
+      },
+      {
+        "decision_owner": "Emergency physician and medical toxicologist",
+        "interim_action_quote": "Continue symptom control and respiratory support meanwhile.",
+        "question": "Is a second vial appropriate after this response, at what time and by which route?"
+      },
+      {
+        "decision_owner": "Examining clinician",
+        "interim_action_quote": "Wash a suspected bite with soap and water and contact Poison Control promptly. There is no specific US antidote for recluse venom. Apply a fresh nonstick dressing and check tetanus protection.",
+        "question": "Does this wound need antibiotic prevention, infection treatment or surgical assessment?"
+      },
+      {
+        "decision_owner": "Treating physician",
+        "interim_action_quote": "If the patient cannot take oral medication safely, protect the airway and withhold oral drugs. Use local measures while the treating clinician determines whether another route is needed.",
+        "question": "Is any nonoral analgesia indicated given swallowing and airway status?"
+      },
+      {
+        "decision_owner": "Treating physician",
+        "interim_action_quote": "Use local measures while the treating clinician determines whether another route is needed.",
+        "question": "Which rectal preparation and dose, if any, fit the protocol and prior total exposure?"
+      },
+      {
+        "decision_owner": "Treating physician",
+        "interim_action_quote": "If the relevant finding is present at baseline, we would use local measures while seeking medical advice before starting or resuming the drug.",
+        "question": "Does baseline redness or swelling warrant avoiding or resuming this particular product?"
+      },
+      {
+        "decision_owner": "Treating physician",
+        "interim_action_quote": "Use local measures while the clinician selects an appropriate dose and formulation.",
+        "question": "Which preparation and dose respect the patient’s weight, previous doses and daily ceiling?"
+      },
+      {
+        "decision_owner": "Treating physician",
+        "interim_action_quote": "If weight, formulation or timing makes a dose uncertain, we would defer that dose and use local measures until the treating physician can select the preparation, dose, interval and daily limit.",
+        "question": "Which regimen should be selected where the product and wilderness directions diverge?"
+      },
+      {
+        "decision_owner": "Treating physician",
+        "interim_action_quote": "If weight, formulation or timing makes a dose uncertain, we would defer that dose and use local measures until the treating physician can select the preparation, dose, interval and daily limit.",
+        "question": "Which schedule applies if this adult’s four-hour repeat is uncertain?"
+      },
+      {
+        "decision_owner": "Treating physician",
+        "interim_action_quote": "If weight, formulation or timing makes a dose uncertain, we would defer that dose and use local measures until the treating physician can select the preparation, dose, interval and daily limit.",
+        "question": "What weight-appropriate dose, formulation and interval should be used after an inadequate first dose?"
+      },
+      {
+        "decision_owner": "Treating physician",
+        "interim_action_quote": "If weight, formulation or timing makes a dose uncertain, we would defer that dose and use local measures until the treating physician can select the preparation, dose, interval and daily limit.",
+        "question": "What product, dose, timing and daily limit fit the intended regimen?"
+      }
+    ]
+  },
   "tox-pit-viper": {
     "status": "original_publication",
     "manuscript_sha256": "caf728d704e66cfae12b3952c604b5e156de2f3fcd7d16b349c4159a7c4f5bff",

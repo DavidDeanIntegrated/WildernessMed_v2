@@ -1,0 +1,21 @@
+{
+  "cost_usd": 0,
+  "criteria_evaluation": null,
+  "critical_errors": [],
+  "deterministic_overrides": [],
+  "guideline_currency_verified": true,
+  "issues": [],
+  "major_errors": [],
+  "minor_errors": [],
+  "model": "session reviewer",
+  "numeric_claims_verified": true,
+  "provider": "codex-session",
+  "publication_allowed": false,
+  "references_verified": true,
+  "request": "a327ed00d4282e97bb0bb4169c4c65836f474d5678b79f11af91704faa85d5a3",
+  "response_sha256": "1b354ab83e4d29e4aa63f8de45871ce1b9d8f6db7b0e656dc34893c8f5ccd54c",
+  "reviewer": "70a45b6f3454453eaed6784437e1bb48",
+  "topic_id": "tox-arthropods",
+  "verdict": "pass",
+  "verification_matrix": null
+}

@@ -1,0 +1,3681 @@
+{
+  "topic_id": "tox-arthropods",
+  "generated_at": "2026-12-15T00:00:00-07:00",
+  "evidence_through": "2026-12-12",
+  "sources": [
+    {
+      "source_id": "aha-redcross-2024-first-aid-full",
+      "type": "AHA and Red Cross first aid guideline",
+      "evidence_tier": 2,
+      "note": "2024 American Heart Association and American Red Cross Guidelines for First Aid (accessed 2026-12-10)"
+    },
+    {
+      "source_id": "wms-anaphylaxis-2022-full",
+      "type": "Wilderness Medical Society anaphylaxis guideline, 2022",
+      "evidence_tier": 1,
+      "note": "Wilderness Medical Society Clinical Practice Guidelines on Anaphylaxis"
+    },
+    {
+      "source_id": "dailymed-anascorp-2025",
+      "type": "US prescribing information, Anascorp (Highlights revised August 2022, listing revised July 2025)",
+      "evidence_tier": 2,
+      "note": "Current US prescribing information, Anascorp (equine scorpion immune F(ab′)2) (accessed 2026-12-10)"
+    },
+    {
+      "source_id": "azpoison-bark-scorpions",
+      "type": "Arizona Poison and Drug Information Center",
+      "evidence_tier": 2,
+      "note": "Arizona Poison and Drug Information Center: scorpions (accessed 2026-12-10)"
+    },
+    {
+      "source_id": "poisoncontrol-black-widow",
+      "type": "National Capital Poison Center",
+      "evidence_tier": 2,
+      "note": "National Capital Poison Center: black widow bites (accessed 2026-12-10)"
+    },
+    {
+      "source_id": "latrodectus-antivenin-us-label",
+      "type": "Merck US prescribing information, Antivenin (Latrodectus mactans), revised April 2023",
+      "evidence_tier": 2,
+      "note": "latrodectus antivenin us label, DailyMed US prescribing information (accessed 2026-12-12)"
+    },
+    {
+      "source_id": "poisoncontrol-recluse",
+      "type": "National Capital Poison Center",
+      "evidence_tier": 2,
+      "note": "National Capital Poison Center: brown recluse bites (accessed 2026-12-10)"
+    },
+    {
+      "source_id": "doi-10-1177-10806032241248422",
+      "type": "Wilderness Medical Society Clinical Practice Guidelines for the Treatment of Acute Pain in Austere Environments, 2024 Update",
+      "evidence_tier": 2,
+      "note": "Wilderness Medical Society Clinical Practice Guidelines for the Treatment of Acute Pain in Austere Environments: 2024 Update"
+    },
+    {
+      "source_id": "ibuprofen-otc-200-us",
+      "type": "US Drug Facts, HEB ibuprofen 200 mg coated tablets",
+      "evidence_tier": 2,
+      "note": "US OTC ibuprofen 200 mg tablet, DailyMed product label (accessed 2026-12-10)"
+    },
+    {
+      "source_id": "tylenol-extra-strength-us-2026",
+      "type": "US OTC Drug Facts, Tylenol Extra Strength caplets",
+      "evidence_tier": 2,
+      "note": "US OTC Tylenol Extra Strength 500 mg caplet label, July 2026 (accessed 2026-12-10)"
+    }
+  ],
+  "claims": [
+    {
+      "id": "A01",
+      "category": "treatment",
+      "claim": "Give intramuscular (IM) epinephrine now. Call emergency medical services (EMS). Assist self-injection with the patient’s autoinjector as needed.",
+      "source_ids": [
+        "aha-redcross-2024-first-aid-full",
+        "wms-anaphylaxis-2022-full"
+      ],
+      "evidence_strength": "Bee and Wasp Stings 1–3, e544. Anaphylaxis 1–3, e538. WMS pp. 79–80, General Considerations and Epinephrine",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "aha-redcross-2024-first-aid-full",
+        "wms-anaphylaxis-2022-full"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "A02",
+      "category": "evacuation",
+      "claim": "Call EMS now for systemic symptoms such as breathing difficulty, rigidity, dizziness or confusion. This includes fever or chills after a suspected recluse bite.",
+      "source_ids": [
+        "aha-redcross-2024-first-aid-full",
+        "poisoncontrol-recluse"
+      ],
+      "evidence_strength": "AHA/Red Cross Spider and Scorpion Envenomation 1 e551 (Class 1 C-EO), Positioning 2 e528. NCPC recluse, What does a brown recluse spider bite look like? supplies fever and chills as systemic examples.",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "A03",
+      "category": "treatment",
+      "claim": "Pluck or scrape skin stingers promptly, avoiding sac pressure if feasible. Washing with soap and water is reasonable.",
+      "source_ids": [
+        "aha-redcross-2024-first-aid-full",
+        "wms-anaphylaxis-2022-full"
+      ],
+      "evidence_strength": "Bee and Wasp Stings 5 and 8, e544 (2a), supportive text 5. WMS General Considerations and Decontamination p. 79",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "aha-redcross-2024-first-aid-full",
+        "wms-anaphylaxis-2022-full"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "A04",
+      "category": "evacuation",
+      "claim": "Seek medical care for any open wound or severe pain that spreads beyond the site and resists over-the-counter medication.",
+      "source_ids": [
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "evidence_strength": "Spider and Scorpion Envenomation 1–2, e551 (Class 1, C-EO)",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "A05",
+      "category": "diagnosis",
+      "claim": "Bark scorpion stings can cause immediate pain with little swelling. Numbness and tingling may spread. Small children are at greatest risk of severe reactions, including jerking limbs or roving eyes.",
+      "source_ids": [
+        "azpoison-bark-scorpions",
+        "dailymed-anascorp-2025"
+      ],
+      "evidence_strength": "Signs & Symptoms. Anascorp §2, clinically important signs",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "A06",
+      "category": "treatment",
+      "claim": "The US label indicates Anascorp for clinical signs of scorpion envenomation. Start as soon as possible when clinically important signs develop. Examples include loss of muscle control, roving or abnormal eye movements, slurred speech, respiratory distress, excessive salivation, frothing or vomiting. Use IV only.",
+      "source_ids": [
+        "dailymed-anascorp-2025"
+      ],
+      "evidence_strength": "US prescribing information §§1–2, indication and treatment trigger",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false,
+      "label_native": "indication"
+    },
+    {
+      "id": "A07",
+      "category": "treatment",
+      "claim": "For children and adults, infuse 3 vials together IV over 10 minutes. If further treatment is needed, give 1 vial IV at a time over 10 minutes at intervals of 30–60 minutes. The label specifies no fixed cumulative maximum.",
+      "source_ids": [
+        "dailymed-anascorp-2025"
+      ],
+      "evidence_strength": "§2, Initial Dose and Additional Dosing. §8.4, Pediatric Use",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false,
+      "label_native": "regimen"
+    },
+    {
+      "id": "A08",
+      "category": "treatment",
+      "claim": "Reconstitute each vial with 5 mL of sterile normal saline, swirling gently and continuously. Combine the initial vials promptly. Dilute the combined dose, or each additional vial, with sterile normal saline to 50 mL total.",
+      "source_ids": [
+        "dailymed-anascorp-2025"
+      ],
+      "evidence_strength": "§2, Initial Dose and Additional Dosing",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false,
+      "label_native": "regimen"
+    },
+    {
+      "id": "A09",
+      "category": "treatment",
+      "claim": "Monitor closely during and up to 60 minutes after completion of each infusion for resolution of clinically important signs.",
+      "source_ids": [
+        "dailymed-anascorp-2025"
+      ],
+      "evidence_strength": "Anascorp §2, Initial Dose and Additional Dosing, monitoring after each dose",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false,
+      "label_native": "safety"
+    },
+    {
+      "id": "A10",
+      "category": "diagnosis",
+      "claim": "Widow bites usually hurt immediately. Cramping can spread from the bite to the back, chest or abdomen in waves, with sweating, hypertension, nausea or vomiting.",
+      "source_ids": [
+        "poisoncontrol-black-widow"
+      ],
+      "evidence_strength": "What are the symptoms of a black widow spider bite?",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "A11",
+      "category": "diagnosis",
+      "claim": "A recluse bite may go unnoticed. Over days the site may blister, darken and ulcerate. Infection, other bites and vascular disease can resemble it.",
+      "source_ids": [
+        "poisoncontrol-recluse"
+      ],
+      "evidence_strength": "What does a brown recluse spider bite look like?",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "A12",
+      "category": "treatment",
+      "claim": "For manual IM epinephrine (1 mg/mL), give adults 0.3–0.5 mg and children 0.01 mg/kg up to the adult dose per injection. Prefer the anterolateral thigh. If inaccessible, the deltoid is acceptable.",
+      "source_ids": [
+        "wms-anaphylaxis-2022-full"
+      ],
+      "evidence_strength": "Routes of Administration pp. 80–81 (1B), Table 7 and pediatric footnote p. 82, Dosage pp. 81–83. Dosage p. 81 (1 mg/mL IM solution)",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-anaphylaxis-2022-full"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "A13",
+      "category": "treatment",
+      "claim": "There is no absolute contraindication to epinephrine in anaphylaxis. Antihistamines may relieve itching and hives but cannot reverse shock or airway obstruction. Never delay epinephrine for an adjunct.",
+      "source_ids": [
+        "wms-anaphylaxis-2022-full"
+      ],
+      "evidence_strength": "Complications pp. 84–85 (1C), Antihistamines p. 85, Epinephrine p. 80 (1A)",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-anaphylaxis-2022-full"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "A14",
+      "category": "treatment",
+      "claim": "Arrange follow-up for delayed allergy or serum sickness. Advise immediate contact with a physician or emergency department for rash, itching, fever, muscle or joint pain, swollen nodes or malaise up to 14 days after hospital discharge. Treat delayed reactions as indicated.",
+      "source_ids": [
+        "dailymed-anascorp-2025"
+      ],
+      "evidence_strength": "§5.2 and §17, Patient Counseling Information",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false,
+      "label_native": "safety"
+    },
+    {
+      "id": "A15",
+      "category": "diagnosis",
+      "claim": "After known or highly probable allergen exposure, sudden hypotension or respiratory compromise (stridor, labored breathing) suggests anaphylaxis even without rash.",
+      "source_ids": [
+        "wms-anaphylaxis-2022-full"
+      ],
+      "evidence_strength": "Clinical Manifestations pp. 78–79, World Allergy Organization criterion 2 as summarized by WMS. See also signs and symptoms pp. 78–79.",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "A16",
+      "category": "treatment",
+      "claim": "The Wilderness Medical Society (2022) permits repeat IM epinephrine every 5–15 minutes for inadequate response or hours later for recurrent anaphylaxis.",
+      "source_ids": [
+        "wms-anaphylaxis-2022-full"
+      ],
+      "evidence_strength": "Table 7 including footnote and Dosage p. 83 (1B)",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-anaphylaxis-2022-full"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "A17",
+      "category": "evacuation",
+      "claim": "Generally evacuate after treatment, weighing risks and resources. Ideally observe where epinephrine, airway care and shock treatment are available.",
+      "source_ids": [
+        "wms-anaphylaxis-2022-full"
+      ],
+      "evidence_strength": "WMS 2022 Field Protocols p. 86 (2C), Post-treatment Observation Period pp. 86–87 (ideal setting in text, risk-based observation 1C)",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-anaphylaxis-2022-full"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "A18",
+      "category": "evacuation",
+      "claim": "A trained medical professional should evaluate an eye sting. A sting to the globe itself can threaten sight and may need immediate attention.",
+      "source_ids": [
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "evidence_strength": "Bee and Wasp Stings 4 (Class 1, C-EO), e544, with supportive text 4",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "A19",
+      "category": "treatment",
+      "claim": "An over-the-counter oral antihistamine or topical corticosteroid may relieve local itching. For local pain, consider ice, a cold pack, acetaminophen or a nonsteroidal anti-inflammatory drug.",
+      "source_ids": [
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "evidence_strength": "Bee and Wasp Stings 6–7 (2a, C-EO), 9–10 (2b, C-EO), supportive text 6–10, e544–545",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "A20",
+      "category": "treatment",
+      "claim": "The American Heart Association and Red Cross (2024) say first aid providers may consider a repeat for no response if EMS arrival will exceed 5–10 minutes.",
+      "source_ids": [
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "evidence_strength": "First Aid for Anaphylaxis 4 (2b, B-NR), e538–539. Major Concepts, e524",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "A21",
+      "category": "treatment",
+      "claim": "Give oxygen if available for hypoxia in refractory anaphylaxis. For hypotension after IM epinephrine, clinicians may give intravenous (IV) crystalloid with additional IM doses. Persistent shock or hypoxia requires critical care.",
+      "source_ids": [
+        "wms-anaphylaxis-2022-full"
+      ],
+      "evidence_strength": "WMS Routes of Administration, pp. 80–81, Complications, pp. 84–85 and Refractory Anaphylaxis, p. 86 (1C)",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-anaphylaxis-2022-full"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "A22",
+      "category": "evacuation",
+      "claim": "After successful treatment, 1 hour of observation may suffice for a nonsevere reaction with prompt response and low risk of recurrence.",
+      "source_ids": [
+        "wms-anaphylaxis-2022-full"
+      ],
+      "evidence_strength": "Post-treatment Observation Period pp. 86–87, WMS recommendation (2B)",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-anaphylaxis-2022-full"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "A23",
+      "category": "evacuation",
+      "claim": "Severe presentation, significant comorbidity or multiple epinephrine doses may warrant at least 6 hours of observation. Cardiovascular compromise with hypotension may warrant 12–24 hours.",
+      "source_ids": [
+        "wms-anaphylaxis-2022-full"
+      ],
+      "evidence_strength": "Post-treatment Observation Period p. 87, WMS recommendation (2B)",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-anaphylaxis-2022-full"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "A24",
+      "category": "prevention",
+      "claim": "Before discharge, prescribe epinephrine and advise allergy evaluation for testing and possible immunotherapy. Venom immunotherapy should be considered after Hymenoptera anaphylaxis.",
+      "source_ids": [
+        "wms-anaphylaxis-2022-full"
+      ],
+      "evidence_strength": "Post-treatment Observation Period (1C) and Prevention (1B), p. 87",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-anaphylaxis-2022-full"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "A25",
+      "category": "treatment",
+      "claim": "For a bark scorpion sting, call Poison Control, wash with soap and water, apply a cool compress and position the limb comfortably.",
+      "source_ids": [
+        "azpoison-bark-scorpions"
+      ],
+      "evidence_strength": "First Aid, Arizona Poison and Drug Information Center",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "azpoison-bark-scorpions"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "A26",
+      "category": "treatment",
+      "claim": "For local scorpion pain, ice, over-the-counter acetaminophen or a nonsteroidal anti-inflammatory drug can help. Topical lidocaine is an option on intact skin.",
+      "source_ids": [
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "evidence_strength": "Spider and Scorpion Envenomation 3–5, e551 (2a, C-LD), supportive text 3–5",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "A27",
+      "category": "treatment",
+      "claim": "Anascorp has no labeled contraindications. Give in pregnancy only if clearly needed and use caution during lactation. Check for horse-protein allergy and prior exposure to scorpion or equine antivenoms or equine antitoxins because of hypersensitivity risk.",
+      "source_ids": [
+        "dailymed-anascorp-2025"
+      ],
+      "evidence_strength": "Highlights, Warnings and Precautions, full §§4, 5.1, 8.1–8.2",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false,
+      "label_native": "safety"
+    },
+    {
+      "id": "A28",
+      "category": "treatment",
+      "claim": "Monitor for hypersensitivity during every infusion. The label recommends readiness for IV therapy with epinephrine, corticosteroids and diphenhydramine.",
+      "source_ids": [
+        "dailymed-anascorp-2025"
+      ],
+      "evidence_strength": "Highlights, Warnings and Precautions. §5.1, Hypersensitivity Reactions",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false,
+      "label_native": "safety"
+    },
+    {
+      "id": "A29",
+      "category": "prognosis",
+      "claim": "The poison center describes cramping beginning 15–60 minutes after a widow bite and usual recovery within 24–48 hours, though symptoms can persist for days.",
+      "source_ids": [
+        "poisoncontrol-black-widow"
+      ],
+      "evidence_strength": "What are the symptoms of a black widow spider bite?",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "A30",
+      "category": "treatment",
+      "claim": "For suspected widow or recluse bites, wash with soap and water and call Poison Control now (US 1-800-222-1222).",
+      "source_ids": [
+        "poisoncontrol-black-widow",
+        "poisoncontrol-recluse"
+      ],
+      "evidence_strength": "NCPC widow: What to do / How are bites treated? NCPC recluse: What to do if you are bitten",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "poisoncontrol-black-widow",
+        "poisoncontrol-recluse"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "A31",
+      "category": "prevention",
+      "claim": "Check tetanus protection after a widow bite. If there has been no booster in the previous 5 years, the National Capital Poison Center advises contacting a physician or urgent care.",
+      "source_ids": [
+        "poisoncontrol-black-widow"
+      ],
+      "evidence_strength": "How are black widow spider bites treated?",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "poisoncontrol-black-widow"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "A32",
+      "category": "evacuation",
+      "claim": "Uncontrolled widow pain despite oral medication warrants emergency department care even without spread.",
+      "source_ids": [
+        "poisoncontrol-black-widow"
+      ],
+      "evidence_strength": "When should you go to the ER for a black widow spider bite?",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "poisoncontrol-black-widow"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "A33",
+      "category": "treatment",
+      "claim": "In the emergency department, opioids can relieve widow pain and benzodiazepines can relieve muscle spasm and anxiety. The National Capital Poison Center reserves widow antivenom for symptoms other treatments cannot control.",
+      "source_ids": [
+        "poisoncontrol-black-widow"
+      ],
+      "evidence_strength": "How are black widow spider bites treated?",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "poisoncontrol-black-widow"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "A34",
+      "category": "treatment",
+      "claim": "There is no specific US antidote for recluse venom. Apply a fresh nonstick dressing and check tetanus protection. A booster is usually given if vaccination status is unknown.",
+      "source_ids": [
+        "poisoncontrol-recluse"
+      ],
+      "evidence_strength": "How to treat a brown recluse spider bite / What to do",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "poisoncontrol-recluse"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "A35",
+      "category": "evacuation",
+      "claim": "After scorpion stings, jerking, abnormal eye movements, drooling, slurred speech or vomiting warrant immediate EMS and evacuation. Never wait for antivenom.",
+      "source_ids": [
+        "aha-redcross-2024-first-aid-full",
+        "azpoison-bark-scorpions",
+        "dailymed-anascorp-2025"
+      ],
+      "evidence_strength": "Field application of Spider and Scorpion Envenomation 1–2 and supportive text, e551, Arizona First Aid and Anascorp §§2, 5.1",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "A36",
+      "category": "treatment",
+      "claim": "The 2024 WMS acute pain update favors oral acetaminophen when swallowing is safe. Nonsteroidal anti-inflammatory drugs (NSAIDs) are first-line options when suitable. Use the lowest effective NSAID dose for the shortest possible time. WMS recommends avoiding NSAIDs throughout pregnancy and with known renal dysfunction, prior gastrointestinal bleeding or previous bariatric surgery.",
+      "source_ids": [
+        "doi-10-1177-10806032241248422"
+      ],
+      "evidence_strength": "2024 update of WMS acute pain guidance, pp. 15, 17–18, manuscript lines 314–326, 346–351, 378–388 (strong recommendations)",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "doi-10-1177-10806032241248422"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "A37",
+      "category": "treatment",
+      "claim": "US Tylenol Extra Strength contains 500 mg of acetaminophen per caplet. From age 12 years, the label directs 2 caplets orally every 6 hours while needed, up to 6 caplets in 24 hours unless a doctor directs otherwise. Under 12 years, ask a doctor.",
+      "source_ids": [
+        "tylenol-extra-strength-us-2026"
+      ],
+      "evidence_strength": "Drug Facts, Active ingredient and Directions, pp. 1–2",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false,
+      "label_native": "regimen"
+    },
+    {
+      "id": "A38",
+      "category": "treatment",
+      "claim": "For US HEB ibuprofen 200 mg tablets, use the smallest effective dose. From age 12 years, take 1 tablet orally every 4–6 hours as needed. If 1 tablet fails, 2 tablets may be used. Limit to 6 tablets in 24 hours unless a doctor directs otherwise. Under 12 years, ask a doctor.",
+      "source_ids": [
+        "ibuprofen-otc-200-us"
+      ],
+      "evidence_strength": "Drug Facts, Active ingredient and Directions, pp. 1–3",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false,
+      "label_native": "regimen"
+    },
+    {
+      "id": "A39",
+      "category": "treatment",
+      "claim": "Do not use with other acetaminophen products or if allergic to any ingredient. Ask a doctor or pharmacist about uncertain ingredients or warfarin use. Ask a doctor first for liver disease and a health professional for pregnancy or lactation. The label warns of severe liver damage with more than 4,000 mg in 24 hours, concurrent acetaminophen products or 3 or more alcoholic drinks daily during use.",
+      "source_ids": [
+        "tylenol-extra-strength-us-2026"
+      ],
+      "evidence_strength": "Drug Facts, Warnings and Do not use, pp. 1–2",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false,
+      "label_native": "safety"
+    },
+    {
+      "id": "A40",
+      "category": "treatment",
+      "claim": "Do not use ibuprofen after an allergic reaction to any pain reliever or fever reducer, or immediately before or after heart surgery. In pregnancy or lactation ask a health professional first. At 20 weeks of pregnancy or later use only if specifically directed by a doctor.",
+      "source_ids": [
+        "ibuprofen-otc-200-us"
+      ],
+      "evidence_strength": "Drug Facts, Do not use and If pregnant or breast-feeding, pp. 2–3",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false,
+      "label_native": "safety"
+    },
+    {
+      "id": "A41",
+      "category": "treatment",
+      "claim": "Follow the autoinjector’s instructions and keep a child’s leg firmly still during injection.",
+      "source_ids": [
+        "wms-anaphylaxis-2022-full"
+      ],
+      "evidence_strength": "Epinephrine Injection Devices pp. 81–83, Complications pp. 84–85 (limb immobilization and proper technique, 1C)",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-anaphylaxis-2022-full"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "A42",
+      "category": "evacuation",
+      "claim": "Possible sting to the eye itself? Leave any stinger for immediate medical evaluation.",
+      "source_ids": [
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "evidence_strength": "Field application of Bee and Wasp Stings 4 and supportive text 4, e544 (eye itself, possible vision loss and need for immediate care)",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "A43",
+      "category": "evacuation",
+      "claim": "No signal? Send for help if safe. Evacuate serious cases. Alone, you may need to treat immediate airway, breathing or circulation threats before leaving.",
+      "source_ids": [
+        "aha-redcross-2024-first-aid-full",
+        "wms-anaphylaxis-2022-full"
+      ],
+      "evidence_strength": "Field application of AHA/Red Cross Calling for Help e525 and Positioning 2–3 e528–529, WMS General Considerations p. 79",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "A44",
+      "category": "evacuation",
+      "claim": "Prepare litter transport for ongoing respiratory or cardiovascular symptoms. Transport in a position of comfort. An alert hypotensive patient may benefit from lying down, while a breathless patient may need to sit up.",
+      "source_ids": [
+        "wms-anaphylaxis-2022-full"
+      ],
+      "evidence_strength": "Field Protocols p. 86",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-anaphylaxis-2022-full"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "A45",
+      "category": "treatment",
+      "claim": "Inspect each dose for particles or discoloration before administration. Do not use turbid solution. Discard partially used vials.",
+      "source_ids": [
+        "dailymed-anascorp-2025"
+      ],
+      "evidence_strength": "Anascorp §2, Initial Dose (including turbidity warning) and Additional Dosing (inspection and disposal)",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false,
+      "label_native": "regimen"
+    },
+    {
+      "id": "A46",
+      "category": "evacuation",
+      "claim": "If widow antivenin is unavailable, continue pain and spasm control and ventilatory support as needed. Coordinate transfer with EMS and the receiving service according to clinical need.",
+      "source_ids": [
+        "poisoncontrol-black-widow",
+        "aha-redcross-2024-first-aid-full",
+        "latrodectus-antivenin-us-label",
+        "doi-10-1177-10806032241248422"
+      ],
+      "evidence_strength": "Field application of NCPC How are bites treated? and This really happened, AHA/Red Cross e551, Merck Indications and Usage p. 2 (respiratory paralysis), WMS acute pain pp. 19–20 lines 411–441",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "A47",
+      "category": "diagnosis",
+      "claim": "Also suspect it for sudden skin or mucosal signs (hives, lip swelling) evolving over minutes to hours with respiratory compromise, hypotension or persistent gut symptoms like repeated vomiting.",
+      "source_ids": [
+        "wms-anaphylaxis-2022-full"
+      ],
+      "evidence_strength": "Clinical Manifestations pp. 78–79, World Allergy Organization criterion 1 after known or highly probable exposure. See also signs and symptoms pp. 78–79.",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "A48",
+      "category": "treatment",
+      "claim": "Anyone administering an opioid should be prepared to recognize and manage respiratory depression, including supporting ventilation. WMS advises considering naloxone availability with nonoral opioids.",
+      "source_ids": [
+        "doi-10-1177-10806032241248422"
+      ],
+      "evidence_strength": "2024 acute pain update, Opioid Analgesia, manuscript pp. 19–20",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "doi-10-1177-10806032241248422"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "A49",
+      "category": "treatment",
+      "claim": "WMS limits total acetaminophen from all routes to 60 mg/kg per day or 4 g per day in four divided doses.",
+      "source_ids": [
+        "doi-10-1177-10806032241248422"
+      ],
+      "evidence_strength": "Acetaminophen recommendations, manuscript p. 15 lines 319–326",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "doi-10-1177-10806032241248422"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "A50",
+      "category": "treatment",
+      "claim": "For example, under WMS guidance an authorized responder may repeat IM epinephrine for persistent shock 5 minutes after the first dose even if hives have faded. With full recovery, observe for recurrence.",
+      "source_ids": [
+        "wms-anaphylaxis-2022-full"
+      ],
+      "evidence_strength": "Field example applying Dosage p. 83 and Post-treatment Observation pp. 86–87, not a separate interval or mandate",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "A51",
+      "category": "evacuation",
+      "claim": "Many stings suggesting massive exposure? We favor activating EMS now even if well. Seek poison advice in parallel.",
+      "source_ids": [
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "evidence_strength": "Field application of Bee and Wasp Stings background e544, Positioning of the Ill or Injured Person 2–3 e528 and Calling for Help e525. No sting count is a dispatch threshold.",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "A52",
+      "category": "treatment",
+      "claim": "Watch the child’s breathing, swallowing and movement. If advice is unreachable and close observation or prompt rescue is impractical, we favor moving toward care.",
+      "source_ids": [
+        "azpoison-bark-scorpions",
+        "aha-redcross-2024-first-aid-full",
+        "dailymed-anascorp-2025"
+      ],
+      "evidence_strength": "Field application of Arizona Signs & Symptoms and First Aid, AHA/Red Cross e550–551 and Anascorp §2. Travel decision depends on rescue access.",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "A53",
+      "category": "treatment",
+      "claim": "Patient unable to inject? A trained, authorized responder can. Follow device instructions. Hold a child’s leg firmly still.",
+      "source_ids": [
+        "wms-anaphylaxis-2022-full",
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "evidence_strength": "Application of WMS General Considerations p. 79, Injection Devices pp. 81–83 and Legal Considerations p. 84, AHA/Red Cross Anaphylaxis 1–3, WMS Complications pp. 84–85, WMS Conclusions p. 87",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "A54",
+      "category": "treatment",
+      "claim": "Ask a doctor first if the stomach bleeding warning applies. Risks include age 60 years or older, prior ulcers or bleeding problems, anticoagulants, steroids, other NSAIDs, 3 or more alcoholic drinks daily during use, or taking more or longer than directed.",
+      "source_ids": [
+        "ibuprofen-otc-200-us"
+      ],
+      "evidence_strength": "Warnings, Stomach bleeding warning and Ask a doctor / Ask a doctor or pharmacist, pp. 1–2",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false,
+      "label_native": "safety"
+    },
+    {
+      "id": "A55",
+      "category": "treatment",
+      "claim": "Merck’s April 2023 US insert indicates Antivenin (Latrodectus mactans) for symptoms from a bite by *L. mactans*. It emphasizes early use for prompt relief and advises hospitalization if possible.",
+      "source_ids": [
+        "latrodectus-antivenin-us-label"
+      ],
+      "evidence_strength": "Indications and Usage, pp. 1–2",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false,
+      "label_native": "indication"
+    },
+    {
+      "id": "A56",
+      "category": "treatment",
+      "claim": "The insert permits deferral and consideration of muscle relaxants in otherwise healthy patients between ages 16 and 60 years. For patients older than 60 years, it cites literature favoring antivenin as initial therapy because complications are more likely.",
+      "source_ids": [
+        "latrodectus-antivenin-us-label"
+      ],
+      "evidence_strength": "Indications and Usage, p. 2, and Precautions, Geriatric Use, p. 3",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false,
+      "label_native": "indication"
+    },
+    {
+      "id": "A57",
+      "category": "treatment",
+      "claim": "Merck lists no absolute contraindication. Review previous horse serum exposure, allergies and asthma. Fatal anaphylaxis has occurred in patients with asthma. Use in pregnancy only if clearly needed and exercise caution during lactation. Controlled studies of safety and effectiveness in children are lacking.",
+      "source_ids": [
+        "latrodectus-antivenin-us-label"
+      ],
+      "evidence_strength": "Merck Warnings p. 2, Precautions p. 3, Adverse Reactions p. 4. No formal Contraindications heading",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false,
+      "label_native": "safety"
+    },
+    {
+      "id": "A58",
+      "category": "treatment",
+      "claim": "Inject up to 0.02 mL intradermally using normal horse serum at a final dilution of 1:10 in physiologic saline. Read at 10 minutes. An urticarial wheal with surrounding redness is positive. A saline control helps interpretation.",
+      "source_ids": [
+        "latrodectus-antivenin-us-label"
+      ],
+      "evidence_strength": "Warnings, Skin test, p. 2. How Supplied, p. 4 (kit test serum is already 1:10)",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false,
+      "label_native": "safety"
+    },
+    {
+      "id": "A59",
+      "category": "treatment",
+      "claim": "Instill 1 drop of diluted normal horse serum into the conjunctival sac. Use 1:10 for adults and 1:100 for children. Itching and conjunctival redness indicate a positive result, usually within 10 minutes. Neither negative test excludes anaphylaxis.",
+      "source_ids": [
+        "latrodectus-antivenin-us-label"
+      ],
+      "evidence_strength": "Warnings, Conjunctival test and preceding paragraph, p. 2",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false,
+      "label_native": "safety"
+    },
+    {
+      "id": "A60",
+      "category": "treatment",
+      "claim": "Merck restricts desensitization to lifesaving need. A positive history or a mildly or questionably positive test calls for graded administration if proceeding. Keep epinephrine available. Advance only after a reaction-free injection.",
+      "source_ids": [
+        "latrodectus-antivenin-us-label"
+      ],
+      "evidence_strength": "Warnings, Desensitization steps 1–5, pp. 2–3",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false,
+      "label_native": "safety"
+    },
+    {
+      "id": "A61",
+      "category": "treatment",
+      "claim": "With a sterile syringe add 2.5 mL of Sterile Water for Injection to the widow antivenin vial. With the needle still in the stopper, shake until dissolved and inspect for particles. The initial adult or child dose is 1 whole restored vial (2.5 mL). Discard unused portions.",
+      "source_ids": [
+        "latrodectus-antivenin-us-label"
+      ],
+      "evidence_strength": "Dosage and Administration, p. 4",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false,
+      "label_native": "regimen"
+    },
+    {
+      "id": "A62",
+      "category": "treatment",
+      "claim": "The dose may be given IM, preferably in the anterolateral thigh. For IV use, give the restored dose in 10–50 mL of saline over 15 minutes. IV is preferred in severe cases, in shock or in children under 12 years.",
+      "source_ids": [
+        "latrodectus-antivenin-us-label"
+      ],
+      "evidence_strength": "Dosage and Administration, p. 4",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false,
+      "label_native": "regimen"
+    },
+    {
+      "id": "A63",
+      "category": "treatment",
+      "claim": "One vial usually suffices. In the IM instructions, Merck describes usual relief within 1–3 hours and allows a second dose in some cases. It gives neither a repeat interval nor a cumulative maximum.",
+      "source_ids": [
+        "latrodectus-antivenin-us-label"
+      ],
+      "evidence_strength": "Dosage and Administration, IM and IV paragraphs, p. 4",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false,
+      "label_native": "regimen"
+    },
+    {
+      "id": "A64",
+      "category": "treatment",
+      "claim": "After widow antivenin, observe for serum sickness for an average of 8–12 days from administration.",
+      "source_ids": [
+        "latrodectus-antivenin-us-label"
+      ],
+      "evidence_strength": "Warnings, p. 2, Adverse Reactions, p. 4",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false,
+      "label_native": "safety"
+    },
+    {
+      "id": "A65",
+      "category": "treatment",
+      "claim": "For suspected anaphylaxis during sensitivity testing or routine antivenin administration, stop exposure, call the resuscitation team and give IM epinephrine immediately. Support airway, breathing and circulation.",
+      "source_ids": [
+        "wms-anaphylaxis-2022-full",
+        "latrodectus-antivenin-us-label"
+      ],
+      "evidence_strength": "Clinical application of WMS pp. 79–81, 83, 85–86 and Merck Warnings p. 2, Adverse Reactions and Dosage and Administration p. 4. Graded injections addressed separately.",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "A66",
+      "category": "treatment",
+      "claim": "We suggest that the emergency physician and medical toxicologist weigh severity, symptom control, age and horse-serum risk when choosing supportive care alone or early widow antivenin.",
+      "source_ids": [
+        "poisoncontrol-black-widow",
+        "latrodectus-antivenin-us-label"
+      ],
+      "evidence_strength": "Clinical application of NCPC How are black widow spider bites treated? and Merck Indications and Usage, Warnings and Geriatric Use pp. 1–3",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "A67",
+      "category": "treatment",
+      "claim": "Do not cut, suction or apply a tourniquet to a widow bite.",
+      "source_ids": [
+        "latrodectus-antivenin-us-label"
+      ],
+      "evidence_strength": "Indications and Usage, p. 2 (bite-site treatment)",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false,
+      "label_native": "safety"
+    },
+    {
+      "id": "A68",
+      "category": "treatment",
+      "claim": "Stop and get medical help immediately for a skin reaction on Tylenol or an allergic reaction on ibuprofen. For suspected overdose of either, get medical help or call Poison Control immediately, even if the patient feels well.",
+      "source_ids": [
+        "tylenol-extra-strength-us-2026",
+        "ibuprofen-otc-200-us"
+      ],
+      "evidence_strength": "Both Drug Facts, Allergy alert, Stop use and Overdose warnings, pp. 1–3",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false,
+      "label_native": "safety"
+    },
+    {
+      "id": "A69",
+      "category": "treatment",
+      "claim": "Both labels say to stop and ask a doctor for new symptoms, pain that worsens or lasts more than 10 days, or fever that worsens or lasts more than 3 days. Tylenol also limits use to 10 days unless a doctor directs otherwise.",
+      "source_ids": [
+        "tylenol-extra-strength-us-2026",
+        "ibuprofen-otc-200-us"
+      ],
+      "evidence_strength": "Both Drug Facts, Stop use and ask a doctor. Tylenol Directions, p. 2",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false,
+      "label_native": "safety"
+    },
+    {
+      "id": "A70",
+      "category": "treatment",
+      "claim": "Stop ibuprofen and ask a doctor for faintness, bloody vomit, black or bloody stools, persistent stomach pain, chest pain, trouble breathing, weakness in any one part or side of the body, slurred speech or leg swelling.",
+      "source_ids": [
+        "ibuprofen-otc-200-us"
+      ],
+      "evidence_strength": "Drug Facts, Stop use and ask a doctor, pp. 2–3",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false,
+      "label_native": "safety"
+    },
+    {
+      "id": "A71",
+      "category": "evacuation",
+      "claim": "Support airway, breathing and circulation. If nobody can inject, summon equipped help now. Expedite evacuation for ongoing shock or respiratory distress.",
+      "source_ids": [
+        "wms-anaphylaxis-2022-full",
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "evidence_strength": "Field application of WMS General Considerations p. 79, Field Protocols and Refractory Anaphylaxis pp. 85–86, AHA Calling for Help e525 and First Aid for Anaphylaxis 1–3 e538",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "A72",
+      "category": "treatment",
+      "claim": "If resuming, Merck specifies waiting at least 30 minutes after a reaction and repeating the last graded dose that caused no reaction.",
+      "source_ids": [
+        "latrodectus-antivenin-us-label"
+      ],
+      "evidence_strength": "Warnings, Desensitization steps 2 and 4, pp. 2–3",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false,
+      "label_native": "safety"
+    },
+    {
+      "id": "A73",
+      "category": "evacuation",
+      "claim": "For potentially serious illness or injury, activate emergency response immediately and stay with the patient if safe until trained rescuers arrive.",
+      "source_ids": [
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "evidence_strength": "Positioning of the Ill or Injured Person 2–3, e528 and supportive text 2–3, Calling for Help e525",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "A74",
+      "category": "treatment",
+      "claim": "For shock refractory to repeated IM doses, a critical care clinician with advanced hemodynamic monitoring may give diluted IV epinephrine by infusion or slow boluses, titrated to effect. Another vasopressor may be considered.",
+      "source_ids": [
+        "wms-anaphylaxis-2022-full"
+      ],
+      "evidence_strength": "Routes pp. 80–81, Dosage p. 83, Complications pp. 84–85 and Refractory Anaphylaxis p. 86 (1C)",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-anaphylaxis-2022-full"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "A75",
+      "category": "treatment",
+      "claim": "With normal breathing and reduced alertness from a nontraumatic cause, side positioning is reasonable. In shock with normal breathing, consider it for airway risk such as active vomiting or when continuous observation is impossible.",
+      "source_ids": [
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "evidence_strength": "Positioning of the Ill or Injured Person 1 and 8, e528 and First Aid Positioning of the Person in Shock 1–2",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "A76",
+      "category": "treatment",
+      "claim": "EMS delay sets no single cutoff or dosing interval. Follow protocol. Seek direction if unsure while continuing support. Never delay indicated doses.",
+      "source_ids": [
+        "aha-redcross-2024-first-aid-full",
+        "wms-anaphylaxis-2022-full"
+      ],
+      "evidence_strength": "Field application of Major Concepts e524, First Aid for Anaphylaxis 4 e538–539 and WMS Dosage p. 83",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "A77",
+      "category": "treatment",
+      "claim": "For wheezing, consider an inhaled beta agonist, especially with asthma. WMS considers empiric corticosteroids reasonable despite inconsistent evidence and recommends them for anaphylaxis with respiratory involvement in patients with asthma.",
+      "source_ids": [
+        "wms-anaphylaxis-2022-full"
+      ],
+      "evidence_strength": "Secondary Treatments, Inhaled β Agonists and Corticosteroids, p. 85 (1C)",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-anaphylaxis-2022-full"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "A78",
+      "category": "diagnosis",
+      "claim": "Base assessment on history and examination. Cold and device problems can distort pulse oximetry. Readings can miss hypoxemia, especially with darker skin pigmentation.",
+      "source_ids": [
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "evidence_strength": "Use of Pulse Oximetry in First Aid 1–2, supporting text and Table 5",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "A79",
+      "category": "other",
+      "claim": "There is no cumulative IM epinephrine maximum for adults or children in WMS guidance. The per-injection limit still applies.",
+      "source_ids": [
+        "wms-anaphylaxis-2022-full"
+      ],
+      "evidence_strength": "Dosage pp. 81–83, Table 7 and pediatric footnote",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "A80",
+      "category": "treatment",
+      "claim": "For any reaction after a graded injection, Merck’s step 4 directs a tourniquet proximal to the injection sites and subcutaneous or IV epinephrine proximal to the tourniquet or in another limb.",
+      "source_ids": [
+        "latrodectus-antivenin-us-label"
+      ],
+      "evidence_strength": "Merck Warnings, Desensitization step 4 p. 3. Reaction after any graded injection. For specialist reconciliation only.",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false,
+      "label_native": "safety"
+    },
+    {
+      "id": "A81",
+      "category": "treatment",
+      "claim": "We advise the supervising resuscitation physician and medical toxicologist to agree before exposure on one immediate rescue sequence for each presentation. Specify tourniquet use, epinephrine route, concentration, dose and timing for this patient, including progression after an initial dose.",
+      "source_ids": [
+        "wms-anaphylaxis-2022-full",
+        "latrodectus-antivenin-us-label"
+      ],
+      "evidence_strength": "Clinical application of Merck Warnings, Desensitization steps 1–5 pp. 2–3 and WMS Scope p. 76, Routes pp. 80–81, Dosage p. 83 and Refractory Anaphylaxis p. 86. No issuer reconciles the two.",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "A82",
+      "category": "evacuation",
+      "claim": "We favor a monitored emergency department. Medical control and toxicology may choose earlier testing and treatment by an authorized resuscitation team elsewhere. If monitoring, expertise, epinephrine or airway support is missing, stabilize with available resources and arrange immediate transfer for a patient needing antivenin.",
+      "source_ids": [
+        "latrodectus-antivenin-us-label",
+        "wms-anaphylaxis-2022-full",
+        "poisoncontrol-black-widow"
+      ],
+      "evidence_strength": "Clinical application of Merck Indications and Usage, Warnings pp. 1–3, WMS Routes pp. 80–81 and Refractory Anaphylaxis p. 86, NCPC widow treatment and pediatric case",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "A83",
+      "category": "evacuation",
+      "claim": "If ventilation is failing, assist it within your training and request a team able to manage the airway immediately. When antivenom is needed, stabilize en route or at a nearer capable facility while the receiving service checks stock.",
+      "source_ids": [
+        "aha-redcross-2024-first-aid-full",
+        "dailymed-anascorp-2025",
+        "poisoncontrol-black-widow",
+        "latrodectus-antivenin-us-label"
+      ],
+      "evidence_strength": "Field application of Positioning 1–3 e528, Spider and Scorpion Envenomation 1–2 e551, Anascorp §2, NCPC widow pediatric case and Merck Indications and Usage p. 2",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "A84",
+      "category": "pathophysiology",
+      "claim": "Merck describes cramps beginning as late as several hours after a bite and symptoms intensifying for hours or even a day. The neurotoxin can cause respiratory paralysis.",
+      "source_ids": [
+        "latrodectus-antivenin-us-label"
+      ],
+      "evidence_strength": "Indications and Usage pp. 1–2, including respiratory paralysis warning",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "A85",
+      "category": "treatment",
+      "claim": "For patients on long-term beta blockers with refractory hypotension, glucagon is an option.",
+      "source_ids": [
+        "wms-anaphylaxis-2022-full"
+      ],
+      "evidence_strength": "Refractory Anaphylaxis p. 86 (2C)",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-anaphylaxis-2022-full"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "A86",
+      "category": "treatment",
+      "claim": "For oral ibuprofen, the WMS pain guideline describes 200–400 mg every 6 hours as needed in adults and 5–10 mg/kg in children. It gives no separate pediatric interval or daily limit here.",
+      "source_ids": [
+        "doi-10-1177-10806032241248422"
+      ],
+      "evidence_strength": "WMS acute pain 2024 p. 17 lines 359–364, narrative recommended analgesic dosing. Graded recommendations p. 18 lines 378–388 concern the class.",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "doi-10-1177-10806032241248422"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "A87",
+      "category": "treatment",
+      "claim": "Ask a doctor before ibuprofen for problems or serious side effects with pain relievers or fever reducers, a history of stomach problems such as heartburn, hypertension, heart or kidney disease, cirrhosis, asthma, prior stroke or diuretic use.",
+      "source_ids": [
+        "ibuprofen-otc-200-us"
+      ],
+      "evidence_strength": "Drug Facts, Ask a doctor before use, p. 2",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false,
+      "label_native": "safety"
+    },
+    {
+      "id": "A88",
+      "category": "treatment",
+      "claim": "Ask a doctor or pharmacist first if under a doctor’s care for any serious condition, even without medication, or if taking any other drug. Ibuprofen may reduce the protective benefit of aspirin taken for heart attack or stroke prevention.",
+      "source_ids": [
+        "ibuprofen-otc-200-us"
+      ],
+      "evidence_strength": "Drug Facts, Ask a doctor or pharmacist before use, p. 2",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false,
+      "label_native": "safety"
+    },
+    {
+      "id": "A89",
+      "category": "treatment",
+      "claim": "Tylenol directs stopping and asking a doctor if redness or swelling is present, without specifying a location.",
+      "source_ids": [
+        "tylenol-extra-strength-us-2026"
+      ],
+      "evidence_strength": "Drug Facts, Stop use and ask a doctor, p. 2",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false,
+      "label_native": "safety"
+    },
+    {
+      "id": "A90",
+      "category": "treatment",
+      "claim": "HEB specifies redness or swelling in the painful area as a reason to stop ibuprofen and ask a doctor.",
+      "source_ids": [
+        "ibuprofen-otc-200-us"
+      ],
+      "evidence_strength": "Drug Facts, Stop use and ask a doctor, p. 3",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false,
+      "label_native": "safety"
+    },
+    {
+      "id": "A91",
+      "category": "other",
+      "claim": "Consider two children aged 12 years with persistent pain after one HEB tablet. A two-tablet dose of 400 mg reaches the top of the WMS pediatric range at 40 kg and exceeds it at 30 kg.",
+      "source_ids": [
+        "doi-10-1177-10806032241248422",
+        "ibuprofen-otc-200-us"
+      ],
+      "evidence_strength": "Illustrative arithmetic from WMS pain p. 17 lines 361–363 and HEB Drug Facts, Active ingredient and Directions. No weight cutoff for self-treatment",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "A92",
+      "category": "treatment",
+      "claim": "If weight, formulation or timing makes a dose uncertain, we would defer that dose and use local measures until the treating physician can select the preparation, dose, interval and daily limit.",
+      "source_ids": [
+        "doi-10-1177-10806032241248422",
+        "ibuprofen-otc-200-us",
+        "tylenol-extra-strength-us-2026"
+      ],
+      "evidence_strength": "Field application of WMS pain pp. 3–4 lines 51–76 and pp. 15–18 lines 320–327, 361–363, 378–388, both Drug Facts Directions and Warnings",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "A93",
+      "category": "evacuation",
+      "claim": "Activate EMS immediately for suspected stroke at any age, acute chest pain in an adult or other potentially serious illness. Arrange emergency department transport for suspected pediatric stroke and EMS transport to the closest emergency department for adults with acute chest pain.",
+      "source_ids": [
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "evidence_strength": "Positioning 2 e528, Recognition of Stroke in the First Aid Setting, Adults 1 and Children 1, First Aid for Adults Experiencing Chest Pain 1",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "A94",
+      "category": "treatment",
+      "claim": "HEB warns of heart attack, heart failure and stroke with nonaspirin NSAIDs, especially with excessive doses or duration. For stomach upset it advises taking ibuprofen with food or milk.",
+      "source_ids": [
+        "ibuprofen-otc-200-us"
+      ],
+      "evidence_strength": "Drug Facts, Heart attack and stroke warning and When using this product, pp. 1–2. Aspirin exception pertains to this warning.",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false,
+      "label_native": "safety"
+    },
+    {
+      "id": "A95",
+      "category": "treatment",
+      "claim": "If oral medication is not tolerated, WMS recommends rectal acetaminophen as second-line therapy, preferably a suppository. It lists an oral tablet given rectally as a fallback.",
+      "source_ids": [
+        "doi-10-1177-10806032241248422"
+      ],
+      "evidence_strength": "WMS acute pain pp. 14–15 lines 305–327, strong recommendation, moderate-quality evidence",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "doi-10-1177-10806032241248422"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "A96",
+      "category": "diagnosis",
+      "claim": "After a known or highly probable allergen exposure, suspect anaphylaxis when sudden skin or mucosal changes progress over minutes to hours with respiratory compromise, hypotension or persistent gastrointestinal symptoms. Acute hypotension or respiratory compromise alone also qualifies, even without skin findings.",
+      "source_ids": [
+        "wms-anaphylaxis-2022-full"
+      ],
+      "evidence_strength": "WMS Clinical Manifestations pp. 78–79, both World Allergy Organization criteria as reported by WMS. See also signs and symptoms pp. 78–79.",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "A97",
+      "category": "treatment",
+      "claim": "WMS suggests a nonsedating antihistamine as an adjunct for hives in the field to help preserve alertness.",
+      "source_ids": [
+        "wms-anaphylaxis-2022-full"
+      ],
+      "evidence_strength": "Antihistamines p. 85 (2B)",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-anaphylaxis-2022-full"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "A98",
+      "category": "treatment",
+      "claim": "Avoid touching or scratching the bite. Antihistamines may ease itching. The National Capital Poison Center describes antibiotics to prevent or treat infection and possible surgery for deep or infected wounds.",
+      "source_ids": [
+        "poisoncontrol-recluse"
+      ],
+      "evidence_strength": "How to treat a brown recluse spider bite and This really happened",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "poisoncontrol-recluse"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "A99",
+      "category": "treatment",
+      "claim": "Reassess breathing, pulse and alertness. Never give this dose intravenously or substitute antihistamines.",
+      "source_ids": [
+        "wms-anaphylaxis-2022-full",
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "evidence_strength": "Clinical application of WMS Dosage p. 83, Complications pp. 84–85, Refractory Anaphylaxis p. 86, AHA Use of Pulse Oximetry 1–2, WMS Supplementary Treatments p. 85",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "A100",
+      "category": "other",
+      "claim": "An arrival estimate of exactly 10 minutes exceeds the lower end but only equals the upper end. The first aid guideline leaves this case open.",
+      "source_ids": [
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "evidence_strength": "Interpretation of 2024 AHA/Red Cross First Aid for Anaphylaxis 4 e538–539 and Major Concepts e524",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "A101",
+      "category": "other",
+      "claim": "An adult whose pain returns after 4 hours is within the HEB interval but early under the WMS schedule. Neither source reconciles the regimens.",
+      "source_ids": [
+        "ibuprofen-otc-200-us",
+        "doi-10-1177-10806032241248422"
+      ],
+      "evidence_strength": "Example comparing HEB Directions p. 3 with WMS pain p. 17 lines 361–363",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "A102",
+      "category": "other",
+      "claim": "For example, four full two-caplet doses within 24 hours would exceed the Tylenol package limit for self-care.",
+      "source_ids": [
+        "tylenol-extra-strength-us-2026",
+        "doi-10-1177-10806032241248422"
+      ],
+      "evidence_strength": "Illustration comparing Tylenol Directions p. 2 with WMS pain p. 15 lines 320–322",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "A103",
+      "category": "evacuation",
+      "claim": "Seek prompt professional help for severe pain or suspected allergy (hives, facial swelling, vomiting).",
+      "source_ids": [
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "evidence_strength": "General Approach e524–525, emergency signs requiring professional assistance, Calling for Help e525. Includes severe pain even if localized.",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "A104",
+      "category": "treatment",
+      "claim": "Recheck voice, breathing, pulse and alertness. Call EMS now for potentially serious illness or injury. Give IM epinephrine now for suspected anaphylaxis.",
+      "source_ids": [
+        "aha-redcross-2024-first-aid-full",
+        "wms-anaphylaxis-2022-full"
+      ],
+      "evidence_strength": "Field application of AHA/Red Cross General Approach e524–525, Positioning 2–3 e528–529, First Aid for Anaphylaxis 1–3 e538 and WMS pp. 78–80",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "A105",
+      "category": "diagnosis",
+      "claim": "The National Capital Poison Center describes both the eastern *Latrodectus mactans* and the western *L. hesperus* as black widows.",
+      "source_ids": [
+        "poisoncontrol-black-widow"
+      ],
+      "evidence_strength": "What does a black widow spider look like? Female black widow species and distribution",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "A106",
+      "category": "treatment",
+      "claim": "For a western widow or an uncertain species, ask medical toxicology whether this product is appropriate. Continue emergency care and symptom control without waiting for identification.",
+      "source_ids": [
+        "poisoncontrol-black-widow",
+        "latrodectus-antivenin-us-label",
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "evidence_strength": "Clinical application of NCPC widow identification and treatment, Merck Indications and Usage pp. 1–2 and AHA/Red Cross Spider and Scorpion Envenomation e550–551",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "A107",
+      "category": "treatment",
+      "claim": "WMS recommends IM epinephrine first for anaphylaxis in hospital and in the field. It favors IM over subcutaneous injection and describes diluted IV treatment for shock refractory to repeated IM doses.",
+      "source_ids": [
+        "wms-anaphylaxis-2022-full"
+      ],
+      "evidence_strength": "WMS Routes of Administration pp. 80–81 (1B), Dosage p. 83, Complications pp. 84–85 and Refractory Anaphylaxis p. 86 (1C)",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-anaphylaxis-2022-full"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "A108",
+      "category": "treatment",
+      "claim": "For any reaction short of anaphylaxis, even isolated hives, halt graded injections and immediately implement step 4. Apply the proximal tourniquet and give the specified epinephrine. Monitor airway, breathing and circulation closely.",
+      "source_ids": [
+        "latrodectus-antivenin-us-label",
+        "wms-anaphylaxis-2022-full",
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "evidence_strength": "Application of Merck Warnings, Desensitization steps 2–4, pp. 2–3, to isolated hives. WMS Definitions and Scope p. 76 excludes isolated allergy. AHA/Red Cross General Approach e524–525 and Positioning 2–3 e528–529 support surveillance and emergency assistance.",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "A109",
+      "category": "treatment",
+      "claim": "Stop graded dosing, summon the resuscitation team and support airway, breathing and circulation. For anaphylaxis at presentation, give epinephrine immediately by the preselected route. For progression to anaphylaxis after step 4 treatment, start the agreed escalation sequence at once, accounting for the dose and time already given.",
+      "source_ids": [
+        "wms-anaphylaxis-2022-full",
+        "latrodectus-antivenin-us-label"
+      ],
+      "evidence_strength": "Clinical application of Merck Warnings, Desensitization steps 2–4 pp. 2–3 and WMS General Considerations, Routes, Dosage, Complications and Refractory Anaphylaxis pp. 79–81, 83–86. Neither specifies priority in this procedure.",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "A110",
+      "category": "treatment",
+      "claim": "Do not give anything orally if swallowing is unsafe. For airway or breathing failure, summon advanced help and assist ventilation as trained.",
+      "source_ids": [
+        "aha-redcross-2024-first-aid-full",
+        "doi-10-1177-10806032241248422",
+        "dailymed-anascorp-2025"
+      ],
+      "evidence_strength": "Field application of AHA/Red Cross General Approach e524–525 and Positioning 1–3 e528–529, WMS pain lines 314–327 and Anascorp §2",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "A111",
+      "category": "treatment",
+      "claim": "Unresponsive with absent or abnormal breathing? Place supine and follow the cardiopulmonary resuscitation algorithm.",
+      "source_ids": [
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "evidence_strength": "Positioning of the Ill or Injured Person 1 and supporting text e528–529",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "A112",
+      "category": "treatment",
+      "claim": "Merck specifies storage and shipping at 2–8 °C without freezing. The restored solution may be opalescent and range from straw to dark iced tea in color.",
+      "source_ids": [
+        "latrodectus-antivenin-us-label"
+      ],
+      "evidence_strength": "Description p. 1 and How Supplied, Storage p. 4",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false,
+      "label_native": "safety"
+    },
+    {
+      "id": "A113",
+      "category": "treatment",
+      "claim": "Store Anascorp at room temperature up to 25 °C and do not freeze. Brief excursions up to 40 °C are permitted.",
+      "source_ids": [
+        "dailymed-anascorp-2025"
+      ],
+      "evidence_strength": "§16 How Supplied/Storage and Handling",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false,
+      "label_native": "safety"
+    },
+    {
+      "id": "A114",
+      "category": "other",
+      "claim": "In the Anascorp studies, resolution of clinically important signs within 4 hours of starting infusion was an efficacy endpoint.",
+      "source_ids": [
+        "dailymed-anascorp-2025"
+      ],
+      "evidence_strength": "§14 Clinical Studies, definition of success. Study endpoint only.",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "A115",
+      "category": "treatment",
+      "claim": "The 2022 Wilderness Medical Society (WMS) anaphylaxis guideline accepts a 0.15 mg pediatric epinephrine autoinjector dose at 7.5–25 kg.",
+      "source_ids": [
+        "wms-anaphylaxis-2022-full"
+      ],
+      "evidence_strength": "WMS Dosage p. 83, pediatric autoinjectors. Narrative guidance, distinct from individual device labeling and manual IM doses.",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-anaphylaxis-2022-full"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "A116",
+      "category": "treatment",
+      "claim": "For a suspected allergic reaction short of anaphylaxis, we would pause exposure, assess immediately and keep rescue treatment ready. The emergency physician and toxicologist decide whether treatment can continue.",
+      "source_ids": [
+        "dailymed-anascorp-2025",
+        "wms-anaphylaxis-2022-full",
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "evidence_strength": "Clinical application of Anascorp §§2, 5.1, 6, AHA/Red Cross General Approach e524–525 and WMS Clinical Manifestations and General Considerations pp. 78–79. Label mandates termination for anaphylaxis.",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "A117",
+      "category": "treatment",
+      "claim": "If the patient cannot take oral medication safely, protect the airway and withhold oral drugs. Use local measures while the treating clinician determines whether another route is needed.",
+      "source_ids": [
+        "doi-10-1177-10806032241248422",
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "evidence_strength": "Field application of WMS pain lines 51–76, 314–327 and AHA/Red Cross General Approach e524–525, Positioning e528–529",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "A118",
+      "category": "diagnosis",
+      "claim": "Massive envenomation can kill without allergy. The American Heart Association and American Red Cross describe deaths generally after at least 20 stings from large hornets or hundreds of honeybee stings.",
+      "source_ids": [
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "evidence_strength": "Bee and Wasp Stings background e544, descriptive exposure patterns only",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "A119",
+      "category": "treatment",
+      "claim": "Merck specifies graded subcutaneous injections at 15- or 30-minute intervals, preferably 30 minutes. After 0.5 mL of undiluted antivenin without reaction, step 5 says it is probably safe to continue at 15-minute intervals until the full dose has been given.",
+      "source_ids": [
+        "latrodectus-antivenin-us-label"
+      ],
+      "evidence_strength": "Merck Warnings, Desensitization steps 1–5 pp. 2–3, including distinct timing and conditional completion in step 5. Not a standalone protocol.",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false,
+      "label_native": "regimen"
+    },
+    {
+      "id": "A120",
+      "category": "treatment",
+      "claim": "The Anascorp label directs immediate termination of the infusion and emergency care for anaphylaxis.",
+      "source_ids": [
+        "dailymed-anascorp-2025"
+      ],
+      "evidence_strength": "Anascorp §5.1 Hypersensitivity Reactions",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false,
+      "label_native": "safety"
+    },
+    {
+      "id": "A121",
+      "category": "treatment",
+      "claim": "Applying WMS guidance, summon the resuscitation team, give IM epinephrine immediately for suspected anaphylaxis and support airway, breathing and circulation. Reassess and repeat IM treatment as indicated.",
+      "source_ids": [
+        "wms-anaphylaxis-2022-full",
+        "dailymed-anascorp-2025"
+      ],
+      "evidence_strength": "Application of WMS pp. 79–81, 83, 85–86 to Anascorp §5.1 emergency care",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "A122",
+      "category": "other",
+      "claim": "For a 40 kg adolescent, the WMS weight limit gives 2,400 mg of acetaminophen per day. Divided equally, that is 600 mg per dose, less than the 1,000 mg in two Extra Strength caplets.",
+      "source_ids": [
+        "doi-10-1177-10806032241248422",
+        "tylenol-extra-strength-us-2026"
+      ],
+      "evidence_strength": "Illustrative arithmetic only. WMS acute pain p. 15 lines 320–322 and Tylenol Extra Strength Drug Facts, Active ingredient and Directions. Not a formulation or dose recommendation.",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "A123",
+      "category": "evacuation",
+      "claim": "Get professional help now for suspected venomous spider bites, scorpion stings or severe pain even if localized.",
+      "source_ids": [
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "evidence_strength": "AHA/Red Cross General Approach e524–525, list of emergencies requiring professional assistance. Separate EMS and referral criteria at e528 and e551.",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "A124",
+      "category": "evacuation",
+      "claim": "If advice is unreachable for severe local pain or a suspected venomous bite, we favor moving toward care while monitoring for systemic signs.",
+      "source_ids": [
+        "aha-redcross-2024-first-aid-full",
+        "azpoison-bark-scorpions"
+      ],
+      "evidence_strength": "Field application of General Approach e524–525, Calling for Help e525 and Spider and Scorpion Envenomation 1–2 e551, Arizona First Aid. Travel is a judgment when triage is unavailable. Covers uncertain venomous species as well as severe pain.",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "A125",
+      "category": "treatment",
+      "claim": "If a plan is lacking, resolve it immediately on site while continuing symptom control and respiratory support. Arrange urgent transfer with support if safe treatment cannot be provided in time.",
+      "source_ids": [
+        "latrodectus-antivenin-us-label",
+        "wms-anaphylaxis-2022-full",
+        "poisoncontrol-black-widow",
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "evidence_strength": "Clinical application of Merck Indications and Usage and Warnings pp. 1–3, WMS General Considerations and Routes pp. 79–81, NCPC widow pediatric transfer case, AHA/Red Cross e525, e528 and e551.",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "A126",
+      "category": "treatment",
+      "claim": "For moderate to severe acute pain in austere settings, WMS recommends considering combined acetaminophen and NSAID therapy when both drugs are suitable.",
+      "source_ids": [
+        "doi-10-1177-10806032241248422"
+      ],
+      "evidence_strength": "WMS acute pain 2024, Synergistic Effects of Non-Opioid Analgesics, pp. 18–19 lines 390–408. Strong recommendation, moderate-quality evidence for acute pain in austere settings.",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "doi-10-1177-10806032241248422"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "A127",
+      "category": "treatment",
+      "claim": "If no other source remains in austere or disaster conditions, WMS suggests considering off-label recovery of another dose from a used autoinjector. The needle remains under tension and can cause serious injury. This requires practice under controlled conditions.",
+      "source_ids": [
+        "wms-anaphylaxis-2022-full"
+      ],
+      "evidence_strength": "WMS 2022 Field Protocols p. 86, conditional recommendation 2C. No device-specific technique supplied.",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-anaphylaxis-2022-full"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "A128",
+      "category": "other",
+      "claim": "WMS describes refractory anaphylaxis as requiring at least 3 doses of epinephrine during initial treatment.",
+      "source_ids": [
+        "wms-anaphylaxis-2022-full"
+      ],
+      "evidence_strength": "WMS 2022 Refractory Anaphylaxis p. 86, opening definition. Descriptive, not a threshold for rescue.",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "A129",
+      "category": "treatment",
+      "claim": "Without advanced monitoring or expertise, we would continue indicated IM doses and available respiratory and circulatory support during urgent evacuation to critical care.",
+      "source_ids": [
+        "wms-anaphylaxis-2022-full",
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "evidence_strength": "Field application of WMS Routes pp. 80–81, Dosage p. 83, Complications pp. 84–85 and Refractory Anaphylaxis p. 86, AHA/Red Cross Calling for Help e525 and Positioning 2–3 e528.",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "A130",
+      "category": "prevention",
+      "claim": "Shake out stored boots, gloves and bedding, wear gloves to move wood and keep hands out of places you cannot see.",
+      "source_ids": [
+        "poisoncontrol-black-widow",
+        "poisoncontrol-recluse"
+      ],
+      "evidence_strength": "National Capital Poison Center, both Prevention tips sections. Bedding from recluse, wood and hand placement from widow.",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "poisoncontrol-black-widow",
+        "poisoncontrol-recluse"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "A131",
+      "category": "treatment",
+      "claim": "In shock with normal alertness, lying on the back is reasonable. Let an alert person struggling to breathe choose the most comfortable position, often sitting up.",
+      "source_ids": [
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "evidence_strength": "AHA/Red Cross First Aid Positioning of the Person in Shock 1 (2a C-LD) and Positioning of the Ill or Injured Person 6 e528 (Class 1 C-EO).",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "A132",
+      "category": "evacuation",
+      "claim": "At the first sign of systemic illness after a spider bite or scorpion sting, activate EMS for emergency assessment. Do not wait for pain to spread or for oral medication to fail.",
+      "source_ids": [
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "evidence_strength": "Spider and Scorpion Envenomation 1–2, e551 (Class 1 C-EO) and Positioning 2, e528.",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "A133",
+      "category": "treatment",
+      "claim": "For new generalized hives alone during testing or routine therapy, we would halt further exposure, assess immediately for anaphylaxis and watch for progression. The physician and toxicologist decide whether it is safe to proceed.",
+      "source_ids": [
+        "latrodectus-antivenin-us-label",
+        "aha-redcross-2024-first-aid-full",
+        "wms-anaphylaxis-2022-full"
+      ],
+      "evidence_strength": "Clinical application of Merck Warnings pp. 2–3 and Adverse Reactions p. 4, AHA/Red Cross General Approach e524–525 and Positioning 2–3 e528, WMS Clinical Manifestations pp. 78–79. Outside graded dosing.",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "A134",
+      "category": "treatment",
+      "claim": "A WMS approach to anaphylaxis starts with IM epinephrine. A plan implementing step 4 must select its subcutaneous or IV route. Document the tourniquet decision and justify any departure from the insert. Never combine initial regimens by default.",
+      "source_ids": [
+        "latrodectus-antivenin-us-label",
+        "wms-anaphylaxis-2022-full"
+      ],
+      "evidence_strength": "Specialist planning application of Merck Warnings, Desensitization step 4 p. 3 and WMS Scope p. 76, Routes pp. 80–81, Dosage p. 83 and Complications pp. 84–85. Neither authority adjudicates this conflict.",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "A135",
+      "category": "diagnosis",
+      "claim": "Pallor, dizziness, a weak pulse or declining alertness can signal shock even without a pressure reading.",
+      "source_ids": [
+        "aha-redcross-2024-first-aid-full",
+        "wms-anaphylaxis-2022-full"
+      ],
+      "evidence_strength": "AHA/Red Cross General Approach e524–525, Anaphylaxis background e538 and WMS Clinical Manifestations pp. 78–79. Clinical interpretation without measured pressure.",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "A136",
+      "category": "pathophysiology",
+      "claim": "Airway swelling and bronchospasm can block ventilation. Vasodilation and rapid leakage of fluid from the circulation can cause shock.",
+      "source_ids": [
+        "wms-anaphylaxis-2022-full"
+      ],
+      "evidence_strength": "WMS Clinical Manifestations p. 79 and Epinephrine p. 80.",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "A137",
+      "category": "treatment",
+      "claim": "For persistent symptoms, reassess the diagnosis and response to supportive care. The emergency physician and toxicologist decide whether to repeat the full vial dose, when and by which route. Continue symptom control and respiratory support meanwhile.",
+      "source_ids": [
+        "latrodectus-antivenin-us-label",
+        "poisoncontrol-black-widow"
+      ],
+      "evidence_strength": "Clinical application of Merck Indications and Usage pp. 1–2 and Dosage and Administration p. 4, NCPC How are black widow spider bites treated? No separate IV repeat instructions.",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "A138",
+      "category": "evacuation",
+      "claim": "For clinically important toxicity without local antivenom or the ability to monitor and treat serious allergy, we favor immediate transport with support to a service able to stabilize the patient and coordinate definitive care.",
+      "source_ids": [
+        "dailymed-anascorp-2025",
+        "aha-redcross-2024-first-aid-full",
+        "azpoison-bark-scorpions"
+      ],
+      "evidence_strength": "Application of Anascorp §§1–2 and 5.1, AHA/Red Cross Positioning 2 e528 and Spider and Scorpion Envenomation 1–2 e551, Arizona First Aid.",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "A139",
+      "category": "other",
+      "claim": "Vomiting can reflect scorpion toxicity and was also reported during Anascorp studies.",
+      "source_ids": [
+        "dailymed-anascorp-2025"
+      ],
+      "evidence_strength": "US prescribing information §§2, 6.1 and Table 1. Association does not establish causality.",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "A140",
+      "category": "treatment",
+      "claim": "If vomiting persists, we would check respiratory and motor findings with toxicology before attributing it to uncontrolled envenomation.",
+      "source_ids": [
+        "dailymed-anascorp-2025",
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "evidence_strength": "Clinical application of Anascorp §2 Additional Dosing, §5.1 and §6.1 Table 1, AHA/Red Cross Spider and Scorpion Envenomation 1–2 e551.",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "A141",
+      "category": "treatment",
+      "claim": "For suspected widow or recluse bites or bark scorpion stings, call Poison Control now (US 1-800-222-1222). Wash with soap and water. For scorpion stings, add a cool compress and position comfortably.",
+      "source_ids": [
+        "poisoncontrol-black-widow",
+        "poisoncontrol-recluse",
+        "azpoison-bark-scorpions"
+      ],
+      "evidence_strength": "NCPC widow and recluse What to do and treatment sections. Arizona Poison and Drug Information Center First Aid, including hospital triage.",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "poisoncontrol-black-widow",
+        "poisoncontrol-recluse",
+        "azpoison-bark-scorpions"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "A142",
+      "category": "evacuation",
+      "claim": "Watch small children’s breathing, swallowing and movement. Without advice, we favor moving toward care for severe pain, suspected venomous bites or limited observation or rescue capacity.",
+      "source_ids": [
+        "aha-redcross-2024-first-aid-full",
+        "azpoison-bark-scorpions",
+        "dailymed-anascorp-2025"
+      ],
+      "evidence_strength": "Field application of AHA/Red Cross General Approach e524–525 and Spider and Scorpion Envenomation 1–2 e551, Arizona Signs & Symptoms and First Aid and Anascorp §2.",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "A143",
+      "category": "other",
+      "claim": "Step 4 gives no separate pediatric epinephrine regimen and specifies neither an IV dilution procedure nor an administration rate.",
+      "source_ids": [
+        "latrodectus-antivenin-us-label"
+      ],
+      "evidence_strength": "Merck Warnings, Desensitization step 4 p. 3. Limits of the printed instructions.",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "A144",
+      "category": "treatment",
+      "claim": "We would have the supervising physician settle patient-specific preparation and dosing with toxicology and pharmacy before graded exposure. The printed quantities alone are insufficient for an IV order.",
+      "source_ids": [
+        "latrodectus-antivenin-us-label",
+        "wms-anaphylaxis-2022-full"
+      ],
+      "evidence_strength": "Specialist application of Merck Warnings, Desensitization step 4 p. 3 and WMS Dosage p. 83, Complications pp. 84–85, Refractory Anaphylaxis p. 86, including pediatric concentrations and hemodynamic monitoring.",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "A145",
+      "category": "treatment",
+      "claim": "This guidance assumes ready EMS access. Local and institutional protocols and advanced training take precedence over general first aid recommendations.",
+      "source_ids": [
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "evidence_strength": "AHA/Red Cross Major Concepts e524, paragraphs preceding General Approach on equipment, access and wilderness adaptations.",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "A146",
+      "category": "evacuation",
+      "claim": "Our approach in the field is to follow the service protocol for repeats and seek medical direction if timing is uncertain. Continue support and evacuation. Even if contact fails or EMS is close, give indicated protocol doses without delay.",
+      "source_ids": [
+        "aha-redcross-2024-first-aid-full",
+        "wms-anaphylaxis-2022-full"
+      ],
+      "evidence_strength": "Field application of 2024 AHA/Red Cross Major Concepts e524, Anaphylaxis 4 e538–539 and WMS 2022 Dosage p. 83 and Field Protocols p. 86.",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "A147",
+      "category": "treatment",
+      "claim": "For example, at exactly age 60, good pain and spasm control may favor observation under poison-center advice. In an older patient with the same response, discuss Merck’s preference for early antivenin.",
+      "source_ids": [
+        "latrodectus-antivenin-us-label",
+        "poisoncontrol-black-widow"
+      ],
+      "evidence_strength": "Example applying Merck Indications and Usage p. 2, Geriatric Use p. 3 (strictly older than 60) and NCPC widow treatment. No rule for exactly 60.",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "A148",
+      "category": "treatment",
+      "claim": "For example, at exactly age 12 either route remains an option in a stable, nonsevere case. Shock still favors IV. If testing via the conjunctiva, use the child’s dilution.",
+      "source_ids": [
+        "latrodectus-antivenin-us-label"
+      ],
+      "evidence_strength": "Interpretation of Merck Dosage and Administration p. 4 (under 12) and Warnings p. 2 (conjunctival testing in children).",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    }
+  ],
+  "numeric_claims": [
+    {
+      "claim_id": "N01",
+      "type": "medication_dose",
+      "statement": "For children and adults, infuse 3 vials together IV over 10 minutes. If further treatment is needed, give 1 vial IV at a time over 10 minutes at intervals of 30–60 minutes. The label specifies no fixed cumulative maximum.",
+      "source_ids": [
+        "dailymed-anascorp-2025"
+      ],
+      "source_location": "§2, Initial Dose and Additional Dosing. §8.4, Pediatric Use",
+      "value": "3",
+      "unit": "vials",
+      "indication": "initial Anascorp dose",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false,
+      "label_native": "regimen"
+    },
+    {
+      "claim_id": "N02",
+      "type": "duration",
+      "statement": "For children and adults, infuse 3 vials together IV over 10 minutes. If further treatment is needed, give 1 vial IV at a time over 10 minutes at intervals of 30–60 minutes. The label specifies no fixed cumulative maximum.",
+      "source_ids": [
+        "dailymed-anascorp-2025"
+      ],
+      "source_location": "§2, Initial Dose and Additional Dosing. §8.4, Pediatric Use",
+      "value": "10",
+      "unit": "minutes",
+      "indication": "duration of each IV infusion",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false,
+      "label_native": "regimen"
+    },
+    {
+      "claim_id": "N03",
+      "type": "medication_dose",
+      "statement": "For children and adults, infuse 3 vials together IV over 10 minutes. If further treatment is needed, give 1 vial IV at a time over 10 minutes at intervals of 30–60 minutes. The label specifies no fixed cumulative maximum.",
+      "source_ids": [
+        "dailymed-anascorp-2025"
+      ],
+      "source_location": "§2, Initial Dose and Additional Dosing. §8.4, Pediatric Use",
+      "value": "1",
+      "unit": "vial",
+      "indication": "each additional Anascorp dose as needed",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false,
+      "label_native": "regimen"
+    },
+    {
+      "claim_id": "N04",
+      "type": "timing_criterion",
+      "statement": "For children and adults, infuse 3 vials together IV over 10 minutes. If further treatment is needed, give 1 vial IV at a time over 10 minutes at intervals of 30–60 minutes. The label specifies no fixed cumulative maximum.",
+      "source_ids": [
+        "dailymed-anascorp-2025"
+      ],
+      "source_location": "§2, Initial Dose and Additional Dosing. §8.4, Pediatric Use",
+      "value": "30–60",
+      "unit": "minutes",
+      "indication": "interval between additional Anascorp doses",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false,
+      "label_native": "regimen"
+    },
+    {
+      "claim_id": "N05",
+      "type": "fluid_volume",
+      "statement": "Reconstitute each vial with 5 mL of sterile normal saline, swirling gently and continuously. Combine the initial vials promptly. Dilute the combined dose, or each additional vial, with sterile normal saline to 50 mL total.",
+      "source_ids": [
+        "dailymed-anascorp-2025"
+      ],
+      "source_location": "§2, Initial Dose and Additional Dosing",
+      "value": "5",
+      "unit": "mL",
+      "indication": "sterile normal saline to reconstitute each vial",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false,
+      "label_native": "regimen"
+    },
+    {
+      "claim_id": "N06",
+      "type": "fluid_volume",
+      "statement": "Reconstitute each vial with 5 mL of sterile normal saline, swirling gently and continuously. Combine the initial vials promptly. Dilute the combined dose, or each additional vial, with sterile normal saline to 50 mL total.",
+      "source_ids": [
+        "dailymed-anascorp-2025"
+      ],
+      "source_location": "§2, Initial Dose and Additional Dosing",
+      "value": "50",
+      "unit": "mL",
+      "indication": "total volume for each initial or additional infusion",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false,
+      "label_native": "regimen"
+    },
+    {
+      "claim_id": "N07",
+      "type": "duration",
+      "statement": "Monitor closely during and up to 60 minutes after completion of each infusion for resolution of clinically important signs.",
+      "source_ids": [
+        "dailymed-anascorp-2025"
+      ],
+      "source_location": "Anascorp §2, Initial Dose and Additional Dosing, monitoring after each dose",
+      "value": "60",
+      "unit": "minutes",
+      "indication": "upper interval of close postinfusion monitoring for resolution of signs",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false,
+      "label_native": "safety"
+    },
+    {
+      "claim_id": "N08",
+      "type": "medication_dose",
+      "statement": "For manual IM epinephrine (1 mg/mL), give adults 0.3–0.5 mg and children 0.01 mg/kg up to the adult dose per injection. Prefer the anterolateral thigh. If inaccessible, the deltoid is acceptable.",
+      "source_ids": [
+        "wms-anaphylaxis-2022-full"
+      ],
+      "source_location": "Routes of Administration pp. 80–81 (1B), Table 7 and pediatric footnote p. 82, Dosage pp. 81–83. Dosage p. 81 (1 mg/mL IM solution)",
+      "value": "0.3–0.5",
+      "unit": "mg",
+      "indication": "adult dose of IM epinephrine in WMS guidance",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-anaphylaxis-2022-full"
+      ],
+      "verified": false
+    },
+    {
+      "claim_id": "N09",
+      "type": "medication_dose",
+      "statement": "For manual IM epinephrine (1 mg/mL), give adults 0.3–0.5 mg and children 0.01 mg/kg up to the adult dose per injection. Prefer the anterolateral thigh. If inaccessible, the deltoid is acceptable.",
+      "source_ids": [
+        "wms-anaphylaxis-2022-full"
+      ],
+      "source_location": "Routes of Administration pp. 80–81 (1B), Table 7 and pediatric footnote p. 82, Dosage pp. 81–83. Dosage p. 81 (1 mg/mL IM solution)",
+      "value": "0.01",
+      "unit": "mg/kg",
+      "indication": "pediatric IM epinephrine until the adult dose is reached",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-anaphylaxis-2022-full"
+      ],
+      "verified": false
+    },
+    {
+      "claim_id": "N10",
+      "type": "timing_criterion",
+      "statement": "The Wilderness Medical Society (2022) permits repeat IM epinephrine every 5–15 minutes for inadequate response or hours later for recurrent anaphylaxis.",
+      "source_ids": [
+        "wms-anaphylaxis-2022-full"
+      ],
+      "source_location": "Table 7 including footnote and Dosage p. 83 (1B)",
+      "value": "5–15",
+      "unit": "minutes",
+      "indication": "as-needed interval after an IM dose for inadequate response, with standard IM retreatment also possible for later recurrence",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-anaphylaxis-2022-full"
+      ],
+      "verified": false
+    },
+    {
+      "claim_id": "N11",
+      "type": "duration",
+      "statement": "Arrange follow-up for delayed allergy or serum sickness. Advise immediate contact with a physician or emergency department for rash, itching, fever, muscle or joint pain, swollen nodes or malaise up to 14 days after hospital discharge. Treat delayed reactions as indicated.",
+      "source_ids": [
+        "dailymed-anascorp-2025"
+      ],
+      "source_location": "§5.2 and §17, Patient Counseling Information",
+      "value": "14",
+      "unit": "days",
+      "indication": "immediate-contact counseling window after hospital discharge",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false,
+      "label_native": "safety"
+    },
+    {
+      "claim_id": "N12",
+      "type": "timing_criterion",
+      "statement": "The American Heart Association and Red Cross (2024) say first aid providers may consider a repeat for no response if EMS arrival will exceed 5–10 minutes.",
+      "source_ids": [
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "source_location": "First Aid for Anaphylaxis 4 (2b, B-NR), e538–539. Major Concepts, e524",
+      "value": "5–10",
+      "unit": "minutes",
+      "indication": "first-aid condition for considering a repeat dose: no response and expected EMS arrival exceeding 5–10 minutes",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "verified": false
+    },
+    {
+      "claim_id": "N13",
+      "type": "duration",
+      "statement": "After successful treatment, 1 hour of observation may suffice for a nonsevere reaction with prompt response and low risk of recurrence.",
+      "source_ids": [
+        "wms-anaphylaxis-2022-full"
+      ],
+      "source_location": "Post-treatment Observation Period pp. 86–87, WMS recommendation (2B)",
+      "value": "1",
+      "unit": "hour",
+      "indication": "possible observation after successful prompt treatment of low-risk nonsevere reaction",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-anaphylaxis-2022-full"
+      ],
+      "verified": false
+    },
+    {
+      "claim_id": "N14",
+      "type": "duration",
+      "statement": "Severe presentation, significant comorbidity or multiple epinephrine doses may warrant at least 6 hours of observation. Cardiovascular compromise with hypotension may warrant 12–24 hours.",
+      "source_ids": [
+        "wms-anaphylaxis-2022-full"
+      ],
+      "source_location": "Post-treatment Observation Period p. 87, WMS recommendation (2B)",
+      "value": "6",
+      "unit": "hours",
+      "indication": "possible minimum observation for severe presentation, major comorbidity or repeat epinephrine",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-anaphylaxis-2022-full"
+      ],
+      "verified": false
+    },
+    {
+      "claim_id": "N15",
+      "type": "duration",
+      "statement": "Severe presentation, significant comorbidity or multiple epinephrine doses may warrant at least 6 hours of observation. Cardiovascular compromise with hypotension may warrant 12–24 hours.",
+      "source_ids": [
+        "wms-anaphylaxis-2022-full"
+      ],
+      "source_location": "Post-treatment Observation Period p. 87, WMS recommendation (2B)",
+      "value": "12–24",
+      "unit": "hours",
+      "indication": "possible observation for cardiovascular compromise with hypotension",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-anaphylaxis-2022-full"
+      ],
+      "verified": false
+    },
+    {
+      "claim_id": "N16",
+      "type": "duration",
+      "statement": "The poison center describes cramping beginning 15–60 minutes after a widow bite and usual recovery within 24–48 hours, though symptoms can persist for days.",
+      "source_ids": [
+        "poisoncontrol-black-widow"
+      ],
+      "source_location": "What are the symptoms of a black widow spider bite?",
+      "value": "15–60",
+      "unit": "minutes",
+      "indication": "possible time from widow bite to cramping",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false
+    },
+    {
+      "claim_id": "N17",
+      "type": "duration",
+      "statement": "The poison center describes cramping beginning 15–60 minutes after a widow bite and usual recovery within 24–48 hours, though symptoms can persist for days.",
+      "source_ids": [
+        "poisoncontrol-black-widow"
+      ],
+      "source_location": "What are the symptoms of a black widow spider bite?",
+      "value": "24–48",
+      "unit": "hours",
+      "indication": "usual time to recovery after widow bite, symptoms can last days",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false
+    },
+    {
+      "claim_id": "N18",
+      "type": "timing_criterion",
+      "statement": "Check tetanus protection after a widow bite. If there has been no booster in the previous 5 years, the National Capital Poison Center advises contacting a physician or urgent care.",
+      "source_ids": [
+        "poisoncontrol-black-widow"
+      ],
+      "source_location": "How are black widow spider bites treated?",
+      "value": "5",
+      "unit": "years",
+      "indication": "NCPC lookback for tetanus booster after widow bite",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "poisoncontrol-black-widow"
+      ],
+      "verified": false
+    },
+    {
+      "claim_id": "N19",
+      "type": "medication_concentration",
+      "statement": "For manual IM epinephrine (1 mg/mL), give adults 0.3–0.5 mg and children 0.01 mg/kg up to the adult dose per injection. Prefer the anterolateral thigh. If inaccessible, the deltoid is acceptable.",
+      "source_ids": [
+        "wms-anaphylaxis-2022-full"
+      ],
+      "source_location": "Routes of Administration pp. 80–81 (1B), Table 7 and pediatric footnote p. 82, Dosage pp. 81–83. Dosage p. 81 (1 mg/mL IM solution)",
+      "value": "1",
+      "unit": "mg/mL",
+      "indication": "epinephrine solution for manual IM use in anaphylaxis",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-anaphylaxis-2022-full"
+      ],
+      "verified": false
+    },
+    {
+      "claim_id": "N20",
+      "type": "medication_dose",
+      "statement": "US Tylenol Extra Strength contains 500 mg of acetaminophen per caplet. From age 12 years, the label directs 2 caplets orally every 6 hours while needed, up to 6 caplets in 24 hours unless a doctor directs otherwise. Under 12 years, ask a doctor.",
+      "source_ids": [
+        "tylenol-extra-strength-us-2026"
+      ],
+      "source_location": "Drug Facts, Active ingredient and Directions, pp. 1–2",
+      "value": "500",
+      "unit": "mg",
+      "indication": "acetaminophen per Extra Strength caplet",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false,
+      "label_native": "regimen"
+    },
+    {
+      "claim_id": "N21",
+      "type": "other",
+      "statement": "US Tylenol Extra Strength contains 500 mg of acetaminophen per caplet. From age 12 years, the label directs 2 caplets orally every 6 hours while needed, up to 6 caplets in 24 hours unless a doctor directs otherwise. Under 12 years, ask a doctor.",
+      "source_ids": [
+        "tylenol-extra-strength-us-2026"
+      ],
+      "source_location": "Drug Facts, Active ingredient and Directions, pp. 1–2",
+      "value": "12",
+      "unit": "years",
+      "indication": "minimum age for self-directed Extra Strength caplet directions",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false,
+      "label_native": "regimen"
+    },
+    {
+      "claim_id": "N22",
+      "type": "medication_dose",
+      "statement": "US Tylenol Extra Strength contains 500 mg of acetaminophen per caplet. From age 12 years, the label directs 2 caplets orally every 6 hours while needed, up to 6 caplets in 24 hours unless a doctor directs otherwise. Under 12 years, ask a doctor.",
+      "source_ids": [
+        "tylenol-extra-strength-us-2026"
+      ],
+      "source_location": "Drug Facts, Active ingredient and Directions, pp. 1–2",
+      "value": "2",
+      "unit": "caplets",
+      "indication": "labeled oral acetaminophen dose age 12 and older",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false,
+      "label_native": "regimen"
+    },
+    {
+      "claim_id": "N23",
+      "type": "timing_criterion",
+      "statement": "US Tylenol Extra Strength contains 500 mg of acetaminophen per caplet. From age 12 years, the label directs 2 caplets orally every 6 hours while needed, up to 6 caplets in 24 hours unless a doctor directs otherwise. Under 12 years, ask a doctor.",
+      "source_ids": [
+        "tylenol-extra-strength-us-2026"
+      ],
+      "source_location": "Drug Facts, Active ingredient and Directions, pp. 1–2",
+      "value": "6",
+      "unit": "hours",
+      "indication": "acetaminophen interval while needed",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false,
+      "label_native": "regimen"
+    },
+    {
+      "claim_id": "N24",
+      "type": "medication_dose",
+      "statement": "US Tylenol Extra Strength contains 500 mg of acetaminophen per caplet. From age 12 years, the label directs 2 caplets orally every 6 hours while needed, up to 6 caplets in 24 hours unless a doctor directs otherwise. Under 12 years, ask a doctor.",
+      "source_ids": [
+        "tylenol-extra-strength-us-2026"
+      ],
+      "source_location": "Drug Facts, Active ingredient and Directions, pp. 1–2",
+      "value": "6",
+      "unit": "caplets",
+      "indication": "maximum in 24 hours unless doctor directs otherwise",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false,
+      "label_native": "regimen"
+    },
+    {
+      "claim_id": "N25",
+      "type": "medication_dose",
+      "statement": "For US HEB ibuprofen 200 mg tablets, use the smallest effective dose. From age 12 years, take 1 tablet orally every 4–6 hours as needed. If 1 tablet fails, 2 tablets may be used. Limit to 6 tablets in 24 hours unless a doctor directs otherwise. Under 12 years, ask a doctor.",
+      "source_ids": [
+        "ibuprofen-otc-200-us"
+      ],
+      "source_location": "Drug Facts, Active ingredient and Directions, pp. 1–3",
+      "value": "200",
+      "unit": "mg",
+      "indication": "ibuprofen per tablet",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false,
+      "label_native": "regimen"
+    },
+    {
+      "claim_id": "N26",
+      "type": "other",
+      "statement": "For US HEB ibuprofen 200 mg tablets, use the smallest effective dose. From age 12 years, take 1 tablet orally every 4–6 hours as needed. If 1 tablet fails, 2 tablets may be used. Limit to 6 tablets in 24 hours unless a doctor directs otherwise. Under 12 years, ask a doctor.",
+      "source_ids": [
+        "ibuprofen-otc-200-us"
+      ],
+      "source_location": "Drug Facts, Active ingredient and Directions, pp. 1–3",
+      "value": "12",
+      "unit": "years",
+      "indication": "minimum age for self-directed ibuprofen tablet directions",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false,
+      "label_native": "regimen"
+    },
+    {
+      "claim_id": "N27",
+      "type": "medication_dose",
+      "statement": "For US HEB ibuprofen 200 mg tablets, use the smallest effective dose. From age 12 years, take 1 tablet orally every 4–6 hours as needed. If 1 tablet fails, 2 tablets may be used. Limit to 6 tablets in 24 hours unless a doctor directs otherwise. Under 12 years, ask a doctor.",
+      "source_ids": [
+        "ibuprofen-otc-200-us"
+      ],
+      "source_location": "Drug Facts, Active ingredient and Directions, pp. 1–3",
+      "value": "1",
+      "unit": "tablet",
+      "indication": "initial labeled oral ibuprofen dose age 12 and older",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false,
+      "label_native": "regimen"
+    },
+    {
+      "claim_id": "N28",
+      "type": "timing_criterion",
+      "statement": "For US HEB ibuprofen 200 mg tablets, use the smallest effective dose. From age 12 years, take 1 tablet orally every 4–6 hours as needed. If 1 tablet fails, 2 tablets may be used. Limit to 6 tablets in 24 hours unless a doctor directs otherwise. Under 12 years, ask a doctor.",
+      "source_ids": [
+        "ibuprofen-otc-200-us"
+      ],
+      "source_location": "Drug Facts, Active ingredient and Directions, pp. 1–3",
+      "value": "4–6",
+      "unit": "hours",
+      "indication": "ibuprofen interval while symptoms persist",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false,
+      "label_native": "regimen"
+    },
+    {
+      "claim_id": "N29",
+      "type": "medication_dose",
+      "statement": "For US HEB ibuprofen 200 mg tablets, use the smallest effective dose. From age 12 years, take 1 tablet orally every 4–6 hours as needed. If 1 tablet fails, 2 tablets may be used. Limit to 6 tablets in 24 hours unless a doctor directs otherwise. Under 12 years, ask a doctor.",
+      "source_ids": [
+        "ibuprofen-otc-200-us"
+      ],
+      "source_location": "Drug Facts, Active ingredient and Directions, pp. 1–3",
+      "value": "2",
+      "unit": "tablets",
+      "indication": "ibuprofen dose permitted if one tablet ineffective",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false,
+      "label_native": "regimen"
+    },
+    {
+      "claim_id": "N30",
+      "type": "medication_dose",
+      "statement": "For US HEB ibuprofen 200 mg tablets, use the smallest effective dose. From age 12 years, take 1 tablet orally every 4–6 hours as needed. If 1 tablet fails, 2 tablets may be used. Limit to 6 tablets in 24 hours unless a doctor directs otherwise. Under 12 years, ask a doctor.",
+      "source_ids": [
+        "ibuprofen-otc-200-us"
+      ],
+      "source_location": "Drug Facts, Active ingredient and Directions, pp. 1–3",
+      "value": "6",
+      "unit": "tablets",
+      "indication": "maximum in 24 hours unless doctor directs otherwise",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false,
+      "label_native": "regimen"
+    },
+    {
+      "claim_id": "N31",
+      "type": "timing_criterion",
+      "statement": "Do not use ibuprofen after an allergic reaction to any pain reliever or fever reducer, or immediately before or after heart surgery. In pregnancy or lactation ask a health professional first. At 20 weeks of pregnancy or later use only if specifically directed by a doctor.",
+      "source_ids": [
+        "ibuprofen-otc-200-us"
+      ],
+      "source_location": "Drug Facts, Do not use and If pregnant or breast-feeding, pp. 2–3",
+      "value": "20",
+      "unit": "weeks",
+      "indication": "gestational age at or beyond which ibuprofen requires specific doctor direction",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false,
+      "label_native": "safety"
+    },
+    {
+      "claim_id": "N32",
+      "type": "medication_dose",
+      "statement": "WMS limits total acetaminophen from all routes to 60 mg/kg per day or 4 g per day in four divided doses.",
+      "source_ids": [
+        "doi-10-1177-10806032241248422"
+      ],
+      "source_location": "Acetaminophen recommendations, manuscript p. 15 lines 319–326",
+      "value": "60",
+      "unit": "mg/kg",
+      "indication": "WMS weight-based maximum total acetaminophen per day, all routes",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "doi-10-1177-10806032241248422"
+      ],
+      "verified": false
+    },
+    {
+      "claim_id": "N33",
+      "type": "medication_dose",
+      "statement": "WMS limits total acetaminophen from all routes to 60 mg/kg per day or 4 g per day in four divided doses.",
+      "source_ids": [
+        "doi-10-1177-10806032241248422"
+      ],
+      "source_location": "Acetaminophen recommendations, manuscript p. 15 lines 319–326",
+      "value": "4",
+      "unit": "g",
+      "indication": "WMS absolute total acetaminophen per day, all routes",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "doi-10-1177-10806032241248422"
+      ],
+      "verified": false
+    },
+    {
+      "claim_id": "N34",
+      "type": "other",
+      "statement": "WMS limits total acetaminophen from all routes to 60 mg/kg per day or 4 g per day in four divided doses.",
+      "source_ids": [
+        "doi-10-1177-10806032241248422"
+      ],
+      "source_location": "Acetaminophen recommendations, manuscript p. 15 lines 319–326",
+      "value": "four",
+      "unit": "divided doses",
+      "indication": "WMS division of total daily acetaminophen dose",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "doi-10-1177-10806032241248422"
+      ],
+      "verified": false
+    },
+    {
+      "claim_id": "N35",
+      "type": "timing_criterion",
+      "statement": "For example, under WMS guidance an authorized responder may repeat IM epinephrine for persistent shock 5 minutes after the first dose even if hives have faded. With full recovery, observe for recurrence.",
+      "source_ids": [
+        "wms-anaphylaxis-2022-full"
+      ],
+      "source_location": "Field example applying Dosage p. 83 and Post-treatment Observation pp. 86–87, not a separate interval or mandate",
+      "value": "5",
+      "unit": "minutes",
+      "indication": "illustrative earliest WMS repeat IM dose for persistent shock, reassess continuously",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false
+    },
+    {
+      "claim_id": "N36",
+      "type": "other",
+      "statement": "The insert permits deferral and consideration of muscle relaxants in otherwise healthy patients between ages 16 and 60 years. For patients older than 60 years, it cites literature favoring antivenin as initial therapy because complications are more likely.",
+      "source_ids": [
+        "latrodectus-antivenin-us-label"
+      ],
+      "source_location": "Indications and Usage, p. 2, and Precautions, Geriatric Use, p. 3",
+      "value": "16",
+      "unit": "years",
+      "indication": "lower age named in Merck deferral wording, endpoint inclusion unspecified",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false,
+      "label_native": "indication"
+    },
+    {
+      "claim_id": "N37",
+      "type": "other",
+      "statement": "The insert permits deferral and consideration of muscle relaxants in otherwise healthy patients between ages 16 and 60 years. For patients older than 60 years, it cites literature favoring antivenin as initial therapy because complications are more likely.",
+      "source_ids": [
+        "latrodectus-antivenin-us-label"
+      ],
+      "source_location": "Indications and Usage, p. 2, and Precautions, Geriatric Use, p. 3",
+      "value": "60",
+      "unit": "years",
+      "indication": "upper age named in Merck deferral wording, preference for initial treatment only above this age",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false,
+      "label_native": "indication"
+    },
+    {
+      "claim_id": "N38",
+      "type": "fluid_volume",
+      "statement": "Inject up to 0.02 mL intradermally using normal horse serum at a final dilution of 1:10 in physiologic saline. Read at 10 minutes. An urticarial wheal with surrounding redness is positive. A saline control helps interpretation.",
+      "source_ids": [
+        "latrodectus-antivenin-us-label"
+      ],
+      "source_location": "Warnings, Skin test, p. 2. How Supplied, p. 4 (kit test serum is already 1:10)",
+      "value": "0.02",
+      "unit": "mL",
+      "indication": "upper intradermal test volume of diluted normal horse serum",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false,
+      "label_native": "safety"
+    },
+    {
+      "claim_id": "N39",
+      "type": "medication_concentration",
+      "statement": "Inject up to 0.02 mL intradermally using normal horse serum at a final dilution of 1:10 in physiologic saline. Read at 10 minutes. An urticarial wheal with surrounding redness is positive. A saline control helps interpretation.",
+      "source_ids": [
+        "latrodectus-antivenin-us-label"
+      ],
+      "source_location": "Warnings, Skin test, p. 2. How Supplied, p. 4 (kit test serum is already 1:10)",
+      "value": "1:10",
+      "unit": "dilution",
+      "indication": "normal horse serum for the skin test",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false,
+      "label_native": "safety"
+    },
+    {
+      "claim_id": "N40",
+      "type": "timing_criterion",
+      "statement": "Inject up to 0.02 mL intradermally using normal horse serum at a final dilution of 1:10 in physiologic saline. Read at 10 minutes. An urticarial wheal with surrounding redness is positive. A saline control helps interpretation.",
+      "source_ids": [
+        "latrodectus-antivenin-us-label"
+      ],
+      "source_location": "Warnings, Skin test, p. 2. How Supplied, p. 4 (kit test serum is already 1:10)",
+      "value": "10",
+      "unit": "minutes",
+      "indication": "read intradermal sensitivity test",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false,
+      "label_native": "safety"
+    },
+    {
+      "claim_id": "N41",
+      "type": "medication_dose",
+      "statement": "Instill 1 drop of diluted normal horse serum into the conjunctival sac. Use 1:10 for adults and 1:100 for children. Itching and conjunctival redness indicate a positive result, usually within 10 minutes. Neither negative test excludes anaphylaxis.",
+      "source_ids": [
+        "latrodectus-antivenin-us-label"
+      ],
+      "source_location": "Warnings, Conjunctival test and preceding paragraph, p. 2",
+      "value": "1",
+      "unit": "drop",
+      "indication": "conjunctival test dose of age-appropriate diluted normal horse serum",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false,
+      "label_native": "safety"
+    },
+    {
+      "claim_id": "N42",
+      "type": "medication_concentration",
+      "statement": "Instill 1 drop of diluted normal horse serum into the conjunctival sac. Use 1:10 for adults and 1:100 for children. Itching and conjunctival redness indicate a positive result, usually within 10 minutes. Neither negative test excludes anaphylaxis.",
+      "source_ids": [
+        "latrodectus-antivenin-us-label"
+      ],
+      "source_location": "Warnings, Conjunctival test and preceding paragraph, p. 2",
+      "value": "1:10",
+      "unit": "dilution",
+      "indication": "adult conjunctival normal horse serum test",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false,
+      "label_native": "safety"
+    },
+    {
+      "claim_id": "N43",
+      "type": "medication_concentration",
+      "statement": "Instill 1 drop of diluted normal horse serum into the conjunctival sac. Use 1:10 for adults and 1:100 for children. Itching and conjunctival redness indicate a positive result, usually within 10 minutes. Neither negative test excludes anaphylaxis.",
+      "source_ids": [
+        "latrodectus-antivenin-us-label"
+      ],
+      "source_location": "Warnings, Conjunctival test and preceding paragraph, p. 2",
+      "value": "1:100",
+      "unit": "dilution",
+      "indication": "child conjunctival normal horse serum test",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false,
+      "label_native": "safety"
+    },
+    {
+      "claim_id": "N44",
+      "type": "duration",
+      "statement": "Instill 1 drop of diluted normal horse serum into the conjunctival sac. Use 1:10 for adults and 1:100 for children. Itching and conjunctival redness indicate a positive result, usually within 10 minutes. Neither negative test excludes anaphylaxis.",
+      "source_ids": [
+        "latrodectus-antivenin-us-label"
+      ],
+      "source_location": "Warnings, Conjunctival test and preceding paragraph, p. 2",
+      "value": "10",
+      "unit": "minutes",
+      "indication": "usual time for positive conjunctival findings",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false,
+      "label_native": "safety"
+    },
+    {
+      "claim_id": "N45",
+      "type": "fluid_volume",
+      "statement": "With a sterile syringe add 2.5 mL of Sterile Water for Injection to the widow antivenin vial. With the needle still in the stopper, shake until dissolved and inspect for particles. The initial adult or child dose is 1 whole restored vial (2.5 mL). Discard unused portions.",
+      "source_ids": [
+        "latrodectus-antivenin-us-label"
+      ],
+      "source_location": "Dosage and Administration, p. 4",
+      "value": "2.5",
+      "unit": "mL",
+      "indication": "Sterile Water for Injection used to restore a single-dose vial",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false,
+      "label_native": "regimen"
+    },
+    {
+      "claim_id": "N46",
+      "type": "medication_dose",
+      "statement": "With a sterile syringe add 2.5 mL of Sterile Water for Injection to the widow antivenin vial. With the needle still in the stopper, shake until dissolved and inspect for particles. The initial adult or child dose is 1 whole restored vial (2.5 mL). Discard unused portions.",
+      "source_ids": [
+        "latrodectus-antivenin-us-label"
+      ],
+      "source_location": "Dosage and Administration, p. 4",
+      "value": "2.5",
+      "unit": "mL",
+      "indication": "entire initial restored widow antivenin vial for adult or child",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false,
+      "label_native": "regimen"
+    },
+    {
+      "claim_id": "N47",
+      "type": "fluid_volume",
+      "statement": "The dose may be given IM, preferably in the anterolateral thigh. For IV use, give the restored dose in 10–50 mL of saline over 15 minutes. IV is preferred in severe cases, in shock or in children under 12 years.",
+      "source_ids": [
+        "latrodectus-antivenin-us-label"
+      ],
+      "source_location": "Dosage and Administration, p. 4",
+      "value": "10–50",
+      "unit": "mL",
+      "indication": "saline for IV widow antivenin",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false,
+      "label_native": "regimen"
+    },
+    {
+      "claim_id": "N48",
+      "type": "duration",
+      "statement": "The dose may be given IM, preferably in the anterolateral thigh. For IV use, give the restored dose in 10–50 mL of saline over 15 minutes. IV is preferred in severe cases, in shock or in children under 12 years.",
+      "source_ids": [
+        "latrodectus-antivenin-us-label"
+      ],
+      "source_location": "Dosage and Administration, p. 4",
+      "value": "15",
+      "unit": "minutes",
+      "indication": "IV widow antivenin administration",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false,
+      "label_native": "regimen"
+    },
+    {
+      "claim_id": "N49",
+      "type": "other",
+      "statement": "The dose may be given IM, preferably in the anterolateral thigh. For IV use, give the restored dose in 10–50 mL of saline over 15 minutes. IV is preferred in severe cases, in shock or in children under 12 years.",
+      "source_ids": [
+        "latrodectus-antivenin-us-label"
+      ],
+      "source_location": "Dosage and Administration, p. 4",
+      "value": "12",
+      "unit": "years",
+      "indication": "IV preferred by age alone below this boundary",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false,
+      "label_native": "regimen"
+    },
+    {
+      "claim_id": "N50",
+      "type": "duration",
+      "statement": "One vial usually suffices. In the IM instructions, Merck describes usual relief within 1–3 hours and allows a second dose in some cases. It gives neither a repeat interval nor a cumulative maximum.",
+      "source_ids": [
+        "latrodectus-antivenin-us-label"
+      ],
+      "source_location": "Dosage and Administration, IM and IV paragraphs, p. 4",
+      "value": "1–3",
+      "unit": "hours",
+      "indication": "usual symptom relief, not a redosing interval",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false,
+      "label_native": "regimen"
+    },
+    {
+      "claim_id": "N51",
+      "type": "medication_dose",
+      "statement": "One vial usually suffices. In the IM instructions, Merck describes usual relief within 1–3 hours and allows a second dose in some cases. It gives neither a repeat interval nor a cumulative maximum.",
+      "source_ids": [
+        "latrodectus-antivenin-us-label"
+      ],
+      "source_location": "Dosage and Administration, IM and IV paragraphs, p. 4",
+      "value": "second",
+      "unit": "dose",
+      "indication": "possible additional whole-vial widow dose discussed in IM paragraph, no scheduled repeat",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false,
+      "label_native": "regimen"
+    },
+    {
+      "claim_id": "N52",
+      "type": "duration",
+      "statement": "After widow antivenin, observe for serum sickness for an average of 8–12 days from administration.",
+      "source_ids": [
+        "latrodectus-antivenin-us-label"
+      ],
+      "source_location": "Warnings, p. 2, Adverse Reactions, p. 4",
+      "value": "8–12",
+      "unit": "days",
+      "indication": "average serum sickness surveillance period after widow antivenin administration",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false,
+      "label_native": "safety"
+    },
+    {
+      "claim_id": "N53",
+      "type": "other",
+      "statement": "Ask a doctor first if the stomach bleeding warning applies. Risks include age 60 years or older, prior ulcers or bleeding problems, anticoagulants, steroids, other NSAIDs, 3 or more alcoholic drinks daily during use, or taking more or longer than directed.",
+      "source_ids": [
+        "ibuprofen-otc-200-us"
+      ],
+      "source_location": "Warnings, Stomach bleeding warning and Ask a doctor / Ask a doctor or pharmacist, pp. 1–2",
+      "value": "60",
+      "unit": "years",
+      "indication": "ibuprofen stomach bleeding warning from this age",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false,
+      "label_native": "safety"
+    },
+    {
+      "claim_id": "N54",
+      "type": "other",
+      "statement": "Ask a doctor first if the stomach bleeding warning applies. Risks include age 60 years or older, prior ulcers or bleeding problems, anticoagulants, steroids, other NSAIDs, 3 or more alcoholic drinks daily during use, or taking more or longer than directed.",
+      "source_ids": [
+        "ibuprofen-otc-200-us"
+      ],
+      "source_location": "Warnings, Stomach bleeding warning and Ask a doctor / Ask a doctor or pharmacist, pp. 1–2",
+      "value": "3",
+      "unit": "alcoholic drinks daily",
+      "indication": "increased ibuprofen bleeding risk at or above this amount",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false,
+      "label_native": "safety"
+    },
+    {
+      "claim_id": "N55",
+      "type": "duration",
+      "statement": "Both labels say to stop and ask a doctor for new symptoms, pain that worsens or lasts more than 10 days, or fever that worsens or lasts more than 3 days. Tylenol also limits use to 10 days unless a doctor directs otherwise.",
+      "source_ids": [
+        "tylenol-extra-strength-us-2026",
+        "ibuprofen-otc-200-us"
+      ],
+      "source_location": "Both Drug Facts, Stop use and ask a doctor. Tylenol Directions, p. 2",
+      "value": "10",
+      "unit": "days",
+      "indication": "both pain duration triggers and separate Tylenol self-use limit",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false,
+      "label_native": "safety"
+    },
+    {
+      "claim_id": "N56",
+      "type": "duration",
+      "statement": "Both labels say to stop and ask a doctor for new symptoms, pain that worsens or lasts more than 10 days, or fever that worsens or lasts more than 3 days. Tylenol also limits use to 10 days unless a doctor directs otherwise.",
+      "source_ids": [
+        "tylenol-extra-strength-us-2026",
+        "ibuprofen-otc-200-us"
+      ],
+      "source_location": "Both Drug Facts, Stop use and ask a doctor. Tylenol Directions, p. 2",
+      "value": "3",
+      "unit": "days",
+      "indication": "fever stop-and-consult limit",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false,
+      "label_native": "safety"
+    },
+    {
+      "claim_id": "N57",
+      "type": "other",
+      "statement": "Do not use with other acetaminophen products or if allergic to any ingredient. Ask a doctor or pharmacist about uncertain ingredients or warfarin use. Ask a doctor first for liver disease and a health professional for pregnancy or lactation. The label warns of severe liver damage with more than 4,000 mg in 24 hours, concurrent acetaminophen products or 3 or more alcoholic drinks daily during use.",
+      "source_ids": [
+        "tylenol-extra-strength-us-2026"
+      ],
+      "source_location": "Drug Facts, Warnings and Do not use, pp. 1–2",
+      "value": "3",
+      "unit": "alcoholic drinks daily",
+      "indication": "acetaminophen liver warning at or above this daily consumption",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false,
+      "label_native": "safety"
+    },
+    {
+      "claim_id": "N58",
+      "type": "timing_criterion",
+      "statement": "If resuming, Merck specifies waiting at least 30 minutes after a reaction and repeating the last graded dose that caused no reaction.",
+      "source_ids": [
+        "latrodectus-antivenin-us-label"
+      ],
+      "source_location": "Warnings, Desensitization steps 2 and 4, pp. 2–3",
+      "value": "30",
+      "unit": "minutes",
+      "indication": "minimum before a specialist restarts graded widow antivenin after a reaction, if still necessary to save life",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false,
+      "label_native": "safety"
+    },
+    {
+      "claim_id": "N59",
+      "type": "medication_dose",
+      "statement": "With a sterile syringe add 2.5 mL of Sterile Water for Injection to the widow antivenin vial. With the needle still in the stopper, shake until dissolved and inspect for particles. The initial adult or child dose is 1 whole restored vial (2.5 mL). Discard unused portions.",
+      "source_ids": [
+        "latrodectus-antivenin-us-label"
+      ],
+      "source_location": "Dosage and Administration, p. 4",
+      "value": "1",
+      "unit": "vial",
+      "indication": "initial adult or pediatric dose of reconstituted widow antivenin",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false,
+      "label_native": "regimen"
+    },
+    {
+      "claim_id": "N60",
+      "type": "medication_dose",
+      "statement": "For oral ibuprofen, the WMS pain guideline describes 200–400 mg every 6 hours as needed in adults and 5–10 mg/kg in children. It gives no separate pediatric interval or daily limit here.",
+      "source_ids": [
+        "doi-10-1177-10806032241248422"
+      ],
+      "source_location": "WMS acute pain 2024 p. 17 lines 359–364, narrative recommended analgesic dosing. Graded recommendations p. 18 lines 378–388 concern the class.",
+      "value": "200–400",
+      "unit": "mg",
+      "indication": "adult oral ibuprofen for pain, WMS",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "doi-10-1177-10806032241248422"
+      ],
+      "verified": false
+    },
+    {
+      "claim_id": "N61",
+      "type": "timing_criterion",
+      "statement": "For oral ibuprofen, the WMS pain guideline describes 200–400 mg every 6 hours as needed in adults and 5–10 mg/kg in children. It gives no separate pediatric interval or daily limit here.",
+      "source_ids": [
+        "doi-10-1177-10806032241248422"
+      ],
+      "source_location": "WMS acute pain 2024 p. 17 lines 359–364, narrative recommended analgesic dosing. Graded recommendations p. 18 lines 378–388 concern the class.",
+      "value": "6",
+      "unit": "hours",
+      "indication": "adult interval for as-needed oral ibuprofen, WMS",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "doi-10-1177-10806032241248422"
+      ],
+      "verified": false
+    },
+    {
+      "claim_id": "N62",
+      "type": "medication_dose",
+      "statement": "For oral ibuprofen, the WMS pain guideline describes 200–400 mg every 6 hours as needed in adults and 5–10 mg/kg in children. It gives no separate pediatric interval or daily limit here.",
+      "source_ids": [
+        "doi-10-1177-10806032241248422"
+      ],
+      "source_location": "WMS acute pain 2024 p. 17 lines 359–364, narrative recommended analgesic dosing. Graded recommendations p. 18 lines 378–388 concern the class.",
+      "value": "5–10",
+      "unit": "mg/kg",
+      "indication": "pediatric oral ibuprofen for pain, WMS narrative dose range",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "doi-10-1177-10806032241248422"
+      ],
+      "verified": false
+    },
+    {
+      "claim_id": "N63",
+      "type": "other",
+      "statement": "Consider two children aged 12 years with persistent pain after one HEB tablet. A two-tablet dose of 400 mg reaches the top of the WMS pediatric range at 40 kg and exceeds it at 30 kg.",
+      "source_ids": [
+        "doi-10-1177-10806032241248422",
+        "ibuprofen-otc-200-us"
+      ],
+      "source_location": "Illustrative arithmetic from WMS pain p. 17 lines 361–363 and HEB Drug Facts, Active ingredient and Directions. No weight cutoff for self-treatment",
+      "value": "12",
+      "unit": "years",
+      "indication": "example children at the HEB age boundary",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false
+    },
+    {
+      "claim_id": "N64",
+      "type": "medication_dose",
+      "statement": "Consider two children aged 12 years with persistent pain after one HEB tablet. A two-tablet dose of 400 mg reaches the top of the WMS pediatric range at 40 kg and exceeds it at 30 kg.",
+      "source_ids": [
+        "doi-10-1177-10806032241248422",
+        "ibuprofen-otc-200-us"
+      ],
+      "source_location": "Illustrative arithmetic from WMS pain p. 17 lines 361–363 and HEB Drug Facts, Active ingredient and Directions. No weight cutoff for self-treatment",
+      "value": "400",
+      "unit": "mg",
+      "indication": "illustrative amount in two HEB tablets, not a pediatric order",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false
+    },
+    {
+      "claim_id": "N65",
+      "type": "other",
+      "statement": "Consider two children aged 12 years with persistent pain after one HEB tablet. A two-tablet dose of 400 mg reaches the top of the WMS pediatric range at 40 kg and exceeds it at 30 kg.",
+      "source_ids": [
+        "doi-10-1177-10806032241248422",
+        "ibuprofen-otc-200-us"
+      ],
+      "source_location": "Illustrative arithmetic from WMS pain p. 17 lines 361–363 and HEB Drug Facts, Active ingredient and Directions. No weight cutoff for self-treatment",
+      "value": "40",
+      "unit": "kg",
+      "indication": "example weight where two HEB tablets equal the upper WMS pediatric dose",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false
+    },
+    {
+      "claim_id": "N66",
+      "type": "other",
+      "statement": "Consider two children aged 12 years with persistent pain after one HEB tablet. A two-tablet dose of 400 mg reaches the top of the WMS pediatric range at 40 kg and exceeds it at 30 kg.",
+      "source_ids": [
+        "doi-10-1177-10806032241248422",
+        "ibuprofen-otc-200-us"
+      ],
+      "source_location": "Illustrative arithmetic from WMS pain p. 17 lines 361–363 and HEB Drug Facts, Active ingredient and Directions. No weight cutoff for self-treatment",
+      "value": "30",
+      "unit": "kg",
+      "indication": "example weight where two HEB tablets exceed the WMS pediatric dose",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false
+    },
+    {
+      "claim_id": "N67",
+      "type": "medication_dose",
+      "statement": "Do not use with other acetaminophen products or if allergic to any ingredient. Ask a doctor or pharmacist about uncertain ingredients or warfarin use. Ask a doctor first for liver disease and a health professional for pregnancy or lactation. The label warns of severe liver damage with more than 4,000 mg in 24 hours, concurrent acetaminophen products or 3 or more alcoholic drinks daily during use.",
+      "source_ids": [
+        "tylenol-extra-strength-us-2026"
+      ],
+      "source_location": "Drug Facts, Warnings and Do not use, pp. 1–2",
+      "value": "4,000",
+      "unit": "mg",
+      "indication": "Tylenol liver warning above this total in 24 hours, not package dosing permission",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false,
+      "label_native": "safety"
+    },
+    {
+      "claim_id": "N68",
+      "type": "other",
+      "statement": "An arrival estimate of exactly 10 minutes exceeds the lower end but only equals the upper end. The first aid guideline leaves this case open.",
+      "source_ids": [
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "source_location": "Interpretation of 2024 AHA/Red Cross First Aid for Anaphylaxis 4 e538–539 and Major Concepts e524",
+      "value": "10",
+      "unit": "minutes",
+      "indication": "example arrival estimate at upper endpoint, no separate repeat threshold",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false
+    },
+    {
+      "claim_id": "N69",
+      "type": "other",
+      "statement": "An adult whose pain returns after 4 hours is within the HEB interval but early under the WMS schedule. Neither source reconciles the regimens.",
+      "source_ids": [
+        "ibuprofen-otc-200-us",
+        "doi-10-1177-10806032241248422"
+      ],
+      "source_location": "Example comparing HEB Directions p. 3 with WMS pain p. 17 lines 361–363",
+      "value": "4",
+      "unit": "hours",
+      "indication": "example adult symptom recurrence at earliest HEB repeat time, not an additional order",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false
+    },
+    {
+      "claim_id": "N70",
+      "type": "other",
+      "statement": "For example, four full two-caplet doses within 24 hours would exceed the Tylenol package limit for self-care.",
+      "source_ids": [
+        "tylenol-extra-strength-us-2026",
+        "doi-10-1177-10806032241248422"
+      ],
+      "source_location": "Illustration comparing Tylenol Directions p. 2 with WMS pain p. 15 lines 320–322",
+      "value": "four",
+      "unit": "doses",
+      "indication": "example exceeding Tylenol self-care maximum, not a regimen",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false
+    },
+    {
+      "claim_id": "N71",
+      "type": "other",
+      "statement": "Merck specifies storage and shipping at 2–8 °C without freezing. The restored solution may be opalescent and range from straw to dark iced tea in color.",
+      "source_ids": [
+        "latrodectus-antivenin-us-label"
+      ],
+      "source_location": "Description p. 1 and How Supplied, Storage p. 4",
+      "value": "2–8",
+      "unit": "°C",
+      "indication": "Merck widow antivenin storage and shipping temperature",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false,
+      "label_native": "safety"
+    },
+    {
+      "claim_id": "N72",
+      "type": "other",
+      "statement": "Store Anascorp at room temperature up to 25 °C and do not freeze. Brief excursions up to 40 °C are permitted.",
+      "source_ids": [
+        "dailymed-anascorp-2025"
+      ],
+      "source_location": "§16 How Supplied/Storage and Handling",
+      "value": "25",
+      "unit": "°C",
+      "indication": "Anascorp room temperature storage upper limit",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false,
+      "label_native": "safety"
+    },
+    {
+      "claim_id": "N73",
+      "type": "other",
+      "statement": "Store Anascorp at room temperature up to 25 °C and do not freeze. Brief excursions up to 40 °C are permitted.",
+      "source_ids": [
+        "dailymed-anascorp-2025"
+      ],
+      "source_location": "§16 How Supplied/Storage and Handling",
+      "value": "40",
+      "unit": "°C",
+      "indication": "Anascorp brief temperature excursion upper limit",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false,
+      "label_native": "safety"
+    },
+    {
+      "claim_id": "N74",
+      "type": "duration",
+      "statement": "In the Anascorp studies, resolution of clinically important signs within 4 hours of starting infusion was an efficacy endpoint.",
+      "source_ids": [
+        "dailymed-anascorp-2025"
+      ],
+      "source_location": "§14 Clinical Studies, definition of success. Study endpoint only.",
+      "value": "4",
+      "unit": "hours",
+      "indication": "study outcome window from infusion start, not a clinical deadline",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false
+    },
+    {
+      "claim_id": "N75",
+      "type": "medication_dose",
+      "statement": "The 2022 Wilderness Medical Society (WMS) anaphylaxis guideline accepts a 0.15 mg pediatric epinephrine autoinjector dose at 7.5–25 kg.",
+      "source_ids": [
+        "wms-anaphylaxis-2022-full"
+      ],
+      "source_location": "WMS Dosage p. 83, pediatric autoinjectors. Narrative guidance, distinct from individual device labeling and manual IM doses.",
+      "value": "0.15",
+      "unit": "mg",
+      "indication": "pediatric fixed-dose IM epinephrine accepted by WMS for 7.5–25 kg",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-anaphylaxis-2022-full"
+      ],
+      "verified": false
+    },
+    {
+      "claim_id": "N76",
+      "type": "other",
+      "statement": "The 2022 Wilderness Medical Society (WMS) anaphylaxis guideline accepts a 0.15 mg pediatric epinephrine autoinjector dose at 7.5–25 kg.",
+      "source_ids": [
+        "wms-anaphylaxis-2022-full"
+      ],
+      "source_location": "WMS Dosage p. 83, pediatric autoinjectors. Narrative guidance, distinct from individual device labeling and manual IM doses.",
+      "value": "7.5–25",
+      "unit": "kg",
+      "indication": "weight range for WMS pediatric fixed-dose example",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-anaphylaxis-2022-full"
+      ],
+      "verified": false
+    },
+    {
+      "claim_id": "N77",
+      "type": "other",
+      "statement": "Massive envenomation can kill without allergy. The American Heart Association and American Red Cross describe deaths generally after at least 20 stings from large hornets or hundreds of honeybee stings.",
+      "source_ids": [
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "source_location": "Bee and Wasp Stings background e544, descriptive exposure patterns only",
+      "value": "20",
+      "unit": "large hornet stings",
+      "indication": "lower end of general fatal exposure description, not a triage threshold",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false
+    },
+    {
+      "claim_id": "N78",
+      "type": "timing_criterion",
+      "statement": "Merck specifies graded subcutaneous injections at 15- or 30-minute intervals, preferably 30 minutes. After 0.5 mL of undiluted antivenin without reaction, step 5 says it is probably safe to continue at 15-minute intervals until the full dose has been given.",
+      "source_ids": [
+        "latrodectus-antivenin-us-label"
+      ],
+      "source_location": "Merck Warnings, Desensitization steps 1–5 pp. 2–3, including distinct timing and conditional completion in step 5. Not a standalone protocol.",
+      "value": "15",
+      "unit": "minutes",
+      "indication": "minimum between graded injections and interval for conditional completion under step 5",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false,
+      "label_native": "regimen"
+    },
+    {
+      "claim_id": "N79",
+      "type": "timing_criterion",
+      "statement": "Merck specifies graded subcutaneous injections at 15- or 30-minute intervals, preferably 30 minutes. After 0.5 mL of undiluted antivenin without reaction, step 5 says it is probably safe to continue at 15-minute intervals until the full dose has been given.",
+      "source_ids": [
+        "latrodectus-antivenin-us-label"
+      ],
+      "source_location": "Merck Warnings, Desensitization steps 1–5 pp. 2–3, including distinct timing and conditional completion in step 5. Not a standalone protocol.",
+      "value": "30",
+      "unit": "minutes",
+      "indication": "preferred interval under step 2 for reaction-free graded injections",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false,
+      "label_native": "regimen"
+    },
+    {
+      "claim_id": "N80",
+      "type": "medication_dose",
+      "statement": "Merck specifies graded subcutaneous injections at 15- or 30-minute intervals, preferably 30 minutes. After 0.5 mL of undiluted antivenin without reaction, step 5 says it is probably safe to continue at 15-minute intervals until the full dose has been given.",
+      "source_ids": [
+        "latrodectus-antivenin-us-label"
+      ],
+      "source_location": "Merck Warnings, Desensitization steps 1–5 pp. 2–3, including distinct timing and conditional completion in step 5. Not a standalone protocol.",
+      "value": "0.5",
+      "unit": "mL",
+      "indication": "tolerated undiluted graded injection preceding conditional completion under step 5",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false,
+      "label_native": "regimen"
+    },
+    {
+      "claim_id": "N81",
+      "type": "other",
+      "statement": "For a 40 kg adolescent, the WMS weight limit gives 2,400 mg of acetaminophen per day. Divided equally, that is 600 mg per dose, less than the 1,000 mg in two Extra Strength caplets.",
+      "source_ids": [
+        "doi-10-1177-10806032241248422",
+        "tylenol-extra-strength-us-2026"
+      ],
+      "source_location": "Illustrative arithmetic only. WMS acute pain p. 15 lines 320–322 and Tylenol Extra Strength Drug Facts, Active ingredient and Directions. Not a formulation or dose recommendation.",
+      "value": "40",
+      "unit": "kg",
+      "indication": "illustrative weight, not a treatment cutoff",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false
+    },
+    {
+      "claim_id": "N82",
+      "type": "medication_dose",
+      "statement": "For a 40 kg adolescent, the WMS weight limit gives 2,400 mg of acetaminophen per day. Divided equally, that is 600 mg per dose, less than the 1,000 mg in two Extra Strength caplets.",
+      "source_ids": [
+        "doi-10-1177-10806032241248422",
+        "tylenol-extra-strength-us-2026"
+      ],
+      "source_location": "Illustrative arithmetic only. WMS acute pain p. 15 lines 320–322 and Tylenol Extra Strength Drug Facts, Active ingredient and Directions. Not a formulation or dose recommendation.",
+      "value": "2,400",
+      "unit": "mg",
+      "indication": "illustrative daily weight-based maximum at 40 kg",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false
+    },
+    {
+      "claim_id": "N83",
+      "type": "medication_dose",
+      "statement": "For a 40 kg adolescent, the WMS weight limit gives 2,400 mg of acetaminophen per day. Divided equally, that is 600 mg per dose, less than the 1,000 mg in two Extra Strength caplets.",
+      "source_ids": [
+        "doi-10-1177-10806032241248422",
+        "tylenol-extra-strength-us-2026"
+      ],
+      "source_location": "Illustrative arithmetic only. WMS acute pain p. 15 lines 320–322 and Tylenol Extra Strength Drug Facts, Active ingredient and Directions. Not a formulation or dose recommendation.",
+      "value": "600",
+      "unit": "mg",
+      "indication": "illustrative equal share of the WMS maximum at 40 kg, not a dose order",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false
+    },
+    {
+      "claim_id": "N84",
+      "type": "medication_dose",
+      "statement": "For a 40 kg adolescent, the WMS weight limit gives 2,400 mg of acetaminophen per day. Divided equally, that is 600 mg per dose, less than the 1,000 mg in two Extra Strength caplets.",
+      "source_ids": [
+        "doi-10-1177-10806032241248422",
+        "tylenol-extra-strength-us-2026"
+      ],
+      "source_location": "Illustrative arithmetic only. WMS acute pain p. 15 lines 320–322 and Tylenol Extra Strength Drug Facts, Active ingredient and Directions. Not a formulation or dose recommendation.",
+      "value": "1,000",
+      "unit": "mg",
+      "indication": "amount in two 500 mg caplets, comparison only",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false
+    },
+    {
+      "claim_id": "N85",
+      "type": "other",
+      "statement": "WMS describes refractory anaphylaxis as requiring at least 3 doses of epinephrine during initial treatment.",
+      "source_ids": [
+        "wms-anaphylaxis-2022-full"
+      ],
+      "source_location": "WMS 2022 Refractory Anaphylaxis p. 86, opening definition. Descriptive, not a threshold for rescue.",
+      "value": "3",
+      "unit": "doses",
+      "indication": "reported definition of refractory anaphylaxis during initial treatment, not a wait or stop rule",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false
+    },
+    {
+      "claim_id": "N86",
+      "type": "duration",
+      "statement": "US Tylenol Extra Strength contains 500 mg of acetaminophen per caplet. From age 12 years, the label directs 2 caplets orally every 6 hours while needed, up to 6 caplets in 24 hours unless a doctor directs otherwise. Under 12 years, ask a doctor.",
+      "source_ids": [
+        "tylenol-extra-strength-us-2026"
+      ],
+      "source_location": "Drug Facts, Active ingredient and Directions, pp. 1–2",
+      "value": "24",
+      "unit": "hours",
+      "indication": "Tylenol package ceiling window unless a doctor directs otherwise",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false,
+      "label_native": "regimen"
+    },
+    {
+      "claim_id": "N87",
+      "type": "duration",
+      "statement": "For US HEB ibuprofen 200 mg tablets, use the smallest effective dose. From age 12 years, take 1 tablet orally every 4–6 hours as needed. If 1 tablet fails, 2 tablets may be used. Limit to 6 tablets in 24 hours unless a doctor directs otherwise. Under 12 years, ask a doctor.",
+      "source_ids": [
+        "ibuprofen-otc-200-us"
+      ],
+      "source_location": "Drug Facts, Active ingredient and Directions, pp. 1–3",
+      "value": "24",
+      "unit": "hours",
+      "indication": "HEB ibuprofen package ceiling window unless a doctor directs otherwise",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false,
+      "label_native": "regimen"
+    },
+    {
+      "claim_id": "N88",
+      "type": "duration",
+      "statement": "Do not use with other acetaminophen products or if allergic to any ingredient. Ask a doctor or pharmacist about uncertain ingredients or warfarin use. Ask a doctor first for liver disease and a health professional for pregnancy or lactation. The label warns of severe liver damage with more than 4,000 mg in 24 hours, concurrent acetaminophen products or 3 or more alcoholic drinks daily during use.",
+      "source_ids": [
+        "tylenol-extra-strength-us-2026"
+      ],
+      "source_location": "Drug Facts, Warnings and Do not use, pp. 1–2",
+      "value": "24",
+      "unit": "hours",
+      "indication": "Tylenol liver warning exposure window",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false,
+      "label_native": "safety"
+    },
+    {
+      "claim_id": "N89",
+      "type": "duration",
+      "statement": "For example, four full two-caplet doses within 24 hours would exceed the Tylenol package limit for self-care.",
+      "source_ids": [
+        "tylenol-extra-strength-us-2026",
+        "doi-10-1177-10806032241248422"
+      ],
+      "source_location": "Illustration comparing Tylenol Directions p. 2 with WMS pain p. 15 lines 320–322",
+      "value": "24",
+      "unit": "hours",
+      "indication": "illustrative interval for comparing four doses to the Tylenol limit",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false
+    },
+    {
+      "claim_id": "N90",
+      "type": "other",
+      "statement": "For example, at exactly age 60, good pain and spasm control may favor observation under poison-center advice. In an older patient with the same response, discuss Merck’s preference for early antivenin.",
+      "source_ids": [
+        "latrodectus-antivenin-us-label",
+        "poisoncontrol-black-widow"
+      ],
+      "source_location": "Example applying Merck Indications and Usage p. 2, Geriatric Use p. 3 (strictly older than 60) and NCPC widow treatment. No rule for exactly 60.",
+      "value": "60",
+      "unit": "years",
+      "indication": "example at the boundary of Merck’s geriatric preference, not a treatment rule",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false
+    },
+    {
+      "claim_id": "N91",
+      "type": "other",
+      "statement": "For example, at exactly age 12 either route remains an option in a stable, nonsevere case. Shock still favors IV. If testing via the conjunctiva, use the child’s dilution.",
+      "source_ids": [
+        "latrodectus-antivenin-us-label"
+      ],
+      "source_location": "Interpretation of Merck Dosage and Administration p. 4 (under 12) and Warnings p. 2 (conjunctival testing in children).",
+      "value": "12",
+      "unit": "years",
+      "indication": "example at the upper boundary of the age-based preference for IV widow antivenin",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false
+    }
+  ],
+  "knowledge_gaps": [
+    "North American clinical patterns and the US Centruroides product do not establish protocols for other regions. Poison-center and receiving-service advice depends on local species and antivenom supply.",
+    "The April 2023 widow antivenin insert describes a possible second dose without a repeat interval or explicit cumulative maximum. The treating physician and medical toxicologist assess persistent symptoms. The receiving pharmacy verifies actual stock and lot usability.",
+    "AHA/Red Cross specifies an EMS arrival range without an internal cutoff. Apply the relevant protocol and seek medical direction for uncertainty while support and indicated protocol treatment continue.",
+    "Merck Warnings step 4 specifies tourniquet and epinephrine for any reaction to graded injections. WMS excludes isolated allergy and recommends IM first for anaphylaxis. Neither reconciles routes in this procedure. Before starting, the resuscitation physician and toxicologist select one immediate anaphylaxis sequence including progression after treatment. Merck gives no separate schedule for a strongly positive test or restart after reaction to the first injection.",
+    "HEB age-based directions and WMS weight-based pediatric ibuprofen dosing can diverge. WMS does not specify a separate pediatric interval or daily maximum here. The treating physician selects a patient-specific regimen.",
+    "Merck names bites by L. mactans. For L. hesperus or an unidentified widow the emergency physician and medical toxicologist assess applicability while supportive care and rescue continue.",
+    "The Merck step 4 quantities do not define separate pediatric doses, IV dilution technique or rate. Resolve patient-specific preparation and rescue with the supervising physician, medical toxicologist and pharmacist before graded exposure."
+  ]
+}

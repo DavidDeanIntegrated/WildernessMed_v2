@@ -202,6 +202,10 @@
       "completeness": "partial_text"
     }
   },
+  "azpoison-bark-scorpions": {
+    "title": "Arizona Poison and Drug Information Center: scorpions",
+    "url": "https://azpoison.com/venom/scorpions"
+  },
   "boston-marathon-eah": {
     "title": "Hyponatremia among Runners in the Boston Marathon",
     "url": "https://alecri.github.io/downloads/hyponatremia.pdf",
@@ -354,6 +358,10 @@
   "dailymed-amitriptyline-c66e": {
     "title": "Amitriptyline hydrochloride tablets, US prescribing information (selected label passages)",
     "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c66e9088-4f34-4b97-971e-5272b45cfc97"
+  },
+  "dailymed-anascorp-2025": {
+    "title": "Current US prescribing information, Anascorp (equine scorpion immune F(ab′)2)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=5cb65048-a30c-48e5-8bc8-897983d08068&type=pdf"
   },
   "dailymed-neurontin-9793": {
     "title": "Neurontin, US prescribing information (selected label passages)",
@@ -3656,7 +3664,7 @@
     }
   },
   "doi-10-1177-10806032241248422": {
-    "title": "Wilderness Medical Society Clinical Practice Guidelines for ...",
+    "title": "Wilderness Medical Society Clinical Practice Guidelines for the Treatment of Acute Pain in Austere Environments: 2024 Update",
     "url": "https://journals.sagepub.com/doi/10.1177/10806032241248422",
     "doi": "10.1177/10806032241248422",
     "published": "2024-04-23",
@@ -5098,6 +5106,10 @@
       "completeness": "Selected figure labels and manually traced connections only. Labels reproduced verbatim where possible. Arrows, sentence connections and footnote summaries supplied by reviewer. Check original for layout."
     }
   },
+  "ibuprofen-otc-200-us": {
+    "title": "US OTC ibuprofen 200 mg tablet, DailyMed product label",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=acf86f62-1d55-4281-95b7-8b2b51eb7c89&type=pdf"
+  },
   "icar-medcom-multiple-trauma-2020-body": {
     "title": "Multiple trauma management in mountain environments - a scoping review : Evidence based guidelines of the International Commission for Mountain Emergency Medicine (ICAR MedCom). Intended for physicians and other advanced life support personnel",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7737289/",
@@ -5141,6 +5153,13 @@
     "pmid": "28521004",
     "artifact": {
       "completeness": "full_text"
+    }
+  },
+  "latrodectus-antivenin-us-label": {
+    "title": "latrodectus antivenin us label, DailyMed US prescribing information",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=600e54ad-af13-462f-8a2d-2c3f7d91a8cd&type=pdf",
+    "artifact": {
+      "completeness": "original PDF"
     }
   },
   "naemsp-spinal-cord-2025-compendium": {
@@ -5675,6 +5694,14 @@
       "completeness": "abstract"
     }
   },
+  "poisoncontrol-black-widow": {
+    "title": "National Capital Poison Center: black widow bites",
+    "url": "https://www.poison.org/articles/black-widow-spiders"
+  },
+  "poisoncontrol-recluse": {
+    "title": "National Capital Poison Center: brown recluse bites",
+    "url": "https://www.poison.org/articles/brown-recluse-spider-bites"
+  },
   "prehospital-fast-calendar-trial": {
     "title": "Prehospital FAST reduces time to admission and operative treatment, multicenter calendar-week comparison",
     "url": "https://link.springer.com/content/pdf/10.1007/s00068-021-01806-w.pdf"
@@ -5814,6 +5841,10 @@
     "artifact": {
       "completeness": "full_text"
     }
+  },
+  "tylenol-extra-strength-us-2026": {
+    "title": "US OTC Tylenol Extra Strength 500 mg caplet label, July 2026",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=103d109d-f520-409c-8da2-eb6b0fbec891&type=pdf"
   },
   "us-avalanche-moderate": {
     "title": "National Avalanche Center: Moderate danger",
