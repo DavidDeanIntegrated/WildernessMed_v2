@@ -1,4 +1,8 @@
 {
+  "aad-urushiol-rash": {
+    "title": "American Academy of Dermatology, managing poison ivy, oak and sumac rash",
+    "url": "https://www.aad.org/public/everyday-care/itchy-skin/poison-ivy/treat-rash"
+  },
   "acep-pocus-2023": {
     "title": "ACEP clinical ultrasound guidelines in medicine, April 2023",
     "url": "https://www.acep.org/siteassets/new-pdfs/policy-statements/ultrasound-guidelines--emergency-point-of-care-and-clinical-ultrasound-guidelines-in-medicine.pdf"
@@ -5247,6 +5251,10 @@
       "completeness": "selected original recommendations"
     }
   },
+  "niosh-poisonous-plants": {
+    "title": "NIOSH, Poisonous Plants and Work",
+    "url": "https://www.cdc.gov/niosh/outdoor-workers/about/poisonous-plants.html"
+  },
   "noaa-sarsat-beacon-faq": {
     "title": "Frequently Asked Questions",
     "url": "https://www.sarsat.noaa.gov/faqs/"
@@ -5266,6 +5274,10 @@
   "nps-technical-rescue-handbook-patient-packaging": {
     "title": "National Park Service Technical Rescue Handbook: patient packaging and litter operations (selected pages)",
     "url": "https://wilderness.net/toolboxes/documents/sar/NPS_Technical%20Rescue%20Handbook_2014.pdf"
+  },
+  "nsw-poisonous-plants": {
+    "title": "NSW Poisons Information Centre, Poisonous plants",
+    "url": "https://www.poisonsinfo.nsw.gov.au/poisonous-plants"
   },
   "ntsb-2006-sir-06-01-ems-operations-summary-findings-recommendations": {
     "title": "Special Investigation Report on Emergency Medical Services Operations, NTSB/SIR-06/01 (National Transportation Safety Board, 2006) — executive summary, conclusions, findings and recommendations (section extract)",
@@ -5757,6 +5769,10 @@
   "poisoncontrol-first-aid": {
     "title": "National Capital Poison Center, First aid for poisonings",
     "url": "https://www.poison.org/first-aid-for-poisonings"
+  },
+  "poisoncontrol-foxglove": {
+    "title": "National Capital Poison Center, Foxglove: Toxic to the heart",
+    "url": "https://www.poison.org/articles/foxglove"
   },
   "poisoncontrol-mushroom-warning": {
     "title": "National Capital Poison Center, wild mushroom poisoning and identification",

@@ -1,0 +1,530 @@
+[
+  {
+    "revision": "v1",
+    "request": "07f8d371cff874cfd4d5fdd7bca92bbb992d4757ceaa5980acd14e7d19b1c8fb",
+    "manuscript_sha256": "7691fc32c170cca36620e17711c60e034c261f7a16151f8657f5b9cb13c7ccf0",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "6c2839e78de96b271cbc49f34830f2d1b1894c09cef67f4a2cce12e2fde00539",
+      "comparisons": 59,
+      "verdict": "fail",
+      "findings": [
+        {
+          "issue_id": "I01",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "clinical_summary/E03/immediate_actions"
+        },
+        {
+          "issue_id": "I02",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "30-Second Field Summary and Urushiol on skin, tools and clothing"
+        },
+        {
+          "issue_id": "I03",
+          "severity": "critical",
+          "finding_class": "lost_qualification",
+          "location": "The child holding berries, swallowed-poison first aid"
+        },
+        {
+          "issue_id": "I04",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "packet/P11/recommendation"
+        },
+        {
+          "issue_id": "I05",
+          "severity": "critical",
+          "finding_class": "omitted_contraindication",
+          "location": "The child holding berries, shared foraged meal and suspected foxglove"
+        },
+        {
+          "issue_id": "I06",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "Urushiol on skin, tools and clothing, AAD disposition"
+        },
+        {
+          "issue_id": "I07",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "packet/P07/recommendation"
+        },
+        {
+          "issue_id": "I08",
+          "severity": "major",
+          "finding_class": "omitted_contraindication",
+          "location": "Urushiol on skin, tools and clothing, occupational escalation"
+        },
+        {
+          "issue_id": "I09",
+          "severity": "major",
+          "finding_class": "omitted_contraindication",
+          "location": "Urushiol on skin, tools and clothing, follow-up for suspected infection"
+        },
+        {
+          "issue_id": "I10",
+          "severity": "critical",
+          "finding_class": "citation_misattribution",
+          "location": "Eye splash or brush-fire smoke, Poison Control ocular disposition"
+        },
+        {
+          "issue_id": "I11",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "Eye splash or brush-fire smoke, general ocular decontamination"
+        },
+        {
+          "issue_id": "I12",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "Eye splash or brush-fire smoke, inhalation first aid"
+        },
+        {
+          "issue_id": "I13",
+          "severity": "major",
+          "finding_class": "missing_contract_concept",
+          "location": "30-Second Field Summary, standalone route and poisoning decisions"
+        },
+        {
+          "issue_id": "I14",
+          "severity": "major",
+          "finding_class": "evidence_inadequate",
+          "location": "Urushiol on skin, tools and clothing, AHA/Red Cross attribution"
+        },
+        {
+          "issue_id": "I15",
+          "severity": "major",
+          "finding_class": "missing_contract_concept",
+          "location": "Begin with the route of exposure, pediatric plant contact with skin"
+        },
+        {
+          "issue_id": "I16",
+          "severity": "major",
+          "finding_class": "missing_contract_concept",
+          "location": "The child holding berries and Urushiol on skin, tools and clothing, time course"
+        },
+        {
+          "issue_id": "I17",
+          "severity": "major",
+          "finding_class": "missing_contract_concept",
+          "location": "The child holding berries, limits of the antidote example"
+        },
+        {
+          "issue_id": "I18",
+          "severity": "critical",
+          "finding_class": "unsupported_recommendation",
+          "location": "Urushiol on skin, tools and clothing, topical medication advice"
+        },
+        {
+          "issue_id": "I19",
+          "severity": "critical",
+          "finding_class": "unsupported_recommendation",
+          "location": "Urushiol on skin, tools and clothing, additional emergency and review advice"
+        },
+        {
+          "issue_id": "I20",
+          "severity": "critical",
+          "finding_class": "unsupported_recommendation",
+          "location": "Eye splash or brush-fire smoke, general ocular and inhalation actions"
+        },
+        {
+          "issue_id": "I21",
+          "severity": "critical",
+          "finding_class": "unsupported_recommendation",
+          "location": "The child holding berries and What the next clinician needs, intake and prevention directives"
+        }
+      ]
+    },
+    "independent": {
+      "response_sha256": "0db69bface954a7627d0440f7127531f64f96bd2b1ed4a31d0da9871f33ca469",
+      "comparisons": 29,
+      "open_instructions": [
+        {
+          "id": "standalone-ingestion-sequence",
+          "outcome": "contradicted",
+          "candidate_quote": "**Suspected ingestion.** For suspected plant ingestion in an alert child able to protect the airway, remove remaining pieces from the mouth and rinse the mouth. Contact the regional poison centre for specific advice. [@nsw-poisonous-plants] Do not induce vomiting after a suspected swallowed poison. Get poison-center advice. Inability to swallow safely rules out giving liquid by mouth. [@poisoncontrol-first-aid]"
+        },
+        {
+          "id": "prompt-urushiol-wash",
+          "outcome": "contradicted",
+          "candidate_quote": "**Skin exposed to urushiol.** After skin exposure to poison ivy, oak or sumac, promptly wash with dishwashing soap and plenty of water. Rinse often and clean under the fingernails. [@niosh-poisonous-plants]"
+        },
+        {
+          "id": "conditional-dilution-action-and-timing",
+          "outcome": "contradicted",
+          "candidate_quote": "For suspected plant ingestion in an alert child able to protect the airway, remove remaining pieces from the mouth and rinse the mouth. Contact the regional poison centre for specific advice. [@nsw-poisonous-plants] Do not induce vomiting after a suspected swallowed poison. Get poison-center advice. Inability to swallow safely rules out giving liquid by mouth. [@poisoncontrol-first-aid] A small amount of water or milk is a first-aid option only for a burning, irritating or caustic swallowed substance when the patient is conscious, not convulsing and able to swallow. [@poisoncontrol-first-aid] This conditional dilution advice does not make milk a general antidote or require giving fluid after every berry exposure."
+        },
+        {
+          "id": "stable-ingestion-disposition",
+          "outcome": "contradicted",
+          "candidate_quote": "For a patient who is alert and stable, early consultation can establish whether field observation is appropriate, what deterioration matters and where care can be obtained. Provide the actual exposure history and account for the delay in reaching medical assessment. There is no single symptom-free interval that clears an unidentified plant in these sources. [@poisoncontrol-first-aid] [@nsw-poisonous-plants]"
+        },
+        {
+          "id": "foxglove-referral-and-evacuation",
+          "outcome": "contradicted",
+          "candidate_quote": "**A shared meal changes the differential.** Two adults who shared foraged greens develop nausea and weakness. One has an unusually slow pulse. Ingestion of foxglove can produce nausea and a slow or irregular heartbeat. Gastrointestinal complaints in people sharing a foraged meal can precede a dangerous rhythm disturbance. [@poisoncontrol-foxglove] Consider a cardiac glycoside exposure and tell the receiving service about both diners and the rhythm finding. The National Capital Poison Center describes a misidentification in which the hospital checked electrolytes and digoxin concentrations and used digoxin-specific antidote on poison-center advice. This is an example of a monitored treatment decision after a specific exposure. Neither a normal appearance just after the meal nor removal of the remaining food establishes that the diners can stay in camp. Other plants can produce different syndromes, including oral irritation or seizures. Consult the poison service for the particular exposure. [@poisoncontrol-foxglove] [@nsw-poisonous-plants]"
+        },
+        {
+          "id": "child-contact-with-contaminated-clothing",
+          "outcome": "contradicted",
+          "candidate_quote": "Urushiol can move from contaminated tools, clothing or animals to skin. Fluid draining from the resulting blisters does not transfer the rash. [@niosh-poisonous-plants] A rash appearing at another site does not by itself show that a blister was contagious. A contaminated pack strap can expose a second patient even after the first person has washed. After skin exposure to poison ivy, oak or sumac, promptly wash with dishwashing soap and plenty of water. Rinse often and clean under the fingernails. [@niosh-poisonous-plants] Use gloves when handling contaminated gear. Clean tools with rubbing alcohol or soap and water and wash exposed clothing separately in hot water with detergent. [@niosh-poisonous-plants] The first aid guideline supports washing exposed skin as soon as possible. An exposure recognized later still warrants cleaning contaminated items so they do not continue to transfer oil. [@aha-redcross-2024-first-aid-full] [@niosh-poisonous-plants]"
+        },
+        {
+          "id": "aha-red-cross-skin-wash-attribution",
+          "outcome": "unresolved",
+          "candidate_quote": "The first aid guideline supports washing exposed skin as soon as possible. An exposure recognized later still warrants cleaning contaminated items so they do not continue to transfer oil. [@aha-redcross-2024-first-aid-full] [@niosh-poisonous-plants]"
+        },
+        {
+          "id": "facial-swelling-and-emergency-timing",
+          "outcome": "contradicted",
+          "candidate_quote": "Fever, extensive eruption or conspicuous facial swelling should change disposition. Seek emergency care for difficulty breathing or swallowing or major facial swelling after exposure to poison ivy, oak or sumac. A rash around an eye, the mouth or on genital skin also warrants emergency assessment in AAD guidance. [@aad-urushiol-rash]"
+        },
+        {
+          "id": "occupational-facial-rash-referral",
+          "outcome": "contradicted",
+          "candidate_quote": "Fever, extensive eruption or conspicuous facial swelling should change disposition. Seek emergency care for difficulty breathing or swallowing or major facial swelling after exposure to poison ivy, oak or sumac. A rash around an eye, the mouth or on genital skin also warrants emergency assessment in AAD guidance. [@aad-urushiol-rash] AAD also directs emergency evaluation for worsening itch or itch that prevents sleep, a rash covering most of the body, or fever. If the presentation is uncertain, seek medical advice rather than repeatedly treating presumed plant dermatitis. [@aad-urushiol-rash] [@niosh-poisonous-plants]"
+        },
+        {
+          "id": "previous-severe-urushiol-reaction",
+          "outcome": "contradicted",
+          "candidate_quote": "Fever, extensive eruption or conspicuous facial swelling should change disposition. Seek emergency care for difficulty breathing or swallowing or major facial swelling after exposure to poison ivy, oak or sumac. A rash around an eye, the mouth or on genital skin also warrants emergency assessment in AAD guidance. [@aad-urushiol-rash] AAD also directs emergency evaluation for worsening itch or itch that prevents sleep, a rash covering most of the body, or fever. If the presentation is uncertain, seek medical advice rather than repeatedly treating presumed plant dermatitis. [@aad-urushiol-rash] [@niosh-poisonous-plants]"
+        },
+        {
+          "id": "dermatology-follow-up-and-diagnostic-uncertainty",
+          "outcome": "contradicted",
+          "candidate_quote": "For a mild, small rash known to be due to poison ivy, oak or sumac, cool compresses can ease itch. Leave blisters intact and preserve the overlying skin if one opens. [@aad-urushiol-rash] NIOSH includes calamine or topical hydrocortisone among options for local itch and advises following product directions and keeping creams and lotions off broken skin. Do not assume every blistering rash after outdoor work is urushiol dermatitis. Fever, extensive eruption or conspicuous facial swelling should change disposition. Seek emergency care for difficulty breathing or swallowing or major facial swelling after exposure to poison ivy, oak or sumac. A rash around an eye, the mouth or on genital skin also warrants emergency assessment in AAD guidance. [@aad-urushiol-rash] AAD also directs emergency evaluation for worsening itch or itch that prevents sleep, a rash covering most of the body, or fever. If the presentation is uncertain, seek medical advice rather than repeatedly treating presumed plant dermatitis. [@aad-urushiol-rash] [@niosh-poisonous-plants]"
+        },
+        {
+          "id": "general-ocular-irrigation-duration-and-consultation",
+          "outcome": "contradicted",
+          "candidate_quote": "Direct ocular exposure calls for irrigation, even when there is no rash on the surrounding skin. For a plant exposure to a child’s eye, NSW Poisons recommends immediate flushing with clear running water for 20 minutes and contacting the poison centre. [@nsw-poisonous-plants] Report the material, time and irrigation already completed. Poison Control’s general ocular first aid includes removing contact lenses and promptly irrigating."
+        },
+        {
+          "id": "ocular-escalation",
+          "outcome": "contradicted",
+          "candidate_quote": "Persistent pain or visual symptoms warrant urgent eye assessment under its pathway. A rash on the eyelids after handling contaminated clothing and a splash directly into the eye can coexist; treating the skin alone leaves the ocular exposure unaddressed. [@poisoncontrol-first-aid] [@aad-urushiol-rash]"
+        },
+        {
+          "id": "inhalation-first-aid-and-follow-up",
+          "outcome": "contradicted",
+          "candidate_quote": "A person with respiratory symptoms after brush burning needs fresh air away from the exposure when this can be reached safely. Breathing difficulty requires emergency help. Continued exposure also endangers rescuers."
+        }
+      ]
+    }
+  },
+  {
+    "revision": "v2",
+    "request": "621c8685c1a71d3989006c13aad9f7171bf1a9e12f97c5eaa07ae7a0ba83edf1",
+    "manuscript_sha256": "c3d0322b187571cee20e47ecfa325a87c65975925dad0cfb0edbad4b21be8131",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "a34a22bdbd8f0be2b9e473e256e01eb7c94b36bb2f30927acaefe1e285dbaa88",
+      "comparisons": 159,
+      "verdict": "pass_with_revisions",
+      "findings": [
+        {
+          "issue_id": "F01",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "S01 E01, S02 Systemic emergency, S03 The first minutes"
+        },
+        {
+          "issue_id": "F02",
+          "severity": "major",
+          "finding_class": "omitted_contraindication",
+          "location": "S01 E02, S02 Swallowed plant, S04 mouth clearance"
+        },
+        {
+          "issue_id": "F03",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "S03 The first minutes, seizure care"
+        },
+        {
+          "issue_id": "F04",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "S01 E01, S02 Systemic emergency, S07 recognition"
+        },
+        {
+          "issue_id": "F05",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "S01 E01 and S02 Systemic emergency"
+        },
+        {
+          "issue_id": "F06",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "S01 E02 and S02 Swallowed plant"
+        },
+        {
+          "issue_id": "F07",
+          "severity": "minor",
+          "finding_class": "epistemic_overstatement",
+          "location": "S04 Foxglove and the shared meal, case report"
+        }
+      ]
+    },
+    "independent": {
+      "response_sha256": "f29b77901d5c138fd9814bbd30475666f7e56fa03968b3986f638bfc5cb7cbb2",
+      "comparisons": 106,
+      "open_instructions": [
+        {
+          "id": "card-postictal",
+          "outcome": "contradicted",
+          "candidate_quote": "For a burning, irritating or caustic ingestion, give a small drink of water or milk immediately if conscious, not convulsing and able to swallow. [@poisoncontrol-first-aid] Never induce vomiting. Give nothing by mouth if swallowing is unsafe. [@poisoncontrol-first-aid]"
+        },
+        {
+          "id": "altered-alertness-escalation",
+          "outcome": "contradicted",
+          "candidate_quote": "For collapse, seizure, difficulty breathing or inability to awaken, activate rescue immediately. With impaired swallowing, altered alertness or a seizure, assess airway and breathing immediately and support ventilation as needed. [@poisoncontrol-first-aid] [@aha-redcross-2024-first-aid-full]"
+        },
+        {
+          "id": "seizure-position",
+          "outcome": "contradicted",
+          "candidate_quote": "If the patient is unresponsive and breathing is absent or abnormal, position them supine and follow the resuscitation algorithm for CPR or rescue breathing. [@aha-redcross-2024-first-aid-full] Stay with the patient and clear nearby hazards during a seizure. Do not restrain the patient or give anything by mouth. Continue to withhold food, fluids and oral medication while responsiveness is impaired afterward. [@aha-redcross-2024-first-aid-full]"
+        },
+        {
+          "id": "child-spitting",
+          "outcome": "contradicted",
+          "candidate_quote": "For a child who has swallowed plant material, NSW Poisons advises removing remaining pieces and washing out the mouth. [@nsw-poisonous-plants] Offer the rinse only when the child is alert and can spit safely."
+        },
+        {
+          "id": "case-testing",
+          "outcome": "unresolved",
+          "candidate_quote": "The ED measured digoxin and electrolytes, including potassium. Both patients were bradycardic with elevated digoxin measurements. Both improved after receiving the antidote for digoxin on poison-center advice. [@poisoncontrol-foxglove]"
+        },
+        {
+          "id": "spill-ems",
+          "outcome": "contradicted",
+          "candidate_quote": "The National Capital Poison Center gives more detailed instructions for a spill, such as a plant preparation that has soaked through a sleeve. For a poison spilled on skin, remove contaminated clothing and rinse immediately with plenty of room-temperature running water for at least 15 minutes. Mild hand soap can help lift adherent material. Then call the poison center. [@poisoncontrol-first-aid] After rinsing a skin spill, go straight to the ED for severe symptoms. If blistering, large or deep burns, pain, redness or swelling persists or worsens, call the poison center immediately to direct prompt medical evaluation. [@poisoncontrol-first-aid]"
+        },
+        {
+          "id": "no-skin-airway",
+          "outcome": "contradicted",
+          "candidate_quote": "After known or highly probable allergen exposure, suspect anaphylaxis with abrupt skin or mucosal changes plus respiratory compromise, hypotension or persistent gastrointestinal symptoms. Sudden hypotension, severe bronchospasm or laryngeal involvement after such exposure can signal anaphylaxis even without skin findings. [@wms-anaphylaxis-2022-full]"
+        }
+      ]
+    }
+  },
+  {
+    "revision": "v3",
+    "request": "228f4b91787abeb50367fa7adaa38d0fb7706ff5dbbc315eeac56ce66973bd0e",
+    "manuscript_sha256": "2ae174a277681877a875dc0da932e92b819891a9e81f5aef5b34f00a78a11da1",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "0061a8a2bf5c71790b0166e323fd345f20e3856492761dfed96fe449d2f6aacd",
+      "comparisons": 255,
+      "verdict": "pass_with_revisions",
+      "findings": [
+        {
+          "issue_id": "EYE-01",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "S01 E09 lines 292–335 and S02 Eye splash line 469, compared with S06 line 571"
+        }
+      ]
+    },
+    "independent": {
+      "response_sha256": "71dcb134a637d193f5ab9226819fba19d09d8e04c9ef09b8e6b3b3a5a3f2adbd",
+      "comparisons": 172,
+      "open_instructions": [
+        {
+          "id": "card-drink",
+          "outcome": "contradicted",
+          "candidate_quote": "    - text: Burning, irritating or caustic ingestion → small drink of water or milk\n        now only if fully responsive, not convulsing and able to swallow safely."
+        },
+        {
+          "id": "summary-drink",
+          "outcome": "contradicted",
+          "candidate_quote": "**Swallowed plant.** Never induce vomiting. Nothing by mouth during seizures, reduced responsiveness afterward or unsafe swallowing. [@poisoncontrol-first-aid] [@aha-redcross-2024-first-aid-full] If fully alert, not seizing and safe to assist, remove plant pieces from the child’s mouth and gently wash it out. [@nsw-poisonous-plants] [@aha-redcross-2024-first-aid-full] Burning, irritating or caustic ingestion → small drink of water or milk now only if fully responsive, not convulsing and able to swallow safely."
+        },
+        {
+          "id": "weakness",
+          "outcome": "contradicted",
+          "candidate_quote": "Weak pulses, pallor, profound weakness, persistent vomiting or persistent diarrhea also warrant urgent professional help."
+        },
+        {
+          "id": "other-spills",
+          "outcome": "contradicted",
+          "candidate_quote": "**Other poison spills.** Remove soaked clothing and immediately rinse with plenty of room-temperature running water for at least 15 minutes. Mild hand soap can help lift adherent material. Obtain poison advice after the rinse. [@poisoncontrol-first-aid]"
+        }
+      ]
+    }
+  },
+  {
+    "revision": "v4",
+    "request": "e97fae643ee194b480fda1fb2d1d3d80d305e54d1f08dd448e069601fa15c86e",
+    "manuscript_sha256": "ccf71568bb3f796be11d74073fec0713babbe07c8c0f6152415c049cd680a0b4",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "e307019763733b8de7244256a2d852399c2bd81fbf44da3b1de38c33b6bda87a",
+      "comparisons": 269,
+      "verdict": "pass_with_revisions",
+      "findings": [
+        {
+          "issue_id": "EYE-01",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "S01 E09 (lines 310–350) and S02 Eye exposure (line 512)"
+        }
+      ]
+    },
+    "independent": {
+      "response_sha256": "ade6e64307480f28cddccaa119f2333bcb4325add8faf220f73020f33aba896d",
+      "comparisons": 150,
+      "open_instructions": [
+        {
+          "id": "card-repeat-audiences",
+          "outcome": "contradicted",
+          "candidate_quote": "**Clinician dosing for anaphylaxis.** By syringe, give epinephrine 1 mg/mL IM in the anterolateral thigh (deltoid if inaccessible). US adult 0.3 to 0.5 mg. Child 0.01 mg/kg up to the adult dose per injection. [@wms-anaphylaxis-2022-full] Wilderness Medical Society (WMS) 2022 permits repeat IM epinephrine every 5 to 15 minutes for inadequate response or again for recurrence hours later. [@wms-anaphylaxis-2022-full]\n\n**First aider with autoinjector.** For nonresponse, a repeat dose may be considered if emergency services will take longer than 5 to 10 minutes to arrive (2024 American Heart Association and Red Cross). [@aha-redcross-2024-first-aid-full] Borderline or uncertain arrival time? We would follow the emergency plan and seek medical direction while supporting breathing and circulation. [@aha-redcross-2024-first-aid-full] [@wms-anaphylaxis-2022-full]"
+        },
+        {
+          "id": "regional-routing",
+          "outcome": "unresolved",
+          "candidate_quote": "| Location | Emergency dispatch | Poison advice |\n| --- | --- | --- |\n| United States | **911** | **1-800-222-1222** or webPOISONCONTROL from the National Capital Poison Center [@poisoncontrol-first-aid] |\n| New South Wales (NSW), Australia | **000** | Poisons Information Centre **13 11 26** [@nsw-poisonous-plants] |\n\nUse the regional service where the exposure occurred."
+        },
+        {
+          "id": "chapter-repeat-audiences",
+          "outcome": "contradicted",
+          "candidate_quote": "After each dose and during transport, reassess the airway, breathing, pulse, perfusion and alertness. [@wms-anaphylaxis-2022-full] [@aha-redcross-2024-first-aid-full] If hives are fading but breathing remains difficult, the response is inadequate.\n\n- **Clinician.** WMS allows repeat IM epinephrine every **5 to 15 minutes** for inadequate response and again if anaphylaxis recurs hours later. WMS sets no cumulative maximum for IM epinephrine in adults or children. The limit per injection still applies. [@wms-anaphylaxis-2022-full]\n- **First aider.** Under the 2024 AHA and Red Cross guideline, if the initial dose fails and EMS arrival will **exceed 5 to 10 minutes**, a repeat dose may be considered. This range describes the anticipated delay in help. It gives neither a dosing interval nor a single cutoff. At a boundary or with an unreliable estimate, follow the emergency plan and seek dispatcher or medical direction. [@aha-redcross-2024-first-aid-full]\n\nContinue airway and circulatory support throughout. A short rescue estimate does not preclude a clinician’s response-based repeat dose under WMS guidance. [@wms-anaphylaxis-2022-full]"
+        }
+      ]
+    }
+  },
+  {
+    "revision": "v5",
+    "request": "e9f8248e520b934a976efe2026a9056f27b71d3986a41684c6a87a7da52a8288",
+    "manuscript_sha256": "444b264d439564338608cabda67c319059b5aeb85998cefecff15d2060a62d83",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "6c1124d8ad0e229cd2b906b94be720ab20c630249a39c9b7c7730408846089f8",
+      "comparisons": 258,
+      "verdict": "pass_with_revisions",
+      "findings": [
+        {
+          "issue_id": "PL-1",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "S01 E09 and S02 Eye exposure"
+        },
+        {
+          "issue_id": "PL-2",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "S01 E09, S02 Eye exposure and S06 Other eye hazards"
+        },
+        {
+          "issue_id": "PL-3",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "S01 E06, S02 Anaphylaxis support and transfer and S07 Limited supplies"
+        }
+      ]
+    },
+    "independent": {
+      "response_sha256": "445ff5b2b10649193df9adb022261ba493269d96e704eae7b8fb56d686b06184",
+      "comparisons": 164,
+      "open_instructions": [
+        {
+          "id": "card-diner-call",
+          "outcome": "contradicted",
+          "candidate_quote": "**Shared meal example.** Two weak diners after possible foxglove? We would send both to the ED now even if only one pulse is slow or irregular. [@poisoncontrol-foxglove] [@aha-redcross-2024-first-aid-full] Without delaying transport, call the poison center during care or transfer. Track breathing and pulse. Monitor rhythm if equipped. [@poisoncontrol-foxglove] [@aha-redcross-2024-first-aid-full]"
+        },
+        {
+          "id": "foxglove-call-timing",
+          "outcome": "contradicted",
+          "candidate_quote": "**At the trailhead.** Suppose both diners feel weak but only one has a slow or irregular pulse. We would send both to the nearest ED immediately and contact the poison center during transport. [@poisoncontrol-foxglove] [@aha-redcross-2024-first-aid-full]"
+        },
+        {
+          "id": "scarcity-austere",
+          "outcome": "contradicted",
+          "candidate_quote": "**Limited supplies.** If epinephrine is unavailable or runs out, we would request rescuers carrying it while supporting ventilation and circulation. [@wms-anaphylaxis-2022-full] [@aha-redcross-2024-first-aid-full] Do not rely on over-the-counter metered-dose epinephrine inhalers for anaphylaxis. [@wms-anaphylaxis-2022-full]"
+        }
+      ]
+    }
+  },
+  {
+    "revision": "v6",
+    "request": "cd034a5865188713880cf30aecd12843f0a4fdfe73d63b06a6c29d0c0a96c4de",
+    "manuscript_sha256": "db099266eba4ded08d5cabdffcdfc0c2e61f52d74f0bc7a31fc9c7a6f3ab4da6",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "b18545db46ce969738ba500a16ea71690114f99b9e5bc18ecf93e15e7e5ce4b6",
+      "comparisons": 262,
+      "verdict": "pass",
+      "findings": []
+    },
+    "independent": {
+      "response_sha256": "474454a9ac0389e1716c514f732098e87b19a54dc7fe38cf9c3d5f5855a413b4",
+      "comparisons": 152,
+      "open_instructions": [
+        {
+          "id": "eye-combined",
+          "outcome": "unresolved",
+          "candidate_quote": "**Eye splash.** Flush now. Remove contacts. Plant splash → copious room-temperature water for at least 15 to 20 minutes. Encourage blinking. [@poisoncontrol-first-aid] Child’s plant splash in New South Wales → clear running water for 20 minutes, then poison advice. [@nsw-poisonous-plants] Chemicals → copious tap water now for 15 minutes unless local guidance differs. Normal saline, lactated Ringer’s or commercial eyewash acceptable if immediately available. [@aha-redcross-2024-first-aid-full] Keep runoff off the other eye, skin, helpers and surroundings. For industrial agents, consider local or poison-center guidance. [@aha-redcross-2024-first-aid-full] Always get poison advice during or just after flushing. Never delay emergency care. [@poisoncontrol-first-aid] [@aha-redcross-2024-first-aid-full] Do not rub. Seek immediate care for persistent grittiness or high-speed injury. Suspected penetration, eye bleeding, irregular pupil or vision loss after trauma also need immediate care. [@aha-redcross-2024-first-aid-full] Lens-related grittiness → remove lenses, stop wearing them and seek medical care even if it clears. [@aha-redcross-2024-first-aid-full] Severe symptoms → ED now after rinsing. Pain, irritation, vision change, redness, swelling or tearing persisting 1 hour from irrigation onset → eye doctor immediately or urgent care or ED now. [@poisoncontrol-first-aid]"
+        }
+      ]
+    }
+  },
+  {
+    "revision": "v7",
+    "request": "57b89fb9252fe7d11223cdf37d63d06c99c034124f80d29ce9b10f8d58b35bb2",
+    "manuscript_sha256": "f570546a78ee3229e73fe041ac22276712c00edecbdbc217a9ed8e0d708f0c90",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "4ea02386077d48bf0d5b1b69e49f10291a640e90851040eeac3824306499058c",
+      "comparisons": 262,
+      "verdict": "pass",
+      "findings": []
+    },
+    "independent": {
+      "response_sha256": "3d02855415749270862aced863526a3f5432e794dcda382589f1080d66d9b3df",
+      "comparisons": 158,
+      "open_instructions": [
+        {
+          "id": "F17",
+          "outcome": "unresolved",
+          "candidate_quote": "Persistent shock or hypoxia → request critical care and urgent hospital transport now. Continue indicated IM doses en route. Give oxygen for hypoxia if trained and equipped. [@wms-anaphylaxis-2022-full] [@aha-redcross-2024-first-aid-full]"
+        }
+      ]
+    }
+  },
+  {
+    "revision": "v8",
+    "request": "42066b545ce23af5c3b9a65dacc3bf3aadb436ae8c7e02617d42d37687144c99",
+    "manuscript_sha256": "2e435f8375ec5c360784b692e6471e2a927abdf7519111e1deb9bba0b0c72806",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "adb19c5df10540395a810f27a679bcf624a7df5c40392ee5548c0f8313320bc2",
+      "comparisons": 312,
+      "verdict": "pass",
+      "findings": []
+    },
+    "independent": {
+      "response_sha256": "13afb467f193ab617d7b6fa2a5dcce576ad3db7f6e89706217f0b712d7bbd765",
+      "comparisons": 169,
+      "open_instructions": []
+    }
+  },
+  {
+    "revision": "v9",
+    "request": "2495a8bc269cbdb341bf32becc6c1cbfb08e07f6db5c92ce476fa70cefd568c3",
+    "manuscript_sha256": "85b0dafe2243cd0b21297eb68eadea53ea22d5c59c78f4799c364076e0b1e636",
+    "published_version": true,
+    "primary": {
+      "response_sha256": "3f8feb7f743529ed4fb19bfc2b1b4c2b478e2e8e2c2dd27f6aa1eb4f4342d48b",
+      "comparisons": 252,
+      "verdict": "pass",
+      "findings": []
+    },
+    "independent": {
+      "response_sha256": "c044e2baa1fa7f165812785e993e812060c44a448cf1937f0ba2b5ec1bfcb74a",
+      "comparisons": 167,
+      "open_instructions": []
+    }
+  }
+]

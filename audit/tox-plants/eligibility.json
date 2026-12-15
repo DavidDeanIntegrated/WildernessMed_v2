@@ -1,0 +1,21 @@
+{
+  "topic_id": "tox-plants",
+  "accepted": true,
+  "blockers": [],
+  "advisories": [
+    "[coverage_contract:not_applicable] the curriculum declares no mechanism contract for this topic, so no mechanistic coverage was promised",
+    "[numeric:manual_review] 1 mg/mL",
+    "[numeric:manual_review] 5 to 10 minutes",
+    "[numeric:manual_review] 15 to 20 minutes",
+    "[numeric:manual_review] 20 minutes",
+    "[numeric:manual_review] 1 hour",
+    "[numeric:manual_review] 15 minutes",
+    "[numeric:manual_review] 3 weeks",
+    "[numeric:manual_review] 15 to 20 minutes",
+    "[numeric:manual_review] 20 minutes",
+    "[numeric:manual_review] 1 mg/mL",
+    "[numeric:manual_review] 5 to 10 minutes"
+  ],
+  "not_evaluated": [],
+  "derived_dimension_resolutions": []
+}

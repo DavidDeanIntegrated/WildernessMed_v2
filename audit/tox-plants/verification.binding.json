@@ -1,0 +1,15 @@
+{
+  "binding_kind": "direct_evaluation",
+  "candidate_bytes_sha256": "85b0dafe2243cd0b21297eb68eadea53ea22d5c59c78f4799c364076e0b1e636",
+  "candidate_identity_sha256": "a00ad5f2998a01f90c81f0ae8b32c86f0f20542b21e7f664cc54f6d7491e934b",
+  "evaluation_input_sha256": "317fbd0f5162605f549e1bd3895b2bbbb7f5908b8344223339dd906e65843e8a",
+  "evaluation_run": "codex-local/2495a8bc269cbdb341bf32becc6c1cbfb08e07f6db5c92ce476fa70cefd568c3/3f8feb7f743529ed4fb19bfc2b1b4c2b478e2e8e2c2dd27f6aa1eb4f4342d48b/c044e2baa1fa7f165812785e993e812060c44a448cf1937f0ba2b5ec1bfcb74a",
+  "evidence_packet_sha256": "d34844eac0f90e5e8b0cce4056f343e384e689034ae3911368b6c6851a48ce58",
+  "record": "verification pair binding",
+  "schema_version": 2,
+  "source_binding_sha256": null,
+  "source_verification_sha256": null,
+  "topic_id": "tox-plants",
+  "verification_context_id": null,
+  "verification_sha256": "ec6acacd77046f2f3105e2d163d0dcf367be79bbe13c9ccf80d2d3a3499e4a5c"
+}

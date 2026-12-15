@@ -1575,6 +1575,145 @@
       "knowledge/published/tox-pit-viper/verification.json": "4118244867fffe587eeb13e5820ba75a5a00af9a9518cdb6a7518964660539fc"
     }
   },
+  "tox-plants": {
+    "status": "needs_physician_review",
+    "manuscript_sha256": "85b0dafe2243cd0b21297eb68eadea53ea22d5c59c78f4799c364076e0b1e636",
+    "request": "2495a8bc269cbdb341bf32becc6c1cbfb08e07f6db5c92ce476fa70cefd568c3",
+    "reading": "2081fec32143331f95eda0c7128367991914a1ea5e48cfa142e7867a32c9985a",
+    "packet_sha256": "d34844eac0f90e5e8b0cce4056f343e384e689034ae3911368b6c6851a48ce58",
+    "comparisons_sha256": "41f6563cc9032e72926a3caba757649a680f22d22d53ad1f477360d180ddf122",
+    "eligibility_sha256": "a40167cc2b75428d5fd4a3ade41612191c997788d444333af9dcbcff2ad29708",
+    "whole_chapter_comparisons": 252,
+    "independent_comparisons": 167,
+    "workflow": "codex-clinical-review-v3",
+    "physician_questions": [
+      {
+        "question": "With possible penetration and concurrent chemical injury, should irrigation or lens removal occur during transfer, and how?",
+        "decision_owner": "Ophthalmologist or emergency physician directing the transfer",
+        "interim_action_quote": "Call rescue and prevent rubbing. Ask an ophthalmologist or emergency physician immediately whether to flush or remove lenses. Transfer now without waiting for advice."
+      },
+      {
+        "question": "Which regional service should direct the case after crossing a service boundary?",
+        "decision_owner": "Emergency dispatch and the treating service at the patient’s location",
+        "interim_action_quote": "Use the emergency number for the patient’s location. If a group has crossed a service boundary, we would give rescuers the patient’s present location and ask dispatch or the treating service to confirm the poison contact while care continues."
+      },
+      {
+        "question": "Given the plant, part, amount, symptoms and rescue access, is supervised field observation safe, for how long and with what transfer triggers?",
+        "decision_owner": "Regional poison center and treating clinician",
+        "interim_action_quote": "If serious poisoning remains possible and advice is unreachable, we would summon rescue by alternate means and begin evacuation under observation. Keep trying en route. Watch breathing and responsiveness closely and intervene immediately if either deteriorates."
+      },
+      {
+        "question": "Do this patient’s rhythm, perfusion and laboratory findings warrant a digoxin antidote, and what product, dose, precautions, further treatment and monitoring are appropriate?",
+        "decision_owner": "Emergency clinician and poison-center toxicologist",
+        "interim_action_quote": "While seeking advice, continue cardiac surveillance and support breathing and circulation."
+      },
+      {
+        "question": "With a potentially open globe and continuing chemical exposure, should the team irrigate or remove the lens en route, and by what method?",
+        "decision_owner": "Ophthalmologist or emergency physician directing care",
+        "interim_action_quote": "If communication fails, keep the eye protected and continue transfer. Try a relay and alert the receiving team to both injuries."
+      },
+      {
+        "question": "Which available device and needle are appropriate for this child’s weight and prescription under the actual product instructions?",
+        "decision_owner": "Prescriber or service medical director",
+        "interim_action_quote": "Before a trip, we would confirm device selection with the prescriber or service medical director using the child’s weight, prescription and actual product instructions."
+      },
+      {
+        "question": "Which adult ceiling in the US range applies to this manual pediatric dose under the service protocol?",
+        "decision_owner": "Treating clinician or service medical director",
+        "interim_action_quote": "Give the calculated dose if it is lower. At or above the ceiling, give the ceiling dose. [@wms-anaphylaxis-2022-full] Seek medical direction if needed without delaying IM treatment."
+      },
+      {
+        "question": "For nonresponse with borderline or unreliable rescue timing, should the team repeat under the applicable plan now?",
+        "decision_owner": "Emergency medical director or clinician providing real-time medical direction",
+        "interim_action_quote": "Continue support and indicated treatment under the applicable protocol even if contact fails."
+      },
+      {
+        "question": "With no reliable in-date supply, is the recently expired stock suitable under the service protocol?",
+        "decision_owner": "Treating clinician or service medical director",
+        "interim_action_quote": "We would have the treating clinician or service medical director weigh its use under the applicable protocol while rescue, support and resupply continue."
+      },
+      {
+        "question": "When another dose is needed and there is no other source, do this device, training and circumstances justify attempting off-label recovery?",
+        "decision_owner": "Clinician or authorized responder with prior controlled practice under the service medical director’s protocol",
+        "interim_action_quote": "An untrained companion should continue emergency support and evacuation without attempting disassembly."
+      },
+      {
+        "question": "How should the responding service deliver and monitor oxygen in refractory anaphylaxis with known COPD or unreliable oximetry?",
+        "decision_owner": "Treating emergency clinician under the responding service’s oxygen protocol",
+        "interim_action_quote": "This precaution is not a reason to delay ventilation or definitive care. Follow the responding service’s oxygen protocol."
+      },
+      {
+        "question": "Given response, recurrence risk, terrain, weather, team capabilities and supply, which evacuation timing and method are safest?",
+        "decision_owner": "Field clinician with medical control and rescue lead",
+        "interim_action_quote": "Prepare litter transport for ongoing respiratory or circulatory symptoms. Lying down may help in hypotension, but let an alert, breathless patient sit up if more comfortable."
+      },
+      {
+        "question": "After successful treatment, how much monitored observation is warranted and when is discharge safe for this patient?",
+        "decision_owner": "Receiving clinician in a setting able to manage recurrent anaphylaxis",
+        "interim_action_quote": "These intervals guide medical observation after successful treatment. Time in camp alone cannot establish readiness for discharge. The receiving clinician makes that decision."
+      },
+      {
+        "decision_owner": "Responding EMS medical director or directing emergency physician",
+        "interim_action_quote": "Arrival delay sets no dosing interval. If borderline or uncertain, seek medical direction while following the emergency plan and continuing support. [@aha-redcross-2024-first-aid-full] [@wms-anaphylaxis-2022-full]",
+        "question": "How should the applicable plan handle a failed initial dose when the arrival estimate lies within the stated range or is unreliable?"
+      },
+      {
+        "decision_owner": "Ophthalmologist or emergency physician directing the emergency transfer",
+        "interim_action_quote": "Splash with possible penetration? Call rescue and prevent rubbing. Ask an ophthalmologist or emergency physician immediately whether to flush or remove lenses. Transfer now without waiting for advice. [@aha-redcross-2024-first-aid-full] [@poisoncontrol-first-aid]",
+        "question": "In a simultaneous splash and possible globe penetration, should irrigation or contact removal occur, and if so when and how?"
+      },
+      {
+        "decision_owner": "Regional poison center and treating clinician",
+        "interim_action_quote": "If serious poisoning remains possible and advice is unreachable, we would summon rescue by alternate means and begin evacuation under observation. Keep trying en route. Watch breathing and responsiveness closely and intervene immediately if either deteriorates. [@aha-redcross-2024-first-aid-full] [@poisoncontrol-first-aid]",
+        "question": "Can this specific ingestion be observed locally, with what supervision, duration and transfer triggers?"
+      },
+      {
+        "decision_owner": "Receiving emergency clinician with the poison-center toxicologist",
+        "interim_action_quote": "While seeking advice, continue cardiac surveillance and support breathing and circulation.",
+        "question": "Does this patient need antidote, and what product, dosing, precautions, repeat treatment and monitoring period are appropriate?"
+      },
+      {
+        "decision_owner": "Ophthalmologist or emergency physician directing care",
+        "interim_action_quote": "Ask an ophthalmologist or the emergency physician directing care immediately whether and how to irrigate and whether to remove the lens. If communication fails, keep the eye protected and continue transfer. Try a relay and alert the receiving team to both injuries. [@aha-redcross-2024-first-aid-full] [@poisoncontrol-first-aid] [@nsw-poisonous-plants]",
+        "question": "With possible open globe and concurrent contamination, should the eye be irrigated or the lens removed, and by what method and timing?"
+      },
+      {
+        "decision_owner": "Prescriber or service medical director",
+        "interim_action_quote": "Before a trip, we would confirm device selection with the prescriber or service medical director using the child’s weight, prescription and actual product instructions.",
+        "question": "Which prescribed strength and needle design fit this child’s weight and the actual product label?"
+      },
+      {
+        "decision_owner": "Treating clinician applying the service protocol",
+        "interim_action_quote": "Seek medical direction if needed without delaying IM treatment.",
+        "question": "Which adult dose within the US range limits this child’s individual manual injection under the service protocol?"
+      },
+      {
+        "decision_owner": "Emergency physician or EMS medical director overseeing the response",
+        "interim_action_quote": "Continue support and indicated treatment under the applicable protocol even if contact fails.",
+        "question": "How should responders apply the plan when the estimated arrival cannot be classified against the AHA/Red Cross range?"
+      },
+      {
+        "decision_owner": "Treating clinician or service medical director",
+        "interim_action_quote": "We would have the treating clinician or service medical director weigh its use under the applicable protocol while rescue, support and resupply continue.",
+        "question": "Does this shortage and the available product justify use of recently expired epinephrine under the service protocol?"
+      },
+      {
+        "decision_owner": "Clinician directing the responding service under its oxygen protocol",
+        "interim_action_quote": "This precaution is not a reason to delay ventilation or definitive care. Follow the responding service’s oxygen protocol.",
+        "question": "How should oxygen be titrated for refractory hypoxia with known COPD and the monitoring available during transport?"
+      },
+      {
+        "decision_owner": "Receiving or transport critical-care physician",
+        "interim_action_quote": "Request advanced support and continue treatment during urgent hospital transport. Do not wait for a particular number of doses.",
+        "question": "Which monitored pressor regimen, pediatric concentration, fluid volume and possible glucagon treatment fit this patient?"
+      },
+      {
+        "decision_owner": "Receiving clinician responsible for observation and discharge",
+        "interim_action_quote": "WMS favors observation where recurrent anaphylaxis and respiratory or circulatory failure can be treated. Duration depends on severity and risk of a biphasic reaction.",
+        "question": "What duration and setting provide adequate observation for this response, recurrence risk and ability to treat deterioration?"
+      }
+    ]
+  },
   "trauma-head": {
     "status": "original_publication",
     "manuscript_sha256": "fb3c46c9c0564806a60cf24ecd5f12986c7cbf2be73c4d20893b97fe48f5b9a5",

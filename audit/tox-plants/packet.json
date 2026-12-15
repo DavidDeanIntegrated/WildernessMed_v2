@@ -1,0 +1,2652 @@
+{
+  "topic_id": "tox-plants",
+  "generated_at": "2026-12-15T00:00:00-07:00",
+  "evidence_through": "2026-12-12",
+  "sources": [
+    {
+      "source_id": "niosh-poisonous-plants",
+      "type": "CDC National Institute for Occupational Safety and Health",
+      "evidence_tier": 2,
+      "note": "NIOSH, Poisonous Plants and Work (accessed 2026-12-10)"
+    },
+    {
+      "source_id": "aad-urushiol-rash",
+      "type": "American Academy of Dermatology guidance",
+      "evidence_tier": 2,
+      "note": "American Academy of Dermatology, managing poison ivy, oak and sumac rash (accessed 2026-12-10)"
+    },
+    {
+      "source_id": "nsw-poisonous-plants",
+      "type": "NSW Poisons Information Centre",
+      "evidence_tier": 2,
+      "note": "NSW Poisons Information Centre, Poisonous plants (accessed 2026-12-10)"
+    },
+    {
+      "source_id": "poisoncontrol-first-aid",
+      "type": "National Capital Poison Center first aid",
+      "evidence_tier": 2,
+      "note": "National Capital Poison Center, First aid for poisonings (accessed 2026-12-10)"
+    },
+    {
+      "source_id": "poisoncontrol-foxglove",
+      "type": "National Capital Poison Center clinical account and advice",
+      "evidence_tier": 2,
+      "note": "National Capital Poison Center, Foxglove: Toxic to the heart (accessed 2026-12-10)"
+    },
+    {
+      "source_id": "aha-redcross-2024-first-aid-full",
+      "type": "AHA and Red Cross guideline for first aid",
+      "evidence_tier": 2,
+      "note": "2024 American Heart Association and American Red Cross Guidelines for First Aid (accessed 2026-12-10)"
+    },
+    {
+      "source_id": "wms-anaphylaxis-2022-full",
+      "type": "Wilderness Medical Society clinical practice guideline (2022)",
+      "evidence_tier": 2,
+      "note": "Wilderness Medical Society Clinical Practice Guidelines on Anaphylaxis"
+    }
+  ],
+  "claims": [
+    {
+      "id": "P01",
+      "category": "evacuation",
+      "claim": "Call rescue now for potentially serious illness or injury, collapse, shock, severe bleeding, any seizure, abnormal breathing or altered responsiveness including confusion.",
+      "source_ids": [
+        "poisoncontrol-first-aid",
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "evidence_strength": "NCPC emergency criteria before Swallowed Poisons. AHA/Red Cross 2024 General Approach e524, including severe bleeding and perfusion signs, and Positioning 2 e528.",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "poisoncontrol-first-aid",
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P02",
+      "category": "treatment",
+      "claim": "When safe, remove fragments and wash out the child’s mouth. Defer during seizures or reduced responsiveness afterward.",
+      "source_ids": [
+        "nsw-poisonous-plants",
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "evidence_strength": "Field application of NSW First aid, swallowed plant and AHA/Red Cross Seizures rec 6 e540. No test of ability to spit.",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P03",
+      "category": "treatment",
+      "claim": "Do not induce vomiting or give ipecac.",
+      "source_ids": [
+        "poisoncontrol-first-aid"
+      ],
+      "evidence_strength": "National Capital Poison Center (NCPC), Swallowed Poisons, emesis and ipecac.",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "poisoncontrol-first-aid"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P04",
+      "category": "treatment",
+      "claim": "Rinse skin now. Use soap, poison-plant wash or rubbing alcohol with plenty of water. Rinse often and brush under nails. Wear gloves for oily gear.",
+      "source_ids": [
+        "niosh-poisonous-plants",
+        "aad-urushiol-rash",
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "evidence_strength": "NIOSH First Aid and What workers can do, AAD How to treat yourself at home, gloves and detergents. AHA/Red Cross Rash 1 e547, soap and water or commercial decontaminant.",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "niosh-poisonous-plants",
+        "aad-urushiol-rash",
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P05",
+      "category": "prevention",
+      "claim": "Clean tools with rubbing alcohol or soap and plenty of water while wearing disposable gloves. Launder exposed clothing separately in hot water with detergent.",
+      "source_ids": [
+        "niosh-poisonous-plants"
+      ],
+      "evidence_strength": "What workers can do",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "niosh-poisonous-plants"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P06",
+      "category": "diagnosis",
+      "claim": "Urushiol on clothing, tools or animal fur can cause another exposure. A streaked, itchy rash with bumps or weeping blisters can appear within a few days. Blister fluid does not spread it.",
+      "source_ids": [
+        "niosh-poisonous-plants",
+        "aad-urushiol-rash"
+      ],
+      "evidence_strength": "NIOSH Symptoms and Types of Exposure and AAD How to treat yourself at home, pet fur.",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P07",
+      "category": "evacuation",
+      "claim": "ED now for trouble breathing or swallowing, facial swelling, fever, worsening itch or itch preventing sleep, or rash around eyes or mouth, on genitals or over most of the body.",
+      "source_ids": [
+        "aad-urushiol-rash"
+      ],
+      "evidence_strength": "AAD Caution, all immediate emergency room criteria.",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "aad-urushiol-rash"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P08",
+      "category": "treatment",
+      "claim": "For a mild rash confined to a small area and confidently identified as poison ivy, oak or sumac, a cool wet compress may relieve itch. Leave blisters and the skin over opened blisters intact.",
+      "source_ids": [
+        "aad-urushiol-rash"
+      ],
+      "evidence_strength": "How to treat yourself at home and How to relieve the itch",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "aad-urushiol-rash"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P09",
+      "category": "prevention",
+      "claim": "Do not burn brush that may contain poison ivy, oak or sumac. Inhaled particles can cause severe respiratory problems.",
+      "source_ids": [
+        "niosh-poisonous-plants"
+      ],
+      "evidence_strength": "What workers can do and When burning poisonous plants",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "niosh-poisonous-plants"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P10",
+      "category": "diagnosis",
+      "claim": "All parts of foxglove (Digitalis purpurea) are poisonous. Eating the plant or drinking leaf tea delivers an uncontrolled dose of digitalis. A slow or irregular heartbeat can be fatal.",
+      "source_ids": [
+        "poisoncontrol-foxglove"
+      ],
+      "evidence_strength": "The full story and This really happened",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P11",
+      "category": "treatment",
+      "claim": "Burning, irritating or caustic ingestion → small drink of water or milk now if conscious, swallowing safely and not convulsing. Withhold during reduced responsiveness after a seizure.",
+      "source_ids": [
+        "poisoncontrol-first-aid",
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "evidence_strength": "NCPC Swallowed Poisons, both conditions. AHA/Red Cross 2024 Seizures 6 e540, postictal exception.",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "poisoncontrol-first-aid",
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P12",
+      "category": "treatment",
+      "claim": "Child’s plant splash in New South Wales → clear running water for 20 minutes, then poison advice.",
+      "source_ids": [
+        "nsw-poisonous-plants"
+      ],
+      "evidence_strength": "First aid, child with eye exposure",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "nsw-poisonous-plants"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P13",
+      "category": "evacuation",
+      "claim": "Foxglove swallowed → emergency department (ED) now even if well. Unsure → phone poison center now.",
+      "source_ids": [
+        "poisoncontrol-foxglove"
+      ],
+      "evidence_strength": "The full story, final paragraph",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "poisoncontrol-foxglove"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P14",
+      "category": "evacuation",
+      "claim": "Two weak diners after possible foxglove? We would call rescue and send both to the nearest ED now, even if just one pulse is slow or irregular.",
+      "source_ids": [
+        "poisoncontrol-foxglove",
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "evidence_strength": "Field example extending This really happened and The full story, with AHA/Red Cross Positioning rec 2 e528.",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P15",
+      "category": "treatment",
+      "claim": "Plant on a child’s skin → wash gently with clear running water and call the poison center.",
+      "source_ids": [
+        "nsw-poisonous-plants"
+      ],
+      "evidence_strength": "First aid, skin contact",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "nsw-poisonous-plants"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P16",
+      "category": "treatment",
+      "claim": "Simple plant splash → copious room-temperature water for at least 15 to 20 minutes.",
+      "source_ids": [
+        "poisoncontrol-first-aid"
+      ],
+      "evidence_strength": "NCPC In the EYE, immediate irrigation, water and duration. Contact lenses and blinking in P116.",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "poisoncontrol-first-aid"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P17",
+      "category": "evacuation",
+      "claim": "Severe symptoms → ED now after rinsing. Pain, irritation, vision change, redness, swelling or tearing persisting 1 hour from irrigation start → eye doctor immediately or urgent care or ED now.",
+      "source_ids": [
+        "poisoncontrol-first-aid"
+      ],
+      "evidence_strength": "NCPC In the EYE, final paragraph, emergency exception and urgent eye exam locations for persistent symptoms.",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "poisoncontrol-first-aid"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P18",
+      "category": "treatment",
+      "claim": "Avoid fumes. Move everyone to fresh air now if safe, even if well. Get poison advice from safety.",
+      "source_ids": [
+        "poisoncontrol-first-aid",
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "evidence_strength": "INHALED and AHA/Red Cross Positioning rec 4 e528",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "poisoncontrol-first-aid",
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P19",
+      "category": "evacuation",
+      "claim": "Also go to the ED immediately for fever, rash over most of the body or itching that worsens or prevents sleep.",
+      "source_ids": [
+        "aad-urushiol-rash"
+      ],
+      "evidence_strength": "Caution, final three emergency criteria",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "aad-urushiol-rash"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P20",
+      "category": "evacuation",
+      "claim": "Exposed worker with a severe allergic reaction or prior severe plant reaction → rescue or ED now, even if well.",
+      "source_ids": [
+        "niosh-poisonous-plants"
+      ],
+      "evidence_strength": "First Aid, worker emergency criteria",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "niosh-poisonous-plants"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P21",
+      "category": "evacuation",
+      "claim": "NIOSH advises medical help for severe cases or a worker’s facial or genital rash. Contact a pediatrician if a child touches contaminated work clothes.",
+      "source_ids": [
+        "niosh-poisonous-plants"
+      ],
+      "evidence_strength": "First Aid, pediatric contact and worker referral",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "niosh-poisonous-plants"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P22",
+      "category": "evacuation",
+      "claim": "Seek dermatology care for a first episode, uncertain cause, multiple sites, severe rash with blisters, swelling and intense itch, or possible infection such as redness, pain, pus or drainage.",
+      "source_ids": [
+        "aad-urushiol-rash"
+      ],
+      "evidence_strength": "When to see a dermatologist",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "aad-urushiol-rash"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P23",
+      "category": "treatment",
+      "claim": "For mild dermatitis, NIOSH and the AAD list calamine lotion or hydrocortisone cream for itch. Follow product directions and keep lotions and creams off broken skin.",
+      "source_ids": [
+        "niosh-poisonous-plants",
+        "aad-urushiol-rash"
+      ],
+      "evidence_strength": "NIOSH First Aid, directions and broken skin precaution. AAD How to relieve the itch, calamine and mild cases for hydrocortisone.",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "niosh-poisonous-plants",
+        "aad-urushiol-rash"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P24",
+      "category": "treatment",
+      "claim": "Wash with soap and water or a commercial decontamination product as soon as exposure is recognized.",
+      "source_ids": [
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "evidence_strength": "2024, First Aid for Rash From Poison Ivy, Poison Oak, and Poison Sumac, recommendation 1, e547, COR 1, LOE B-NR",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P25",
+      "category": "treatment",
+      "claim": "The 2024 AHA and Red Cross guideline suggests considering cool compresses or oatmeal baths. It finds the benefit of over-the-counter topical steroids and antihistamines uncertain for local symptoms.",
+      "source_ids": [
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "evidence_strength": "Rash From Poison Ivy, Poison Oak, and Poison Sumac, recommendations 2–5 and supportive text, e547–548",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P26",
+      "category": "prevention",
+      "claim": "Supervise children around unknown plants and berries. Avoid homemade herbal remedies. Prepare wild or garden plants for food or tea only with the expertise to do so safely.",
+      "source_ids": [
+        "poisoncontrol-foxglove"
+      ],
+      "evidence_strength": "Prevention tips and The full story",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "poisoncontrol-foxglove"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P27",
+      "category": "diagnosis",
+      "claim": "Appearance, smell and taste cannot reliably distinguish a poisonous plant. Effects include burns of the lips, tongue or mouth, vomiting, cramps, irregular heartbeat and convulsions.",
+      "source_ids": [
+        "nsw-poisonous-plants"
+      ],
+      "evidence_strength": "Symptoms and plant characteristics",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P28",
+      "category": "treatment",
+      "claim": "The center advised testing both patients for digoxin and checking electrolytes, including potassium. Both had elevated digoxin readings and bradycardia. Both improved after receiving the digoxin antidote on the center’s advice.",
+      "source_ids": [
+        "poisoncontrol-foxglove"
+      ],
+      "evidence_strength": "This really happened, testing advice, documented findings and hospital course. Descriptive case only.",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P29",
+      "category": "treatment",
+      "claim": "Give intramuscular (IM) epinephrine now and call rescue. Use the patient’s autoinjector in the thigh as directed. Assist as needed. Hold a child’s thigh still. Never delay for antihistamines.",
+      "source_ids": [
+        "wms-anaphylaxis-2022-full",
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "evidence_strength": "WMS Epinephrine and Routes p. 81, Complications p. 85 and Supplementary Treatments p. 86. AHA/Red Cross Anaphylaxis 1–3 e538.",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-anaphylaxis-2022-full",
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P30",
+      "category": "diagnosis",
+      "claim": "After exposure to a known or highly probable allergen, acute respiratory compromise or hypotension alone can mean anaphylaxis, even without skin findings. Sudden skin or mucosal changes progressing over minutes to hours with respiratory compromise, hypotension or persistent gastrointestinal symptoms also qualify.",
+      "source_ids": [
+        "wms-anaphylaxis-2022-full"
+      ],
+      "evidence_strength": "WMS Clinical Manifestations pp. 79–80, allergen-associated presentations as summarized by WMS from World Allergy Organization 2020 criteria.",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P31",
+      "category": "treatment",
+      "claim": "Verify epinephrine 1 mg/mL. Give IM in anterolateral thigh (deltoid if inaccessible). US adult 0.3 to 0.5 mg. Child 0.01 mg/kg up to the selected adult dose per injection.",
+      "source_ids": [
+        "wms-anaphylaxis-2022-full"
+      ],
+      "evidence_strength": "WMS Routes p. 81, Dosage pp. 82, 84 and Table 6 vial example, Table 7 IM row and pediatric maximum footnote p. 83",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-anaphylaxis-2022-full"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P32",
+      "category": "treatment",
+      "claim": "Wilderness Medical Society (WMS) 2022 allows IM repeats every 5 to 15 minutes for inadequate response or again for recurrence hours later, even if help is close.",
+      "source_ids": [
+        "wms-anaphylaxis-2022-full"
+      ],
+      "evidence_strength": "WMS Dosage p. 84 recommendation 1B, Table 7 IM row p. 83 and Refractory Anaphylaxis p. 87. No rescue arrival condition.",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-anaphylaxis-2022-full"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P33",
+      "category": "treatment",
+      "claim": "2024 American Heart Association and Red Cross first aid → a repeat may be considered if initial epinephrine fails and rescue arrival will exceed 5 to 10 minutes.",
+      "source_ids": [
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "evidence_strength": "AHA/Red Cross 2024 e524 scope and First Aid for Anaphylaxis 4 e538, 2b B-NR. Estimated arrival delay only.",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P34",
+      "category": "evacuation",
+      "claim": "WMS generally recommends medical evacuation after treatment of anaphylaxis. Response, patient risk, weather, terrain, team capabilities and remaining epinephrine influence the decision, timing and means of transport.",
+      "source_ids": [
+        "wms-anaphylaxis-2022-full"
+      ],
+      "evidence_strength": "Field Protocols, pp. 86–87, 2C",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-anaphylaxis-2022-full"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "P35",
+      "category": "treatment",
+      "claim": "Have patients use their autoinjector as directed, assisting if needed. Hold a child’s thigh still during injection to reduce the risk of laceration. Keep fingers away from the needle end.",
+      "source_ids": [
+        "wms-anaphylaxis-2022-full",
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "evidence_strength": "AHA/Red Cross 2024 First Aid for Anaphylaxis 1–2 and WMS Complications p. 85, limb stabilization and inadvertent digital injection.",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-anaphylaxis-2022-full",
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P36",
+      "category": "evacuation",
+      "claim": "WMS favors observation where recurrent anaphylaxis and respiratory or circulatory failure can be treated. Duration depends on severity and risk of a biphasic reaction.",
+      "source_ids": [
+        "wms-anaphylaxis-2022-full"
+      ],
+      "evidence_strength": "Post-treatment observation period, pp. 87–88, ideal setting and individualized duration recommendation (1C)",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-anaphylaxis-2022-full"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P37",
+      "category": "treatment",
+      "claim": "Unresponsive with absent or abnormal breathing → turn face up and start rescue breathing or cardiopulmonary resuscitation per algorithm.",
+      "source_ids": [
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "evidence_strength": "Positioning of the Ill or Injured Person for First Aid, recommendation 1, e528",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P38",
+      "category": "treatment",
+      "claim": "Stay with the patient, ease them down and clear hazards. Never restrain. Turn to the side when safe if breathing normally. Watch breathing.",
+      "source_ids": [
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "evidence_strength": "AHA/Red Cross First Aid for Seizures 2, 3, 5 e539–540 and Positioning 1, 5, 8 and supportive text e528–529",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P39",
+      "category": "treatment",
+      "claim": "Check responsiveness, airway, breathing and circulation. Support ventilation as needed.",
+      "source_ids": [
+        "aha-redcross-2024-first-aid-full",
+        "wms-anaphylaxis-2022-full"
+      ],
+      "evidence_strength": "AHA/Red Cross General Approach e524 and Positioning 1 e528, WMS General Considerations p. 80 on serious illness in the field.",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "aha-redcross-2024-first-aid-full",
+        "wms-anaphylaxis-2022-full"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P40",
+      "category": "evacuation",
+      "claim": "Before choosing field observation, we would ask the poison center and treating clinician what to monitor, how long to observe and what should trigger transport.",
+      "source_ids": [
+        "poisoncontrol-first-aid",
+        "nsw-poisonous-plants"
+      ],
+      "evidence_strength": "Field application of Get expert help and NSW First aid, with local travel constraints",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P41",
+      "category": "treatment",
+      "claim": "Rinse spills now with copious room-temperature running water for at least 15 minutes unless local or agent-specific caustic guidance differs. Get poison advice.",
+      "source_ids": [
+        "poisoncontrol-first-aid",
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "evidence_strength": "NCPC On the SKIN, minimum and advice. AHA/Red Cross Chemical Exposure to the Skin 1–3 e561–562, caustic exceptions.",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "poisoncontrol-first-aid",
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P42",
+      "category": "evacuation",
+      "claim": "Severe symptoms → ED now after rinsing. Persistent or worsening blisters, large or deep burns, pain, redness or swelling → call poison center first to guide immediate assessment.",
+      "source_ids": [
+        "poisoncontrol-first-aid"
+      ],
+      "evidence_strength": "On the SKIN, final paragraph",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "poisoncontrol-first-aid"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P43",
+      "category": "evacuation",
+      "claim": "Call rescue now for suspected smoke injury, including facial burns, singed nasal hairs, soot around the nose or mouth, or breathing difficulty.",
+      "source_ids": [
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "evidence_strength": "First Aid for Thermal Burns After Cooling, recommendation 2 and supportive text, e572, COR 1, LOE C-EO",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P44",
+      "category": "prevention",
+      "claim": "We would avoid tasting the plant and save a photograph or description if this will not delay care.",
+      "source_ids": [
+        "nsw-poisonous-plants",
+        "poisoncontrol-foxglove"
+      ],
+      "evidence_strength": "Field application of plant characteristics and foxglove misidentification case",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P45",
+      "category": "treatment",
+      "claim": "For a young child, gently pour water over the bridge of the nose so it runs into the affected eye. A pitcher can supply the flow when a tap is unavailable.",
+      "source_ids": [
+        "poisoncontrol-first-aid"
+      ],
+      "evidence_strength": "In the EYE, child irrigation technique",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "poisoncontrol-first-aid"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P46",
+      "category": "evacuation",
+      "claim": "Go straight to urgent care or the ED unless an eye doctor can see the patient immediately.",
+      "source_ids": [
+        "poisoncontrol-first-aid"
+      ],
+      "evidence_strength": "In the EYE, urgent ophthalmic examination and destinations",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "poisoncontrol-first-aid"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P47",
+      "category": "evacuation",
+      "claim": "No signal? We would try radio, satellite or relay while evacuating as indicated. If alone, lifesaving care may precede leaving for help.",
+      "source_ids": [
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "evidence_strength": "Field application of AHA/Red Cross Calling for Help e525 and Positioning 2–4 e528–529. Relay and evacuation logistics are examples.",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P48",
+      "category": "treatment",
+      "claim": "The AAD advises against topical antihistamines because they can worsen rash and itch. NIOSH warns that oral antihistamines can cause drowsiness.",
+      "source_ids": [
+        "aad-urushiol-rash",
+        "niosh-poisonous-plants"
+      ],
+      "evidence_strength": "How to relieve the itch. NIOSH First Aid, antihistamine caution",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "aad-urushiol-rash"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P49",
+      "category": "treatment",
+      "claim": "Recheck alertness, breathing, pulse and perfusion. Monitor rhythm if equipped. Otherwise follow pulse rate, strength and regularity by hand.",
+      "source_ids": [
+        "poisoncontrol-foxglove",
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "evidence_strength": "Field application of This really happened, pauses and bradycardia, and AHA/Red Cross General Approach e524 and Positioning 3 e528–529",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P50",
+      "category": "prognosis",
+      "claim": "Dizziness and bradycardia persisted for several days after discharge.",
+      "source_ids": [
+        "poisoncontrol-foxglove"
+      ],
+      "evidence_strength": "This really happened, presentation and follow-up",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P51",
+      "category": "evacuation",
+      "claim": "Serious ingestion possible and advice unreachable? We would call rescue by radio or relay and evacuate under observation now.",
+      "source_ids": [
+        "poisoncontrol-first-aid",
+        "aha-redcross-2024-first-aid-full",
+        "poisoncontrol-foxglove"
+      ],
+      "evidence_strength": "Field application of Get expert help, AHA/Red Cross Calling for Help e525 and Positioning 2–4 e528–529, foxglove referral advice.",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P52",
+      "category": "evacuation",
+      "claim": "After swallowing a wild mushroom, call the poison center even if the patient has no symptoms.",
+      "source_ids": [
+        "nsw-poisonous-plants"
+      ],
+      "evidence_strength": "Poisonous plants, Explore more, Wild mushrooms",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "nsw-poisonous-plants"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P53",
+      "category": "treatment",
+      "claim": "Both groups list oral antihistamines for itch. Follow the package directions if one is used.",
+      "source_ids": [
+        "niosh-poisonous-plants",
+        "aad-urushiol-rash"
+      ],
+      "evidence_strength": "First Aid, antihistamine directions and AAD How to relieve the itch",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "niosh-poisonous-plants",
+        "aad-urushiol-rash"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P54",
+      "category": "treatment",
+      "claim": "Get poison advice during or just after first aid, even if well. Never delay rescue or urgent transfer.",
+      "source_ids": [
+        "poisoncontrol-first-aid",
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "evidence_strength": "NCPC Get expert help and Swallowed Poisons, AHA/Red Cross Calling for Help e525",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "poisoncontrol-first-aid",
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P55",
+      "category": "treatment",
+      "claim": "NSW Poisons advises removing remaining plant pieces and washing out the child’s mouth after ingestion.",
+      "source_ids": [
+        "nsw-poisonous-plants"
+      ],
+      "evidence_strength": "First aid, swallowed plant",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "nsw-poisonous-plants"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P56",
+      "category": "evacuation",
+      "claim": "After a nonsevere reaction with a prompt response and low risk of recurrence, 1 hour of medical observation after successful treatment may suffice.",
+      "source_ids": [
+        "wms-anaphylaxis-2022-full"
+      ],
+      "evidence_strength": "Post-treatment observation period, pp. 87–88, recommendation, 2B",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-anaphylaxis-2022-full"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P57",
+      "category": "evacuation",
+      "claim": "A more severe presentation, significant comorbidities or multiple epinephrine doses may warrant at least 6 hours of observation. WMS suggests 12 to 24 hours for cardiovascular compromise with hypotension.",
+      "source_ids": [
+        "wms-anaphylaxis-2022-full"
+      ],
+      "evidence_strength": "Post-treatment observation period, pp. 87–88, recommendation, 2B",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-anaphylaxis-2022-full"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P58",
+      "category": "treatment",
+      "claim": "Epinephrine has no absolute contraindication in anaphylaxis. Intravenous administration adds risk and generally requires advanced expertise and monitoring.",
+      "source_ids": [
+        "wms-anaphylaxis-2022-full"
+      ],
+      "evidence_strength": "Complications, p. 85, recommendation, 1C",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-anaphylaxis-2022-full"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P59",
+      "category": "treatment",
+      "claim": "Prepare litter transport for ongoing respiratory or circulatory symptoms. Lying down may help in hypotension, but let an alert, breathless patient sit up if more comfortable.",
+      "source_ids": [
+        "wms-anaphylaxis-2022-full",
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "evidence_strength": "WMS Field Protocols p. 87, paragraph preceding recommendation, AHA/Red Cross Positioning rec 6 e528",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-anaphylaxis-2022-full",
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "P60",
+      "category": "treatment",
+      "claim": "For sap and chemical preparations alike, get poison advice during irrigation or as the eye rests afterward, even if symptoms resolve.",
+      "source_ids": [
+        "poisoncontrol-first-aid"
+      ],
+      "evidence_strength": "NCPC In the EYE, post-irrigation rest and advice, and Get expert help, concurrent option for all routes.",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "poisoncontrol-first-aid"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P61",
+      "category": "treatment",
+      "claim": "Nothing in the mouth during a seizure or reduced responsiveness afterward, even fingers, rinses or medicines.",
+      "source_ids": [
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "evidence_strength": "AHA/Red Cross First Aid for Seizures 6 and supportive text e540, harm",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P62",
+      "category": "diagnosis",
+      "claim": "After a known or highly probable allergen, look for acute respiratory compromise or hypotension even without rash, or rapid skin or mucosal changes with persistent gastrointestinal symptoms.",
+      "source_ids": [
+        "wms-anaphylaxis-2022-full"
+      ],
+      "evidence_strength": "WMS Clinical Manifestations pp. 79–80, criteria 1–2",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P63",
+      "category": "treatment",
+      "claim": "No absolute contraindication to epinephrine in anaphylaxis. Support airway, breathing and circulation. Reassess after each dose. If out of epinephrine, request more and continue support.",
+      "source_ids": [
+        "wms-anaphylaxis-2022-full",
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "evidence_strength": "Field application of WMS General Considerations p. 80, Dosage p. 84, Complications p. 85, Field Protocols and Refractory Anaphylaxis p. 87, AHA/Red Cross Anaphylaxis 3 e538.",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": true
+    },
+    {
+      "id": "P64",
+      "category": "evacuation",
+      "claim": "Large chemical exposure or respiratory or systemic symptoms → call rescue now during decontamination.",
+      "source_ids": [
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "evidence_strength": "AHA/Red Cross 2024 First Aid for Chemical Exposure to the Skin 1 and 5 e561–562",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P65",
+      "category": "treatment",
+      "claim": "Protect yourself. Remove contaminated clothes, jewelry and nearby material. Consider brushing powders off before rinsing without spreading them.",
+      "source_ids": [
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "evidence_strength": "AHA/Red Cross Chemical Exposure to the Skin, background and recs 2–4, 6 e561–562",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P66",
+      "category": "treatment",
+      "claim": "Irrigate caustic skin exposures immediately with running water for at least 15 minutes unless local or chemical-specific guidance differs.",
+      "source_ids": [
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "evidence_strength": "Chemical Exposure to the Skin recs 1–3 e561, exceptions e562",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P67",
+      "category": "treatment",
+      "claim": "Chemical splash → copious tap water for 15 minutes unless local guidance differs. Normal saline, lactated Ringer’s or commercial eyewash are reasonable if immediately available.",
+      "source_ids": [
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "evidence_strength": "AHA/Red Cross 2024 Chemical Exposure to the Eye 1, 2 and 4, e562–563. Fluid alternatives 2a B-NR.",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P68",
+      "category": "treatment",
+      "claim": "In refractory anaphylaxis, WMS advises oxygen for hypoxia if available. For hypotension after epinephrine, clinicians may give intravenous (IV) crystalloid with additional IM epinephrine.",
+      "source_ids": [
+        "wms-anaphylaxis-2022-full"
+      ],
+      "evidence_strength": "WMS Refractory Anaphylaxis p. 87, oxygen in narrative, IV crystalloid with additional IM treatment in recommendation 1C.",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-anaphylaxis-2022-full"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P69",
+      "category": "prevention",
+      "claim": "Before discharge from a medical center, provide an epinephrine prescription and advise follow-up for allergy testing and consideration of immunotherapy.",
+      "source_ids": [
+        "wms-anaphylaxis-2022-full"
+      ],
+      "evidence_strength": "WMS Post-treatment observation period p. 88 final recommendation 1C",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-anaphylaxis-2022-full"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P70",
+      "category": "treatment",
+      "claim": "If alone and you must leave to summon help, lifesaving airway, breathing or circulation interventions may need to come first.",
+      "source_ids": [
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "evidence_strength": "Calling for Help e525 and Positioning 3 supportive text e529",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P71",
+      "category": "treatment",
+      "claim": "Help keep the lids open if needed. Direct runoff away from the other eye, skin, helpers and surrounding surfaces.",
+      "source_ids": [
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "evidence_strength": "First Aid for Chemical Exposure to the Eye rec 3 and supportive text 1–3 e562",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P72",
+      "category": "treatment",
+      "claim": "For normally breathing patients with reduced alertness from illness, side positioning can aid drainage. Watch closely for respiratory arrest.",
+      "source_ids": [
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "evidence_strength": "Positioning rec 8 e528–529 and supportive text",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P73",
+      "category": "treatment",
+      "claim": "WMS specifies no cumulative maximum for IM epinephrine in adults or children. Each dose remains subject to the same individual limit.",
+      "source_ids": [
+        "wms-anaphylaxis-2022-full"
+      ],
+      "evidence_strength": "WMS Dosage p. 84 and Table 7 p. 83 including pediatric footnote",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P74",
+      "category": "treatment",
+      "claim": "The adult dose (0.3 to 0.5 mg in the US) limits each pediatric injection.",
+      "source_ids": [
+        "wms-anaphylaxis-2022-full"
+      ],
+      "evidence_strength": "WMS Dosage pp. 82–84 and Table 7 IM row, maximum pediatric dose footnote, US range",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-anaphylaxis-2022-full"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P75",
+      "category": "treatment",
+      "claim": "WMS describes 0.15 mg as an accepted autoinjector dose for children weighing 7.5 to 25 kg.",
+      "source_ids": [
+        "wms-anaphylaxis-2022-full"
+      ],
+      "evidence_strength": "WMS Dosage p. 84, pediatric autoinjector paragraph, separate from manual syringe recommendation",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P76",
+      "category": "treatment",
+      "claim": "Antihistamines may relieve itch but cannot reverse airway obstruction or shock. Never delay epinephrine to give them.",
+      "source_ids": [
+        "wms-anaphylaxis-2022-full"
+      ],
+      "evidence_strength": "WMS General Considerations p. 80 and Supplementary Treatments and Antihistamines p. 86",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-anaphylaxis-2022-full"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P77",
+      "category": "evacuation",
+      "claim": "WMS generally favors evacuation for observation. Weigh patient and travel risks. Ongoing breathing or circulatory symptoms → prepare litter transport in a position of comfort.",
+      "source_ids": [
+        "wms-anaphylaxis-2022-full"
+      ],
+      "evidence_strength": "WMS Field Protocols pp. 86–87, individualized evacuation 2C and position of comfort. Post-treatment observation pp. 87–88.",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-anaphylaxis-2022-full"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "P78",
+      "category": "prevention",
+      "claim": "Use gloves when removing exposed clothing, washing contaminated gear or rinsing a pet’s fur.",
+      "source_ids": [
+        "aad-urushiol-rash"
+      ],
+      "evidence_strength": "AAD How to treat yourself at home, clothing, pet and glove advice",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "aad-urushiol-rash"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P79",
+      "category": "evacuation",
+      "claim": "Possible serious chemical injury despite rinsing, or ongoing injury with advice unavailable? We would start urgent transport and keep trying.",
+      "source_ids": [
+        "poisoncontrol-first-aid",
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "evidence_strength": "Field application of NCPC On the SKIN final paragraph and AHA/Red Cross Calling for Help e525, Chemical Exposure to the Skin supportive text 3, 5 e562.",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P80",
+      "category": "treatment",
+      "claim": "Call the poison center now while arranging transfer. Retry en route. Follow breathing and pulse. Monitor rhythm if equipped. Never delay departure.",
+      "source_ids": [
+        "poisoncontrol-foxglove",
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "evidence_strength": "Field application of NCPC Foxglove, The full story, final paragraph (call right away if uncertain), This really happened, and AHA/Red Cross General Approach e524, Calling for Help e525 and Positioning 2–3 e528–529.",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P81",
+      "category": "treatment",
+      "claim": "For a burning, irritating or caustic ingestion, the National Capital Poison Center advises a small drink of water or milk immediately if the person is conscious, not convulsing and able to swallow.",
+      "source_ids": [
+        "poisoncontrol-first-aid"
+      ],
+      "evidence_strength": "Swallowed Poisons, both conditions",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "poisoncontrol-first-aid"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P82",
+      "category": "treatment",
+      "claim": "If epinephrine is unavailable or runs out, we would request rescuers carrying it while supporting ventilation and circulation.",
+      "source_ids": [
+        "wms-anaphylaxis-2022-full",
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "evidence_strength": "Field application of WMS General Considerations p. 80, Field Protocols pp. 86–87 and Refractory Anaphylaxis p. 87, AHA/Red Cross Anaphylaxis e538.",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": true
+    },
+    {
+      "id": "P83",
+      "category": "treatment",
+      "claim": "If the patient is responsive and breathing normally after a fall with suspected neck, back, hip or pelvic injury, leave them as found unless the area is unsafe.",
+      "source_ids": [
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "evidence_strength": "Positioning rec 5 e528 and supportive text e529",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P84",
+      "category": "treatment",
+      "claim": "Ventilate the area if you can do so without exposure to fumes.",
+      "source_ids": [
+        "poisoncontrol-first-aid"
+      ],
+      "evidence_strength": "INHALED, first three instructions",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "poisoncontrol-first-aid"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P85",
+      "category": "treatment",
+      "claim": "Prefer the anterolateral thigh. The deltoid is an acceptable alternative for manual IM injection if the thigh is inaccessible.",
+      "source_ids": [
+        "wms-anaphylaxis-2022-full"
+      ],
+      "evidence_strength": "WMS Routes p. 81, 1B",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-anaphylaxis-2022-full"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P86",
+      "category": "treatment",
+      "claim": "Stay with a seriously ill patient until trained help arrives if safe. Protect against heat and cold.",
+      "source_ids": [
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "evidence_strength": "Positioning recs 3, 7 e528–529",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P87",
+      "category": "treatment",
+      "claim": "Persistent shock or hypoxia requires immediate critical care, including advanced airway support, ventilation and cardiovascular monitoring.",
+      "source_ids": [
+        "wms-anaphylaxis-2022-full"
+      ],
+      "evidence_strength": "WMS Refractory Anaphylaxis p. 87, persistent shock or hypoxia",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-anaphylaxis-2022-full"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P88",
+      "category": "treatment",
+      "claim": "In persistent hypotension, a critical-care clinician may consider IV epinephrine or another vasopressor alongside standard critical care and advanced monitoring.",
+      "source_ids": [
+        "wms-anaphylaxis-2022-full"
+      ],
+      "evidence_strength": "WMS Routes p. 81, Dosage p. 84, Complications p. 85 and Refractory Anaphylaxis p. 87, recommendation 1C.",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-anaphylaxis-2022-full"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P89",
+      "category": "treatment",
+      "claim": "Keep runoff off the other eye, skin, helpers and surroundings. For industrial agents consider local or poison-center advice.",
+      "source_ids": [
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "evidence_strength": "AHA/Red Cross 2024 Chemical Exposure to the Eye 3 and 5 e562–563, cross-contamination and industrial advice (2a C-LD).",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P90",
+      "category": "evacuation",
+      "claim": "Seek urgent help for weakness, pallor, sweating, lethargy, weak or absent pulses, persistent vomiting or diarrhea, severe pain or allergic signs.",
+      "source_ids": [
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "evidence_strength": "AHA/Red Cross 2024 General Approach e524, signs of a first aid emergency.",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P91",
+      "category": "treatment",
+      "claim": "Arrival delay sets no dosing interval. If borderline or uncertain, seek medical direction while following the emergency plan and continuing support.",
+      "source_ids": [
+        "aha-redcross-2024-first-aid-full",
+        "wms-anaphylaxis-2022-full"
+      ],
+      "evidence_strength": "Field application of AHA/Red Cross e524 and Anaphylaxis 4 e538–539, WMS General Considerations p. 80. No single EMS cutoff.",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P92",
+      "category": "treatment",
+      "claim": "For industrial chemicals, the AHA and Red Cross consider it reasonable to follow local protocols or poison-center advice.",
+      "source_ids": [
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "evidence_strength": "AHA/Red Cross Chemical Exposure to the Eye 5, e562–563, 2a C-LD and background.",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P93",
+      "category": "treatment",
+      "claim": "Mild hand soap can help lift material that sticks.",
+      "source_ids": [
+        "poisoncontrol-first-aid"
+      ],
+      "evidence_strength": "NCPC On the SKIN, soap option.",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "poisoncontrol-first-aid"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P94",
+      "category": "prognosis",
+      "claim": "The rash can last up to 3 weeks.",
+      "source_ids": [
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "evidence_strength": "Rash From Poison Ivy, Poison Oak, and Poison Sumac, Background e547. Typical course, not a referral threshold.",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P95",
+      "category": "treatment",
+      "claim": "Concentrated chemicals may cause serious injury despite prompt irrigation. Check the safety data sheet or consult the poison center for agent-specific measures.",
+      "source_ids": [
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "evidence_strength": "AHA/Red Cross Chemical Exposure to the Skin 3 and supportive text 3, 5–6, e561–562.",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P96",
+      "category": "evacuation",
+      "claim": "We would activate rescue and arrange immediate transfer of both to the nearest ED. Have a companion call the poison center at once while care begins. If the call fails, keep trying en route without delaying departure.",
+      "source_ids": [
+        "poisoncontrol-foxglove",
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "evidence_strength": "Field application of NCPC Foxglove, The full story, final paragraph (immediate call if uncertain) and This really happened. AHA/Red Cross Calling for Help e525 and Positioning 2–3 e528–529.",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P97",
+      "category": "treatment",
+      "claim": "Use epinephrine 1 mg/mL. Give US adults an initial 0.3 to 0.5 mg IM. For children calculate 0.01 mg/kg IM up to the adult dose.",
+      "source_ids": [
+        "wms-anaphylaxis-2022-full"
+      ],
+      "evidence_strength": "WMS Dosage pp. 82–84 and Table 7, IM row and pediatric maximum footnote.",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-anaphylaxis-2022-full"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P98",
+      "category": "treatment",
+      "claim": "Do not rely on over-the-counter metered-dose epinephrine inhalers for anaphylaxis.",
+      "source_ids": [
+        "wms-anaphylaxis-2022-full"
+      ],
+      "evidence_strength": "WMS Routes p. 81, recommendation 1B on ineffective over-the-counter metered-dose epinephrine inhalers.",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-anaphylaxis-2022-full"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P99",
+      "category": "evacuation",
+      "claim": "If serious chemical injury is possible, we would arrange urgent medical assessment even when pain has eased.",
+      "source_ids": [
+        "aha-redcross-2024-first-aid-full",
+        "poisoncontrol-first-aid"
+      ],
+      "evidence_strength": "Field application of Chemical Exposure to the Skin e562, supportive text 3, and NCPC On the SKIN.",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P100",
+      "category": "evacuation",
+      "claim": "Seek care for a worker’s facial rash. Call a pediatrician if a child touches contaminated work clothes.",
+      "source_ids": [
+        "niosh-poisonous-plants"
+      ],
+      "evidence_strength": "NIOSH First Aid, facial rash and pediatric contact with contaminated work clothing.",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "niosh-poisonous-plants"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P101",
+      "category": "treatment",
+      "claim": "We would alert the ED to the risk of pauses and the need for cardiac monitoring. The emergency clinician and poison-center toxicologist decide on antidote indications, product, dose, precautions, repeat treatment and duration of monitoring.",
+      "source_ids": [
+        "poisoncontrol-foxglove"
+      ],
+      "evidence_strength": "Field application of This really happened and The full story. The case does not establish an antidote regimen.",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P102",
+      "category": "treatment",
+      "claim": "If swallowing safety is uncertain, we would withhold fluids, watch the airway and seek immediate poison advice without delaying rescue.",
+      "source_ids": [
+        "poisoncontrol-first-aid",
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "evidence_strength": "Field application of NCPC Swallowed Poisons and emergency criteria, AHA/Red Cross General Approach e524 and Seizures 6 e540.",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P103",
+      "category": "treatment",
+      "claim": "Activate emergency medical services (EMS) immediately for anaphylaxis.",
+      "source_ids": [
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "evidence_strength": "AHA/Red Cross 2024 Anaphylaxis 1–3 e538–539.",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P104",
+      "category": "treatment",
+      "claim": "Give IM epinephrine at once. If feasible, separate the patient from the trigger without delaying treatment. Never induce vomiting to clear a food allergen.",
+      "source_ids": [
+        "wms-anaphylaxis-2022-full"
+      ],
+      "evidence_strength": "WMS General Considerations p. 80 and Epinephrine and Routes p. 81. Immediate epinephrine 1A, trigger removal 1C, IM route 1B.",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-anaphylaxis-2022-full"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P105",
+      "category": "diagnosis",
+      "claim": "Swelling can quickly obstruct a young child’s narrow airway. In infants we would watch for changes in breathing, alertness and perfusion.",
+      "source_ids": [
+        "wms-anaphylaxis-2022-full",
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "evidence_strength": "Field application of WMS Clinical Manifestations pp. 79–80 and AHA/Red Cross General Approach e524 and Anaphylaxis e538, pediatric signs.",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P106",
+      "category": "treatment",
+      "claim": "Support airway, breathing and circulation according to your training and resources.",
+      "source_ids": [
+        "wms-anaphylaxis-2022-full"
+      ],
+      "evidence_strength": "WMS General Considerations and Decontamination p. 80.",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-anaphylaxis-2022-full"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "P107",
+      "category": "diagnosis",
+      "claim": "The National Capital Poison Center links Virginia creeper and wisteria to mouth pain, nausea, vomiting and diarrhea after chewing or swallowing. Several pokeberries can cause similar digestive symptoms with abdominal pain. Adults who ate the roots developed bloody vomiting, bloody diarrhea and hypotension.",
+      "source_ids": [
+        "poisoncontrol-foxglove"
+      ],
+      "evidence_strength": "NCPC Foxglove page, Related Articles summaries, Virginia creeper and wisteria and Pokeberries. Descriptive only, no treatment guidance.",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P108",
+      "category": "treatment",
+      "claim": "We would reassess the airway, breathing, pulse, perfusion and alertness after each injection and throughout transport.",
+      "source_ids": [
+        "wms-anaphylaxis-2022-full",
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "evidence_strength": "Field application of WMS Clinical Manifestations p. 80, Dosage p. 84 and Field Protocols p. 87, AHA/Red Cross Positioning 3 e529.",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": true
+    },
+    {
+      "id": "P109",
+      "category": "diagnosis",
+      "claim": "Beta blockers can blunt the response to epinephrine. Older patients and those with cardiovascular or pulmonary disease may tolerate anaphylaxis poorly.",
+      "source_ids": [
+        "wms-anaphylaxis-2022-full"
+      ],
+      "evidence_strength": "WMS Clinical Manifestations p. 80, severe and fatal reactions. Risk factors, not exclusions.",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P110",
+      "category": "treatment",
+      "claim": "For refractory hypotension during long-term beta-blocker therapy, WMS lists glucagon as an option.",
+      "source_ids": [
+        "wms-anaphylaxis-2022-full"
+      ],
+      "evidence_strength": "WMS Refractory Anaphylaxis p. 87, final recommendation 2C and Table 7 p. 83. Specialist decision.",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-anaphylaxis-2022-full"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P111",
+      "category": "treatment",
+      "claim": "In a volunteer study cited by the American Heart Association (AHA) and Red Cross, those who washed after a delay still had milder symptoms than controls.",
+      "source_ids": [
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "evidence_strength": "Rash From Poison Ivy, Poison Oak, and Poison Sumac, supportive text 1 e547. Volunteer study only, no time cutoff.",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P112",
+      "category": "treatment",
+      "claim": "Local and institutional protocols and advanced training supersede general first aid. Act within your authority.",
+      "source_ids": [
+        "aha-redcross-2024-first-aid-full",
+        "wms-anaphylaxis-2022-full"
+      ],
+      "evidence_strength": "AHA/Red Cross e524, scope and local training. WMS p. 85 Legal Considerations and Conclusions p. 88, applicable law and responder training.",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "aha-redcross-2024-first-aid-full",
+        "wms-anaphylaxis-2022-full"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P113",
+      "category": "treatment",
+      "claim": "For example, a guide trained and authorized under a WMS plan may repeat by autoinjector for persistent breathlessness when the repeat interval begins, even if rescue is close.",
+      "source_ids": [
+        "wms-anaphylaxis-2022-full",
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "evidence_strength": "Field application of WMS Introduction p. 75, Devices pp. 81–82, Dosage p. 84, Legal Considerations p. 85, Conclusions p. 88 and AHA/Red Cross scope e524.",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": true
+    },
+    {
+      "id": "P114",
+      "category": "evacuation",
+      "claim": "Persistent shock or hypoxia? Request critical care and emergency transport now. Continue indicated IM epinephrine and support ventilation. Do not wait for a dose count.",
+      "source_ids": [
+        "wms-anaphylaxis-2022-full",
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "evidence_strength": "Field application of WMS Field Protocols and Refractory Anaphylaxis p. 87 and AHA/Red Cross Positioning 2 e528–529.",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": true
+    },
+    {
+      "id": "P115",
+      "category": "evacuation",
+      "claim": "If a group has crossed a service boundary, we would give rescuers the patient’s present location and ask dispatch or the treating service to confirm the poison contact while care continues.",
+      "source_ids": [
+        "aha-redcross-2024-first-aid-full",
+        "poisoncontrol-first-aid",
+        "nsw-poisonous-plants"
+      ],
+      "evidence_strength": "Field application of AHA/Red Cross Calling for Help and Table 4 e525, NCPC First aid guidelines, NSW First aid. No cross-border referral rule.",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P116",
+      "category": "treatment",
+      "claim": "For a splash without suspected penetration, flush now. Remove contacts and encourage blinking. Get poison advice during or just after rinsing even if well. Never delay emergency care.",
+      "source_ids": [
+        "poisoncontrol-first-aid",
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "evidence_strength": "NCPC In the EYE, lenses and blinking, and Get expert help. AHA/Red Cross Calling for Help e525 and Chemical Exposure to the Eye 1 e562. Combined trauma decision in P139.",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "poisoncontrol-first-aid",
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P117",
+      "category": "evacuation",
+      "claim": "Do not rub. Rescue now for suspected penetration, high-speed injury, or eye bleeding, irregular pupil or vision loss after trauma. Persistent grittiness needs immediate care.",
+      "source_ids": [
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "evidence_strength": "AHA/Red Cross 2024 Positioning 2 e528 and Suspected Foreign Body in the Eye 1–5 e575. Serious trauma and persistent sensation. See also P131.",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P118",
+      "category": "treatment",
+      "claim": "WMS considers empiric corticosteroids reasonable despite inconsistent evidence of benefit and recommends them for anaphylaxis with respiratory involvement in patients with asthma. Inhaled beta agonists may help wheezing, especially with asthma.",
+      "source_ids": [
+        "wms-anaphylaxis-2022-full"
+      ],
+      "evidence_strength": "WMS Supplementary Treatments p. 86, Inhaled beta agonists and Corticosteroids recommendations (1C), Table 7 p. 83.",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-anaphylaxis-2022-full"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P119",
+      "category": "evacuation",
+      "claim": "See a dermatologist for a first episode, uncertain cause, multiple sites, severe rash or possible infection. Self-care only for a small, mild, clearly identified rash without referral signs.",
+      "source_ids": [
+        "aad-urushiol-rash"
+      ],
+      "evidence_strength": "AAD How to treat yourself at home, Caution, When to see a dermatologist.",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "aad-urushiol-rash"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P120",
+      "category": "evacuation",
+      "claim": "If poison advice is unreachable, we would reassess and arrange urgent evaluation for possible serious injury while trying a relay.",
+      "source_ids": [
+        "aha-redcross-2024-first-aid-full",
+        "poisoncontrol-first-aid"
+      ],
+      "evidence_strength": "Field application of NCPC In the EYE and Get expert help and AHA/Red Cross Calling for Help e525, Positioning 2–3 e528–529.",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P121",
+      "category": "treatment",
+      "claim": "We would select the ceiling using the service protocol and treating clinician’s judgment. Give the calculated dose if it is lower. At or above the ceiling, give the ceiling dose.",
+      "source_ids": [
+        "wms-anaphylaxis-2022-full"
+      ],
+      "evidence_strength": "Clinical application of WMS Dosage pp. 82–84 and Table 7 pediatric maximum footnote. No single US cap selected.",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P122",
+      "category": "treatment",
+      "claim": "Before a trip, we would confirm device selection with the prescriber or service medical director using the child’s weight, prescription and actual product instructions.",
+      "source_ids": [
+        "wms-anaphylaxis-2022-full",
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "evidence_strength": "Field planning application of WMS Devices and Table 6 pp. 81–82, Dosage and Needle Length p. 84, AHA/Red Cross Anaphylaxis 1–2 e538.",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": true
+    },
+    {
+      "id": "P123",
+      "category": "evacuation",
+      "claim": "A rash near an eye, even without a direct splash, warrants immediate ED care after poison ivy, oak or sumac exposure.",
+      "source_ids": [
+        "aad-urushiol-rash"
+      ],
+      "evidence_strength": "AAD Caution, rash around one or both eyes.",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "aad-urushiol-rash"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P124",
+      "category": "evacuation",
+      "claim": "Go straight to the ED after irrigation for severe symptoms. Do not wait for advice or the one-hour check.",
+      "source_ids": [
+        "poisoncontrol-first-aid"
+      ],
+      "evidence_strength": "NCPC In the EYE, severe symptoms, immediate emergency room after irrigating.",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "poisoncontrol-first-aid"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P125",
+      "category": "evacuation",
+      "claim": "Lens-related grittiness without suspected penetration → remove lenses, stop wear and seek care even if it clears.",
+      "source_ids": [
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "evidence_strength": "AHA/Red Cross 2024 Suspected Foreign Body in the Eye 3 e575, class 1 C-LD and supporting text. Independent of persistence. See P139 for possible concurrent penetration.",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P126",
+      "category": "evacuation",
+      "claim": "Persistent foreign-body sensation requires immediate medical attention, even if vision seems normal. Unrelieved pain after irrigation also warrants examination for retained debris or abrasion.",
+      "source_ids": [
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "evidence_strength": "AHA/Red Cross 2024 Suspected Foreign Body in the Eye 2, e575–576, class 1 C-LD and supporting text 2.",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P127",
+      "category": "treatment",
+      "claim": "Austere or disaster setting, another dose needed, no other source? WMS suggests considering off-label recovery from a used IM autoinjector. Serious needle risk. Prior controlled practice required.",
+      "source_ids": [
+        "wms-anaphylaxis-2022-full"
+      ],
+      "evidence_strength": "WMS Field Protocols p. 87, paragraph before recommendations and last recommendation 2C. After IM use, austere or disaster conditions, no other source. Prior controlled practice required.",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-anaphylaxis-2022-full"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "P128",
+      "category": "treatment",
+      "claim": "In austere or disaster conditions with no other source, WMS suggests considering off-label recovery of another dose from an autoinjector already used for IM treatment. The needle remains under tension and can cause serious injury. The technique requires prior practice under controlled conditions.",
+      "source_ids": [
+        "wms-anaphylaxis-2022-full"
+      ],
+      "evidence_strength": "WMS Field Protocols p. 87, narrative on used devices and recommendation 2C. Inherently risky, potentially lifesaving, discretionary.",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-anaphylaxis-2022-full"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "P129",
+      "category": "treatment",
+      "claim": "For shortages in austere or disaster settings, WMS cites past extensions as a possible rationale for using recently expired epinephrine. Those precedents confer no regulatory approval for a particular device in the field.",
+      "source_ids": [
+        "wms-anaphylaxis-2022-full"
+      ],
+      "evidence_strength": "WMS Expiration Dates p. 85, 2C. Historical shortage extensions and limited rationale only.",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": true
+    },
+    {
+      "id": "P130",
+      "category": "treatment",
+      "claim": "If wind blows a loose speck into the eye at low speed, tears may wash it out. Tap water or commercial eyewash is also reasonable when there is no sign of penetration.",
+      "source_ids": [
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "evidence_strength": "AHA/Red Cross 2024 Suspected Foreign Body in the Eye 4–6 e575–576. Low-energy removal only, class 2a C-EO. Protection class 1 C-EO.",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P131",
+      "category": "evacuation",
+      "claim": "Seek immediate medical attention for a high-speed injury even with normal vision, for suspected penetration, or for bleeding from the eye, an irregular pupil or vision loss after trauma.",
+      "source_ids": [
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "evidence_strength": "AHA/Red Cross 2024 Suspected Foreign Body in the Eye 1 and supporting text 1, e575–576, class 1 C-LD.",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P132",
+      "category": "evacuation",
+      "claim": "For lens-related grittiness without suspected penetration, remove the lens, stop wearing lenses and seek medical attention even if the sensation resolves. A corneal abrasion and an ulcer can feel alike.",
+      "source_ids": [
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "evidence_strength": "AHA/Red Cross 2024 Suspected Foreign Body in the Eye 3 e575, class 1 C-LD and supporting text on abrasion and ulcer. P139 addresses the separate combined injury gap.",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P133",
+      "category": "treatment",
+      "claim": "Get poison advice during first aid or immediately afterward, even if the patient feels well.",
+      "source_ids": [
+        "poisoncontrol-first-aid"
+      ],
+      "evidence_strength": "NCPC Get expert help and Swallowed Poisons. Phone consultation is one of two options.",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "poisoncontrol-first-aid"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P134",
+      "category": "treatment",
+      "claim": "The US National Capital Poison Center offers webPOISONCONTROL as an alternative to calling, with advice based on age, substance, amount and symptoms.",
+      "source_ids": [
+        "poisoncontrol-first-aid"
+      ],
+      "evidence_strength": "NCPC First aid guidelines and Get expert help. Description of the online service.",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P135",
+      "category": "evacuation",
+      "claim": "If a child definitely swallowed any part of a foxglove, go to the emergency department (ED) immediately. If the child is holding a leaf and ingestion is uncertain, phone the poison center right away.",
+      "source_ids": [
+        "poisoncontrol-foxglove"
+      ],
+      "evidence_strength": "NCPC Foxglove, The full story, last paragraph. Child example of the advice for anyone who may have swallowed any part.",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "poisoncontrol-foxglove"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P136",
+      "category": "treatment",
+      "claim": "In shock with normal breathing, consider side positioning if vomiting or reduced alertness threatens the airway or continuous observation is impossible.",
+      "source_ids": [
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "evidence_strength": "AHA/Red Cross 2024 Position for Shock 1–2 and Positioning 1, 8 e528–529. Nontraumatic shock with normal breathing.",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P137",
+      "category": "treatment",
+      "claim": "Splash with possible penetration? Call rescue and prevent rubbing. Ask an ophthalmologist or emergency physician immediately whether to flush or remove lenses. Transfer now without waiting for advice.",
+      "source_ids": [
+        "aha-redcross-2024-first-aid-full",
+        "poisoncontrol-first-aid"
+      ],
+      "evidence_strength": "Field application of AHA/Red Cross 2024 Calling for Help e525, Positioning 2 e528, Chemical Exposure to the Eye 1–5 e562–563 and Suspected Foreign Body in the Eye 1, 4–6 e575–576, including open-globe exclusion in supporting text 6. NCPC In the EYE does not address concurrent penetration.",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P138",
+      "category": "evacuation",
+      "claim": "In this situation we would call rescue and start emergency transfer, protecting the eye from accidental contact throughout.",
+      "source_ids": [
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "evidence_strength": "Field application of AHA/Red Cross 2024 Positioning 2 e528 and Suspected Foreign Body in the Eye 1, 4–5 and supporting text e575. The shield prevents touching. No combined decontamination sequence is given.",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P139",
+      "category": "treatment",
+      "claim": "Ask an ophthalmologist or the emergency physician directing care immediately whether and how to irrigate and whether to remove the lens. If communication fails, keep the eye protected and continue transfer. Try a relay and alert the receiving team to both injuries.",
+      "source_ids": [
+        "aha-redcross-2024-first-aid-full",
+        "poisoncontrol-first-aid",
+        "nsw-poisonous-plants"
+      ],
+      "evidence_strength": "Field application of AHA/Red Cross 2024 Calling for Help e525, Positioning 2–4 e528, Chemical Exposure to the Eye 1–5 e562–563 and Suspected Foreign Body in the Eye 1–6 and supporting text e575–576, NCPC In the EYE and NSW First aid. No order for combined injuries.",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P140",
+      "category": "treatment",
+      "claim": "Routine splash guidance does not resolve either decision for a suspected open globe. The irrigation study for suspected debris excluded patients with signs of that injury.",
+      "source_ids": [
+        "poisoncontrol-first-aid",
+        "nsw-poisonous-plants",
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "evidence_strength": "Boundary of NCPC In the EYE and NSW First aid compared with AHA/Red Cross Chemical Exposure to the Eye 1–5 e562–563 and Suspected Foreign Body in the Eye 1–6, supportive text 6 e575–576.",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P141",
+      "category": "diagnosis",
+      "claim": "The New South Wales Poisons Information Centre identifies children under 2 years as the group most likely to eat poisonous plants.",
+      "source_ids": [
+        "nsw-poisonous-plants"
+      ],
+      "evidence_strength": "NSW Poisons Information Centre, Poisonous plants, opening and prevention text. Risk of ingestion, not a severity threshold.",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P142",
+      "category": "treatment",
+      "claim": "Check scene safety, responsiveness, airway, breathing and circulation. Begin lifesaving care.",
+      "source_ids": [
+        "aha-redcross-2024-first-aid-full",
+        "wms-anaphylaxis-2022-full"
+      ],
+      "evidence_strength": "AHA/Red Cross 2024 General Approach e524 and Positioning 1–4 e528. WMS General Considerations and Decontamination p. 80.",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "aha-redcross-2024-first-aid-full",
+        "wms-anaphylaxis-2022-full"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P143",
+      "category": "treatment",
+      "claim": "Do not rub the eye. Taping a rigid plastic shield or a paper or plastic cup over it can prevent accidental touching.",
+      "source_ids": [
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "evidence_strength": "AHA/Red Cross 2024 Suspected Foreign Body in the Eye 4–5 and supporting text e575, prevention of rubbing in suspected penetrating injury.",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P144",
+      "category": "evacuation",
+      "claim": "Activate rescue for potentially serious eye injury without waiting for advice or completion of irrigation.",
+      "source_ids": [
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "evidence_strength": "AHA/Red Cross 2024 General Approach e524, Calling for Help e525, Positioning 2 e528 and Suspected Foreign Body in the Eye 1 e575. Activation only. No order of irrigation and lens manipulation for combined injuries.",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P145",
+      "category": "prognosis",
+      "claim": "A symptom-free interval alone cannot establish safety after an unidentified plant ingestion.",
+      "source_ids": [
+        "nsw-poisonous-plants",
+        "poisoncontrol-first-aid"
+      ],
+      "evidence_strength": "Field application of NSW Poisons First aid and Symptoms and NCPC Get expert help. No general observation duration.",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P146",
+      "category": "treatment",
+      "claim": "If using a mobile phone, put the dispatcher on speaker so care can continue during the call.",
+      "source_ids": [
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "evidence_strength": "AHA/Red Cross 2024 General Approach e525, emergency telecommunicator assistance and speaker function.",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "P147",
+      "category": "treatment",
+      "claim": "When an adjunct for itch is needed, WMS suggests choosing a nonsedating antihistamine to preserve alertness in the field.",
+      "source_ids": [
+        "wms-anaphylaxis-2022-full"
+      ],
+      "evidence_strength": "WMS Supplementary Treatments, Antihistamines p. 86, 2B. Adjunct only.",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-anaphylaxis-2022-full"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "P148",
+      "category": "prevention",
+      "claim": "WMS emphasizes avoiding known allergens. Review food allergies and plan group provisions before the trip. Even a familiar food can contain traces of another ingredient.",
+      "source_ids": [
+        "wms-anaphylaxis-2022-full"
+      ],
+      "evidence_strength": "WMS Prevention p. 88, avoidance and cross-contamination of food on group trips.",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-anaphylaxis-2022-full"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "P149",
+      "category": "treatment",
+      "claim": "For hypoxia in refractory anaphylaxis, WMS advises oxygen if available. Follow your oxygen protocol without delaying epinephrine, ventilation or transport.",
+      "source_ids": [
+        "wms-anaphylaxis-2022-full",
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "evidence_strength": "WMS Refractory Anaphylaxis p. 87. Oxygen in the narrative. Protocol and sequencing are field applications.",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": true
+    },
+    {
+      "id": "P150",
+      "category": "treatment",
+      "claim": "First aid providers treating someone with known chronic obstructive pulmonary disease should avoid raising oxygen saturation above 92% with supplemental oxygen.",
+      "source_ids": [
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "evidence_strength": "AHA and Red Cross p. e531, Administration of Oxygen in First Aid, recommendation 3 (Harm, C-LD).",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "wilderness_specific": false
+    }
+  ],
+  "numeric_claims": [
+    {
+      "claim_id": "N01",
+      "type": "duration",
+      "statement": "Child’s plant splash in New South Wales → clear running water for 20 minutes, then poison advice.",
+      "source_ids": [
+        "nsw-poisonous-plants"
+      ],
+      "source_location": "First aid, child with eye exposure",
+      "value": "20",
+      "unit": "minutes",
+      "indication": "NSW Poisons initial irrigation for a child with plant material in the eye",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "nsw-poisonous-plants"
+      ],
+      "verified": false,
+      "population": "Children with plant splashes in NSW. Routine splash pathway only. For possible concurrent penetration see P137–P140."
+    },
+    {
+      "claim_id": "N02",
+      "type": "duration",
+      "statement": "Simple plant splash → copious room-temperature water for at least 15 to 20 minutes.",
+      "source_ids": [
+        "poisoncontrol-first-aid"
+      ],
+      "source_location": "NCPC In the EYE, immediate irrigation, water and duration. Contact lenses and blinking in P116.",
+      "value": "15 to 20",
+      "unit": "minutes",
+      "indication": "At least this duration of initial irrigation in the general US poison eye pathway",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "poisoncontrol-first-aid"
+      ],
+      "verified": false,
+      "population": "Patients with ocular poison splashes, including plant sap. Routine splash pathway only. For possible concurrent penetration see P137–P140."
+    },
+    {
+      "claim_id": "N03",
+      "type": "timing_criterion",
+      "statement": "Severe symptoms → ED now after rinsing. Pain, irritation, vision change, redness, swelling or tearing persisting 1 hour from irrigation start → eye doctor immediately or urgent care or ED now.",
+      "source_ids": [
+        "poisoncontrol-first-aid"
+      ],
+      "source_location": "NCPC In the EYE, final paragraph, emergency exception and urgent eye exam locations for persistent symptoms.",
+      "value": "1",
+      "unit": "hour",
+      "indication": "Urgent eye exam for persistent symptoms from irrigation onset. Severe symptoms go directly to the ED after irrigation. Do not defer earlier indications for assessment.",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "poisoncontrol-first-aid"
+      ],
+      "verified": false,
+      "population": "Patients with persistent symptoms at one hour from irrigation onset. Severe symptoms warrant earlier care. Routine splash pathway only. For possible concurrent penetration see P137–P140."
+    },
+    {
+      "claim_id": "N04",
+      "type": "duration",
+      "statement": "Rinse spills now with copious room-temperature running water for at least 15 minutes unless local or agent-specific caustic guidance differs. Get poison advice.",
+      "source_ids": [
+        "poisoncontrol-first-aid"
+      ],
+      "source_location": "On the SKIN, general poison spill, minimum irrigation. For caustic exceptions see N13.",
+      "value": "15",
+      "unit": "minutes",
+      "indication": "Minimum skin irrigation for a poison spill in National Capital Poison Center advice",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "poisoncontrol-first-aid"
+      ],
+      "verified": false,
+      "population": "General skin spill"
+    },
+    {
+      "claim_id": "N05",
+      "type": "medication_dose",
+      "statement": "Verify epinephrine 1 mg/mL. Give IM in anterolateral thigh (deltoid if inaccessible). US adult 0.3 to 0.5 mg. Child 0.01 mg/kg up to the selected adult dose per injection.",
+      "source_ids": [
+        "wms-anaphylaxis-2022-full"
+      ],
+      "source_location": "WMS Routes p. 81, Dosage pp. 82, 84 and Table 6 vial example, Table 7 IM row and pediatric maximum footnote p. 83",
+      "value": "0.3 to 0.5",
+      "unit": "mg",
+      "indication": "Initial adult US IM epinephrine for anaphylaxis",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-anaphylaxis-2022-full"
+      ],
+      "verified": false,
+      "route": "IM",
+      "drug": "epinephrine",
+      "population": "adults (US)"
+    },
+    {
+      "claim_id": "N06",
+      "type": "medication_concentration",
+      "statement": "Verify epinephrine 1 mg/mL. Give IM in anterolateral thigh (deltoid if inaccessible). US adult 0.3 to 0.5 mg. Child 0.01 mg/kg up to the selected adult dose per injection.",
+      "source_ids": [
+        "wms-anaphylaxis-2022-full"
+      ],
+      "source_location": "WMS Dosage p. 82, IM dose sentence, Vials or Ampules and Table 6 vial example. The stock list repeats one concentration and cannot identify another formulation.",
+      "value": "1",
+      "unit": "mg/mL",
+      "indication": "IM epinephrine solution for anaphylaxis",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-anaphylaxis-2022-full"
+      ],
+      "verified": false,
+      "route": "IM",
+      "drug": "epinephrine",
+      "population": "adults and children"
+    },
+    {
+      "claim_id": "N07",
+      "type": "medication_dose",
+      "statement": "Verify epinephrine 1 mg/mL. Give IM in anterolateral thigh (deltoid if inaccessible). US adult 0.3 to 0.5 mg. Child 0.01 mg/kg up to the selected adult dose per injection.",
+      "source_ids": [
+        "wms-anaphylaxis-2022-full"
+      ],
+      "source_location": "WMS Routes p. 81, Dosage pp. 82, 84 and Table 6 vial example, Table 7 IM row and pediatric maximum footnote p. 83",
+      "value": "0.01",
+      "unit": "mg/kg",
+      "indication": "Pediatric IM epinephrine for anaphylaxis until adult dose is reached",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-anaphylaxis-2022-full"
+      ],
+      "verified": false,
+      "route": "IM",
+      "drug": "epinephrine",
+      "population": "Children, maximum per injection is the adult dose"
+    },
+    {
+      "claim_id": "N08",
+      "type": "timing_criterion",
+      "statement": "Wilderness Medical Society (WMS) 2022 allows IM repeats every 5 to 15 minutes for inadequate response or again for recurrence hours later, even if help is close.",
+      "source_ids": [
+        "wms-anaphylaxis-2022-full"
+      ],
+      "source_location": "WMS Dosage p. 84, 1B and Table 7 IM row p. 83. Also Refractory Anaphylaxis p. 87.",
+      "value": "5 to 15",
+      "unit": "minutes",
+      "indication": "WMS repeat IM epinephrine as needed for inadequate response",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-anaphylaxis-2022-full"
+      ],
+      "verified": false,
+      "drug": "epinephrine",
+      "route": "IM",
+      "population": "Adults and children under WMS field guidance, including care by trained, authorized nonmedical responders",
+      "frequency": "Every 5 to 15 minutes if response is inadequate, or again for biphasic anaphylaxis hours later"
+    },
+    {
+      "claim_id": "N09",
+      "type": "timing_criterion",
+      "statement": "2024 American Heart Association and Red Cross first aid → a repeat may be considered if initial epinephrine fails and rescue arrival will exceed 5 to 10 minutes.",
+      "source_ids": [
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "source_location": "AHA/Red Cross 2024 First Aid for Anaphylaxis 4 e538 (2b B-NR) and scope e524.",
+      "value": "5 to 10",
+      "unit": "minutes",
+      "indication": "2024 first aid, anticipated emergency response delay exceeding the stated range when considering a repeat dose for nonresponse. Not a dosing interval.",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "verified": false,
+      "drug": "epinephrine",
+      "population": "General first aid for anaphylaxis unresponsive to initial epinephrine, subject to applicable protocols and advanced training",
+      "route": "IM by autoinjector"
+    },
+    {
+      "claim_id": "N10",
+      "type": "duration",
+      "statement": "After a nonsevere reaction with a prompt response and low risk of recurrence, 1 hour of medical observation after successful treatment may suffice.",
+      "source_ids": [
+        "wms-anaphylaxis-2022-full"
+      ],
+      "source_location": "Post-treatment observation period, pp. 87–88, recommendation, 2B",
+      "value": "1",
+      "unit": "hour",
+      "indication": "Observation after successfully treated nonsevere anaphylaxis with prompt response and low biphasic risk",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-anaphylaxis-2022-full"
+      ],
+      "verified": false,
+      "population": "Nonsevere anaphylaxis, prompt response and low biphasic risk"
+    },
+    {
+      "claim_id": "N11",
+      "type": "duration",
+      "statement": "A more severe presentation, significant comorbidities or multiple epinephrine doses may warrant at least 6 hours of observation. WMS suggests 12 to 24 hours for cardiovascular compromise with hypotension.",
+      "source_ids": [
+        "wms-anaphylaxis-2022-full"
+      ],
+      "source_location": "Post-treatment observation period, pp. 87–88, recommendation, 2B",
+      "value": "6",
+      "unit": "hours",
+      "indication": "Suggested minimum observation after more severe anaphylaxis, significant comorbidities or multiple epinephrine doses",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-anaphylaxis-2022-full"
+      ],
+      "verified": false,
+      "population": "More severe presentation, significant comorbidities or need for multiple epinephrine doses"
+    },
+    {
+      "claim_id": "N12",
+      "type": "duration",
+      "statement": "A more severe presentation, significant comorbidities or multiple epinephrine doses may warrant at least 6 hours of observation. WMS suggests 12 to 24 hours for cardiovascular compromise with hypotension.",
+      "source_ids": [
+        "wms-anaphylaxis-2022-full"
+      ],
+      "source_location": "Post-treatment observation period, pp. 87–88, recommendation, 2B",
+      "value": "12 to 24",
+      "unit": "hours",
+      "indication": "Observation after anaphylaxis with cardiovascular compromise and hypotension",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-anaphylaxis-2022-full"
+      ],
+      "verified": false,
+      "population": "Cardiovascular compromise with hypotension"
+    },
+    {
+      "claim_id": "N13",
+      "type": "duration",
+      "statement": "Irrigate caustic skin exposures immediately with running water for at least 15 minutes unless local or chemical-specific guidance differs.",
+      "source_ids": [
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "source_location": "Chemical Exposure to the Skin recs 1–3 e561, exceptions e562",
+      "value": "15",
+      "unit": "minutes",
+      "indication": "Minimum caustic skin irrigation unless local or chemical-specific advice differs",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "verified": false,
+      "population": "Caustic skin exposure, subject to local or agent-specific guidance"
+    },
+    {
+      "claim_id": "N14",
+      "type": "duration",
+      "statement": "Chemical splash → copious tap water for 15 minutes unless local guidance differs. Normal saline, lactated Ringer’s or commercial eyewash are reasonable if immediately available.",
+      "source_ids": [
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "source_location": "AHA/Red Cross 2024 Chemical Exposure to the Eye 1, 2 and 4, e562–563. Fluid alternatives 2a B-NR.",
+      "value": "15",
+      "unit": "minutes",
+      "indication": "Chemical eye irrigation with tap water unless local guidance differs",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "verified": false,
+      "population": "Chemical eye splashes, subject to local guidance. Routine splash pathway only. For possible concurrent penetration see P137–P140."
+    },
+    {
+      "claim_id": "N15",
+      "type": "medication_dose",
+      "statement": "The adult dose (0.3 to 0.5 mg in the US) limits each pediatric injection.",
+      "source_ids": [
+        "wms-anaphylaxis-2022-full"
+      ],
+      "source_location": "WMS Dosage pp. 82–84 and Table 7 IM row, maximum pediatric dose footnote, US range",
+      "value": "0.3 to 0.5",
+      "unit": "mg",
+      "indication": "US adult dose range limiting each pediatric IM injection for anaphylaxis",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-anaphylaxis-2022-full"
+      ],
+      "verified": false,
+      "drug": "epinephrine",
+      "route": "IM",
+      "population": "Children receiving manual IM epinephrine in the US. Limit each injection to the applicable adult dose."
+    },
+    {
+      "claim_id": "N16",
+      "type": "medication_dose",
+      "statement": "WMS describes 0.15 mg as an accepted autoinjector dose for children weighing 7.5 to 25 kg.",
+      "source_ids": [
+        "wms-anaphylaxis-2022-full"
+      ],
+      "source_location": "WMS Dosage p. 84, pediatric autoinjector paragraph, separate from manual syringe recommendation",
+      "value": "0.15",
+      "unit": "mg",
+      "indication": "Accepted pediatric autoinjector dose for anaphylaxis in WMS Dosage",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false,
+      "drug": "epinephrine",
+      "route": "IM",
+      "population": "children weighing 7.5 to 25 kg"
+    },
+    {
+      "claim_id": "N17",
+      "type": "other",
+      "statement": "WMS describes 0.15 mg as an accepted autoinjector dose for children weighing 7.5 to 25 kg.",
+      "source_ids": [
+        "wms-anaphylaxis-2022-full"
+      ],
+      "source_location": "WMS Dosage p. 84, pediatric autoinjector paragraph, separate from manual syringe recommendation",
+      "value": "7.5 to 25",
+      "unit": "kg",
+      "indication": "WMS pediatric autoinjector weight range for the cited 0.15 mg dose. Not a product label.",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false,
+      "drug": "epinephrine",
+      "route": "IM",
+      "population": "children weighing 7.5 to 25 kg"
+    },
+    {
+      "claim_id": "N18",
+      "type": "duration",
+      "statement": "The rash can last up to 3 weeks.",
+      "source_ids": [
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "source_location": "Rash From Poison Ivy, Poison Oak, and Poison Sumac, Background e547. Typical course, not a referral threshold.",
+      "value": "3",
+      "unit": "weeks",
+      "indication": "Possible duration of Toxicodendron dermatitis, not an observation or treatment interval",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false
+    },
+    {
+      "claim_id": "N19",
+      "type": "other",
+      "statement": "The New South Wales Poisons Information Centre identifies children under 2 years as the group most likely to eat poisonous plants.",
+      "source_ids": [
+        "nsw-poisonous-plants"
+      ],
+      "source_location": "NSW Poisons Information Centre, Poisonous plants, opening and prevention text. Risk of ingestion, not a severity threshold.",
+      "value": "2",
+      "unit": "years",
+      "indication": "Age below which NSW identifies greatest risk of eating poisonous plants. No threshold for referral.",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false,
+      "population": "Children younger than 2 years"
+    },
+    {
+      "claim_id": "N20",
+      "type": "other",
+      "statement": "First aid providers treating someone with known chronic obstructive pulmonary disease should avoid raising oxygen saturation above 92% with supplemental oxygen.",
+      "source_ids": [
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "source_location": "AHA and Red Cross p. e531, Administration of Oxygen in First Aid, recommendation 3 (Harm, C-LD).",
+      "value": "92",
+      "unit": "%",
+      "indication": "First aid oxygen caution with known chronic obstructive pulmonary disease. A harm threshold, not a resuscitation target.",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "verified": false
+    }
+  ],
+  "knowledge_gaps": [
+    "No universal observation time for an unknown plant ingestion. The regional poison center and receiving clinician individualize disposition.",
+    "NCPC advises immediate ED care after definite foxglove ingestion. Its case illustrates poison-center-directed digoxin antidote use but gives no transferable initiation threshold, dosage, redosing or precautions.",
+    "WMS gives a range for the US adult dose limiting each pediatric injection. The treating clinician applies service guidance and clinical judgment. Product-specific eligibility and technique require the actual device instructions.",
+    "The 2024 AHA/Red Cross general first aid option gives an anticipated arrival delay range, without an exact threshold or dosing interval. Use applicable training, protocol and medical direction. WMS response-based repeats do not depend on arrival time.",
+    "Critical-care drug selection and administration require trained staff and appropriate monitoring. WMS Table 7 and Refractory Anaphylaxis address advanced management. No local service protocol is supplied.",
+    "Local emergency and poison contacts are regional examples. Dispatch or the treating service should confirm any cross-boundary referral during care.",
+    "WMS Field Protocols describes exceptional off-label dose recovery after IM use. It provides no universal procedure, recoverable amount or device-specific authorization. Prior controlled practice is essential. Historical expiry extensions do not establish approval for a local product.",
+    "Suspected penetrating eye injury with simultaneous sap or chemical exposure requires immediate rescue, protection against rubbing and emergency transfer. Neither poison center nor the AHA/Red Cross specifies whether, when or how to irrigate or remove lenses in combination. Seek immediate ophthalmic or emergency physician direction while transferring."
+  ]
+}
