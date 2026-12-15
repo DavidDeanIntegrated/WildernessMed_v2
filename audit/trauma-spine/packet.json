@@ -1,0 +1,1759 @@
+{
+  "topic_id": "trauma-spine",
+  "generated_at": "2026-12-15T00:00:00-07:00",
+  "evidence_through": "2026-12-12",
+  "sources": [
+    {
+      "source_id": "wms-spine-2024-full",
+      "type": "Wilderness Medical Society clinical practice guideline, 2024 update",
+      "evidence_tier": 1,
+      "note": "Wilderness Medical Society Clinical Practice Guidelines for Spinal Cord Protection: 2024 Update"
+    },
+    {
+      "source_id": "wms-spine-2024-figure3",
+      "type": "Algorithm from the same WMS guideline, transcribed from Figure 3",
+      "evidence_tier": 1,
+      "note": "WMS spinal cord protection, 2024 update, Figure 3: algorithm (p. 88S) (accessed 2026-12-10)"
+    },
+    {
+      "source_id": "naemsp-spinal-cord-2025-compendium",
+      "type": "NAEMSP Trauma Compendium structured review, general prehospital care",
+      "evidence_tier": 2,
+      "note": "Prehospital Trauma Compendium: Prehospital Management of Spinal Cord Injuries – A NAEMSP Comprehensive Review and Analysis of the Literature (accessed 2026-12-10)"
+    },
+    {
+      "source_id": "icar-medcom-multiple-trauma-2020-body",
+      "type": "ICAR MedCom mountain multiple trauma guideline based on a scoping review, 2020",
+      "evidence_tier": 2,
+      "note": "Multiple trauma management in mountain environments - a scoping review : Evidence based guidelines of the International Commission for Mountain Emergency Medicine (ICAR MedCom). Intended for physicians and other advanced life support personnel (accessed 2026-12-12)"
+    }
+  ],
+  "claims": [
+    {
+      "id": "S01",
+      "category": "treatment",
+      "claim": "The NAEMSP review urges emergency medical services clinicians to prioritize treatment of shock and hypoperfusion.",
+      "source_ids": [
+        "naemsp-spinal-cord-2025-compendium"
+      ],
+      "evidence_strength": "Conclusion, p. 8 and Discussion, p. 7. General prehospital review recommendation",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "naemsp-spinal-cord-2025-compendium"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "S02",
+      "category": "treatment",
+      "claim": "For protection, restore and maintain neutral with nonrigid support except in known ankylosing spondylitis. Stop for resistance, increased pain or new or worsening neurologic deficit.",
+      "source_ids": [
+        "wms-spine-2024-full"
+      ],
+      "evidence_strength": "Preferred Position, p. 81S and collar exception, p. 84S. Strong, low quality for alignment",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-spine-2024-full"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "S03",
+      "category": "treatment",
+      "claim": "Wilderness Medical Society (WMS) — no immobilization for isolated penetration. If neurologically intact, no protection needed. Assess other care needs and any blunt trauma separately.",
+      "source_ids": [
+        "wms-spine-2024-figure3",
+        "wms-spine-2024-full"
+      ],
+      "evidence_strength": "WMS 2024 Figure 3 p. 88S, isolated branch applied to intact neurology. Penetrating Trauma p. 86S, strong against immobilization, moderate quality. Mixed injury p. 87S.",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-spine-2024-figure3",
+        "wms-spine-2024-full"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "S04",
+      "category": "diagnosis",
+      "claim": "Consider protection for severe injury or significant distracting injury.",
+      "source_ids": [
+        "wms-spine-2024-figure3"
+      ],
+      "evidence_strength": "WMS 2024 Figure 3, p. 88S, suspicious blunt mechanism and any-positive branch",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-spine-2024-figure3"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "S05",
+      "category": "diagnosis",
+      "claim": "Altered mentation (Glasgow Coma Scale <15 or evidence of intoxication) or spinal pain or tenderness ≥7/10 also qualifies.",
+      "source_ids": [
+        "wms-spine-2024-figure3"
+      ],
+      "evidence_strength": "WMS 2024 Figure 3, p. 88S, mental status and pain or tenderness criteria",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-spine-2024-figure3"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "S06",
+      "category": "diagnosis",
+      "claim": "Voluntary spinal flexion, extension or rotation <45° in any plane counts even if painless. The alert patient alone controls whether and how far to move.",
+      "source_ids": [
+        "wms-spine-2024-figure3",
+        "wms-spine-2024-full"
+      ],
+      "evidence_strength": "WMS 2024 Figure 3, p. 88S, voluntary motion criterion and WMS Discussion, p. 87S, patient control",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-spine-2024-figure3",
+        "wms-spine-2024-full"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "S07",
+      "category": "treatment",
+      "claim": "Encourage less neck movement, especially painful movement, and allow alert, reliable patients who can control their own exit to self-extricate.",
+      "source_ids": [
+        "wms-spine-2024-full"
+      ],
+      "evidence_strength": "Methods of Extrication, p. 81S. Strong, low quality",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-spine-2024-full"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "S08",
+      "category": "treatment",
+      "claim": "If the patient cannot control the exit, assist, limit passive neck movement and protect the airway.",
+      "source_ids": [
+        "wms-spine-2024-full"
+      ],
+      "evidence_strength": "Methods of Extrication, p. 81S, text following graded recommendation",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-spine-2024-full"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "S09",
+      "category": "treatment",
+      "claim": "Open the airway now. Prefer jaw thrust. Consider side positioning for unconsciousness, facial fractures or airway threats. Assist inadequate breathing and treat shock.",
+      "source_ids": [
+        "wms-spine-2024-full",
+        "icar-medcom-multiple-trauma-2020-body",
+        "naemsp-spinal-cord-2025-compendium"
+      ],
+      "evidence_strength": "WMS pp. 81S–82S, jaw thrust and lateral positioning, strong, low quality. ICAR Airway, Breathing and Circulation, urgent airway, ventilation and perfusion. NAEMSP Conclusion p. 8, shock.",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-spine-2024-full",
+        "icar-medcom-multiple-trauma-2020-body",
+        "naemsp-spinal-cord-2025-compendium"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "S10",
+      "category": "treatment",
+      "claim": "For transfer when motion restriction is desired, WMS favors a lift and slide with a trapezius squeeze over a log roll. It recommends light to moderate traction when returning the cervical spine to anatomic position and transferring the patient.",
+      "source_ids": [
+        "wms-spine-2024-full"
+      ],
+      "evidence_strength": "Moving the Patient pp. 81S–82S, Figure 1 accompanying text and graded paragraph. Strong, low quality. See S34–S35 for limits.",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-spine-2024-full"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "S11",
+      "category": "treatment",
+      "claim": "WMS strongly recommends against rigid collars in wilderness trauma care on moderate-quality evidence. A commercial or improvised soft collar is optional for motion restriction. Omit or remove it if it compromises emergency care.",
+      "source_ids": [
+        "wms-spine-2024-full"
+      ],
+      "evidence_strength": "Effectiveness of the Cervical Collar p. 84S, recommendations for both soft and rigid devices. Strong, moderate quality",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-spine-2024-full"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "S12",
+      "category": "treatment",
+      "claim": "Known ankylosing spondylitis with suspected injury? Support the neck in a position of comfort. No correction or rigid collar.",
+      "source_ids": [
+        "wms-spine-2024-full"
+      ],
+      "evidence_strength": "Effectiveness of the Cervical Collar, p. 84S. Strong, moderate quality",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-spine-2024-full"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "S13",
+      "category": "treatment",
+      "claim": "For segmental or whole-spine motion restriction WMS prefers a vacuum mattress over a board for support and comfort. Rigid carriers are for temporary moves only.",
+      "source_ids": [
+        "wms-spine-2024-full"
+      ],
+      "evidence_strength": "Use of Backboard, p. 85S (strong, low quality) and Discussion, p. 87S",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-spine-2024-full"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "S14",
+      "category": "treatment",
+      "claim": "The 2025 NAEMSP review advises limiting backboards and full-body vacuum splints to active extrication and considering ways to reduce collar use.",
+      "source_ids": [
+        "naemsp-spinal-cord-2025-compendium"
+      ],
+      "evidence_strength": "Abstract p. 1, Introduction p. 2, Methods pp. 2–3, Other Factors p. 6, Conclusion and External Review p. 8. Advice from the NAEMSP review.",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "naemsp-spinal-cord-2025-compendium"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "S15",
+      "category": "diagnosis",
+      "claim": "WMS endorses either the National Emergency X-Radiography Utilization Study (NEXUS) criteria or the Canadian C-spine rule for appropriately trained personnel deciding whether to limit cervical motion when protection is desired.",
+      "source_ids": [
+        "wms-spine-2024-full"
+      ],
+      "evidence_strength": "Immobilizing the Cervical Spine, pp. 85S–86S, recommendation p. 86S. Strong, high quality",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-spine-2024-full"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "S16",
+      "category": "evacuation",
+      "claim": "Any neurologic deficit after blunt trauma requires protection without immobilization and definitive evaluation at a medical center.",
+      "source_ids": [
+        "wms-spine-2024-full"
+      ],
+      "evidence_strength": "Discussion, p. 87S, neurologic deficit and definitive evaluation",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-spine-2024-full"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "S17",
+      "category": "treatment",
+      "claim": "Once safe, compress massive external bleeding first. For persistent limb bleeding, promptly apply a windlass tourniquet. Leave until definitive care. Never loosen to check.",
+      "source_ids": [
+        "icar-medcom-multiple-trauma-2020-body"
+      ],
+      "evidence_strength": "ICAR Rescuer safety 1C, Critical bleeding and Circulation, Nonpharmacologic recommendations. Compression 1A, windlass 1B, release only at definitive care 2B, no test release 2C",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "icar-medcom-multiple-trauma-2020-body"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "S18",
+      "category": "evacuation",
+      "claim": "Major bleeding, shock, poor breathing, reduced alertness or new weakness, numbness or tingling? Treat and call advanced rescue without delay. Include brief symptoms as a precaution.",
+      "source_ids": [
+        "icar-medcom-multiple-trauma-2020-body",
+        "wms-spine-2024-full",
+        "naemsp-spinal-cord-2025-compendium"
+      ],
+      "evidence_strength": "Triage application of ICAR Rescuer safety, Critical bleeding, Airway, Circulation and Transport, WMS pp. 79S, 81S, 86S–87S and NAEMSP pp. 7–8. No validated symptom list or dispatch interval.",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": true
+    },
+    {
+      "id": "S19",
+      "category": "evacuation",
+      "claim": "Expedite transfer to a high-level trauma center with continuous monitoring and uninterrupted treatment.",
+      "source_ids": [
+        "icar-medcom-multiple-trauma-2020-body"
+      ],
+      "evidence_strength": "ICAR mountain multiple trauma, Transport and hospital selection, text and expedited transport 1C.",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "icar-medcom-multiple-trauma-2020-body"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "S20",
+      "category": "treatment",
+      "claim": "Reliably negative WMS screen? No protection needed. Further care may be necessary.",
+      "source_ids": [
+        "wms-spine-2024-figure3"
+      ],
+      "evidence_strength": "WMS 2024 Figure 3, p. 88S, negative endpoint",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-spine-2024-figure3"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "S21",
+      "category": "evacuation",
+      "claim": "Uncertain blunt exam or resolved deficit? As a precaution, support without immobilizing and arrange assisted evacuation pending clinician reassessment. Resolved deficits are urgent.",
+      "source_ids": [
+        "wms-spine-2024-full",
+        "wms-spine-2024-figure3"
+      ],
+      "evidence_strength": "Clinical application of WMS pp. 80S, 86S–87S and Figure 3 reliability and facility notes. No validated disposition rule",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": true
+    },
+    {
+      "id": "S22",
+      "category": "diagnosis",
+      "claim": "No field cervical clearance for children with mountain multiple trauma.",
+      "source_ids": [
+        "icar-medcom-multiple-trauma-2020-body"
+      ],
+      "evidence_strength": "Airway and cervical spine, pediatric discussion and recommendation 1C",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "icar-medcom-multiple-trauma-2020-body"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "S23",
+      "category": "treatment",
+      "claim": "No rigid collars or total immobilization. Remove soft collars that hinder emergency care. Use boards only for temporary moves.",
+      "source_ids": [
+        "wms-spine-2024-figure3",
+        "wms-spine-2024-full"
+      ],
+      "evidence_strength": "WMS Figure 3 p. 88S, positive branch and warnings. Collar recommendations p. 84S, strong, moderate quality.",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-spine-2024-figure3",
+        "wms-spine-2024-full"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "S24",
+      "category": "treatment",
+      "claim": "Recheck alertness, breathing, bleeding, perfusion, skin, bilateral strength and sensation. Relieve harmful pressure. Stop provoking maneuvers and escalate new deficits or decline without delay.",
+      "source_ids": [
+        "icar-medcom-multiple-trauma-2020-body",
+        "wms-spine-2024-full",
+        "naemsp-spinal-cord-2025-compendium"
+      ],
+      "evidence_strength": "Reassessment application of ICAR Transport and hospital selection, Circulation and Bleeding control. WMS pp. 79S, 81S, 84S–85S and 87S. NAEMSP pp. 5–7.",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": true
+    },
+    {
+      "id": "S25",
+      "category": "prevention",
+      "claim": "Mountain rescuers should assess access and escape hazards, check communications and protective equipment, and wear helmets to reduce head injury risk. In ongoing danger, consider moving to safety before treatment.",
+      "source_ids": [
+        "icar-medcom-multiple-trauma-2020-body"
+      ],
+      "evidence_strength": "Challenges in mountain rescue and Rescuer safety, 1C for safety and rapid removal, 1B for helmets",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "icar-medcom-multiple-trauma-2020-body"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "S26",
+      "category": "treatment",
+      "claim": "If direct pressure fails to control limb bleeding, apply a modern windlass tourniquet. Leave it in place until definitive care and never loosen it to check for bleeding.",
+      "source_ids": [
+        "icar-medcom-multiple-trauma-2020-body"
+      ],
+      "evidence_strength": "Circulation, Bleeding control, Nonpharmacologic methods and Recommendations, 1B for use, 2B for release only at definitive care, 2C against test release",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "icar-medcom-multiple-trauma-2020-body"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "S27",
+      "category": "treatment",
+      "claim": "Keep suction ready and provide supplemental oxygen in mountain multiple trauma. ICAR’s general oxygen recommendation is weak, becoming strong only above 2500 m.",
+      "source_ids": [
+        "icar-medcom-multiple-trauma-2020-body"
+      ],
+      "evidence_strength": "ICAR Airway and cervical spine, opening paragraph and recommendations 2B generally, 1A above 2500 m. Thoracic injury, respiratory assessment and pulse oximetry 1B.",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "icar-medcom-multiple-trauma-2020-body"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "S28",
+      "category": "treatment",
+      "claim": "Only experienced rescuers should intubate. For children, ventilate by bag and mask if that expertise is absent. Use capnography immediately after placing a tracheal tube or supraglottic airway to confirm position and guide ventilation.",
+      "source_ids": [
+        "icar-medcom-multiple-trauma-2020-body"
+      ],
+      "evidence_strength": "Airway and cervical spine, recommendations 1B for intubation experience, 2B for children and capnography",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "icar-medcom-multiple-trauma-2020-body"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "S29",
+      "category": "diagnosis",
+      "claim": "Assess respiratory distress and use pulse oximetry. Blood pressure only approximates perfusion. Follow consciousness and capillary refill. Cold and anemia can make refill misleading.",
+      "source_ids": [
+        "icar-medcom-multiple-trauma-2020-body"
+      ],
+      "evidence_strength": "Thoracic injury 1B and Circulation, Monitoring in mountain environments",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "icar-medcom-multiple-trauma-2020-body"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "S30",
+      "category": "other",
+      "claim": "ICAR defines multiple trauma as life-threatening injury affecting at least one body region with an Injury Severity Score ≥16.",
+      "source_ids": [
+        "icar-medcom-multiple-trauma-2020-body"
+      ],
+      "evidence_strength": "ICAR Introduction, multiple trauma definition. Population descriptor only. Limitations, urban evidence and focus on helicopter rescue.",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": true
+    },
+    {
+      "id": "S31",
+      "category": "treatment",
+      "claim": "ICAR calls for spinal immobilization in multiple trauma with altered consciousness and otherwise only for a positive clinical rule. Minimize handling and do not log roll unstable patients.",
+      "source_ids": [
+        "icar-medcom-multiple-trauma-2020-body"
+      ],
+      "evidence_strength": "Disability, Spinal injury recommendations 1C, clinical decision rule 1B. See Airway Table 2 instability caveat",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "icar-medcom-multiple-trauma-2020-body"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "S32",
+      "category": "treatment",
+      "claim": "For cervical support, ICAR allows manual in-line stabilization, a SAM splint or a correctly fitted collar that preserves venous return. It advises against cervical immobilization in neurologically intact patients with penetrating trauma.",
+      "source_ids": [
+        "icar-medcom-multiple-trauma-2020-body"
+      ],
+      "evidence_strength": "Airway and cervical spine, options 1B, neurologically intact penetrating trauma 1A",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "icar-medcom-multiple-trauma-2020-body"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "S33",
+      "category": "treatment",
+      "claim": "If any item fails, stabilize the whole body. With airway, breathing, circulatory or neurologic instability, minimal restriction and immediate transfer may be preferable.",
+      "source_ids": [
+        "icar-medcom-multiple-trauma-2020-body"
+      ],
+      "evidence_strength": "Airway and cervical spine, Table 2 last row, blunt assessment",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "icar-medcom-multiple-trauma-2020-body"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "S34",
+      "category": "treatment",
+      "claim": "Avoid excessive traction in an unmonitored setting. Even ordinary traction can tension the cord if bone or ligaments have failed.",
+      "source_ids": [
+        "wms-spine-2024-full"
+      ],
+      "evidence_strength": "Moving the Patient pp. 81S–82S and Effectiveness of the Cervical Collar p. 83S. Avoid unmonitored excess, particularly with gross instability",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-spine-2024-full"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "S35",
+      "category": "other",
+      "claim": "The WMS wording “less than 69 kg” excludes that load and does not establish a safe field force.",
+      "source_ids": [
+        "wms-spine-2024-full"
+      ],
+      "evidence_strength": "Moving the Patient, p. 82S, parenthesis interpreted in light of pp. 81S and 83S. No field dose inferred",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": true
+    },
+    {
+      "id": "S36",
+      "category": "evacuation",
+      "claim": "Under WMS, alert, reliable, ambulatory patients without intoxication may choose a careful walkout even with pain.",
+      "source_ids": [
+        "wms-spine-2024-figure3"
+      ],
+      "evidence_strength": "WMS 2024 Figure 3 p. 88S, voluntary exit with care to avoid secondary injury even on positive branch. Pain is one example.",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-spine-2024-figure3"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "S37",
+      "category": "evacuation",
+      "claim": "ICAR recommends helicopter transport for spinal injury or hemodynamic instability in mountain multiple trauma and supports bypassing smaller hospitals by air to reach a distant high-level trauma center. Weigh the benefit against flight risk.",
+      "source_ids": [
+        "icar-medcom-multiple-trauma-2020-body"
+      ],
+      "evidence_strength": "ICAR Transport and hospital selection, 1C for spinal injury or instability and risk balance, 1B for bypass to distant center",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "icar-medcom-multiple-trauma-2020-body"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "S38",
+      "category": "treatment",
+      "claim": "Use a lightweight, stable stretcher. ICAR advises against vertical transport because it can cause hypotension, especially after major blood loss.",
+      "source_ids": [
+        "icar-medcom-multiple-trauma-2020-body"
+      ],
+      "evidence_strength": "ICAR Transport and hospital selection, stretcher and vertical movement 1C",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "icar-medcom-multiple-trauma-2020-body"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "S39",
+      "category": "treatment",
+      "claim": "In mountain multiple trauma, examine one region at a time while preserving insulation. Remove a hypothermic patient from the cold and combine a vapor barrier and whole-body insulation with external warming.",
+      "source_ids": [
+        "icar-medcom-multiple-trauma-2020-body"
+      ],
+      "evidence_strength": "Environment and exposure 2C and Hypothermia and temperature management 1C",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "icar-medcom-multiple-trauma-2020-body"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "S40",
+      "category": "other",
+      "claim": "The NAEMSP review describes distortion of neck anatomy with collars in children. Older patients spent longer in devices and were at risk of dysphagia and respiratory failure.",
+      "source_ids": [
+        "naemsp-spinal-cord-2025-compendium"
+      ],
+      "evidence_strength": "Other Factors, p. 6. Observational findings, without separate soft collar safety analysis (p. 7)",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "S41",
+      "category": "treatment",
+      "claim": "If jaw thrust fails, change maneuvers immediately within your training.",
+      "source_ids": [
+        "icar-medcom-multiple-trauma-2020-body",
+        "wms-spine-2024-full"
+      ],
+      "evidence_strength": "Application of Rescuer safety and Airway, WMS pp. 81S–82S, airway priority",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": true
+    },
+    {
+      "id": "S42",
+      "category": "evacuation",
+      "claim": "If flight is unsafe or unavailable, arrange ground rescue now. Choose a route that allows continued care and seek an intercept if more help is needed. If communications fail, use standing transport protocols.",
+      "source_ids": [
+        "icar-medcom-multiple-trauma-2020-body",
+        "naemsp-spinal-cord-2025-compendium"
+      ],
+      "evidence_strength": "Operational application of Challenges in mountain rescue, Transport and hospital selection and NAEMSP pp. 7–8",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": true
+    },
+    {
+      "id": "S43",
+      "category": "diagnosis",
+      "claim": "Ask about baseline function and any weakness, numbness or tingling since impact. Compare movement, strength and sensation in both arms and legs where testable. Check the spine for pain and tenderness.",
+      "source_ids": [
+        "wms-spine-2024-full",
+        "wms-spine-2024-figure3"
+      ],
+      "evidence_strength": "Clinical example applying WMS pp. 80S, 85S, 87S and Figure 3. No validated sequence or interval",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": true
+    },
+    {
+      "id": "S44",
+      "category": "treatment",
+      "claim": "Companions may support with hands or padding under direction. They should never pull on the neck or force testing.",
+      "source_ids": [
+        "wms-spine-2024-full",
+        "wms-spine-2024-figure3"
+      ],
+      "evidence_strength": "Safety application of WMS pp. 81S–84S, 87S and Figure 3. No lay reduction protocol",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": true
+    },
+    {
+      "id": "S45",
+      "category": "treatment",
+      "claim": "With severe respiratory or circulatory compromise, consider tension pneumothorax. If suspected, ICAR calls for immediate pleural decompression by a qualified clinician.",
+      "source_ids": [
+        "icar-medcom-multiple-trauma-2020-body"
+      ],
+      "evidence_strength": "Thoracic injury, narrative and recommendations 1B. Mountain multiple trauma",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "icar-medcom-multiple-trauma-2020-body"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "S46",
+      "category": "treatment",
+      "claim": "Where a horizontal exit is impossible, ICAR allows consideration of a seated extrication device for that maneuver.",
+      "source_ids": [
+        "icar-medcom-multiple-trauma-2020-body"
+      ],
+      "evidence_strength": "Spinal injury, narrow crevasse example and non-horizontal extrication recommendation 1C",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "icar-medcom-multiple-trauma-2020-body"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "S47",
+      "category": "other",
+      "claim": "In discussing prehospital cervical clearance, ICAR refers to children aged 8 years or younger and acknowledges that age definitions vary.",
+      "source_ids": [
+        "icar-medcom-multiple-trauma-2020-body"
+      ],
+      "evidence_strength": "Airway and cervical spine, text above Table 2, distinct from unqualified pediatric recommendation 1C below table",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": true
+    },
+    {
+      "id": "S48",
+      "category": "treatment",
+      "claim": "ICAR allows permissive hypotension during uncontrolled hemorrhage. In a patient with TBI, lower pressure can jeopardize cerebral perfusion. ICAR reports no adult study resolving that conflict.",
+      "source_ids": [
+        "icar-medcom-multiple-trauma-2020-body"
+      ],
+      "evidence_strength": "Circulation, General principles 1B. Disability, Traumatic brain injury, Hypotension and Recommendations 2C",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "icar-medcom-multiple-trauma-2020-body"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "S49",
+      "category": "evacuation",
+      "claim": "For associated traumatic brain injury, ICAR recommends flight if it saves time to definitive treatment.",
+      "source_ids": [
+        "icar-medcom-multiple-trauma-2020-body"
+      ],
+      "evidence_strength": "Transport and hospital selection 1B, balance against flight risks 1C",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "icar-medcom-multiple-trauma-2020-body"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "S50",
+      "category": "treatment",
+      "claim": "Use chemical heat packs cautiously near supplemental oxygen, which can intensify heat production and cause burns.",
+      "source_ids": [
+        "icar-medcom-multiple-trauma-2020-body"
+      ],
+      "evidence_strength": "Hypothermia and temperature management, external heat sources",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "icar-medcom-multiple-trauma-2020-body"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "S51",
+      "category": "pathophysiology",
+      "claim": "Delayed deficits may reflect cord edema or contusion, epidural hematoma, vascular injury or poor perfusion. The evidence for hypoperfusion is largely retrospective. Cord injury itself can lower blood pressure.",
+      "source_ids": [
+        "naemsp-spinal-cord-2025-compendium"
+      ],
+      "evidence_strength": "Table 1 p. 3, Results pp. 4–5 including epidural hematomas p. 5, Discussion and Limitations pp. 7–8.",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "S52",
+      "category": "diagnosis",
+      "claim": "An injury may be stable, unstable or potentially unstable. Even an unstable injury can present with an intact neurologic examination. Sometimes spinal status remains unknown.",
+      "source_ids": [
+        "wms-spine-2024-full"
+      ],
+      "evidence_strength": "Spinal injury scenarios p. 80S",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": true
+    },
+    {
+      "id": "S53",
+      "category": "treatment",
+      "claim": "WMS suggests protecting the cord by selectively restricting spinal motion and avoiding immobilization. This is a weak recommendation based on low-quality evidence.",
+      "source_ids": [
+        "wms-spine-2024-full"
+      ],
+      "evidence_strength": "Spinal cord protection recommendation, p. 83S",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-spine-2024-full"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "S54",
+      "category": "evacuation",
+      "claim": "A useful handoff includes baseline function, serial findings, symptoms that resolved, untested areas, handling tolerance, analgesia given and the response to treatment.",
+      "source_ids": [
+        "wms-spine-2024-full",
+        "icar-medcom-multiple-trauma-2020-body"
+      ],
+      "evidence_strength": "Example applying WMS pp. 79S, 87S and ICAR Analgesia, Table 6 opioid monitoring, Transport and hospital selection. No prescribed recording schedule.",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": true
+    },
+    {
+      "id": "S55",
+      "category": "diagnosis",
+      "claim": "A falling blood pressure despite a dry wound should prompt a fresh search for blood loss. In a climber, consider chest and pelvic injuries.",
+      "source_ids": [
+        "icar-medcom-multiple-trauma-2020-body",
+        "naemsp-spinal-cord-2025-compendium"
+      ],
+      "evidence_strength": "Field application of ICAR Injury patterns, Critical bleeding, Circulation and Environment and exposure. NAEMSP Limitations pp. 7–8. See ICAR Ultrasound, Abdomen for limits of a negative scan.",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": true
+    },
+    {
+      "id": "S56",
+      "category": "treatment",
+      "claim": "During a prolonged rescue, use bag-mask ventilation as a bridge to a protected airway. Consider a supraglottic device as an alternative to intubation.",
+      "source_ids": [
+        "icar-medcom-multiple-trauma-2020-body"
+      ],
+      "evidence_strength": "Airway and cervical spine, prolonged rescue and alternative airway recommendation 2A",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "icar-medcom-multiple-trauma-2020-body"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "S57",
+      "category": "treatment",
+      "claim": "Before a hoist, weigh the risk of dislodging an advanced airway or underventilating the patient.",
+      "source_ids": [
+        "icar-medcom-multiple-trauma-2020-body"
+      ],
+      "evidence_strength": "Airway and cervical spine, caution before hoist 1C",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "icar-medcom-multiple-trauma-2020-body"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "S58",
+      "category": "treatment",
+      "claim": "In mountain multiple trauma, ICAR recommends continuous monitoring and uninterrupted treatment throughout transport.",
+      "source_ids": [
+        "icar-medcom-multiple-trauma-2020-body"
+      ],
+      "evidence_strength": "Transport and hospital selection, paragraph before recommendations",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "icar-medcom-multiple-trauma-2020-body"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "S59",
+      "category": "evacuation",
+      "claim": "Balance the risk of missed instability against rescue hazards to the patient and team. Definitive spinal evaluation belongs at an appropriate medical center on arrival.",
+      "source_ids": [
+        "wms-spine-2024-full"
+      ],
+      "evidence_strength": "Discussion pp. 86S–87S, field goals and definitive evaluation",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-spine-2024-full"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "S60",
+      "category": "diagnosis",
+      "claim": "When blunt trauma accompanies a wound, assess that mechanism in the context of the patient and scene.",
+      "source_ids": [
+        "wms-spine-2024-full"
+      ],
+      "evidence_strength": "Discussion p. 87S, blunt injury with or without penetrating trauma",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-spine-2024-full"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "S61",
+      "category": "evacuation",
+      "claim": "Anticipate expansion of a pneumothorax if the aircraft must gain substantial elevation.",
+      "source_ids": [
+        "icar-medcom-multiple-trauma-2020-body"
+      ],
+      "evidence_strength": "Thoracic injury, significant altitude gain during helicopter evacuation 1B",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "icar-medcom-multiple-trauma-2020-body"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "S62",
+      "category": "evacuation",
+      "claim": "Deficit after penetration alone? Evacuate urgently without immobilizing. Keep airway and wound accessible. WMS leaves gentle support unclear. The rescue clinician decides.",
+      "source_ids": [
+        "wms-spine-2024-full",
+        "wms-spine-2024-figure3",
+        "icar-medcom-multiple-trauma-2020-body"
+      ],
+      "evidence_strength": "Field precaution. WMS Penetrating Trauma p. 86S, Discussion p. 87S and Figure 3 isolated branch leave nonrigid support unclear. ICAR Airway, intact neurology only, and Transport",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": true
+    },
+    {
+      "id": "S63",
+      "category": "treatment",
+      "claim": "Use the lowest effective oxygen flow to conserve supplies and avoid hyperoxia. ICAR aims for oxygen saturation ≥94% generally and 88% in chronic pulmonary disease.",
+      "source_ids": [
+        "icar-medcom-multiple-trauma-2020-body"
+      ],
+      "evidence_strength": "ICAR Breathing, first paragraph, oxygen flow, saturation aims and hyperoxia warning. Narrative guidance",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "icar-medcom-multiple-trauma-2020-body"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "S64",
+      "category": "treatment",
+      "claim": "With traumatic brain injury (TBI), aim for oxygen saturation of 95–98% and normal carbon dioxide levels. Monitor by pulse oximetry and waveform capnography. At sea level the end-tidal carbon dioxide goal is 35–45 mmHg.",
+      "source_ids": [
+        "icar-medcom-multiple-trauma-2020-body"
+      ],
+      "evidence_strength": "ICAR Disability, Traumatic brain injury, Ventilation and oxygenation, narrative ranges. Monitoring 1C and Breathing, normoxia and normocapnia in TBI 1A",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "icar-medcom-multiple-trauma-2020-body"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "S65",
+      "category": "treatment",
+      "claim": "ICAR gives no combined target for TBI with chronic pulmonary disease. Support oxygenation and ventilation immediately while the advanced clinician individualizes the goal under the service’s oxygen and brain injury protocols.",
+      "source_ids": [
+        "icar-medcom-multiple-trauma-2020-body"
+      ],
+      "evidence_strength": "Application of ICAR Breathing and Disability, Ventilation and oxygenation. ICAR does not set priority for coexisting chronic pulmonary disease and TBI.",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": true
+    },
+    {
+      "id": "S66",
+      "category": "treatment",
+      "claim": "Assist ventilation if oxygen alone fails to maintain normoxia or if carbon dioxide retention threatens harm. After advanced airway placement use lung-protective ventilation based on ideal body weight and monitor oxygen saturation and end-tidal carbon dioxide.",
+      "source_ids": [
+        "icar-medcom-multiple-trauma-2020-body"
+      ],
+      "evidence_strength": "ICAR Breathing, narrative and recommendation 1A in TBI",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "icar-medcom-multiple-trauma-2020-body"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "S67",
+      "category": "treatment",
+      "claim": "Consider advanced airway management for seriously impaired gas exchange. Indications include apnea, agonal breaths, severe chest trauma and TBI with severely impaired gas exchange.",
+      "source_ids": [
+        "icar-medcom-multiple-trauma-2020-body"
+      ],
+      "evidence_strength": "ICAR Airway and cervical spine, indications and recommendation 2B",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "icar-medcom-multiple-trauma-2020-body"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "S68",
+      "category": "treatment",
+      "claim": "When a definitive airway is required, intubation is impossible and both supraglottic and bag-mask ventilation fail, a surgical airway may be necessary.",
+      "source_ids": [
+        "icar-medcom-multiple-trauma-2020-body"
+      ],
+      "evidence_strength": "ICAR Airway and cervical spine, failed airway sequence in opening paragraph",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "icar-medcom-multiple-trauma-2020-body"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "S69",
+      "category": "treatment",
+      "claim": "For previously normotensive patients, ICAR recommends a mean arterial pressure ≥65 mmHg. For TBI it suggests a systolic pressure ≥110 mmHg.",
+      "source_ids": [
+        "icar-medcom-multiple-trauma-2020-body"
+      ],
+      "evidence_strength": "ICAR Circulation, General principles 1C (Therapeutic targets text says approximately 65) and Disability, TBI, Hypotension and recommendations 2C",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "icar-medcom-multiple-trauma-2020-body"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "S70",
+      "category": "treatment",
+      "claim": "ICAR advises considering a vacuum mattress for long transfers and recommends it over a spine board for transporting patients with multiple trauma. Use the mattress horizontally in a rescue bag or stretcher.",
+      "source_ids": [
+        "icar-medcom-multiple-trauma-2020-body"
+      ],
+      "evidence_strength": "ICAR First aid, splinting and immobilisation, board restrictions and transport recommendation 1C, Disability, Spinal injury, horizontal use. Long transfer consideration 1C under Spinal injury",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "icar-medcom-multiple-trauma-2020-body"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "S71",
+      "category": "other",
+      "claim": "The isolated penetration branch makes no exception for a neurologic deficit. Yet in its discussion of blunt trauma, WMS calls for protection in all patients with evidence of a deficit.",
+      "source_ids": [
+        "wms-spine-2024-figure3",
+        "wms-spine-2024-full"
+      ],
+      "evidence_strength": "Interpretation of WMS Figure 3 p. 88S alongside Discussion p. 87S and Penetrating Trauma p. 86S. No explicit resolution",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": true
+    },
+    {
+      "id": "S72",
+      "category": "diagnosis",
+      "claim": "WMS suggests reserving the term “clearing the spine” for services that define it in their protocols.",
+      "source_ids": [
+        "wms-spine-2024-full"
+      ],
+      "evidence_strength": "WMS p. 80S, terminology recommendation, weak, low quality",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-spine-2024-full"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "S73",
+      "category": "treatment",
+      "claim": "ICAR advises against cervical immobilization when a validated rule indicates none is needed after blunt trauma.",
+      "source_ids": [
+        "icar-medcom-multiple-trauma-2020-body"
+      ],
+      "evidence_strength": "ICAR Airway and cervical spine, recommendation 1A",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "icar-medcom-multiple-trauma-2020-body"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "S74",
+      "category": "evacuation",
+      "claim": "For a credible transient deficit, our precaution is to protect the spine and initiate urgent assisted evacuation even after recovery. If pain or communication prevents reliable testing, limit passive motion and plan a supported exit pending reassessment.",
+      "source_ids": [
+        "wms-spine-2024-full",
+        "wms-spine-2024-figure3"
+      ],
+      "evidence_strength": "Application of WMS pp. 79S–81S and 86S–87S, Figure 3 reliability and exit note. No validated rule for transient deficits",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": true
+    },
+    {
+      "id": "S75",
+      "category": "treatment",
+      "claim": "ICAR calls for adequate pain relief within the rescuer’s training and licensure. Consider nonpharmacologic measures such as distraction.",
+      "source_ids": [
+        "icar-medcom-multiple-trauma-2020-body"
+      ],
+      "evidence_strength": "ICAR Analgesia, opening paragraphs and nonpharmacologic recommendation 1C. Distraction is an example.",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "icar-medcom-multiple-trauma-2020-body"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "S76",
+      "category": "treatment",
+      "claim": "Without instruments, follow breathing rate, depth and effort, alertness and circulation. Maintain the airway, assist inadequate breathing and seek advanced care with monitoring during urgent transfer.",
+      "source_ids": [
+        "icar-medcom-multiple-trauma-2020-body"
+      ],
+      "evidence_strength": "Application of ICAR Challenges in mountain rescue, Airway, Breathing, Monitoring in mountain environments, TBI and Transport. Clinical observations cannot establish gas targets",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": true
+    },
+    {
+      "id": "S77",
+      "category": "evacuation",
+      "claim": "ICAR calls for immediate evacuation to a trauma center for massive hemothorax, which can cause both respiratory distress and major blood loss.",
+      "source_ids": [
+        "icar-medcom-multiple-trauma-2020-body"
+      ],
+      "evidence_strength": "ICAR Thoracic injury, massive haemothorax narrative",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "icar-medcom-multiple-trauma-2020-body"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "S78",
+      "category": "treatment",
+      "claim": "When cervical protection is desired, WMS prefers a vacuum splint to a rigid collar.",
+      "source_ids": [
+        "wms-spine-2024-full"
+      ],
+      "evidence_strength": "WMS Immobilizing the Cervical Spine p. 86S. Strong, moderate quality",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-spine-2024-full"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "S79",
+      "category": "diagnosis",
+      "claim": "On arrival, the receiving clinician continues resuscitation and undertakes definitive spinal evaluation. In this example, repeat the bilateral examination and compare it with the field findings before attributing the episode to shoulder pressure.",
+      "source_ids": [
+        "wms-spine-2024-full",
+        "icar-medcom-multiple-trauma-2020-body"
+      ],
+      "evidence_strength": "Example applying WMS pp. 79S, 80S and 87S, definitive evaluation on arrival, and ICAR Transport, continuity of treatment. Imaging and referral follow the receiving center’s pathway.",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": true
+    },
+    {
+      "id": "S80",
+      "category": "evacuation",
+      "claim": "Evacuate to trauma care as soon as safe. Prepare to sustain care en route. Do not wait for advice or nonessential gear.",
+      "source_ids": [
+        "icar-medcom-multiple-trauma-2020-body",
+        "wms-spine-2024-full",
+        "naemsp-spinal-cord-2025-compendium"
+      ],
+      "evidence_strength": "Field application for the preceding red flags. ICAR Rescuer safety, Transport and hospital selection, Conclusions. WMS pp. 86S–87S. NAEMSP Limitations and Conclusion p. 8.",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": true
+    },
+    {
+      "id": "S81",
+      "category": "evacuation",
+      "claim": "ICAR leaves the choice between rapid removal and stabilization on site to the rescue team in each case. Keep scene time as short as possible while preparing for rapid transfer and continued treatment.",
+      "source_ids": [
+        "icar-medcom-multiple-trauma-2020-body"
+      ],
+      "evidence_strength": "ICAR Rescuer safety, including hazardous scene 1C, Transport and hospital selection and Conclusions. Narrative guidance on balancing time and care.",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "icar-medcom-multiple-trauma-2020-body"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "S82",
+      "category": "evacuation",
+      "claim": "In danger, consider moving to safety first. Without contact, continue care under standing plans.",
+      "source_ids": [
+        "icar-medcom-multiple-trauma-2020-body"
+      ],
+      "evidence_strength": "Field application of ICAR Challenges in mountain rescue, Rescuer safety 1C and Transport and hospital selection. Local communication fallback.",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": true
+    },
+    {
+      "id": "S83",
+      "category": "treatment",
+      "claim": "Minimize handling. Do not log roll unstable patients. Airway, breathing, circulatory or neurologic instability may favor minimal restriction and immediate transfer.",
+      "source_ids": [
+        "icar-medcom-multiple-trauma-2020-body"
+      ],
+      "evidence_strength": "ICAR Airway and cervical spine, Table 2 final row, and Disability, Spinal injury, minimal handling and no log roll 1C.",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "icar-medcom-multiple-trauma-2020-body"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "S84",
+      "category": "treatment",
+      "claim": "ICAR recommends combining manual stabilization, head blocks and hard or soft transfer devices to limit movement.",
+      "source_ids": [
+        "icar-medcom-multiple-trauma-2020-body"
+      ],
+      "evidence_strength": "ICAR Disability, Spinal injury, motion restriction methods 1C. First aid, splinting and immobilisation, second paragraph, board restriction and pressure injury risk.",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "icar-medcom-multiple-trauma-2020-body"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "S85",
+      "category": "other",
+      "claim": "Without tension, opening the chest in a spontaneously breathing patient can create a pneumothorax and worsen breathing.",
+      "source_ids": [
+        "icar-medcom-multiple-trauma-2020-body"
+      ],
+      "evidence_strength": "ICAR Thoracic injury, last sentences before recommendations. Thoracostomy risk during spontaneous breathing in the absence of tension.",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": true
+    },
+    {
+      "id": "S86",
+      "category": "treatment",
+      "claim": "For decompression, ICAR recommends minithoracostomy and gives a weaker recommendation for a pigtail catheter.",
+      "source_ids": [
+        "icar-medcom-multiple-trauma-2020-body"
+      ],
+      "evidence_strength": "ICAR Thoracic injury, final recommendations. Immediate decompression 1B, minithoracostomy 1B or pigtail catheter 2B. See preceding narrative for needle failure and tube risks.",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "icar-medcom-multiple-trauma-2020-body"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "S87",
+      "category": "evacuation",
+      "claim": "On a safe ledge, an improvised carry could interrupt ventilation. In that case, keep ventilating while the team prepares a stretcher. If the team can sustain care on the move, leave promptly.",
+      "source_ids": [
+        "icar-medcom-multiple-trauma-2020-body",
+        "wms-spine-2024-full",
+        "naemsp-spinal-cord-2025-compendium"
+      ],
+      "evidence_strength": "Illustrative comparison applying ICAR Rescuer safety, Transport and hospital selection and Conclusions, WMS pp. 86S–87S and NAEMSP p. 8. No equipment prerequisite.",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": true
+    },
+    {
+      "id": "S88",
+      "category": "other",
+      "claim": "Opioids can depress ventilation, lower oxygen saturation and cause hypotension.",
+      "source_ids": [
+        "icar-medcom-multiple-trauma-2020-body"
+      ],
+      "evidence_strength": "ICAR Analgesia, Systemic analgesia, opening paragraph and Table 6, opioid class warning. No drug regimen.",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": true
+    },
+    {
+      "id": "S89",
+      "category": "treatment",
+      "claim": "No tourniquet? Maintain direct pressure and expedite help.",
+      "source_ids": [
+        "icar-medcom-multiple-trauma-2020-body"
+      ],
+      "evidence_strength": "Application of ICAR Critical bleeding, Circulation, Nonpharmacologic methods (direct pressure 1A) and Transport and hospital selection. Resource fallback.",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": true
+    },
+    {
+      "id": "S90",
+      "category": "treatment",
+      "claim": "ICAR’s mountain multiple trauma guideline advises avoiding opioids when full cognition is required, including for self-evacuation (Table 6).",
+      "source_ids": [
+        "icar-medcom-multiple-trauma-2020-body"
+      ],
+      "evidence_strength": "ICAR Analgesia, Table 6, Systemic analgesics, OPIOIDS class remarks. Full cognition precaution applies before selection. See also Systemic analgesia recommendations 1C.",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "icar-medcom-multiple-trauma-2020-body"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "S91",
+      "category": "evacuation",
+      "claim": "After analgesia, recheck alertness, breathing, circulation and control before any self-exit. Do not walk if control falters.",
+      "source_ids": [
+        "icar-medcom-multiple-trauma-2020-body",
+        "wms-spine-2024-full",
+        "wms-spine-2024-figure3"
+      ],
+      "evidence_strength": "Field application of ICAR Analgesia, Table 6 opioid remarks and Transport, with WMS pp. 81S and 87S and Figure 3 exit conditions. No drug-specific waiting interval.",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": true
+    },
+    {
+      "id": "S92",
+      "category": "treatment",
+      "claim": "ICAR recommends considering nonopioid analgesics and using opioids judiciously. With opioids, monitor ventilation, oxygen saturation and blood pressure.",
+      "source_ids": [
+        "icar-medcom-multiple-trauma-2020-body"
+      ],
+      "evidence_strength": "ICAR Analgesia, Systemic analgesia recommendations 1C for considering nonopioids and judicious opioid use. Table 6 OPIOIDS monitoring and class effects. See Circulation, Monitoring in mountain environments and Thoracic injury 1B.",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "icar-medcom-multiple-trauma-2020-body"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "S93",
+      "category": "treatment",
+      "claim": "If alertness, breathing or perfusion deteriorates after analgesia, stop any walkout and summon advanced help immediately. Maintain the airway, assist inadequate ventilation and treat shock during urgent assisted evacuation.",
+      "source_ids": [
+        "icar-medcom-multiple-trauma-2020-body",
+        "wms-spine-2024-full"
+      ],
+      "evidence_strength": "Field application of ICAR Table 6 OPIOIDS, Airway, Breathing, Circulation and Transport, WMS Methods of Extrication p. 81S. No specific reversal regimen.",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": true
+    },
+    {
+      "id": "S94",
+      "category": "treatment",
+      "claim": "ICAR recommends judicious rapid volume replacement to restore cardiac filling in hemorrhagic shock. Watch for dilution and for worsening coagulopathy from cold fluids.",
+      "source_ids": [
+        "icar-medcom-multiple-trauma-2020-body"
+      ],
+      "evidence_strength": "ICAR Circulation, Volume replacement, blood products, and vasopressors, Table 4 and recommendations on IV access and volume replacement 1A. See General principles 1B on uncontrolled hemorrhage.",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "icar-medcom-multiple-trauma-2020-body"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "S95",
+      "category": "diagnosis",
+      "claim": "For example, ask the patient to describe the next move. Compare attention, limb control and sensation with the earlier examination without asking the patient to stand as a test.",
+      "source_ids": [
+        "wms-spine-2024-full",
+        "wms-spine-2024-figure3",
+        "icar-medcom-multiple-trauma-2020-body"
+      ],
+      "evidence_strength": "Illustration of WMS pp. 81S, 87S and Figure 3 voluntary exit and ICAR Analgesia Table 6 cognition warning. No validated test of safety.",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": true
+    },
+    {
+      "id": "S96",
+      "category": "evacuation",
+      "claim": "If monitoring or rescue capability is inadequate for the proposed drug, use measures the team can safely provide and seek advanced help during evacuation.",
+      "source_ids": [
+        "icar-medcom-multiple-trauma-2020-body"
+      ],
+      "evidence_strength": "Practical application of ICAR Analgesia, opening paragraphs, Table 6 OPIOIDS and Transport and hospital selection. No universal equipment list.",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": true
+    },
+    {
+      "id": "S97",
+      "category": "diagnosis",
+      "claim": "To omit restriction under ICAR Table 2, a blunt trauma patient must be awake and alert, free of intoxication and painful distraction, with neither posterior midline cervical tenderness nor a focal neurologic deficit.",
+      "source_ids": [
+        "icar-medcom-multiple-trauma-2020-body"
+      ],
+      "evidence_strength": "ICAR Airway and cervical spine, Table 2 criteria and final row. See S33 for instability and S22 for children.",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "icar-medcom-multiple-trauma-2020-body"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "S98",
+      "category": "evacuation",
+      "claim": "For isolated blunt injury with persistent focal pain or incomplete testing, our precaution is to arrange medical assessment. The field clinician chooses the mode of evacuation. Escalate immediately for neurologic or systemic deterioration.",
+      "source_ids": [
+        "wms-spine-2024-full",
+        "wms-spine-2024-figure3"
+      ],
+      "evidence_strength": "Application of WMS pp. 80S, 81S, 86S–87S, Figure 3 facility and exit notes. No mandatory evacuation mode or time interval for pain alone.",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": true
+    },
+    {
+      "id": "S99",
+      "category": "treatment",
+      "claim": "As a precaution, avoid opioids whenever full attention is needed, including for self-evacuation.",
+      "source_ids": [
+        "icar-medcom-multiple-trauma-2020-body",
+        "wms-spine-2024-full",
+        "wms-spine-2024-figure3"
+      ],
+      "evidence_strength": "Application to a wilderness exit of ICAR Table 6 OPIOIDS cognitive precaution in mountain multiple trauma and WMS Methods of Extrication p. 81S and Figure 3. See S90 for the direct advice.",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": true
+    },
+    {
+      "id": "S100",
+      "category": "diagnosis",
+      "claim": "In the WMS synopsis of the Canadian rule, active neck rotation to 45° left and right comes only after excluding high risk and identifying a qualifying low-risk feature.",
+      "source_ids": [
+        "wms-spine-2024-full"
+      ],
+      "evidence_strength": "WMS Immobilizing the Cervical Spine, p. 85S, questions 1–3. Description of a component of the Canadian rule. Full rule eligibility and age criteria remain with the adopted protocol.",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": true
+    },
+    {
+      "id": "S101",
+      "category": "evacuation",
+      "claim": "If flight is unsafe or unavailable, arrange ground rescue now. Without monitors, continuously observe breathing and responsiveness and seek advanced support.",
+      "source_ids": [
+        "icar-medcom-multiple-trauma-2020-body"
+      ],
+      "evidence_strength": "Field application of ICAR Challenges in mountain rescue, Airway, Breathing, Monitoring in mountain environments, Disability and Transport and hospital selection. See S58, S29 and S37.",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": true
+    }
+  ],
+  "numeric_claims": [
+    {
+      "claim_id": "N01",
+      "type": "diagnostic_threshold",
+      "statement": "Altered mentation (Glasgow Coma Scale <15 or evidence of intoxication) or spinal pain or tenderness ≥7/10 also qualifies.",
+      "source_ids": [
+        "wms-spine-2024-figure3"
+      ],
+      "source_location": "WMS 2024 Figure 3, p. 88S, mental status and pain or tenderness criteria",
+      "value": "15",
+      "unit": "Glasgow Coma Scale points",
+      "indication": "Below 15 triggers consideration after suspicious blunt trauma. Intoxication counts independently.",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-spine-2024-figure3"
+      ],
+      "verified": false
+    },
+    {
+      "claim_id": "N02",
+      "type": "diagnostic_threshold",
+      "statement": "Altered mentation (Glasgow Coma Scale <15 or evidence of intoxication) or spinal pain or tenderness ≥7/10 also qualifies.",
+      "source_ids": [
+        "wms-spine-2024-figure3"
+      ],
+      "source_location": "WMS 2024 Figure 3, p. 88S, mental status and pain or tenderness criteria",
+      "value": "7",
+      "unit": "points on a 10-point scale",
+      "indication": "Spinal pain or tenderness at or above this level in WMS Figure 3",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-spine-2024-figure3"
+      ],
+      "verified": false
+    },
+    {
+      "claim_id": "N03",
+      "type": "diagnostic_threshold",
+      "statement": "Voluntary spinal flexion, extension or rotation <45° in any plane counts even if painless. The alert patient alone controls whether and how far to move.",
+      "source_ids": [
+        "wms-spine-2024-figure3",
+        "wms-spine-2024-full"
+      ],
+      "source_location": "WMS 2024 Figure 3, p. 88S, motion criterion. Patient controls extent per Discussion p. 87S",
+      "value": "45",
+      "unit": "degrees",
+      "indication": "Inability to reach this angle voluntarily in any required plane regardless of pain in WMS Figure 3",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-spine-2024-figure3",
+        "wms-spine-2024-full"
+      ],
+      "verified": false
+    },
+    {
+      "claim_id": "N04",
+      "type": "other",
+      "statement": "ICAR defines multiple trauma as life-threatening injury affecting at least one body region with an Injury Severity Score ≥16.",
+      "source_ids": [
+        "icar-medcom-multiple-trauma-2020-body"
+      ],
+      "source_location": "ICAR Introduction, multiple trauma definition. Population descriptor only. Limitations, urban evidence and focus on helicopter rescue.",
+      "value": "16",
+      "unit": "Injury Severity Score points",
+      "indication": "ICAR population definition, inclusive lower limit. No field triage threshold.",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false
+    },
+    {
+      "claim_id": "N05",
+      "type": "other",
+      "statement": "The WMS wording “less than 69 kg” excludes that load and does not establish a safe field force.",
+      "source_ids": [
+        "wms-spine-2024-full"
+      ],
+      "source_location": "Moving the Patient, p. 82S, parenthesis interpreted in light of pp. 81S and 83S. No field dose inferred",
+      "value": "69",
+      "unit": "kg",
+      "indication": "Exclusive upper bound quoted for context only. No field force target or dose.",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false
+    },
+    {
+      "claim_id": "N06",
+      "type": "other",
+      "statement": "In discussing prehospital cervical clearance, ICAR refers to children aged 8 years or younger and acknowledges that age definitions vary.",
+      "source_ids": [
+        "icar-medcom-multiple-trauma-2020-body"
+      ],
+      "source_location": "Airway and cervical spine, text above Table 2, distinct from unqualified pediatric recommendation 1C below table",
+      "value": "8",
+      "unit": "years",
+      "indication": "Inclusive age in ICAR background discussion only. The graded recommendation covers children without an age limit.",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false
+    },
+    {
+      "claim_id": "N07",
+      "type": "altitude",
+      "statement": "Keep suction ready and provide supplemental oxygen in mountain multiple trauma. ICAR’s general oxygen recommendation is weak, becoming strong only above 2500 m.",
+      "source_ids": [
+        "icar-medcom-multiple-trauma-2020-body"
+      ],
+      "source_location": "ICAR Airway and cervical spine, opening paragraph and recommendations 2B generally, 1A above 2500 m. Thoracic injury, respiratory assessment and pulse oximetry 1B.",
+      "value": "2500",
+      "unit": "m",
+      "indication": "The stronger ICAR recommendation for oxygen applies strictly above this altitude. General oxygen guidance still applies at equality.",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "icar-medcom-multiple-trauma-2020-body"
+      ],
+      "verified": false
+    },
+    {
+      "claim_id": "N08",
+      "type": "oxygen_target",
+      "statement": "Use the lowest effective oxygen flow to conserve supplies and avoid hyperoxia. ICAR aims for oxygen saturation ≥94% generally and 88% in chronic pulmonary disease.",
+      "source_ids": [
+        "icar-medcom-multiple-trauma-2020-body"
+      ],
+      "source_location": "ICAR Breathing, first paragraph, oxygen flow, saturation aims and hyperoxia warning. Narrative guidance",
+      "value": "94",
+      "unit": "%",
+      "indication": "General minimum saturation aim in mountain multiple trauma outside the distinct TBI and chronic lung disease guidance.",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "icar-medcom-multiple-trauma-2020-body"
+      ],
+      "verified": false
+    },
+    {
+      "claim_id": "N09",
+      "type": "oxygen_target",
+      "statement": "Use the lowest effective oxygen flow to conserve supplies and avoid hyperoxia. ICAR aims for oxygen saturation ≥94% generally and 88% in chronic pulmonary disease.",
+      "source_ids": [
+        "icar-medcom-multiple-trauma-2020-body"
+      ],
+      "source_location": "ICAR Breathing, first paragraph, oxygen flow, saturation aims and hyperoxia warning. Narrative guidance",
+      "value": "88",
+      "unit": "%",
+      "indication": "Stated oxygen saturation aim with chronic pulmonary disease. ICAR does not resolve concomitant TBI.",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "icar-medcom-multiple-trauma-2020-body"
+      ],
+      "verified": false
+    },
+    {
+      "claim_id": "N10",
+      "type": "oxygen_target",
+      "statement": "With traumatic brain injury (TBI), aim for oxygen saturation of 95–98% and normal carbon dioxide levels. Monitor by pulse oximetry and waveform capnography. At sea level the end-tidal carbon dioxide goal is 35–45 mmHg.",
+      "source_ids": [
+        "icar-medcom-multiple-trauma-2020-body"
+      ],
+      "source_location": "ICAR Disability, Traumatic brain injury, Ventilation and oxygenation, narrative ranges. Monitoring 1C and Breathing, normoxia and normocapnia in TBI 1A",
+      "value": "95–98",
+      "unit": "%",
+      "indication": "Oxygen saturation goal for associated traumatic brain injury. No priority specified over coexisting chronic pulmonary disease.",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "icar-medcom-multiple-trauma-2020-body"
+      ],
+      "verified": false
+    },
+    {
+      "claim_id": "N11",
+      "type": "pressure",
+      "statement": "With traumatic brain injury (TBI), aim for oxygen saturation of 95–98% and normal carbon dioxide levels. Monitor by pulse oximetry and waveform capnography. At sea level the end-tidal carbon dioxide goal is 35–45 mmHg.",
+      "source_ids": [
+        "icar-medcom-multiple-trauma-2020-body"
+      ],
+      "source_location": "ICAR Disability, Traumatic brain injury, Ventilation and oxygenation, narrative ranges. Monitoring 1C and Breathing, normoxia and normocapnia in TBI 1A",
+      "value": "35–45",
+      "unit": "mmHg",
+      "indication": "End-tidal carbon dioxide target at sea level with traumatic brain injury.",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "icar-medcom-multiple-trauma-2020-body"
+      ],
+      "verified": false
+    },
+    {
+      "claim_id": "N12",
+      "type": "pressure",
+      "statement": "For previously normotensive patients, ICAR recommends a mean arterial pressure ≥65 mmHg. For TBI it suggests a systolic pressure ≥110 mmHg.",
+      "source_ids": [
+        "icar-medcom-multiple-trauma-2020-body"
+      ],
+      "source_location": "ICAR Circulation, General principles 1C (Therapeutic targets text says approximately 65) and Disability, TBI, Hypotension and recommendations 2C",
+      "value": "65",
+      "unit": "mmHg",
+      "indication": "General minimum mean arterial pressure goal for previously normotensive patients. See uncontrolled bleeding and TBI qualifications.",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "icar-medcom-multiple-trauma-2020-body"
+      ],
+      "verified": false
+    },
+    {
+      "claim_id": "N13",
+      "type": "pressure",
+      "statement": "For previously normotensive patients, ICAR recommends a mean arterial pressure ≥65 mmHg. For TBI it suggests a systolic pressure ≥110 mmHg.",
+      "source_ids": [
+        "icar-medcom-multiple-trauma-2020-body"
+      ],
+      "source_location": "ICAR Circulation, General principles 1C (Therapeutic targets text says approximately 65) and Disability, TBI, Hypotension and recommendations 2C",
+      "value": "110",
+      "unit": "mmHg",
+      "indication": "Minimum systolic pressure goal for TBI. See competing uncontrolled hemorrhage and pediatric guidance.",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "icar-medcom-multiple-trauma-2020-body"
+      ],
+      "verified": false
+    },
+    {
+      "claim_id": "N14",
+      "type": "diagnostic_threshold",
+      "statement": "In the WMS synopsis of the Canadian rule, active neck rotation to 45° left and right comes only after excluding high risk and identifying a qualifying low-risk feature.",
+      "source_ids": [
+        "wms-spine-2024-full"
+      ],
+      "source_location": "WMS Immobilizing the Cervical Spine, p. 85S, questions 1–3. Description of a component of the Canadian rule. Full rule eligibility and age criteria remain with the adopted protocol.",
+      "value": "45",
+      "unit": "degrees",
+      "indication": "Canadian rule as described by WMS, active cervical rotation to each side after risk screening. Distinct from the Figure 3 multi-plane criterion.",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false
+    }
+  ],
+  "knowledge_gaps": [
+    "WMS Figure 3 addresses field protection. It does not establish structural stability, validate pediatric or thoracolumbar clearance, or settle disposition for resolved symptoms or incomplete examinations.",
+    "WMS, ICAR and the NAEMSP review differ on selection, terminology and prolonged whole-body support. Rescue and receiving clinicians need their service protocol for the transition after extrication.",
+    "No validated field traction target, universal transport deadline, pregnancy-specific spine pathway or optimal prehospital cord perfusion target is established here. Operational examples are applications of the specified editions.",
+    "WMS Figure 3 and the general deficit discussion leave nonrigid support after isolated penetration with a deficit unclear. Do not delay care or immobilize while the rescue clinician decides.",
+    "ICAR supplies no combined saturation target for chronic pulmonary disease with TBI, altitude adjustment for its sea-level carbon dioxide goal or adult resolution of the pressure conflict in TBI with uncontrolled hemorrhage. Follow service protocols during urgent care.",
+    "Rescue activation for brief neurologic symptoms is a precaution. No universal departure time or equipment list applies. The clinical and rescue leads must balance scene hazards and the ability to sustain care during movement.",
+    "ICAR Table 6 warns against opioids when full cognition is required. It supplies no validated return-to-walking test or waiting period. Drug choice, age-specific dosing, monitoring and rescue follow the treating clinician’s authorized analgesia protocol."
+  ]
+}

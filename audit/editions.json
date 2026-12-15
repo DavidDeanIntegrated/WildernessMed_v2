@@ -862,6 +862,225 @@
       "knowledge/published/trauma-shock/verification.json": "789406e0a2e3f7e97cfe96d2ea584adc3d2aaef3c95c792b95c7d321fa54f7fb"
     }
   },
+  "trauma-spine": {
+    "status": "needs_physician_review",
+    "manuscript_sha256": "5248c439d5302eb3159c1ee629f298ecc6cf02fdec7fed1366c5a4a108cd4a92",
+    "request": "5b97153d06afcd382a0017742ce064fdfc9d958850717fe1ca772a132bbf1906",
+    "reading": "97d7a7650b6ec52e409775d46d7e58ab1ceca28920b1c91adba8aa343131ae1b",
+    "packet_sha256": "4bbef84067b53a947ede1ba749757ff15de8873873a340789e48c9244721cdbc",
+    "comparisons_sha256": "fda62ead5f726d58011006da9d963a92d803c5116ae85bd2f82697e336a3141a",
+    "eligibility_sha256": "251aeb8c0d6fd343755cc4b5bac943d69e25752f2588f600fefda4444fe004f8",
+    "whole_chapter_comparisons": 255,
+    "independent_comparisons": 156,
+    "workflow": "codex-clinical-review-v3",
+    "physician_questions": [
+      {
+        "question": "Would gentle manual support improve access or comfort in this particular injury?",
+        "decision_owner": "Rescue clinician under the service trauma protocol",
+        "interim_action_quote": "Deficit after penetration alone? Evacuate urgently without immobilizing.\n        Keep airway and wound accessible."
+      },
+      {
+        "question": "Is any gentle support warranted for this isolated wound with a deficit?",
+        "decision_owner": "Rescue clinician",
+        "interim_action_quote": "Deficit after penetration alone? Evacuate urgently without immobilizing. Keep airway and wound accessible."
+      },
+      {
+        "question": "Which ventilation target should the team use above sea level?",
+        "decision_owner": "Advanced clinician following the service ventilation protocol",
+        "interim_action_quote": "At altitude, continue ventilatory support and monitor the trend while the advanced clinician applies the service’s ventilation protocol."
+      },
+      {
+        "question": "How should oxygen be titrated when the chronic pulmonary and TBI goals diverge?",
+        "decision_owner": "Advanced treating clinician using service protocols and medical control",
+        "interim_action_quote": "Support oxygenation and ventilation immediately while the advanced clinician individualizes the goal under the service’s oxygen and brain injury protocols."
+      },
+      {
+        "question": "What goal best protects this patient while accounting for ventilation and lung disease?",
+        "decision_owner": "Advanced clinician responsible for oxygenation and brain injury care",
+        "interim_action_quote": "Support oxygenation and ventilation immediately while the advanced clinician individualizes the goal under the service’s oxygen and brain injury protocols."
+      },
+      {
+        "question": "Which available verification and rescue methods can sustain ventilation without waveform monitoring?",
+        "decision_owner": "Advanced clinician responsible for the airway",
+        "interim_action_quote": "Continue ventilation, check the clinical response and seek monitoring urgently."
+      },
+      {
+        "question": "Does this airway need securing before this particular lift given access and dislodgment risk?",
+        "decision_owner": "Clinical lead of the hoist team",
+        "interim_action_quote": "Plan who will maintain ventilation and how to check the device through the move. Treat obstruction or inadequate ventilation immediately."
+      },
+      {
+        "question": "How should pressure be supported during active blood loss with concurrent TBI?",
+        "decision_owner": "Advanced resuscitation clinician using hemorrhage and brain injury protocols",
+        "interim_action_quote": "Control bleeding, support breathing and expedite transfer. The advanced clinician individualizes resuscitation under hemorrhage and brain injury protocols."
+      },
+      {
+        "question": "What age-specific perfusion target applies to this injured child?",
+        "decision_owner": "Treating pediatric trauma clinician",
+        "interim_action_quote": "**Children** need prompt resuscitation. The treating clinician uses age-specific goals from the pediatric trauma pathway."
+      },
+      {
+        "question": "Would gentle positioning confer any benefit without compromising wound or airway access?",
+        "decision_owner": "Rescue clinician following service guidance",
+        "interim_action_quote": "Our approach is to control bleeding, maintain airway access, minimize unnecessary handling and evacuate urgently without immobilization."
+      },
+      {
+        "question": "Does reassessment establish pain-limited effort and safe control, or is a neurologic deficit still plausible?",
+        "decision_owner": "Field clinician with medical control when available",
+        "interim_action_quote": "Continue protection and urgent evacuation when concern for a deficit persists."
+      },
+      {
+        "question": "Does the patient meet the adopted cervical rule’s eligibility requirements?",
+        "decision_owner": "Clinician trained in the service’s complete cervical rule",
+        "interim_action_quote": "If eligibility is uncertain, our precaution is to maintain gentle support pending assessment by a clinician familiar with the full rule."
+      },
+      {
+        "question": "Which adopted pathway and degree of feasible support apply as the patient destabilizes?",
+        "decision_owner": "Rescue clinician under standing orders with medical control when reachable",
+        "interim_action_quote": "If breathing begins to fail, support ventilation and expedite transfer with as little handling as possible. Use manual support where indicated and feasible."
+      },
+      {
+        "question": "Is controlled light manual traction feasible for this transfer given possible gross instability and team skills?",
+        "decision_owner": "Trained clinician directing extrication under the service procedure",
+        "interim_action_quote": "If gross instability is suspected, expertise is lacking or force is uncertain, our precaution is to support manually, minimize handling and seek qualified help during evacuation. Avoid attempts at field reduction."
+      },
+      {
+        "question": "What positioning and destination adjustments does this pregnancy require?",
+        "decision_owner": "Responsible trauma clinician using obstetric trauma guidance",
+        "interim_action_quote": "Continue lifesaving care and necessary protection while the responsible clinician applies the service’s obstetric trauma guidance to positioning and destination."
+      },
+      {
+        "question": "When should this restrictive full-body splint be discontinued at the rescue-to-transport transition?",
+        "decision_owner": "Rescue and receiving clinicians under their transport protocols",
+        "interim_action_quote": "While resolving the transition, protect the airway, relieve harmful pressure and maintain needed support with hands or padding. If contact fails, follow the service’s standing transport protocol."
+      },
+      {
+        "question": "What mode of evacuation is appropriate for stable isolated pain given testing, terrain and control?",
+        "decision_owner": "Field clinician arranging medical evaluation",
+        "interim_action_quote": "For isolated blunt injury with persistent focal pain or incomplete testing, our precaution is to arrange medical assessment. The field clinician chooses the mode of evacuation. Escalate immediately for neurologic or systemic deterioration."
+      },
+      {
+        "question": "Does anticipated cabin altitude gain warrant changing route or treating a stable pneumothorax before flight?",
+        "decision_owner": "Flight clinician",
+        "interim_action_quote": "Continue monitoring and respiratory support while the flight clinician considers route and treatment."
+      },
+      {
+        "decision_owner": "Rescue clinician with medical control",
+        "interim_action_quote": "    - text: Deficit after penetration alone? Evacuate urgently without immobilizing.\n        Keep airway and wound accessible. WMS leaves gentle support unclear. The rescue\n        clinician decides.",
+        "question": "Is any gentle support warranted during evacuation for isolated penetration with a deficit?"
+      },
+      {
+        "decision_owner": "Field clinician with medical control",
+        "interim_action_quote": "    - text: Uncertain blunt exam or resolved deficit? As a precaution, support without\n        immobilizing and arrange assisted evacuation pending clinician reassessment.\n        Resolved deficits are urgent.",
+        "question": "When can support and the exit plan change after a transient deficit or an incomplete examination?"
+      },
+      {
+        "decision_owner": "Rescue clinician",
+        "interim_action_quote": "Deficit after penetration alone? Evacuate urgently without immobilizing. Keep airway and wound accessible. WMS leaves gentle support unclear. The rescue clinician decides. [@wms-spine-2024-full] [@wms-spine-2024-figure3] [@icar-medcom-multiple-trauma-2020-body]",
+        "question": "Should gentle support be added to urgent care after isolated penetration with weakness?"
+      },
+      {
+        "decision_owner": "Field clinician with medical control",
+        "interim_action_quote": "Uncertain blunt exam or resolved deficit? As a precaution, support without immobilizing and arrange assisted evacuation pending clinician reassessment. Resolved deficits are urgent.",
+        "question": "How should temporary support and assisted evacuation change after reassessment?"
+      },
+      {
+        "decision_owner": "Clinical lead and rescue leader",
+        "interim_action_quote": "In that case, keep ventilating while the team prepares a stretcher. If the team can sustain care on the move, leave promptly.",
+        "question": "How much on-scene preparation is necessary to sustain ventilation on this route?"
+      },
+      {
+        "decision_owner": "Advanced treating clinician under the service ventilation protocol",
+        "interim_action_quote": "At altitude, continue ventilatory support and monitor the trend while the advanced clinician applies the service’s ventilation protocol.",
+        "question": "How should end-tidal CO2 be interpreted at this elevation and perfusion state?"
+      },
+      {
+        "decision_owner": "Advanced clinician and medical control",
+        "interim_action_quote": "Support oxygenation and ventilation immediately while the advanced clinician individualizes the goal under the service’s oxygen and brain injury protocols.",
+        "question": "What oxygenation goal balances brain and lung needs in this patient?"
+      },
+      {
+        "decision_owner": "Advanced airway clinician under service procedure",
+        "interim_action_quote": "Continue ventilation, check the clinical response and seek monitoring urgently. Observation alone cannot confirm placement to the same standard. If placement is uncertain or ventilation ineffective, the advanced clinician should use the service’s airway verification and rescue procedure immediately.",
+        "question": "Which available verification and rescue methods can secure effective ventilation without capnography?"
+      },
+      {
+        "decision_owner": "Clinical lead responsible for the airway",
+        "interim_action_quote": "Plan who will maintain ventilation and how to check the device through the move. Treat obstruction or inadequate ventilation immediately.",
+        "question": "Does this patient need a secured airway before the hoist, and can ventilation be sustained through it?"
+      },
+      {
+        "decision_owner": "Advanced trauma clinician with medical control",
+        "interim_action_quote": "Control bleeding, support breathing and expedite transfer. The advanced clinician individualizes resuscitation under hemorrhage and brain injury protocols. Seek medical control en route and use standing orders if contact fails.",
+        "question": "How should resuscitation balance ongoing hemorrhage and cerebral perfusion in this adult?"
+      },
+      {
+        "decision_owner": "Advanced treating clinician under the trauma protocol",
+        "interim_action_quote": "The advanced clinician selects the fluid and volume under the service’s trauma protocol and checks the response. Once bleeding stops, reassess perfusion promptly. The rationale for permissive hypotension ends with hemorrhage control.",
+        "question": "Which fluid, amount and timing fit the current bleeding status, temperature and response?"
+      },
+      {
+        "decision_owner": "Treating clinician using the pediatric trauma pathway",
+        "interim_action_quote": "**Children** need prompt resuscitation. The treating clinician uses age-specific goals from the pediatric trauma pathway. The NAEMSP review found no pediatric mean arterial pressure target linked to neurologic outcomes. [@icar-medcom-multiple-trauma-2020-body] [@naemsp-spinal-cord-2025-compendium]",
+        "question": "What age-specific pressure and perfusion goals apply to this child?"
+      },
+      {
+        "decision_owner": "Rescue clinician following service guidance with medical control",
+        "interim_action_quote": "Our approach is to control bleeding, maintain airway access, minimize unnecessary handling and evacuate urgently without immobilization. Leave repositioning for spinal protection to the rescue clinician under service guidance. Seek medical control en route if needed, without delaying transfer.",
+        "question": "Does a deficit after penetration alone warrant nonrigid positioning during transfer?"
+      },
+      {
+        "decision_owner": "Field clinician with medical control when available",
+        "interim_action_quote": "For a credible transient deficit, our precaution is to protect the spine and initiate urgent assisted evacuation even after recovery. If pain or communication prevents reliable testing, limit passive motion and plan a supported exit pending reassessment.",
+        "question": "Can assisted evacuation or protection change after repeat examination clarifies transient weakness or pain-limited effort?"
+      },
+      {
+        "decision_owner": "Clinician familiar with the adopted rule",
+        "interim_action_quote": "If eligibility is uncertain, our precaution is to maintain gentle support pending assessment by a clinician familiar with the full rule.",
+        "question": "Is this patient eligible for the service's complete cervical decision rule?"
+      },
+      {
+        "decision_owner": "Rescue clinician with service medical control",
+        "interim_action_quote": "If breathing begins to fail, support ventilation and expedite transfer with as little handling as possible. Use manual support where indicated and feasible. The rescue clinician follows the adopted pathway. Resolve conflicts with medical control en route and use standing orders if out of contact.",
+        "question": "Which adopted restriction pathway is appropriate after respiratory stabilization?"
+      },
+      {
+        "decision_owner": "Treating clinician under the service analgesia protocol",
+        "interim_action_quote": "If pain still prevents safe movement, support the injured area, reassess the injury and arrange assistance. The treating clinician should review pain relief as the transport plan changes.",
+        "question": "Which analgesic can be safely monitored while preserving the cognition this exit requires?"
+      },
+      {
+        "decision_owner": "Trained clinician directing extrication under service procedure",
+        "interim_action_quote": "If gross instability is suspected, expertise is lacking or force is uncertain, our precaution is to support manually, minimize handling and seek qualified help during evacuation. Avoid attempts at field reduction.",
+        "question": "Can this clinician safely deliver controlled manual traction during this specific move?"
+      },
+      {
+        "decision_owner": "Responsible trauma clinician under obstetric guidance",
+        "interim_action_quote": "Continue lifesaving care and necessary protection while the responsible clinician applies the service’s obstetric trauma guidance to positioning and destination.",
+        "question": "What obstetric positioning and destination adjustments are appropriate for this patient?"
+      },
+      {
+        "decision_owner": "Rescue and receiving clinicians under their transport protocols",
+        "interim_action_quote": "While resolving the transition, protect the airway, relieve harmful pressure and maintain needed support with hands or padding. If contact fails, follow the service’s standing transport protocol.",
+        "question": "Does this device serve ongoing support or full-body immobilization, and when should it be changed on this route?"
+      },
+      {
+        "decision_owner": "Clinical lead with dispatch and medical control",
+        "interim_action_quote": "Our field precaution is to activate advanced rescue immediately for major blood loss, shock, failing breathing, reduced alertness or new neurologic symptoms, even if the symptoms fade. Begin urgent evacuation as soon as safely feasible.",
+        "question": "Which destination and intercept best sustain treatment for this evolving injury?"
+      },
+      {
+        "decision_owner": "Field clinician",
+        "interim_action_quote": "For isolated blunt injury with persistent focal pain or incomplete testing, our precaution is to arrange medical assessment. The field clinician chooses the mode of evacuation. Escalate immediately for neurologic or systemic deterioration.",
+        "question": "What mode is safe for persistent pain or incomplete testing after reassessment?"
+      },
+      {
+        "decision_owner": "Flight clinician",
+        "interim_action_quote": "Continue monitoring and respiratory support while the flight clinician considers route and treatment.",
+        "question": "Should the route or preflight treatment change for this pneumothorax and planned elevation gain?"
+      }
+    ]
+  },
   "water-treatment": {
     "status": "needs_physician_review",
     "manuscript_sha256": "8f4ef535b278828cc923bc0c9209348802234d2fe8825bc6bb6ca1b83c1c6bdc",

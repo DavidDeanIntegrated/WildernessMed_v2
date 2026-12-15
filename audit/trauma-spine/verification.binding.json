@@ -1,0 +1,15 @@
+{
+  "binding_kind": "direct_evaluation",
+  "candidate_bytes_sha256": "5248c439d5302eb3159c1ee629f298ecc6cf02fdec7fed1366c5a4a108cd4a92",
+  "candidate_identity_sha256": "904d3b2d0544fece1de0df69ce19ce4c931fb5f58743ce449d01ddda5583c1b3",
+  "evaluation_input_sha256": "b9ff485f2f161cf9cc86eafc992eb80467974b05e231faaa92b92ae72b04b3cf",
+  "evaluation_run": "codex-local/5b97153d06afcd382a0017742ce064fdfc9d958850717fe1ca772a132bbf1906/5290683c342a75ac186de3f14bde8b0e0f514f119a06bbbd836a9b04230e2439/bb5ec051d935b6c786483a6cf55d8a42b2c739e42134521bd15d79afdec4e196",
+  "evidence_packet_sha256": "4bbef84067b53a947ede1ba749757ff15de8873873a340789e48c9244721cdbc",
+  "record": "verification pair binding",
+  "schema_version": 2,
+  "source_binding_sha256": null,
+  "source_verification_sha256": null,
+  "topic_id": "trauma-spine",
+  "verification_context_id": null,
+  "verification_sha256": "5ff2947f4c22a0102ee77106f01e5ef874253945e1c265161cbbd68913a02bd1"
+}

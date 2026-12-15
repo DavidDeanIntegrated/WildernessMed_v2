@@ -5098,6 +5098,14 @@
       "completeness": "Selected figure labels and manually traced connections only. Labels reproduced verbatim where possible. Arrows, sentence connections and footnote summaries supplied by reviewer. Check original for layout."
     }
   },
+  "icar-medcom-multiple-trauma-2020-body": {
+    "title": "Multiple trauma management in mountain environments - a scoping review : Evidence based guidelines of the International Commission for Mountain Emergency Medicine (ICAR MedCom). Intended for physicians and other advanced life support personnel",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7737289/",
+    "doi": "10.1186/s13049-020-00790-1",
+    "artifact": {
+      "completeness": "Abstract and body from archived PMC JATS XML doi-10-1186-s13049-020-00790-1. Tables linearized with cell separators. No figure images or reference list."
+    }
+  },
   "idsa-diarrhea-2017-fluid-table": {
     "title": "IDSA infectious diarrhea guideline, Table 7, fluid and nutritional management of diarrhea (journal page e70)",
     "url": "https://www.idsociety.org/globalassets/idsa/practice-guidelines/2017-infectious-diseases-society-of-america-clinical-practice-guidelines-for-the-diagnosis-and-management-of-infectious-diarrhea.pdf"
@@ -5134,6 +5142,11 @@
     "artifact": {
       "completeness": "full_text"
     }
+  },
+  "naemsp-spinal-cord-2025-compendium": {
+    "title": "Prehospital Trauma Compendium: Prehospital Management of Spinal Cord Injuries – A NAEMSP Comprehensive Review and Analysis of the Literature",
+    "url": "https://doi.org/10.1080/10903127.2025.2541258",
+    "doi": "10.1080/10903127.2025.2541258"
   },
   "nata-fluid-replacement-2017": {
     "title": "National Athletic Trainers’ Association Position Statement: Fluid Replacement for the Physically Active",
@@ -6776,6 +6789,19 @@
     "doi": "10.1177/10806032261451823",
     "pmid": "42217172",
     "published": "2026 May 30",
+    "artifact": {
+      "completeness": "full_text"
+    }
+  },
+  "wms-spine-2024-figure3": {
+    "title": "WMS spinal cord protection, 2024 update, Figure 3: algorithm (p. 88S)",
+    "url": "https://doi.org/10.1177/10806032241227232",
+    "doi": "10.1177/10806032241227232"
+  },
+  "wms-spine-2024-full": {
+    "title": "Wilderness Medical Society Clinical Practice Guidelines for Spinal Cord Protection: 2024 Update",
+    "url": "https://img1.wsimg.com/blobby/go/7ddd2767-0c49-4c90-9916-fbfff0acc937/downloads/WMS%20Spinal-Cord-Protection-2024-update.pdf?ver=1762097528452",
+    "doi": "10.1177/10806032241227232",
     "artifact": {
       "completeness": "full_text"
     }

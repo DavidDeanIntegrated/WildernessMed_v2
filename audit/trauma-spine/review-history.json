@@ -1,0 +1,278 @@
+[
+  {
+    "revision": "v1",
+    "request": "dcaf4310e98084861b502c6b1a8f09466e2e2c972f33fef6936650fff13ed1a5",
+    "manuscript_sha256": "dca9a2b9c3de46aa35cb4b422b54a1ac1f98e1dd146d227a451f1a561b67293a",
+    "published_version": false,
+    "primary": null,
+    "independent": null
+  },
+  {
+    "revision": "v2",
+    "request": "e20ccf646f2cb27a545190f54d86bf293e6d7193e0eb63fae97cb2613365e306",
+    "manuscript_sha256": "dca9a2b9c3de46aa35cb4b422b54a1ac1f98e1dd146d227a451f1a561b67293a",
+    "published_version": false,
+    "primary": null,
+    "independent": null
+  },
+  {
+    "revision": "v3",
+    "request": "38924e96fdd8c97d43c965cbda4fe8e84b327a15af314e0b6cc6de10651eae96",
+    "manuscript_sha256": "dca9a2b9c3de46aa35cb4b422b54a1ac1f98e1dd146d227a451f1a561b67293a",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "f3a925978568a405790694fd99e6af5974b32487f90ad1beec0aecec45401858",
+      "comparisons": 100,
+      "verdict": "pass_with_revisions",
+      "findings": [
+        {
+          "issue_id": "R01",
+          "severity": "major",
+          "finding_class": "omitted_contraindication",
+          "location": "S01 E02 and S02 alignment, candidate lines 41–53 and 78"
+        },
+        {
+          "issue_id": "R02",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "S01 E02–E03, S02, S04 penetrating branch and S05 opening"
+        },
+        {
+          "issue_id": "R03",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "S01–S02 summary, S04 positive branch and S07 first paragraph"
+        },
+        {
+          "issue_id": "R04",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "S06 movement, lines 104 and packet S10"
+        },
+        {
+          "issue_id": "R05",
+          "severity": "major",
+          "finding_class": "missing_contract_concept",
+          "location": "S03 examination, S04 negative branch, S07 disposition"
+        },
+        {
+          "issue_id": "R06",
+          "severity": "major",
+          "finding_class": "missing_contract_concept",
+          "location": "S02 and S07 evacuation and escalation"
+        },
+        {
+          "issue_id": "R07",
+          "severity": "major",
+          "finding_class": "missing_contract_concept",
+          "location": "S04 older adult example, S06 device selection and S07 monitoring"
+        },
+        {
+          "issue_id": "R08",
+          "severity": "major",
+          "finding_class": "missing_contract_concept",
+          "location": "S03 opening and S05 slip warning, chapter-wide"
+        },
+        {
+          "issue_id": "R09",
+          "severity": "major",
+          "finding_class": "epistemic_overstatement",
+          "location": "Packet S01 and S14, NAEMSP source associated with S01, S02, S03, S06–S08"
+        },
+        {
+          "issue_id": "R10",
+          "severity": "minor",
+          "finding_class": "unclassified",
+          "location": "Packet sources and corpus header for NAEMSP, S08"
+        },
+        {
+          "issue_id": "R11",
+          "severity": "minor",
+          "finding_class": "citation_placement_unambiguous",
+          "location": "S04 motion paragraph and S06/N03 packet mapping"
+        }
+      ]
+    },
+    "independent": {
+      "response_sha256": "69ac38ca916855ecf9f39da6d87afe76d44bad54f217a88bea70f296dcaa3908",
+      "comparisons": 62,
+      "open_instructions": [
+        {
+          "id": "card-scope",
+          "outcome": "contradicted",
+          "candidate_quote": "    - text: During extrication, use nonrigid support to restore and maintain neutral\n        alignment unless there is resistance, increased pain or a new or worsening\n        neurologic deficit.\n      claim_ids:\n      - S02\n      source_ids:\n      - wms-spine-2024-full\n      display_source_ids: []\n    medications: []\n    evacuation_criteria: []\n    treatment_targets: []\n    contraindications: []\n    warnings: []\n  - id: E03\n    label: Distinguish penetrating and blunt mechanisms\n    kind: principle\n    urgency_claim_ids: []\n    diagnostic_clues: []\n    immediate_actions:\n    - text: For isolated penetrating trauma WMS recommends against spinal immobilization.\n        With accompanying blunt trauma, assess the blunt mechanism and findings separately."
+        },
+        {
+          "id": "summary-scope",
+          "outcome": "contradicted",
+          "candidate_quote": "**Alignment during extrication.** During extrication, use nonrigid support to restore and maintain neutral alignment unless there is resistance, increased pain or a new or worsening neurologic deficit. [@wms-spine-2024-full]\n\n**Distinguish penetrating and blunt mechanisms.** For isolated penetrating trauma WMS recommends against spinal immobilization. With accompanying blunt trauma, assess the blunt mechanism and findings separately. [@wms-spine-2024-full]"
+        },
+        {
+          "id": "timed-baseline",
+          "outcome": "unresolved",
+          "candidate_quote": "Document the first neurologic findings and the time they were found while the team addresses immediate threats."
+        },
+        {
+          "id": "neurologic-history-exam",
+          "outcome": "unresolved",
+          "candidate_quote": "Ask about transient weakness, numbness or paresthesias as well as current symptoms. Compare sides and upper and lower limbs. Note spontaneous movement, strength and sensation that can be tested, spinal tenderness and abnormalities that predate the injury."
+        },
+        {
+          "id": "exam-reliability",
+          "outcome": "unresolved",
+          "candidate_quote": "Pain from a limb injury, intoxication, altered consciousness or the language barrier may limit the conclusions one can draw."
+        },
+        {
+          "id": "repeat-exam",
+          "outcome": "unresolved",
+          "candidate_quote": "Repeating the same examination after movement makes a change easier to recognize. [@wms-spine-2024-full]"
+        },
+        {
+          "id": "meaning-of-neutral",
+          "outcome": "contradicted",
+          "candidate_quote": "During extrication, use nonrigid support to restore and maintain neutral alignment unless there is resistance, increased pain or a new or worsening neurologic deficit. [@wms-spine-2024-full] Neutral means a tolerable alignment for the individual patient. Do not try to correct a chronically flexed spine against its resistance. For known ankylosing spondylitis with suspected injury, support the neck in a position of comfort. A rigid collar is contraindicated. [@wms-spine-2024-full]"
+        },
+        {
+          "id": "airway-access-staff",
+          "outcome": "unresolved",
+          "candidate_quote": "Consider lateral positioning for an unconscious patient, facial fractures or other threats to the airway. [@wms-spine-2024-full] A patient who is vomiting or losing airway tone needs an effective airway position, access for suction or ventilation as indicated, and enough personnel to maintain support during repositioning. [@wms-spine-2024-full]"
+        },
+        {
+          "id": "transfer-roles",
+          "outcome": "unresolved",
+          "candidate_quote": "Plan the transfer before lifting. One clinician controls the head as appropriate, calls the movement and checks that the receiving surface is ready."
+        },
+        {
+          "id": "transfer-recheck",
+          "outcome": "unresolved",
+          "candidate_quote": "Recheck breathing, circulation, pain and neurologic findings after positioning and when a new team takes over. [@wms-spine-2024-full]"
+        },
+        {
+          "id": "evacuation-report",
+          "outcome": "unresolved",
+          "candidate_quote": "Communicate whether a deficit was immediate, transient, persistent or newly observed during the carry. Include initial and current mental status, areas that could not be assessed, pain or resistance with positioning and the handling method the patient tolerated."
+        },
+        {
+          "id": "destination",
+          "outcome": "unresolved",
+          "candidate_quote": "Ask the receiving service where the patient can obtain definitive trauma and spine evaluation."
+        },
+        {
+          "id": "hypotension-search",
+          "outcome": "unresolved",
+          "candidate_quote": "Continue looking for blood loss and other injuries in a hypotensive trauma patient. [@wms-spine-2024-full] [@naemsp-spinal-cord-2025-compendium]"
+        },
+        {
+          "id": "trip-record",
+          "outcome": "unresolved",
+          "candidate_quote": "In the trip record, describe what protection the patient needed, how the team provided it and how the examination changed. The name of a device alone cannot convey those decisions. [@wms-spine-2024-full] [@naemsp-spinal-cord-2025-compendium]"
+        }
+      ]
+    }
+  },
+  {
+    "revision": "v4",
+    "request": "f1c9eb691d9de443161ed89cecf324e0508f1124e853a4c004eb206ef18e8442",
+    "manuscript_sha256": "434ebe946f62a5131efb0402a67da7d1f645d57299f3a1aa315584e4c7d6518e",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "1ad2987ee07ef2eccf3026f50164bd6deda143d26ae521629c078ece0606f24d",
+      "comparisons": 161,
+      "verdict": "pass_with_revisions",
+      "findings": [
+        {
+          "issue_id": "I01",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "S01 E01 immediate actions, lines 23–25 and S02 Life threats, line 218"
+        },
+        {
+          "issue_id": "I02",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "S03 Bleeding and breathing, lines 244–246, with S07 monitoring at line 354"
+        }
+      ]
+    },
+    "independent": {
+      "response_sha256": "feec082765db2350b6caafdda1fe8adc13d6c4d39d1010239e89c0866f005d94",
+      "comparisons": 117,
+      "open_instructions": [
+        {
+          "id": "card-penetration-overlap",
+          "outcome": "unresolved",
+          "candidate_quote": "**Wilderness Medical Society guidance.** Isolated penetration needs no spinal protection but may need further care. Assess concurrent blunt trauma. [@wms-spine-2024-figure3] [@wms-spine-2024-full]\n\n**Suspicious blunt injury.** With any neurologic deficit after blunt trauma, protect without immobilizing and arrange definitive spine evaluation. [@wms-spine-2024-full] Consider protection for severe injury or a significant distracting injury. [@wms-spine-2024-figure3] Altered mentation (Glasgow Coma Scale <15 or evidence of intoxication) or spinal pain or tenderness ≥7/10 also warrants consideration. [@wms-spine-2024-figure3] Voluntary flexion, extension or rotation short of 45° in any plane counts regardless of pain. Only the alert patient decides whether and how far to move. [@wms-spine-2024-figure3] [@wms-spine-2024-full]"
+        },
+        {
+          "id": "isolated-deficit",
+          "outcome": "unresolved",
+          "candidate_quote": "An isolated penetrating wound follows the WMS no-protection branch. Even nonrigid realignment is unnecessary. WMS strongly recommends against immobilization here on moderate-quality evidence. In the neck a device can obscure an expanding hematoma or interfere with airway access. A deficit still needs urgent evaluation. [@wms-spine-2024-figure3] [@wms-spine-2024-full]"
+        }
+      ]
+    }
+  },
+  {
+    "revision": "v5",
+    "request": "71afcfff52198eb63b58577efb16dc9c87757a1d024cbb5147b78aa0bf56f9c3",
+    "manuscript_sha256": "207050e651808c8f740f8d7707e2773083c652846b4f9eb059e41c7a19e7ff1e",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "1d2a8acd24ed16fd3e94bfb56c215b2271c02a6aaedc57465560fb861dc372f4",
+      "comparisons": 219,
+      "verdict": "pass",
+      "findings": []
+    },
+    "independent": {
+      "response_sha256": "a07cf1489d645e0962a39f085badbf559cebf99a0d0331b73fa0fe9d5de0d988",
+      "comparisons": 116,
+      "open_instructions": [
+        {
+          "id": "card-departure",
+          "outcome": "contradicted",
+          "candidate_quote": "**Life threats.** Ensure safety. Apply direct pressure to massive external bleeding first. For uncontrolled limb bleeding use a windlass tourniquet, leave it until definitive care and never loosen it to check bleeding. [@icar-medcom-multiple-trauma-2020-body] Open the airway immediately. Prefer jaw thrust. Consider a lateral position for airway threats, unconsciousness or facial fractures. Assist inadequate breathing and treat shock. [@wms-spine-2024-full] [@icar-medcom-multiple-trauma-2020-body] Major bleeding, shock, poor breathing, reduced alertness or new weakness, numbness or tingling, even brief — treat, seek advanced help and evacuate now to trauma care without awaiting contact or gear. [@icar-medcom-multiple-trauma-2020-body] [@wms-spine-2024-full] [@naemsp-spinal-cord-2025-compendium]"
+        }
+      ]
+    }
+  },
+  {
+    "revision": "v6",
+    "request": "01dcdffd6196e3a2fc6d7703c658a147168cdfa7affc0b34233d4365ba140bfc",
+    "manuscript_sha256": "1ad7b1ea75d55ecfe5ac6eebc5d032af6d9485848ad6ef56e7112a62594ffb6e",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "578b8727ad6737e470d5dc72a270b8755997a8153c496ad70c36b00d0fa4ba26",
+      "comparisons": 229,
+      "verdict": "pass_with_revisions",
+      "findings": [
+        {
+          "issue_id": "SPINE-01",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "S07, Keep treating through transport, L528, in conjunction with S05 L464 and the walkout option in S01 and S02"
+        }
+      ]
+    },
+    "independent": {
+      "response_sha256": "f61db36ae1d3250549d40e8c5c7a25eee2176c38506f2b19df1ff5e39c1db01f",
+      "comparisons": 138,
+      "open_instructions": []
+    }
+  },
+  {
+    "revision": "v7",
+    "request": "5b97153d06afcd382a0017742ce064fdfc9d958850717fe1ca772a132bbf1906",
+    "manuscript_sha256": "5248c439d5302eb3159c1ee629f298ecc6cf02fdec7fed1366c5a4a108cd4a92",
+    "published_version": true,
+    "primary": {
+      "response_sha256": "5290683c342a75ac186de3f14bde8b0e0f514f119a06bbbd836a9b04230e2439",
+      "comparisons": 255,
+      "verdict": "pass",
+      "findings": []
+    },
+    "independent": {
+      "response_sha256": "bb5ec051d935b6c786483a6cf55d8a42b2c739e42134521bd15d79afdec4e196",
+      "comparisons": 156,
+      "open_instructions": []
+    }
+  }
+]

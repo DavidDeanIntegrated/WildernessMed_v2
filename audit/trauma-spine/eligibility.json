@@ -1,0 +1,13 @@
+{
+  "topic_id": "trauma-spine",
+  "accepted": true,
+  "blockers": [],
+  "advisories": [
+    "[coverage_contract:not_applicable] the curriculum declares no mechanism contract for this topic, so no mechanistic coverage was promised",
+    "[numeric:manual_review] 110 mmHg",
+    "[numeric:manual_review] 8 years",
+    "[numeric:manual_review] 88S"
+  ],
+  "not_evaluated": [],
+  "derived_dimension_resolutions": []
+}

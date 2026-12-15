@@ -1,0 +1,21 @@
+{
+  "cost_usd": 0,
+  "criteria_evaluation": null,
+  "critical_errors": [],
+  "deterministic_overrides": [],
+  "guideline_currency_verified": true,
+  "issues": [],
+  "major_errors": [],
+  "minor_errors": [],
+  "model": "session reviewer",
+  "numeric_claims_verified": true,
+  "provider": "codex-session",
+  "publication_allowed": false,
+  "references_verified": true,
+  "request": "5b97153d06afcd382a0017742ce064fdfc9d958850717fe1ca772a132bbf1906",
+  "response_sha256": "5290683c342a75ac186de3f14bde8b0e0f514f119a06bbbd836a9b04230e2439",
+  "reviewer": "6b2b9e1c21744d98902f32372c4d4a3f",
+  "topic_id": "trauma-spine",
+  "verdict": "pass",
+  "verification_matrix": null
+}
