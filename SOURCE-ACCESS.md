@@ -9,6 +9,14 @@
 | Dengue | [CDC pocket guide](https://www.cdc.gov/dengue/media/pdfs/2024/05/20240521_342849-B_PRESS_READY_PocketGuideDCMC_UPDATE.pdf#page=5). Visually checked the inpatient flowchart and footnotes on pp. 5–6. The extracted text loses the order of the arrows. |
 | Mushroom poisoning | [CDC report on the 2025–2026 Northern California outbreak](https://www.cdc.gov/mmwr/volumes/75/wr/mm7520a2.htm) and [acetylcysteine injection prescribing information](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=472f158a-5ab9-4308-8e49-1116e6ea3d39). Keep descriptive outbreak observations separate from labeled indications and comparative treatment evidence. |
 
+## Additional December 15 checks
+
+- The [2015 IDSA erratum](https://doi.org/10.1093/cid/civ113) corrects the white-cell count in Figure 1 and four antimicrobial entries in Tables 2, 4 and 5. The private record links all five changes to the original publication. Separate US vial labels are available to check formulations and preparation. They cannot establish what an expedition actually carries.
+- Checked the comparison signs in the [WMS wound management guideline](https://doi.org/10.1016/j.wem.2014.08.015), p. S129, directly against the printed evacuation list. The text extraction lost mathematical symbols.
+- Recorded the Yes and No branches in the [Royal Children’s Hospital eye infection flowchart](https://www.rch.org.au/clinicalguide/guideline_index/Periorbital_and_orbital_cellulitis/), July 2026. The HTML article omitted the contents of this image from the extracted text.
+- Checked the [2025 AHA choking algorithms](https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/algorithms). The private collection includes the accessible infant PDF and selected passages from the adult and child versions. Also retrieved [ANZCOR Guideline 8](https://www.anzcor.org/home/basic-life-support/guideline-8-cardiopulmonary-resuscitation-cpr).
+- Reviewed the [ASRA local anesthetic systemic toxicity checklist](https://asra.com/docs/default-source/guidelines-articles/local-anesthetic-systemic-toxicity-rgb.pdf) visually. Added the [EASD and ISPAD automated insulin delivery position statement](https://pmc.ncbi.nlm.nih.gov/articles/PMC11732933/) and a visual index of the inpatient pathways in the [CDC dengue pocket guide](https://www.cdc.gov/dengue/hcp/pocketguide/).
+
 ## December 12, 2026
 
 The [WMS guideline index](https://wms.org/WMS/WMS/Research/WEM/CPG.aspx) lists the two guideline editions that were missing from the private collection. Both publisher PDFs and the eye supplement are now available for independent review. Neither remains an outstanding request. The private copies stay outside this repository. A complete local copy still requires checking which passages the reviewers received.
