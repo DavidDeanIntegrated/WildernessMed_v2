@@ -6,6 +6,7 @@ from pathlib import Path
 
 from wmed.config import load_config
 from wmed.curriculum.coverage import check_coverage, load_contracts
+from wmed.curriculum.loader import load_curriculum
 from wmed.ioutil import atomic_write_text
 from wmed.models.evidence import EvidencePacket
 from wmed.models.run import VerificationRecord
@@ -15,7 +16,8 @@ from wmed.publication.numeric import check_numeric_preservation
 from wmed.publication.semantics import check_semantic_preservation
 from wmed.publication.strict_gate import load_policy, strict_gate_reasons
 from wmed.review.instruction_check import physician_questions
-from wmed.review.local import FILES, check_packet_corpus, finish, paired_review_holds, read_bundle
+from wmed.review.local import (FILES, check_curriculum_identity, check_packet_corpus, finish,
+                               paired_review_holds, read_bundle)
 from wmed.verification.acceptance import evaluate
 from wmed.verification.binding import binding_digest, resolve_binding
 from wmed.verification.units import contract_units
@@ -28,6 +30,7 @@ def encoded(data):
 
 def eligibility(paths, topic, draft, packet_bytes, record, binding_file):
     fm, body = split_frontmatter(draft)
+    check_curriculum_identity(load_curriculum(paths), topic, fm)
     packet = EvidencePacket.model_validate_json(packet_bytes)
     _, problems = accept_clinical_summary(fm.get('clinical_summary'), packet, body)
     if problems:

@@ -11,7 +11,7 @@ from tempfile import TemporaryDirectory
 
 from wmed.config import load_config
 from wmed.curriculum.coverage import MechanismContract, load_contracts
-from wmed.curriculum.loader import load_curriculum
+from wmed.curriculum.loader import Curriculum, load_curriculum
 from wmed.curriculum.plans import generate_plan, load_plan, scope_block
 from wmed.evidence.corpus_assembly import relevant_corpus
 from wmed.models.evidence import EvidencePacket, validate_packet
@@ -83,16 +83,26 @@ def check_packet_corpus(packet, corpus):
         raise ValueError("Evidence packet: " + " | ".join(problems))
 
 
+def check_curriculum_identity(curr: Curriculum, topic: str, fm: dict | None) -> None:
+    """Reject misfiled chapters before requesting readings or exporting a release."""
+    if topic not in curr.topics:
+        raise ValueError("Unknown curriculum topic")
+    if not fm or fm.get("id") != topic:
+        raise ValueError(f"Candidate frontmatter must identify {topic}")
+    expected = curr.topics[topic].domain
+    if fm.get("domain") != expected:
+        raise ValueError(f"{topic}: expected curriculum domain {expected!r}, got {fm.get('domain')!r}")
+
+
 def prepare(paths, args):
     curr = load_curriculum(paths)
-    if args.topic not in curr.topics:
-        raise ValueError("Unknown curriculum topic")
     candidate = args.candidate.read_bytes()
     packet_bytes = args.packet.read_bytes()
     draft = candidate.decode()
     fm, body = split_frontmatter(draft)
+    check_curriculum_identity(curr, args.topic, fm)
     packet = EvidencePacket.model_validate_json(packet_bytes)
-    if not fm or fm.get("id") != args.topic or packet.topic_id != args.topic:
+    if packet.topic_id != args.topic:
         raise ValueError("Candidate frontmatter and packet must identify the requested topic")
     from wmed.writing.writer import accept_clinical_summary, draft_citations
     from wmed.publication.semantics import check_semantic_preservation

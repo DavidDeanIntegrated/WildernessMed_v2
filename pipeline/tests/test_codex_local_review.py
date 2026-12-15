@@ -2,7 +2,9 @@ import json
 
 import pytest
 
-from wmed.review.local import digest, encode, finish, store, worksheet
+from wmed.curriculum.loader import Curriculum
+from wmed.models.topic import Topic
+from wmed.review.local import check_curriculum_identity, digest, encode, finish, store, worksheet
 from wmed.safety import EngineeringOfflineViolation, require_external_call_allowed
 from wmed.verification.verifier import verifier_schema
 
@@ -266,3 +268,15 @@ def test_release_requires_complete_empty_lists_even_if_verdict_passes():
     assert paired_review_holds(dict(clear, open_challenges=["S03"], open_instruction_ids=["H09"])) == [
         "open chapter challenges S03", "open instruction checks H09"
     ]
+
+
+def test_curriculum_identity_requires_current_domain():
+    topic = Topic(id="tox-plants", domain="plants", title="Toxic Plants")
+    curr = Curriculum(topics={topic.id: topic})
+    valid = {"id": topic.id, "domain": "plants"}
+    check_curriculum_identity(curr, topic.id, valid)
+    for fm in (None, {"id": topic.id}, dict(valid, id="other"), dict(valid, domain="envenomation")):
+        with pytest.raises(ValueError):
+            check_curriculum_identity(curr, topic.id, fm)
+    with pytest.raises(ValueError, match="Unknown curriculum topic"):
+        check_curriculum_identity(curr, "other", valid)
