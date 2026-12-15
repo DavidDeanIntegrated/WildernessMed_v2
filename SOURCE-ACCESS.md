@@ -17,6 +17,12 @@
 - Checked the [2025 AHA choking algorithms](https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/algorithms). The private collection includes the accessible infant PDF and selected passages from the adult and child versions. Also retrieved [ANZCOR Guideline 8](https://www.anzcor.org/home/basic-life-support/guideline-8-cardiopulmonary-resuscitation-cpr).
 - Reviewed the [ASRA local anesthetic systemic toxicity checklist](https://asra.com/docs/default-source/guidelines-articles/local-anesthetic-systemic-toxicity-rgb.pdf) visually. Added the [EASD and ISPAD automated insulin delivery position statement](https://pmc.ncbi.nlm.nih.gov/articles/PMC11732933/) and a visual index of the inpatient pathways in the [CDC dengue pocket guide](https://www.cdc.gov/dengue/hcp/pocketguide/).
 
+### Corrections identified during independent review
+
+The [CDC dengue guide](https://www.cdc.gov/dengue/media/pdfs/2024/05/20240521_342849-B_PRESS_READY_PocketGuideDCMC_UPDATE.pdf#page=4) needs special care. On a second, enlarged visual inspection, the last Group B2 box on p. 4 and the Group C reduction box on p. 5 print mass units for crystalloid where surrounding steps use volume. The revised private index preserves those units and flags both entries for resolution. On p. 6 the saline precaution is an explicit avoidance instruction. A first transcription had mistakenly treated it as a parenthetical concern. That transcription is superseded. The source does not specify the sample type for the stated level.
+
+The [IDSA erratum](https://doi.org/10.1093/cid/civ113) names a clindamycin correction in Table 5 without giving a route. Neither clindamycin entry in the [available 2014 bite table](https://www.idsociety.org/globalassets/idsa/practice-guidelines/practice-guidelines-for-the-diagnosis-and-management-of-skin-and-soft-tissue-infections-2014-update-by-the-infectious-diseases-society-of-america.pdf#page=25) matches the error it describes. A publisher clarification identifying the intended entry and route would be useful.
+
 ## December 12, 2026
 
 The [WMS guideline index](https://wms.org/WMS/WMS/Research/WEM/CPG.aspx) lists the two guideline editions that were missing from the private collection. Both publisher PDFs and the eye supplement are now available for independent review. Neither remains an outstanding request. The private copies stay outside this repository. A complete local copy still requires checking which passages the reviewers received.
