@@ -29,6 +29,10 @@ Use Python 3.12 or later. Create a venv with `python3.12 -m venv .venv`, then in
 
 For a private revision with separate `primary/` and `independent/` directories, run `.venv/bin/python scripts/read_with_codex.py runs/REVISION/vN/primary` and repeat with the independent directory. Each invocation uses a fresh Codex CLI session with ChatGPT sign-in and gives it only the files for that role. The script validates the returned response against the original handoff and keeps the attempt in the private revision directory. Continue with the paired `finish` and edition checks above.
 
+## Physician reading list
+
+Run `.venv/bin/python scripts/corpus_status.py --reading-list` to refresh `runs/Physician reading list.md`. This local file links each public chapter and its decision notes where available. A private preview appears only if it belongs to the current request. The inventory checks that the acceptance receipt belongs to the same reading and that no open comparisons remain. Staging still reruns the full release checks.
+
 ## Build and test
 
 From the root, run `.venv/bin/python -m pytest -q pipeline/tests` and `.venv/bin/python scripts/check_editions.py`. In `site/`, run `npm ci` once, then `npm run build`. GitHub Pages serves the prebuilt `docs/` directory. Editing a public manuscript invalidates its stored review identity.
