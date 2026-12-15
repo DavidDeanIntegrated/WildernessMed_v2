@@ -1100,6 +1100,230 @@
       }
     ]
   },
+  "tox-mushrooms": {
+    "status": "needs_physician_review",
+    "manuscript_sha256": "2da3d3a44d04df5aee62c5756aef46ef396cdf02799c36403601575ae97bdb25",
+    "request": "67953ca24a9680421442fbc9e72d0e4aee419a3ba7e5ddbf175154bd856ea0d1",
+    "reading": "a97f12575776a69cbab69ae83b1cc20a429abfc210ccb400934fd8437fe67a7b",
+    "packet_sha256": "6713c715b3f0db694e18fe04176fee08ab0f2a9603c415610f265e7b71511b4e",
+    "comparisons_sha256": "51561841fbb1d98458ba7e9b04a8db6e87a953f02309d1af4287866ebaf914e5",
+    "eligibility_sha256": "99de86d4db44477ae9588e191b322694dd2c17fd2dba9dcb074c86e3fadc4d9f",
+    "whole_chapter_comparisons": 243,
+    "independent_comparisons": 140,
+    "workflow": "codex-clinical-review-v3",
+    "physician_questions": [
+      {
+        "question": "How should additional fluid be titrated if urine output remains low after circulation improves?",
+        "decision_owner": "Receiving physician with the transport clinician",
+        "interim_action_quote": "Scant urine despite restored perfusion warrants urgent evaluation for kidney injury."
+      },
+      {
+        "question": "What quantity should be used for this child and the product actually available?",
+        "decision_owner": "Treating clinician using the pediatric service protocol with poison-center support",
+        "interim_action_quote": "A companion can offer oral glucose to a fully alert child who swallows safely while another rescuer seeks advice."
+      },
+      {
+        "question": "When can enteral intake resume after correction in this fasting patient?",
+        "decision_owner": "Treating clinician and on-call toxicologist",
+        "interim_action_quote": "Arrange prompt IV correction and monitoring while the clinician and toxicologist address the restriction."
+      },
+      {
+        "question": "Which reachable facility can stabilize the patient without avoidable delay to transplant care?",
+        "decision_owner": "Rescue medical lead in coordination with the receiving team",
+        "interim_action_quote": "Continue monitoring and treatment on each leg."
+      },
+      {
+        "question": "How frequently should this patient’s testing be repeated given evolving function and treatment?",
+        "decision_owner": "Receiving physician and toxicologist",
+        "interim_action_quote": "Through apparent recovery, keep following glucose, creatinine, aminotransferases and INR."
+      },
+      {
+        "question": "Does this isolated severe symptom warrant atropine after considering other causes?",
+        "decision_owner": "Treating clinician and toxicologist",
+        "interim_action_quote": "Activate rescue for severe pain."
+      },
+      {
+        "question": "If neurologic toxicity persists after initial treatment, what further therapy is appropriate within the daily limit?",
+        "decision_owner": "Treating clinician and toxicologist with pharmacy support",
+        "interim_action_quote": "If symptoms persist, maintain emergency support while the clinician and toxicologist reassess the diagnosis and further treatment."
+      },
+      {
+        "question": "At the boundary or with an uncertain meal time, is a single dose still appropriate?",
+        "decision_owner": "Treating clinician and on-call toxicologist",
+        "interim_action_quote": "The treating clinician and toxicologist decide whether to give charcoal while observation and supportive care continue."
+      },
+      {
+        "question": "During the Ontario window with established GI losses, is there sufficient expected benefit and tolerance for initial charcoal?",
+        "decision_owner": "Treating clinician with the consulting toxicologist",
+        "interim_action_quote": "Continue replacing losses."
+      },
+      {
+        "question": "When may intake resume if enzymes have remained normal throughout observation?",
+        "decision_owner": "On-call toxicologist and attending physician",
+        "interim_action_quote": "Ontario advises fasting after single-dose charcoal until liver enzymes normalize, with the on-call toxicologist involved in resuming intake."
+      },
+      {
+        "question": "How should the advisory window be applied with late presentation or an uncertain ingestion time?",
+        "decision_owner": "Hospital toxicologist and treating physician",
+        "interim_action_quote": "At the boundary or later, still discuss eligibility with toxicology while care proceeds."
+      },
+      {
+        "question": "Which formulation, preparation, monitoring and stopping instructions apply under the access pathway available today?",
+        "decision_owner": "Hospital toxicologist and receiving pharmacist",
+        "interim_action_quote": "Have the receiving pharmacy verify the process and supply in real time."
+      },
+      {
+        "question": "How should the team dose at extreme weight and when should it stop if no injury develops?",
+        "decision_owner": "Treating physician with toxicology and pharmacy",
+        "interim_action_quote": "Continue supportive care while the team decides how to dose at extreme weights and when to stop if no liver injury appears."
+      },
+      {
+        "question": "After treatment and complete resolution, does expected benefit justify cautious restart in this patient?",
+        "decision_owner": "Treating physician with toxicology support",
+        "interim_action_quote": "For milder hypersensitivity, temporarily interrupt the infusion, give an antihistamine or both according to severity."
+      },
+      {
+        "question": "Which ingestion time should anchor repeat testing when several meals are plausible?",
+        "decision_owner": "Treating physician and toxicologist",
+        "interim_action_quote": "If several meal times are plausible, the treating physician and toxicologist should settle the testing window while observation continues."
+      },
+      {
+        "question": "When and where should renal studies be repeated given the suspected species and realistic access to care?",
+        "decision_owner": "Receiving physician and toxicologist",
+        "interim_action_quote": "If follow-up is impractical, settle the observation setting before discharge."
+      },
+      {
+        "question": "Does current renal failure warrant dialysis now or continued monitored support?",
+        "decision_owner": "Receiving renal team",
+        "interim_action_quote": "With evolving renal failure, arrange access to renal care and possible dialysis during stabilization."
+      },
+      {
+        "decision_owner": "Receiving physician with the transport clinician",
+        "interim_action_quote": "Scant urine despite restored perfusion warrants urgent evaluation for kidney injury.",
+        "question": "How should further fluid be adjusted if perfusion improves but oliguria persists?"
+      },
+      {
+        "decision_owner": "Treating physician",
+        "interim_action_quote": "If the risk is present or unclear, continue fluid and electrolyte care and ask the treating physician about antiemetic choice.",
+        "question": "Which antiemetic, if any, is appropriate with uncertain QT risk?"
+      },
+      {
+        "decision_owner": "Responding pediatric clinician or poison center clinician",
+        "interim_action_quote": "A companion can offer oral glucose to a fully alert child who swallows safely while another rescuer seeks advice.",
+        "question": "What amount is appropriate for this child and available preparation?"
+      },
+      {
+        "decision_owner": "Treating clinician and on-call toxicologist",
+        "interim_action_quote": "Arrange prompt IV correction and monitoring while the clinician and toxicologist address the restriction.",
+        "question": "How should glucose be corrected and intake managed during required fasting?"
+      },
+      {
+        "decision_owner": "Rescue medical lead and receiving physician",
+        "interim_action_quote": "When direct transfer is unsafe or unavailable, arrange stabilization at a reachable facility while the rescue service and receiving team coordinate onward transfer.",
+        "question": "Which reachable facility and transport sequence can safely deliver definitive care?"
+      },
+      {
+        "decision_owner": "Hospital toxicologist and pharmacist",
+        "interim_action_quote": "Continue resuscitation and transfer while they check.",
+        "question": "Can the receiving hospital obtain an appropriate product in time for this patient?"
+      },
+      {
+        "decision_owner": "Receiving physician and toxicologist",
+        "interim_action_quote": "Through apparent recovery, keep following glucose, creatinine, aminotransferases and INR.",
+        "question": "How often should serial organ function and glucose be checked outside a specified treatment schedule?"
+      },
+      {
+        "decision_owner": "Treating clinician and toxicologist",
+        "interim_action_quote": "Activate rescue for severe pain.",
+        "question": "Does this patient’s isolated severe cramping justify atropine after assessment for competing causes?"
+      },
+      {
+        "decision_owner": "Transport clinician and consulting toxicologist",
+        "interim_action_quote": "If symptoms persist, escalate support and review the diagnosis and further dosing with toxicology.",
+        "question": "Is further atropine indicated for persistent signs under the local protocol?"
+      },
+      {
+        "decision_owner": "Treating clinician and consulting toxicologist",
+        "interim_action_quote": "Assess airway safety and contraindications before considering charcoal. Discuss tolerance, dose and timing with toxicology.",
+        "question": "Is charcoal appropriate for this exposure, and what route and schedule are safe?"
+      },
+      {
+        "decision_owner": "Treating clinician and toxicologist with pharmacy support",
+        "interim_action_quote": "If symptoms persist, maintain emergency support while the clinician and toxicologist reassess the diagnosis and further treatment.",
+        "question": "How should persistent neurologic symptoms be treated after prior pyridoxine, especially in a child?"
+      },
+      {
+        "decision_owner": "Treating clinician and on-call toxicologist",
+        "interim_action_quote": "The treating clinician and toxicologist decide whether to give charcoal while observation and supportive care continue.",
+        "question": "Should single-dose charcoal be given at the endpoint or across an uncertain ingestion window?"
+      },
+      {
+        "decision_owner": "Treating clinician and clinical toxicologist",
+        "interim_action_quote": "Continue replacing losses.",
+        "question": "Does possible benefit outweigh poor tolerance and airway risk within Ontario’s window despite substantial GI illness?"
+      },
+      {
+        "decision_owner": "Treating clinician with the on-call toxicologist",
+        "interim_action_quote": "If eligibility, dose or route is uncertain, defer charcoal while supporting the airway, replacing losses and arranging transfer.",
+        "question": "Can charcoal be delivered safely under the applicable protocol?"
+      },
+      {
+        "decision_owner": "On-call toxicologist with the attending physician",
+        "interim_action_quote": "Ontario advises fasting after single-dose charcoal until liver enzymes normalize, with the on-call toxicologist involved in resuming intake.",
+        "question": "When can intake resume if enzymes have remained normal after charcoal?"
+      },
+      {
+        "decision_owner": "Treating clinician and on-call toxicologist",
+        "interim_action_quote": "If the patient is fasting, clarify any enteral therapy with the treating clinician and toxicologist before proceeding.",
+        "question": "Can this fasting patient receive the proposed enteral treatment?"
+      },
+      {
+        "decision_owner": "Hospital toxicologist and treating physician",
+        "interim_action_quote": "At the boundary or later, still discuss eligibility with toxicology while care proceeds.",
+        "question": "Is investigational IV silibinin appropriate at or beyond the stated window?"
+      },
+      {
+        "decision_owner": "Receiving pharmacist and hospital toxicologist",
+        "interim_action_quote": "Continue resuscitation and transfer while they check.",
+        "question": "What access procedure and supply are available to this hospital now?"
+      },
+      {
+        "decision_owner": "Hospital toxicologist and pharmacist under the applicable access protocol",
+        "interim_action_quote": "Continue resuscitation and transfer while they check.",
+        "question": "Which formulation, initial rate, preparation, monitoring and stopping plan apply to the available product?"
+      },
+      {
+        "decision_owner": "Treating physician and toxicologist",
+        "interim_action_quote": "Continue supportive care while the treating physician and toxicologist consider alternatives.",
+        "question": "Is a tolerable and appropriate oral alternative available if IV product cannot be obtained?"
+      },
+      {
+        "decision_owner": "Treating physician with toxicology and pharmacy",
+        "interim_action_quote": "Continue supportive care while the team decides how to dose at extreme weights and when to stop if no liver injury appears.",
+        "question": "How should off-label NAC be dosed at extreme weight, and when can it stop if liver injury never appears?"
+      },
+      {
+        "decision_owner": "Treating physician and toxicologist",
+        "interim_action_quote": "If several meal times are plausible, the treating physician and toxicologist should settle the testing window while observation continues.",
+        "question": "Which exposure time and repeat testing window are reliable enough for this patient’s clearance assessment?"
+      },
+      {
+        "decision_owner": "Treating clinician and consulting poison center",
+        "interim_action_quote": "If those capabilities are lacking, arrange transfer while continuing treatment.",
+        "question": "Which facility can provide adequate observation and escalation for a stable patient with a different suspected hepatotoxin?"
+      },
+      {
+        "decision_owner": "Receiving physician and toxicologist",
+        "interim_action_quote": "If follow-up is impractical, settle the observation setting before discharge.",
+        "question": "Where and when should renal function be rechecked, and is discharge safe if follow-up is inaccessible?"
+      },
+      {
+        "decision_owner": "Receiving renal team",
+        "interim_action_quote": "With evolving renal failure, arrange access to renal care and possible dialysis during stabilization.",
+        "question": "When does this patient require renal replacement therapy?"
+      }
+    ]
+  },
   "tox-pit-viper": {
     "status": "original_publication",
     "manuscript_sha256": "caf728d704e66cfae12b3952c604b5e156de2f3fcd7d16b349c4159a7c4f5bff",

@@ -1,0 +1,27 @@
+{
+  "topic_id": "tox-mushrooms",
+  "accepted": true,
+  "blockers": [],
+  "advisories": [
+    "[semantic:modality_escalated] N12",
+    "[semantic:modality_escalated] N56",
+    "[semantic:modality_escalated] F123",
+    "[coverage_contract:not_applicable] the curriculum declares no mechanism contract for this topic, so no mechanistic coverage was promised",
+    "[numeric:manual_review] 5 hours",
+    "[numeric:manual_review] 18–36 hours",
+    "[numeric:manual_review] 12–36 hours",
+    "[numeric:manual_review] 2–6 days",
+    "[numeric:manual_review] 20 g",
+    "[numeric:manual_review] 20 g",
+    "[numeric:manual_review] 15–30 minutes",
+    "[numeric:manual_review] 1 g/kg",
+    "[numeric:manual_review] 25 g",
+    "[numeric:manual_review] 12 hours",
+    "[numeric:manual_review] 0.5 g/kg per dose",
+    "[numeric:manual_review] 10 g",
+    "[numeric:manual_review] 4 hours",
+    "[numeric:manual_review] 5–10 minutes"
+  ],
+  "not_evaluated": [],
+  "derived_dimension_resolutions": []
+}

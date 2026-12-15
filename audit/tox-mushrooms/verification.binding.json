@@ -1,0 +1,15 @@
+{
+  "binding_kind": "direct_evaluation",
+  "candidate_bytes_sha256": "2da3d3a44d04df5aee62c5756aef46ef396cdf02799c36403601575ae97bdb25",
+  "candidate_identity_sha256": "9cc4146665d801c8d91fac8f34527d8bffc5a487f7fe1a1214d9bd91e3ebc15f",
+  "evaluation_input_sha256": "17057eb745b6730c313be6c5ecbe2ad5797dcd9d53ce37482192f9a65a94305e",
+  "evaluation_run": "codex-local/67953ca24a9680421442fbc9e72d0e4aee419a3ba7e5ddbf175154bd856ea0d1/44fe1ab189a18f28a5d4060b98565d518ddf9963a70270432370b19f7f9dd78d/074ad92d5053d48189e52ca84a3405cb1c040fc171d313dc394f4676e575ff67",
+  "evidence_packet_sha256": "6713c715b3f0db694e18fe04176fee08ab0f2a9603c415610f265e7b71511b4e",
+  "record": "verification pair binding",
+  "schema_version": 2,
+  "source_binding_sha256": null,
+  "source_verification_sha256": null,
+  "topic_id": "tox-mushrooms",
+  "verification_context_id": null,
+  "verification_sha256": "dc5d57804b66ced2608355260b4f1991b62314c48cd1e51d64da752ad852b203"
+}

@@ -1,0 +1,21 @@
+{
+  "cost_usd": 0,
+  "criteria_evaluation": null,
+  "critical_errors": [],
+  "deterministic_overrides": [],
+  "guideline_currency_verified": true,
+  "issues": [],
+  "major_errors": [],
+  "minor_errors": [],
+  "model": "session reviewer",
+  "numeric_claims_verified": true,
+  "provider": "codex-session",
+  "publication_allowed": false,
+  "references_verified": true,
+  "request": "67953ca24a9680421442fbc9e72d0e4aee419a3ba7e5ddbf175154bd856ea0d1",
+  "response_sha256": "44fe1ab189a18f28a5d4060b98565d518ddf9963a70270432370b19f7f9dd78d",
+  "reviewer": "b3c49f519e914514a16dcc9c6e0b5844",
+  "topic_id": "tox-mushrooms",
+  "verdict": "pass",
+  "verification_matrix": null
+}

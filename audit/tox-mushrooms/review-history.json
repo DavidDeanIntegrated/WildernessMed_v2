@@ -1,0 +1,417 @@
+[
+  {
+    "revision": "v1",
+    "request": "6295e1d8646481bd060ef321a0bd60fdaaf15a57514aaa1a8dd1c3391ed3270f",
+    "manuscript_sha256": "479dc9488320c24a2e3b5baf32fcd0fe94c1d2a921c529b5367a6581c544429c",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "c81b6a76b1b49a527a35ace0ac14b3ac7e47871aa3f2bba1711db038fb213a49",
+      "comparisons": 47,
+      "verdict": "pass_with_revisions",
+      "findings": [
+        {
+          "issue_id": "I01",
+          "severity": "major",
+          "finding_class": "citation_misattribution",
+          "location": "Receiving care for possible amatoxin poisoning / Initial laboratory studies"
+        },
+        {
+          "issue_id": "I02",
+          "severity": "major",
+          "finding_class": "citation_misattribution",
+          "location": "Time to onset changes concern / Early syndromes"
+        },
+        {
+          "issue_id": "I03",
+          "severity": "major",
+          "finding_class": "omitted_contraindication",
+          "location": "Time to onset changes concern / Early renal toxicity exception"
+        },
+        {
+          "issue_id": "I04",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "Time to onset changes concern / CHOP and Ontario actions"
+        },
+        {
+          "issue_id": "I05",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "Receiving care for possible amatoxin poisoning / CHOP hepatic synthetic dysfunction"
+        },
+        {
+          "issue_id": "I06",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "Receiving care for possible amatoxin poisoning / Poison-center contact"
+        },
+        {
+          "issue_id": "I07",
+          "severity": "major",
+          "finding_class": "citation_misattribution",
+          "location": "Receiving care for possible amatoxin poisoning / Delayed renal presentation"
+        },
+        {
+          "issue_id": "I08",
+          "severity": "major",
+          "finding_class": "epistemic_overstatement",
+          "location": "References / Evidence packet source classification for Merck"
+        }
+      ]
+    },
+    "independent": {
+      "response_sha256": "41f4fa21f6e90d5a9ddb2c550091bfff609d810ebc0cdfb0444dbfac019d935f",
+      "comparisons": 24,
+      "open_instructions": [
+        {
+          "id": "R05",
+          "outcome": "contradicted",
+          "candidate_quote": "Obtain the remaining food or photographs if available without delaying consultation or transport. CHOP describes photographs from above, below and the side, together with collection location and date, for poison-center-assisted identification. Treatment can proceed without a specimen. A photograph of what is still growing near camp does not establish every mushroom in a mixed meal. [@chop-hepatotoxic-mushrooms] [@poisoncontrol-mushroom-warning]"
+        },
+        {
+          "id": "R06",
+          "outcome": "unresolved",
+          "candidate_quote": "Early vomiting and cramping commonly accompany gastrointestinal irritants. Other early presentations include altered perception or agitation, or a cholinergic pattern with sweating, salivation, small pupils and a slow heart rate. Delayed illness raises concern for more consequential exposures. Hepatotoxic mushrooms are one possibility; some other species cause predominantly renal injury, and selected syndromes can include hypoglycemia or seizures. The onset pattern helps the poison service choose monitoring and treatment."
+        },
+        {
+          "id": "R10",
+          "outcome": "contradicted",
+          "candidate_quote": "The Philadelphia cutoff concerns onset of new vomiting and also the persistence or worsening of significant gastrointestinal illness. Ontario describes a characteristic delayed onset and additional laboratory or identification clues. A patient who vomited early and is still losing large volumes later can meet the Philadelphia criterion. A patient who is still well with a specimen believed to be hepatotoxic merits assessment under both pathways. Neither protocol establishes a safe time before which the field team should withhold consultation. [@chop-hepatotoxic-mushrooms] [@ontario-amatoxin]"
+        },
+        {
+          "id": "R11",
+          "outcome": "contradicted",
+          "candidate_quote": "Call a poison center promptly for suspected wild mushroom ingestion. Expert identification can inform advice. Do not wait for symptoms or a photograph before seeking help. [@poisoncontrol-mushroom-warning] Activate emergency services immediately for collapse, seizure, trouble breathing or inability to awaken following suspected poisoning. Do not induce vomiting. [@poisoncontrol-first-aid]"
+        },
+        {
+          "id": "R17",
+          "outcome": "contradicted",
+          "candidate_quote": "CHOP advises involvement of an experienced hepatologist at a transplant-capable facility for evidence of impaired hepatic synthetic function. Discuss transfer early enough for the patient to reach an appropriate service. [@chop-hepatotoxic-mushrooms]"
+        },
+        {
+          "id": "R22",
+          "outcome": "unresolved",
+          "candidate_quote": "Some renal syndromes present later; a toxicologist can direct follow-up to the exposure actually suspected."
+        }
+      ]
+    }
+  },
+  {
+    "revision": "v2",
+    "request": "6503ee63ca66cbf0b4db18d770490274f6f68b824fc7f6f2563ca93f6736caef",
+    "manuscript_sha256": "e3d1a1fe4f13e9668b8bb04bef8c3f08ff646e99ce48e50377506c43866c88a4",
+    "published_version": false,
+    "primary": null,
+    "independent": null
+  },
+  {
+    "revision": "v3",
+    "request": "b2709e0832fa298ead742fec74a1c1bb712a1edd925ec4dd61ee7776b50f668d",
+    "manuscript_sha256": "e3d1a1fe4f13e9668b8bb04bef8c3f08ff646e99ce48e50377506c43866c88a4",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "2a44272bf374d836775b57bdb3c09b8dc84eb7d6f31b4db70e2525e7b6c62c40",
+      "comparisons": 93,
+      "verdict": "pass_with_revisions",
+      "findings": [
+        {
+          "issue_id": "M01",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "S01 E01–E02 and S02 first two entries"
+        },
+        {
+          "issue_id": "M02",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "S05 webPOISONCONTROL eligibility"
+        },
+        {
+          "issue_id": "M03",
+          "severity": "major",
+          "finding_class": "missing_contract_concept",
+          "location": "S03–S04 exposure history, agents and recognition"
+        },
+        {
+          "issue_id": "M04",
+          "severity": "major",
+          "finding_class": "missing_contract_concept",
+          "location": "S04 recognition and S05–S06 treatment implications"
+        },
+        {
+          "issue_id": "M05",
+          "severity": "major",
+          "finding_class": "missing_contract_concept",
+          "location": "S04 glucose and seizures and S05–S06 treatment implications"
+        },
+        {
+          "issue_id": "M06",
+          "severity": "major",
+          "finding_class": "missing_contract_concept",
+          "location": "S04, S06 delayed renal injury and follow-up"
+        },
+        {
+          "issue_id": "M07",
+          "severity": "major",
+          "finding_class": "missing_contract_concept",
+          "location": "S04 delayed systemic syndromes"
+        },
+        {
+          "issue_id": "M08",
+          "severity": "major",
+          "finding_class": "evidence_inadequate",
+          "location": "Packet recommendation status, S01 evidence horizon and S08 sources"
+        }
+      ]
+    },
+    "independent": {
+      "response_sha256": "e48544f62f6b5f6620b06759fad6eda27f02e9162dffdcbedb0251fd1b8c6fcd",
+      "comparisons": 56,
+      "open_instructions": [
+        {
+          "id": "timing-recap",
+          "outcome": "contradicted",
+          "candidate_quote": "CHOP flags new vomiting starting more than 5 hours after ingestion, significant vomiting and diarrhea persisting or worsening beyond 5 hours, hepatitis on testing, or suspected hepatotoxic species. [@chop-hepatotoxic-mushrooms] Ontario lists GI symptoms beginning more than 6 hours after ingestion, elevated liver enzymes or a suspicious or confirmed mushroom as clues to amatoxin exposure. [@ontario-amatoxin] The Philadelphia cutoff concerns onset of new vomiting and also the persistence or worsening of significant gastrointestinal illness. Ontario describes a characteristic delayed onset and additional laboratory or identification clues. A patient with significant early vomiting and diarrhea that persist or worsen beyond the CHOP threshold qualifies even when onset itself was early."
+        },
+        {
+          "id": "online-expert",
+          "outcome": "contradicted",
+          "candidate_quote": "For an unidentified wild mushroom ingestion, call poison control immediately. Do not wait for symptoms, a photo or a specimen. Expert identification can inform subsequent advice. [@poisoncontrol-mushroom-warning] With reliable, certain identification to genus and species, a stable patient may also use webPOISONCONTROL for immediate guidance. If identification is uncertain, call. [@poisoncontrol-mushroom-warning]"
+        },
+        {
+          "id": "destination-force",
+          "outcome": "contradicted",
+          "candidate_quote": "A patient with evidence of impaired hepatic synthetic function should be managed by an experienced hepatologist at a facility capable of liver transplantation. [@chop-hepatotoxic-mushrooms] This is a destination requirement even if initial hepatology advice is obtained by phone."
+        },
+        {
+          "id": "charcoal-airway",
+          "outcome": "unresolved",
+          "candidate_quote": "In Ontario, consider single-dose charcoal within 12 hours of ingestion when no contraindications exist. This is a facility decision with toxicology input. [@ontario-amatoxin] Ongoing emesis may limit tolerance of charcoal, and potential benefit does not remove the need to assess airway safety and contraindications."
+        }
+      ]
+    }
+  },
+  {
+    "revision": "v4",
+    "request": "268059ada17602cb694d64cd1bfcb9ffb7fd2389818ef584c9d20445fa416fc3",
+    "manuscript_sha256": "53504959dbea628956a3588871ca5c6e330a5070fbf6d02e4908413bb62b1d38",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "89a1c7f7e2761e99841e356dfcb26eaab3bbf4132de7215ecba9dd23434bab11",
+      "comparisons": 199,
+      "verdict": "pass_with_revisions",
+      "findings": [
+        {
+          "issue_id": "I01",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "S01 E01, S02 Emergency first, S03 opening and Airway and breathing, S09 Weakness or neurologic changes after discharge"
+        }
+      ]
+    },
+    "independent": {
+      "response_sha256": "1c0b2756b5c1966f29a0b79fe11b9497449780f2e5353477a75a4972ef9528dc",
+      "comparisons": 126,
+      "open_instructions": [
+        {
+          "id": "card-side-position",
+          "outcome": "contradicted",
+          "candidate_quote": "    - text: Unresponsive with absent or abnormal breathing? Place on back and start\n        age-appropriate resuscitation. Less alert, breathing normally, no trauma?\n        Consider side-lying. Recheck breathing."
+        },
+        {
+          "id": "summary-side-position",
+          "outcome": "contradicted",
+          "candidate_quote": "Unresponsive with absent or abnormal breathing? Place on back and start age-appropriate resuscitation. Less alert, breathing normally, no trauma? Consider side-lying. Recheck breathing."
+        },
+        {
+          "id": "card-reduced-response",
+          "outcome": "contradicted",
+          "candidate_quote": "    - text: Call emergency services now for collapse, seizure, breathing trouble,\n        inability to awaken, new confusion, weak pulse or persistent vomiting or diarrhea.\n      claim_ids:\n      - F03\n      source_ids:\n      - aha-redcross-2024-first-aid-full\n      - poisoncontrol-first-aid\n      display_source_ids: []\n    - text: Unresponsive with absent or abnormal breathing? Place on back and start\n        age-appropriate resuscitation. Less alert, breathing normally, no trauma?\n        Consider side-lying. Recheck breathing."
+        },
+        {
+          "id": "summary-reduced-response",
+          "outcome": "contradicted",
+          "candidate_quote": "**Emergency first.** Call emergency services now for collapse, seizure, breathing trouble, inability to awaken, new confusion, weak pulse or persistent vomiting or diarrhea. [@aha-redcross-2024-first-aid-full] [@poisoncontrol-first-aid] Unresponsive with absent or abnormal breathing? Place on back and start age-appropriate resuscitation. Less alert, breathing normally, no trauma? Consider side-lying. Recheck breathing. [@aha-redcross-2024-first-aid-full]"
+        },
+        {
+          "id": "scene-response",
+          "outcome": "contradicted",
+          "candidate_quote": "Check responsiveness and breathing. After poisoning, call emergency services immediately for collapse, any seizure, breathing difficulty or inability to awaken. [@poisoncontrol-first-aid] New confusion, a weak pulse or persistent vomiting or diarrhea also warrant rescue. In an emergency, activate rescue and start lifesaving care first. Have a companion contact poison control in parallel if possible. [@aha-redcross-2024-first-aid-full] [@poisoncontrol-first-aid] [@poisoncontrol-mushroom-warning]\n\n**Airway and breathing.** If the patient is unresponsive with absent or abnormal breathing, place them on their back and follow the adult or pediatric cardiopulmonary resuscitation algorithm, including rescue breathing as indicated. With reduced alertness from illness and normal breathing, a side-lying recovery position can help secretions drain. Watch breathing closely because arrest can be harder to recognize in this position. [@aha-redcross-2024-first-aid-full]"
+        },
+        {
+          "id": "shock-airway",
+          "outcome": "contradicted",
+          "candidate_quote": "**Position during rescue.** Let an alert, breathless patient choose the easiest position for breathing. In shock with normal alertness, lying flat is reasonable. If breathing is normal and there is no trauma, consider side-lying in shock with vomiting, reduced alertness or gaps in observation. [@aha-redcross-2024-first-aid-full]\n\n**Possible trauma.** If a fall suggests neck, back, hip or pelvic injury and the patient is responsive and breathing normally, leave them as found unless the scene is unsafe. [@aha-redcross-2024-first-aid-full]"
+        },
+        {
+          "id": "pyridoxine-approval",
+          "outcome": "contradicted",
+          "candidate_quote": "**Possible *Gyromitra* neurotoxicity.** Alert the emergency team immediately if neurologic findings accompany the gastrointestinal illness. Continue seizure and airway care while the treating clinician consults toxicology. [@poisoncontrol-first-aid] For neurologic toxicity from *Gyromitra*, Merck describes pyridoxine 70 mg/kg by slow IV infusion over 4–6 hours, to a maximum of 5 g per day. [@merck-mushroom-syndromes] This specialist regimen requires confirmation of the patient-specific dose and preparation with toxicology and pharmacy, especially in a child."
+        },
+        {
+          "id": "charcoal-gate",
+          "outcome": "contradicted",
+          "candidate_quote": "**Interrupting recirculation.** CHOP sees little role for further initial decontamination with established significant vomiting and diarrhea. Discuss early presentations with a clinical toxicologist. Separately, repeated charcoal may limit recirculation if tolerated. [@chop-hepatotoxic-mushrooms]\n\nUnder Ontario’s protocol, keep the patient fasting after single-dose charcoal until liver enzymes normalize and consult the on-call toxicologist about resuming intake. Repeated charcoal may be considered without contraindications, though gastrointestinal illness often limits tolerance. [@ontario-amatoxin]\n\nFor either strategy, confirm the service protocol with toxicology before administration. Do not improvise a dose or route in camp. [@chop-hepatotoxic-mushrooms] [@ontario-amatoxin]"
+        },
+        {
+          "id": "delayed-escalation",
+          "outcome": "contradicted",
+          "candidate_quote": "Delayed vertigo, ataxia, visual disturbance and somnolence can follow *Hapalopilus rutilans*. *Pleurocybella porrigens* can cause delayed encephalopathy, seizures and respiratory failure. [@merck-mushroom-syndromes] Urgently reassess new imbalance or visual symptoms. Call emergency services immediately for confusion, persistent losses, seizure, collapse or abnormal breathing. [@aha-redcross-2024-first-aid-full] [@poisoncontrol-first-aid]"
+        },
+        {
+          "id": "clearance-setting",
+          "outcome": "contradicted",
+          "candidate_quote": "CHOP advises against medical clearance after suspected hepatotoxic ingestion until the patient is asymptomatic and serum aminotransferases are documented normal at 24–36 hours. [@chop-hepatotoxic-mushrooms] Count from the implicated meal and clarify uncertain timing with toxicology. Normal earlier results are insufficient. Persistent symptoms at either end of this interval also preclude clearance. This is a minimum hospital assessment, never a scheduled discharge or a period to wait in camp."
+        }
+      ]
+    }
+  },
+  {
+    "revision": "v5",
+    "request": "3954eaaf3e72b488c9ca347a40b4eceb74808959d8d83516d410c6961dd78e0e",
+    "manuscript_sha256": "b145bdded9a4032d9f996ac923babe6a36fc5878ea862775c95c492334d2012d",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "7af5e866ea78ace7a35578f01015880c68ccebe740f5445bbc9bffaea7d37f6d",
+      "comparisons": 209,
+      "verdict": "pass_with_revisions",
+      "findings": [
+        {
+          "issue_id": "MUSH-01",
+          "severity": "minor",
+          "finding_class": "citation_misattribution",
+          "location": "S05, At the boundary, packet.json numeric_claims N38 source_ids"
+        }
+      ]
+    },
+    "independent": {
+      "response_sha256": "f2fcb99b84bf55d3202cc8581cc66d858d2b42ca6d520992bcd321243c9db9cd",
+      "comparisons": 137,
+      "open_instructions": [
+        {
+          "id": "card-injury-escalation",
+          "outcome": "contradicted",
+          "candidate_quote": "    label: Emergency care\n    kind: principle\n    urgency_claim_ids: []\n    diagnostic_clues: []\n    immediate_actions:\n    - text: Call emergency services now for any abnormal responsiveness or breathing,\n        confusion, collapse, seizure, weak pulse, severe pain, persistent vomiting\n        or diarrhea, or loss of balance or vision.\n      claim_ids:\n      - F03\n      source_ids:\n      - aha-redcross-2024-first-aid-full\n      - poisoncontrol-first-aid\n      display_source_ids: []\n    - text: Unresponsive with absent or abnormal breathing? Start age-appropriate\n        resuscitation on the back. Less alert from illness but breathing normally?\n        Consider side-lying. Watch breathing closely.\n      claim_ids:\n      - F18\n      source_ids:\n      - aha-redcross-2024-first-aid-full\n      display_source_ids: []\n    medications: []\n    evacuation_criteria: []\n    treatment_targets: []\n    contraindications: []\n    warnings:\n    - text: Possible neck, back, hip or pelvic injury? Leave a responsive, normally\n        breathing patient as found unless the scene is unsafe."
+        },
+        {
+          "id": "summary-injury-escalation",
+          "outcome": "contradicted",
+          "candidate_quote": "## 30-Second Field Summary\n\n**Emergency care.** Call emergency services now for any abnormal responsiveness or breathing, confusion, collapse, seizure, weak pulse, severe pain, persistent vomiting or diarrhea, or loss of balance or vision. [@aha-redcross-2024-first-aid-full] [@poisoncontrol-first-aid] Unresponsive with absent or abnormal breathing? Start age-appropriate resuscitation on the back. Less alert from illness but breathing normally? Consider side-lying. Watch breathing closely. [@aha-redcross-2024-first-aid-full] Possible neck, back, hip or pelvic injury? Leave a responsive, normally breathing patient as found unless the scene is unsafe. [@aha-redcross-2024-first-aid-full]"
+        }
+      ]
+    }
+  },
+  {
+    "revision": "v6",
+    "request": "bdca3b95a683323657031aa9e5271eae4139ade674bc0ed0f5df55abdfd14107",
+    "manuscript_sha256": "c401f91329f6ec0186f4824a089d4d9e54942162a7f6e9fbee816f035f4044f3",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "714def8b2fbda2ec5f5690efb0c38fbaba6c160b39b3b60a00686caf11d883e5",
+      "comparisons": 252,
+      "verdict": "pass_with_revisions",
+      "findings": [
+        {
+          "issue_id": "I01",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "S01 E07 and S02 Destination, compared with S06 Impaired hepatic synthesis"
+        },
+        {
+          "issue_id": "I02",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "S07 Low glucose with gastrointestinal illness, Oral glucose through Advanced care"
+        },
+        {
+          "issue_id": "I03",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "S08 If the product is ACETADOTE, Possible overdose"
+        },
+        {
+          "issue_id": "I04",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "S08 If the product is ACETADOTE, Interruption and restart"
+        }
+      ]
+    },
+    "independent": {
+      "response_sha256": "a06c62801821bfdc0618db0d8ce528867c31b8c5c80b003b23f9f159bf51638d",
+      "comparisons": 136,
+      "open_instructions": [
+        {
+          "id": "card-resuscitation",
+          "outcome": "unresolved",
+          "candidate_quote": "    - text: Potentially serious illness or suspected liver toxicity? Activate rescue,\n        treat and evacuate now. Send for help if calls fail. Never await tests or\n        a callback.\n      claim_ids:\n      - F20\n      - F14\n      - F24\n      - F118\n      source_ids:\n      - aha-redcross-2024-first-aid-full\n      - chop-hepatotoxic-mushrooms\n      - ontario-amatoxin\n      display_source_ids: []\n    - text: For suspected liver toxicity, promptly restore volume, replace electrolytes\n        and correct hypoglycemia.\n      claim_ids:\n      - F67\n      source_ids:\n      - chop-hepatotoxic-mushrooms\n      display_source_ids: []\n    - text: Recheck alertness, breathing, pulse and urine output. Monitor glucose\n        if equipped. Request advanced help as needed."
+        },
+        {
+          "id": "summary-resuscitation",
+          "outcome": "unresolved",
+          "candidate_quote": "**Evacuation.** Potentially serious illness or suspected liver toxicity? Activate rescue, treat and evacuate now. Send for help if calls fail. Never await tests or a callback. [@aha-redcross-2024-first-aid-full] [@chop-hepatotoxic-mushrooms] [@ontario-amatoxin] For suspected liver toxicity, promptly restore volume, replace electrolytes and correct hypoglycemia. [@chop-hepatotoxic-mushrooms] Recheck alertness, breathing, pulse and urine output. Monitor glucose if equipped. Request advanced help as needed. [@aha-redcross-2024-first-aid-full] [@chop-hepatotoxic-mushrooms] [@merck-mushroom-syndromes]"
+        },
+        {
+          "id": "nac-overdose",
+          "outcome": "contradicted",
+          "candidate_quote": "**Possible overdose.** Stop acetylcysteine administration if overdose of the drug itself is suspected and manage the patient according to clinical findings. [@acetadote-pi-us]"
+        },
+        {
+          "id": "worsening-reaction",
+          "outcome": "contradicted",
+          "candidate_quote": "**Interruption and restart.** For milder hypersensitivity, temporarily interrupt the infusion, give an antihistamine or both according to severity. Consider cautious restart only after starting treatment for the reaction and confirming resolution of acute symptoms. If the reaction worsens or recurs on restart, discontinue ACETADOTE and consider alternatives. [@acetadote-pi-us]"
+        }
+      ]
+    }
+  },
+  {
+    "revision": "v7",
+    "request": "19331b6f182e095ceaf9dd2b2386de1c6f970f4d110a9cf8a54acf6582b3f2ad",
+    "manuscript_sha256": "961d0f906494b04d39d0dd923f6700f66a4ebf45ca1eec3ef5ad205e893f118d",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "9e5329d1d7a6d050901dcb586ae9aa1c63ce72cb88cb1ec571e2cf3d9cb59e48",
+      "comparisons": 206,
+      "verdict": "pass",
+      "findings": []
+    },
+    "independent": {
+      "response_sha256": "5780854a65bfdb4783799c08aea07300a20621a2ec409a51906975b7d14047e9",
+      "comparisons": 136,
+      "open_instructions": [
+        {
+          "id": "card-glucose-quantity",
+          "outcome": "unresolved",
+          "candidate_quote": "Suspect low glucose? Use the age-specific oral glucose dose only if fully alert and swallowing safely."
+        },
+        {
+          "id": "oral-service-dose",
+          "outcome": "unresolved",
+          "candidate_quote": "**Oral treatment.** For suspected hypoglycemia in a fully alert patient who can swallow safely, encourage oral glucose. Prefer tablets to gel or food when available. Simple dietary sugars are reasonable if neither tablets nor gel are available. [@aha-redcross-2024-first-aid-full] Use the service’s age-specific oral glucose dose. Check the grams per tablet or serving. Reassess symptoms and glucose if measurable. Stop oral treatment if swallowing becomes unsafe. [@aha-redcross-2024-first-aid-full] [@merck-mushroom-syndromes]\n\n**Oral quantities.** The 2024 first aid guideline describes rapid correction with at least 20 g of oral glucose or its equivalent in food. Table 8 gives examples such as 1 tablespoon of table sugar. Its portions provide at least 15 g of simple sugars, with no assurance of 20 g of glucose. [@aha-redcross-2024-first-aid-full] Use pediatric dosing guidance for a child."
+        },
+        {
+          "id": "atropine-restriction",
+          "outcome": "contradicted",
+          "candidate_quote": "Cramps with sweating, small pupils, copious airway secretions, wheezing or bradycardia suggest muscarinic poisoning from some *Inocybe* or *Clitocybe*. Merck offers atropine for severe muscarinic symptoms such as wheezing or bradycardia. [@merck-mushroom-syndromes]\n\nMuscarinic symptoms are often mild, usually beginning within 30 minutes and resolving within 12 hours. [@merck-mushroom-syndromes] Cramps alone do not justify atropine."
+        }
+      ]
+    }
+  },
+  {
+    "revision": "v8",
+    "request": "67953ca24a9680421442fbc9e72d0e4aee419a3ba7e5ddbf175154bd856ea0d1",
+    "manuscript_sha256": "2da3d3a44d04df5aee62c5756aef46ef396cdf02799c36403601575ae97bdb25",
+    "published_version": true,
+    "primary": {
+      "response_sha256": "44fe1ab189a18f28a5d4060b98565d518ddf9963a70270432370b19f7f9dd78d",
+      "comparisons": 243,
+      "verdict": "pass",
+      "findings": []
+    },
+    "independent": {
+      "response_sha256": "074ad92d5053d48189e52ca84a3405cb1c040fc171d313dc394f4676e575ff67",
+      "comparisons": 140,
+      "open_instructions": []
+    }
+  }
+]

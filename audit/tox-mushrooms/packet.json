@@ -1,0 +1,2903 @@
+{
+  "topic_id": "tox-mushrooms",
+  "generated_at": "2026-12-15T00:00:00-07:00",
+  "evidence_through": "2026-12-15",
+  "sources": [
+    {
+      "source_id": "chop-hepatotoxic-mushrooms",
+      "type": "Poison center informational treatment guide, November 2016",
+      "evidence_tier": 2,
+      "note": "Children’s Hospital of Philadelphia Poison Control Center, suspected hepatotoxic mushroom ingestion (accessed 2026-12-10)"
+    },
+    {
+      "source_id": "ontario-amatoxin",
+      "type": "Ontario Poison Centre clinical protocol, July 2022",
+      "evidence_tier": 2,
+      "note": "Ontario Poison Centre, amatoxin-containing mushrooms protocol (accessed 2026-12-10)"
+    },
+    {
+      "source_id": "sfdph-amatoxin-advisory-2026",
+      "type": "San Francisco Department of Public Health regional outbreak advisory, February 17, 2026",
+      "evidence_tier": 2,
+      "note": "San Francisco Department of Public Health, clinical advisory on mushroom poisoning, 2026 (accessed 2026-12-10)"
+    },
+    {
+      "source_id": "poisoncontrol-mushroom-warning",
+      "type": "National Capital Poison Center public mushroom guidance",
+      "evidence_tier": 2,
+      "note": "National Capital Poison Center, wild mushroom poisoning and identification (accessed 2026-12-10)"
+    },
+    {
+      "source_id": "merck-mushroom-syndromes",
+      "type": "Merck Manual Professional clinical review, March 2026 update",
+      "evidence_tier": 2,
+      "note": "Merck Manual Professional, Mushroom Poisoning (accessed 2026-12-10)"
+    },
+    {
+      "source_id": "poisoncontrol-first-aid",
+      "type": "National Capital Poison Center public first aid guidance",
+      "evidence_tier": 2,
+      "note": "National Capital Poison Center, First aid for poisonings (accessed 2026-12-10)"
+    },
+    {
+      "source_id": "aha-redcross-2024-first-aid-full",
+      "type": "American Heart Association and American Red Cross first aid guideline, 2024",
+      "evidence_tier": 2,
+      "note": "2024 American Heart Association and American Red Cross Guidelines for First Aid (accessed 2026-12-10)"
+    },
+    {
+      "source_id": "cdc-amanita-mmwr-2026",
+      "type": "US public health outbreak investigation, May 28, 2026",
+      "evidence_tier": 2,
+      "note": "Amanita Species Mushroom Poisonings — Northern California, November 2025–March 2026  | MMWR (accessed 2026-12-15)"
+    },
+    {
+      "source_id": "acetadote-pi-us",
+      "type": "US ACETADOTE prescribing information, revised July 2025, acetaminophen poisoning",
+      "evidence_tier": 2,
+      "note": "ACETADOTE (acetylcysteine) injection, US prescribing information (accessed 2026-12-15)"
+    }
+  ],
+  "claims": [
+    {
+      "id": "F01",
+      "category": "treatment",
+      "claim": "Rescue first in emergencies. Call poison control now for every possible wild mushroom ingestion, even in well children or with known species (US 1-800-222-1222).",
+      "source_ids": [
+        "poisoncontrol-first-aid",
+        "poisoncontrol-mushroom-warning"
+      ],
+      "evidence_strength": "NCPC mushroom safety tips, emergency instruction for poisonings and Get expert help",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "poisoncontrol-first-aid",
+        "poisoncontrol-mushroom-warning"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "F02",
+      "category": "evacuation",
+      "claim": "Possible death cap or other amatoxin? Refer now for observation at a health facility and consult the on-call toxicologist even if the patient feels well.",
+      "source_ids": [
+        "ontario-amatoxin"
+      ],
+      "evidence_strength": "July 2022 p. 1 Triage Decisions, all suspected exposures, p. 2 Special Considerations",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "ontario-amatoxin"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "F03",
+      "category": "evacuation",
+      "claim": "Call emergency services now for abnormal breathing or responsiveness, confusion, collapse, any seizure, weak pulse, severe pain, persistent vomiting or diarrhea, or loss of balance or vision.",
+      "source_ids": [
+        "aha-redcross-2024-first-aid-full",
+        "poisoncontrol-first-aid"
+      ],
+      "evidence_strength": "General Approach e524, Positioning 1–3, NCPC emergency instruction for poisoning",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "aha-redcross-2024-first-aid-full",
+        "poisoncontrol-first-aid"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "F04",
+      "category": "treatment",
+      "claim": "Evaluate and treat if vomiting starts >5 hours after ingestion, significant vomiting and diarrhea persist or worsen past 5 hours, labs show hepatitis or identification suggests a liver toxin.",
+      "source_ids": [
+        "chop-hepatotoxic-mushrooms"
+      ],
+      "evidence_strength": "Quick Treatment Tips p. 1, opening criteria a–d",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "chop-hepatotoxic-mushrooms"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "F05",
+      "category": "diagnosis",
+      "claim": "Ontario flags gastrointestinal symptoms starting >6 hours after ingestion, elevated liver enzymes or a description, photo or specimen suggesting or confirming amatoxin exposure.",
+      "source_ids": [
+        "ontario-amatoxin"
+      ],
+      "evidence_strength": "July 2022 p. 1, Triage Decisions, characteristics",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "F06",
+      "category": "treatment",
+      "claim": "For suspected hepatotoxic ingestion, CHOP advises prompt intravenous (IV) boluses of 0.9% saline to restore circulating volume. Correct hypoglycemia and electrolyte deficits. Adjust ongoing IV fluid to promote brisk urine output while maintaining normal serum sodium.",
+      "source_ids": [
+        "chop-hepatotoxic-mushrooms"
+      ],
+      "evidence_strength": "p. 1 I Hydration",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "chop-hepatotoxic-mushrooms"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "F07",
+      "category": "diagnosis",
+      "claim": "Symptoms may ease as liver enzymes rise.",
+      "source_ids": [
+        "sfdph-amatoxin-advisory-2026"
+      ],
+      "evidence_strength": "San Francisco p. 1 stages, improvement with rising enzymes",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "F08",
+      "category": "evacuation",
+      "claim": "San Francisco advises monitored admission for suspected amatoxin poisoning and prompt transplant center transfer for suspected acute liver failure.",
+      "source_ids": [
+        "sfdph-amatoxin-advisory-2026"
+      ],
+      "evidence_strength": "February 17, 2026 p. 1 action 4",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "sfdph-amatoxin-advisory-2026"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "F09",
+      "category": "treatment",
+      "claim": "The February 2026 San Francisco advisory asks clinicians to consider IV silibinin (Legalon SIL) within 24 hours for suspected amatoxin poisoning.",
+      "source_ids": [
+        "sfdph-amatoxin-advisory-2026"
+      ],
+      "evidence_strength": "p. 1 actions 3–4, no separate time origin or exclusion rule",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "sfdph-amatoxin-advisory-2026"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "F10",
+      "category": "evacuation",
+      "claim": "CHOP advises against medical clearance after suspected hepatotoxic ingestion until the patient is asymptomatic and serum aminotransferases are documented normal at 24–36 hours.",
+      "source_ids": [
+        "chop-hepatotoxic-mushrooms"
+      ],
+      "evidence_strength": "p. 3 VI Additional Notes, delayed liver injury",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "chop-hepatotoxic-mushrooms"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "F11",
+      "category": "treatment",
+      "claim": "Ontario advises considering a single dose of activated charcoal for all suspected amatoxin ingestions within 12 hours of ingestion if there are no contraindications. If selected, give 1 g/kg for children or 25 g for adults by mouth or nasogastric tube only as tolerated. These doses are already half the center’s usual amounts because the mass of toxin is small despite its potency.",
+      "source_ids": [
+        "ontario-amatoxin"
+      ],
+      "evidence_strength": "Ontario p. 2 Treatment, single dose, route, tolerance and reduced-dose footnote",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "ontario-amatoxin"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "F12",
+      "category": "prevention",
+      "claim": "Supervise children outdoors to prevent ingestion. Eat only mushrooms identified as edible by an expert familiar with the region. Cooking cannot make a poisonous mushroom safe.",
+      "source_ids": [
+        "poisoncontrol-mushroom-warning"
+      ],
+      "evidence_strength": "Full story and safety tips",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "poisoncontrol-mushroom-warning"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "F13",
+      "category": "diagnosis",
+      "claim": "Treatment can start without a specimen. If available, photograph it from above, below and the side, record collection date, locality and habitat, and freeze it in a paper bag for possible inspection.",
+      "source_ids": [
+        "chop-hepatotoxic-mushrooms"
+      ],
+      "evidence_strength": "p. 3 VI, specimen handling",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "chop-hepatotoxic-mushrooms"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "F14",
+      "category": "treatment",
+      "claim": "The Children’s Hospital of Philadelphia (CHOP) Poison Control Center advises evaluation and treatment for suspected liver toxicity if new vomiting starts more than five hours after eating foraged mushrooms or significant vomiting and diarrhea persist or worsen beyond that point. Laboratory evidence of hepatitis or identification suggesting a hepatotoxic mushroom independently warrants the same care.",
+      "source_ids": [
+        "chop-hepatotoxic-mushrooms"
+      ],
+      "evidence_strength": "November 2016 p. 1 opening criteria a–d and p. 3 first footnote",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "chop-hepatotoxic-mushrooms"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "F15",
+      "category": "evacuation",
+      "claim": "The Ontario Poison Centre calls for consultation with its on-call toxicologist for every suspected amatoxin ingestion and observation at a health care facility even if charcoal cannot be given. Toxicology staff should speak directly with the attending physician.",
+      "source_ids": [
+        "ontario-amatoxin"
+      ],
+      "evidence_strength": "July 2022 pp. 1–2, Triage Decisions and Special Considerations",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "ontario-amatoxin"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "F16",
+      "category": "evacuation",
+      "claim": "For impaired hepatic synthesis, Philadelphia advises care by an experienced hepatologist at a liver transplant center, even in an alert patient with liver-related coagulopathy.",
+      "source_ids": [
+        "chop-hepatotoxic-mushrooms"
+      ],
+      "evidence_strength": "CHOP p. 3 VI impaired hepatic synthesis independent of mentation, informational footnote *",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "chop-hepatotoxic-mushrooms"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "F17",
+      "category": "diagnosis",
+      "claim": "In February 2026 the San Francisco Department of Public Health urged clinicians to ask about mushroom ingestion with acute gastrointestinal illness or abnormal liver enzymes and to contact California Poison Control immediately for suspected cases.",
+      "source_ids": [
+        "sfdph-amatoxin-advisory-2026"
+      ],
+      "evidence_strength": "February 17, 2026 p. 1 actions 1 and 3",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "sfdph-amatoxin-advisory-2026"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "F18",
+      "category": "treatment",
+      "claim": "Unresponsive with absent or abnormal breathing (even gasps)? Start age-appropriate resuscitation on the back. Less alert from illness but breathing normally? Consider side-lying. Watch breathing.",
+      "source_ids": [
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "evidence_strength": "Positioning of the Ill or Injured Person 1, 3, 5, 8 and supporting text, Special Populations",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "F19",
+      "category": "treatment",
+      "claim": "Never induce vomiting.",
+      "source_ids": [
+        "poisoncontrol-first-aid"
+      ],
+      "evidence_strength": "Swallowed poisons, ipecac",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "poisoncontrol-first-aid"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "F20",
+      "category": "evacuation",
+      "claim": "Possible serious illness or liver toxicity? Activate rescue, treat and evacuate now. Send for help if calls fail. Never wait for symptoms, tests, identification or a callback.",
+      "source_ids": [
+        "aha-redcross-2024-first-aid-full",
+        "chop-hepatotoxic-mushrooms",
+        "ontario-amatoxin"
+      ],
+      "evidence_strength": "Field application of Calling for Help, Positioning 2–3, CHOP opening and VI, Ontario Triage",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "F21",
+      "category": "treatment",
+      "claim": "For a stable patient, webPOISONCONTROL is an additional option only when a reliable expert has already established both genus and species beyond doubt.",
+      "source_ids": [
+        "poisoncontrol-mushroom-warning",
+        "poisoncontrol-first-aid"
+      ],
+      "evidence_strength": "NCPC final mushroom safety tip and First aid emergency exception",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "poisoncontrol-mushroom-warning",
+        "poisoncontrol-first-aid"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "F22",
+      "category": "diagnosis",
+      "claim": "Death cap (*Amanita phalloides*) and western destroying angel (*Amanita ocreata*) are amatoxin hazards. Some *Galerina* and *Lepiota* species also contain amatoxins.",
+      "source_ids": [
+        "ontario-amatoxin",
+        "cdc-amanita-mmwr-2026"
+      ],
+      "evidence_strength": "Additional Cases and Outcomes, Discussion and Ontario p. 1 General Information",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "F23",
+      "category": "diagnosis",
+      "claim": "Collect the whole mushroom including stalk and base when possible. Place it in a paper bag inside a protective container that is not airtight. Refrigeration is acceptable. Include the stem, both cap surfaces and, if possible, a scale in photos.",
+      "source_ids": [
+        "ontario-amatoxin"
+      ],
+      "evidence_strength": "p. 2 Mushroom Identification",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "ontario-amatoxin"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "F24",
+      "category": "treatment",
+      "claim": "Stay with the patient if safe. Use speakerphone or have someone else call. A lone rescuer may need to address immediate threats to airway, breathing or circulation before leaving briefly to summon help.",
+      "source_ids": [
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "evidence_strength": "General Approach, Calling for Help, Positioning 2–4 and supporting text 3",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "F25",
+      "category": "treatment",
+      "claim": "Help the person to the ground, turn them onto their side, clear hazards and stay. Do not restrain them or put anything in the mouth during the seizure or while responsiveness remains reduced afterward.",
+      "source_ids": [
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "evidence_strength": "First Aid for Seizures 2, 3, 5, 6 and supportive text",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "F26",
+      "category": "treatment",
+      "claim": "Let an alert, breathless patient choose the easiest position for breathing. In shock with normal alertness, lying flat is reasonable. If breathing is normal, consider side-lying for shock with active vomiting, diminished alertness or inability to observe continuously.",
+      "source_ids": [
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "evidence_strength": "Positioning 1, 5–8, First Aid Positioning of the Person in Shock 1–2 and supporting text",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "F27",
+      "category": "pathophysiology",
+      "claim": "After intestinal absorption, amatoxins enter hepatocytes and disrupt protein synthesis, causing cell death. Abdominal pain, vomiting and watery diarrhea can precede any laboratory sign of liver injury.",
+      "source_ids": [
+        "cdc-amanita-mmwr-2026",
+        "sfdph-amatoxin-advisory-2026"
+      ],
+      "evidence_strength": "Discussion, mechanism and phase one, San Francisco p. 1 stages",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "F28",
+      "category": "pathophysiology",
+      "claim": "The US Centers for Disease Control and Prevention (CDC) describe liver injury, coagulopathy and acute kidney injury at 12–36 hours after ingestion. Liver function can worsen at 2–6 days, sometimes progressing to liver and kidney failure.",
+      "source_ids": [
+        "cdc-amanita-mmwr-2026"
+      ],
+      "evidence_strength": "Discussion, phases two and three",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "F29",
+      "category": "diagnosis",
+      "claim": "Ontario describes typical gastrointestinal onset at 6–12 hours and hepatotoxicity at 24–96 hours after ingestion, sometimes with renal injury.",
+      "source_ids": [
+        "ontario-amatoxin"
+      ],
+      "evidence_strength": "p. 1 Clinical Effects",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "F30",
+      "category": "epidemiology",
+      "claim": "The May 2026 report counted 39 cases of suspected amatoxin poisoning in northern California, with 32 recoveries without transplant, 3 liver transplants and 4 deaths. Inclusion required hospitalization within a week of known or likely wild mushroom ingestion and liver injury consistent with amatoxin poisoning. Milder cases were probably underreported.",
+      "source_ids": [
+        "cdc-amanita-mmwr-2026"
+      ],
+      "evidence_strength": "Abstract, Public Health Response case definition, Table outcomes and Discussion limitations",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "F31",
+      "category": "prognosis",
+      "claim": "In one family, a toddler recovered despite severe liver injury and coagulopathy, while an adult required transplantation. In another, relatives who ate smaller portions than the diner who died still developed liver injury. A different patient, discharged with a diagnosis of gastroenteritis, returned the next day and later died.",
+      "source_ids": [
+        "cdc-amanita-mmwr-2026"
+      ],
+      "evidence_strength": "Additional Cases and Outcomes, Fatal poisonings and Table patients 6, 11, 13–15 and 32, notes *, †, **, ††",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "F32",
+      "category": "diagnosis",
+      "claim": "Early cramps and diarrhea can reflect irritant gastroenteritis, as with *Chlorophyllum molybdites*. Psilocybin can cause hallucinations within 15–30 minutes, often with tachycardia and hypertension. Some children develop extreme fever.",
+      "source_ids": [
+        "merck-mushroom-syndromes"
+      ],
+      "evidence_strength": "Early gastrointestinal symptoms and Early neurologic symptoms",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "F33",
+      "category": "treatment",
+      "claim": "Merck lists atropine as an option for severe muscarinic symptoms. Wheezing and bradycardia are examples.",
+      "source_ids": [
+        "merck-mushroom-syndromes"
+      ],
+      "evidence_strength": "Early muscarinic symptoms, text and treatment",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "merck-mushroom-syndromes"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "F34",
+      "category": "treatment",
+      "claim": "With *Gyromitra*, hypoglycemia can accompany or closely follow gastroenteritis. Monitor glucose closely. Seizures can occur and hepatorenal syndrome may develop days later. Merck includes repeated charcoal as an option in initial care.",
+      "source_ids": [
+        "merck-mushroom-syndromes"
+      ],
+      "evidence_strength": "Delayed GI symptoms, Gyromitra",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "merck-mushroom-syndromes"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "F35",
+      "category": "treatment",
+      "claim": "For *Gyromitra* neurologic toxicity, Merck specifies pyridoxine 70 mg/kg by slow IV infusion over 4–6 hours, with a maximum of 5 g per day.",
+      "source_ids": [
+        "merck-mushroom-syndromes"
+      ],
+      "evidence_strength": "Delayed GI symptoms, Gyromitra, neurologic treatment",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "merck-mushroom-syndromes"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "F36",
+      "category": "diagnosis",
+      "claim": "*Amanita smithiana* can cause vomiting within a few hours despite a usually later gastrointestinal presentation. Renal failure usually develops within 1–2 weeks of ingestion and often requires dialysis.",
+      "source_ids": [
+        "merck-mushroom-syndromes"
+      ],
+      "evidence_strength": "Introductory timing exception and Delayed GI symptoms, A. smithiana",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "F37",
+      "category": "diagnosis",
+      "claim": "After *Cortinarius*, flank pain and reduced urine output may herald renal failure 3–20 days after ingestion. Recovery is often spontaneous, though permanent damage is possible. Merck notes that short-term dialysis may be needed if renal function fails to improve in 3–5 days.",
+      "source_ids": [
+        "merck-mushroom-syndromes"
+      ],
+      "evidence_strength": "Delayed GI symptoms, Cortinarius, onset and conditional dialysis discussion",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "F38",
+      "category": "diagnosis",
+      "claim": "Fatigue, muscle pain and weakness 24–72 hours after eating *Tricholoma* can signal rhabdomyolysis. Some *Russula* poisonings also injure myocardium, causing hypotension or arrhythmias.",
+      "source_ids": [
+        "merck-mushroom-syndromes"
+      ],
+      "evidence_strength": "Delayed muscular symptoms",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "F39",
+      "category": "diagnosis",
+      "claim": "Delayed vertigo, ataxia, visual disturbance and somnolence can follow *Hapalopilus rutilans*. *Pleurocybella porrigens* can cause delayed encephalopathy, seizures and respiratory failure.",
+      "source_ids": [
+        "merck-mushroom-syndromes"
+      ],
+      "evidence_strength": "Delayed neurologic syndromes, final two paragraphs",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "F40",
+      "category": "treatment",
+      "claim": "For suspected hypoglycemia in a fully alert patient who can swallow safely, encourage oral glucose immediately. Tablets are preferred when available. Gel is an option. If neither is available, simple dietary sugars such as apple juice are reasonable.",
+      "source_ids": [
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "evidence_strength": "First Aid for Hypoglycemia 1, 3, 4 and supportive text 1, 3–4 and 6, Table 8",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "F41",
+      "category": "evacuation",
+      "claim": "Activate emergency services for failure to improve within 10 minutes of oral glucose. A seizure or inability to swallow requires immediate activation. Never give oral glucose to someone who is not awake or cannot swallow.",
+      "source_ids": [
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "evidence_strength": "First Aid for Hypoglycemia e541, 2 and 6, supportive text 6",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "F42",
+      "category": "treatment",
+      "claim": "For an awake child unwilling or unable to swallow glucose, the 2024 first aid guideline says a slurry of granulated sugar and water under the tongue may be reasonable.",
+      "source_ids": [
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "evidence_strength": "First Aid for Hypoglycemia 5, 6 and supportive text 5",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "F43",
+      "category": "diagnosis",
+      "claim": "When placing an IV, obtain a basic metabolic panel, liver and pancreatic enzymes, albumin, complete blood count, urinalysis, prothrombin time, partial thromboplastin time and INR. Add ammonia for depressed consciousness and consider lactate. Repeat chemistries and coagulation studies regularly.",
+      "source_ids": [
+        "chop-hepatotoxic-mushrooms"
+      ],
+      "evidence_strength": "p. 1 I Hydration, first two bullets",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "chop-hepatotoxic-mushrooms"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "F44",
+      "category": "treatment",
+      "claim": "After liver injury, CHOP advises continuing therapy until both falling aminotransferases and improving hepatic synthesis show clear recovery.",
+      "source_ids": [
+        "chop-hepatotoxic-mushrooms"
+      ],
+      "evidence_strength": "p. 3 VI, second bullet",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "chop-hepatotoxic-mushrooms"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "F45",
+      "category": "treatment",
+      "claim": "CHOP sees little role for further initial decontamination once significant vomiting and diarrhea are established. Discuss early presentations with a clinical toxicologist.",
+      "source_ids": [
+        "chop-hepatotoxic-mushrooms"
+      ],
+      "evidence_strength": "p. 1 II GI Decontamination",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "chop-hepatotoxic-mushrooms"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "F46",
+      "category": "treatment",
+      "claim": "Ontario advises fasting after single-dose charcoal until liver enzymes normalize, with the on-call toxicologist involved in resuming intake. Repeated charcoal may be considered without contraindications, though gastrointestinal illness often limits tolerance.",
+      "source_ids": [
+        "ontario-amatoxin"
+      ],
+      "evidence_strength": "p. 2 Treatment, fasting and multidose charcoal",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "ontario-amatoxin"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "F47",
+      "category": "treatment",
+      "claim": "Ontario describes cyclosporine as experimental. Initiation is at the on-call toxicologist’s discretion in consultation with the attending physician. Obtain prior informed consent from the patient or substitute decision-maker.",
+      "source_ids": [
+        "ontario-amatoxin"
+      ],
+      "evidence_strength": "pp. 1–3 General Information, Special Considerations and Cyclosporine Treatment Protocol",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "ontario-amatoxin"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "F48",
+      "category": "other",
+      "claim": "CHOP’s 2016 guide considered early silibinin reasonable and described silibinin dihemisuccinate 5 mg/kg followed by a continuous infusion of 20 mg/kg/day. Its trial access instructions date from that period. The center did not vet the investigator’s separate protocol.",
+      "source_ids": [
+        "chop-hepatotoxic-mushrooms"
+      ],
+      "evidence_strength": "p. 2 III and p. 3 footnotes * and **, historical dosing description only",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "F49",
+      "category": "other",
+      "claim": "According to the May 2026 CDC report, US hospitals did not routinely stock investigational silibinin. Access involved an emergency Investigational New Drug application to the Food and Drug Administration in coordination with the manufacturer.",
+      "source_ids": [
+        "cdc-amanita-mmwr-2026"
+      ],
+      "evidence_strength": "Discussion, treatments, footnote ¶¶",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "F50",
+      "category": "other",
+      "claim": "The May 2026 CDC report described no standardized regimen or US-approved therapy for amatoxin poisoning. N-acetylcysteine and high-dose penicillin G were used off-label. Evidence for N-acetylcysteine was inconclusive. All patients received IV fluids and electrolytes. Other treatments varied and often overlapped.",
+      "source_ids": [
+        "cdc-amanita-mmwr-2026"
+      ],
+      "evidence_strength": "Discussion, footnotes ††, §§, ¶¶, Table interventions and note ¶",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "F51",
+      "category": "treatment",
+      "claim": "CHOP considers IV N-acetylcysteine reasonable on case-series evidence. It does not routinely recommend high-dose penicillin G or ceftazidime because of weak evidence of benefit and potential toxicity, especially with renal impairment.",
+      "source_ids": [
+        "chop-hepatotoxic-mushrooms"
+      ],
+      "evidence_strength": "p. 2 III and V, p. 3 evidence footnote",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "chop-hepatotoxic-mushrooms"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "F52",
+      "category": "other",
+      "claim": "The US indication for ACETADOTE (acetylcysteine injection) is to prevent or reduce liver injury after a potentially hepatotoxic amount of acetaminophen, whether an acute ingestion or repeated supratherapeutic ingestion. It covers adults and children weighing at least 5 kg. Dosing below 5 kg has not been studied. Pediatric use rests on clinical practice, with no adequate controlled pediatric studies.",
+      "source_ids": [
+        "acetadote-pi-us"
+      ],
+      "evidence_strength": "§§1 and 8.4 and §2.5 Table 2 footnote **",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false,
+      "label_native": "indication"
+    },
+    {
+      "id": "F53",
+      "category": "treatment",
+      "claim": "Prior hypersensitivity to acetylcysteine is a contraindication. Dilute ACETADOTE before IV use. Reduce total infusion volume for weight below 40 kg or any need for fluid restriction. Overload can cause hyponatremia, seizures and death.",
+      "source_ids": [
+        "acetadote-pi-us"
+      ],
+      "evidence_strength": "Highlights, Contraindications and Warnings, §§2.3, 4, 5.2, Table 2 for separate acetaminophen weight bands",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false,
+      "label_native": "safety"
+    },
+    {
+      "id": "F54",
+      "category": "treatment",
+      "claim": "Observe during and after infusion. In asthma, monitor closely from initiation throughout therapy. Isolated flushing and erythema often resolve despite continued infusion. Treat reactions beyond these skin changes as hypersensitivity. For a serious reaction, immediately stop the infusion and begin emergency treatment.",
+      "source_ids": [
+        "acetadote-pi-us"
+      ],
+      "evidence_strength": "Highlights and §5.1 Hypersensitivity Reactions",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false,
+      "label_native": "safety"
+    },
+    {
+      "id": "F55",
+      "category": "treatment",
+      "claim": "For milder hypersensitivity, temporarily interrupt the infusion, give an antihistamine or both according to severity. Consider cautious restart only after treatment for the reaction has begun and acute symptoms have resolved. Discontinue ACETADOTE and consider alternatives if severity increases at any time or if hypersensitivity recurs on restart.",
+      "source_ids": [
+        "acetadote-pi-us"
+      ],
+      "evidence_strength": "US ACETADOTE Highlights and §5.1, final paragraph, independent discontinuation triggers",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false,
+      "label_native": "safety"
+    },
+    {
+      "id": "F56",
+      "category": "evacuation",
+      "claim": "Seek urgent reassessment for recurrent vomiting or diarrhea, scant urine, flank pain, muscle pain or weakness even days to weeks later. Emergency signs require rescue now.",
+      "source_ids": [
+        "merck-mushroom-syndromes",
+        "aha-redcross-2024-first-aid-full",
+        "sfdph-amatoxin-advisory-2026"
+      ],
+      "evidence_strength": "Return advice applied from Merck delayed syndromes, San Francisco stages and AHA General Approach e524",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "F57",
+      "category": "treatment",
+      "claim": "Begin resuscitation for severe losses within your training and continue during transport. Follow alertness, breathing, pulse, fluid losses and urine output. Check glucose if equipped. Escalate deterioration immediately.",
+      "source_ids": [
+        "chop-hepatotoxic-mushrooms",
+        "aha-redcross-2024-first-aid-full",
+        "merck-mushroom-syndromes"
+      ],
+      "evidence_strength": "Remote clinical application of CHOP I, First Aid General Approach and Calling for Help and Merck Delayed GI symptoms",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "F58",
+      "category": "treatment",
+      "claim": "If swallowing is unsafe or alertness falls, support the airway and defer oral charcoal. Before any dose, assess airway protection, contraindications, tolerance and the proposed route under the local decontamination protocol.",
+      "source_ids": [
+        "ontario-amatoxin",
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "evidence_strength": "Field precaution extrapolated from Positioning, Seizures 6 and Ontario pp. 1–2. No charcoal-specific airway criteria supplied.",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "F59",
+      "category": "other",
+      "claim": "Intravenous dextrose can be lifesaving for a hypoglycemic patient who cannot swallow.",
+      "source_ids": [
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "evidence_strength": "First Aid for Hypoglycemia 2, supportive text",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "F60",
+      "category": "prevention",
+      "claim": "During the Bay Area alert, San Francisco urged people to avoid picking or eating wild mushrooms altogether, including those gathered by friends or family.",
+      "source_ids": [
+        "sfdph-amatoxin-advisory-2026"
+      ],
+      "evidence_strength": "p. 1 Situational Update",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "sfdph-amatoxin-advisory-2026"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "F61",
+      "category": "other",
+      "claim": "CHOP’s November 2016 guide draws on preclinical studies, observations and expert opinion. It leaves decisions to the treating clinician and does not establish a standard of care.",
+      "source_ids": [
+        "chop-hepatotoxic-mushrooms"
+      ],
+      "evidence_strength": "p. 3 first footnote",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "F62",
+      "category": "treatment",
+      "claim": "Monitor closely for hypoglycemia in suspected death-cap poisoning, even while replacing fluid and electrolyte losses.",
+      "source_ids": [
+        "merck-mushroom-syndromes"
+      ],
+      "evidence_strength": "Delayed GI symptoms, A. phalloides, initial care",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "merck-mushroom-syndromes"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "F63",
+      "category": "treatment",
+      "claim": "Seizure? Ease them down, turn them onto their side, clear hazards, stay and never restrain. Nothing in the mouth during seizures or reduced alertness. Leave charcoal to clinicians using a protocol.",
+      "source_ids": [
+        "aha-redcross-2024-first-aid-full",
+        "ontario-amatoxin"
+      ],
+      "evidence_strength": "First aid Seizures 2–3 and 5–6, Hypoglycemia 6 and supporting text. Clinical application to charcoal eligibility from Ontario pp. 1–2.",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "F64",
+      "category": "treatment",
+      "claim": "Ontario specifies early, aggressive volume resuscitation for suspected amatoxin ingestion (3–6 L in an adult), then ongoing IV fluid targeting urine output of 2–3 mL/kg/hour.",
+      "source_ids": [
+        "ontario-amatoxin"
+      ],
+      "evidence_strength": "Ontario p. 2 Treatment, volume resuscitation and urine output (cc/kg/hr), also p. 3",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "ontario-amatoxin"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "F65",
+      "category": "other",
+      "claim": "CHOP notes that some authorities suggest oral silymarin, a milk thistle supplement, if IV silibinin is unavailable. Quality varies and gastroenteritis can limit tolerance.",
+      "source_ids": [
+        "chop-hepatotoxic-mushrooms"
+      ],
+      "evidence_strength": "p. 2 III, silymarin and IV, timing caution",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "F66",
+      "category": "evacuation",
+      "claim": "With possible liver injury, reassess immediately and plan transfer if coagulation worsens, urine output falls or mental status changes. Continue stabilization.",
+      "source_ids": [
+        "chop-hepatotoxic-mushrooms",
+        "sfdph-amatoxin-advisory-2026",
+        "cdc-amanita-mmwr-2026",
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "evidence_strength": "Clinical application of CHOP I and VI, San Francisco actions 2–4, May Discussion phases and General Approach e524",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "F67",
+      "category": "treatment",
+      "claim": "Suspected liver toxicity? Trained clinicians should promptly restore volume intravenously and correct electrolyte deficits and hypoglycemia under age-specific protocols.",
+      "source_ids": [
+        "chop-hepatotoxic-mushrooms",
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "evidence_strength": "Field application of CHOP p. 1 I Hydration and 2024 first aid Scope e524 and Various Age Groups",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "F68",
+      "category": "treatment",
+      "claim": "For most mushroom poisonings, give supportive care guided by symptoms while identification proceeds.",
+      "source_ids": [
+        "merck-mushroom-syndromes"
+      ],
+      "evidence_strength": "Opening overview and Early gastrointestinal symptoms",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "merck-mushroom-syndromes"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "F69",
+      "category": "other",
+      "claim": "The 2024 American Heart Association and American Red Cross first aid guideline assumes ready access to emergency services. Advanced training and local protocols take precedence over general first aid advice. Remote care may require adaptation.",
+      "source_ids": [
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "evidence_strength": "Scope e524 immediately before General Approach",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "F70",
+      "category": "evacuation",
+      "claim": "When direct transfer is unsafe or unavailable, arrange stabilization at a reachable facility while the rescue service and receiving team coordinate onward transfer.",
+      "source_ids": [
+        "aha-redcross-2024-first-aid-full",
+        "chop-hepatotoxic-mushrooms",
+        "sfdph-amatoxin-advisory-2026"
+      ],
+      "evidence_strength": "Remote application of first aid Scope, Calling for Help and Positioning 2–4, CHOP VI and footnote *, San Francisco action 4",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "F71",
+      "category": "evacuation",
+      "claim": "For possible nephrotoxic exposures, arrange renal follow-up with the receiving physician and toxicologist before discharge. New flank pain or reduced urine output warrants urgent reassessment even after normal liver tests.",
+      "source_ids": [
+        "chop-hepatotoxic-mushrooms",
+        "merck-mushroom-syndromes"
+      ],
+      "evidence_strength": "Clinical application of Delayed GI symptoms, A. smithiana and Cortinarius, and CHOP VI",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "F72",
+      "category": "treatment",
+      "claim": "Start lifesaving care as you activate rescue. If possible, have a companion call poison control at the same time.",
+      "source_ids": [
+        "aha-redcross-2024-first-aid-full",
+        "poisoncontrol-first-aid",
+        "poisoncontrol-mushroom-warning"
+      ],
+      "evidence_strength": "Field application of NCPC emergency and mushroom advice and Calling for Help",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "F73",
+      "category": "treatment",
+      "claim": "Use age-appropriate techniques and equipment. Involve a caregiver when possible. Infants require specialized handling and infant resuscitation techniques when indicated.",
+      "source_ids": [
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "evidence_strength": "Special Populations, Various Age Groups",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "F74",
+      "category": "diagnosis",
+      "claim": "Record each diner’s age, amount and time eaten, symptom onset and course. Trace each dish separately, including mushrooms picked by others.",
+      "source_ids": [
+        "poisoncontrol-first-aid",
+        "chop-hepatotoxic-mushrooms",
+        "cdc-amanita-mmwr-2026"
+      ],
+      "evidence_strength": "History application of First aid, CHOP p. 1 and Additional Cases and Outcomes",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "F75",
+      "category": "treatment",
+      "claim": "Act on suspicion even without a meter. Reassess symptoms and check glucose when possible, including after apparent recovery.",
+      "source_ids": [
+        "merck-mushroom-syndromes",
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "evidence_strength": "Field application of First Aid for Hypoglycemia 1–2 and Merck Delayed GI symptoms",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "F76",
+      "category": "evacuation",
+      "claim": "Cannot reach poison control? Seek care now if risk is uncertain. Keep trying.",
+      "source_ids": [
+        "aha-redcross-2024-first-aid-full",
+        "ontario-amatoxin",
+        "poisoncontrol-mushroom-warning"
+      ],
+      "evidence_strength": "Remote application of Calling for Help, final mushroom safety tip and Ontario p. 1 Triage",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "F77",
+      "category": "treatment",
+      "claim": "Start consultation promptly. An equipped clinician can follow an established protocol while awaiting advice. If eligibility, dose or route is uncertain, defer charcoal while supporting the airway, replacing losses and arranging transfer.",
+      "source_ids": [
+        "ontario-amatoxin",
+        "chop-hepatotoxic-mushrooms",
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "evidence_strength": "Clinical application of CHOP I, II, IV, Ontario pp. 1–2 Treatment and footnote, AHA Positioning 1–3",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "F78",
+      "category": "treatment",
+      "claim": "If airway protection is uncertain, defer the slurry and support the airway. Put nothing in the mouth during a seizure or while responsiveness is reduced.",
+      "source_ids": [
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "evidence_strength": "First aid application of Positioning 1–3, Seizures 6, Hypoglycemia 2, 5 and 6",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "F79",
+      "category": "treatment",
+      "claim": "Reassess perfusion, breathing and losses after each intervention. Ongoing diarrhea may require further replacement. Scant urine despite restored perfusion warrants urgent evaluation for kidney injury.",
+      "source_ids": [
+        "chop-hepatotoxic-mushrooms",
+        "ontario-amatoxin",
+        "aha-redcross-2024-first-aid-full",
+        "cdc-amanita-mmwr-2026"
+      ],
+      "evidence_strength": "Field application of CHOP I, Ontario p. 2 Treatment, 2024 first aid General Approach and May Discussion, phases of organ injury",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "F80",
+      "category": "treatment",
+      "claim": "Major injury or suspected spinal injury requires immediate rescue. Possible neck, back, hip or pelvic injury? Leave responsive patients breathing normally as found unless unsafe.",
+      "source_ids": [
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "evidence_strength": "General Approach e524, First Aid for Suspected Spinal Injury 1, Positioning 4–5",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "F81",
+      "category": "diagnosis",
+      "claim": "In one adult in the western destroying angel cluster, both aminotransferases were initially normal. Both later rose sharply and the peak INR was markedly elevated.",
+      "source_ids": [
+        "cdc-amanita-mmwr-2026"
+      ],
+      "evidence_strength": "Additional Cases and Outcomes and Table, patient 37, initial and peak AST/ALT and peak INR, footnotes * and †",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "F82",
+      "category": "treatment",
+      "claim": "For severe muscarinic toxicity, an equipped clinician may use the service’s adult or pediatric atropine protocol while seeking poison advice. Reassess breathing, secretions and circulation. If symptoms persist, escalate support and review the diagnosis and further dosing with toxicology.",
+      "source_ids": [
+        "merck-mushroom-syndromes",
+        "poisoncontrol-first-aid",
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "evidence_strength": "Application of Merck Early muscarinic symptoms, NCPC emergency instruction and first aid Scope, General Approach and Special Populations. The mushroom review gives no atropine dose.",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "F83",
+      "category": "treatment",
+      "claim": "The treating physician selects the off-label regimen with toxicology advice on duration and recovery endpoints and pharmacy support for weight-based dosing and dilution.",
+      "source_ids": [
+        "cdc-amanita-mmwr-2026",
+        "chop-hepatotoxic-mushrooms",
+        "acetadote-pi-us"
+      ],
+      "evidence_strength": "Application of CHOP V–VI, May Discussion and product information §§1–2.5. No product indication for mushrooms.",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "F84",
+      "category": "evacuation",
+      "claim": "If vomiting or diarrhea returns after apparent recovery, seek urgent reassessment for liver and kidney injury.",
+      "source_ids": [
+        "sfdph-amatoxin-advisory-2026",
+        "cdc-amanita-mmwr-2026"
+      ],
+      "evidence_strength": "Clinical application of San Francisco p. 1 actions 2–4 and May Discussion phases",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "F87",
+      "category": "treatment",
+      "claim": "An equipped clinician should start indicated pyridoxine promptly under the service protocol while seeking toxicology and pharmacy advice on dosing and preparation, particularly for a child.",
+      "source_ids": [
+        "poisoncontrol-first-aid",
+        "aha-redcross-2024-first-aid-full",
+        "merck-mushroom-syndromes"
+      ],
+      "evidence_strength": "Clinical application of Merck Delayed GI symptoms, Gyromitra, NCPC emergency instruction and AHA Seizures 2–6",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "F89",
+      "category": "diagnosis",
+      "claim": "In May 2026 the CDC described specialized urine testing and a commercially available point-of-care test, but no US-approved clinical test to confirm amatoxin ingestion.",
+      "source_ids": [
+        "cdc-amanita-mmwr-2026"
+      ],
+      "evidence_strength": "Discussion, testing and limitations of confirmation",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "F91",
+      "category": "treatment",
+      "claim": "To interrupt recirculation of amatoxins in bile, CHOP suggests considering repeated activated charcoal if tolerated. Its regimen is 0.5 g/kg per dose up to 10 g by mouth or nasogastric tube every 4 hours. If also using oral silymarin, give it midway between charcoal doses.",
+      "source_ids": [
+        "chop-hepatotoxic-mushrooms"
+      ],
+      "evidence_strength": "p. 2 IV Interruption of Enterohepatic Recirculation, first bullet",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "chop-hepatotoxic-mushrooms"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "F92",
+      "category": "treatment",
+      "claim": "The experimental protocol calls for fasting even if charcoal was omitted, with resumption in consultation with toxicology once liver enzymes normalize. It requires serial laboratory tests and cyclosporine trough levels just before subsequent doses. Obtain informed consent before collecting study samples.",
+      "source_ids": [
+        "ontario-amatoxin"
+      ],
+      "evidence_strength": "Ontario pp. 3–4 Cyclosporine Treatment Protocol only, Treatment, General Lab Work and Study Specific Lab Work",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "ontario-amatoxin"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "F93",
+      "category": "other",
+      "claim": "CHOP’s 2016 example used IV N-acetylcysteine 150 mg/kg over 1 hour, then 12.5 mg/kg/hour for 4 hours, then 6.25 mg/kg/hour until recovery was evident.",
+      "source_ids": [
+        "chop-hepatotoxic-mushrooms"
+      ],
+      "evidence_strength": "p. 2 V Antioxidant Liver Support, p. 3 VI and first footnote, historical example only",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "F95",
+      "category": "treatment",
+      "claim": "The label generally favors 0.45% sodium chloride injection. Consider 5% dextrose in water or sterile water for injection if sodium load is a concern. Account for clinical status, comorbidities and institutional protocol. Adjust final osmolarity to a physiologically safe level, generally at least 150 mOsmol/L in children. Consult pharmacy if unsure.",
+      "source_ids": [
+        "acetadote-pi-us"
+      ],
+      "evidence_strength": "ACETADOTE §2.3 dilution choices and sodium load exception, Table 1 and pediatric footnote *",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false,
+      "label_native": "safety"
+    },
+    {
+      "id": "F96",
+      "category": "treatment",
+      "claim": "For anaphylaxis, activate emergency response and promptly give intramuscular epinephrine in the lateral thigh.",
+      "source_ids": [
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "evidence_strength": "Anaphylaxis e538–539, Background, recommendation 3 and supporting text 1–3, prompt IM route and lateral thigh from supporting text",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "F97",
+      "category": "evacuation",
+      "claim": "Call emergency services immediately for any abnormal responsiveness, including unusual drowsiness despite correct answers, or for loss of balance or vision.",
+      "source_ids": [
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "evidence_strength": "General Approach e524, Positioning 2 and 8",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "F98",
+      "category": "treatment",
+      "claim": "Recheck alertness, breathing, pulse, urine output and, if equipped, glucose. Request advanced help for deterioration or missing support.",
+      "source_ids": [
+        "aha-redcross-2024-first-aid-full",
+        "chop-hepatotoxic-mushrooms",
+        "merck-mushroom-syndromes"
+      ],
+      "evidence_strength": "Transport application of CHOP I, Merck Delayed GI symptoms and AHA Calling for Help",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "F99",
+      "category": "diagnosis",
+      "claim": "Early symptoms generally carry less risk, but *Amanita smithiana* can cause early vomiting and later renal failure.",
+      "source_ids": [
+        "merck-mushroom-syndromes"
+      ],
+      "evidence_strength": "Opening timing exception and Delayed GI symptoms, A. smithiana",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "F100",
+      "category": "treatment",
+      "claim": "An isolated forearm injury need not prevent side positioning in a vomiting patient in shock who breathes normally. Reassess breathing after any move.",
+      "source_ids": [
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "evidence_strength": "Field example applying Positioning 1, 5, 8 and Shock 1–3",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "F101",
+      "category": "evacuation",
+      "claim": "Arrange urgent assessment for new weakness, muscle pain, palpitations, dizziness or visual disturbance. Activate rescue immediately for any potentially serious illness.",
+      "source_ids": [
+        "aha-redcross-2024-first-aid-full",
+        "merck-mushroom-syndromes"
+      ],
+      "evidence_strength": "Clinical application of Merck Delayed muscular and neurologic syndromes and AHA General Approach e524",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "F102",
+      "category": "evacuation",
+      "claim": "The treating clinician and poison center should choose a setting able to observe the patient, repeat tests and escalate care. If those capabilities are lacking, arrange transfer while continuing treatment.",
+      "source_ids": [
+        "ontario-amatoxin",
+        "chop-hepatotoxic-mushrooms",
+        "sfdph-amatoxin-advisory-2026"
+      ],
+      "evidence_strength": "Application of CHOP I, VI and footnote *, Ontario p. 1 Triage and San Francisco action 4",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "F104",
+      "category": "treatment",
+      "claim": "For suspected amatoxin poisoning, ask the hospital toxicologist and pharmacist immediately about eligibility for IV silibinin, supply and access procedures. Continue resuscitation and transfer while they check.",
+      "source_ids": [
+        "chop-hepatotoxic-mushrooms",
+        "cdc-amanita-mmwr-2026",
+        "sfdph-amatoxin-advisory-2026"
+      ],
+      "evidence_strength": "Application of San Francisco actions 3–4, CHOP III and footnotes, May Discussion and ¶¶",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "F105",
+      "category": "treatment",
+      "claim": "Count all pyridoxine already given toward the daily maximum, including doses before transfer. If symptoms persist, maintain emergency support while the clinician and toxicologist reassess the diagnosis and further treatment.",
+      "source_ids": [
+        "aha-redcross-2024-first-aid-full",
+        "merck-mushroom-syndromes"
+      ],
+      "evidence_strength": "Application of Merck Delayed GI symptoms, Gyromitra daily maximum and AHA Positioning 1–3",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "F107",
+      "category": "diagnosis",
+      "claim": "Sweating, shaking, confusion or slurred speech can signal hypoglycemia.",
+      "source_ids": [
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "evidence_strength": "First Aid for Hypoglycemia, background e541",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "F108",
+      "category": "treatment",
+      "claim": "First vomiting at exactly 5 hours after ingestion falls outside Philadelphia’s onset criterion. At exactly 6 hours it warrants evaluation and treatment under that guide, although Ontario’s timing clue requires onset later than 6 hours.",
+      "source_ids": [
+        "chop-hepatotoxic-mushrooms",
+        "ontario-amatoxin"
+      ],
+      "evidence_strength": "Clinical example applying CHOP p. 1 criterion a and Ontario p. 1 Triage Decisions",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "F110",
+      "category": "other",
+      "claim": "Death caps and western destroying angels can grow in parks as well as woodland.",
+      "source_ids": [
+        "cdc-amanita-mmwr-2026"
+      ],
+      "evidence_strength": "Discussion, geographic distribution",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "F111",
+      "category": "treatment",
+      "claim": "Where phone coverage fails, a companion might relay a radio message or go for help.",
+      "source_ids": [
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "evidence_strength": "Remote application of Calling for Help, Positioning 2–4 and supporting text",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "F112",
+      "category": "treatment",
+      "claim": "CHOP lists ondansetron as an option for vomiting in patients without risk factors for a prolonged QT interval.",
+      "source_ids": [
+        "chop-hepatotoxic-mushrooms"
+      ],
+      "evidence_strength": "p. 1 I Hydration final bullet",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "chop-hepatotoxic-mushrooms"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "F113",
+      "category": "treatment",
+      "claim": "For suspected spinal injury, call emergency services immediately and keep the patient as still as possible unless safety requires movement. The general first aid guidance discourages routine use of rigid collars and long spine boards.",
+      "source_ids": [
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "evidence_strength": "Spinal Motion Restriction e567–568, scope and First Aid for Suspected Spinal Injury 1 and 3, Positioning 1 and 4–5",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "F114",
+      "category": "treatment",
+      "claim": "If acetylcysteine overdose is suspected, stop administration immediately and treat according to clinical findings. Call the US Poison Center (1-800-222-1222) for ACETADOTE overdose advice, including whether hemodialysis should be considered.",
+      "source_ids": [
+        "acetadote-pi-us"
+      ],
+      "evidence_strength": "US ACETADOTE §10 Overdosage, opening and final paragraphs",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false,
+      "label_native": "safety"
+    },
+    {
+      "id": "F115",
+      "category": "evacuation",
+      "claim": "Direct transfer unsafe or unavailable? Stabilize at a reachable facility while arranging onward transfer.",
+      "source_ids": [
+        "aha-redcross-2024-first-aid-full",
+        "chop-hepatotoxic-mushrooms",
+        "sfdph-amatoxin-advisory-2026"
+      ],
+      "evidence_strength": "Remote application of Positioning 2–4, CHOP VI and San Francisco action 4",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "F116",
+      "category": "treatment",
+      "claim": "For anaphylaxis in the field, activate emergency services immediately. Patients should use their epinephrine autoinjector if available, with help if needed. If the initial dose fails and help will take longer than 5–10 minutes to arrive, first aid providers may consider a repeat dose.",
+      "source_ids": [
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "evidence_strength": "First Aid for Anaphylaxis e538–539 recommendations 1–4 and supportive text, time refers to expected EMS arrival",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "F118",
+      "category": "evacuation",
+      "claim": "Activate emergency services immediately for any abnormal responsiveness or breathing, major injury or potentially serious illness or injury.",
+      "source_ids": [
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "evidence_strength": "General Approach e524, emergency signs, and Positioning recommendation 2",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "F119",
+      "category": "evacuation",
+      "claim": "For poisoning, the National Capital Poison Center calls for immediate emergency help after collapse, any seizure, trouble breathing or inability to awaken.",
+      "source_ids": [
+        "poisoncontrol-first-aid"
+      ],
+      "evidence_strength": "First aid guidelines, emergency instruction before Swallowed Poisons",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "poisoncontrol-first-aid"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "F120",
+      "category": "treatment",
+      "claim": "Suspect low glucose (shaking or sweating)? If fully alert and swallowing safely, encourage oral glucose now. Without tablets or gel, consider simple sugars such as juice.",
+      "source_ids": [
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "evidence_strength": "First Aid for Hypoglycemia e541, background, 1, 3–4, 6, supportive text 6 and Table 8",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "F121",
+      "category": "evacuation",
+      "claim": "Activate rescue if no improvement within 10 minutes of oral glucose. Never wait with danger signs.",
+      "source_ids": [
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "evidence_strength": "First Aid for Hypoglycemia e541, 2 and General Approach e524",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "F122",
+      "category": "other",
+      "claim": "The 2024 guideline describes rapid correction with at least 20 g of oral glucose or its equivalent in food. Table 8 lists portions containing at least 15 g of simple sugars, such as 1 tablespoon of table sugar. These portions do not necessarily supply 20 g of glucose. Neither passage gives an age-specific pediatric dose.",
+      "source_ids": [
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "evidence_strength": "First Aid for Hypoglycemia e541 supportive text 1 and 3–4, Table 8 heading and first row. Evidence and dietary examples only.",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "F123",
+      "category": "treatment",
+      "claim": "A companion can offer oral glucose to a fully alert child who swallows safely while another rescuer seeks advice. Tell the dispatcher or poison center what is available and ask about the amount. Start first aid even if there is no chart or phone signal.",
+      "source_ids": [
+        "aha-redcross-2024-first-aid-full",
+        "poisoncontrol-first-aid",
+        "poisoncontrol-mushroom-warning"
+      ],
+      "evidence_strength": "Field example applying Hypoglycemia 1–4, 6, Table 8, Various Age Groups, General Approach e525 (dispatcher), NCPC Get expert help and mushroom safety tips",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "F124",
+      "category": "treatment",
+      "claim": "Trained clinicians with IV access should follow their service’s pediatric or adult dextrose protocol and reassess glucose and responsiveness. Without access, request an equipped team en route.",
+      "source_ids": [
+        "aha-redcross-2024-first-aid-full",
+        "chop-hepatotoxic-mushrooms",
+        "merck-mushroom-syndromes"
+      ],
+      "evidence_strength": "Field application of First Aid for Hypoglycemia 2 and 6, supportive text 2, Scope and Various Age Groups, CHOP I and Merck Delayed GI symptoms",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "F125",
+      "category": "diagnosis",
+      "claim": "Children and adults who ate western destroying angels developed abdominal pain, nausea, vomiting and diarrhea 8–12 hours after the meal.",
+      "source_ids": [
+        "cdc-amanita-mmwr-2026"
+      ],
+      "evidence_strength": "Additional Cases and Outcomes, Amanita ocreata poisonings, patients 34–37 and 39, timing from meals rather than Table symptom-to-visit column",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "F126",
+      "category": "treatment",
+      "claim": "San Francisco calls for aggressive fluid resuscitation and electrolyte replacement in suspected amatoxin poisoning.",
+      "source_ids": [
+        "sfdph-amatoxin-advisory-2026"
+      ],
+      "evidence_strength": "February 17, 2026 p. 1 action 4",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "sfdph-amatoxin-advisory-2026"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "F127",
+      "category": "evacuation",
+      "claim": "Start transfer to a liver transplant center immediately if acute liver failure is suspected. Stabilize in parallel. Do not wait for a response to fluids, drug delivery or further decline in consciousness.",
+      "source_ids": [
+        "sfdph-amatoxin-advisory-2026",
+        "chop-hepatotoxic-mushrooms",
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "evidence_strength": "Remote application of San Francisco p. 1 action 4, CHOP VI and first aid Positioning 2–3",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "F128",
+      "category": "treatment",
+      "claim": "Maintain airway and circulatory support. For anaphylaxis that persists, escalate resuscitation and use the service’s age-specific protocol for further epinephrine.",
+      "source_ids": [
+        "aha-redcross-2024-first-aid-full",
+        "acetadote-pi-us"
+      ],
+      "evidence_strength": "Clinical application of 2024 first aid Anaphylaxis supportive text 1–3, Scope and Various Age Groups and US label §5.1",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "F129",
+      "category": "diagnosis",
+      "claim": "Through apparent recovery, keep following glucose, creatinine, aminotransferases and INR. The receiving physician and toxicologist set testing intervals according to the course and any treatment-specific schedule.",
+      "source_ids": [
+        "chop-hepatotoxic-mushrooms",
+        "merck-mushroom-syndromes",
+        "sfdph-amatoxin-advisory-2026"
+      ],
+      "evidence_strength": "Clinical application of CHOP I and VI, Merck Delayed GI symptoms and San Francisco actions 2–4",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "F130",
+      "category": "other",
+      "claim": "Life-threatening complications of overdose include anaphylaxis, cerebral edema and hemolytic uremic syndrome. New mental status changes, abnormal pupils or seizures can signal cerebral edema.",
+      "source_ids": [
+        "acetadote-pi-us"
+      ],
+      "evidence_strength": "US prescribing information §10 Overdosage, complications and presentations",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false,
+      "label_native": "safety"
+    },
+    {
+      "id": "F131",
+      "category": "evacuation",
+      "claim": "If risk remains uncertain and poison control is unreachable, seek medical care now and keep trying en route. For potentially serious illness or suspected liver toxicity, start treatment and evacuation as you summon help. This includes a well child who may have eaten a death cap.",
+      "source_ids": [
+        "aha-redcross-2024-first-aid-full",
+        "ontario-amatoxin",
+        "poisoncontrol-mushroom-warning",
+        "chop-hepatotoxic-mushrooms"
+      ],
+      "evidence_strength": "Remote application of Calling for Help and Positioning 2–4, Ontario Triage, NCPC final mushroom tip and CHOP opening d",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "F132",
+      "category": "treatment",
+      "claim": "Stop oral treatment as soon as alertness falls or swallowing becomes unsafe. Support the airway and withhold oral fluids and medicines, including glucose gel and tablets.",
+      "source_ids": [
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "evidence_strength": "Clinical application of First Aid for Hypoglycemia 2 and 6, Seizures 6 and Positioning 1–3 and 8",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "F133",
+      "category": "diagnosis",
+      "claim": "Some *Inocybe* and *Clitocybe* species can cause sweating, small pupils, copious bronchial secretions, wheezing, bradycardia and cramps. Muscarinic symptoms are often mild, usually beginning within 30 minutes and resolving within 12 hours.",
+      "source_ids": [
+        "merck-mushroom-syndromes"
+      ],
+      "evidence_strength": "Early muscarinic symptoms, organisms, findings and usual course",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "F134",
+      "category": "diagnosis",
+      "claim": "San Francisco describes vomiting, severe cramps and watery diarrhea starting 6–24 hours after ingestion. Symptoms can ease at 18–36 hours as liver enzymes rise. Convulsions can accompany advanced injury.",
+      "source_ids": [
+        "sfdph-amatoxin-advisory-2026"
+      ],
+      "evidence_strength": "February 17, 2026 p. 1 variable stages from ingestion, first three bullets",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "F135",
+      "category": "treatment",
+      "claim": "Use a fresh single-dose vial and inspect the solution for particles and discoloration. Slight pink or purple color after puncture does not itself imply deterioration. Discard any unused portion. Never use a previously opened vial for IV administration.",
+      "source_ids": [
+        "acetadote-pi-us"
+      ],
+      "evidence_strength": "US ACETADOTE §2.3 preparation and inspection immediately before §2.4, §3 single-dose vial",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false,
+      "label_native": "safety"
+    },
+    {
+      "id": "F136",
+      "category": "treatment",
+      "claim": "Reduced alertness or unsafe swallow? Activate rescue now, support the airway and give no oral glucose or fluids.",
+      "source_ids": [
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "evidence_strength": "Clinical application of Positioning 1–3 and 8, Hypoglycemia 2, 6 and supportive text 6, Seizures 6",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "F137",
+      "category": "other",
+      "claim": "The supporting text describes this sublingual method with about 1 teaspoon of granulated sugar for responsive children unwilling to swallow. It gives no repeat schedule.",
+      "source_ids": [
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "evidence_strength": "First Aid for Hypoglycemia e541, supportive text 5, distinct from dietary portions in Table 8",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "F138",
+      "category": "treatment",
+      "claim": "If a treatment protocol requires fasting, alert the treating clinician immediately to suspected hypoglycemia. Arrange prompt IV correction and monitoring while the clinician and toxicologist address the restriction.",
+      "source_ids": [
+        "chop-hepatotoxic-mushrooms",
+        "ontario-amatoxin",
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "evidence_strength": "Clinical application of CHOP I Hydration, Ontario pp. 2–3 fasting and First Aid for Hypoglycemia supportive text 2. No fasting exception or pediatric infusion dose specified.",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "F139",
+      "category": "treatment",
+      "claim": "A diner with mild cramps after an unidentified mushroom needs poison advice. Those symptoms alone do not establish severe muscarinic poisoning. A second diner has severe cramps after a confirmed muscarinic exposure. Activate rescue for severe pain. The clinician and toxicologist should weigh atropine even if cramping is the only manifestation.",
+      "source_ids": [
+        "merck-mushroom-syndromes",
+        "aha-redcross-2024-first-aid-full",
+        "poisoncontrol-mushroom-warning"
+      ],
+      "evidence_strength": "Clinical comparison applying Early gastrointestinal symptoms and Early muscarinic symptoms (examples, no exclusive list), General Approach e524 and NCPC final mushroom safety tip",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "F140",
+      "category": "treatment",
+      "claim": "Cooking fumes from some poisonous mushrooms can also cause poisoning. Move to fresh air immediately, avoid further exposure and ventilate the area if safe. Call emergency services first for breathing difficulty. Seek poison advice promptly.",
+      "source_ids": [
+        "poisoncontrol-mushroom-warning",
+        "poisoncontrol-first-aid"
+      ],
+      "evidence_strength": "NCPC mushroom Prevention tips and First aid, Inhaled and emergency instruction",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "poisoncontrol-mushroom-warning",
+        "poisoncontrol-first-aid"
+      ],
+      "wilderness_specific": false
+    }
+  ],
+  "numeric_claims": [
+    {
+      "claim_id": "N01",
+      "type": "timing_criterion",
+      "statement": "Evaluate and treat if vomiting starts >5 hours after ingestion, significant vomiting and diarrhea persist or worsen past 5 hours, labs show hepatitis or identification suggests a liver toxin.",
+      "source_ids": [
+        "chop-hepatotoxic-mushrooms"
+      ],
+      "source_location": "Quick Treatment Tips p. 1, opening criteria a–d",
+      "value": "5",
+      "unit": "hours",
+      "indication": "CHOP new vomiting after this point or significant vomiting and diarrhea persisting or worsening beyond it, measured from ingestion",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "chop-hepatotoxic-mushrooms"
+      ],
+      "verified": false
+    },
+    {
+      "claim_id": "N02",
+      "type": "timing_criterion",
+      "statement": "Ontario flags gastrointestinal symptoms starting >6 hours after ingestion, elevated liver enzymes or a description, photo or specimen suggesting or confirming amatoxin exposure.",
+      "source_ids": [
+        "ontario-amatoxin"
+      ],
+      "source_location": "July 2022 p. 1, Triage Decisions, characteristics",
+      "value": "6",
+      "unit": "hours",
+      "indication": "Ontario onset strictly later than this is a triage clue only",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false
+    },
+    {
+      "claim_id": "N03",
+      "type": "timing_criterion",
+      "statement": "The February 2026 San Francisco advisory asks clinicians to consider IV silibinin (Legalon SIL) within 24 hours for suspected amatoxin poisoning.",
+      "source_ids": [
+        "sfdph-amatoxin-advisory-2026"
+      ],
+      "source_location": "p. 1 actions 3–4, no separate time origin or exclusion rule",
+      "value": "24",
+      "unit": "hours",
+      "indication": "San Francisco advisory window for consideration of IV silibinin",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "sfdph-amatoxin-advisory-2026"
+      ],
+      "verified": false,
+      "drug": "silibinin",
+      "route": "IV"
+    },
+    {
+      "claim_id": "N04",
+      "type": "timing_criterion",
+      "statement": "CHOP advises against medical clearance after suspected hepatotoxic ingestion until the patient is asymptomatic and serum aminotransferases are documented normal at 24–36 hours.",
+      "source_ids": [
+        "chop-hepatotoxic-mushrooms"
+      ],
+      "source_location": "p. 3 VI Additional Notes, delayed liver injury",
+      "value": "24–36",
+      "unit": "hours",
+      "indication": "CHOP minimum clearance conditions include normal aminotransferases in this window and no symptoms",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "chop-hepatotoxic-mushrooms"
+      ],
+      "verified": false
+    },
+    {
+      "claim_id": "N05",
+      "type": "timing_criterion",
+      "statement": "Ontario advises considering a single dose of activated charcoal for all suspected amatoxin ingestions within 12 hours of ingestion if there are no contraindications. If selected, give 1 g/kg for children or 25 g for adults by mouth or nasogastric tube only as tolerated. These doses are already half the center’s usual amounts because the mass of toxin is small despite its potency.",
+      "source_ids": [
+        "ontario-amatoxin"
+      ],
+      "source_location": "Ontario p. 2 Treatment, single dose, route, tolerance and reduced-dose footnote",
+      "value": "12",
+      "unit": "hours",
+      "indication": "Ontario consideration of single-dose charcoal after ingestion if appropriate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "ontario-amatoxin"
+      ],
+      "verified": false,
+      "drug": "activated charcoal",
+      "route": "oral or nasogastric"
+    },
+    {
+      "claim_id": "N06",
+      "type": "medication_concentration",
+      "statement": "For suspected hepatotoxic ingestion, CHOP advises prompt intravenous (IV) boluses of 0.9% saline to restore circulating volume. Correct hypoglycemia and electrolyte deficits. Adjust ongoing IV fluid to promote brisk urine output while maintaining normal serum sodium.",
+      "source_ids": [
+        "chop-hepatotoxic-mushrooms"
+      ],
+      "source_location": "p. 1 I Hydration",
+      "value": "0.9",
+      "unit": "%",
+      "indication": "CHOP saline concentration for volume restoration",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "chop-hepatotoxic-mushrooms"
+      ],
+      "verified": false,
+      "route": "IV",
+      "drug": "sodium chloride"
+    },
+    {
+      "claim_id": "N07",
+      "type": "timing_criterion",
+      "statement": "The US Centers for Disease Control and Prevention (CDC) describe liver injury, coagulopathy and acute kidney injury at 12–36 hours after ingestion. Liver function can worsen at 2–6 days, sometimes progressing to liver and kidney failure.",
+      "source_ids": [
+        "cdc-amanita-mmwr-2026"
+      ],
+      "source_location": "Discussion, phases two and three",
+      "value": "12–36",
+      "unit": "hours",
+      "indication": "May report second phase",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false
+    },
+    {
+      "claim_id": "N08",
+      "type": "timing_criterion",
+      "statement": "The US Centers for Disease Control and Prevention (CDC) describe liver injury, coagulopathy and acute kidney injury at 12–36 hours after ingestion. Liver function can worsen at 2–6 days, sometimes progressing to liver and kidney failure.",
+      "source_ids": [
+        "cdc-amanita-mmwr-2026"
+      ],
+      "source_location": "Discussion, phases two and three",
+      "value": "2–6",
+      "unit": "days",
+      "indication": "May report third phase",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false
+    },
+    {
+      "claim_id": "N09",
+      "type": "timing_criterion",
+      "statement": "Ontario describes typical gastrointestinal onset at 6–12 hours and hepatotoxicity at 24–96 hours after ingestion, sometimes with renal injury.",
+      "source_ids": [
+        "ontario-amatoxin"
+      ],
+      "source_location": "p. 1 Clinical Effects",
+      "value": "6–12",
+      "unit": "hours",
+      "indication": "Ontario typical gastrointestinal onset",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false
+    },
+    {
+      "claim_id": "N10",
+      "type": "timing_criterion",
+      "statement": "Ontario describes typical gastrointestinal onset at 6–12 hours and hepatotoxicity at 24–96 hours after ingestion, sometimes with renal injury.",
+      "source_ids": [
+        "ontario-amatoxin"
+      ],
+      "source_location": "p. 1 Clinical Effects",
+      "value": "24–96",
+      "unit": "hours",
+      "indication": "Ontario hepatotoxicity course",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false
+    },
+    {
+      "claim_id": "N11",
+      "type": "timing_criterion",
+      "statement": "*Amanita smithiana* can cause vomiting within a few hours despite a usually later gastrointestinal presentation. Renal failure usually develops within 1–2 weeks of ingestion and often requires dialysis.",
+      "source_ids": [
+        "merck-mushroom-syndromes"
+      ],
+      "source_location": "Introductory timing exception and Delayed GI symptoms, A. smithiana",
+      "value": "1–2",
+      "unit": "weeks",
+      "indication": "A. smithiana renal failure",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false
+    },
+    {
+      "claim_id": "N12",
+      "type": "timing_criterion",
+      "statement": "After *Cortinarius*, flank pain and reduced urine output may herald renal failure 3–20 days after ingestion. Recovery is often spontaneous, though permanent damage is possible. Merck notes that short-term dialysis may be needed if renal function fails to improve in 3–5 days.",
+      "source_ids": [
+        "merck-mushroom-syndromes"
+      ],
+      "source_location": "Delayed GI symptoms, Cortinarius, onset and conditional dialysis discussion",
+      "value": "3–20",
+      "unit": "days",
+      "indication": "Cortinarius renal failure",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false
+    },
+    {
+      "claim_id": "N13",
+      "type": "timing_criterion",
+      "statement": "Fatigue, muscle pain and weakness 24–72 hours after eating *Tricholoma* can signal rhabdomyolysis. Some *Russula* poisonings also injure myocardium, causing hypotension or arrhythmias.",
+      "source_ids": [
+        "merck-mushroom-syndromes"
+      ],
+      "source_location": "Delayed muscular symptoms",
+      "value": "24–72",
+      "unit": "hours",
+      "indication": "Tricholoma muscle toxicity",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false
+    },
+    {
+      "claim_id": "N14",
+      "type": "timing_criterion",
+      "statement": "Activate emergency services for failure to improve within 10 minutes of oral glucose. A seizure or inability to swallow requires immediate activation. Never give oral glucose to someone who is not awake or cannot swallow.",
+      "source_ids": [
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "source_location": "First Aid for Hypoglycemia e541, 2 and 6, supportive text 6",
+      "value": "10",
+      "unit": "minutes",
+      "indication": "Emergency activation if hypoglycemia does not improve within this time after oral glucose",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "verified": false
+    },
+    {
+      "claim_id": "N15",
+      "type": "medication_dose",
+      "statement": "For *Gyromitra* neurologic toxicity, Merck specifies pyridoxine 70 mg/kg by slow IV infusion over 4–6 hours, with a maximum of 5 g per day.",
+      "source_ids": [
+        "merck-mushroom-syndromes"
+      ],
+      "source_location": "Delayed GI symptoms, Gyromitra, neurologic treatment",
+      "value": "70",
+      "unit": "mg/kg",
+      "indication": "Merck Gyromitra neurologic toxicity, dose",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "merck-mushroom-syndromes"
+      ],
+      "verified": false,
+      "drug": "pyridoxine",
+      "route": "IV"
+    },
+    {
+      "claim_id": "N16",
+      "type": "duration",
+      "statement": "For *Gyromitra* neurologic toxicity, Merck specifies pyridoxine 70 mg/kg by slow IV infusion over 4–6 hours, with a maximum of 5 g per day.",
+      "source_ids": [
+        "merck-mushroom-syndromes"
+      ],
+      "source_location": "Delayed GI symptoms, Gyromitra, neurologic treatment",
+      "value": "4–6",
+      "unit": "hours",
+      "indication": "Merck Gyromitra neurologic toxicity, slow infusion duration",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "merck-mushroom-syndromes"
+      ],
+      "verified": false,
+      "drug": "pyridoxine",
+      "route": "IV"
+    },
+    {
+      "claim_id": "N17",
+      "type": "medication_dose",
+      "statement": "For *Gyromitra* neurologic toxicity, Merck specifies pyridoxine 70 mg/kg by slow IV infusion over 4–6 hours, with a maximum of 5 g per day.",
+      "source_ids": [
+        "merck-mushroom-syndromes"
+      ],
+      "source_location": "Delayed GI symptoms, Gyromitra, neurologic treatment",
+      "value": "5",
+      "unit": "g",
+      "indication": "Merck Gyromitra neurologic toxicity, maximum daily dose",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "merck-mushroom-syndromes"
+      ],
+      "verified": false,
+      "drug": "pyridoxine",
+      "route": "IV"
+    },
+    {
+      "claim_id": "N18",
+      "type": "other",
+      "statement": "The US indication for ACETADOTE (acetylcysteine injection) is to prevent or reduce liver injury after a potentially hepatotoxic amount of acetaminophen, whether an acute ingestion or repeated supratherapeutic ingestion. It covers adults and children weighing at least 5 kg. Dosing below 5 kg has not been studied. Pediatric use rests on clinical practice, with no adequate controlled pediatric studies.",
+      "source_ids": [
+        "acetadote-pi-us"
+      ],
+      "source_location": "§§1 and 8.4 and §2.5 Table 2 footnote **",
+      "value": "5",
+      "unit": "kg",
+      "indication": "ACETADOTE labeled acetaminophen indication minimum weight",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false,
+      "label_native": "indication",
+      "drug": "acetylcysteine"
+    },
+    {
+      "claim_id": "N19",
+      "type": "other",
+      "statement": "Prior hypersensitivity to acetylcysteine is a contraindication. Dilute ACETADOTE before IV use. Reduce total infusion volume for weight below 40 kg or any need for fluid restriction. Overload can cause hyponatremia, seizures and death.",
+      "source_ids": [
+        "acetadote-pi-us"
+      ],
+      "source_location": "Highlights, Contraindications and Warnings, §§2.3, 4, 5.2, Table 2 for separate acetaminophen weight bands",
+      "value": "40",
+      "unit": "kg",
+      "indication": "ACETADOTE volume reduction below this weight or for fluid restriction",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false,
+      "label_native": "safety",
+      "drug": "acetylcysteine"
+    },
+    {
+      "claim_id": "N20",
+      "type": "other",
+      "statement": "The May 2026 report counted 39 cases of suspected amatoxin poisoning in northern California, with 32 recoveries without transplant, 3 liver transplants and 4 deaths. Inclusion required hospitalization within a week of known or likely wild mushroom ingestion and liver injury consistent with amatoxin poisoning. Milder cases were probably underreported.",
+      "source_ids": [
+        "cdc-amanita-mmwr-2026"
+      ],
+      "source_location": "Abstract, Public Health Response case definition, Table outcomes and Discussion limitations",
+      "value": "39",
+      "unit": "cases",
+      "indication": "Northern California investigation only",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false
+    },
+    {
+      "claim_id": "N21",
+      "type": "other",
+      "statement": "The May 2026 report counted 39 cases of suspected amatoxin poisoning in northern California, with 32 recoveries without transplant, 3 liver transplants and 4 deaths. Inclusion required hospitalization within a week of known or likely wild mushroom ingestion and liver injury consistent with amatoxin poisoning. Milder cases were probably underreported.",
+      "source_ids": [
+        "cdc-amanita-mmwr-2026"
+      ],
+      "source_location": "Abstract, Public Health Response case definition, Table outcomes and Discussion limitations",
+      "value": "32",
+      "unit": "recoveries",
+      "indication": "Northern California investigation only",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false
+    },
+    {
+      "claim_id": "N22",
+      "type": "other",
+      "statement": "The May 2026 report counted 39 cases of suspected amatoxin poisoning in northern California, with 32 recoveries without transplant, 3 liver transplants and 4 deaths. Inclusion required hospitalization within a week of known or likely wild mushroom ingestion and liver injury consistent with amatoxin poisoning. Milder cases were probably underreported.",
+      "source_ids": [
+        "cdc-amanita-mmwr-2026"
+      ],
+      "source_location": "Abstract, Public Health Response case definition, Table outcomes and Discussion limitations",
+      "value": "3",
+      "unit": "liver transplants",
+      "indication": "Northern California investigation only",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false
+    },
+    {
+      "claim_id": "N23",
+      "type": "other",
+      "statement": "The May 2026 report counted 39 cases of suspected amatoxin poisoning in northern California, with 32 recoveries without transplant, 3 liver transplants and 4 deaths. Inclusion required hospitalization within a week of known or likely wild mushroom ingestion and liver injury consistent with amatoxin poisoning. Milder cases were probably underreported.",
+      "source_ids": [
+        "cdc-amanita-mmwr-2026"
+      ],
+      "source_location": "Abstract, Public Health Response case definition, Table outcomes and Discussion limitations",
+      "value": "4",
+      "unit": "deaths",
+      "indication": "Northern California investigation only",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false
+    },
+    {
+      "claim_id": "N24",
+      "type": "medication_dose",
+      "statement": "Ontario advises considering a single dose of activated charcoal for all suspected amatoxin ingestions within 12 hours of ingestion if there are no contraindications. If selected, give 1 g/kg for children or 25 g for adults by mouth or nasogastric tube only as tolerated. These doses are already half the center’s usual amounts because the mass of toxin is small despite its potency.",
+      "source_ids": [
+        "ontario-amatoxin"
+      ],
+      "source_location": "p. 2 Treatment, single dose and reduced-dose footnote",
+      "value": "1",
+      "unit": "g/kg",
+      "indication": "Ontario single dose for suspected amatoxin within 12 hours if no contraindication, as tolerated",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "ontario-amatoxin"
+      ],
+      "verified": false,
+      "drug": "activated charcoal",
+      "route": "oral or nasogastric",
+      "population": "pediatric"
+    },
+    {
+      "claim_id": "N25",
+      "type": "medication_dose",
+      "statement": "Ontario advises considering a single dose of activated charcoal for all suspected amatoxin ingestions within 12 hours of ingestion if there are no contraindications. If selected, give 1 g/kg for children or 25 g for adults by mouth or nasogastric tube only as tolerated. These doses are already half the center’s usual amounts because the mass of toxin is small despite its potency.",
+      "source_ids": [
+        "ontario-amatoxin"
+      ],
+      "source_location": "p. 2 Treatment, single dose and reduced-dose footnote",
+      "value": "25",
+      "unit": "g",
+      "indication": "Ontario single dose for suspected amatoxin within 12 hours if no contraindication, as tolerated",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "ontario-amatoxin"
+      ],
+      "verified": false,
+      "drug": "activated charcoal",
+      "route": "oral or nasogastric",
+      "population": "adult"
+    },
+    {
+      "claim_id": "N26",
+      "type": "medication_dose",
+      "statement": "To interrupt recirculation of amatoxins in bile, CHOP suggests considering repeated activated charcoal if tolerated. Its regimen is 0.5 g/kg per dose up to 10 g by mouth or nasogastric tube every 4 hours. If also using oral silymarin, give it midway between charcoal doses.",
+      "source_ids": [
+        "chop-hepatotoxic-mushrooms"
+      ],
+      "source_location": "p. 2 IV Interruption of Enterohepatic Recirculation, first bullet",
+      "value": "0.5",
+      "unit": "g/kg",
+      "indication": "CHOP repeated charcoal if tolerated to interrupt amatoxin recirculation, per dose",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "chop-hepatotoxic-mushrooms"
+      ],
+      "verified": false,
+      "drug": "activated charcoal",
+      "route": "oral or nasogastric"
+    },
+    {
+      "claim_id": "N27",
+      "type": "medication_dose",
+      "statement": "To interrupt recirculation of amatoxins in bile, CHOP suggests considering repeated activated charcoal if tolerated. Its regimen is 0.5 g/kg per dose up to 10 g by mouth or nasogastric tube every 4 hours. If also using oral silymarin, give it midway between charcoal doses.",
+      "source_ids": [
+        "chop-hepatotoxic-mushrooms"
+      ],
+      "source_location": "p. 2 IV Interruption of Enterohepatic Recirculation, first bullet",
+      "value": "10",
+      "unit": "g",
+      "indication": "CHOP repeated charcoal if tolerated to interrupt amatoxin recirculation, maximum per dose",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "chop-hepatotoxic-mushrooms"
+      ],
+      "verified": false,
+      "drug": "activated charcoal",
+      "route": "oral or nasogastric"
+    },
+    {
+      "claim_id": "N28",
+      "type": "timing_criterion",
+      "statement": "To interrupt recirculation of amatoxins in bile, CHOP suggests considering repeated activated charcoal if tolerated. Its regimen is 0.5 g/kg per dose up to 10 g by mouth or nasogastric tube every 4 hours. If also using oral silymarin, give it midway between charcoal doses.",
+      "source_ids": [
+        "chop-hepatotoxic-mushrooms"
+      ],
+      "source_location": "p. 2 IV Interruption of Enterohepatic Recirculation, first bullet",
+      "value": "4",
+      "unit": "hours",
+      "indication": "CHOP repeated charcoal if tolerated to interrupt amatoxin recirculation, dosing interval",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "chop-hepatotoxic-mushrooms"
+      ],
+      "verified": false,
+      "drug": "activated charcoal",
+      "route": "oral or nasogastric"
+    },
+    {
+      "claim_id": "N29",
+      "type": "medication_dose",
+      "statement": "CHOP’s 2016 example used IV N-acetylcysteine 150 mg/kg over 1 hour, then 12.5 mg/kg/hour for 4 hours, then 6.25 mg/kg/hour until recovery was evident.",
+      "source_ids": [
+        "chop-hepatotoxic-mushrooms"
+      ],
+      "source_location": "p. 2 V Antioxidant Liver Support, p. 3 VI and first footnote, historical example only",
+      "value": "150",
+      "unit": "mg/kg",
+      "indication": "CHOP 2016 off-label example for mushroom toxicity, initial dose",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false,
+      "drug": "acetylcysteine",
+      "route": "IV"
+    },
+    {
+      "claim_id": "N30",
+      "type": "duration",
+      "statement": "CHOP’s 2016 example used IV N-acetylcysteine 150 mg/kg over 1 hour, then 12.5 mg/kg/hour for 4 hours, then 6.25 mg/kg/hour until recovery was evident.",
+      "source_ids": [
+        "chop-hepatotoxic-mushrooms"
+      ],
+      "source_location": "p. 2 V Antioxidant Liver Support, p. 3 VI and first footnote, historical example only",
+      "value": "1",
+      "unit": "hour",
+      "indication": "CHOP 2016 off-label example for mushroom toxicity, initial infusion",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false,
+      "drug": "acetylcysteine",
+      "route": "IV"
+    },
+    {
+      "claim_id": "N31",
+      "type": "medication_dose",
+      "statement": "CHOP’s 2016 example used IV N-acetylcysteine 150 mg/kg over 1 hour, then 12.5 mg/kg/hour for 4 hours, then 6.25 mg/kg/hour until recovery was evident.",
+      "source_ids": [
+        "chop-hepatotoxic-mushrooms"
+      ],
+      "source_location": "p. 2 V Antioxidant Liver Support, p. 3 VI and first footnote, historical example only",
+      "value": "12.5",
+      "unit": "mg/kg/hour",
+      "indication": "CHOP 2016 off-label example for mushroom toxicity, second rate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false,
+      "drug": "acetylcysteine",
+      "route": "IV"
+    },
+    {
+      "claim_id": "N32",
+      "type": "duration",
+      "statement": "CHOP’s 2016 example used IV N-acetylcysteine 150 mg/kg over 1 hour, then 12.5 mg/kg/hour for 4 hours, then 6.25 mg/kg/hour until recovery was evident.",
+      "source_ids": [
+        "chop-hepatotoxic-mushrooms"
+      ],
+      "source_location": "p. 2 V Antioxidant Liver Support, p. 3 VI and first footnote, historical example only",
+      "value": "4",
+      "unit": "hours",
+      "indication": "CHOP 2016 off-label example for mushroom toxicity, second infusion",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false,
+      "drug": "acetylcysteine",
+      "route": "IV"
+    },
+    {
+      "claim_id": "N33",
+      "type": "medication_dose",
+      "statement": "CHOP’s 2016 example used IV N-acetylcysteine 150 mg/kg over 1 hour, then 12.5 mg/kg/hour for 4 hours, then 6.25 mg/kg/hour until recovery was evident.",
+      "source_ids": [
+        "chop-hepatotoxic-mushrooms"
+      ],
+      "source_location": "p. 2 V Antioxidant Liver Support, p. 3 VI and first footnote, historical example only",
+      "value": "6.25",
+      "unit": "mg/kg/hour",
+      "indication": "CHOP 2016 off-label example for mushroom toxicity, rate until recovery evident",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false,
+      "drug": "acetylcysteine",
+      "route": "IV"
+    },
+    {
+      "claim_id": "N34",
+      "type": "medication_dose",
+      "statement": "CHOP’s 2016 guide considered early silibinin reasonable and described silibinin dihemisuccinate 5 mg/kg followed by a continuous infusion of 20 mg/kg/day. Its trial access instructions date from that period. The center did not vet the investigator’s separate protocol.",
+      "source_ids": [
+        "chop-hepatotoxic-mushrooms"
+      ],
+      "source_location": "p. 2 III, p. 3 footnotes * and **, historical dosing description only",
+      "value": "5",
+      "unit": "mg/kg",
+      "indication": "CHOP historical silibinin example only, initial dose",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false,
+      "drug": "silibinin dihemisuccinate",
+      "route": "IV"
+    },
+    {
+      "claim_id": "N35",
+      "type": "medication_dose",
+      "statement": "CHOP’s 2016 guide considered early silibinin reasonable and described silibinin dihemisuccinate 5 mg/kg followed by a continuous infusion of 20 mg/kg/day. Its trial access instructions date from that period. The center did not vet the investigator’s separate protocol.",
+      "source_ids": [
+        "chop-hepatotoxic-mushrooms"
+      ],
+      "source_location": "p. 2 III, p. 3 footnotes * and **, historical dosing description only",
+      "value": "20",
+      "unit": "mg/kg/day",
+      "indication": "CHOP historical silibinin example only, continuous infusion",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false,
+      "drug": "silibinin dihemisuccinate",
+      "route": "IV"
+    },
+    {
+      "claim_id": "N36",
+      "type": "other",
+      "statement": "The US indication for ACETADOTE (acetylcysteine injection) is to prevent or reduce liver injury after a potentially hepatotoxic amount of acetaminophen, whether an acute ingestion or repeated supratherapeutic ingestion. It covers adults and children weighing at least 5 kg. Dosing below 5 kg has not been studied. Pediatric use rests on clinical practice, with no adequate controlled pediatric studies.",
+      "source_ids": [
+        "acetadote-pi-us"
+      ],
+      "source_location": "§8.4 and §2.5 Table 2 footnote **",
+      "value": "5",
+      "unit": "kg",
+      "indication": "ACETADOTE dosing unstudied below this weight for the labeled use",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false,
+      "label_native": "indication",
+      "drug": "acetylcysteine"
+    },
+    {
+      "claim_id": "N37",
+      "type": "timing_criterion",
+      "statement": "First vomiting at exactly 5 hours after ingestion falls outside Philadelphia’s onset criterion. At exactly 6 hours it warrants evaluation and treatment under that guide, although Ontario’s timing clue requires onset later than 6 hours.",
+      "source_ids": [
+        "chop-hepatotoxic-mushrooms",
+        "ontario-amatoxin"
+      ],
+      "source_location": "Clinical example applying CHOP p. 1 criterion a and Ontario p. 1 Triage Decisions",
+      "value": "5",
+      "unit": "hours",
+      "indication": "Example at exact CHOP boundary after ingestion",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false
+    },
+    {
+      "claim_id": "N38",
+      "type": "timing_criterion",
+      "statement": "First vomiting at exactly 5 hours after ingestion falls outside Philadelphia’s onset criterion. At exactly 6 hours it warrants evaluation and treatment under that guide, although Ontario’s timing clue requires onset later than 6 hours.",
+      "source_ids": [
+        "chop-hepatotoxic-mushrooms",
+        "ontario-amatoxin"
+      ],
+      "source_location": "CHOP p. 1 criterion a (>5 hours) and Ontario p. 1 Triage Decisions (>6 hours), example at exactly 6 hours",
+      "value": "6",
+      "unit": "hours",
+      "indication": "Example at exact Ontario boundary after ingestion",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false
+    },
+    {
+      "claim_id": "N39",
+      "type": "other",
+      "statement": "Ontario specifies early, aggressive volume resuscitation for suspected amatoxin ingestion (3–6 L in an adult), then ongoing IV fluid targeting urine output of 2–3 mL/kg/hour.",
+      "source_ids": [
+        "ontario-amatoxin"
+      ],
+      "source_location": "Ontario p. 2 Treatment, volume resuscitation and urine output (cc/kg/hr), also p. 3",
+      "value": "3–6",
+      "unit": "L",
+      "indication": "Ontario early volume resuscitation for suspected amatoxin ingestion in adults only",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "ontario-amatoxin"
+      ],
+      "verified": false,
+      "population": "adult",
+      "route": "IV"
+    },
+    {
+      "claim_id": "N40",
+      "type": "other",
+      "statement": "Ontario specifies early, aggressive volume resuscitation for suspected amatoxin ingestion (3–6 L in an adult), then ongoing IV fluid targeting urine output of 2–3 mL/kg/hour.",
+      "source_ids": [
+        "ontario-amatoxin"
+      ],
+      "source_location": "Ontario p. 2 Treatment, volume resuscitation and urine output (cc/kg/hr), also p. 3",
+      "value": "2–3",
+      "unit": "mL/kg/hour",
+      "indication": "Ontario urine output target during ongoing IV fluid therapy for suspected amatoxin exposure",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "ontario-amatoxin"
+      ],
+      "verified": false
+    },
+    {
+      "claim_id": "N41",
+      "type": "medication_concentration",
+      "statement": "The label generally favors 0.45% sodium chloride injection. Consider 5% dextrose in water or sterile water for injection if sodium load is a concern. Account for clinical status, comorbidities and institutional protocol. Adjust final osmolarity to a physiologically safe level, generally at least 150 mOsmol/L in children. Consult pharmacy if unsure.",
+      "source_ids": [
+        "acetadote-pi-us"
+      ],
+      "source_location": "ACETADOTE §2.3 dilution choices and sodium load exception, Table 1 and pediatric footnote *",
+      "value": "0.45",
+      "unit": "%",
+      "indication": "Generally preferred diluent, sodium chloride injection",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false,
+      "drug": "acetylcysteine",
+      "route": "IV",
+      "label_native": "safety"
+    },
+    {
+      "claim_id": "N42",
+      "type": "medication_concentration",
+      "statement": "The label generally favors 0.45% sodium chloride injection. Consider 5% dextrose in water or sterile water for injection if sodium load is a concern. Account for clinical status, comorbidities and institutional protocol. Adjust final osmolarity to a physiologically safe level, generally at least 150 mOsmol/L in children. Consult pharmacy if unsure.",
+      "source_ids": [
+        "acetadote-pi-us"
+      ],
+      "source_location": "ACETADOTE §2.3 dilution choices and sodium load exception, Table 1 and pediatric footnote *",
+      "value": "5",
+      "unit": "%",
+      "indication": "Dextrose in water, alternative diluent if sodium load a concern",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false,
+      "drug": "acetylcysteine",
+      "route": "IV",
+      "label_native": "safety"
+    },
+    {
+      "claim_id": "N43",
+      "type": "other",
+      "statement": "The label generally favors 0.45% sodium chloride injection. Consider 5% dextrose in water or sterile water for injection if sodium load is a concern. Account for clinical status, comorbidities and institutional protocol. Adjust final osmolarity to a physiologically safe level, generally at least 150 mOsmol/L in children. Consult pharmacy if unsure.",
+      "source_ids": [
+        "acetadote-pi-us"
+      ],
+      "source_location": "ACETADOTE §2.3 dilution choices and sodium load exception, Table 1 and pediatric footnote *",
+      "value": "150",
+      "unit": "mOsmol/L",
+      "indication": "General pediatric lower bound for physiologically safe final osmolarity, Table 1 footnote *",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false,
+      "drug": "acetylcysteine",
+      "route": "IV",
+      "label_native": "safety",
+      "population": "pediatric"
+    },
+    {
+      "claim_id": "N44",
+      "type": "timing_criterion",
+      "statement": "For anaphylaxis in the field, activate emergency services immediately. Patients should use their epinephrine autoinjector if available, with help if needed. If the initial dose fails and help will take longer than 5–10 minutes to arrive, first aid providers may consider a repeat dose.",
+      "source_ids": [
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "source_location": "First Aid for Anaphylaxis e538–539 recommendations 1–4 and supportive text, time refers to expected EMS arrival",
+      "value": "5–10",
+      "unit": "minutes",
+      "indication": "AHA and Red Cross first aid, anticipated emergency response delay for consideration of repeat epinephrine in nonresponse",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "verified": false,
+      "drug": "epinephrine",
+      "route": "IM"
+    },
+    {
+      "claim_id": "N45",
+      "type": "timing_criterion",
+      "statement": "Activate rescue if no improvement within 10 minutes of oral glucose. Never wait with danger signs.",
+      "source_ids": [
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "source_location": "First Aid for Hypoglycemia e541, 2 and General Approach e524",
+      "value": "10",
+      "unit": "minutes",
+      "indication": "First aid emergency activation for failure to improve within this time after oral glucose",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "verified": false
+    },
+    {
+      "claim_id": "N46",
+      "type": "other",
+      "statement": "The 2024 guideline describes rapid correction with at least 20 g of oral glucose or its equivalent in food. Table 8 lists portions containing at least 15 g of simple sugars, such as 1 tablespoon of table sugar. These portions do not necessarily supply 20 g of glucose. Neither passage gives an age-specific pediatric dose.",
+      "source_ids": [
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "source_location": "First Aid for Hypoglycemia e541 supportive text 1 and 3–4, Table 8 heading and first row. Evidence and dietary examples only.",
+      "value": "20",
+      "unit": "g",
+      "indication": "Oral glucose described in supportive text as effective at or above this amount, not a universal pediatric dose",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false,
+      "drug": "glucose",
+      "route": "oral"
+    },
+    {
+      "claim_id": "N47",
+      "type": "other",
+      "statement": "The 2024 guideline describes rapid correction with at least 20 g of oral glucose or its equivalent in food. Table 8 lists portions containing at least 15 g of simple sugars, such as 1 tablespoon of table sugar. These portions do not necessarily supply 20 g of glucose. Neither passage gives an age-specific pediatric dose.",
+      "source_ids": [
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "source_location": "First Aid for Hypoglycemia e541 supportive text 1 and 3–4, Table 8 heading and first row. Evidence and dietary examples only.",
+      "value": "15",
+      "unit": "g",
+      "indication": "Table 8 lower bound for simple sugars in each listed dietary serving",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false,
+      "route": "oral"
+    },
+    {
+      "claim_id": "N48",
+      "type": "other",
+      "statement": "The 2024 guideline describes rapid correction with at least 20 g of oral glucose or its equivalent in food. Table 8 lists portions containing at least 15 g of simple sugars, such as 1 tablespoon of table sugar. These portions do not necessarily supply 20 g of glucose. Neither passage gives an age-specific pediatric dose.",
+      "source_ids": [
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "source_location": "First Aid for Hypoglycemia e541 supportive text 1 and 3–4, Table 8 heading and first row. Evidence and dietary examples only.",
+      "value": "1",
+      "unit": "tablespoon",
+      "indication": "Table 8 example serving of table sugar containing at least 15 g simple sugars",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false,
+      "route": "oral"
+    },
+    {
+      "claim_id": "N49",
+      "type": "timing_criterion",
+      "statement": "Children and adults who ate western destroying angels developed abdominal pain, nausea, vomiting and diarrhea 8–12 hours after the meal.",
+      "source_ids": [
+        "cdc-amanita-mmwr-2026"
+      ],
+      "source_location": "Additional Cases and Outcomes, Amanita ocreata poisonings, patients 34–37 and 39, timing from meals rather than Table symptom-to-visit column",
+      "value": "8–12",
+      "unit": "hours",
+      "indication": "Reported symptom onset in the western destroying angel cases only",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false
+    },
+    {
+      "claim_id": "N50",
+      "type": "timing_criterion",
+      "statement": "Early cramps and diarrhea can reflect irritant gastroenteritis, as with *Chlorophyllum molybdites*. Psilocybin can cause hallucinations within 15–30 minutes, often with tachycardia and hypertension. Some children develop extreme fever.",
+      "source_ids": [
+        "merck-mushroom-syndromes"
+      ],
+      "source_location": "Early gastrointestinal symptoms and Early neurologic symptoms",
+      "value": "15–30",
+      "unit": "minutes",
+      "indication": "Merck early neurologic symptoms, descriptive onset with psilocybin",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false
+    },
+    {
+      "claim_id": "N51",
+      "type": "timing_criterion",
+      "statement": "Some *Inocybe* and *Clitocybe* species can cause sweating, small pupils, copious bronchial secretions, wheezing, bradycardia and cramps. Muscarinic symptoms are often mild, usually beginning within 30 minutes and resolving within 12 hours.",
+      "source_ids": [
+        "merck-mushroom-syndromes"
+      ],
+      "source_location": "Early muscarinic symptoms, organisms, findings and usual course",
+      "value": "30",
+      "unit": "minutes",
+      "indication": "Usual early muscarinic onset within this time",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false
+    },
+    {
+      "claim_id": "N52",
+      "type": "timing_criterion",
+      "statement": "Some *Inocybe* and *Clitocybe* species can cause sweating, small pupils, copious bronchial secretions, wheezing, bradycardia and cramps. Muscarinic symptoms are often mild, usually beginning within 30 minutes and resolving within 12 hours.",
+      "source_ids": [
+        "merck-mushroom-syndromes"
+      ],
+      "source_location": "Early muscarinic symptoms, organisms, findings and usual course",
+      "value": "12",
+      "unit": "hours",
+      "indication": "Usual resolution of muscarinic symptoms within this time",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false
+    },
+    {
+      "claim_id": "N53",
+      "type": "timing_criterion",
+      "statement": "San Francisco describes vomiting, severe cramps and watery diarrhea starting 6–24 hours after ingestion. Symptoms can ease at 18–36 hours as liver enzymes rise. Convulsions can accompany advanced injury.",
+      "source_ids": [
+        "sfdph-amatoxin-advisory-2026"
+      ],
+      "source_location": "February 17, 2026 p. 1 variable stages from ingestion, first three bullets",
+      "value": "6–24",
+      "unit": "hours",
+      "indication": "San Francisco advisory, typical onset of gastrointestinal illness from ingestion",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false
+    },
+    {
+      "claim_id": "N54",
+      "type": "timing_criterion",
+      "statement": "San Francisco describes vomiting, severe cramps and watery diarrhea starting 6–24 hours after ingestion. Symptoms can ease at 18–36 hours as liver enzymes rise. Convulsions can accompany advanced injury.",
+      "source_ids": [
+        "sfdph-amatoxin-advisory-2026"
+      ],
+      "source_location": "February 17, 2026 p. 1 variable stages from ingestion, first three bullets",
+      "value": "18–36",
+      "unit": "hours",
+      "indication": "San Francisco advisory, possible symptomatic improvement despite evolving injury",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false
+    },
+    {
+      "claim_id": "N55",
+      "type": "other",
+      "statement": "The supporting text describes this sublingual method with about 1 teaspoon of granulated sugar for responsive children unwilling to swallow. It gives no repeat schedule.",
+      "source_ids": [
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "source_location": "First Aid for Hypoglycemia e541, supportive text 5, distinct from dietary portions in Table 8",
+      "value": "1",
+      "unit": "teaspoon",
+      "indication": "Approximate granulated sugar quantity in the sublingual example for responsive children unwilling to swallow, supportive text only",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false,
+      "population": "pediatric",
+      "route": "sublingual"
+    },
+    {
+      "claim_id": "N56",
+      "type": "timing_criterion",
+      "statement": "After *Cortinarius*, flank pain and reduced urine output may herald renal failure 3–20 days after ingestion. Recovery is often spontaneous, though permanent damage is possible. Merck notes that short-term dialysis may be needed if renal function fails to improve in 3–5 days.",
+      "source_ids": [
+        "merck-mushroom-syndromes"
+      ],
+      "source_location": "Delayed GI symptoms, Cortinarius, onset and conditional dialysis discussion",
+      "value": "3–5",
+      "unit": "days",
+      "indication": "Merck description of possible dialysis for nonimproving Cortinarius renal failure, no waiting period for assessment or referral",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false
+    }
+  ],
+  "knowledge_gaps": [
+    "December 15, 2026 is the revision and latest supplied retrieval date. Recommendation status identifies advice in the cited version and setting. A comprehensive search through this date, ongoing local policy and current drug access have not been established.",
+    "Remote routing and case comparisons are clinical applications. No validated field grading scheme or universal observation interval is supplied. The responsible physician and poison center must individualize observation and renal follow-up.",
+    "Use service protocols for age-specific resuscitation, seizure care, glucose, atropine and decontamination. Ontario does not enumerate charcoal contraindications. Airway and route decisions require clinical assessment under the full local protocol.",
+    "No standardized US amatoxin regimen is established here. CHOP dosing examples are historical. Investigational product access and preparation, off-label dosing and duration require local specialist judgment. ACETADOTE labeling concerns acetaminophen.",
+    "The local medical lead directs transport and escalation. The Ontario resuscitation volume is adult only. Reassess response under age-specific protocols. The 2024 first aid repeat epinephrine condition concerns expected rescue delay, not inpatient redosing.",
+    "First aid guidance gives an immediate oral glucose action, general efficacy data, dietary examples and a distinct sublingual option. It gives no age-specific oral dose or repeat schedule. Seek patient-specific advice in parallel. Advanced treatment follows the treating service’s protocols."
+  ]
+}

@@ -10,6 +10,13 @@
       "completeness": "complete original PDF"
     }
   },
+  "acetadote-pi-us": {
+    "title": "ACETADOTE (acetylcysteine) injection, US prescribing information",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=472f158a-5ab9-4308-8e49-1116e6ea3d39&type=pdf",
+    "artifact": {
+      "completeness": "original PDF"
+    }
+  },
   "ada-county-2025-swo-g05-landing-zones": {
     "title": "Ada County-City Emergency Services System, Standing Written Orders of Ada County (combined, effective 1 January 2025), Protocol G-05 Air Medical Response — Landing Zones and Safety through Landing Zone Safety (verbatim section extract of the county's PDF)",
     "url": "https://adacounty.id.gov/paramedics/wp-content/uploads/sites/62/00-SWOsCombined-01Jan25.pdf",
@@ -219,6 +226,13 @@
     "title": "Adventure Travel",
     "url": "https://www.cdc.gov/yellow-book/hcp/travel-for-work-other/adventure-travel.html"
   },
+  "cdc-amanita-mmwr-2026": {
+    "title": "Amanita Species Mushroom Poisonings — Northern California, November 2025–March 2026  | MMWR",
+    "url": "https://www.cdc.gov/mmwr/volumes/75/wr/mm7520a2.htm",
+    "artifact": {
+      "completeness": "main article text, excludes non-text figures"
+    }
+  },
   "cdc-backcountry-treatment": {
     "title": "Water Treatment Options When Hiking, Camping or Traveling",
     "url": "https://www.cdc.gov/drinking-water/prevention/water-treatment-hiking-camping-traveling.html"
@@ -347,6 +361,10 @@
   "cdc-yellow-fever-2026": {
     "title": "CDC Yellow Book: Yellow Fever",
     "url": "https://www.cdc.gov/yellow-book/hcp/travel-associated-infections-diseases/yellow-fever.html"
+  },
+  "chop-hepatotoxic-mushrooms": {
+    "title": "Children’s Hospital of Philadelphia Poison Control Center, suspected hepatotoxic mushroom ingestion",
+    "url": "https://www.chop.edu/sites/default/files/mushroom-poisoning-pcc-treatment-tips.pdf"
   },
   "cochrane-2015-hems-major-trauma-fulltext-abstract-and-discussion": {
     "title": "Helicopter emergency medical services for adults with major trauma (Cochrane Review 2015, CD009228.pub3; open-access repository copy) — abstract, plain-language summary and discussion (section extract)",
@@ -5162,6 +5180,10 @@
       "completeness": "original PDF"
     }
   },
+  "merck-mushroom-syndromes": {
+    "title": "Merck Manual Professional, Mushroom Poisoning",
+    "url": "https://www.merckmanuals.com/professional/injuries-poisoning/poisoning/mushroom-poisoning"
+  },
   "naemsp-spinal-cord-2025-compendium": {
     "title": "Prehospital Trauma Compendium: Prehospital Management of Spinal Cord Injuries – A NAEMSP Comprehensive Review and Analysis of the Literature",
     "url": "https://doi.org/10.1080/10903127.2025.2541258",
@@ -5221,6 +5243,10 @@
     "artifact": {
       "completeness": "full_text"
     }
+  },
+  "ontario-amatoxin": {
+    "title": "Ontario Poison Centre, amatoxin-containing mushrooms protocol",
+    "url": "https://www.ontariopoisoncentre.ca/siteassets/pdfs/english/protocols/amatoxin_revised-july-2022.pdf"
   },
   "parks-canada-public-avalanche-danger-scale": {
     "title": "Parks Canada, North American public avalanche danger scale, travel advice and rating table",
@@ -5698,6 +5724,14 @@
     "title": "National Capital Poison Center: black widow bites",
     "url": "https://www.poison.org/articles/black-widow-spiders"
   },
+  "poisoncontrol-first-aid": {
+    "title": "National Capital Poison Center, First aid for poisonings",
+    "url": "https://www.poison.org/first-aid-for-poisonings"
+  },
+  "poisoncontrol-mushroom-warning": {
+    "title": "National Capital Poison Center, wild mushroom poisoning and identification",
+    "url": "https://www.poison.org/articles/wild-mushroom-warning"
+  },
   "poisoncontrol-recluse": {
     "title": "National Capital Poison Center: brown recluse bites",
     "url": "https://www.poison.org/articles/brown-recluse-spider-bites"
@@ -5754,6 +5788,10 @@
   "sccm-heatstroke-2025-summary": {
     "title": "2025 SCCM Guideline for the Treatment of Heat Stroke: official SCCM summary infographic (society-issued summary of the Critical Care Medicine guideline, DOI 10.1097/CCM.0000000000006551)",
     "url": "https://sccm.org/SCCM/media/SCCM/PDFs/HeatStroke-Infographic.pdf"
+  },
+  "sfdph-amatoxin-advisory-2026": {
+    "title": "San Francisco Department of Public Health, clinical advisory on mushroom poisoning, 2026",
+    "url": "https://media.api.sf.gov/documents/Health-Advisory-Mushroom-Poisoning-SFDPH-FINAL-2.17.2026.pdf"
   },
   "spl-34036fc0-6832-d066-e063-6394a90a18a4": {
     "title": "AURLUMYN (ILOPROST) INJECTION, SOLUTION [BTG INTERNATIONAL INC]",
