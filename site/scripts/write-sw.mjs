@@ -5,7 +5,7 @@ import { readdir, readFile, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 
-import { siteBase } from "../base.mjs";
+import { outputDir, siteBase } from "../base.mjs";
 import { precacheUrls } from "./precache-urls.mjs";
 
 /** Service worker source. HTML is network-first. Scripts are served without
@@ -134,7 +134,7 @@ self.addEventListener("fetch", (event) => {
 }
 
 async function main() {
-  const dist = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "../../docs");
+  const dist = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..", outputDir);
 
   async function walk(dir) {
     const out = [];

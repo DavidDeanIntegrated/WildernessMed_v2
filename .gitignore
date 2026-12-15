@@ -12,3 +12,6 @@ knowledge/evidence/
 site/.astro/
 site/node_modules/
 site/dist/
+
+.vercel/
+pipeline/build/

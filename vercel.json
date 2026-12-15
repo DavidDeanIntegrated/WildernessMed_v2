@@ -1,0 +1,20 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "services": {
+    "verifier": {
+      "root": "pipeline",
+      "runtime": "python",
+      "entrypoint": "main:app"
+    },
+    "handbook": {
+      "root": "site",
+      "framework": "astro",
+      "buildCommand": "npm run build:vercel",
+      "devCommand": "npm run dev:vercel -- --port $PORT",
+      "outputDirectory": "dist"
+    }
+  },
+  "rewrites": [
+    { "source": "/(.*)", "destination": { "service": "handbook" } }
+  ]
+}

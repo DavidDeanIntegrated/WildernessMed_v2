@@ -7,7 +7,9 @@
     "dev": "astro dev",
     "build": "PYTHONPATH=../pipeline/src ../.venv/bin/python ../scripts/check_editions.py && astro build && pagefind --site ../docs && node scripts/write-sw.mjs",
     "preview": "astro preview",
-    "test": "node --test \"test/*.test.mjs\""
+    "test": "node --test \"test/*.test.mjs\"",
+    "dev:vercel": "npm run build:vercel && WMED_TARGET=vercel astro preview",
+    "build:vercel": "sh scripts/build-vercel.sh"
   },
   "dependencies": {
     "astro": "^5.13.0",

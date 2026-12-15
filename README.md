@@ -42,3 +42,19 @@ The public repository carries bibliographic records; keep a separate protected c
 The local migration preserved the inherited release artifacts in `runs/inherited-releases/`. Recheck them with `.venv/bin/python scripts/check_editions.py --original-archive runs/inherited-releases`. The separate private evidence store includes 1,273 inherited source records. Completeness varies by record. A bibliographic entry alone cannot support a clinical instruction.
 
 For chapters with a private sequence of paired handoffs, run `.venv/bin/python scripts/revision_history.py TOPIC runs/REVISION_FOLDER` to generate a public index of earlier findings, raw response digests and the edition that cleared release. A missing reading is recorded explicitly. [Water treatment revisions](audit/water-treatment/review-history.json) · [Leptospirosis revisions](audit/id-lepto-zoonoses/review-history.json)
+
+## Vercel Services
+
+Use the repository root as the [Vercel Services](https://vercel.com/docs/services) project root. Keep the shared files outside the service directories available to the build. The CLI and Git builds need the public edition register, scripts, curriculum, pipeline and published reports. The private evidence store and drafts are excluded by `.vercelignore`.
+
+- `handbook` serves the static Astro site at `/` and all subpaths. Its build installs the Python validation package, checks the edition register, generates `site/dist`, indexes it with Pagefind and writes the offline cache. A failed check stops the build. The usual `npm run build` still targets GitHub Pages at `/WildernessMed_v2/` in `docs/`.
+- `verifier` has no public route. Its only endpoint, `GET` or `HEAD /health`, checks that the Python process responds. It cannot start a review, read a draft or attest to a chapter. Neither service calls the other at runtime, so there are no bindings or internal URLs to configure.
+
+For a local smoke test, use Node with npm and Python 3.12 on PATH. The build uses uv when available and otherwise creates a site-local virtual environment with python3.12. From the repository root run the following commands.
+
+```sh
+npm ci --prefix site
+npx vercel@69.2.0 dev --local --listen 127.0.0.1:3187
+```
+
+Check a chapter, search and `/offline/` at [the local handbook](http://127.0.0.1:3187/). Both `/health` and `/verifier/health` should return 404 on that port. Restart after changing a chapter to rebuild the checked preview. Keep the development server on loopback. The CLI can serve non-ignored repository files directly in local mode, including source files outside the static output. Use a clean checkout for testing.

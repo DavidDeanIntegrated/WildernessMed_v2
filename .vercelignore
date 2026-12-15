@@ -1,0 +1,16 @@
+runs/
+knowledge/evidence/
+docs/
+.cache/
+.env*
+pipeline/build/
+.venv/
+**/.venv/
+**/.env*
+**/__pycache__/
+**/.pytest_cache/
+**/*.egg-info/
+**/*.pdf
+site/.astro/
+site/dist/
+site/node_modules/

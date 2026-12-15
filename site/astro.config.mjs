@@ -4,13 +4,15 @@ import { remarkDemoteChangelogTitle } from "./src/lib/remark-changelog.mjs";
 import { remarkCitations } from "./src/lib/remark-citations.mjs";
 import { remarkClinicalStructure } from "./src/lib/remark-structure.mjs";
 
-import { siteBase } from "./base.mjs";
+import { onVercel, outputDir, siteBase } from "./base.mjs";
 
 export default defineConfig({
-  base: siteBase,
-  outDir: "../docs",
+  base: siteBase || "/",
+  outDir: outputDir,
   build: { assets: "assets" },
-  site: "https://daviddeanintegrated.github.io",
+  site: onVercel
+    ? (process.env.VERCEL_URL ? `https://${process.env.VERCEL_URL}` : undefined)
+    : "https://daviddeanintegrated.github.io",
   markdown: {
     // Order matters: structure relies on the reference numbering citations adds.
     // The changelog demotion only matches that file's title heading.
