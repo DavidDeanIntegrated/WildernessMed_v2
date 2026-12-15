@@ -1,0 +1,15 @@
+{
+  "binding_kind": "direct_evaluation",
+  "candidate_bytes_sha256": "fb25859e72a4febfb59cdb82ed8948f83370360fcf3624a3a2420b82430dd941",
+  "candidate_identity_sha256": "e74d717e578e3beb3cef3d280ebdad23dcf089183c4ea7f8417624ed176f2324",
+  "evaluation_input_sha256": "f7f2a3dd120245d56fb6b029c6fc5b26351523b88c41cca79afbe37a5fd01838",
+  "evaluation_run": "codex-local/9e1940c81f7b62b89e9f23d16bb44e8f43fea8f9df867116450175658e63d977/8a3084ab20bef791b693a9701517c523a952ddf7efb704c6e3501186ceef29df/88b7e5f98ae221d211cf1b2e774ed7e4875110b771fee285c387ca28c5c65695",
+  "evidence_packet_sha256": "ffefe26bedf4f6daee1c55f852b739ea5009fbc4aabe33da31637fd6943d2443",
+  "record": "verification pair binding",
+  "schema_version": 2,
+  "source_binding_sha256": null,
+  "source_verification_sha256": null,
+  "topic_id": "tox-coral-elapid",
+  "verification_context_id": null,
+  "verification_sha256": "d1a8e416e2e4fa1e96dd47929be331efcf0de1565ac961be48352120de7f0af3"
+}

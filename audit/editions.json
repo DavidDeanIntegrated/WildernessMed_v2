@@ -1339,6 +1339,375 @@
       }
     ]
   },
+  "tox-coral-elapid": {
+    "status": "needs_physician_review",
+    "manuscript_sha256": "fb25859e72a4febfb59cdb82ed8948f83370360fcf3624a3a2420b82430dd941",
+    "request": "9e1940c81f7b62b89e9f23d16bb44e8f43fea8f9df867116450175658e63d977",
+    "reading": "2368be552ccc3d77cf730d4c7990ab0e17932a17c0e07a3618951773a0d1142a",
+    "packet_sha256": "ffefe26bedf4f6daee1c55f852b739ea5009fbc4aabe33da31637fd6943d2443",
+    "comparisons_sha256": "42ae0d1138faa725afbd13493287e19d090b7039df1b25a9adf3d116778fe2d5",
+    "eligibility_sha256": "921a4369d8c9e730217eb38055fce6279e32dee71f76847ab8b2ddf6449ca9bc",
+    "whole_chapter_comparisons": 410,
+    "independent_comparisons": 278,
+    "workflow": "codex-clinical-review-v3",
+    "physician_questions": [
+      {
+        "question": "Does isolated pain represent envenomation justifying antivenin in this patient?",
+        "decision_owner": "Treating emergency physician with regional poison center",
+        "interim_action_quote": "We would start hospital observation and serial examinations immediately while the treating clinician assesses whether the pain represents envenomation."
+      },
+      {
+        "question": "Would anticipated duration and airway access justify tracheostomy despite bleeding risk?",
+        "decision_owner": "Airway and surgical teams",
+        "interim_action_quote": "We would maintain effective ventilation and involve the airway and surgical teams in the decision, especially if bleeding risk is high."
+      },
+      {
+        "question": "Which reachable facility offers the safest balance of airway support and time to antivenom?",
+        "decision_owner": "Transport medical control or responsible transport clinician",
+        "interim_action_quote": "If contact fails, continue under the local emergency plan."
+      },
+      {
+        "question": "When and under what resuscitation cover should a flow-threatening ligature be released if antivenom cannot be started?",
+        "decision_owner": "Emergency physician or clinical toxicologist",
+        "interim_action_quote": "If perfusion is threatened or antivenom is unavailable or not indicated, expedite transfer and seek immediate direction from the emergency physician or toxicologist on timing and resuscitation support for release."
+      },
+      {
+        "question": "Does local venom testing or service policy rule out cleansing during a prolonged transfer?",
+        "decision_owner": "Receiving clinical service",
+        "interim_action_quote": "If geography or plans for testing are unclear, we would leave the bite undisturbed and check with the receiving service during evacuation."
+      },
+      {
+        "question": "Which site-specific method should this service use when the lower-limb illustration differs from the main text?",
+        "decision_owner": "Regional emergency service medical lead",
+        "interim_action_quote": "If the team cannot bandage safely, we favor splinting and prompt evacuation while seeking help."
+      },
+      {
+        "question": "How much further observation is necessary at late presentation with uncertain bite time?",
+        "decision_owner": "Treating hospital physician",
+        "interim_action_quote": "A patient first presenting at that point still needs hospital evaluation."
+      },
+      {
+        "question": "Is persistent weakness ongoing covered envenomation needing further antivenin or another cause, including reaction?",
+        "decision_owner": "Prescriber with clinical toxicology",
+        "interim_action_quote": "If signs persist or worsen, maintain respiratory support."
+      },
+      {
+        "question": "How should the observed first portion be measured for a diluted reservoir?",
+        "decision_owner": "Prescriber and pharmacist with manufacturer input",
+        "interim_action_quote": "We favor direct tubing injection while pharmacy checks with the manufacturer whether the starting volume means diluted solution or its equivalent in reconstituted drug."
+      },
+      {
+        "question": "How should the first 100 mL and the age category be reconciled with the pediatric ceiling?",
+        "decision_owner": "Prescriber and pharmacist with poison-center and product advice",
+        "interim_action_quote": "Pending clarification, we would apply the highlights ceiling even to the first 100 mL, slowing further for the observed start or as weight, condition or tolerance requires."
+      },
+      {
+        "question": "What position best sustains perfusion while permitting ventilation with both shock and dyspnea?",
+        "decision_owner": "Clinician leading resuscitation",
+        "interim_action_quote": "Protect the airway. With both shock and dyspnea, we would support breathing while the clinician adjusts position to preserve perfusion."
+      },
+      {
+        "question": "What local per-dose ceiling, if any, applies to a larger child in this regional pathway?",
+        "decision_owner": "Regional prescriber using the service rescue protocol",
+        "interim_action_quote": "Never delay IM rescue for consultation."
+      },
+      {
+        "question": "Which post-epinephrine adjuncts are indicated given the differing WHO formulations?",
+        "decision_owner": "Regional treating clinician",
+        "interim_action_quote": "For residual hives, an H1 antihistamine can relieve itching. It cannot reverse shock or airway edema."
+      },
+      {
+        "question": "Which monitored vasopressor should be selected for persistent shock after IM epinephrine?",
+        "decision_owner": "Critical care clinician",
+        "interim_action_quote": "If hypotensive shock persists after IM epinephrine for anaphylaxis, WHO advises lying supine with legs raised and giving IV normal saline."
+      },
+      {
+        "question": "After recovery does residual envenomation justify cautious resumption under the label restrictions?",
+        "decision_owner": "US antivenin prescriber with clinical toxicology",
+        "interim_action_quote": "If either is lacking, withhold and continue supportive treatment."
+      },
+      {
+        "question": "Which calcium regimen and repeat criteria apply to the patient’s age and hemodynamics?",
+        "decision_owner": "Treating emergency clinician using the service hyperkalemia protocol",
+        "interim_action_quote": "When either emergency criterion is met, we would activate the service’s age-specific hyperkalemia protocol immediately."
+      },
+      {
+        "question": "How should flow and alkalinization targets be individualized in a child or a patient developing oliguria?",
+        "decision_owner": "Hospital treating physician and renal service",
+        "interim_action_quote": "If output falls despite volume replacement, reassess for kidney injury and fluid overload before giving more fluid."
+      },
+      {
+        "question": "Which local antivenom covers the plausible viper and elapid syndromes in this locality?",
+        "decision_owner": "Regional snakebite clinician",
+        "interim_action_quote": "If liquid blood runs out, a valid positive test indicates severe consumption coagulopathy requiring immediate appropriate antivenom, even without visible bleeding."
+      },
+      {
+        "question": "Does an isolated laboratory INR of 1.2 indicate venom coagulopathy warranting treatment here?",
+        "decision_owner": "Regional treating physician",
+        "interim_action_quote": "The regional physician should assess for coagulopathy now, using additional laboratory studies such as a fibrinogen assay where available. Continue observation, support and transfer as needed."
+      },
+      {
+        "question": "Which atropine regimen is appropriate for this age and resuscitation setting?",
+        "decision_owner": "Resuscitating clinician or transport medical control",
+        "interim_action_quote": "If the protocol, drug or monitoring is unavailable, continue resuscitation, expedite supported transfer and seek medical control in parallel."
+      },
+      {
+        "question": "How should urine output after the test be interpreted under the local renal protocol?",
+        "decision_owner": "Treating physician and renal team",
+        "interim_action_quote": "Start conservative care at the rural clinic."
+      },
+      {
+        "question": "Does the patient’s clinical state warrant dialysis now and which modality is feasible?",
+        "decision_owner": "District physician and receiving renal service",
+        "interim_action_quote": "Arrange indicated transfer without waiting for a decision to start dialysis."
+      },
+      {
+        "question": "Which initial and repeat limits apply to this regional product and species?",
+        "decision_owner": "Regional clinician and pharmacist",
+        "interim_action_quote": "Continue stabilization and referral while resolving discrepancies."
+      },
+      {
+        "question": "How does incoagulability affect the preventive injection decision in this individual?",
+        "decision_owner": "Regional prescriber",
+        "interim_action_quote": "We would have the prescriber weigh that risk while preparing indicated antivenom and rescue treatment."
+      },
+      {
+        "question": "Should stable ptosis at one hour in an independently breathing patient prompt repeat dosing for this product?",
+        "decision_owner": "Treating regional clinician",
+        "interim_action_quote": "Continue full support and referral even if consultation fails."
+      },
+      {
+        "question": "Should continuing nonbrisk spontaneous systemic bleeding trigger repeat antivenom at the first hour?",
+        "decision_owner": "Treating regional clinician",
+        "interim_action_quote": "Escalate substantial bleeding immediately, regardless of the repeat schedule."
+      },
+      {
+        "question": "Which component policy governs urgent dialysis access without life-threatening hemorrhage?",
+        "decision_owner": "Treating physician with transfusion and renal services",
+        "interim_action_quote": "Seek an effective product while the treating physician and transfusion service decide on components under regional guidance, involving the renal or obstetric team as appropriate. Maintain bed rest and minimize punctures."
+      },
+      {
+        "question": "When is discharge safe for the likely regional species and observed treatment response?",
+        "decision_owner": "Regional treating physician",
+        "interim_action_quote": "We suggest observation where respiratory deterioration or bleeding can be treated."
+      },
+      {
+        "decision_owner": "Regional poison center or medical control",
+        "interim_action_quote": "US species or technique uncertain? We favor splinting without pressure pending expert advice. [@un-dhmosh-snakebite-2024] [@poisoncontrol-coral-snakes]",
+        "question": "Should compression be added for this exposure?"
+      },
+      {
+        "decision_owner": "Emergency physician or toxicologist",
+        "interim_action_quote": "Tight ligature? Check flow. Release risks collapse. WHO defers release until hospital staff and resuscitation are ready and antivenom starts. Ischemia or no antivenom? Seek urgent physician help. [@who-searo-snakebites-2016]",
+        "question": "When and with what resuscitation support can the ligature be released if the limb is threatened or antivenom unavailable?"
+      },
+      {
+        "decision_owner": "Resuscitation clinician",
+        "interim_action_quote": "Protect the airway. With both shock and dyspnea, we would support breathing while the clinician adjusts position to preserve perfusion. [@who-searo-snakebites-2016] [@wms-anaphylaxis-2022-full]",
+        "question": "Which position preserves ventilation and perfusion together?"
+      },
+      {
+        "decision_owner": "Treating physician with poison center",
+        "interim_action_quote": "**Pain alone.** Neither the US label nor Poison Control sets a pain threshold for treatment. We would start hospital observation and serial examinations immediately while the treating clinician assesses whether the pain represents envenomation. Seek poison-center advice in parallel. Reassess for treatment at the first new sign of toxicity. [@poisoncontrol-coral-snakes] [@pfizer-coral-antivenin-label]",
+        "question": "Does this pain represent treatable envenomation?"
+      },
+      {
+        "decision_owner": "Responding life support service",
+        "interim_action_quote": "**Suspected arrest.** Start emergency resuscitation immediately. Use the responding service’s adult, child or infant life support protocol to assess uncertain circulation and determine when to start compressions. WHO covers airway and breathing here and refers management of pulseless electrical activity to advanced life support. [@who-searo-snakebites-2016]",
+        "question": "How should uncertain circulation be managed for this age?"
+      },
+      {
+        "decision_owner": "Responding emergency airway clinician",
+        "interim_action_quote": "**Acute obstruction preventing intubation.** Call for emergency airway rescue immediately. WHO §6.9.1 describes cricothyroidotomy in this emergency. Use the service’s age-specific failed-airway procedure and anticipate bleeding with coagulopathy. [@who-searo-snakebites-2016]",
+        "question": "Which rescue airway is feasible at this age and bleeding risk?"
+      },
+      {
+        "decision_owner": "Airway and surgical teams",
+        "interim_action_quote": "For prolonged ventilation, WHO §6.9.1 advises tracheostomy while §6.9.2 discourages it. We would maintain effective ventilation and involve the airway and surgical teams in the decision, especially if bleeding risk is high. [@who-searo-snakebites-2016]",
+        "question": "Does prolonged ventilation justify tracheostomy despite bleeding risk?"
+      },
+      {
+        "decision_owner": "Medical control or local emergency service",
+        "interim_action_quote": "We would ask medical control to weigh travel time, transport support and the capabilities of nearby facilities. If contact fails, continue under the local emergency plan. [@un-dhmosh-snakebite-2024] [@who-searo-snakebites-2016] For example, if ventilation is failing, we would stop at a nearby hospital that can secure the airway while arranging antivenom and supported onward transport. [@un-dhmosh-snakebite-2024] [@who-searo-snakebites-2016]",
+        "question": "Which facility can maintain ventilation within the available travel time?"
+      },
+      {
+        "decision_owner": "Emergency physician or toxicologist",
+        "interim_action_quote": "If perfusion is threatened or antivenom is unavailable or not indicated, expedite transfer and seek immediate direction from the emergency physician or toxicologist on timing and resuscitation support for release. WHO gives no simple field release rule for that circumstance. [@who-searo-snakebites-2016]",
+        "question": "How should release be managed when the usual prerequisites cannot be met?"
+      },
+      {
+        "decision_owner": "Medical control or regional poison center",
+        "interim_action_quote": "**US first aid.** NCPC gives no compression protocol. Little early swelling cannot identify the species. If US rescuers are unsure about the species or compression protocol, we favor splinting and immediate evacuation while medical control or the poison center assesses whether to add pressure. [@un-dhmosh-snakebite-2024] [@poisoncontrol-coral-snakes]",
+        "question": "Is pressure appropriate for this species and transport interval?"
+      },
+      {
+        "decision_owner": "Receiving clinical service",
+        "interim_action_quote": "**Cleansing at UN duty stations.** The UN main text allows gentle cleansing only outside Australia and Papua New Guinea, when transport to definitive care will be prolonged and no venom detection kit will be used. [@un-dhmosh-snakebite-2024] Annex 1 advises against washing the bite and explains that venom on the skin can help identify the snake in Australia. [@un-dhmosh-snakebite-annexes-2024] If geography or plans for testing are unclear, we would leave the bite undisturbed and check with the receiving service during evacuation.",
+        "question": "Will testing or the local method preclude cleansing?"
+      },
+      {
+        "decision_owner": "Regional emergency service",
+        "interim_action_quote": "The UN lower-limb illustration starts over the bite and extends up the leg, allowing room for a few fingers. The hand and forearm panel starts at the fingers. [@un-dhmosh-snakebite-annexes-2024] Where the illustration and main text differ, we would use the regional service’s technique for that site. If the team cannot bandage safely, we favor splinting and prompt evacuation while seeking help. [@un-dhmosh-snakebite-2024] [@who-searo-snakebites-2016]",
+        "question": "Which site-specific wrapping method applies here?"
+      },
+      {
+        "decision_owner": "Regional medical service",
+        "interim_action_quote": "Without an identifiable bite site, do not delay evacuation searching for somewhere to place a pad. If neither method can be applied safely, keep the patient still, splint any known bitten limb and continue evacuation. We would seek regional advice en route, particularly where local guidance for a necrotizing species differs from these methods. [@who-searo-snakebites-2016] [@un-dhmosh-snakebite-2024]",
+        "question": "Is either pressure method safe for the suspected species and site?"
+      },
+      {
+        "decision_owner": "Treating hospital physician",
+        "interim_action_quote": "NCPC advises hospital care now for suspected US coral snake bites, even if well. Observe for at least 24 hours from the bite. [@poisoncontrol-coral-snakes] A patient first presenting at that point still needs hospital evaluation. The treating physician decides on further observation, accounting for uncertainty about timing and the course so far. We would continue monitored care for bulbar weakness, declining ventilation or dependence on respiratory support. [@poisoncontrol-coral-snakes] [@who-searo-snakebites-2016]",
+        "question": "How much further monitored observation is needed after delayed presentation?"
+      },
+      {
+        "decision_owner": "Receiving pharmacist and prescriber",
+        "interim_action_quote": "Poison Control reports that manufacture stopped. Simmons and colleagues report that production resumed. Neither establishes local supply. In practice, the receiving pharmacist should confirm the product, actual stock, lot and applicable regulatory notice before the team relies on that supply. [@fda-coral-lot-dec-2026] [@poisoncontrol-coral-snakes] [@florida-coral-study-selected]",
+        "question": "Which suitable lot is actually on hand?"
+      },
+      {
+        "decision_owner": "Treating US prescriber with toxicology support",
+        "interim_action_quote": "**Poor response.** Reaching the top of the initial range does not itself trigger another dose. If signs persist or worsen, maintain respiratory support. The prescriber should immediately reassess coverage, further dosing and the possibility of an infusion reaction. Seek toxicology help in parallel. [@pfizer-coral-antivenin-label] [@un-dhmosh-snakebite-2024] [@who-searo-snakebites-2016]",
+        "question": "Does persistent weakness reflect ongoing envenomation requiring another IV dose or a reaction?"
+      },
+      {
+        "decision_owner": "Prescriber and dispensing pharmacy",
+        "interim_action_quote": "**Reservoir delivery.** The insert gives no conversion for a diluted reservoir. We favor direct tubing injection while pharmacy checks with the manufacturer whether the starting volume means diluted solution or its equivalent in reconstituted drug. [@pfizer-coral-antivenin-label]",
+        "question": "What initial volume should be measured with a diluted reservoir?"
+      },
+      {
+        "decision_owner": "Prescriber and pharmacist with poison-center input",
+        "interim_action_quote": "Pending clarification, we would apply the highlights ceiling even to the first 100 mL, slowing further for the observed start or as weight, condition or tolerance requires. The prescriber and pharmacist should resolve age category, dose and initial fluid rate using product and poison-center advice where available. [@pfizer-coral-antivenin-label]",
+        "question": "How should the initial carrier rate, age group and dose be reconciled for this child?"
+      },
+      {
+        "decision_owner": "Regional antivenom prescriber",
+        "interim_action_quote": "Give epinephrine 1 mg/mL IM, ideally in the upper lateral thigh. Adults receive 0.5 mg and children 0.01 mg/kg. WHO gives no separate pediatric ceiling. [@who-searo-snakebites-2016] Before antivenom, the regional prescriber should check for a pediatric limit in the service protocol. WHO supports rescue epinephrine in pregnancy. Never delay IM rescue for consultation.",
+        "question": "Does this service specify a pediatric per-injection ceiling?"
+      },
+      {
+        "decision_owner": "Resuscitation clinician",
+        "interim_action_quote": "For persistent dyspnea with bronchospasm or angioedema after IM epinephrine for anaphylaxis, WHO advises propping the patient up at 45 degrees with oxygen and a beta agonist bronchodilator. [@who-searo-snakebites-2016] Protect the airway. With both shock and dyspnea, we would support breathing while the clinician adjusts position to preserve perfusion. [@who-searo-snakebites-2016] [@wms-anaphylaxis-2022-full]",
+        "question": "How should position change as breathing and blood pressure respond?"
+      },
+      {
+        "decision_owner": "Critical care clinician",
+        "interim_action_quote": "**Choice of vasopressor.** For anaphylactic shock unresponsive to IM epinephrine, WHO Essentials says to consider an IV epinephrine infusion “or dopamine” alongside saline resuscitation. [@who-searo-snakebites-2016] A critical care clinician can choose dopamine under a monitored protocol without waiting for an IV epinephrine infusion to fail.",
+        "question": "Which monitored pressor should be used for this patient?"
+      },
+      {
+        "decision_owner": "Treating US prescriber with toxicology input",
+        "interim_action_quote": "After recovery from a US antivenin reaction, the prescriber should immediately reassess residual envenomation, hypersensitivity and rescue readiness. We advise seeking expert help in parallel. If contact fails, the prescriber decides whether benefit warrants cautious resumption under label restrictions. [@pfizer-coral-antivenin-label] [@who-searo-snakebites-2016] [@un-dhmosh-snakebite-2024] Pfizer gives no restart schedule. Known horse-serum hypersensitivity still requires both a favorable benefit–risk assessment and immediate anaphylaxis care. If either is lacking, withhold and continue supportive treatment. [@pfizer-coral-antivenin-label]",
+        "question": "Is there sufficient residual envenomation and rescue readiness to resume safely after recovery?"
+      },
+      {
+        "decision_owner": "Treating emergency clinician",
+        "interim_action_quote": "When either emergency criterion is met, we would activate the service’s age-specific hyperkalemia protocol immediately. If treatment or monitoring is unavailable, expedite transport with resuscitation support and warn the receiving team of the arrest risk. [@who-searo-snakebites-2016]",
+        "question": "Which age-specific regimen and repeat monitoring apply, particularly for calcium?"
+      },
+      {
+        "decision_owner": "Hospital physician and renal team",
+        "interim_action_quote": "In myoglobinuria or hemoglobinuria, WHO advises correcting hypovolemia, maintaining urine flow, treating severe acidosis and promoting alkaline diuresis until there is evidence of decreasing muscle breakdown. [@who-searo-snakebites-2016] The hospital team should use §6.9.5.3 and its renal protocol to set urine output and urine pH targets and follow creatine kinase. WHO gives no separate pediatric target there.\n\nIf output falls despite volume replacement, reassess for kidney injury and fluid overload before giving more fluid. See *Hypotension with falling urine output* below. [@who-searo-snakebites-2016]",
+        "question": "Which urine flow, pH and CK targets are safe for this age and fluid balance?"
+      },
+      {
+        "decision_owner": "Regionally experienced treating clinician",
+        "interim_action_quote": "**Blood stays liquid.** A positive result in South-East Asia points toward a viper. The test box excludes elapids, yet WHO’s syndrome descriptions include Australasian elapids with clotting disturbances in Maluku and West Papua. [@who-searo-snakebites-2016] In those regions we would keep both possibilities open while the regional clinician selects coverage.",
+        "question": "Which antivenom covers the plausible species given geography and syndrome?"
+      },
+      {
+        "decision_owner": "Regional treating physician",
+        "interim_action_quote": "At exactly 1.2, an isolated laboratory INR meets the warning but falls short of the treatment example. The regional physician should assess for coagulopathy now, using additional laboratory studies such as a fibrinogen assay where available. Continue observation, support and transfer as needed. At the same INR with spontaneous gum bleeding, give indicated antivenom without waiting for another test. [@who-searo-snakebites-2016]",
+        "question": "Is an isolated laboratory INR of 1.2 sufficient evidence of coagulopathy in this patient?"
+      },
+      {
+        "decision_owner": "Resuscitating physician or medical control",
+        "interim_action_quote": "Section 6.8 gives no atropine dose or route. Never borrow the pretreatment doses in *An adjunct for neurotoxic paralysis*. If the protocol, drug or monitoring is unavailable, continue resuscitation, expedite supported transfer and seek medical control in parallel. [@who-searo-snakebites-2016] [@un-dhmosh-snakebite-2024]",
+        "question": "Which atropine dose and route apply to bradycardic shock for this age?"
+      },
+      {
+        "decision_owner": "Treating clinician",
+        "interim_action_quote": "Start indicated antibiotics while checking immunization history. For tetanus prophylaxis, have the treating clinician check the preparation, route and timing against the service’s age-specific protocol, especially if impaired clotting makes an injection hazardous. In acute kidney injury, WHO advises avoiding nephrotoxic antibiotics such as gentamicin. [@who-searo-snakebites-2016]",
+        "question": "Which tetanus preparation, timing and route fit the immunization and coagulation history?"
+      },
+      {
+        "decision_owner": "Receiving surgeon",
+        "interim_action_quote": "Before fasciotomy, WHO requires correction of hemostatic abnormalities with antivenom, with or without clotting factors. Clinical evidence of compartment syndrome and persistently raised pressure on direct measurement are also necessary. The adult criterion is above 40 mm Hg. Children may be at risk at lower pressures. [@who-searo-snakebites-2016] If pressure measurement is unavailable, expedite transfer and give indicated antivenom. For a child, the surgeon should assess urgency without relying on the adult threshold. [@who-searo-snakebites-2016]",
+        "question": "What pressure and clinical course warrant intervention in this child?"
+      },
+      {
+        "decision_owner": "Pediatric resuscitation clinician",
+        "interim_action_quote": "WHO’s adult oliguric pathway describes 250–500 mL of isotonic saline over 1 hour or until jugular or central venous pressure rises to 8–10 cm above the sternal angle with the patient at 45 degrees. [@who-searo-snakebites-2016] Treat this and the rural clinic example as overlapping descriptions of volume replacement. Do not add the volumes together. Neither example specifies a child’s volume. For a child, use the service’s pediatric resuscitation protocol while monitoring perfusion and lung findings. [@who-searo-snakebites-2016]",
+        "question": "What pediatric volume and reassessment endpoints fit this patient?"
+      },
+      {
+        "decision_owner": "Treating physician and renal service",
+        "interim_action_quote": "**Persistent oliguria.** Start conservative care at the rural clinic. If urine output fails to improve after adequate volume replacement, Essentials directs a furosemide challenge while the detailed text calls it reasonable. The treating clinician should confirm adequate monitoring and use the service’s renal protocol to interpret the response. WHO’s printed test result does not clearly match urine volume to the collection interval. Continue referral throughout. [@who-searo-snakebites-2016]",
+        "question": "Is a monitored challenge appropriate and how should output be interpreted?"
+      },
+      {
+        "decision_owner": "District physician and receiving renal team",
+        "interim_action_quote": "**Starting dialysis.** At a district hospital, WHO directs peritoneal dialysis for acute kidney injury and transfer to a specialized hospital if that option is unavailable. The detailed renal guidance cautions against initiating dialysis on biochemical values alone. [@who-searo-snakebites-2016] Involve the renal team urgently. Base each dialysis decision on daily clinical assessment, including fluid status, urine output and biochemical trends. Arrange indicated transfer without waiting for a decision to start dialysis. [@who-searo-snakebites-2016]",
+        "question": "When is dialysis warranted and which available modality suits the patient?"
+      },
+      {
+        "decision_owner": "Regional clinician and pharmacist",
+        "interim_action_quote": "WHO Table 1 (p. 141) gives approximate initial doses from clinical experience. Annex 3 lists manufacturers’ recommendations by country. Its Thai registration footnote on p. 194 explicitly flags differences. For instance, the Thai Red Cross monovalent king cobra entry gives a lower volume in the annex than in the table. Have the regional clinician and pharmacist check species coverage, initial dose, repeat limits, preparation and route against the actual product and regional guidance. Continue stabilization and referral while resolving discrepancies. [@who-searo-snakebites-2016]",
+        "question": "Which product-specific initial and repeat regimen applies locally?"
+      },
+      {
+        "decision_owner": "Regional prescriber",
+        "interim_action_quote": "**Regional prophylaxis only.** Just before antivenom in eligible patients, WHO specifies subcutaneous epinephrine 0.1% solution. The adult dose is 0.25 mg and the child dose is 0.005 mL/kg. [@who-searo-snakebites-2016] Incoagulable blood adds a risk of injection-site bleeding even by this route. We would have the prescriber weigh that risk while preparing indicated antivenom and rescue treatment. Pfizer gives no such prophylaxis regimen for its US product. [@who-searo-snakebites-2016] [@pfizer-coral-antivenin-label]",
+        "question": "How should prophylaxis be handled with injection bleeding risk?"
+      },
+      {
+        "decision_owner": "Regional treating clinician",
+        "interim_action_quote": "For example, unchanged ptosis in a patient breathing independently meets the Essentials criterion. Worsening ptosis meets both descriptions. Have the treating clinician decide on repeat therapy at that assessment using regional guidance. Continue full support and referral even if consultation fails. Improvement after some cobra bites can take hours. Presynaptic injury after krait bites may prevent an early response. [@who-searo-snakebites-2016]",
+        "question": "Should unchanged neurologic or cardiovascular signs prompt a repeat at one hour?"
+      },
+      {
+        "decision_owner": "Treating regional physician",
+        "interim_action_quote": "If spontaneous systemic bleeding continues but is not brisk, the treating clinician should decide on redosing at the first hour using regional guidance. Essentials includes this patient even though the discussion specifies brisk bleeding. [@who-searo-snakebites-2016]",
+        "question": "Should the initial dose be repeated now for persistent nonbrisk bleeding?"
+      },
+      {
+        "decision_owner": "Treating physician and transfusion service with renal or obstetric team",
+        "interim_action_quote": "Seek an effective product while the treating physician and transfusion service decide on components under regional guidance, involving the renal or obstetric team as appropriate. Maintain bed rest and minimize punctures. Avoid heparin and antifibrinolytics for venom coagulopathy. [@who-searo-snakebites-2016]",
+        "question": "How should procedural or obstetric component needs be reconciled with UN limits in this setting?"
+      },
+      {
+        "decision_owner": "Regional physician",
+        "interim_action_quote": "**Choose the route first.** With impaired hemostasis and no effective antivenom, avoid IM injections for the trial. Even after antivenom, bleeding risk persists until clotting recovers. We would ask the regional physician to assess a monitored IV trial through existing access. A new puncture also risks bleeding. Give IM epinephrine immediately for anaphylaxis despite this risk. [@who-searo-snakebites-2016] [@wms-anaphylaxis-2022-full]",
+        "question": "Is a monitored IV test feasible without unacceptable bleeding risk?"
+      },
+      {
+        "decision_owner": "Regional prescribing physician",
+        "interim_action_quote": "**Pretreatment.** For a monitored anticholinesterase trial, first give atropine sulfate IV, 0.6 mg for adults or 50 micrograms/kg for children. WHO also permits IV glycopyrronium instead. [@who-searo-snakebites-2016] If using glycopyrronium, confirm the dose with the service first. WHO gives none here.",
+        "question": "What dose applies if glycopyrronium is chosen for pretreatment?"
+      },
+      {
+        "decision_owner": "Regional specialist",
+        "interim_action_quote": "- **Other IM options.** WHO also names IM distigmine, pyridostigmine and ambenomium as examples, each in an appropriate dose after IV pretreatment. [@who-searo-snakebites-2016] If IM injection is safe but neither drug above is available, a specialist can still select an alternative. Verify that drug’s preparation, age-specific dose and observation period in the local protocol. Do not extrapolate from neostigmine.",
+        "question": "Which preparation, dose and observation time are established for the chosen alternative?"
+      },
+      {
+        "decision_owner": "Regional receiving physician",
+        "interim_action_quote": "**No safe route.** If neither IM nor IV testing is safe and feasible, we would continue respiratory support as needed and transfer urgently for definitive care. [@who-searo-snakebites-2016] Intranasal neostigmine lacks support as first aid. On p. 154, WHO describes a proposed ice pack test to predict response to anticholinesterases. The guideline reports no evaluation in neurotoxic envenoming and offers no validated substitute for the drug trial. [@who-searo-snakebites-2016] A negative result cannot exclude poisoning. Do not use eyelid cooling as a field test or delay ventilation, antivenom or evacuation.",
+        "question": "Can the receiving team perform a safe monitored pharmacologic trial?"
+      },
+      {
+        "decision_owner": "Regional prescriber",
+        "interim_action_quote": "**Maintenance.** WHO §6.9.3, step 4, gives age-specific neostigmine regimens with atropine cover, including the adult parenteral maximum. The regional prescriber should reassess bleeding risk before choosing IM, IV or subcutaneous maintenance. IV maintenance remains an option when IM injections are unsafe. Oral treatment requires safe swallowing. Confirm the maintenance regimen separately from the test doses, particularly in children. [@who-searo-snakebites-2016]",
+        "question": "Which maintenance route and age-specific regimen fit this responder?"
+      },
+      {
+        "decision_owner": "Regional treating physician",
+        "interim_action_quote": "We suggest observation where respiratory deterioration or bleeding can be treated. The regional physician should base discharge on serial findings, treatment response and the risk of recurrence for the suspected species. The US coral snake observation minimum cannot settle that decision elsewhere. [@who-searo-snakebites-2016] [@poisoncontrol-coral-snakes]",
+        "question": "How long is monitored care needed given the suspected species and course?"
+      }
+    ]
+  },
   "tox-mushrooms": {
     "status": "needs_physician_review",
     "manuscript_sha256": "2da3d3a44d04df5aee62c5756aef46ef396cdf02799c36403601575ae97bdb25",

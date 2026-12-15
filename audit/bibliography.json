@@ -5124,6 +5124,10 @@
       "completeness": "partial_text"
     }
   },
+  "fda-coral-lot-dec-2026": {
+    "title": "FDA, North American Coral Snake Antivenin lot CL6814 extension through December 31, 2026",
+    "url": "https://www.fda.gov/vaccines-blood-biologics/safety-availability-biologics/expiration-date-extension-north-american-coral-snake-antivenin-micrurus-fulvius-equine-origin-lot-1"
+  },
   "fda-seafood-reporting": {
     "title": "How to Report Seafood-Related Toxin and Scombrotoxin Fish Poisoning Illnesses",
     "url": "https://www.fda.gov/food/outbreaks-foodborne-illness/how-report-seafood-related-toxin-and-scombrotoxin-fish-poisoning-illnesses"
@@ -5131,6 +5135,14 @@
   "fema-ics-foundations-functions": {
     "title": "FEMA ICS Training Reference Guide, incident command structure and functions (PDF pp. 17–25)",
     "url": "https://training.fema.gov/emiweb/is/icsresource/assets/ics_training_reference_guide.pdf"
+  },
+  "florida-coral-study-selected": {
+    "title": "Simmons et al., retrospective comparison of empiric and expectant management for eastern coral bites, selected original sections",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12815500/",
+    "doi": "10.5811/westjem.45709",
+    "artifact": {
+      "completeness": "selected original sections, including methods, results and limitations"
+    }
   },
   "fphc-wilderness-medical-provision-2019": {
     "title": "Updated guidance for medical provision for wilderness medicine",
@@ -5293,6 +5305,10 @@
   "parks-canada-public-avalanche-danger-scale": {
     "title": "Parks Canada, North American public avalanche danger scale, travel advice and rating table",
     "url": "https://parks.canada.ca/pn-np/mtn/securiteenmontagne-mountainsafety/avalanche/echellerisque-dangerscale.aspx"
+  },
+  "pfizer-coral-antivenin-label": {
+    "title": "Pfizer US prescribing information for North American Coral Snake Antivenin",
+    "url": "https://labeling.pfizer.com/showlabeling.aspx?format=PDF&id=441"
   },
   "philhealth-leptospirosis": {
     "title": "Philippine clinical guidance on leptospirosis",
@@ -5766,6 +5782,10 @@
     "title": "National Capital Poison Center: black widow bites",
     "url": "https://www.poison.org/articles/black-widow-spiders"
   },
+  "poisoncontrol-coral-snakes": {
+    "title": "National Capital Poison Center, coral snake bite treatment",
+    "url": "https://www.poison.org/articles/coral-snake-bite-treatment-203"
+  },
   "poisoncontrol-first-aid": {
     "title": "National Capital Poison Center, First aid for poisonings",
     "url": "https://www.poison.org/first-aid-for-poisonings"
@@ -5929,6 +5949,17 @@
   "tylenol-extra-strength-us-2026": {
     "title": "US OTC Tylenol Extra Strength 500 mg caplet label, July 2026",
     "url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=103d109d-f520-409c-8da2-eb6b0fbec891&type=pdf"
+  },
+  "un-dhmosh-snakebite-2024": {
+    "title": "UN DHMOSH guidance for prevention and management of snakebites in UN duty stations",
+    "url": "https://operationalsupport.un.org/sites/default/files/2026-01/DHMOSH%20Guidance%20for%20the%20Prevention%20and%20Management%20of%20Snakebites%20-%20English.pdf"
+  },
+  "un-dhmosh-snakebite-annexes-2024": {
+    "title": "UN DHMOSH guidance for prevention and management of snakebites in UN duty stations — selected figure labels, paths and footnotes",
+    "url": "https://operationalsupport.un.org/sites/default/files/2026-01/DHMOSH%20Guidance%20for%20the%20Prevention%20and%20Management%20of%20Snakebites%20-%20English.pdf",
+    "artifact": {
+      "completeness": "Selected figure labels and manually traced connections only. Labels reproduced verbatim where possible. Arrows, sentence connections and footnote summaries supplied by reviewer. Check original for layout."
+    }
   },
   "us-avalanche-moderate": {
     "title": "National Avalanche Center: Moderate danger",
@@ -6801,6 +6832,10 @@
     "artifact": {
       "completeness": "Selected issuer catalogue and link checks. Verbatim article text restricted to marked phrases. Not a clinical recommendation."
     }
+  },
+  "who-searo-snakebites-2016": {
+    "title": "WHO South-East Asia Regional Office: Guidelines for the management of snakebites, second edition",
+    "url": "https://cdn.who.int/media/docs/default-source/searo/india/health-topic-pdf/who-guidance-on-management-of-snakebites.pdf"
   },
   "who-treatment-of-diarrhoea-manual-sections": {
     "title": "The Treatment of Diarrhoea: A manual for physicians and other senior health workers (World Health Organization, 4th revision) — sections 2-4 (definitions, assessment of dehydration, treatment plans A-C) and Annex 2 (ORS solution composition), extracted from the WHO IRIS PDF",

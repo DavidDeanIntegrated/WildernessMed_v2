@@ -1,0 +1,619 @@
+[
+  {
+    "revision": "v1",
+    "request": "5b3cc87014c639b6370c8736fd69aba1ff33d0b3db8b4f5e9359cfd2d67f7e09",
+    "manuscript_sha256": "f70a100c3ec6e4e987386585ddb43dbf3866f9f0f0c76bc38dec8d07b52cb1dc",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "a2aa02688ccf36231cf3a210fa8c5dc8aa5a072c088a8141073097ce610c3aa6",
+      "comparisons": 57,
+      "verdict": "fail",
+      "findings": [
+        {
+          "issue_id": "I01",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "clinical_summary/E02/immediate_actions"
+        },
+        {
+          "issue_id": "I02",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "S04/well patient/immobilization and transport"
+        },
+        {
+          "issue_id": "I03",
+          "severity": "critical",
+          "finding_class": "unsupported_recommendation",
+          "location": "S04/well patient/limb positioning"
+        },
+        {
+          "issue_id": "I04",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "S04/well patient/pressure immobilization"
+        },
+        {
+          "issue_id": "I05",
+          "severity": "critical",
+          "finding_class": "unsupported_recommendation",
+          "location": "S06/skin testing/packet support"
+        },
+        {
+          "issue_id": "I06",
+          "severity": "critical",
+          "finding_class": "lost_qualification",
+          "location": "S06/adverse reactions/continuation criterion"
+        },
+        {
+          "issue_id": "I07",
+          "severity": "major",
+          "finding_class": "omitted_contraindication",
+          "location": "S06/adverse reactions/immediate response"
+        },
+        {
+          "issue_id": "I08",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "S06/infusion rates/pediatric label interpretation"
+        },
+        {
+          "issue_id": "I09",
+          "severity": "major",
+          "finding_class": "omitted_contraindication",
+          "location": "S06/adverse reactions/later repeat course"
+        },
+        {
+          "issue_id": "I10",
+          "severity": "major",
+          "finding_class": "omitted_contraindication",
+          "location": "S06/use in specific populations"
+        },
+        {
+          "issue_id": "I11",
+          "severity": "major",
+          "finding_class": "omitted_contraindication",
+          "location": "S06/adverse reactions/post-discharge warning"
+        },
+        {
+          "issue_id": "I12",
+          "severity": "minor",
+          "finding_class": "citation_misattribution",
+          "location": "S06/stock/NCPC provenance"
+        },
+        {
+          "issue_id": "I13",
+          "severity": "major",
+          "finding_class": "citation_misattribution",
+          "location": "S03–S07/WHO SEARO clinical citations"
+        },
+        {
+          "issue_id": "I14",
+          "severity": "major",
+          "finding_class": "evidence_inadequate",
+          "location": "S07/regional syndrome and antivenom evidence"
+        }
+      ]
+    },
+    "independent": {
+      "response_sha256": "fcecffbdb8a7c7dbf417f53a705782cca618e5c555378d193c1a8cd574768995",
+      "comparisons": 28,
+      "open_instructions": [
+        {
+          "id": "R04",
+          "outcome": "unresolved",
+          "candidate_quote": "**Weak breathing or bulbar dysfunction.** Prioritize ventilation for respiratory weakness. Antivenom can treat envenomation while the patient still needs assisted breathing and airway support. [@un-dhmosh-snakebite-2024]"
+        },
+        {
+          "id": "R09",
+          "outcome": "unresolved",
+          "candidate_quote": "US Poison Control advises keeping the bitten limb at heart level. Pressure immobilization guidance varies with the regional syndrome and risk of destructive local injury. The UN deployed-service guidance describes selected predominantly neurotoxic exposures and emphasizes practice and monitoring. Do not generalize an Australian elapid protocol to every possible snakebite. Obtain region-specific direction. [@poisoncontrol-coral-snakes] [@un-dhmosh-snakebite-2024]"
+        },
+        {
+          "id": "R11",
+          "outcome": "unresolved",
+          "candidate_quote": "Communicate the trajectory and time to receiving care. In a ventilated patient ongoing support remains a clinical decision based on respiratory recovery. Finding antivenom elsewhere does not provide ventilation during the transfer."
+        },
+        {
+          "id": "R21",
+          "outcome": "contradicted",
+          "candidate_quote": "With this product give the first 1–2 mL over 3–5 minutes under close observation. Continue only if no signs of anaphylaxis appear. Subsequent rate depends on clinical severity, patient condition and tolerance. [@pfizer-coral-antivenin-label]"
+        },
+        {
+          "id": "R22",
+          "outcome": "unresolved",
+          "candidate_quote": "Subsequent rate depends on clinical severity, patient condition and tolerance. [@pfizer-coral-antivenin-label] For full IV fluid and rate instructions use the size-specific guidance in section 2.2, including the subsequent rate limit in small children."
+        },
+        {
+          "id": "R27",
+          "outcome": "unresolved",
+          "candidate_quote": "A patient with a descending paralytic syndrome after a bite in South-East Asia may have little local reaction after a krait bite, or a cobra bite with clinically important tissue injury. WHO describes syndromes with overlapping features; even non-elapid envenoming can cause paralysis in some regions."
+        }
+      ]
+    }
+  },
+  {
+    "revision": "v2",
+    "request": "85696608ce6a3ec598794fbbf2f07d427af3f04086722d69ea194c9447f2d3a1",
+    "manuscript_sha256": "dcb5e0ce5ed1238830b6dae28a8c6978a3e69e75003cbae4f8049467204fd5a4",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "7c2ec54b93ec077994871d631a92d20e114f66eea6b4371a7ee934fa07cb6d3d",
+      "comparisons": 162,
+      "verdict": "pass_with_revisions",
+      "findings": [
+        {
+          "issue_id": "I01",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "S01 E02, S02 neurologic signs, S04 changing examination"
+        },
+        {
+          "issue_id": "I02",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "S01 E02 and S02 airway choice"
+        },
+        {
+          "issue_id": "I03",
+          "severity": "minor",
+          "finding_class": "epistemic_overstatement",
+          "location": "Packet recommendation_source_ids and current status for C02 and C03, S01–S02"
+        },
+        {
+          "issue_id": "I04",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "S04 no-device rescue breathing and packet C42"
+        },
+        {
+          "issue_id": "I05",
+          "severity": "major",
+          "finding_class": "unsupported_recommendation",
+          "location": "S07 reservoir preparation to initial IV rate"
+        },
+        {
+          "issue_id": "I06",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "S07 rate adjustment and C29 label-native regimen"
+        },
+        {
+          "issue_id": "I07",
+          "severity": "major",
+          "finding_class": "missing_contract_concept",
+          "location": "S07 early anaphylactic reaction"
+        },
+        {
+          "issue_id": "I08",
+          "severity": "major",
+          "finding_class": "missing_contract_concept",
+          "location": "S08 regional recognition and indications"
+        },
+        {
+          "issue_id": "I09",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "S08 one-hour repeat and C35/N19 recommendation metadata"
+        },
+        {
+          "issue_id": "I10",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "S08 rural clinic disposition and C52"
+        },
+        {
+          "issue_id": "I11",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "S08 regional rural administration precautions"
+        }
+      ]
+    },
+    "independent": {
+      "response_sha256": "7c0698d3b10120939b296f5ec70819edbb70021f23f7b65b5d125f99b0052eda",
+      "comparisons": 107,
+      "open_instructions": [
+        {
+          "id": "E02-airway",
+          "outcome": "contradicted",
+          "candidate_quote": "    - text: For pooled secretions with loss of gag, failed cough or respiratory distress,\n        a trained clinician should secure the airway with a cuffed tracheal tube or\n        a supraglottic airway."
+        },
+        {
+          "id": "card-airway-triggers",
+          "outcome": "contradicted",
+          "candidate_quote": "If breathing is inadequate or absent, open the airway and assist ventilation now. Use a bag and mask if available. Continue ventilation as needed in transit and after antivenom. [@who-searo-snakebites-2016] [@un-dhmosh-snakebite-2024] For pooled secretions with loss of gag, failed cough or respiratory distress, a trained clinician should secure the airway with a cuffed tracheal tube or a supraglottic airway. [@who-searo-snakebites-2016]"
+        },
+        {
+          "id": "card-airway-protection",
+          "outcome": "contradicted",
+          "candidate_quote": "For pooled secretions with loss of gag, failed cough or respiratory distress, a trained clinician should secure the airway with a cuffed tracheal tube or a supraglottic airway. [@who-searo-snakebites-2016]"
+        },
+        {
+          "id": "neck-weakness",
+          "outcome": "contradicted",
+          "candidate_quote": "If the gag is lost and saliva pools, or the cough fails, secure the airway even while the chest is still moving. Neck weakness with shallow or paradoxical breathing also signals the need for a skilled airway clinician. [@who-searo-snakebites-2016] If breathing becomes ineffective, use an age-appropriate bag and mask and watch for chest rise with each breath."
+        },
+        {
+          "id": "rescue-duration",
+          "outcome": "contradicted",
+          "candidate_quote": "If breathing becomes ineffective, use an age-appropriate bag and mask and watch for chest rise with each breath. Where there is no device, WHO describes rescue breathing until other ventilatory support is available. [@who-searo-snakebites-2016]"
+        },
+        {
+          "id": "transport-UN",
+          "outcome": "contradicted",
+          "candidate_quote": "For remote transport, we favor the highest level of care readily accessible with airway protection and ventilation en route. If that journey is unsafe, medical control can arrange stabilization at a nearer capable facility and supported onward transfer. [@un-dhmosh-snakebite-2024] [@who-searo-snakebites-2016] For example, the nearer hospital may be able to secure the airway while a more distant hospital supplies antivenin."
+        },
+        {
+          "id": "reservoir-volume",
+          "outcome": "unresolved",
+          "candidate_quote": "Start an infusion of 250–500 mL Sodium Chloride Injection, USP. Give reconstituted antivenin slowly into the IV tubing or add it to the reservoir and swirl gently without shaking. Use the reconstituted and diluted product within 4 hours. [@pfizer-coral-antivenin-label] Section 2.2 gives the complete aseptic preparation procedure, including use of the vial vacuum. Store US antivenin vials at 2–8 °C and do not freeze them. [@pfizer-coral-antivenin-label] Continue any necessary ventilation while the vials dissolve. [@pfizer-coral-antivenin-label] [@who-searo-snakebites-2016]\n\n**Rate and reaction management.** Give the first 1–2 mL of reconstituted antivenin IV over 3–5 minutes under close observation. Continue only if tolerated and there are no signs or symptoms of anaphylaxis. [@pfizer-coral-antivenin-label]"
+        },
+        {
+          "id": "repeat-persistence",
+          "outcome": "contradicted",
+          "candidate_quote": "WHO’s South-East Asia guideline advises the same regional antivenom dose for a child as for an adult and advises against predictive skin testing in that setting. [@who-searo-snakebites-2016] If neurotoxicity is worsening, WHO considers repeating the initial regional dose after 1 hour reasonable, while acknowledging uncertainty about timing. Further doses for established paralysis in a ventilated patient have no proven benefit. [@who-searo-snakebites-2016]"
+        },
+        {
+          "id": "rural-escalation",
+          "outcome": "contradicted",
+          "candidate_quote": "UN duty-station guidance calls for immediate stabilization of respiratory depression and shock, followed by timely antivenom when indicated and available. [@un-dhmosh-snakebite-2024] WHO advises a rural clinic to give indicated regional antivenom if it has the correct product, epinephrine, other necessary drugs, IV equipment and staff skilled in IV administration who can recognize and treat anaphylaxis with IM epinephrine. If antivenom is unavailable, support breathing as needed and transfer to hospital. [@who-searo-snakebites-2016]"
+        }
+      ]
+    }
+  },
+  {
+    "revision": "v3",
+    "request": "7b51d40ecaf2e85148533d5e342535150e0b3868543b1e52684d2150db401e47",
+    "manuscript_sha256": "c3ed476329c9af63701aef7e58e82ceadba3d393aaa5dcbb3ca806685363aef6",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "005dd65b8f8c36b2e76c34d6df64b6ceca14c7c6d93bc1605125f4efdf38ca1a",
+      "comparisons": 204,
+      "verdict": "pass_with_revisions",
+      "findings": [
+        {
+          "issue_id": "R01",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "S01 E04 and S02 Limit movement, lines 151–152 and 168"
+        },
+        {
+          "issue_id": "R02",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "S09 Bleeding or an equivocal result and Transfer from a rural clinic, lines 327 and 337"
+        },
+        {
+          "issue_id": "R03",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "S09 Transfer from a rural clinic, line 337"
+        },
+        {
+          "issue_id": "R04",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "S09 When signs persist or return, line 371"
+        }
+      ]
+    },
+    "independent": {
+      "response_sha256": "a59e910518534bc628417277501179f1612f02cf31819b38d665ef65640e9b10",
+      "comparisons": 165,
+      "open_instructions": [
+        {
+          "id": "no-litter",
+          "outcome": "contradicted",
+          "candidate_quote": "Start hospital evacuation now. A companion can summon rescue, note the bite time and location, remove constricting items and help carry the patient. If no litter is available, keep the patient at rest and bring transport to them. [@un-dhmosh-snakebite-2024] [@who-searo-snakebites-2016]"
+        },
+        {
+          "id": "monitored-airway",
+          "outcome": "contradicted",
+          "candidate_quote": "**With monitoring.** Assist ventilation for central cyanosis, high or rising end-tidal carbon dioxide or oxygen saturation below 90%. Saturation below 90% despite high-flow oxygen, respiratory acidosis with hypoxemia and carbon dioxide retention, or upper airway obstruction with stridor are further indications for an advanced airway. [@who-searo-snakebites-2016]"
+        },
+        {
+          "id": "un-wrap",
+          "outcome": "contradicted",
+          "candidate_quote": "For the UN wrap, keep the resting limb below the heart. Minimize movement and leave loose clothing on. Wrap firmly from distal to proximal with an elastic bandage or wide cloth strips. Allow just 2 fingers beneath the wrap, confirm palpable distal pulses and splint the limb. [@un-dhmosh-snakebite-2024] This below-heart position applies during wrapping. The UN notes limited evidence for a general rule on limb height."
+        },
+        {
+          "id": "regional-uncertainty",
+          "outcome": "contradicted",
+          "candidate_quote": "For South-East Asia, WHO §6.2.3 favors a local pressure pad with immobilization unless an elapid bite can confidently be excluded. A whole-limb pressure bandage is an alternative with the necessary equipment and skills. [@who-searo-snakebites-2016] The shorter Essentials refers specifically to a possible neurotoxic elapid. Annex 4 places folded material over the bite under a nonelastic band for the pad method. The whole-limb technique runs from fingers or toes proximally with a rigid splint and must preserve pulses without severe ischemic pain. Use the regional service’s technique. If uncertainty remains, keep the patient still, splint and evacuate while obtaining regional advice. [@who-searo-snakebites-2016]"
+        },
+        {
+          "id": "rescue-adjuncts",
+          "outcome": "contradicted",
+          "candidate_quote": "Give epinephrine 1 mg/mL by IM injection, ideally in the upper lateral thigh. The initial dose is 0.5 mg for adults or 0.01 mg/kg for children. If symptoms persist or worsen, repeat every 5–10 minutes per WHO’s summary. The detailed section describes repeats as an option. [@who-searo-snakebites-2016] Reassess after each dose. Once symptoms resolve, stop repeating and keep monitoring. WHO supports rescue epinephrine in pregnancy. Section 6.7.5.4 gives no separate pediatric maximum. Confirm local dose limits before antivenom, especially for larger children.\n\nAfter epinephrine, give an inhaled short-acting beta agonist for bronchospasm. For persistent hypotensive shock, lay the patient supine with legs raised, give IV normal saline and consider an IV epinephrine infusion. [@who-searo-snakebites-2016] For persistent breathlessness from bronchospasm or angioedema, WHO also describes propping the patient up and giving oxygen. If dyspnea and shock coexist, the resuscitation clinician must balance airway and perfusion. Escalate immediately for persistent shock, hypoxia or obstruction. Reserve IV epinephrine for a team equipped for monitored critical care under its infusion protocol. [@who-searo-snakebites-2016]"
+        },
+        {
+          "id": "iv-rescue-restriction",
+          "outcome": "unresolved",
+          "candidate_quote": "For persistent hypotensive shock, lay the patient supine with legs raised, give IV normal saline and consider an IV epinephrine infusion. [@who-searo-snakebites-2016] For persistent breathlessness from bronchospasm or angioedema, WHO also describes propping the patient up and giving oxygen. If dyspnea and shock coexist, the resuscitation clinician must balance airway and perfusion. Escalate immediately for persistent shock, hypoxia or obstruction. Reserve IV epinephrine for a team equipped for monitored critical care under its infusion protocol. [@who-searo-snakebites-2016]"
+        },
+        {
+          "id": "us-restart",
+          "outcome": "contradicted",
+          "candidate_quote": "After recovery from either reaction, reassess the indication and cautiously resume IV antivenom to complete the dose only if still needed. [@who-searo-snakebites-2016] For the US product, have the prescriber reassess need, reaction risk and rescue capability with toxicology before any restart. [@pfizer-coral-antivenin-label] [@who-searo-snakebites-2016]"
+        },
+        {
+          "id": "glass-fallback",
+          "outcome": "contradicted",
+          "candidate_quote": "Use a new, clean, dry vessel made of ordinary glass. Plastic or detergent residue can give a false nonclotting result. If findings conflict, repeat in duplicate with a normal control under the laboratory procedure in §6.6.1. [@who-searo-snakebites-2016]"
+        },
+        {
+          "id": "clinic-hypotension",
+          "outcome": "contradicted",
+          "candidate_quote": "Assess the need and feasibility of higher care for progressive weakness, breathing difficulty, substantial bleeding, reduced urine output, anaphylaxis unresponsive to epinephrine, shock unresponsive to fluids, severe necrosis or suspected compartment syndrome. [@who-searo-snakebites-2016]"
+        },
+        {
+          "id": "bleeding-recurrence",
+          "outcome": "contradicted",
+          "candidate_quote": "If blood remains incoagulable 6 hours after the initial dose, repeat that dose and assess transfer. For continued spontaneous systemic bleeding, Essentials calls for a repeat at 1 hour. The detailed text advises repeating within 1–2 hours for continued brisk bleeding. [@who-searo-snakebites-2016] Recurrent bleeding or loss of clotting after initial improvement also requires urgent reassessment. At the first hour after dosing, have the regional clinician resolve any difference for ongoing bleeding using pp. 111 and 142–143. Assess transfer promptly for substantial bleeding. [@who-searo-snakebites-2016]"
+        }
+      ]
+    }
+  },
+  {
+    "revision": "v4",
+    "request": "21ae20c31c5aa529acf22b9c20c9ed236c40ae61bd5f4b2d6043ba8f9e4d5df3",
+    "manuscript_sha256": "118d0695238dbff61b1420223414a46cb385fcb1956ea5fb5d80cdd601b7ca51",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "f13a814e24d79b2a5b9589743eab837ae6d1a8bb8b03c4cc3f320d26b1befde6",
+      "comparisons": 318,
+      "verdict": "pass_with_revisions",
+      "findings": [
+        {
+          "issue_id": "R1",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "S01 E02 and S02 Respiratory rescue"
+        },
+        {
+          "issue_id": "R2",
+          "severity": "major",
+          "finding_class": "omitted_contraindication",
+          "location": "S04 What monitoring adds and S09 The bedside whole blood clotting test"
+        },
+        {
+          "issue_id": "R3",
+          "severity": "major",
+          "finding_class": "missing_contract_concept",
+          "location": "S09 Transfer from a rural clinic"
+        },
+        {
+          "issue_id": "R4",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "S09 Hypotension with falling urine output, final paragraph"
+        },
+        {
+          "issue_id": "R5",
+          "severity": "major",
+          "finding_class": "missing_contract_concept",
+          "location": "S09 Sea snake example and renal escalation"
+        }
+      ]
+    },
+    "independent": {
+      "response_sha256": "8d2ff12fb93137f3caa23fed346a15e2cd817d3dc26fc8b576ea166df903cc09",
+      "comparisons": 171,
+      "open_instructions": [
+        {
+          "id": "arrest-protocol",
+          "outcome": "unresolved",
+          "candidate_quote": "With a pulse but ineffective breathing, keep assisting ventilation and seek relief. Without effective circulation, start age-appropriate cardiac arrest care immediately, including chest compressions. Use the service’s life support protocol."
+        },
+        {
+          "id": "arterial-sampling",
+          "outcome": "contradicted",
+          "candidate_quote": "WHO’s intubation box also specifies respiratory acidosis with arterial oxygen pressure below 60 mm Hg together with arterial carbon dioxide pressure above 45 mm Hg. [@who-searo-snakebites-2016] Either abnormal gas alone falls short of that particular paired criterion. Other airway indications still stand. With incoagulable blood, avoid arterial puncture. [@who-searo-snakebites-2016]"
+        },
+        {
+          "id": "washing",
+          "outcome": "contradicted",
+          "candidate_quote": "The main text permits gentle cleansing for prolonged transport if no venom detection kit will be used. The UN annex advises against washing, highlighting Australian venom detection on skin. [@un-dhmosh-snakebite-annexes-2024] Preserve the site wherever testing may be needed."
+        },
+        {
+          "id": "rash-free",
+          "outcome": "contradicted",
+          "candidate_quote": "After exposure to a known or highly probable allergen, suspect anaphylaxis when acute skin or mucosal symptoms accompany breathing difficulty, hypotension or persistent gastrointestinal symptoms. Sudden hypotension, severe bronchospasm or laryngeal involvement can suffice even without a rash."
+        },
+        {
+          "id": "puncture",
+          "outcome": "contradicted",
+          "candidate_quote": "Arterial puncture is contraindicated with incoagulable blood. Choose a compressible vein, apply a pressure pad after venipuncture and keep heparinized line fluid out of clotting samples. [@who-searo-snakebites-2016]"
+        },
+        {
+          "id": "renal-transfer",
+          "outcome": "contradicted",
+          "candidate_quote": "If urine output fails to improve after adequate replacement, the treating clinician should review §6.9.5.1 for a possible diuretic challenge and conservative fluid management. Track intake, output, electrolytes and renal function. Seek dialysis-capable care urgently for clinical uremia, overload unresponsive to diuretics, hyperkalemia or symptomatic acidosis. WHO cautions against starting dialysis on laboratory values alone. [@who-searo-snakebites-2016] See p. 159 for detailed clinical and laboratory criteria."
+        }
+      ]
+    }
+  },
+  {
+    "revision": "v5",
+    "request": "52ebc8b294684b43cf9d889cd84eaa58f0a32a1ace3fc8ac709d90d2f670c75d",
+    "manuscript_sha256": "f0693586b29755463d6c5e5672def0b54b77367c0742a9f777f6553f139fd9b9",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "bf25566b4eace8c297d063252155046f1793dd9314a093ef58cc0ba7d6b4e42a",
+      "comparisons": 310,
+      "verdict": "pass",
+      "findings": []
+    },
+    "independent": {
+      "response_sha256": "b8f7e6f557b847311840b60a38fd7698c115af917a2f2b124e62326c4e877bdd",
+      "comparisons": 204,
+      "open_instructions": [
+        {
+          "id": "trial-no-stock",
+          "outcome": "contradicted",
+          "candidate_quote": "When effective antivenom is unavailable, WHO advises strict bed rest and avoidance of trauma for coagulopathy. It recommends transfusing clotting factors and platelets for the same bleeding or clotting indications as antivenom, although circulating toxins can rapidly consume the factors and promote microthrombi. [@who-searo-snakebites-2016]\n\nWith nonclotting blood but no life-threatening bleeding, these approaches differ. Maintain bed rest, avoid trauma and seek a source of antivenom while the treating physician and transfusion service decide on components under regional guidance. Avoid heparin and antifibrinolytics for venom coagulopathy. [@who-searo-snakebites-2016]\n\n### An adjunct for neurotoxic paralysis\n\nWHO recommends a closely observed anticholinesterase trial in every case of neurotoxic envenoming in this setting. Never delay assisted ventilation, intubation or indicated antivenom for the trial. [@who-searo-snakebites-2016] The response is more common after some cobra bites than after krait bites. Document baseline ptosis and ventilatory capacity.\n\nWhen coagulopathy increases injection risk, the regional physician should select a monitored test and route while ventilation and indicated antivenom continue. Section 6.9.3 also allows IV glycopyrronium in place of atropine before testing and describes short-acting IV edrophonium where available. [@who-searo-snakebites-2016]\n\nOne regimen for this test uses IV atropine sulfate followed by IM neostigmine (bromide or methylsulfate). Adults receive atropine 0.6 mg then neostigmine 0.02 mg/kg. Children receive atropine 50 micrograms/kg then neostigmine 0.04 mg/kg. [@who-searo-snakebites-2016]"
+        }
+      ]
+    }
+  },
+  {
+    "revision": "v6",
+    "request": "9391c506796fe18c7c6119c7d3a0c12e79a38b3eca3545f192e7902943b70da7",
+    "manuscript_sha256": "413e8c221146e2ff4a58e93d5626f177a90b64001ad4e73ec7fa6b11f10ef909",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "9a9d304098912b4cae59123c949adea26783f916d8028e81db402be20efbba02",
+      "comparisons": 331,
+      "verdict": "pass",
+      "findings": []
+    },
+    "independent": {
+      "response_sha256": "1ced0a980746fd8d8fd1c5f40afa48e61751025bc75f853ac9a0ebaac5df11bf",
+      "comparisons": 198,
+      "open_instructions": [
+        {
+          "id": "R022",
+          "outcome": "contradicted",
+          "candidate_quote": "**South-East Asia systemic signs.** Bleeding, muscle pain, dark or scant urine? Seek antivenom assessment now. Suspect hyperkalemia after sea snake bites. Expedite monitored transfer for renal care. [@who-searo-snakebites-2016]"
+        }
+      ]
+    }
+  },
+  {
+    "revision": "v7",
+    "request": "8046e67406a04e8761994c1d6ff1faafb36f8249c3f03a0c2acee53536322d61",
+    "manuscript_sha256": "a2adbf964b02d1f8e24b9830939ea68f1a60a868a08df03ed1c11dfb5c468f25",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "5bd9ffbeb9cfd20238f91c82cc31c8636ab346c96857ae9d6ad319fdeeb4802b",
+      "comparisons": 344,
+      "verdict": "pass_with_revisions",
+      "findings": [
+        {
+          "issue_id": "I01",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "S01 E03 and E07, S02 Protect the airway and If anaphylaxis persists"
+        },
+        {
+          "issue_id": "I02",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "S09 Can the clinic give antivenom? and Hypotension with falling urine output"
+        }
+      ]
+    },
+    "independent": {
+      "response_sha256": "a1e240290ee17d63ac30cee35968200583b30065b98c0c0bf09e56fc363e0adf",
+      "comparisons": 195,
+      "open_instructions": [
+        {
+          "id": "R035",
+          "outcome": "contradicted",
+          "candidate_quote": "**No bag or mask.** WHO describes 2 initial mouth-to-mouth rescue breaths. Pinch the nose, open the mouth and watch for chest rise. For a small child, seal over both mouth and nose. Reassess breathing and circulation. How long to continue this method depends on effective circulation, likely cause, age and distance from help. [@who-searo-snakebites-2016]"
+        },
+        {
+          "id": "R092",
+          "outcome": "contradicted",
+          "candidate_quote": "**WMS rescue for general anaphylaxis.** Use epinephrine 1 mg/mL IM, preferably in the anterolateral thigh. The US adult dose is 0.3–0.5 mg. Give children 0.01 mg/kg up to the adult dose per injection. For inadequate response, doses may be repeated every 5–15 minutes as needed. Treat recurrence promptly. WMS sets no cumulative maximum. [@wms-anaphylaxis-2022-full]"
+        },
+        {
+          "id": "R188",
+          "outcome": "contradicted",
+          "candidate_quote": "If no safe test is available, we would continue ventilation and other supportive care during urgent transfer for monitored testing and definitive treatment. [@who-searo-snakebites-2016] WHO does not specify a substitute when IV testing is impossible and IM injections must be avoided. Intranasal neostigmine lacks support as first aid. [@who-searo-snakebites-2016]\n\n**Monitored testing.** Before either test drug, give atropine sulfate IV, 0.6 mg for adults or 50 micrograms/kg for children. WHO also allows IV glycopyrronium in place of atropine. [@who-searo-snakebites-2016] WHO gives no glycopyrronium dose here. If substituting it, confirm dosing with the service before use. Choose one test drug according to bleeding risk and availability.\n\n- **IV option.** WHO prefers short-acting edrophonium chloride, which is rarely available in the region. After IV pretreatment, give it by slow IV injection, 10 mg for adults or 0.25 mg/kg for children. Watch ptosis and ventilatory capacity for 10–20 minutes. [@who-searo-snakebites-2016]\n- **IM option.** When the IM route is appropriate, follow IV pretreatment with IM neostigmine bromide or methylsulfate, 0.02 mg/kg for adults or 0.04 mg/kg for children. Avoid this route with impaired hemostasis when effective antivenom is unavailable. [@who-searo-snakebites-2016]"
+        }
+      ]
+    }
+  },
+  {
+    "revision": "v8",
+    "request": "39b6c6e43a17a65564c6fd50c116f68b323afa5df8d0e658a0731f618e1beb00",
+    "manuscript_sha256": "baaeedff1840e17abaec16d61f0e594b1e9cf7e554f9b8f7dbd6712342c6a441",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "c8cb559e3d56abab59cc5ad52e66abc002b74eedd04cb732253be7992abd3bdb",
+      "comparisons": 379,
+      "verdict": "pass_with_revisions",
+      "findings": [
+        {
+          "issue_id": "I01",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "S02 Evacuate now and S09 When paralysis is only part of the picture (also S01 E01)"
+        },
+        {
+          "issue_id": "I02",
+          "severity": "minor",
+          "finding_class": "epistemic_overstatement",
+          "location": "S09 An adjunct for neurotoxic paralysis, No safe route"
+        }
+      ]
+    },
+    "independent": {
+      "response_sha256": "cccc533413887bbc0bf3ca428acfc5af3a41177311399544bbe7989db8424c44",
+      "comparisons": 223,
+      "open_instructions": []
+    }
+  },
+  {
+    "revision": "v9",
+    "request": "6300c86264d0738ac206359170f828a337629bea827df418d1e18a16942667b1",
+    "manuscript_sha256": "c19afc45ffb94254fc4e303402761cfb6e2b2726ac43d64da7192d786d60959a",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "16486cba917e00e2dbfb5dcf23924880d343583a24ef5e99d2bfc4a96ada461e",
+      "comparisons": 313,
+      "verdict": "pass",
+      "findings": []
+    },
+    "independent": {
+      "response_sha256": "6802517d51f3e92111e34760da2cc193b5a5e7bb3a002965db226b2e0eb3cb37",
+      "comparisons": 240,
+      "open_instructions": [
+        {
+          "id": "card-position",
+          "outcome": "contradicted",
+          "candidate_quote": "If trained, place an advanced airway now for failed cough, pooling with lost gag, respiratory distress, absent or poor breathing, obstructive stridor or weak neck with shallow or paradoxical breaths. [@who-searo-snakebites-2016] With adequate breaths, use side-lying recovery to protect the airway unless anaphylactic shock or dyspnea intervenes. Check breathing every 2 minutes. If it fails, turn supine and ventilate now. [@who-searo-snakebites-2016]"
+        },
+        {
+          "id": "card-destination",
+          "outcome": "contradicted",
+          "candidate_quote": "**Transport and destination.** Keep still. Splint the bitten limb and carry the patient. No walking. [@un-dhmosh-snakebite-2024] Seek expert advice en route. US Poison Control 1-800-222-1222. No signal? Continue evacuation and send for help if possible. [@poisoncontrol-coral-snakes] [@un-dhmosh-snakebite-2024] [@who-searo-snakebites-2016] We prioritize a facility that can manage airway failure or shock. Arrange supported transfer and locate antivenom en route. [@un-dhmosh-snakebite-2024] [@who-searo-snakebites-2016] [@poisoncontrol-coral-snakes] Suspected US coral snake bite? Hospital now, even if well. Observe for at least 24 hours from the bite. [@poisoncontrol-coral-snakes]"
+        },
+        {
+          "id": "card-clothing",
+          "outcome": "contradicted",
+          "candidate_quote": "**Limb care · US and World Health Organization (WHO 2016) guidance.** US species or technique uncertain? We favor splinting without pressure pending expert advice. [@un-dhmosh-snakebite-2024] [@poisoncontrol-coral-snakes] Possible elapid bite in South-East Asia? WHO favors an immediate pressure pad over the bite. Skilled, equipped teams may use a pressure wrap instead. Preserve pulses. If unsafe, splint and evacuate. [@who-searo-snakebites-2016] Remove jewelry and ordinary tight clothing. No capture, killing, tourniquet, ice, cutting or wound suction. [@poisoncontrol-coral-snakes]"
+        },
+        {
+          "id": "recovery",
+          "outcome": "contradicted",
+          "candidate_quote": "The recovery position lets vomit, saliva and blood drain from the mouth. With adequate breaths, use side-lying recovery to protect the airway unless anaphylactic shock or dyspnea intervenes. Check breathing every 2 minutes. If it fails, turn supine and ventilate now. [@who-searo-snakebites-2016] For the exceptions, see *Persistent shock, hypoxia or airway swelling*."
+        },
+        {
+          "id": "who-pressors",
+          "outcome": "contradicted",
+          "candidate_quote": "**Additional WHO treatment.** After IM epinephrine, give an inhaled short-acting beta agonist for bronchospasm. In persistent hypotensive shock, consider an IV epinephrine infusion and, if hypotension continues, a vasopressor such as dopamine. [@who-searo-snakebites-2016] For infusions, use the critical care team’s monitored protocol."
+        }
+      ]
+    }
+  },
+  {
+    "revision": "v10",
+    "request": "9e1940c81f7b62b89e9f23d16bb44e8f43fea8f9df867116450175658e63d977",
+    "manuscript_sha256": "fb25859e72a4febfb59cdb82ed8948f83370360fcf3624a3a2420b82430dd941",
+    "published_version": true,
+    "primary": {
+      "response_sha256": "8a3084ab20bef791b693a9701517c523a952ddf7efb704c6e3501186ceef29df",
+      "comparisons": 410,
+      "verdict": "pass",
+      "findings": []
+    },
+    "independent": {
+      "response_sha256": "88b7e5f98ae221d211cf1b2e774ed7e4875110b771fee285c387ca28c5c65695",
+      "comparisons": 278,
+      "open_instructions": []
+    }
+  }
+]

@@ -1,0 +1,88 @@
+{
+  "topic_id": "tox-coral-elapid",
+  "verdict": "pass",
+  "critical_errors": [],
+  "major_errors": [],
+  "minor_errors": [],
+  "numeric_claims_verified": true,
+  "references_verified": true,
+  "guideline_currency_verified": true,
+  "publication_allowed": false,
+  "issues": [],
+  "verification_matrix": {
+    "schema_version": 2,
+    "units_sha256": "a990b393d5b1ff572d5e14c5b65971d7640186534316caea1c4eee6cb05e14cc",
+    "expected_unit_ids": [
+      "preflight::count_noun:N25",
+      "preflight::count_noun:N26",
+      "preflight::count_noun:N27"
+    ],
+    "dispositions": [
+      {
+        "unit_id": "preflight::count_noun:N25",
+        "state": "pass",
+        "draft_sections": [
+          "Observation and antivenin in the United States/Who needs continued observation"
+        ],
+        "claim_ids": [
+          "N25",
+          "C47"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "Of 191 patients given antivenin, 38 had reactions"
+      },
+      {
+        "unit_id": "preflight::count_noun:N26",
+        "state": "pass",
+        "draft_sections": [
+          "Observation and antivenin in the United States/Who needs continued observation"
+        ],
+        "claim_ids": [
+          "N26",
+          "C47"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "38 had reactions, including 8 with anaphylaxis."
+      },
+      {
+        "unit_id": "preflight::count_noun:N27",
+        "state": "pass",
+        "draft_sections": [
+          "Observation and antivenin in the United States/Who needs continued observation"
+        ],
+        "claim_ids": [
+          "N27",
+          "C47"
+        ],
+        "issue_ids": [],
+        "note": "",
+        "reused_from_verification": null,
+        "support_quote": "investigators attributed intubation to antivenin reactions in 2 of the 3 patients who needed it."
+      }
+    ],
+    "completeness": {
+      "expected": 3,
+      "disposed": 3,
+      "missing_unit_ids": [],
+      "duplicate_unit_ids": [],
+      "unknown_unit_ids": [],
+      "failing_without_issue": [],
+      "pass_contradicted": [],
+      "malformed": []
+    },
+    "complete": true,
+    "blocking_unit_ids": []
+  },
+  "criteria_evaluation": null,
+  "provider": "codex-session",
+  "model": "session reviewer",
+  "request": "9e1940c81f7b62b89e9f23d16bb44e8f43fea8f9df867116450175658e63d977",
+  "response_sha256": "8a3084ab20bef791b693a9701517c523a952ddf7efb704c6e3501186ceef29df",
+  "reviewer": "a5d4779604c44b349b1635f730d23552",
+  "cost_usd": 0,
+  "deterministic_overrides": []
+}
