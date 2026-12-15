@@ -178,6 +178,22 @@
     "title": "Avalanche Canada: Good travel habits",
     "url": "https://avysavvy.avalanche.ca/en-ca/good-travel-habits"
   },
+  "avalife-2022-figures": {
+    "title": "AvaLife—A New Multi-Disciplinary Approach Supported by Accident and Field Test Data to Optimize Survival Chances in Rescue and First Aid of Avalanche Patients — selected figure labels, paths and footnotes",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9104102/",
+    "doi": "10.3390/ijerph19095257",
+    "artifact": {
+      "completeness": "Selected figure labels and manually traced connections only. Labels reproduced verbatim where possible. Arrows, sentence connections and footnote summaries supplied by reviewer. Check original for layout."
+    }
+  },
+  "avalife-original-2022": {
+    "title": "AvaLife—A New Multi-Disciplinary Approach Supported by Accident and Field Test Data to Optimize Survival Chances in Rescue and First Aid of Avalanche Patients",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9104102/",
+    "doi": "10.3390/ijerph19095257",
+    "artifact": {
+      "completeness": "HTML article text, figures not transcribed"
+    }
+  },
   "avcan-call": {
     "title": "Avalanche Canada: When to Call for Help",
     "url": "https://avysavvy.avalanche.ca/en-ca/when-to-call-for-help"
@@ -5038,6 +5054,16 @@
     "pmid": "41117569",
     "published": "2025-10"
   },
+  "erc-2025-hypothermia-figures": {
+    "title": "European Resuscitation Council Guidelines 2025: Special Circumstances in Resuscitation (Resuscitation 2025;215:110753) — official ERC full text — selected figure labels, paths and footnotes",
+    "url": "https://www.erc.edu/media/wwufbysp/gl2025-06-spec-circ-e.pdf",
+    "doi": "10.1016/j.resuscitation.2025.110753",
+    "pmid": "41117569",
+    "published": "2025-10",
+    "artifact": {
+      "completeness": "Selected figure labels and manually traced connections only. Labels reproduced verbatim where possible. Arrows, sentence connections and footnote summaries supplied by reviewer. Check original for layout."
+    }
+  },
   "erc-2025-special-circumstances-fulltext": {
     "title": "European Resuscitation Council Guidelines 2025: Special Circumstances in Resuscitation (Resuscitation 2025;215:110753) — official ERC full text",
     "url": "https://www.erc.edu/media/wwufbysp/gl2025-06-spec-circ-e.pdf",
@@ -5236,6 +5262,10 @@
   "nps-olympic-sanitation": {
     "title": "Wilderness Sanitation and Water Treatment",
     "url": "https://www.nps.gov/olym/planyourvisit/wilderness-sanitation.htm"
+  },
+  "nps-technical-rescue-handbook-patient-packaging": {
+    "title": "National Park Service Technical Rescue Handbook: patient packaging and litter operations (selected pages)",
+    "url": "https://wilderness.net/toolboxes/documents/sar/NPS_Technical%20Rescue%20Handbook_2014.pdf"
   },
   "ntsb-2006-sir-06-01-ems-operations-summary-findings-recommendations": {
     "title": "Special Investigation Report on Emergency Medical Services Operations, NTSB/SIR-06/01 (National Transportation Safety Board, 2006) — executive summary, conclusions, findings and recommendations (section extract)",
@@ -6781,6 +6811,13 @@
     "doi": "10.1016/j.wem.2023.05.014",
     "artifact": {
       "completeness": "full_text"
+    }
+  },
+  "wms-avalanche-hope-clarification-2024": {
+    "title": "Van Tilburg et al. In Reply to Drs. Rousson, Hall, and Pasquier. Wilderness & Environmental Medicine 35(2), 2024, p.252.",
+    "url": "https://doi.org/10.1177/10806032241245617",
+    "artifact": {
+      "completeness": "Selected passage from letter body plus marked context and scope notes. Direct quotation inside quotation marks."
     }
   },
   "wms-drowning-2024": {

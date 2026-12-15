@@ -1,0 +1,21 @@
+{
+  "cost_usd": 0,
+  "criteria_evaluation": null,
+  "critical_errors": [],
+  "deterministic_overrides": [],
+  "guideline_currency_verified": true,
+  "issues": [],
+  "major_errors": [],
+  "minor_errors": [],
+  "model": "session reviewer",
+  "numeric_claims_verified": true,
+  "provider": "codex-session",
+  "publication_allowed": false,
+  "references_verified": true,
+  "request": "eae04f95f5f2d2debc09378c0a22c8b993a7277f1bb33ea5b9d7b660960213c4",
+  "response_sha256": "298c4097fec6b83e1aacc7301da05c2123b23b68f7e455aa8691745006982422",
+  "reviewer": "ee8704271e324484b04e3ce8ebb04600",
+  "topic_id": "patient-packaging",
+  "verdict": "pass",
+  "verification_matrix": null
+}

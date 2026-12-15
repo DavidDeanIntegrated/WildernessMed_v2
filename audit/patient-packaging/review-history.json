@@ -1,0 +1,951 @@
+[
+  {
+    "revision": "v1",
+    "request": "ce270d464fd349604bf1b7a59bfc7dc9986c6d86627ee75c10d3e91f53b4e12a",
+    "manuscript_sha256": "165a859e4534e3929d6c932fcf4b7f9b88e96349bc21376c0ae4e0d536d51303",
+    "published_version": false,
+    "primary": null,
+    "independent": null
+  },
+  {
+    "revision": "v2",
+    "request": "8f3cd1af1e50a115f641e9b9be9a61b3359bc2c868bda493a4b12784fd33db99",
+    "manuscript_sha256": "165a859e4534e3929d6c932fcf4b7f9b88e96349bc21376c0ae4e0d536d51303",
+    "published_version": false,
+    "primary": null,
+    "independent": null
+  },
+  {
+    "revision": "v3",
+    "request": "f5910e369d79465d698e98ae606a740b97fcf04f863c136029088484a78cf8a9",
+    "manuscript_sha256": "9f16c0d5f520a7bbb2cdd8515a3ecc6b91451e4500ce2ddc4e74dc09b56526e8",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "340096bb894a772d196cc82a67ff55fa69b6e239ad968f26a7ca055e9cf1ae4f",
+      "comparisons": 58,
+      "verdict": "pass_with_revisions",
+      "findings": [
+        {
+          "issue_id": "I01",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "Transfer and positioning/Assisted extrication"
+        },
+        {
+          "issue_id": "I02",
+          "severity": "major",
+          "finding_class": "omitted_contraindication",
+          "location": "Build the package from the ground up/Retention check"
+        },
+        {
+          "issue_id": "I03",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "Build the package from the ground up/Oxygen cylinder"
+        },
+        {
+          "issue_id": "I04",
+          "severity": "major",
+          "finding_class": "citation_misattribution",
+          "location": "A mattress, a board and a long evacuation/Vacuum mattress preference and packet L09"
+        },
+        {
+          "issue_id": "I05",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "A mattress, a board and a long evacuation/Temporary rigid devices"
+        },
+        {
+          "issue_id": "I06",
+          "severity": "major",
+          "finding_class": "citation_misattribution",
+          "location": "A mattress, a board and a long evacuation/WMS rigid devices and collars"
+        },
+        {
+          "issue_id": "I07",
+          "severity": "major",
+          "finding_class": "citation_misattribution",
+          "location": "A mattress, a board and a long evacuation/NAEMSP timing and packet L10"
+        },
+        {
+          "issue_id": "I08",
+          "severity": "major",
+          "finding_class": "omitted_contraindication",
+          "location": "During the carry and at handover/External heat device selection"
+        },
+        {
+          "issue_id": "I09",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "During the carry and at handover/Heat under pressure"
+        }
+      ]
+    },
+    "independent": {
+      "response_sha256": "a4d92d02c699027cdb8c484e4f5fb75d113ff9c08556ee13a768ba519e847263",
+      "comparisons": 34,
+      "open_instructions": [
+        {
+          "id": "C04",
+          "outcome": "contradicted",
+          "candidate_quote": "In mountain multiple trauma, control catastrophic bleeding and address urgent airway and breathing needs before routine packaging, as scene safety permits. [@doi-10-1186-s13049-020-00790-1-abstract-recommendations] An effective pack cannot compensate for uncontrolled bleeding or an airway about to close. Protect dressings or devices already in place and record the findings before securing them. Use splinting methods familiar to the team, and consider early splinting to reduce pain and blood loss and facilitate transport. Continue clinical monitoring and treatment during evacuation."
+        },
+        {
+          "id": "C07",
+          "outcome": "contradicted",
+          "candidate_quote": "In an ordinary mountain trauma MCI, first assess the whole scene, triage all casualties and limit initial interventions to rapid life- or limb-saving care. The lightning and avalanche pathways address their own triage exceptions."
+        },
+        {
+          "id": "C08",
+          "outcome": "contradicted",
+          "candidate_quote": "When controlled self-extrication is feasible for an alert, reliable patient, allow it with instructions to minimize painful neck motion."
+        },
+        {
+          "id": "C09",
+          "outcome": "contradicted",
+          "candidate_quote": "When controlled self-extrication is feasible for an alert, reliable patient, allow it with instructions to minimize painful neck motion. If not feasible, support the patient and protect the airway during transfer. [@wms-spine-2024-full] Ask whether the patient can participate reliably and whether the environment allows it. Independent control of movement during an easy exit from a confined area is a different decision from walking a neurologically impaired patient down a rough trail."
+        },
+        {
+          "id": "C14",
+          "outcome": "contradicted",
+          "candidate_quote": "For mountain polytrauma use a light, stable stretcher and expedite transport. Avoid moving the patient vertically because hypotension can result, especially with significant hemorrhage. [@doi-10-1186-s13049-020-00790-1-abstract-recommendations] A patient who tolerates a level carry with limited circulatory reserve may deteriorate when tilted upright. Bleeding, cold or reduced consciousness increases the consequences of interrupted observation. Discuss anticipated changes in angle before they occur. Handle a hypothermic patient gently, keep them horizontal, especially when extracting from water or a crevasse, and minimize their physical effort. Encourage an awake patient to stay engaged. [@wms-hypothermia-2019-fulltext] When the route presents a conflict between ideal position, an immediate airway problem and rescuer safety, communicate it explicitly, arrange the safest feasible controlled movement and reassess as soon as access permits. [@doi-10-1186-s13049-020-00790-1-abstract-recommendations] [@wms-hypothermia-2019-fulltext] [@wms-spine-2024-full]"
+        },
+        {
+          "id": "C20",
+          "outcome": "unresolved",
+          "candidate_quote": "For a technical lift, the team selects a retention system and attachment points appropriate to the actual equipment, approved procedure and injuries. A manufactured litter with dedicated fittings and the rail system illustrated in the NPS handbook are different configurations. A splint or blanket alone is not a patient retention system."
+        },
+        {
+          "id": "C22",
+          "outcome": "contradicted",
+          "candidate_quote": "Secure cylinders separately in protected carriers and route lines with enough freedom for a transfer without leaving an uncontrolled loop."
+        },
+        {
+          "id": "C25",
+          "outcome": "contradicted",
+          "candidate_quote": "The NAEMSP trauma review advises limiting backboards and full-body vacuum splints to active extrication. Treat shock and hypoperfusion and reassess ongoing support at the transfer to a cot."
+        },
+        {
+          "id": "C29",
+          "outcome": "contradicted",
+          "candidate_quote": "Use external heat with skin protection. Look for redness or burns at heated sites, especially compressed areas, every 20–30 minutes. Stop heating that site if injury threatens."
+        }
+      ]
+    }
+  },
+  {
+    "revision": "v4",
+    "request": "0564563b35b139c7dff3081f355b6f425fb44518ae1536b1b7205e8da13c6c3f",
+    "manuscript_sha256": "069e79ff805046287c25d1a80fe5b3fd648bca44bef851ec0e27aa796de0dc8d",
+    "published_version": false,
+    "primary": null,
+    "independent": null
+  },
+  {
+    "revision": "v5",
+    "request": "aa3b90c5673b7b3f7142edd761fa5f2dd771b8d636fa4ba32cd04256f77bf506",
+    "manuscript_sha256": "069e79ff805046287c25d1a80fe5b3fd648bca44bef851ec0e27aa796de0dc8d",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "679ab5270a2fd4990041bfc8b037ab7878b0ad94aa5e31a1f39a8c6b94714421",
+      "comparisons": 92,
+      "verdict": "pass_with_revisions",
+      "findings": [
+        {
+          "issue_id": "I01",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "S09, Cold exposure also changes the destination; packet L28"
+        },
+        {
+          "issue_id": "I02",
+          "severity": "major",
+          "finding_class": "omitted_contraindication",
+          "location": "S08, rewarming during vehicle transfer; packet L29"
+        },
+        {
+          "issue_id": "I03",
+          "severity": "major",
+          "finding_class": "missing_contract_concept",
+          "location": "S01 E07 and S02 standalone Destination entry"
+        },
+        {
+          "issue_id": "I04",
+          "severity": "minor",
+          "finding_class": "missing_contract_concept",
+          "location": "S05–S06, cervical spine decision rules and definitive assessment"
+        }
+      ]
+    },
+    "independent": {
+      "response_sha256": "3882a1741baedfd6f568e1a22095c8b8f450d821b45dad747f8802f9ee1bba47",
+      "comparisons": 81,
+      "open_instructions": [
+        {
+          "id": "flight-authority",
+          "outcome": "unresolved",
+          "candidate_quote": "The operator determines whether its aircraft can undertake the mission. [@doi-10-1186-s13049-020-00790-1-abstract-recommendations]"
+        },
+        {
+          "id": "decision-rule",
+          "outcome": "contradicted",
+          "candidate_quote": "ICAR calls for spinal protection in mountain multiple trauma with altered consciousness. In an assessable patient, trained clinicians can use a cervical spine decision rule appropriate to the patient and setting."
+        },
+        {
+          "id": "cold-stress",
+          "outcome": "contradicted",
+          "candidate_quote": "Shivering alone does not distinguish cold stress from hypothermia. An alert person who can still care for themselves may need shelter and close observation. A shivering person who can no longer help themselves should be treated as hypothermic if there is doubt."
+        }
+      ]
+    }
+  },
+  {
+    "revision": "v6",
+    "request": "d6fc577a920c52d92ee99f7b3136a7896734bd8ee136f2e79d770b4057f7f90a",
+    "manuscript_sha256": "00542281bb01450acf8a22656338ead82d96eb08106007827944484fe57e9d49",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "ffb23a108f9e0d3c3fe672ecfa138cdf503fc2198cc9a17431e36925bdff7be8",
+      "comparisons": 88,
+      "verdict": "pass_with_revisions",
+      "findings": [
+        {
+          "issue_id": "PP-01",
+          "severity": "major",
+          "finding_class": "missing_contract_concept",
+          "location": "S01 E07, S02 Destination, S08 heat-site exception, S09 Monitoring and destination"
+        },
+        {
+          "issue_id": "PP-02",
+          "severity": "minor",
+          "finding_class": "lost_qualification",
+          "location": "S01 E07, S02 Destination, S09 hypothermic-arrest destination"
+        }
+      ]
+    },
+    "independent": {
+      "response_sha256": "b0495c911095529113f3081fbc1cfb375d00d43492fe296129ee3843c83f642e",
+      "comparisons": 94,
+      "open_instructions": [
+        {
+          "id": "card-rigid-carrier",
+          "outcome": "contradicted",
+          "candidate_quote": "**Before the lift.** Explain the evacuation. Check the break-apart joint and tie-ins. Secure oxygen cylinders in a padded carrier or other protected packaging in the litter. [@nps-technical-rescue-handbook-patient-packaging] A backboard or other rigid carrier may be needed for a temporary move. Never use it for medical immobilization, even briefly. [@wms-spine-2024-full]"
+        },
+        {
+          "id": "chapter-rigid-carrier",
+          "outcome": "contradicted",
+          "candidate_quote": "WMS prefers a vacuum mattress over a backboard for comfort and motion restriction of the whole spine or the segment at risk. [@wms-spine-2024-full] A backboard or other rigid carrier may be needed for a temporary move. Never use it for medical immobilization, even briefly. [@wms-spine-2024-full] WMS advises against rigid cervical collars in wilderness trauma. A soft collar is optional when motion reduction is desired and must be omitted if it compromises emergency care. [@wms-spine-2024-full] For a patient who still needs support when a mattress is unavailable, ICAR describes manual stabilization and head blocks with a suitable transfer surface."
+        }
+      ]
+    }
+  },
+  {
+    "revision": "v7",
+    "request": "018da432d2bd3bb6a066e889af8af7483b5fb6ed41fb4a906c9f20c139380c93",
+    "manuscript_sha256": "ed9d5d96d3fb66a842e383bdde7e81fcfcff8042b7dc09bae08771198d9ad4e3",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "8a1d27e6dee90ea5a9a19b260b06b77f17cd859b87b961ea63e52a2263ae93fa",
+      "comparisons": 136,
+      "verdict": "pass_with_revisions",
+      "findings": [
+        {
+          "issue_id": "P01",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "S01 E02, S02 Before the lift, S06 first paragraph and L38"
+        },
+        {
+          "issue_id": "P02",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "S03 short assisted carry and L32"
+        },
+        {
+          "issue_id": "P03",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "S01 E05, S02 Active rewarming, S08 final paragraph and L37"
+        },
+        {
+          "issue_id": "P04",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "S01 E07, S02 Destination and S09 Cold exposure"
+        }
+      ]
+    },
+    "independent": {
+      "response_sha256": "9fc1ce6bda36df90ae6ab8d5efa746f3d01038b6e3f4ce8dc9f4cca9c6d7bfee",
+      "comparisons": 103,
+      "open_instructions": [
+        {
+          "id": "card-arrest-priority",
+          "outcome": "contradicted",
+          "candidate_quote": "In confirmed hypothermic arrest, give immediate high-quality CPR. Keep the chest accessible. Use delayed or intermittent CPR only if immediate continuous CPR is impossible or unsafe. [@wms-hypothermia-2019-fulltext]"
+        },
+        {
+          "id": "other-litter-fittings",
+          "outcome": "unresolved",
+          "candidate_quote": "For a litter with other fittings, the technical lead must identify approved patient attachment points and the compatible retention method from that model’s instructions and the service procedure. If these cannot be identified, obtain a known compatible system before committing the patient to the technical lift. [@nps-technical-rescue-handbook-patient-packaging]"
+        },
+        {
+          "id": "chapter-arrest-priority",
+          "outcome": "contradicted",
+          "candidate_quote": "**Planning a carry during hypothermic arrest.** In confirmed hypothermic arrest, give immediate high-quality CPR. Keep the chest accessible. Use delayed or intermittent CPR only if immediate continuous CPR is impossible or unsafe. [@wms-hypothermia-2019-fulltext] On a level route where the team can keep compressions effective and safe, maintain them. For an exposed traverse where the rescuer cannot remain at the chest, identify protected working positions and time the crossing before committing to it."
+        }
+      ]
+    }
+  },
+  {
+    "revision": "v8",
+    "request": "b8273a703990676e29e40bd8717f8d56c0d89b0c19e1d8d8193faf86a2252c7b",
+    "manuscript_sha256": "8c0dab9807aa9d653a2f3726cad6c2c9c003429745bf01e1070b18e1cabf444b",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "5a1e36a64b3a46b1f7e1dd42c9293d4afc74b962bdce1312072c7b199d24754e",
+      "comparisons": 138,
+      "verdict": "pass_with_revisions",
+      "findings": [
+        {
+          "issue_id": "PP-01",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "S01 E04, S02 Cold patient, S09 Planning a carry during hypothermic arrest"
+        },
+        {
+          "issue_id": "PP-02",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "S01 E04, S02 Cold patient, S09 Planning a carry during hypothermic arrest"
+        },
+        {
+          "issue_id": "PP-03",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "S01 E04, S02 Cold patient and S09 hypothermic arrest decision"
+        },
+        {
+          "issue_id": "PP-04",
+          "severity": "major",
+          "finding_class": "epistemic_overstatement",
+          "location": "packet.json L44, corresponding to S01 E07, S02 Destination and S09"
+        }
+      ]
+    },
+    "independent": {
+      "response_sha256": "78175924f640505843cffa21679efc3cbf564a899de9c069271eb03772c83041",
+      "comparisons": 92,
+      "open_instructions": [
+        {
+          "id": "ecg-recognition",
+          "outcome": "contradicted",
+          "candidate_quote": "Very slow, shallow breathing can be difficult to detect. If ECG monitoring is available, use it to guide the decision. Treat nonperfusing rhythms as arrest. With organized QRS complexes in hypothermia, WMS withholds CPR unless capnography confirms absent perfusion or echo shows no matching contractions."
+        },
+        {
+          "id": "aed-without-ecg-display",
+          "outcome": "contradicted",
+          "candidate_quote": "In hypothermia, withhold CPR if signs of life are present. Without a monitor, check the carotid pulse for 1 minute. If there is no pulse and no other sign of life, treat as arrest. [@wms-hypothermia-2019-fulltext] Treat nonperfusing rhythms as arrest. With organized QRS complexes in hypothermia, WMS withholds CPR unless capnography confirms absent perfusion or echo shows no matching contractions."
+        }
+      ]
+    }
+  },
+  {
+    "revision": "v9",
+    "request": "00bc340f49c498dd555972b24a91a4a11af7b1a2eb03c709f40efa7263035669",
+    "manuscript_sha256": "86be8c7d58e8f96c3c7c96f64ad1f8a75c1507d871ec90928612b3977a08d9ac",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "9346a6cbd428b8b4a1a2cbb9754df326e3fa19f89fdb6b53c6f0999cc3758898",
+      "comparisons": 164,
+      "verdict": "pass_with_revisions",
+      "findings": [
+        {
+          "issue_id": "PP-01",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "S01 E04 and S02 Cold patient, compared with S09 What the team can see"
+        },
+        {
+          "issue_id": "PP-02",
+          "severity": "major",
+          "finding_class": "missing_contract_concept",
+          "location": "S01 E04, S02 Cold patient and S09 Planning a carry during hypothermic arrest"
+        }
+      ]
+    },
+    "independent": {
+      "response_sha256": "9f6e5da9fd208fb878e3a9a1ccaa6972ca357604febc7db9a6f1250db99f73bd",
+      "comparisons": 109,
+      "open_instructions": [
+        {
+          "id": "analgesia",
+          "outcome": "contradicted",
+          "candidate_quote": "Plan analgesia within the clinician’s training and authorization, with access to monitor breathing, circulation and pain relief after treatment. ICAR advises judicious opioid use. A wrap that prevents reassessment makes even an initially well-tolerated treatment harder to manage. [@doi-10-1186-s13049-020-00790-1-abstract-recommendations]"
+        }
+      ]
+    }
+  },
+  {
+    "revision": "v10",
+    "request": "219467e6648902450e943ec9caf2c21939c80e6c6157b5561a5bf2386803a4b2",
+    "manuscript_sha256": "179f1ad0c88be4945090cf595bbae96e2949726b0d4711f0e205b26921271c63",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "65aa08998dc52bc4aef5334249a84414df6f6d2733bbbccbe1c6239918e896bf",
+      "comparisons": 132,
+      "verdict": "pass_with_revisions",
+      "findings": [
+        {
+          "issue_id": "I01",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "S01 E04 and S02 Cold patient; compare S04 avalanche MCI triage"
+        },
+        {
+          "issue_id": "I02",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "S01 E04, S02 Cold patient and S09 Planning a carry during hypothermic arrest"
+        },
+        {
+          "issue_id": "I03",
+          "severity": "minor",
+          "finding_class": "stylistic_preference",
+          "location": "S06 outcomes paragraph"
+        }
+      ]
+    },
+    "independent": {
+      "response_sha256": "a9d3d710f8f8564dfd355a6e58d8e32388356aaaf396976c7693d8091d6beb76",
+      "comparisons": 100,
+      "open_instructions": [
+        {
+          "id": "PP-049",
+          "outcome": "contradicted",
+          "candidate_quote": "The Wilderness Medical Society (WMS) frames the goal as protecting the cord while preserving the patient’s airway and circulation. ICAR calls for spinal protection in mountain multiple trauma with altered consciousness. For an assessable mountain multiple-trauma patient, ICAR directs use of a clinical decision rule and spinal immobilization only for a positive result."
+        },
+        {
+          "id": "PP-051",
+          "outcome": "unresolved",
+          "candidate_quote": "For the full assessment and the limits of the decision rules, see *Spinal Injury Assessment and Selective Spinal Motion Restriction*."
+        }
+      ]
+    }
+  },
+  {
+    "revision": "v11",
+    "request": "0e003eb43be62743683d71f702788ce7edb84f25d208661a60a0b1305461811a",
+    "manuscript_sha256": "3747e94af2eac76b1b2280816351c0269d717cef045cad4c07f7d8a5b80ec352",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "d8d3f30449e1327e24fe77bc466cc8b7504af920edc327056bdebbe7006f43ec",
+      "comparisons": 182,
+      "verdict": "pass_with_revisions",
+      "findings": [
+        {
+          "issue_id": "PP01",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "S01 E04/E10, S02 Cold patient and Destination, S09 Allocation before a carry and destination"
+        },
+        {
+          "issue_id": "PP02",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "S05 paragraph beginning “Do not use the packaging checklist”"
+        },
+        {
+          "issue_id": "PP03",
+          "severity": "major",
+          "finding_class": "evidence_inadequate",
+          "location": "packet.json L10, S06 and S10"
+        },
+        {
+          "issue_id": "PP04",
+          "severity": "minor",
+          "finding_class": "epistemic_overstatement",
+          "location": "packet.json N04, S08 observation before exercise"
+        },
+        {
+          "issue_id": "PP05",
+          "severity": "minor",
+          "finding_class": "missing_contract_concept",
+          "location": "S05 spine assessment and chapter routing"
+        },
+        {
+          "issue_id": "PP06",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "S01 E02/E03 and S02 Before the lift / Retention and breathing"
+        }
+      ]
+    },
+    "independent": {
+      "response_sha256": "f78bc0604f89677c1f100dbe188b720df3cecae814af40076af514db1640727f",
+      "comparisons": 106,
+      "open_instructions": [
+        {
+          "id": "avalanche-to-ecls",
+          "outcome": "contradicted",
+          "candidate_quote": "**Allocation before a carry.** For multiple avalanche burials with scarce resources, follow medical command and avalanche triage before the individual arrest pathway. Prioritize rapid extrication and signs of life. [@doi-10-1089-ham-2017-0143-mountain-specific-principles] ICAR mountain mass-casualty triage through 60 minutes of burial reserves CPR for when resources suffice. Beyond 60 minutes, initiate CPR only if the airway is patent. [@doi-10-1089-ham-2017-0143-mountain-specific-principles] In a multiple burial with limited staff, an arrest during the middle burial phase does not displace care for patients with signs of life. After a prolonged burial with a patent airway, consider the potential for prolonged resuscitation and extracorporeal rewarming. Use the incident avalanche protocol. These are mass-casualty triage decisions."
+        }
+      ]
+    }
+  },
+  {
+    "revision": "v12",
+    "request": "2ab97fc7d623360b2c9e557109014a018202315085aed00d803580ebf41fed21",
+    "manuscript_sha256": "1d011958e7d09398cb7c2cb7bf1497e8af521111e0d94b7a1712269001011945",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "7dda2ebbb5db77385a7d406f330c764ac2e5c0bb360689769889650fdaae1dac",
+      "comparisons": 151,
+      "verdict": "pass_with_revisions",
+      "findings": [
+        {
+          "issue_id": "I01",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "S09 / Rewarming destination and handover / Hospital assessment"
+        },
+        {
+          "issue_id": "I02",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "S09 / Hospital assessment"
+        },
+        {
+          "issue_id": "I03",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "S09 / Rewarming destination and handover, ERC paragraph; packet L81"
+        },
+        {
+          "issue_id": "I04",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "S01 E09; S02 Buried patient with circulation; S09 Critical avalanche burial"
+        },
+        {
+          "issue_id": "I05",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "S01 E08; S02 Critical burial"
+        },
+        {
+          "issue_id": "I06",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "S09 / Recognizing and supporting hypothermic arrest, opening instruction; S02 critical burial headings"
+        },
+        {
+          "issue_id": "I07",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "S02 / Shockable cold arrest; S09 / Defibrillation"
+        },
+        {
+          "issue_id": "I08",
+          "severity": "minor",
+          "finding_class": "citation_misattribution",
+          "location": "S06 / What the outcome studies can tell the crew, first paragraph"
+        },
+        {
+          "issue_id": "I09",
+          "severity": "minor",
+          "finding_class": "citation_misattribution",
+          "location": "S09 / Maintaining compressions through a technical move, final paragraph"
+        }
+      ]
+    },
+    "independent": {
+      "response_sha256": "e83b8aa556d0fce69974548e98e4e8fd94600abb9da74283c8fec6e55754e493",
+      "comparisons": 150,
+      "open_instructions": [
+        {
+          "id": "R016",
+          "outcome": "contradicted",
+          "candidate_quote": "**Multiple burials with scarce rescuers (ICAR 2018).** With too few rescuers, prioritize signs of life. Through 60 minutes of burial give cardiopulmonary resuscitation (CPR) only if resources suffice. Beyond 60 minutes start only with a patent airway. [@doi-10-1089-ham-2017-0143-mountain-specific-principles]"
+        },
+        {
+          "id": "R021",
+          "outcome": "contradicted",
+          "candidate_quote": "With signs of life after critical burial, consider ECLS transfer for core below 30 °C, ventricular arrhythmia or systolic pressure below 90 mmHg (ERC 2025). Monitor ECG early, ideally before moving. [@erc-2025-hypothermia-figures]"
+        },
+        {
+          "id": "R072",
+          "outcome": "contradicted",
+          "candidate_quote": "Shivering alone does not distinguish cold stress from hypothermia. Observe a shivering person who is alert and can still care for themselves. Provide shelter as needed. If the person can no longer help themselves and the diagnosis is in doubt, treat for hypothermia."
+        },
+        {
+          "id": "R102",
+          "outcome": "contradicted",
+          "candidate_quote": "With signs of life after critical burial, consider ECLS transfer for core below 30 °C, ventricular arrhythmia or systolic pressure below 90 mmHg (ERC 2025). Monitor ECG early, ideally before moving. [@erc-2025-hypothermia-figures]"
+        },
+        {
+          "id": "R129",
+          "outcome": "contradicted",
+          "candidate_quote": "WMS 2024 limits its avalanche intermittent-CPR recommendation to inability to provide continuous CPR and a core below 28 °C, or an unknown core with likely hypothermic arrest. If continuous CPR is impossible without a device, ERC 2025 allows 5 minutes of CPR alternating with gaps of at most 5 minutes for core below 28 °C or unknown temperature with unequivocal hypothermic arrest. [@erc-2025-hypothermia-figures]"
+        },
+        {
+          "id": "R130",
+          "outcome": "contradicted",
+          "candidate_quote": "If continuous CPR is impossible without a device, ERC 2025 allows 5 minutes of CPR alternating with gaps of at most 5 minutes for core below 28 °C or unknown temperature with unequivocal hypothermic arrest. [@erc-2025-hypothermia-figures] With core confirmed below 20 °C, ERC allows up to 10 minutes off between 5-minute CPR periods if continuous CPR is impossible. Above 28 °C, strongly consider helicopter rescue or waiting for mechanical CPR. [@erc-2025-hypothermia-figures]"
+        },
+        {
+          "id": "R137",
+          "outcome": "contradicted",
+          "candidate_quote": "During hypothermic arrest, the ERC advises direct ECLS transfer if possible. With circulation, prehospital instability warrants timely consultation with an extracorporeal membrane oxygenation center. [@erc-2025-avalanche-hypothermia-section]"
+        },
+        {
+          "id": "R147",
+          "outcome": "unresolved",
+          "candidate_quote": "For hypothermic arrest after avalanche burial, WMS 2024 and ERC 2025 advise using the multivariable Hypothermia Outcome Prediction after ECLS rewarming (HOPE) score to inform the hospital decision. Use the avalanche-specific recommendations on potassium in the WMS 2024 section on prediction with HOPE. Give the receiving physician the airway findings, possible asphyxia, arrest timing, CPR history and temperature. Continue indicated resuscitation during transfer while that assessment is arranged."
+        },
+        {
+          "id": "R150",
+          "outcome": "contradicted",
+          "candidate_quote": "WMS 2024 directs standard resuscitation and advanced life support when possible after burial of 60 minutes or less or at core temperature of 30 °C or higher. [@wms-avalanche-2024] In the brief, warmer burial, asphyxia or trauma is more likely. Restore ventilation promptly. WMS describes ECLS *rewarming* as contraindicated in arrest with burial of 60 minutes or less **and** core at least 30 °C."
+        }
+      ]
+    }
+  },
+  {
+    "revision": "v13",
+    "request": "c5602b69ff27d0def12696cb115da8be17c0390fc303c632b1dd92272764a662",
+    "manuscript_sha256": "3e3bdaa082e625afad9a5e1abd67cf3e1ddf5a6d6ceae460d6290223caa6a9d9",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "76826ba026b2020587b73073a04ee34d1d6724f8c7a8b2e076e31725a800cb53",
+      "comparisons": 467,
+      "verdict": "pass_with_revisions",
+      "findings": [
+        {
+          "issue_id": "PP-01",
+          "severity": "major",
+          "finding_class": "numeric_discrepancy",
+          "location": "S01 E12, S02 Adult avalanche arrest handoff, S09 Serum potassium, packet gap on equality"
+        },
+        {
+          "issue_id": "PP-02",
+          "severity": "major",
+          "finding_class": "epistemic_overstatement",
+          "location": "S01 E11, S02 Cold arrest, S09 ERC difficult rescue"
+        },
+        {
+          "issue_id": "PP-03",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "S02 Individual critical avalanche burial and Avalanche arrest"
+        },
+        {
+          "issue_id": "PP-04",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "S02 Individual critical avalanche burial and Avalanche arrest"
+        },
+        {
+          "issue_id": "PP-05",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "S02 General hypothermia, S01 E04"
+        },
+        {
+          "issue_id": "PP-06",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "S02 Changes during the carry, S03 flight decision, S09 Breathing worsens after a tilt"
+        },
+        {
+          "issue_id": "PP-07",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "S08 Temperature assessment, S09 Arrest before or during the lift"
+        },
+        {
+          "issue_id": "PP-08",
+          "severity": "major",
+          "finding_class": "citation_misattribution",
+          "location": "S01 E05, S02 ERC hypothermia, S09 Children, packet L99"
+        },
+        {
+          "issue_id": "PP-09",
+          "severity": "major",
+          "finding_class": "unsupported_recommendation",
+          "location": "S01 E10, S02 Avalanche mass casualties, S09 Allocate scarce rescuers"
+        },
+        {
+          "issue_id": "PP-10",
+          "severity": "major",
+          "finding_class": "missing_contract_concept",
+          "location": "S02 Scene and trauma, S04 before the lift"
+        },
+        {
+          "issue_id": "PP-11",
+          "severity": "minor",
+          "finding_class": "citation_misattribution",
+          "location": "S01 E02, packet L02"
+        }
+      ]
+    },
+    "independent": {
+      "response_sha256": "c525daf7ab2664c34a0f79a17702c30614dc01e808c432dc1cb24c5ec525fa35",
+      "comparisons": 220,
+      "open_instructions": [
+        {
+          "id": "L01",
+          "outcome": "contradicted",
+          "candidate_quote": "**Scene and trauma.** Delay unsafe entry until hazards abate or are controlled. [@wms-avalanche-2024] Call rescue early. If threatened extract to safety. Once safe control catastrophic bleeding first, then support airway, breathing and perfusion."
+        },
+        {
+          "id": "clearing",
+          "outcome": "contradicted",
+          "candidate_quote": "Establish a casualty clearing area if the terrain allows safe access and onward transport."
+        },
+        {
+          "id": "rule",
+          "outcome": "contradicted",
+          "candidate_quote": "For an assessable adult with mountain polytrauma, ICAR directs use of a clinical decision rule and spinal immobilization only for a positive result."
+        },
+        {
+          "id": "tilt",
+          "outcome": "contradicted",
+          "candidate_quote": "**Breathing worsens after a tilt.** Call for safe access, assess the airway and chest, relieve any restrictive strap while maintaining retention and reassess ventilation and perfusion. Persistent distress, worsening consciousness or shock despite a dry dressing calls for immediate support and expedited trauma transfer. [@icar-medcom-multiple-trauma-2020-body] [@nps-technical-rescue-handbook-patient-packaging]"
+        },
+        {
+          "id": "ava-operational",
+          "outcome": "unresolved",
+          "candidate_quote": "When only basic life support providers are present in insufficient numbers, the European Resuscitation Council (ERC) 2025 concise guidance says to consider AvaLife. The detailed text recommends it. Use the full algorithm for excavation order and allocation of resuscitation time. Reassess with medical command as help arrives. Its resource limits do not govern an individual rescue. [@erc-2025-special-circumstances-fulltext]"
+        },
+        {
+          "id": "face-card",
+          "outcome": "contradicted",
+          "candidate_quote": "**Individual critical avalanche burial (ERC 2025).** Critical avalanche burial means head and chest under snow. Exclude nonavalanche burial from these rules. Record patency at face exposure. Clear the airway immediately. [@doi-10-1016-j-resuscitation-2023-109708] [@wms-avalanche-2024] [@erc-2025-hypothermia-figures] Obstruction requires both mouth and nose completely packed with snow or debris. Document unknown patency and treat as patent. [@doi-10-1016-j-resuscitation-2023-109708] [@erc-2025-special-circumstances-fulltext] Check movement, breathing, alertness and response to voice or pain. Only experienced advanced life support providers check carotid or femoral pulse here. [@erc-2025-hypothermia-figures] Withhold CPR for obvious lethal injury or burial >60 minutes with obstruction and asystole if ECG available. Without ECG prolonged burial plus obstruction suffices. [@erc-2025-hypothermia-figures] Check for life up to 10 seconds at burial ≤60 minutes (presume asphyxia if absent) or 1 minute if longer. Without signs give five rescue breaths and start CPR immediately unless excluded. [@erc-2025-hypothermia-figures] Start indicated CPR once head and chest are accessible. When safe and equipped, apply defibrillator pads and analyze rhythm before moving or extricating. [@wms-avalanche-2024] [@doi-10-1016-j-resuscitation-2023-109708]"
+        },
+        {
+          "id": "observation-choice",
+          "outcome": "contradicted",
+          "candidate_quote": "Even if apparently well after critical avalanche burial, WMS suggests transfer to the nearest facility able to evaluate and stabilize. Watch for delayed pulmonary edema. [@wms-avalanche-2024] After critical burial seek emergency department observation. For breathing difficulty at extrication suspect pulmonary edema, support breathing and arrange admission."
+        },
+        {
+          "id": "L107",
+          "outcome": "contradicted",
+          "candidate_quote": "**Avalanche arrest (ICAR mountain medicine commission, 2023).** In arrest after burial >60 minutes with patent or unknown airway, give CPR and seek ECLS transfer unless measured core excludes hypothermic arrest. [@doi-10-1016-j-resuscitation-2023-109708] After burial >60 minutes, ventricular fibrillation or pulseless electrical activity warrants CPR and ECLS transfer even with obstruction unless measured core excludes hypothermic arrest. [@doi-10-1016-j-resuscitation-2023-109708] Patent airway, arrest and core below 30 °C warrant CPR and ECLS transfer at any burial duration. [@doi-10-1016-j-resuscitation-2023-109708] For unwitnessed asystolic arrest after burial >60 minutes ICAR permits withholding even with a patent airway, especially if rescue is difficult or resources scarce. [@doi-10-1016-j-resuscitation-2023-109708] WMS 2024 weakly suggests withholding for proven traumatic arrest in critical burial. Injury alone is insufficient. [@wms-avalanche-2024] If cause or findings are uncertain continue indicated breaths, CPR and urgent evacuation under standing orders. Seek medical control and ECLS advice now. Retry en route. [@wms-avalanche-2024] [@doi-10-1016-j-resuscitation-2023-109708] [@elso-hypothermia-ecmo-2025-fulltext]"
+        },
+        {
+          "id": "shock-transition",
+          "outcome": "contradicted",
+          "candidate_quote": "For persistent ventricular fibrillation or pulseless ventricular tachycardia after three shocks, the ERC 2025 detailed text permits deferring further shocks until core exceeds 30 °C. [@erc-2025-avalanche-hypothermia-section] The concise guidance and avalanche figure are firmer for ventricular fibrillation. After three unsuccessful shocks, continue CPR and warming at exactly 30 °C and wait until core rises above that temperature to shock again. [@erc-2025-special-circumstances-fulltext] [@erc-2025-hypothermia-figures]"
+        },
+        {
+          "id": "L115",
+          "outcome": "contradicted",
+          "candidate_quote": "**ERC 2025 difficult rescue.** ERC favors continuous CPR. Use mechanical CPR if available for difficult transport, otherwise manual. Below 28 °C delay only if immediate CPR is unsafe or infeasible."
+        },
+        {
+          "id": "ground",
+          "outcome": "contradicted",
+          "candidate_quote": "**ERC 2025 difficult rescue.** ERC favors continuous CPR. Use mechanical CPR if available for difficult transport, otherwise manual. Below 28 °C delay only if immediate CPR is unsafe or infeasible. [@erc-2025-hypothermia-figures] [@erc-2025-special-circumstances-fulltext] If the crew can maintain continuous compressions during ground transfer, proceed without waiting for a helicopter or compression device."
+        },
+        {
+          "id": "figure-entry",
+          "outcome": "contradicted",
+          "candidate_quote": "**ERC 2025 difficult rescue.** ERC favors continuous CPR. Use mechanical CPR if available for difficult transport, otherwise manual. Below 28 °C delay only if immediate CPR is unsafe or infeasible. [@erc-2025-hypothermia-figures] [@erc-2025-special-circumstances-fulltext] If the crew can maintain continuous compressions during ground transfer, proceed without waiting for a helicopter or compression device. For confirmed hypothermic arrest, Figure 13 gives alternatives if the move would interrupt compressions. [@erc-2025-hypothermia-figures]\n\n- For necessary transport with no device and continuous CPR impossible, alternate 5 minutes of CPR with gaps up to 5 minutes below 28 °C or at unknown core with unequivocal hypothermic arrest. [@erc-2025-hypothermia-figures]\n- On that same branch, only confirmed core below 20 °C allows gaps up to 10 minutes between 5-minute CPR periods. Above 28 °C strongly consider helicopter rescue or wait for mechanical CPR. [@erc-2025-hypothermia-figures]\n- At exactly 28 °C ERC assigns no interval. Maintain safe CPR, seek mechanical or air support and resolve the route with rescue leadership and medical control. [@erc-2025-hypothermia-figures] [@erc-2025-avalanche-hypothermia-section]"
+        },
+        {
+          "id": "L127",
+          "outcome": "contradicted",
+          "candidate_quote": "ERC reserves ECLS for arrest or deterioration, such as falling pressure or worsening acidosis. For unstable patients with circulation use minimally invasive hospital rewarming and consult promptly. [@erc-2025-avalanche-hypothermia-section] [@erc-2025-special-circumstances-fulltext] ELSO describes possible benefit in unstable patients with circulation, but precise indications remain unsettled."
+        },
+        {
+          "id": "primary-pressure",
+          "outcome": "unresolved",
+          "candidate_quote": "ERC reserves ECLS for arrest or deterioration, such as falling pressure or worsening acidosis."
+        },
+        {
+          "id": "L99",
+          "outcome": "unresolved",
+          "candidate_quote": "In children do not use the Hypothermia Outcome Prediction after Extracorporeal Life Support (HOPE) score. Consider expert consultation. Seek ECLS care for hypothermic arrest. [@erc-2025-special-circumstances-fulltext]"
+        },
+        {
+          "id": "L123",
+          "outcome": "contradicted",
+          "candidate_quote": "Without HOPE, WMS requires both potassium below 7 mmol/L and core below 30 °C to start ECLS. [@wms-avalanche-2024] If HOPE is unavailable, ICAR 2023 and ERC 2025 allow potassium below 7 mmol/L together with core below 30 °C to support ECLS rewarming. [@doi-10-1016-j-resuscitation-2023-109708] [@erc-2025-special-circumstances-fulltext] For example, even with potassium below that boundary a core of exactly 30 °C fails the temperature condition.\n\nAt exactly 7 mmol/L neither WMS rule applies. Continue indicated CPR and urgent transfer while resuscitation and ECLS physicians verify results and decide. [@wms-avalanche-2024] [@doi-10-1016-j-resuscitation-2023-109708] [@erc-2025-special-circumstances-fulltext] [@elso-hypothermia-ecmo-2025-fulltext] Ask specifically whether the service permits ECLS under another specialist pathway at equality."
+        },
+        {
+          "id": "seven-card",
+          "outcome": "contradicted",
+          "candidate_quote": "Without HOPE, WMS requires both potassium below 7 mmol/L and core below 30 °C to start ECLS. [@wms-avalanche-2024] At exactly 7 mmol/L neither WMS rule applies. Continue indicated CPR and urgent transfer while resuscitation and ECLS physicians verify results and decide. [@wms-avalanche-2024] [@doi-10-1016-j-resuscitation-2023-109708] [@erc-2025-special-circumstances-fulltext] [@elso-hypothermia-ecmo-2025-fulltext]"
+        },
+        {
+          "id": "mechanical-scope",
+          "outcome": "contradicted",
+          "candidate_quote": "ERC favors continuous CPR. Use mechanical CPR if available for difficult transport, otherwise manual. Below 28 °C delay only if immediate CPR is unsafe or infeasible. [@erc-2025-hypothermia-figures] [@erc-2025-special-circumstances-fulltext] If continuous CPR is impossible, maintain CPR wherever safe. Seek a device or safer route. Use service limits on interruptions and contact medical control."
+        }
+      ]
+    }
+  },
+  {
+    "revision": "v14",
+    "request": "a44671e40e0e1e94c24598869aa8a3e3150be94c3aab2ce56ffe0b6b30542564",
+    "manuscript_sha256": "223074923acb03c848640e321d59533163df8d25b8c8b36542f211c550f6de02",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "73ee1c4ca0b03b721b4b376c155e5278b16ab8bde43d4b6ef340781ab8544af2",
+      "comparisons": 356,
+      "verdict": "pass_with_revisions",
+      "findings": [
+        {
+          "issue_id": "I01",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "S01 clinical_summary E10, immediate_actions, first entry (lines 719–731)"
+        },
+        {
+          "issue_id": "I02",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "S01 E11 evacuation_criteria and S02 Avalanche disposition and resource limits, also the wording in S09 What continues on the way"
+        },
+        {
+          "issue_id": "I03",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "S09 Multiple burials with scarce rescuers, AvaLife short-burial example (lines 1228–1232)"
+        },
+        {
+          "issue_id": "I04",
+          "severity": "minor",
+          "finding_class": "citation_misattribution",
+          "location": "packet.json L146 recommendation_source_ids and corresponding S01 E02 / S02 splint check"
+        }
+      ]
+    },
+    "independent": {
+      "response_sha256": "0ab90d63a97ff0b7734520c614c109b005a18e88f4af9a841bd3881299c8aa14",
+      "comparisons": 288,
+      "open_instructions": [
+        {
+          "id": "R133",
+          "outcome": "contradicted",
+          "candidate_quote": "**Hypothermia referral · European Resuscitation Council (ERC) and US guidance.** ERC 2025 adult risk signs include heart rate <45/min, systolic pressure <90 mmHg, ventricular arrhythmia or core <30 °C. [@erc-2025-avalanche-hypothermia-section] For arrest or any risk sign go directly to ECLS if feasible. Consult an extracorporeal membrane oxygenation center promptly for instability. [@erc-2025-avalanche-hypothermia-section] [@erc-2025-special-circumstances-fulltext] In arrest weigh travel risk. Start ECLS transfer if reachable within 6 hours. Otherwise begin non-ECLS rewarming. [@erc-2025-special-circumstances-fulltext]"
+        },
+        {
+          "id": "R226",
+          "outcome": "contradicted",
+          "candidate_quote": "ICAR Table 4 — after burial >60 minutes give CPR and seek ECLS for arrest with patent or unknown airway unless measured core excludes hypothermic arrest. [@doi-10-1016-j-resuscitation-2023-109708] After >60 minutes ventricular fibrillation or confirmed pulseless electrical activity warrants CPR and ECLS even with obstruction unless core excludes hypothermic arrest. [@doi-10-1016-j-resuscitation-2023-109708] With obstruction plus unknown core ICAR’s abstract advises against starting. Follow Table 4 for these rhythms while alerting medical control. [@doi-10-1016-j-resuscitation-2023-109708]"
+        },
+        {
+          "id": "R227",
+          "outcome": "contradicted",
+          "candidate_quote": "**Obstruction with a rhythm.** After prolonged burial, ICAR Table 4 and its conclusion support immediate CPR and ECLS transport for ventricular fibrillation or confirmed pulseless electrical activity even with obstruction unless measured core excludes hypothermic arrest. The abstract would withhold CPR when core is unknown and the airway obstructed. Use the rhythm-specific table while escalating that conflict to medical control. Confirm absent perfusion carefully in the cold. [@doi-10-1016-j-resuscitation-2023-109708] [@wms-hypothermia-2019-fulltext]"
+        },
+        {
+          "id": "R287",
+          "outcome": "contradicted",
+          "candidate_quote": "  - id: E10\n    label: Avalanche arrest · ICAR mountain medicine commission 2023 and WMS 2024\n    kind: principle\n    urgency_claim_ids: []\n    diagnostic_clues: []\n    immediate_actions:\n    - text: With obstruction plus unknown core ICAR’s abstract advises against starting.\n        Follow Table 4 for these rhythms while alerting medical control."
+        }
+      ]
+    }
+  },
+  {
+    "revision": "v15",
+    "request": "3f53dadb0da558176ebfabf0cf6585da9f513540f302fdee8be596c598fb3344",
+    "manuscript_sha256": "791dec2072ac927b4b2d0dfd79ef02426f933ee6f46c89253109f3f4e4302da9",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "b30707316cd8be4b025a6edca2fbf5dc788e0b5138c454a3e5b1b47d137766f8",
+      "comparisons": 406,
+      "verdict": "pass_with_revisions",
+      "findings": [
+        {
+          "issue_id": "PP-01",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "S01 E11, S02 Avalanche disposition and incident triage, S09 Which hospital?, S10 Avalanche history"
+        },
+        {
+          "issue_id": "PP-02",
+          "severity": "minor",
+          "finding_class": "citation_misattribution",
+          "location": "S01 E10 lines 766–789"
+        }
+      ]
+    },
+    "independent": {
+      "response_sha256": "f380a4c3d1789f6d614ac3b3e2abc78d907830239bafc535b34949aaf9cf7db8",
+      "comparisons": 234,
+      "open_instructions": [
+        {
+          "id": "R077",
+          "outcome": "contradicted",
+          "candidate_quote": "For a hypothermic avalanche patient in arrest or with hemodynamic instability, WMS directs rapid ECLS transfer if reachable within 6 hours. Otherwise use a closer hospital for non-ECLS rewarming."
+        },
+        {
+          "id": "R163",
+          "outcome": "contradicted",
+          "candidate_quote": "For critical avalanche burial start with the face assessment in the next section. Do not add a second prolonged pulse check to the short-burial assessment. For other cold rescues the following WMS 2019 approach distinguishes weak circulation from arrest. [@erc-2025-hypothermia-figures] [@wms-hypothermia-2019-fulltext]\n\nDo not resuscitate with obvious fatal injury or a chest too stiff to compress. Fixed pupils, apparent rigor or dependent lividity alone do not exclude rescue in severe hypothermia. [@wms-hypothermia-2019-fulltext] Very slow, shallow breathing may be the only sign of life. With signs of life, withhold compressions. Assist absent or inadequate breathing immediately and avoid hyperventilation. [@wms-hypothermia-2019-fulltext] Secure a threatened airway with skilled assistance. No low core temperature alone excludes resuscitation. [@wms-hypothermia-2019-fulltext]\n\n- **No monitor or automated external defibrillator (AED).** Check carotid pulse for a full minute. Without pulse or other life signs start CPR with breaths. [@wms-hypothermia-2019-fulltext]"
+        },
+        {
+          "id": "R191",
+          "outcome": "contradicted",
+          "candidate_quote": "**ERC adult initial assessment.** Look for movement, breathing or response to voice or pain. Experienced advanced life support providers can also check carotid or femoral pulse. Obvious lethal findings such as decapitation, truncal transection or whole-body decomposition exclude CPR. In an adult with no life signs after avalanche burial over 60 minutes and complete airway obstruction, ERC excludes CPR if the ECG shows asystole or if no ECG is available. A recorded rhythm other than asystole changes that decision. [@erc-2025-hypothermia-figures]\n\n**Child in an avalanche.** Give indicated breaths and compressions under the pediatric rescue protocol and obtain pediatric medical direction urgently. The adult ERC exclusions and the AHA environmental hypothermia tables do not supply a pediatric avalanche stopping rule. [@erc-2025-special-circumstances-fulltext] [@aha-2025-environmental-hypothermia] [@wms-avalanche-2024]\n\n**First breaths in adult rescue.** Check for life for at most ten seconds if burial lasted 60 minutes or less and up to one minute after longer burial. With no life signs after avalanche burial ≤60 minutes presume asphyxia. Give rescue breaths immediately regardless of initial patency unless resuscitation is excluded. [@doi-10-1016-j-resuscitation-2023-109708] ERC specifies five initial breaths when signs are absent and CPR indicated. Start as soon as airway access allows, adding compressions when the chest is accessible. Companions need not wait for full excavation, a supine position or a thermometer. Apply pads and analyze rhythm before movement when equipped and safe. Measure core promptly using the protected-airway technique above if available, without interrupting CPR. [@erc-2025-hypothermia-figures] [@doi-10-1016-j-resuscitation-2023-109708] [@wms-avalanche-2024]"
+        },
+        {
+          "id": "R204",
+          "outcome": "contradicted",
+          "candidate_quote": "**Which hospital?** For a hypothermic avalanche patient in arrest or with hemodynamic instability, WMS directs rapid ECLS transfer if reachable within 6 hours. Otherwise use a closer hospital for non-ECLS rewarming. [@wms-avalanche-2024] WMS counts total time to ECLS. Its discussion describes possible benefit below 30 °C with instability. Its transfer recommendations have no additional temperature requirement for a hypothermic patient with hemodynamic instability. A warm patient in shock from pelvic bleeding needs immediate trauma care. In a hypothermic patient with the same bleeding and shock, control hemorrhage and coordinate trauma and ECLS access during evacuation. Seek a trauma center when feasible. [@wms-avalanche-2024] [@icar-medcom-multiple-trauma-2020-body]"
+        }
+      ]
+    }
+  },
+  {
+    "revision": "v16",
+    "request": "22bd4bc1978f39002dbdb2ccb082446b37e47a6b90a3ae093ac9cb78947de609",
+    "manuscript_sha256": "2e57769fa391e7c903e72f7a3ff126dec1991704453510e58c6224a3df61aa9c",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "391c5f780ab2506dde891538ededd6f011a4cd69d69b315c80d4555110cbf61b",
+      "comparisons": 652,
+      "verdict": "pass_with_revisions",
+      "findings": [
+        {
+          "issue_id": "PP01",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "S01 E11 and S02 Avalanche disposition and separate multiple-burial triage, compared with S09 Other patients still await excavation"
+        },
+        {
+          "issue_id": "PP02",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "S01 E09 and S02 Individual snow burial, with E07–E10 temperature-dependent decisions"
+        }
+      ]
+    },
+    "independent": {
+      "response_sha256": "8e94b299d617dbd591717b6cf42e27181120a2af6a12312f3ce2e952f21b5ba2",
+      "comparisons": 317,
+      "open_instructions": []
+    }
+  },
+  {
+    "revision": "v17",
+    "request": "eae04f95f5f2d2debc09378c0a22c8b993a7277f1bb33ea5b9d7b660960213c4",
+    "manuscript_sha256": "69f969da1447acb7282f0a0b9c55cd2a4afb48256513535c3c36e42050734f54",
+    "published_version": true,
+    "primary": {
+      "response_sha256": "298c4097fec6b83e1aacc7301da05c2123b23b68f7e455aa8691745006982422",
+      "comparisons": 341,
+      "verdict": "pass",
+      "findings": []
+    },
+    "independent": {
+      "response_sha256": "85c0141db81a21debdeca0c4ec1cb5f322425c3b5290160e4923ee43921398a3",
+      "comparisons": 263,
+      "open_instructions": []
+    }
+  }
+]

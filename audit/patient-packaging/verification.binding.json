@@ -1,0 +1,15 @@
+{
+  "binding_kind": "direct_evaluation",
+  "candidate_bytes_sha256": "69f969da1447acb7282f0a0b9c55cd2a4afb48256513535c3c36e42050734f54",
+  "candidate_identity_sha256": "424ba97eca4716cde978447145b532e2ce378324adfeadcae907d0c50959a1ad",
+  "evaluation_input_sha256": "7e213fe1bbee3c292a36a16c31b3066ecece149aa52e97e24703ae65f39102a4",
+  "evaluation_run": "codex-local/eae04f95f5f2d2debc09378c0a22c8b993a7277f1bb33ea5b9d7b660960213c4/298c4097fec6b83e1aacc7301da05c2123b23b68f7e455aa8691745006982422/85c0141db81a21debdeca0c4ec1cb5f322425c3b5290160e4923ee43921398a3",
+  "evidence_packet_sha256": "17862e2ea7a2ca25abc5cc9816835eda299382ae9625978788a859c8bc074736",
+  "record": "verification pair binding",
+  "schema_version": 2,
+  "source_binding_sha256": null,
+  "source_verification_sha256": null,
+  "topic_id": "patient-packaging",
+  "verification_context_id": null,
+  "verification_sha256": "4250ad33c8c954235b5dd7a10e5e9bf847e6cff350990c0e3cf2250970bc95a6"
+}

@@ -753,6 +753,245 @@
     "whole_chapter_comparisons": 38,
     "independent_comparisons": 29
   },
+  "patient-packaging": {
+    "status": "needs_physician_review",
+    "manuscript_sha256": "69f969da1447acb7282f0a0b9c55cd2a4afb48256513535c3c36e42050734f54",
+    "request": "eae04f95f5f2d2debc09378c0a22c8b993a7277f1bb33ea5b9d7b660960213c4",
+    "reading": "f9ae087b5b9c5ac4ddd38bde1e34a71fc370f9ee4e99e713fb377540ae35c457",
+    "packet_sha256": "17862e2ea7a2ca25abc5cc9816835eda299382ae9625978788a859c8bc074736",
+    "comparisons_sha256": "2895b585d0c2f34a2bf9ceb7225dc7d7bd9cf04561493463f0d2b019db2158e5",
+    "eligibility_sha256": "c50740ac93418017643ea0a2204e221004c39ac5b75e9c0f80e15d9962195cbe",
+    "whole_chapter_comparisons": 341,
+    "independent_comparisons": 263,
+    "workflow": "codex-clinical-review-v3",
+    "physician_questions": [
+      {
+        "question": "How should circulatory support be adjusted during a prolonged carry with both major bleeding and brain injury?",
+        "decision_owner": "Trauma medical control and receiving trauma physician",
+        "interim_action_quote": "Maintain hemorrhage control and oxygenation, activate trauma resources and obtain medical direction on circulatory support during transfer."
+      },
+      {
+        "question": "Where does active extrication end on this route and which fitted support should continue beyond it?",
+        "decision_owner": "Responsible rescue physician or EMS medical director",
+        "interim_action_quote": "While seeking physician advice protect pressure points and perfusion and maintain indicated spinal support without delaying evacuation."
+      },
+      {
+        "question": "Does the revised travel time still allow reasonable ECLS access while maintaining effective CPR?",
+        "decision_owner": "Medical control and receiving ECLS physician",
+        "interim_action_quote": "Start non-ECLS rewarming if timely access fails. Maintain indicated CPR and warming throughout."
+      },
+      {
+        "question": "Which reachable facility can control hemorrhage and provide appropriate rewarming soonest?",
+        "decision_owner": "Medical control with receiving trauma and ECLS teams",
+        "interim_action_quote": "If hemorrhage and profound cooling compete, keep controlling bleeding, supporting breathing and warming during urgent evacuation."
+      },
+      {
+        "question": "Which prognostic tool, if any, should inform pediatric ECLS selection in this service?",
+        "decision_owner": "Pediatric receiving physician with pediatric ECLS service",
+        "interim_action_quote": "Maintain indicated CPR, ventilation, rewarming and transfer."
+      },
+      {
+        "question": "How can this obstacle be crossed safely while maintaining CPR at the unassigned boundary?",
+        "decision_owner": "Rescue medical control with technical lead",
+        "interim_action_quote": "Maintain safe CPR and seek mechanical or air support with medical control."
+      },
+      {
+        "question": "Which single assessment does the service adopt for short burial with credible deep cooling?",
+        "decision_owner": "Rescue service physician responsible for the avalanche protocol",
+        "interim_action_quote": "Do not add a second pulse search or wait for a thermometer before giving indicated breaths."
+      },
+      {
+        "question": "How should the rescue protocol reconcile the abstract with rhythm-specific Table 4 for complete obstruction and unknown core?",
+        "decision_owner": "Rescue medical control in consultation with the ECLS physician",
+        "interim_action_quote": "If contact fails use standing orders and retry during evacuation. Maintain indicated resuscitation throughout."
+      },
+      {
+        "question": "Would the nearer facility provide useful earlier HOPE and invasive rewarming assessment without sacrificing timely definitive care?",
+        "decision_owner": "Medical control and ECLS physician",
+        "interim_action_quote": "Continue indicated CPR and urgent transport under standing orders while the physicians decide. Retry failed contact en route."
+      },
+      {
+        "question": "How should the local policy implement the overlapping stop and consider-termination texts at 30 minutes without ROSC?",
+        "decision_owner": "Authorized resuscitation clinician with medical control",
+        "interim_action_quote": "Companions continue indicated care while safe until relieved or directed otherwise."
+      },
+      {
+        "question": "Which complete allocation protocol and staffing transition rules govern this incident?",
+        "decision_owner": "Incident medical commander",
+        "interim_action_quote": "Continue rapid safe rescue and lifesaving care while requesting help. Reassess assignments when staff arrive."
+      },
+      {
+        "question": "In a deteriorating perfusing patient, does the specialist guideline favor primary ECLS over continued less invasive warming at this pressure and trend?",
+        "decision_owner": "Receiving ECLS physician",
+        "interim_action_quote": "Report actual values and trends, including falling pressure or worsening acidosis. Escalate persistent shock or deterioration to the receiving specialist immediately."
+      },
+      {
+        "question": "What does the service protocol direct for a verified potassium of exactly 12 in this adult nonavalanche arrest?",
+        "decision_owner": "Responsible resuscitation physician",
+        "interim_action_quote": "Continue indicated resuscitation while the responsible physician verifies the result and applies the service protocol."
+      },
+      {
+        "question": "For confirmed potassium above seven with favorable HOPE, how does the service reconcile WMS 29S and 35S, and which specialist pathway covers equality?",
+        "decision_owner": "Service resuscitation physician and ECLS specialist",
+        "interim_action_quote": "Verify critical results with the receiving physician. Continue indicated CPR and urgent transport while resolving uncertainty."
+      },
+      {
+        "decision_owner": "Trauma medical control physician",
+        "interim_action_quote": "Maintain hemorrhage control and oxygenation, activate trauma resources and obtain medical direction on circulatory support during transfer. Use age-appropriate targets in children. [@icar-medcom-multiple-trauma-2020-body] [@naemsp-spinal-cord-2025-compendium]",
+        "question": "How should perfusion be supported during concurrent hemorrhage and TBI?"
+      },
+      {
+        "decision_owner": "Responsible physician or EMS medical director",
+        "interim_action_quote": "After extrication follow service policy on vacuum support. While seeking physician advice protect pressure points and perfusion and maintain indicated spinal support without delaying evacuation. [@icar-medcom-multiple-trauma-2020-body] [@wms-spine-2024-full] [@naemsp-spinal-cord-2025-compendium] Ask the responsible physician or EMS medical director when active extrication ends and which fitted surface to use next.",
+        "question": "Where does active extrication end and which surface should be used for the carry?"
+      },
+      {
+        "decision_owner": "Medical control and receiving ECLS physician",
+        "interim_action_quote": "In remote adult hypothermic arrest weigh travel risk. ERC says start ECLS transfer if reachable within 6 hours. Longer travel calls for judgment. Begin non-ECLS rewarming if timely access fails.",
+        "question": "Does the expected benefit justify this longer rescue or should local rewarming proceed?"
+      },
+      {
+        "decision_owner": "Medical control and receiving ECLS physician",
+        "interim_action_quote": "Start non-ECLS rewarming if timely access fails. Maintain indicated CPR and warming throughout.",
+        "question": "Does the expected benefit justify this longer rescue or should local rewarming proceed?"
+      },
+      {
+        "decision_owner": "Medical control with trauma and ECLS receiving physicians",
+        "interim_action_quote": "If hemorrhage and profound cooling compete, keep controlling bleeding, supporting breathing and warming during urgent evacuation. Ask medical control and the receiving trauma and ECLS teams which reachable facility can address both soonest and whether a nearer stop is justified. Use standing destination orders and repeat attempts en route if communications fail. [@icar-medcom-multiple-trauma-2020-body] [@elso-hypothermia-ecmo-2025-fulltext]",
+        "question": "Which facility can address hemorrhage and cooling soonest, and would a stabilizing stop help?"
+      },
+      {
+        "decision_owner": "Pediatric receiving physician and ECLS specialist",
+        "interim_action_quote": "Maintain indicated CPR, ventilation, rewarming and transfer. Use pediatric orders for pressure targets, shock energy and stopping decisions. [@aha-2025-environmental-hypothermia] [@erc-2025-special-circumstances-fulltext]",
+        "question": "Which pediatric prognostic method, if any, should inform ECLS selection?"
+      },
+      {
+        "decision_owner": "Service medical control physician",
+        "interim_action_quote": "If core is unknown follow local shock orders now. Continue indicated CPR and warming while seeking direction. In avalanche arrest ERC uses burial duration if core is unknown.",
+        "question": "Which shock sequence applies when core is uncertain and service instructions need interpretation?"
+      },
+      {
+        "decision_owner": "Service medical control physician",
+        "interim_action_quote": "Continue indicated CPR, warming and urgent evacuation under standing orders while seeking medical control. Retry failed contact en route. [@wms-hypothermia-2019-fulltext] [@erc-2025-avalanche-hypothermia-section] [@wms-avalanche-2024] [@elso-hypothermia-ecmo-2025-fulltext]",
+        "question": "Which shock sequence applies when core is uncertain and service instructions need interpretation?"
+      },
+      {
+        "decision_owner": "Medical control physician with technical rescue lead",
+        "interim_action_quote": "At exactly 28 °C ERC specifies no interval. Maintain safe CPR and seek mechanical or air support with medical control.",
+        "question": "How should the team maintain CPR across this obstacle at exactly 28 °C?"
+      },
+      {
+        "decision_owner": "Medical control physician with technical rescue lead",
+        "interim_action_quote": "At exactly 28 °C ERC specifies no interval. Maintain safe CPR and seek mechanical or air support with medical control. [@erc-2025-hypothermia-figures] [@erc-2025-avalanche-hypothermia-section]",
+        "question": "How should the team maintain CPR across this obstacle at exactly 28 °C?"
+      },
+      {
+        "decision_owner": "Rescue service medical director",
+        "interim_action_quote": "Use one assessment under the rescue protocol. Never add the intervals or delay indicated breaths for a pulse check, thermometer or call. Assist inadequate breathing even with a pulse.",
+        "question": "Which assessment applies to a short critical burial with suspected deep hypothermia?"
+      },
+      {
+        "decision_owner": "Rescue service medical director",
+        "interim_action_quote": "The adult assessment below is a single check under the service rescue protocol. Do not add a second pulse search or wait for a thermometer before giving indicated breaths. [@erc-2025-hypothermia-figures] [@doi-10-1016-j-resuscitation-2023-109708]",
+        "question": "Which assessment applies to a short critical burial with suspected deep hypothermia?"
+      },
+      {
+        "decision_owner": "Pediatric rescue medical control physician",
+        "interim_action_quote": "For a child buried in an avalanche give indicated breaths and CPR under pediatric rescue orders. Seek pediatric medical direction urgently. Adult stopping rules do not apply.",
+        "question": "Which pediatric avalanche resuscitation and stopping criteria govern this child?"
+      },
+      {
+        "decision_owner": "Pediatric rescue medical control physician",
+        "interim_action_quote": "**Child in an avalanche.** Give indicated breaths and compressions under the pediatric rescue protocol and obtain pediatric medical direction urgently. The adult ERC exclusions and the AHA environmental hypothermia tables do not supply a pediatric avalanche stopping rule. [@erc-2025-special-circumstances-fulltext] [@aha-2025-environmental-hypothermia] [@wms-avalanche-2024]",
+        "question": "Which pediatric avalanche resuscitation and stopping criteria govern this child?"
+      },
+      {
+        "decision_owner": "Rescue medical control and receiving ECLS physicians",
+        "interim_action_quote": "ERC Figure 14 — adult burial >60 min, complete obstruction, unknown core and VF or confirmed PEA with no lethal injury. Start CPR with five rescue breaths now. [@erc-2025-hypothermia-figures] In VF or confirmed PEA follow standing orders. Continue indicated CPR and urgent transfer. Call medical control and ECLS in parallel. If no contact retry en route. Recheck rhythm, perfusion and core.",
+        "question": "How does the service resolve the ICAR discrepancy for prolonged obstructed burial with VF or confirmed PEA and unknown core?"
+      },
+      {
+        "decision_owner": "Rescue medical control and receiving ECLS physicians",
+        "interim_action_quote": "**Act during the call.** Apply the adopted rescue protocol immediately. For the adult buried over 60 minutes with obstruction, unknown core and ventricular fibrillation or confirmed pulseless electrical activity, ERC’s asystole exclusion does not apply. Under ERC start CPR with breaths now and seek urgent ECLS transfer for possible hypothermic arrest. Ask medical control immediately how the service handles the conflicting ICAR advice. Delegate contact with the ECLS team in parallel when staffing allows. If contact fails use standing orders and retry during evacuation. Maintain indicated resuscitation throughout. [@erc-2025-hypothermia-figures] [@erc-2025-special-circumstances-fulltext] [@doi-10-1016-j-resuscitation-2023-109708] [@elso-hypothermia-ecmo-2025-fulltext]",
+        "question": "How does the service resolve the ICAR discrepancy for prolonged obstructed burial with VF or confirmed PEA and unknown core?"
+      },
+      {
+        "decision_owner": "Service medical control and ECLS physicians",
+        "interim_action_quote": "For this subgroup ask service and ECLS physicians now about nearer assessment even within 6 hours. Continue indicated CPR and urgent transfer. If contact fails use standing orders and retry en route.",
+        "question": "Will nearer testing change management enough to justify a stop and can the hospital assess invasive rewarming promptly?"
+      },
+      {
+        "decision_owner": "Service medical control and ECLS physicians",
+        "interim_action_quote": "Continue indicated CPR and urgent transport under standing orders while the physicians decide. Retry failed contact en route. [@wms-avalanche-2024] [@elso-hypothermia-ecmo-2025-fulltext]",
+        "question": "Will nearer testing change management enough to justify a stop and can the hospital assess invasive rewarming promptly?"
+      },
+      {
+        "decision_owner": "Authorized resuscitation clinician and medical control physician",
+        "interim_action_quote": "Use the adopted avalanche stopping policy with medical control. Companions continue indicated care while safe until relieved or directed otherwise. [@wms-avalanche-2024] [@doi-10-1016-j-resuscitation-2023-109708]",
+        "question": "How does the local stopping policy reconcile the earlier directive with later discretionary wording for this arrest?"
+      },
+      {
+        "decision_owner": "Incident medical commander",
+        "interim_action_quote": "Use the full incident algorithm or standing triage orders. No allocation limits for individual rescue. Request help, review staffing with medical command and revisit deferred patients as help arrives.",
+        "question": "Which standing algorithm governs this incident and when can the team return to unrestricted care?"
+      },
+      {
+        "decision_owner": "Incident medical commander",
+        "interim_action_quote": "ERC recommends AvaLife for multiple burials with too few rescuers. Its summary says to consider it with basic life support providers only. [@erc-2025-special-circumstances-fulltext] If AvaLife is unavailable, apply standing triage orders and ask incident medical command to direct allocation. Continue rapid safe rescue and lifesaving care while requesting help. Reassess assignments when staff arrive. [@doi-10-1089-ham-2017-0143-mountain-specific-principles]",
+        "question": "Which standing algorithm governs this incident and when can the team return to unrestricted care?"
+      },
+      {
+        "decision_owner": "Receiving ECLS physician",
+        "interim_action_quote": "Escalate persistent shock or deterioration to the receiving specialist immediately. Leave interpretation of the hospital pressure criterion to the ECLS physician using the service guideline. [@erc-2025-special-circumstances-fulltext]",
+        "question": "What pressure criterion and response to treatment justify primary extracorporeal support for this deteriorating patient?"
+      },
+      {
+        "decision_owner": "Responsible resuscitation physician and ECLS physician",
+        "interim_action_quote": "Continue indicated resuscitation while the responsible physician verifies the result and applies the service protocol.",
+        "question": "How should an exact result of 12 mmol/L and the alternative ECLS eligibility framework affect ongoing care?"
+      },
+      {
+        "decision_owner": "Service resuscitation physician and ECLS specialist",
+        "interim_action_quote": "Only authorized clinicians decide on stopping. Ask service and ECLS physicians now how to act if HOPE favors rescue. Continue indicated CPR and urgent transfer during verification.",
+        "question": "Does the service apply the WMS above-seven withholding recommendation when HOPE supports rewarming?"
+      },
+      {
+        "decision_owner": "Service resuscitation physician and ECLS specialist",
+        "interim_action_quote": "Verify critical results with the receiving physician. Continue indicated CPR and urgent transport while resolving uncertainty. [@wms-avalanche-2024] [@elso-hypothermia-ecmo-2025-fulltext] [@wms-hypothermia-2019-fulltext] The hospital eligibility criteria do not authorize a field crew to stop CPR. If contact fails, follow standing resuscitation and transport orders and retry en route. [@elso-hypothermia-ecmo-2025-fulltext] [@wms-avalanche-2024]",
+        "question": "Does the service apply the WMS above-seven withholding recommendation when HOPE supports rewarming?"
+      },
+      {
+        "decision_owner": "Resuscitation and ECLS physicians",
+        "interim_action_quote": "At exactly 7 mmol/L the WMS no-HOPE avalanche fallback excludes ECLS but does not trigger withholding CPR. Verify urgently and continue indicated CPR and transfer.",
+        "question": "What other pathway, if any, applies at exactly 7 mmol/L without HOPE?"
+      },
+      {
+        "decision_owner": "Resuscitation and ECLS physicians",
+        "interim_action_quote": "Verify critical results with the receiving physician. Continue indicated CPR and urgent transport while resolving uncertainty. [@wms-avalanche-2024] [@elso-hypothermia-ecmo-2025-fulltext] [@wms-hypothermia-2019-fulltext] The hospital eligibility criteria do not authorize a field crew to stop CPR. If contact fails, follow standing resuscitation and transport orders and retry en route. [@elso-hypothermia-ecmo-2025-fulltext] [@wms-avalanche-2024]",
+        "question": "What other pathway, if any, applies at exactly 7 mmol/L without HOPE?"
+      },
+      {
+        "decision_owner": "EMS medical director",
+        "interim_action_quote": "Ask medical control which sequence applies if the service pathway is unclear. Continue indicated CPR, warming and urgent evacuation under standing orders while seeking medical control. Retry failed contact en route. [@wms-hypothermia-2019-fulltext] [@erc-2025-avalanche-hypothermia-section] [@wms-avalanche-2024] [@elso-hypothermia-ecmo-2025-fulltext]",
+        "question": "Which ventilation and defibrillation instructions are in the adopted service protocol?"
+      },
+      {
+        "decision_owner": "Receiving ECLS physician",
+        "interim_action_quote": "Escalate persistent shock or deterioration to the receiving specialist immediately. Leave interpretation of the hospital pressure criterion to the ECLS physician using the service guideline. [@erc-2025-special-circumstances-fulltext]",
+        "question": "Does deterioration despite initial rewarming justify extracorporeal support now?"
+      },
+      {
+        "decision_owner": "Authorized resuscitation clinician with medical control",
+        "interim_action_quote": "Use the adopted avalanche stopping policy with medical control. Companions continue indicated care while safe until relieved or directed otherwise. [@wms-avalanche-2024] [@doi-10-1016-j-resuscitation-2023-109708]",
+        "question": "Does the service protocol support termination at this reassessment despite the initial VF?"
+      },
+      {
+        "decision_owner": "Responsible resuscitation and ECLS physicians",
+        "interim_action_quote": "Continue indicated resuscitation while the responsible physician verifies the result and applies the service protocol.",
+        "question": "How should the service handle disagreement between WMS potassium advice and a favorable multivariable assessment?"
+      }
+    ]
+  },
   "peds-wilderness": {
     "status": "needs_physician_review",
     "manuscript_sha256": "aaaea2efa2d9a5ca19e2d64b88778f735e9569eb1a79ec48bb0086fe49096dfe",
