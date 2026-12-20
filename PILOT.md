@@ -26,3 +26,7 @@ After the second unsuccessful paired round and each later failure, write reasses
 ## Measurement
 
 The dashboard uses the private historical CSV and tracked CLI events. Counters are proxies. Unknown totals stay unknown. A running event left by a crash becomes interrupted when the coordinator recovers it. Reader file validation is separate from clinical acceptance. Fresh session readers outside the CLI have no CLI token total. Review repeat candidates manually before labeling a finding novel or crediting either reader with unique detection.
+
+The dashboard also records validated session responses without assigning them CLI totals. Non-CLI workers can use pilot.observe_session with the request directory, revision, role, distinct worker ID, status and stage. Record started and completed separately for elapsed time. Interrupted attempts retain their own ID. A recovered response must still pass both original validators. The remaining-reading estimate assumes one complete pair per unfinished chapter, before any retries.
+
+For field summaries, time the search for a single urgent decision on a phone. Identify the threat, first action, major exception, reassessment and transfer trigger. Keep details that change immediate care together. Link out to the full section for complex treatment when the indication and immediate action are safe on their own. Do not treat word count or a label as proof of rapid usability.
