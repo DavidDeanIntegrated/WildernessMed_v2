@@ -1,0 +1,15 @@
+{
+  "binding_kind": "direct_evaluation",
+  "candidate_bytes_sha256": "685a38afca97255ca8c302ed94681889ac57947bf7d7a06c8b7046efcaa0a76f",
+  "candidate_identity_sha256": "c4f1183bb3d898f1db09e6a92c8c510d8556470da0db0fac3f082f43aad23904",
+  "evaluation_input_sha256": "c67dbdc45c0e3f80f9d8ea3f582ff96febcdf619358432e145883036659ade8d",
+  "evaluation_run": "codex-local/70f571c6b044d403b074997a232e5fe7d0a000f114776326e615009a5f31b0d7/21ab531f3d0ce03cf8e54ccc57cb011bf0909448e55357c362bbae3f64fda040/fc2d1fc9977e0d8e76ff5efd1e1b1bc463f1fcd0aabf094979fd52b23d50b1d5",
+  "evidence_packet_sha256": "e08e8e5e19074e184951a78c6a7076f3e4ebfd381f4d4e2aea30b4c38306352a",
+  "record": "verification pair binding",
+  "schema_version": 2,
+  "source_binding_sha256": null,
+  "source_verification_sha256": null,
+  "topic_id": "id-tickborne",
+  "verification_context_id": null,
+  "verification_sha256": "eb4db083d9fb7dd14f3503a0f4d93f1f739b4468617b78bbe2685e47c2b162be"
+}

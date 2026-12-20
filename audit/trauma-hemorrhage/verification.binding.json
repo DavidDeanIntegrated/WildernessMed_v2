@@ -1,0 +1,15 @@
+{
+  "binding_kind": "direct_evaluation",
+  "candidate_bytes_sha256": "a3fc45de22b318a1ae99baf8e557daddc787279e5739141d5d70dc7dd2366a51",
+  "candidate_identity_sha256": "32891793cbe4e0d1de10b9314c6921dc66b8f0edc26c1b2bc821ac05cd73e554",
+  "evaluation_input_sha256": "05378b772b9cec3e328c530e802a79f579defd2d83699b3f78cb6b18157c3375",
+  "evaluation_run": "codex-local/5d44894d33386fd1912e6eeb82642c1cbad253e7429031512b5aa1b369839318/5cfd689af09cfe968db9a6188b27dfdd8c693b8e7053005c0f0b7ddac807f1a1/1562595c91c29a8eb7c4e9865358a087de4402bec09f36dcd9c265660b692e8f",
+  "evidence_packet_sha256": "ded14efca37a964e42e08532a66e029dab9f0a7836c6a9236524bb57131f712a",
+  "record": "verification pair binding",
+  "schema_version": 2,
+  "source_binding_sha256": null,
+  "source_verification_sha256": null,
+  "topic_id": "trauma-hemorrhage",
+  "verification_context_id": null,
+  "verification_sha256": "c0f0deb16671ca03b3bc3ef15cf9280bf4608faf5fea168a3c28e8561fdced8a"
+}

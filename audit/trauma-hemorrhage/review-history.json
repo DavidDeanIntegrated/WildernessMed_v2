@@ -1,0 +1,731 @@
+[
+  {
+    "revision": "v1",
+    "request": "4a2850f6401488a308236ea1eb7020e5fda25df9aa3d5cab3ceebdc93be8009d",
+    "manuscript_sha256": "e97001d7981af8951c8cd5809027c4904a3bc4f34392506aa30ead9a62dc1c13",
+    "published_version": false,
+    "primary": null,
+    "independent": null
+  },
+  {
+    "revision": "v2",
+    "request": "6726a01c4a166d99877f11bf1038a312d9b285af9d794e2213110fe792f10b60",
+    "manuscript_sha256": "e97001d7981af8951c8cd5809027c4904a3bc4f34392506aa30ead9a62dc1c13",
+    "published_version": false,
+    "primary": null,
+    "independent": null
+  },
+  {
+    "revision": "v3",
+    "request": "85b24d3ff2d113ebb4ca1886893582c997554bee2c2fa858c1021bd2e5dd8476",
+    "manuscript_sha256": "e97001d7981af8951c8cd5809027c4904a3bc4f34392506aa30ead9a62dc1c13",
+    "published_version": false,
+    "primary": null,
+    "independent": null
+  },
+  {
+    "revision": "v4",
+    "request": "1e8890d49a060e9c8e902e17af0798236838751b1834c9656b83a8e4fb9c98aa",
+    "manuscript_sha256": "e97001d7981af8951c8cd5809027c4904a3bc4f34392506aa30ead9a62dc1c13",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "48ff7a7075c94ce80d9c4a33503debd0f1b109143a5d41db75319baf3508efdc",
+      "comparisons": 113,
+      "verdict": "fail",
+      "findings": [
+        {
+          "issue_id": "TH-01",
+          "severity": "critical",
+          "finding_class": "lost_qualification",
+          "location": "S01 E01, S02 and S04 packing"
+        },
+        {
+          "issue_id": "TH-02",
+          "severity": "critical",
+          "finding_class": "lost_qualification",
+          "location": "S04 pressure dressing and recurrence"
+        },
+        {
+          "issue_id": "TH-03",
+          "severity": "critical",
+          "finding_class": "missing_contract_concept",
+          "location": "S01–S06 pediatric recognition, fit, failure and conversion"
+        },
+        {
+          "issue_id": "TH-04",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "S01 E01 and S02 emergency activation and escalation, S04"
+        },
+        {
+          "issue_id": "TH-05",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "S01–S02 standalone actions, S04 anatomical limits"
+        },
+        {
+          "issue_id": "TH-06",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "S01 E02, S02 and S05 second device"
+        },
+        {
+          "issue_id": "TH-07",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "S02 and S05 windlass technique"
+        },
+        {
+          "issue_id": "TH-08",
+          "severity": "major",
+          "finding_class": "missing_contract_concept",
+          "location": "S05–S06 prior and improvised devices"
+        },
+        {
+          "issue_id": "TH-09",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "S06 prolonged carry"
+        },
+        {
+          "issue_id": "TH-10",
+          "severity": "major",
+          "finding_class": "citation_misattribution",
+          "location": "S06 first paragraph and packet H10"
+        },
+        {
+          "issue_id": "TH-11",
+          "severity": "major",
+          "finding_class": "missing_contract_concept",
+          "location": "S03 recognition and S07 reassessment"
+        },
+        {
+          "issue_id": "TH-12",
+          "severity": "major",
+          "finding_class": "missing_contract_concept",
+          "location": "S04 embedded objects and S07 disposition"
+        },
+        {
+          "issue_id": "TH-13",
+          "severity": "major",
+          "finding_class": "missing_contract_concept",
+          "location": "S07 shock escalation"
+        },
+        {
+          "issue_id": "TH-14",
+          "severity": "major",
+          "finding_class": "citation_misattribution",
+          "location": "S07 and packet H13"
+        },
+        {
+          "issue_id": "TH-15",
+          "severity": "major",
+          "finding_class": "missing_contract_concept",
+          "location": "S05 expedition preparation"
+        },
+        {
+          "issue_id": "TH-16",
+          "severity": "minor",
+          "finding_class": "epistemic_overstatement",
+          "location": "S04–S05 and packet evidence descriptors"
+        }
+      ]
+    },
+    "independent": {
+      "response_sha256": "7b89b7b33a03b858e808027ffee133122811a5bf66814f19a16ec7f652069e8a",
+      "comparisons": 70,
+      "open_instructions": [
+        {
+          "id": "entry-escalation",
+          "outcome": "contradicted",
+          "candidate_quote": "    - text: Activate EMS and apply firm, continuous pressure directly to the bleeding\n        source. For life-threatening limb bleeding, apply a tourniquet promptly and\n        tighten until bleeding stops."
+        },
+        {
+          "id": "entry-packing-selection",
+          "outcome": "contradicted",
+          "candidate_quote": "    - text: If trained, pack a deep compressible wound that cannot take a limb tourniquet.\n        Maintain pressure while filling it with gauze or a hemostatic dressing, then\n        press firmly until bleeding is controlled."
+        },
+        {
+          "id": "entry-packing-endpoint",
+          "outcome": "contradicted",
+          "candidate_quote": "    - text: If trained, pack a deep compressible wound that cannot take a limb tourniquet.\n        Maintain pressure while filling it with gauze or a hemostatic dressing, then\n        press firmly until bleeding is controlled."
+        },
+        {
+          "id": "summary-packing-selection",
+          "outcome": "contradicted",
+          "candidate_quote": "If trained, pack a deep compressible wound that cannot take a limb tourniquet."
+        },
+        {
+          "id": "entry-second",
+          "outcome": "contradicted",
+          "candidate_quote": "    - text: If a fully tightened tourniquet fails to stop bleeding, leave it in place\n        and apply a second one closer to the trunk. A first aider should leave removal\n        or loosening to medical professionals."
+        },
+        {
+          "id": "summary-escalation",
+          "outcome": "contradicted",
+          "candidate_quote": "**Control the source.** Activate EMS and apply firm, continuous pressure directly to the bleeding source. For life-threatening limb bleeding, apply a tourniquet promptly and tighten until bleeding stops. [@aha-redcross-2024-first-aid-full]"
+        },
+        {
+          "id": "summary-child-device",
+          "outcome": "contradicted",
+          "candidate_quote": "**Control the source.** Activate EMS and apply firm, continuous pressure directly to the bleeding source. For life-threatening limb bleeding, apply a tourniquet promptly and tighten until bleeding stops. [@aha-redcross-2024-first-aid-full] If trained, pack a deep compressible wound that cannot take a limb tourniquet. Maintain pressure while filling it with gauze or a hemostatic dressing, then press firmly until bleeding is controlled. [@acs-acep-naemsp-hemorrhage-2023]\n\n**Life-threatening limb bleeding.** For an identifiable limb wound, place a tourniquet 2–3 inches above the wound toward the trunk. Keep it off the wound and off joints. Follow the device instructions. [@arc-tourniquet-first-aid] If a fully tightened tourniquet fails to stop bleeding, leave it in place and apply a second one closer to the trunk. A first aider should leave removal or loosening to medical professionals. [@arc-tourniquet-first-aid]"
+        },
+        {
+          "id": "summary-packing-endpoint",
+          "outcome": "contradicted",
+          "candidate_quote": "If trained, pack a deep compressible wound that cannot take a limb tourniquet. Maintain pressure while filling it with gauze or a hemostatic dressing, then press firmly until bleeding is controlled. [@acs-acep-naemsp-hemorrhage-2023]"
+        },
+        {
+          "id": "summary-second",
+          "outcome": "contradicted",
+          "candidate_quote": "If a fully tightened tourniquet fails to stop bleeding, leave it in place and apply a second one closer to the trunk. A first aider should leave removal or loosening to medical professionals. [@arc-tourniquet-first-aid]"
+        },
+        {
+          "id": "rebleeding",
+          "outcome": "contradicted",
+          "candidate_quote": "A hemostatic dressing can improve direct pressure. Once bleeding is controlled a pressure dressing may maintain hemostasis. Check again if bleeding recurs. [@aha-redcross-2024-first-aid-full]"
+        },
+        {
+          "id": "chapter-packing",
+          "outcome": "contradicted",
+          "candidate_quote": "For a deep externally accessible wound, packing fills the space so that pressure reaches injured vessels below the skin. If trained, pack a deep compressible wound that cannot take a limb tourniquet. Maintain pressure while filling it with gauze or a hemostatic dressing, then press firmly until bleeding is controlled. [@acs-acep-naemsp-hemorrhage-2023] Trained first aiders may use packing at junctional sites such as the groin or shoulder, where a standard limb tourniquet cannot be placed above the wound."
+        },
+        {
+          "id": "packing-technique",
+          "outcome": "contradicted",
+          "candidate_quote": "For a deep externally accessible wound, packing fills the space so that pressure reaches injured vessels below the skin. If trained, pack a deep compressible wound that cannot take a limb tourniquet. Maintain pressure while filling it with gauze or a hemostatic dressing, then press firmly until bleeding is controlled. [@acs-acep-naemsp-hemorrhage-2023]"
+        },
+        {
+          "id": "hemostatic-product",
+          "outcome": "contradicted",
+          "candidate_quote": "Trained first aiders may use packing at junctional sites such as the groin or shoulder, where a standard limb tourniquet cannot be placed above the wound. A hemostatic dressing still needs pressure. Follow the selected product's instructions and confirm that the bleeding has stopped before transferring attention elsewhere."
+        },
+        {
+          "id": "spacing-across-settings",
+          "outcome": "unresolved",
+          "candidate_quote": "For persistent bleeding in the professional protocol, leave the first device in place and apply the second 2–3 inches above the first. Reassess bleeding and distal pulse. [@acs-acep-naemsp-hemorrhage-2023] The Red Cross first-aid instructions describe the same direction relative to the heart."
+        },
+        {
+          "id": "failed-child-occlusion",
+          "outcome": "contradicted",
+          "candidate_quote": "For persistent bleeding in the professional protocol, leave the first device in place and apply the second 2–3 inches above the first. Reassess bleeding and distal pulse. [@acs-acep-naemsp-hemorrhage-2023] The Red Cross first-aid instructions describe the same direction relative to the heart. If a fully tightened tourniquet fails to stop bleeding, leave it in place and apply a second one closer to the trunk."
+        },
+        {
+          "id": "first-aid-second",
+          "outcome": "contradicted",
+          "candidate_quote": "The Red Cross first-aid instructions describe the same direction relative to the heart. If a fully tightened tourniquet fails to stop bleeding, leave it in place and apply a second one closer to the trunk. A first aider should leave removal or loosening to medical professionals. [@arc-tourniquet-first-aid]"
+        },
+        {
+          "id": "improvised-clinician",
+          "outcome": "unresolved",
+          "candidate_quote": "Prefer a commercial tourniquet. For an improvised device used when needed, AHA and Red Cross consider a band at least 2 inches wide reasonable. [@aha-redcross-2024-first-aid-full] Availability and training affect whether a device works in real hands. An improvised band that is too narrow or cannot generate and sustain adequate pressure may cause pain without arresting blood loss. For a person without a working device, continue effective direct pressure and use packing when trained and anatomically appropriate while help is coming."
+        },
+        {
+          "id": "protocol-attribution",
+          "outcome": "contradicted",
+          "candidate_quote": "Never intermittently release an effective tourniquet to perfuse the limb. Professional conversion is a separate monitored procedure, governed by an agency protocol. [@wms-wound-2014-full]"
+        },
+        {
+          "id": "short-rescue-option",
+          "outcome": "contradicted",
+          "candidate_quote": "Never intermittently release an effective tourniquet to perfuse the limb. Professional conversion is a separate monitored procedure, governed by an agency protocol. [@wms-wound-2014-full] Application time matters for clinical handoff. It does not create an automatic removal time. A first aider faced with a cold foot distal to a working arterial tourniquet should keep the device effective and expedite help. A patient can die from recurrent hemorrhage during a single unsupervised release. A separate decision may arise for a trained clinician operating under an appropriate prolonged-transport protocol. Conversion means deliberately replacing tourniquet control with another proven method and monitoring the result. [@arc-tourniquet-first-aid] [@acs-acep-naemsp-hemorrhage-2023] [@wms-wound-2014-full]"
+        },
+        {
+          "id": "conversion-authorities",
+          "outcome": "contradicted",
+          "candidate_quote": "A separate decision may arise for a trained clinician operating under an appropriate prolonged-transport protocol. Conversion means deliberately replacing tourniquet control with another proven method and monitoring the result. [@arc-tourniquet-first-aid] [@acs-acep-naemsp-hemorrhage-2023] [@wms-wound-2014-full]\n\nThe joint statement limits professional conversion to a correctly indicated device, transport to immediate surgical support over 2 hours, no shock, continuous wound monitoring, no complete or near amputation, and elapsed application under 6 hours. [@acs-acep-naemsp-hemorrhage-2023]"
+        },
+        {
+          "id": "conversion-indication",
+          "outcome": "contradicted",
+          "candidate_quote": "The joint statement limits professional conversion to a correctly indicated device, transport to immediate surgical support over 2 hours, no shock, continuous wound monitoring, no complete or near amputation, and elapsed application under 6 hours. [@acs-acep-naemsp-hemorrhage-2023]"
+        },
+        {
+          "id": "conversion-preparation",
+          "outcome": "contradicted",
+          "candidate_quote": "When an authorized professional undertakes conversion, their protocol provides for a backup tourniquet before relaxing the first, a pressure or hemostatic dressing, observation for recurrence, and immediate restoration of occlusion if control fails. The joint statement specifies the backup device, the sequence for retightening and the replacement of an improvised device if bleeding persists."
+        },
+        {
+          "id": "conversion-failure",
+          "outcome": "unresolved",
+          "candidate_quote": "When an authorized professional undertakes conversion, their protocol provides for a backup tourniquet before relaxing the first, a pressure or hemostatic dressing, observation for recurrence, and immediate restoration of occlusion if control fails. The joint statement specifies the backup device, the sequence for retightening and the replacement of an improvised device if bleeding persists. Intermittently loosening the original on a schedule achieves none of those safeguards. [@acs-acep-naemsp-hemorrhage-2023]"
+        }
+      ]
+    }
+  },
+  {
+    "revision": "v5",
+    "request": "e76d18b0a9b31037bbed50d8b80ea4978ec5bf52aef99f634297221e5931782d",
+    "manuscript_sha256": "0b7782aa320183ec90064e2869e2c6aa975966f3d755337013079d035d8b74fc",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "9890e04b7a53b98b045ec7a42bb9114661857faaa4c14bbb0b783335b05059c6",
+      "comparisons": 246,
+      "verdict": "pass_with_revisions",
+      "findings": [
+        {
+          "issue_id": "R01",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "S01 E01 and S02 Major bleeding, compared with S03 Organize the rescue"
+        },
+        {
+          "issue_id": "R02",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "S01 E03, S02 Life-threatening limb bleeding and S05 opening"
+        },
+        {
+          "issue_id": "R03",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "S01 E06, S02 Deep wounds and S04 A deep groin wound or a bleeding leg"
+        },
+        {
+          "issue_id": "R04",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "S01 E05 and S02 Check control, compared with S05 When one band fails"
+        },
+        {
+          "issue_id": "R05",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "S01 E03/E05 and S02 pediatric fallback and adult second-device prompt"
+        },
+        {
+          "issue_id": "R06",
+          "severity": "major",
+          "finding_class": "citation_misattribution",
+          "location": "S01–S05 and packet recommendation_source_ids for combined first aid and clinician instructions"
+        },
+        {
+          "issue_id": "R07",
+          "severity": "major",
+          "finding_class": "epistemic_overstatement",
+          "location": "S04 junctional devices and packet H65"
+        },
+        {
+          "issue_id": "R08",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "S06 US Forest Service EMS example, contact chain"
+        },
+        {
+          "issue_id": "R09",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "S07 Interactions and stopping rules and packet H54"
+        },
+        {
+          "issue_id": "R10",
+          "severity": "major",
+          "finding_class": "missing_contract_concept",
+          "location": "S07 opening fall scenario, escalation for a suspected pelvic source"
+        }
+      ]
+    },
+    "independent": {
+      "response_sha256": "06d73bf3242455d4246c85815337661731e5436489ca88a1b81ed694d8e80bae",
+      "comparisons": 132,
+      "open_instructions": [
+        {
+          "id": "field-lone-call",
+          "outcome": "contradicted",
+          "candidate_quote": "Press firmly and continuously at the source when safe. Call emergency services now on speaker or delegate. Alone, control life threats before leaving to signal."
+        },
+        {
+          "id": "E01-lone-call",
+          "outcome": "contradicted",
+          "candidate_quote": "    - text: Press firmly and continuously at the source when safe. Call emergency\n        services now on speaker or delegate. Alone, control life threats before leaving\n        to signal."
+        },
+        {
+          "id": "field-limb-pathway",
+          "outcome": "contradicted",
+          "candidate_quote": "**Life-threatening limb bleeding.** Press while fetching a tourniquet, preferably commercial. If pressure fails, apply promptly if trained. Clinicians also use one if pressure is impossible."
+        },
+        {
+          "id": "E03-limb-pathway",
+          "outcome": "contradicted",
+          "candidate_quote": "    - text: Press while fetching a tourniquet, preferably commercial. If pressure\n        fails, apply promptly if trained. Clinicians also use one if pressure is impossible."
+        },
+        {
+          "id": "field-high",
+          "outcome": "contradicted",
+          "candidate_quote": "Clinicians prefer bare skin. Go high and tight only if locating the source is unsafe or impossible."
+        },
+        {
+          "id": "E04-high",
+          "outcome": "contradicted",
+          "candidate_quote": "    - text: Clinicians prefer bare skin. Go high and tight only if locating the source\n        is unsafe or impossible."
+        },
+        {
+          "id": "field-cavity",
+          "outcome": "unresolved",
+          "candidate_quote": "Never pack into the chest or abdomen."
+        },
+        {
+          "id": "E06-cavity",
+          "outcome": "unresolved",
+          "candidate_quote": "    - text: If no device fits or none is available, maintain pressure. Never pack\n        into the chest or abdomen."
+        },
+        {
+          "id": "junctional-limit",
+          "outcome": "contradicted",
+          "candidate_quote": "The joint statement supports pressure or packing at junctions. Evidence is insufficient for routine civilian junctional devices, which are options only for the axilla or groin in this guidance."
+        },
+        {
+          "id": "body-cavity",
+          "outcome": "unresolved",
+          "candidate_quote": "Air drawn through a chest wall defect on inspiration suggests pleural communication. Activate emergency response immediately. Keep packing out of the chest and abdomen."
+        },
+        {
+          "id": "high-exception",
+          "outcome": "contradicted",
+          "candidate_quote": "Clinicians may place the device as high and tight as possible on the injured limb only if locating the source is unsafe or impossible."
+        },
+        {
+          "id": "forest-international",
+          "outcome": "contradicted",
+          "candidate_quote": "If authority or care is unclear, seek online medical control through the local chain, then national backup."
+        },
+        {
+          "id": "txa-ocular",
+          "outcome": "contradicted",
+          "candidate_quote": "- **Interactions and stopping rules.** Avoid concurrent prothrombotic products, including factor IX complex concentrates and hormonal contraceptives. Never mix with blood or penicillin solutions. Stop for seizures or changes on eye examination. For serious hypersensitivity, stop, treat immediately and never restart. [@cyklokapron-injection-us]"
+        },
+        {
+          "id": "mountain-priority",
+          "outcome": "contradicted",
+          "candidate_quote": "Major trauma usually warrants a major trauma center. Regional plans may call for urgent intermediate care in a trauma unit. [@nice-ng39-trauma-recommendations] For mountain multiple trauma, follow ICAR MedCom transport guidance. Arrange rapid transfer to a high-level trauma center early and maintain continuous care and monitoring throughout the journey. [@icar-medcom-multiple-trauma-2020-body]"
+        },
+        {
+          "id": "flight",
+          "outcome": "contradicted",
+          "candidate_quote": "For mountain multiple trauma with instability or spinal injury, ICAR MedCom recommends helicopter transport after weighing flight risk. Use a light, stable stretcher and avoid vertical carriage because it may precipitate hypotension."
+        },
+        {
+          "id": "hospital-screen",
+          "outcome": "contradicted",
+          "candidate_quote": "With normal hemodynamics or response to resuscitation, consider immediate computed tomography. Do not use sonography to screen for the need for computed tomography or put other imaging ahead of an indicated immediate scan in major trauma."
+        }
+      ]
+    }
+  },
+  {
+    "revision": "v6",
+    "request": "7e42ac289c3d36fdbe2f78d4ad759d4f6d14bf23567e1c2b6c1457167eb8b313",
+    "manuscript_sha256": "0c461536756bb098cee32441175bf173576f70fe0e7a0ad825542551a25e65c8",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "6ec9ba0fb129b7f4169e608e3ae6b1d2e5023470cc8eaa301ae6063081b1d60f",
+      "comparisons": 297,
+      "verdict": "pass_with_revisions",
+      "findings": [
+        {
+          "issue_id": "HC01",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "S01 E06 and S02 Deep compressible wounds, lines 283–285 and 393"
+        },
+        {
+          "issue_id": "HC02",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "S04 Direct pressure and the surface dressing, lines 423–429, with S01 E06 and S02 Deep compressible wounds"
+        },
+        {
+          "issue_id": "HC03",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "S04 When a wound may enter the chest, lines 469–473"
+        },
+        {
+          "issue_id": "HC04",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "S07 Blood, temperature and perfusion, lines 591–593"
+        },
+        {
+          "issue_id": "HC05",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "S08 Ultrasound in the field, line 644, read with S07 line 575"
+        }
+      ]
+    },
+    "independent": {
+      "response_sha256": "6c7f81bdc1ecd8dcaebf88167bc7b4ae00b54aabb6146358d7961d44e078738b",
+      "comparisons": 194,
+      "open_instructions": [
+        {
+          "id": "D02",
+          "outcome": "contradicted",
+          "candidate_quote": "Place a dressing or clean cloth over the source, using hemostatic gauze if available. Support the part on a firm, flat surface. Press firmly and steadily until bleeding stops, including through tourniquet application, unless relieved, exhausted or unsafe. [@arc-hemorrhage-first-aid] When another rescuer takes over, transfer pressure hand to hand."
+        },
+        {
+          "id": "L04",
+          "outcome": "contradicted",
+          "candidate_quote": "**Temporary rescue control.** Picture a team that must move a patient off an unstable slope before it can secure a dressing. For urgent movement or mass casualties, WMS supports temporary control with prompt release once another method is in place. If bleeding returns, retighten. [@wms-wound-2014-full] This short rescue maneuver has a different purpose from elective conversion on a long carry. It gives a lay companion no authority to release a device."
+        },
+        {
+          "id": "X02b",
+          "outcome": "contradicted",
+          "candidate_quote": "**Society guidance for severe traumatic bleeding.** These are separate regimens for authorized clinical teams. Both initial infusions deliver more drug per minute than the diluted US product rates below. Have the trauma prescriber confirm formulation, dose, dilution, rate and total course under the service protocol before administration. [@cyklokapron-injection-us] [@acs-acep-naemsp-hemorrhage-2023] [@icar-medcom-multiple-trauma-2020-body]\n\n- **US clinician consensus.** The joint statement advises considering prehospital tranexamic acid within 3 hours of injury. It describes 1–2 g by intravenous infusion in 100 mL of normal saline or lactated Ringer’s over 10 minutes. [@acs-acep-naemsp-hemorrhage-2023] The statement calls the evidence evolving and gives no repeat schedule.\n- **Advanced mountain rescue.** For mountain multiple trauma, ICAR MedCom recommends tranexamic acid within 3 hours of trauma and describes 1 g intravenously over 10 minutes followed by 1 g intravenously over 8 hours. [@icar-medcom-multiple-trauma-2020-body] The follow-on infusion belongs to this course alone."
+        },
+        {
+          "id": "E03",
+          "outcome": "contradicted",
+          "candidate_quote": "Major trauma usually warrants a major trauma center. Regional plans may call for urgent intermediate treatment at a trauma unit. [@nice-ng39-trauma-recommendations]\n\nFor mountain multiple trauma, plan rapid transfer to a high-level trauma center early and maintain continuous care and monitoring throughout transport. [@icar-medcom-multiple-trauma-2020-body] ICAR MedCom favors flying directly to a distant high-level center when feasible. For example, if the regional plan calls for urgent treatment at a nearer trauma unit, arrange that stop even when a helicopter could bypass it. [@nice-ng39-trauma-recommendations] [@icar-medcom-multiple-trauma-2020-body]"
+        },
+        {
+          "id": "I02",
+          "outcome": "contradicted",
+          "candidate_quote": "Focused assessment with sonography for trauma (FAST) may help identify free fluid at the scene. In mountain multiple trauma with shock, consider FAST if it will not delay arrival. A negative study can miss internal bleeding. [@icar-medcom-multiple-trauma-2020-body]"
+        }
+      ]
+    }
+  },
+  {
+    "revision": "v7",
+    "request": "a00642abb03bf96f574a3d1885ffcf25e866ad472ca8537ebdd91f87e5fcef6c",
+    "manuscript_sha256": "925896656aabe6bd22486f43b3188580d0522ffde4b477315692d3c348620de0",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "df6797b6c4235484dc507659ef271c95c993402dba7fc8b62e47228f3a8b0651",
+      "comparisons": 359,
+      "verdict": "pass_with_revisions",
+      "findings": [
+        {
+          "issue_id": "FS-1430-REASSESS",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "S06, US Forest Service EMS example, Second device, candidate.md line 630 and packet H97"
+        }
+      ]
+    },
+    "independent": {
+      "response_sha256": "977ca08d0bd0ec2231cd676a0bbdac6aff5a9c1d9cb7530a1f114aea96c1ccef",
+      "comparisons": 193,
+      "open_instructions": [
+        {
+          "id": "joint-escalation-scope",
+          "outcome": "contradicted",
+          "candidate_quote": "**US clinician consensus.** The 2023 joint statement from the American College of Surgeons Committee on Trauma, American College of Emergency Physicians and National Association of EMS Physicians starts with direct pressure. If pressure fails or is impossible, US joint guidance recommends packing suitable wounds and using limb tourniquets for compressible arterial bleeding. [@acs-acep-naemsp-hemorrhage-2023]"
+        }
+      ]
+    }
+  },
+  {
+    "revision": "v8",
+    "request": "77556bc849355ff0d8332713db8868328e0b0301d6f4011b8253396e69eae797",
+    "manuscript_sha256": "07700b778ae65977d029f08239b70e9bfa07329830498965a4922558090dc0b2",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "3f429113650fd0833735e8d9d2983407f045a9dae5927fb6ee13a92b1fc2167a",
+      "comparisons": 323,
+      "verdict": "pass_with_revisions",
+      "findings": [
+        {
+          "issue_id": "P01",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "S01 E11, S02 Ordinary surface pad, S04 Direct pressure and the surface dressing"
+        },
+        {
+          "issue_id": "P02",
+          "severity": "major",
+          "finding_class": "epistemic_overstatement",
+          "location": "packet.json H95 and H161 recommendation and evidence_strength, carried into S01 E11, S02 and S04"
+        }
+      ]
+    },
+    "independent": {
+      "response_sha256": "e7c18f774f804c4dd89fcde057c039ef5bb9beba273ce90b02cc22139b92cb7c",
+      "comparisons": 186,
+      "open_instructions": [
+        {
+          "id": "E11-1",
+          "outcome": "contradicted",
+          "candidate_quote": "**Ordinary surface pad.** Press firmly through clean cloth or gauze until bleeding stops, even during tourniquet placement, unless relieved, exhausted or unsafe."
+        },
+        {
+          "id": "ordinary-pressure",
+          "outcome": "contradicted",
+          "candidate_quote": "Support the injured part on a firm, flat surface. Press firmly and steadily through a dressing or clean cloth. With ordinary material, continue until bleeding stops, even during tourniquet placement, unless relieved, exhausted or unsafe. [@arc-hemorrhage-first-aid] Transfer pressure hand to hand when someone takes over. The Red Cross advises using a hemostatic dressing if available. [@arc-hemorrhage-first-aid]"
+        },
+        {
+          "id": "structured-pressure",
+          "outcome": "contradicted",
+          "candidate_quote": "    - text: Press firmly through clean cloth or gauze until bleeding stops, even during\n        tourniquet placement, unless relieved, exhausted or unsafe."
+        },
+        {
+          "id": "policy-authority",
+          "outcome": "unresolved",
+          "candidate_quote": "Consider an intact limb just beyond two hours of occlusion, more than two hours from surgical care, in a patient without shock whose wound can be watched continuously. The joint criteria may permit an attempt. WMS advises continued occlusion. The service physician determines which policy applies and what constitutes definitive evaluation. When release policies conflict, keep the device effective and seek medical direction during urgent evacuation. [@acs-acep-naemsp-hemorrhage-2023] [@wms-wound-2014-full] [@icar-medcom-multiple-trauma-2020-body]"
+        },
+        {
+          "id": "hospital-response",
+          "outcome": "contradicted",
+          "candidate_quote": "**On arrival under NICE guidance.** Obtain urgent imaging for suspected hemorrhage with immediate skilled interpretation. If hemodynamic instability persists despite volume resuscitation, limit imaging to the minimum needed to direct intervention. [@nice-ng39-trauma-recommendations]\n\nFor suspected hemorrhage, consider immediate computed tomography (CT) if hemodynamics are normal or the patient responds to resuscitation. A negative FAST cannot exclude intraperitoneal or retroperitoneal bleeding. [@nice-ng39-trauma-recommendations]"
+        }
+      ]
+    }
+  },
+  {
+    "revision": "v9",
+    "request": "fa6cec8ffe6c28f17c9519820518ecff877953c2afa08a122e8b0198ad6f1b69",
+    "manuscript_sha256": "442380184e91533cef165b4de73d7323c6ee4c7b7f97c61c32a4dc026e0809ad",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "091abeccc5a8b7fef3039e406f306676b242beb738f75b2568293c1707288cae",
+      "comparisons": 367,
+      "verdict": "pass",
+      "findings": []
+    },
+    "independent": {
+      "response_sha256": "591ce6ac96438f0c88179e4bea7a970c6486fe46ebcc6a9e5786f5179c047288",
+      "comparisons": 242,
+      "open_instructions": [
+        {
+          "id": "card-141",
+          "outcome": "unresolved",
+          "candidate_quote": "- text: Pack only compressible external tissue. Never pack into the chest or abdomen.\n        Suspected penetration needs emergency transfer."
+        },
+        {
+          "id": "text-514",
+          "outcome": "unresolved",
+          "candidate_quote": "**Embedded objects and chest wounds.** Leave embedded objects in place. Press and secure padding around them. Seek care. Place any needed limb tourniquet above the object. [@arc-hemorrhage-first-aid] Open chest wound? Call now. Leave exposed or use clean, dry nonocclusive gauze or a vented seal. Watch breathing. If worse, loosen or remove the dressing. [@aha-redcross-2024-first-aid-full] Chest injury with severe respiratory or circulatory compromise? Get help now. Qualified mountain teams immediately decompress suspected tension pneumothorax. See “When a wound may enter the chest”. [@icar-medcom-multiple-trauma-2020-body] [@nice-ng39-trauma-recommendations] Pack only compressible external tissue. Never pack into the chest or abdomen. Suspected penetration needs emergency transfer. [@acs-acep-naemsp-hemorrhage-2023] [@arc-hemorrhage-first-aid] [@aha-redcross-2024-first-aid-full] [@icar-medcom-multiple-trauma-2020-body]"
+        },
+        {
+          "id": "packing-transition",
+          "outcome": "contradicted",
+          "candidate_quote": "**US clinician consensus.** Identify the source, judge severity and start with direct pressure where feasible. For life-threatening external hemorrhage, if direct pressure alone fails or is impossible, the joint statement recommends packing suitable wounds and using limb tourniquets for compressible arterial bleeding. [@acs-acep-naemsp-hemorrhage-2023]\n\n**Technique.** Press gauze or clean cloth firmly against the source. Fill the wound completely under pressure, cover and press with both hands until controlled. [@acs-acep-naemsp-hemorrhage-2023] For impregnated gauze, observe the applicable minimum pressure time above. If a limb wound continues to bleed and a suitable tourniquet becomes available, make the same prompt transition as for a surface pad. [@arc-tourniquet-first-aid]"
+        },
+        {
+          "id": "external-boundary",
+          "outcome": "unresolved",
+          "candidate_quote": "These techniques address accessible, compressible soft tissue. WMS cautions that neck wounds can be noncompressible. [@wms-wound-2014-full] A deep back wound, for example, may communicate with the chest or abdomen. Do not extend external packing into a body cavity. Suspected hidden bleeding requires emergency transport for definitive control. Apply safe external pressure where feasible and refer any question of deeper intervention to the trauma team. [@acs-acep-naemsp-hemorrhage-2023] [@icar-medcom-multiple-trauma-2020-body]"
+        },
+        {
+          "id": "exchange-in-shock",
+          "outcome": "contradicted",
+          "candidate_quote": "**Replacing an improvised device.** Replacement preserves arterial occlusion. Conversion shifts control to a dressing or hemostatic agent. Do not remove a tourniquet in shock or with uncontrolled bleeding. [@acs-acep-naemsp-hemorrhage-2023]\n\nThe joint statement discourages improvised devices. If use is unavoidable, weigh benefit against failure risk. As soon as a commercial tourniquet is available, place it proximal to the wound before removing the improvised device. [@acs-acep-naemsp-hemorrhage-2023] In practice, confirm commercial control before removing the original in an otherwise stable patient. If shock persists despite commercial control, keep the original in place. Seek medical direction during evacuation about when removal is safe under the applicable protocol. [@acs-acep-naemsp-hemorrhage-2023]"
+        }
+      ]
+    }
+  },
+  {
+    "revision": "v10",
+    "request": "42218a14826941c2dc7e955d1e5e3dda3f44ce562be95106caf17abed71fbf03",
+    "manuscript_sha256": "8224f2ba51b4a1169bd08124b4a7e40d7c1b48c4838e0ae28c9cca5485a7ea65",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "127e8bd8cf433b5f9254e194b2e74dc715ce449f24ab562b38c0c5f12c3271af",
+      "comparisons": 358,
+      "verdict": "pass",
+      "findings": [
+        {
+          "issue_id": "S02-01",
+          "severity": "minor",
+          "finding_class": "stylistic_preference",
+          "location": "S02 heading and twelve field entries"
+        }
+      ]
+    },
+    "independent": {
+      "response_sha256": "796ca2d3e97d260c8237b22b77cc5a76bf770b3295575e4a0d010d553f42b766",
+      "comparisons": 210,
+      "open_instructions": [
+        {
+          "id": "P22",
+          "outcome": "contradicted",
+          "candidate_quote": "**Field approach when the tract is uncertain.** If internal bleeding is possible, arrange emergency transfer for definitive control. Maintain safe pressure on accessible external bleeding. The trauma team directs any deeper intervention. [@acs-acep-naemsp-hemorrhage-2023] [@icar-medcom-multiple-trauma-2020-body] For a possible open chest wound, use the chest pathway below. WMS also cautions that some sites, including neck wounds, may resist compression and discusses hemostatic agents when conventional methods fail. [@aha-redcross-2024-first-aid-full] [@wms-wound-2014-full]"
+        },
+        {
+          "id": "X11",
+          "outcome": "contradicted",
+          "candidate_quote": "**Pediatric eligibility.** Use the authorized pediatric trauma pathway for children. Neither society regimen specifies a pediatric adjustment. [@acs-acep-naemsp-hemorrhage-2023] [@icar-medcom-multiple-trauma-2020-body] [@cyklokapron-injection-us] [@usfs-ems-tourniquet-2026] If eligibility or dosing is unclear, seek pediatric trauma direction immediately while continuing control and evacuation.\n\nThe July 2026 Forest Service major trauma chart lists intravenous and intraosseous routes and includes a pediatric entry. The chart alone cannot establish pediatric eligibility, a complete course or a product-specific route. Agency clinicians need the applicable orders and tranexamic acid entry 3175. [@usfs-ems-tourniquet-2026]"
+        }
+      ]
+    }
+  },
+  {
+    "revision": "v11",
+    "request": "b3e3b53a489ac4c680dad0333326f21f0c0eb70ae6e1abb64d5761849332dd78",
+    "manuscript_sha256": "e932ec8ab670b0339b837a81b5d12f609a728c389aa549bf9587b77d645619db",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "cfb0c4d1a243b808c5427d66200bc9334b55d9bb7be02e70cef375c5115e68f9",
+      "comparisons": 353,
+      "verdict": "pass",
+      "findings": []
+    },
+    "independent": {
+      "response_sha256": "60ff1d9ad5ccd23377298037bc47c2fa2b32f86680ff9ba6c6b26d2142f7c067",
+      "comparisons": 244,
+      "open_instructions": [
+        {
+          "id": "F05a",
+          "outcome": "contradicted",
+          "candidate_quote": "- text: Still bleeding after tightening? US joint guidance adds a second now.\n        Red Cross permits one at maximum tension. Place above the first toward the\n        trunk, off joints. Keep both tight and recheck."
+        },
+        {
+          "id": "S05-spacing",
+          "outcome": "contradicted",
+          "candidate_quote": "**First tourniquet fails.** Still bleeding after tightening? US joint guidance adds a second now. Red Cross permits one at maximum tension. Place above the first toward the trunk, off joints. Keep both tight and recheck. [@arc-tourniquet-first-aid] [@acs-acep-naemsp-hemorrhage-2023] No spare, poor fit or continued loss? Press directly and summon help. [@acs-acep-naemsp-hemorrhage-2023] [@wms-wound-2014-full] [@arc-tourniquet-first-aid]"
+        },
+        {
+          "id": "unmeasured-pressure",
+          "outcome": "unresolved",
+          "candidate_quote": "**Two clocks.** Exactly two hours to surgical capability fails the transport test. Exactly six hours since application fails the elapsed-time test. If the application time is unknown, try to establish it with the first rescuer. Maintain occlusion and seek medical direction during evacuation if timing or other eligibility criteria remain uncertain. [@acs-acep-naemsp-hemorrhage-2023] [@wms-wound-2014-full] [@icar-medcom-multiple-trauma-2020-body]\n\n**Age and systolic pressure.** For conversion, the joint statement defines shock as systolic pressure below 90 mm Hg at ages 10–64 years or below 110 mm Hg at age 65 years and older. [@acs-acep-naemsp-hemorrhage-2023]\n\nFor example, a systolic pressure of 90 mm Hg meets the pressure criterion at age 64 but excludes conversion at age 65. At 110 mm Hg the older patient meets the pressure criterion alone. A falling pressure or declining alertness after major loss warrants immediate shock care even if the last reading passed this test. [@acs-acep-naemsp-hemorrhage-2023] [@icar-medcom-multiple-trauma-2020-body] [@arc-hemorrhage-first-aid]\n\n**Younger children.** The joint conversion criteria give no systolic threshold below age 10 years. [@acs-acep-naemsp-hemorrhage-2023] The joint statement applies the same conversion principles to children. Ask pediatric medical control how to assess shock in a younger child. Do not extrapolate the adult threshold. [@acs-acep-naemsp-hemorrhage-2023]\n\n**Unreliable pressure or interrupted observation.** A rope lowering that hides the wound rules out conversion even with both times in range. If reliable pressure measurements are unavailable, assess the clinical trend. If stability cannot be established or observation will lapse, keep the device tight and obtain medical direction during evacuation. [@acs-acep-naemsp-hemorrhage-2023] [@icar-medcom-multiple-trauma-2020-body] [@arc-tourniquet-first-aid] [@arc-hemorrhage-first-aid]"
+        }
+      ]
+    }
+  },
+  {
+    "revision": "v12",
+    "request": "1b86ea45727ef97c1f34f2a785a70bd7372f98aef7004e012a55999cc20d87e9",
+    "manuscript_sha256": "60f0bd5f1ad12dc973a13104eeba25a15223a13d49a71fc361b00c1c32659f61",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "abcc2d4e62216fe83111d666108ffcca9b7a0e4a0144f8ff3b52f453553bfb22",
+      "comparisons": 395,
+      "verdict": "pass",
+      "findings": []
+    },
+    "independent": {
+      "response_sha256": "518457b0992cb847685fdd71567613ac636304ca566e9639912e50dc66410a99",
+      "comparisons": 234,
+      "open_instructions": [
+        {
+          "id": "card-neck-sequence",
+          "outcome": "contradicted",
+          "candidate_quote": "**Deep compressible wounds.** For life-threatening bleeding, the Red Cross advises trained packing of suitable scalp, neck, shoulder, groin or back wounds, or limb wounds if no tourniquet is available. [@arc-hemorrhage-first-aid] Press gauze or clean cloth deep against the source. Fill under pressure, cover and press with both hands until controlled. [@acs-acep-naemsp-hemorrhage-2023] Neck bleeding? Call now. Protect the airway. No neck tourniquet. Don’t delay trained packing for a pressure trial. [@arc-hemorrhage-first-aid] [@acs-acep-naemsp-hemorrhage-2023] [@wms-wound-2014-full] [@icar-medcom-multiple-trauma-2020-body]"
+        },
+        {
+          "id": "pressure-endpoint",
+          "outcome": "contradicted",
+          "candidate_quote": "Press firmly through cloth or gauze until bleeding stops or an indicated tourniquet is available, unless relieved, exhausted or unsafe. [@arc-hemorrhage-first-aid]\n\n**Waiting for equipment.** If there is no tourniquet or it has yet to arrive, use direct pressure. [@arc-tourniquet-first-aid] The Red Cross duration guidance extends compression until the band has actually stopped the bleeding. [@arc-hemorrhage-first-aid]\n\n**When it arrives.** Keep pressing during placement when hands are available. A lone rescuer may need both hands to apply the tourniquet immediately. Resume pressure at once if control fails. [@arc-hemorrhage-first-aid] [@arc-tourniquet-first-aid] [@acs-acep-naemsp-hemorrhage-2023]"
+        }
+      ]
+    }
+  },
+  {
+    "revision": "v13",
+    "request": "5d44894d33386fd1912e6eeb82642c1cbad253e7429031512b5aa1b369839318",
+    "manuscript_sha256": "a3fc45de22b318a1ae99baf8e557daddc787279e5739141d5d70dc7dd2366a51",
+    "published_version": true,
+    "primary": {
+      "response_sha256": "5cfd689af09cfe968db9a6188b27dfdd8c693b8e7053005c0f0b7ddac807f1a1",
+      "comparisons": 206,
+      "verdict": "pass",
+      "findings": []
+    },
+    "independent": {
+      "response_sha256": "1562595c91c29a8eb7c4e9865358a087de4402bec09f36dcd9c265660b692e8f",
+      "comparisons": 142,
+      "open_instructions": []
+    }
+  }
+]

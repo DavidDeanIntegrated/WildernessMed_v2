@@ -1,0 +1,21 @@
+{
+  "cost_usd": 0,
+  "criteria_evaluation": null,
+  "critical_errors": [],
+  "deterministic_overrides": [],
+  "guideline_currency_verified": true,
+  "issues": [],
+  "major_errors": [],
+  "minor_errors": [],
+  "model": "session reviewer",
+  "numeric_claims_verified": true,
+  "provider": "codex-session",
+  "publication_allowed": false,
+  "references_verified": true,
+  "request": "5d44894d33386fd1912e6eeb82642c1cbad253e7429031512b5aa1b369839318",
+  "response_sha256": "5cfd689af09cfe968db9a6188b27dfdd8c693b8e7053005c0f0b7ddac807f1a1",
+  "reviewer": "Codex-whole_h-5d44894d3338",
+  "topic_id": "trauma-hemorrhage",
+  "verdict": "pass",
+  "verification_matrix": null
+}

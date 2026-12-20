@@ -598,6 +598,160 @@
     "whole_chapter_comparisons": 30,
     "independent_comparisons": 37
   },
+  "id-tickborne": {
+    "status": "needs_physician_review",
+    "manuscript_sha256": "685a38afca97255ca8c302ed94681889ac57947bf7d7a06c8b7046efcaa0a76f",
+    "request": "70f571c6b044d403b074997a232e5fe7d0a000f114776326e615009a5f31b0d7",
+    "reading": "ec5500890a183471419ba6d6609a10d545b52935818bec8cb8a3fb08b7f27e2b",
+    "packet_sha256": "e08e8e5e19074e184951a78c6a7076f3e4ebfd381f4d4e2aea30b4c38306352a",
+    "comparisons_sha256": "3fc9e8a1452b64f0b82e712405723a6b568bf5b2aed6e9a1bb1a26f1cd04ea9d",
+    "eligibility_sha256": "ddc5b3b637f06c3c38215081a831da54e67bac0598932b0dd3b3b74184b6c78c",
+    "whole_chapter_comparisons": 383,
+    "independent_comparisons": 107,
+    "workflow": "codex-clinical-review-v3",
+    "physician_questions": [
+      {
+        "question": "Which destination best balances stabilization and specialty access without a source bypass rule?",
+        "decision_owner": "Transport clinician and medical control",
+        "interim_action_quote": "Without routing guidance, weigh stability, time to care and available facilities as evacuation continues."
+      },
+      {
+        "question": "How much woodland exposure can be avoided when a partial series gives uncertain protection?",
+        "decision_owner": "Travel clinician",
+        "interim_action_quote": "If the traveler cannot complete TICOVAC in time, we review the dose history with the travel clinician, continue bite and food precautions and discuss reducing woodland exposure."
+      },
+      {
+        "question": "How should local endemicity and identification uncertainty affect prophylaxis where the figure and graded texts differ?",
+        "decision_owner": "Prescriber and traveler",
+        "interim_action_quote": "When the paths differ, the prescriber and traveler should weigh local risk, uncertainty and drug safety before the window closes. Monitor after either decision."
+      },
+      {
+        "question": "Can an alternative pediatric beta-lactam dose be verified despite absent weight units?",
+        "decision_owner": "Pediatric infectious diseases and pharmacy",
+        "interim_action_quote": "Continue evacuation for IV care while seeking advice or if contact fails."
+      },
+      {
+        "question": "Should mild residual swelling be observed or retreated in the absence of comparative guidance?",
+        "decision_owner": "Treating clinician and patient",
+        "interim_action_quote": "Review adherence, alternative diagnoses, duration of arthritis before treatment, patient preferences and cost."
+      },
+      {
+        "question": "Which formulation or rounding is appropriate when mild label dosing omits equality?",
+        "decision_owner": "Pediatric prescriber and pharmacy",
+        "interim_action_quote": "If no safe dose can be established, escalate transport for treatment while seeking advice."
+      },
+      {
+        "question": "Does an under-eight child without suspected Lyme merit the shorter MMWR option?",
+        "decision_owner": "Treating pediatric prescriber",
+        "interim_action_quote": "Continue treatment while the prescriber assesses Lyme risk and any shorter course."
+      },
+      {
+        "question": "Which regimen is appropriate when duncani efficacy data are absent?",
+        "decision_owner": "Treating physician and infectious diseases",
+        "interim_action_quote": "If contact fails and suitable therapy is uncertain, transfer promptly while arranging species identification."
+      },
+      {
+        "question": "How should treatment be formulated at five kilograms without a CDC infant dose?",
+        "decision_owner": "Pediatric infectious diseases and pharmacist",
+        "interim_action_quote": "For infants we begin hospital transfer while seeking advice."
+      },
+      {
+        "question": "When is oral transition appropriate with residual parasitemia given differing criteria?",
+        "decision_owner": "Hospital physician and infectious diseases",
+        "interim_action_quote": "With residual parasitemia despite clinical improvement, the hospital team should review the trajectory and oral tolerance before switching."
+      },
+      {
+        "question": "How long should treatment continue after early clearance on rituximab given observational data?",
+        "decision_owner": "Infectious diseases specialist",
+        "interim_action_quote": "For example, we plan prolonged therapy with infectious diseases for a profoundly immunosuppressed patient on rituximab even if the initial illness was mild and smears cleared in the first week."
+      },
+      {
+        "decision_owner": "Transport clinician and medical control",
+        "interim_action_quote": "The transport clinician uses service protocols and medical control when available to choose a stabilizing stop or direct specialty transfer. We stabilize during evacuation and alert the team to the level of care needed. [@wms-tick-2021-full] [@cdc-rickettsial-mmwr-2016] [@idsa-aan-acr-lyme-full-web] [@idsa-babesiosis-2020-web] Without routing guidance, weigh stability, time to care and available facilities as evacuation continues.",
+        "question": "Which facility can safely receive this patient first?"
+      },
+      {
+        "decision_owner": "Travel clinician with traveler",
+        "interim_action_quote": "Two weeks after the first dose, a 16-year-old can receive the second dose. A 15-year-old must wait until at least a month has elapsed. Neither has completed the series after two doses. If the traveler cannot complete TICOVAC in time, we review the dose history with the travel clinician, continue bite and food precautions and discuss reducing woodland exposure. [@cdc-yellow-book-tbe] [@ticovac-us-label] Protection at departure after a partial series is uncertain.",
+        "question": "What residual exposure is acceptable after partial vaccination?"
+      },
+      {
+        "decision_owner": "Prescriber and traveler",
+        "interim_action_quote": "The figure gives no pediatric ceiling, age cutoff or deadline after removal. Check the dosing window in the graded text. When the paths differ, the prescriber and traveler should weigh local risk, uncertainty and drug safety before the window closes. Monitor after either decision. [@idsa-aan-acr-lyme-full-web] [@wms-tick-2021-full] [@wms-tick-2021-figure6]",
+        "question": "Which path fits local prevalence and identification confidence?"
+      },
+      {
+        "decision_owner": "Prescriber",
+        "interim_action_quote": "In the studies the societies reviewed, 5-day azithromycin courses typically included 6 doses, with 2 doses on the first day. [@idsa-aan-acr-lyme-full-web] A prescriber choosing a shorter course should verify its schedule before the first dose. Do not assume that five once-daily doses are equivalent or that every short course requires a loading dose. If a short schedule cannot be verified, use the US-preferred course above when appropriate. [@idsa-lyme-2020-full-pdf]",
+        "question": "What schedule supports a shorter course?"
+      },
+      {
+        "decision_owner": "Hospital physician",
+        "interim_action_quote": "**Monitoring and oral completion.** Continue ECG monitoring until AV conduction substantially improves. In hospital the joint guideline suggests initial IV ceftriaxone and oral completion after clinical improvement, for 14–21 days total. It recommends temporary pacing for symptomatic bradycardia refractory to medical therapy. [@idsa-aan-acr-lyme-clinician-summary] [@idsa-aan-acr-lyme-full-web] The societies suggest oral therapy for outpatients. Their recommendations on route and total duration are weak and based on very low-quality evidence. [@idsa-aan-acr-lyme-full-web]",
+        "question": "When does conduction recovery permit oral completion?"
+      },
+      {
+        "decision_owner": "Facial palsy prescriber",
+        "interim_action_quote": "**Isolated peripheral palsy with uncertain Lyme disease.** For acute peripheral facial palsy at age 16 or older without other objective clinical or serologic evidence of Lyme disease, the joint guideline calls for corticosteroids immediately, within 72 hours of onset, under facial palsy prescribing guidance. [@idsa-aan-acr-lyme-full-web] The on-scene or remote prescriber assesses for Bell’s palsy, checks contraindications and directs the drug, dose, route and course. Pending serology or a reactive screen alone should not delay treatment. [@idsa-aan-acr-lyme-full-web]",
+        "question": "Which facial palsy steroid regimen is appropriate in the eligible patient?"
+      },
+      {
+        "decision_owner": "Pediatric infectious diseases and pharmacy",
+        "interim_action_quote": "- **Child who can swallow.** The WMS pediatric palsy rows print fixed daily amounts for both beta-lactams, unlike the weight-based entries for localized disease. We would avoid using those fixed amounts or inferring a missing weight denominator. [@wms-tick-2021-full] [@idsa-lyme-2020-full-pdf] Seek pediatric infectious diseases and pharmacy advice to verify any alternative drug, dose and formulation. Continue evacuation for IV care while seeking advice or if contact fails. [@idsa-aan-acr-lyme-full-web] [@wms-tick-2021-figure6]",
+        "question": "Can a weight-based pediatric alternative be verified?"
+      },
+      {
+        "decision_owner": "Treating clinician and patient",
+        "interim_action_quote": "**Reassess the joint after oral treatment.** Review adherence, alternative diagnoses, duration of arthritis before treatment, patient preferences and cost. Swelling can take weeks to subside. For mild residual swelling after the first oral course, the societies make no recommendation between observation and retreatment. Another oral course of up to 1 month may be reasonable, especially with modest synovial proliferation relative to swelling or a preference to repeat oral therapy before trying IV treatment. [@idsa-aan-acr-lyme-full-web] [@idsa-aan-acr-lyme-clinician-summary] [@idsa-lyme-2020-full-pdf]",
+        "question": "Observe or repeat oral therapy?"
+      },
+      {
+        "decision_owner": "Pediatric prescriber under service protocol",
+        "interim_action_quote": "**A child who cannot retain an oral dose.** For example, in severe RMSF at 45 kg we would use 100 mg by IV infusion twice daily if oral therapy is inappropriate and the service can verify and deliver the regimen. [@cdc-rmsf-pocket-card] [@cdc-rickettsial-mmwr-2016] [@doxycycline-injection-us] If the service lacks a verified regimen or infusion capability, summon equipped transport immediately, support vital functions and continue evacuation. [@cdc-rickettsial-mmwr-2016] [@wms-tick-2021-full]",
+        "question": "Can this team deliver the inferred pediatric IV regimen?"
+      },
+      {
+        "decision_owner": "Pediatric prescriber",
+        "interim_action_quote": "In the field, we treat immediately if a prescriber can establish and deliver a safe dose. Use service guidance and seek pharmacy or medical advice in parallel. If the dose or route is uncertain, request equipped transport and expedite hospital care. [@cdc-rickettsial-mmwr-2016] [@wms-tick-2021-full] If RMSF is possible, give its first dose without delay. Meet each infection’s duration. Lyme may need longer or separate therapy. [@cdc-rmsf-pocket-card] [@cdc-rickettsial-mmwr-2016] [@cdc-anaplasmosis-care] [@idsa-lyme-2020-full-pdf]",
+        "question": "Is this interval verified locally for a child at or above 45 kg?"
+      },
+      {
+        "decision_owner": "Prescriber with pharmacy",
+        "interim_action_quote": "Neither capsule strength on this label supplies exactly 99 mg. The prescriber checks the age warning and decides whether a different formulation or a rounded dose is appropriate, using service or pharmacy guidance as available. If no safe dose can be established, escalate transport for treatment while seeking advice. [@doxycycline-hyclate-capsules-us-label] [@cdc-rickettsial-mmwr-2016]",
+        "question": "Which formulation or rounding is safe?"
+      },
+      {
+        "decision_owner": "Pediatric prescriber and pharmacy",
+        "interim_action_quote": "For milder ehrlichiosis in children >8 years and >45 kg we give oral doxycycline 100 mg without delay if suitable. Verify further doses by protocol or with pharmacy. [@doxycycline-hyclate-capsules-us-label] [@cdc-rickettsial-mmwr-2016] [@wms-tick-2021-full] [@cdc-ehrlichiosis-care] This applies the usual first dose on the capsule label.",
+        "question": "Which maintenance dose applies above 45 kg for ehrlichiosis?"
+      },
+      {
+        "decision_owner": "Prescriber",
+        "interim_action_quote": "We start with the disease-specific CDC duration. Continue treatment while the prescriber assesses Lyme risk and any shorter course. [@cdc-anaplasmosis-care] [@cdc-rickettsial-mmwr-2016] Match Lyme treatment to the manifestation. A child with Lyme facial palsy needs a neurologic regimen even if the fever resolves early. [@cdc-anaplasmosis-care] [@idsa-lyme-2020-full-pdf]",
+        "question": "Is Lyme sufficiently unlikely to shorten treatment in a child under eight?"
+      },
+      {
+        "decision_owner": "Infectious diseases clinician",
+        "interim_action_quote": "When we suspect another species, we seek immediate infectious diseases advice on the combination and route. If contact fails and suitable therapy is uncertain, transfer promptly while arranging species identification. [@cdc-babesiosis-overview] [@idsa-babesiosis-2020-web] [@wms-tick-2021-full] Start emergency transfer for severe findings without waiting for advice or species confirmation.",
+        "question": "Which combination fits suspected duncani?"
+      },
+      {
+        "decision_owner": "Pediatric infectious diseases and pharmacy",
+        "interim_action_quote": "For suspected symptomatic babesiosis in children, we involve pediatric infectious diseases and pharmacy promptly to select the combination, verify doses and check formulations. Do not scale the adult doses to a child. [@cdc-babesiosis-care] [@idsa-babesiosis-2020-web] For infants we begin hospital transfer while seeking advice. In premature infants, alert pharmacy to the risk of fatal gasping syndrome from benzyl alcohol in injectable clindamycin and verify the formulation. [@cdc-babesiosis-care] [@cdc-babesiosis-overview]",
+        "question": "Which pediatric doses and formulation are appropriate?"
+      },
+      {
+        "decision_owner": "Hospital physician and infectious diseases",
+        "interim_action_quote": "With residual parasitemia despite clinical improvement, the hospital team should review the trajectory and oral tolerance before switching. Both hospital regimens have an oral component. If oral delivery fails or a drug is unavailable, support circulation and organ function while the hospital physician and infectious diseases select feasible combination therapy immediately. For adult alternative doses see CDC’s “Hospitalized patients with acute severe disease” table. [@cdc-babesiosis-care]",
+        "question": "When is oral completion feasible if parasitemia persists?"
+      },
+      {
+        "decision_owner": "Infectious diseases clinician",
+        "interim_action_quote": "For example, we plan prolonged therapy with infectious diseases for a profoundly immunosuppressed patient on rituximab even if the initial illness was mild and smears cleared in the first week. [@idsa-babesiosis-2020-web] [@cdc-babesiosis-care] Conversely, if smears clear late, extend therapy to allow the final smear-negative interval. [@idsa-babesiosis-2020-web]",
+        "question": "How long should this individual continue after late clearance?"
+      }
+    ]
+  },
   "id-travel-prep": {
     "status": "needs_physician_review",
     "manuscript_sha256": "f595e1a0904f2d520cc15ee3fcd1a28e4cb32e3e6de492c6762f8ed1305570cb",
@@ -2094,6 +2248,190 @@
       "knowledge/published/trauma-head/verification-binding.json": "b2e68d9f4dce78358e5858f97e6bda859ca1dd20b11204169935ee242767a193",
       "knowledge/published/trauma-head/verification.json": "dcd575599261bfefad3e82d8782668222b8019bebe4cbdb66f14fa722683313e"
     }
+  },
+  "trauma-hemorrhage": {
+    "status": "needs_physician_review",
+    "manuscript_sha256": "a3fc45de22b318a1ae99baf8e557daddc787279e5739141d5d70dc7dd2366a51",
+    "request": "5d44894d33386fd1912e6eeb82642c1cbad253e7429031512b5aa1b369839318",
+    "reading": "e3a633f52db2bd1a93be511651f46b07eb28a407afb7d7d7a1109c512075eef1",
+    "packet_sha256": "ded14efca37a964e42e08532a66e029dab9f0a7836c6a9236524bb57131f712a",
+    "comparisons_sha256": "dd64c07c4429899677a92244b4a02c57cc2c995118104d69404f5c4e86791367",
+    "eligibility_sha256": "c35012d5bfbd70ff3176bbc72523a5f805033e1bb916ce22b07ad1545722aadd",
+    "whole_chapter_comparisons": 206,
+    "independent_comparisons": 142,
+    "workflow": "codex-clinical-review-v3",
+    "physician_questions": [
+      {
+        "question": "Which minimum hold governs when product and service directions conflict?",
+        "decision_owner": "Service medical director",
+        "interim_action_quote": "These are minimum holds. If the wound is still bleeding, continue compression as feasible and escalate. When product instructions and service procedures conflict or are unavailable, ask medical control which hold applies while maintaining pressure and evacuating."
+      },
+      {
+        "question": "Which external neck wounds permit focal pressure versus immediate trained packing?",
+        "decision_owner": "Rescue medical director",
+        "interim_action_quote": "**Field application.** Activate emergency evacuation immediately. Never put a tourniquet around the neck. A trained rescuer following WMS can place hemostatic gauze directly against an accessible external source and maintain pressure on it for the WMS minimum described above. Without an agent, a trained rescuer can use plain gauze or clean cloth under the joint packing technique."
+      },
+      {
+        "question": "Does the removal warning include redundant improvised bands in persistent shock with maintained commercial occlusion?",
+        "decision_owner": "EMS medical director",
+        "interim_action_quote": "**While seeking direction.** Secure commercial control as soon as possible for an indicated improvised band. If shock or uncontrolled bleeding persists, preserve occlusion and resolve removal immediately through orders or medical control."
+      },
+      {
+        "question": "What assessment can establish conversion eligibility if no reliable systolic reading is available?",
+        "decision_owner": "Transport medical control physician",
+        "interim_action_quote": "**When the cuff fails.** In that older patient, follow changes in alertness, pulse and skin to detect worsening perfusion. No reliable systolic reading? Even a reassuring clinical trend leaves US joint conversion eligibility unverified. Keep the band tight. Monitor during transport while seeking medical direction now."
+      },
+      {
+        "question": "How should shock be excluded for conversion below age ten?",
+        "decision_owner": "Pediatric medical control physician",
+        "interim_action_quote": "**Younger children.** The joint conversion criteria give no systolic threshold below age 10 years."
+      },
+      {
+        "question": "Can remote definitive assessment satisfy WMS after two hours when joint criteria otherwise permit conversion?",
+        "decision_owner": "Rescue service medical director",
+        "interim_action_quote": "**Applying these recommendations.** Follow applicable orders. If they leave release uncertain, maintain effective occlusion and consult medical control during urgent evacuation. WMS leaves open whether remote assessment qualifies as definitive evaluation."
+      },
+      {
+        "question": "Does step four require duplicating an effective inherited device absent continued bleeding?",
+        "decision_owner": "Forest Service medical advisor",
+        "interim_action_quote": "Maintain control and urgent transport. Follow explicit agency orders. If they leave duplication unresolved, ask online medical control immediately whether to add another band. If unreachable, follow section 0020 below."
+      },
+      {
+        "question": "What degree of partial control permits a balanced fluid bolus?",
+        "decision_owner": "Resuscitation physician",
+        "interim_action_quote": "In practice, reassess bleeding, alertness, pulse and response after each bolus, including blood pressure when available. The resuscitation clinician directs fluid choice, volume and repetition under the service protocol."
+      },
+      {
+        "question": "How should cerebral perfusion and ongoing blood loss be balanced in combined injury?",
+        "decision_owner": "Trauma physician",
+        "interim_action_quote": "**When brain injury coexists.** Reduced pressure can aggravate cerebral ischemia. ICAR MedCom describes the conflict between the two goals as unstudied in adults. Maintain oxygenation, protect cerebral perfusion and expedite rescue while the trauma physician directs resuscitation for the combined injuries. Children also need timely hemodynamic support."
+      },
+      {
+        "question": "How should the exact three-hour boundary and an infusion crossing it be handled?",
+        "decision_owner": "Trauma prescriber",
+        "interim_action_quote": "If orders leave a dose in doubt, withhold that dose and contact the trauma prescriber immediately. Involve pharmacy for preparation or dosing questions. Maintain bleeding control and evacuation even if contact fails."
+      },
+      {
+        "question": "Is the available formulation authorized for the agency IO route and faster trauma rate?",
+        "decision_owner": "Trauma prescriber with pharmacist",
+        "interim_action_quote": "If the only access is intraosseous and the order covers intravenous use alone, do not change routes on your own. Request immediate prescriber direction and pharmacy support for the available product while continuing rescue."
+      },
+      {
+        "question": "Does any authorized pediatric regimen reconcile section 2300 with the under-fifteen exclusion in 3175?",
+        "decision_owner": "Forest Service National EMS Medical Director",
+        "interim_action_quote": "**Field decision for a child.** A dose line does not settle eligibility. Unless authorized agency direction resolves the conflict, withhold the disputed dose and contact online medical control immediately for a pediatric trauma decision. Continue bleeding control, shock care and evacuation."
+      },
+      {
+        "decision_owner": "EMS medical director",
+        "interim_action_quote": "**Tourniquet safety and conversion.** First aiders leave bands tight. Never loosen for pain or routine checks. Clinicians unsure about exchange or release should maintain control and seek direction now. See “A long carry”. [@arc-tourniquet-first-aid] [@acs-acep-naemsp-hemorrhage-2023] [@wms-wound-2014-full] [@icar-medcom-multiple-trauma-2020-body] No reliable systolic reading? Even a reassuring clinical trend leaves US joint conversion eligibility unverified. Keep the band tight. Monitor during transport while seeking medical direction now. [@acs-acep-naemsp-hemorrhage-2023] [@icar-medcom-multiple-trauma-2020-body]",
+        "question": "How should eligibility be assessed when pressure cannot be measured?"
+      },
+      {
+        "decision_owner": "Service medical control",
+        "interim_action_quote": "These are minimum holds. If the wound is still bleeding, continue compression as feasible and escalate. When product instructions and service procedures conflict or are unavailable, ask medical control which hold applies while maintaining pressure and evacuating. [@acs-acep-naemsp-hemorrhage-2023] [@wms-wound-2014-full]",
+        "question": "Which product hold applies when manufacturer and service directions differ?"
+      },
+      {
+        "decision_owner": "Receiving trauma team",
+        "interim_action_quote": "**When the tract is uncertain.** If internal bleeding is possible, arrange emergency transfer for definitive control. Maintain safe pressure on accessible external bleeding. The trauma team directs any deeper intervention. [@acs-acep-naemsp-hemorrhage-2023] [@icar-medcom-multiple-trauma-2020-body] For a possible open chest wound, use the chest pathway below. [@aha-redcross-2024-first-aid-full]",
+        "question": "What deeper intervention is appropriate for an uncertain tract?"
+      },
+      {
+        "decision_owner": "Specialist rescue physician",
+        "interim_action_quote": "Plan for a long carry before reaching these limits. The specialist team needs the device instructions and service protocol to decide eligibility and arrange alternative control. The stated durations give no release procedure. Maintain feasible external control and expedite transfer while arranging specialist care. [@acs-acep-naemsp-hemorrhage-2023] [@icar-medcom-multiple-trauma-2020-body]",
+        "question": "How should alternative control be arranged before the device limit?"
+      },
+      {
+        "decision_owner": "EMS medical control",
+        "interim_action_quote": "When the original indication is doubtful, the usual conversion criteria may not fit. Maintain control and obtain immediate medical direction during transport if orders leave removal unclear. [@acs-acep-naemsp-hemorrhage-2023]",
+        "question": "How should a device never indicated be removed safely?"
+      },
+      {
+        "decision_owner": "EMS medical control",
+        "interim_action_quote": "**While seeking direction.** Secure commercial control as soon as possible for an indicated improvised band. If shock or uncontrolled bleeding persists, preserve occlusion and resolve removal immediately through orders or medical control. [@acs-acep-naemsp-hemorrhage-2023]",
+        "question": "Does the shock warning include removing a redundant band after effective commercial exchange?"
+      },
+      {
+        "decision_owner": "EMS medical control",
+        "interim_action_quote": "**When the cuff fails.** In that older patient, follow changes in alertness, pulse and skin to detect worsening perfusion. No reliable systolic reading? Even a reassuring clinical trend leaves US joint conversion eligibility unverified. Keep the band tight. Monitor during transport while seeking medical direction now. [@acs-acep-naemsp-hemorrhage-2023] [@icar-medcom-multiple-trauma-2020-body]",
+        "question": "What assessment is acceptable if the cuff fails?"
+      },
+      {
+        "decision_owner": "Pediatric medical control",
+        "interim_action_quote": "**Younger children.** The joint conversion criteria give no systolic threshold below age 10 years. [@acs-acep-naemsp-hemorrhage-2023] The statement applies the same conversion principles to children. Keep the device effective, monitor and evacuate while asking pediatric medical control immediately how to assess shock for conversion. Do not extrapolate the adult threshold. [@acs-acep-naemsp-hemorrhage-2023] [@icar-medcom-multiple-trauma-2020-body]",
+        "question": "How should shock be assessed for conversion under age ten?"
+      },
+      {
+        "decision_owner": "Transport medical director",
+        "interim_action_quote": "**Applying these recommendations.** Follow applicable orders. If they leave release uncertain, maintain effective occlusion and consult medical control during urgent evacuation. WMS leaves open whether remote assessment qualifies as definitive evaluation. [@acs-acep-naemsp-hemorrhage-2023] [@wms-wound-2014-full] [@icar-medcom-multiple-trauma-2020-body] If contact fails and authority remains unclear, continue effective occlusion and transport.",
+        "question": "Can remote evaluation qualify under the service release policy?"
+      },
+      {
+        "decision_owner": "Forest Service online medical control",
+        "interim_action_quote": "Maintain control and urgent transport. Follow explicit agency orders. If they leave duplication unresolved, ask online medical control immediately whether to add another band. If unreachable, follow section 0020 below. [@usfs-ems-tourniquet-2026] [@icar-medcom-multiple-trauma-2020-body]",
+        "question": "Does step four require duplication when inherited placement is effective and correct?"
+      },
+      {
+        "decision_owner": "Transfusion service physician",
+        "interim_action_quote": "Follow the service transfusion protocol for selection, storage, warming and calcium replacement. Track each unit and manage and report complications through the program. [@acs-acep-naemsp-hemorrhage-2023] Tell the receiving team what calcium has already been given. If the protocol leaves replacement unclear, notify the transfusion clinician immediately while continuing hemorrhage control and transport.",
+        "question": "Which replacement schedule and warming setup are authorized in the field?"
+      },
+      {
+        "decision_owner": "Resuscitation physician",
+        "interim_action_quote": "In practice, reassess bleeding, alertness, pulse and response after each bolus, including blood pressure when available. The resuscitation clinician directs fluid choice, volume and repetition under the service protocol. [@icar-medcom-multiple-trauma-2020-body]",
+        "question": "When should balanced fluid begin during incomplete control?"
+      },
+      {
+        "decision_owner": "Trauma physician",
+        "interim_action_quote": "**When brain injury coexists.** Reduced pressure can aggravate cerebral ischemia. ICAR MedCom describes the conflict between the two goals as unstudied in adults. Maintain oxygenation, protect cerebral perfusion and expedite rescue while the trauma physician directs resuscitation for the combined injuries. Children also need timely hemodynamic support. [@icar-medcom-multiple-trauma-2020-body]",
+        "question": "Which pressure strategy fits concurrent brain injury and uncontrolled bleeding?"
+      },
+      {
+        "decision_owner": "Trauma prescriber",
+        "interim_action_quote": "If orders leave a dose in doubt, withhold that dose and contact the trauma prescriber immediately. Involve pharmacy for preparation or dosing questions. Maintain bleeding control and evacuation even if contact fails. [@acs-acep-naemsp-hemorrhage-2023] [@icar-medcom-multiple-trauma-2020-body] [@cyklokapron-injection-us]",
+        "question": "How does the authorized course treat equality, crossing and uncertain injury time?"
+      },
+      {
+        "decision_owner": "Pediatric trauma prescriber",
+        "interim_action_quote": "If orders leave a dose in doubt, withhold that dose and contact the trauma prescriber immediately. Involve pharmacy for preparation or dosing questions. Maintain bleeding control and evacuation even if contact fails. [@acs-acep-naemsp-hemorrhage-2023] [@icar-medcom-multiple-trauma-2020-body] [@cyklokapron-injection-us]",
+        "question": "What pediatric course is authorized?"
+      },
+      {
+        "decision_owner": "Agency prescriber and pharmacist",
+        "interim_action_quote": "If the only access is intraosseous and the order covers intravenous use alone, do not change routes on your own. Request immediate prescriber direction and pharmacy support for the available product while continuing rescue. [@usfs-ems-txa-july26] [@cyklokapron-injection-us] [@usfs-ems-tourniquet-2026] [@icar-medcom-multiple-trauma-2020-body]",
+        "question": "Which product, route and rate are explicitly authorized for IO-only access?"
+      },
+      {
+        "decision_owner": "Forest Service online medical control",
+        "interim_action_quote": "**Field decision for a child.** A dose line does not settle eligibility. Unless authorized agency direction resolves the conflict, withhold the disputed dose and contact online medical control immediately for a pediatric trauma decision. Continue bleeding control, shock care and evacuation. [@usfs-ems-txa-july26] [@usfs-ems-tourniquet-2026] [@icar-medcom-multiple-trauma-2020-body]",
+        "question": "How should the pediatric bolus line be reconciled with age exclusion?"
+      },
+      {
+        "decision_owner": "Agency medical director",
+        "interim_action_quote": "If contact fails, follow section 0020 and local failed-contact orders. Continue authorized care and relay unresolved questions to the receiving trauma clinician. [@usfs-ems-tourniquet-2026]",
+        "question": "How should the agency handle the exact time boundary?"
+      },
+      {
+        "decision_owner": "Trauma prescriber",
+        "interim_action_quote": "**Brain injury.** ICAR MedCom also recommends tranexamic acid within 3 hours of trauma for patients with traumatic brain injury. [@icar-medcom-multiple-trauma-2020-body] This recommendation supplies no additional dose. A head injury alone does not establish subarachnoid hemorrhage. If that diagnosis is in question, alert the trauma prescriber immediately to resolve product eligibility before dosing. Continue bleeding control, support oxygenation and expedite transfer. [@cyklokapron-injection-us] [@icar-medcom-multiple-trauma-2020-body]",
+        "question": "How should suspected subarachnoid hemorrhage affect product selection?"
+      },
+      {
+        "decision_owner": "Trauma prescriber and pharmacist",
+        "interim_action_quote": "If orders leave a dose in doubt, withhold that dose and contact the trauma prescriber immediately. Involve pharmacy for preparation or dosing questions. Maintain bleeding control and evacuation even if contact fails. [@acs-acep-naemsp-hemorrhage-2023] [@icar-medcom-multiple-trauma-2020-body] [@cyklokapron-injection-us]",
+        "question": "Is the available preparation suitable under its actual storage and rate conditions?"
+      },
+      {
+        "decision_owner": "Trauma physician and pharmacist",
+        "interim_action_quote": "If orders leave a dose in doubt, withhold that dose and contact the trauma prescriber immediately. Involve pharmacy for preparation or dosing questions. Maintain bleeding control and evacuation even if contact fails. [@acs-acep-naemsp-hemorrhage-2023] [@icar-medcom-multiple-trauma-2020-body] [@cyklokapron-injection-us]",
+        "question": "How should renal function and pregnancy inform this trauma order?"
+      },
+      {
+        "decision_owner": "Regional transport medical director",
+        "interim_action_quote": "The transport clinician should weigh urgent treatment needs, time to definitive care and flight risk under regional orders. [@nice-ng39-trauma-recommendations] [@icar-medcom-multiple-trauma-2020-body] For example, a nearby unit may offer urgent treatment the crew cannot provide. If that treatment can safely wait or be given in flight, direct transport may save critical time. Follow binding network instructions and keep treating while coordinating the choice.",
+        "question": "Which destination best accommodates urgent treatment and definitive care?"
+      }
+    ]
   },
   "trauma-shock": {
     "status": "original_publication",

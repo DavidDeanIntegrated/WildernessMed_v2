@@ -1,0 +1,793 @@
+[
+  {
+    "revision": "v1",
+    "request": "2533e2ce511cc3d7fabc0fb39d0364d53523e15a387505ee05e5b1021cbc65bb",
+    "manuscript_sha256": "e32e054ef51b19e9d1ed29bd32ec0869c8c3ba2b93bfab9efbc68349223d55fa",
+    "published_version": false,
+    "primary": null,
+    "independent": null
+  },
+  {
+    "revision": "v2",
+    "request": "173b3951619df97a72d02ee55edff24e9bc5a51662c811fd7772cb65661acc3d",
+    "manuscript_sha256": "e32e054ef51b19e9d1ed29bd32ec0869c8c3ba2b93bfab9efbc68349223d55fa",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "c32e9fc38b12ca766cb2d6c49bd12e494bd416e7508a335085fee7504ba21387",
+      "comparisons": 159,
+      "verdict": "fail",
+      "findings": [
+        {
+          "issue_id": "I01",
+          "severity": "critical",
+          "finding_class": "omitted_contraindication",
+          "location": "clinical_summary/E02/immediate_actions"
+        },
+        {
+          "issue_id": "I02",
+          "severity": "critical",
+          "finding_class": "omitted_contraindication",
+          "location": "30-Second Field Summary/Fever after exposure"
+        },
+        {
+          "issue_id": "I03",
+          "severity": "major",
+          "finding_class": "omitted_contraindication",
+          "location": "clinical_summary/E02/immediate_actions"
+        },
+        {
+          "issue_id": "I04",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "30-Second Field Summary/Fever after exposure; Fever, headache and a dangerous delay"
+        },
+        {
+          "issue_id": "I05",
+          "severity": "critical",
+          "finding_class": "citation_misattribution",
+          "location": "clinical_summary/E02/immediate_actions"
+        },
+        {
+          "issue_id": "I06",
+          "severity": "critical",
+          "finding_class": "citation_misattribution",
+          "location": "clinical_summary/E03/immediate_actions"
+        },
+        {
+          "issue_id": "I07",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "clinical_summary/E01/immediate_actions"
+        },
+        {
+          "issue_id": "I08",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "30-Second Field Summary/Tick attached, person well"
+        },
+        {
+          "issue_id": "I09",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "clinical_summary/E03/immediate_actions"
+        },
+        {
+          "issue_id": "I10",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "30-Second Field Summary/Rash or hemolysis"
+        },
+        {
+          "issue_id": "I11",
+          "severity": "major",
+          "finding_class": "missing_contract_concept",
+          "location": "The clock starts at a different point for each decision"
+        },
+        {
+          "issue_id": "I12",
+          "severity": "major",
+          "finding_class": "missing_contract_concept",
+          "location": "The clock starts at a different point for each decision/Personal protection"
+        },
+        {
+          "issue_id": "I13",
+          "severity": "major",
+          "finding_class": "evidence_inadequate",
+          "location": "An asymptomatic bite is an exposure assessment/Lyme chemoprophylaxis labeling"
+        },
+        {
+          "issue_id": "I14",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "An asymptomatic bite is an exposure assessment/Tick testing"
+        },
+        {
+          "issue_id": "I15",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "Erythema migrans and disseminated Lyme disease/Atypical lesion testing"
+        },
+        {
+          "issue_id": "I16",
+          "severity": "major",
+          "finding_class": "omitted_contraindication",
+          "location": "Erythema migrans and disseminated Lyme disease/Agent selection"
+        },
+        {
+          "issue_id": "I17",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "Erythema migrans and disseminated Lyme disease/Carditis"
+        },
+        {
+          "issue_id": "I18",
+          "severity": "major",
+          "finding_class": "omitted_contraindication",
+          "location": "Erythema migrans and disseminated Lyme disease/Neurologic referral"
+        },
+        {
+          "issue_id": "I19",
+          "severity": "critical",
+          "finding_class": "omitted_contraindication",
+          "location": "Fever, headache and a dangerous delay/Backcountry escalation"
+        },
+        {
+          "issue_id": "I20",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "Fever, headache and a dangerous delay/RMSF dose and duration attribution"
+        },
+        {
+          "issue_id": "I21",
+          "severity": "major",
+          "finding_class": "evidence_inadequate",
+          "location": "Fever, headache and a dangerous delay/RMSF stopping rule"
+        },
+        {
+          "issue_id": "I22",
+          "severity": "major",
+          "finding_class": "omitted_contraindication",
+          "location": "Fever, headache and a dangerous delay/RMSF alternative therapy"
+        },
+        {
+          "issue_id": "I23",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "Fever, headache and a dangerous delay/Ehrlichiosis and anaplasmosis"
+        },
+        {
+          "issue_id": "I24",
+          "severity": "major",
+          "finding_class": "omitted_contraindication",
+          "location": "Look for red-cell destruction and coinfection/Coinfection"
+        },
+        {
+          "issue_id": "I25",
+          "severity": "critical",
+          "finding_class": "unsupported_recommendation",
+          "location": "Look for red-cell destruction and coinfection/Babesia treatment"
+        },
+        {
+          "issue_id": "I26",
+          "severity": "critical",
+          "finding_class": "unsupported_recommendation",
+          "location": "Look for red-cell destruction and coinfection/Exchange transfusion and definitive care"
+        },
+        {
+          "issue_id": "I27",
+          "severity": "minor",
+          "finding_class": "lost_qualification",
+          "location": "An asymptomatic bite is an exposure assessment/Pediatric prophylaxis counseling"
+        }
+      ]
+    },
+    "independent": {
+      "response_sha256": "ee168f9fa3eef0dcf3dd408888c2d0dd413b3a7ef3232dc0ae944c3be53fa6c1",
+      "comparisons": 41,
+      "open_instructions": [
+        {
+          "id": "field-tick-removal",
+          "outcome": "contradicted",
+          "candidate_quote": "**Tick attached, person well.** Remove the tick promptly with fine-tipped tweezers close to the skin. Pull steadily. Avoid burning, petroleum products or chemicals intended to make the tick release."
+        },
+        {
+          "id": "field-lyme-exposure-rule",
+          "outcome": "contradicted",
+          "candidate_quote": "For Lyme prophylaxis, require an identified Ixodes vector, exposure in a highly endemic area and attachment for at least 36 hours. If risk is uncertain or low, observe and give return precautions."
+        },
+        {
+          "id": "field-lyme-pregnancy-decision",
+          "outcome": "contradicted",
+          "candidate_quote": "For Lyme prophylaxis, require an identified Ixodes vector, exposure in a highly endemic area and attachment for at least 36 hours. If risk is uncertain or low, observe and give return precautions. [@idsa-aan-acr-lyme-clinician-summary] Within 72 hours of removal of a high-risk tick, give eligible patients a single oral doxycycline dose: adults 200 mg; children 4.4 mg/kg, maximum 200 mg."
+        },
+        {
+          "id": "field-rmsf-presumptive-treatment",
+          "outcome": "contradicted",
+          "candidate_quote": "**Fever after exposure.** When Rocky Mountain spotted fever is clinically suspected, start doxycycline immediately and arrange urgent medical care. Treat on clinical suspicion, including in children and pregnancy."
+        },
+        {
+          "id": "field-babesiosis-recognition",
+          "outcome": "contradicted",
+          "candidate_quote": "**Rash or hemolysis.** With compatible exposure and typical erythema migrans in an endemic area, diagnose Lyme disease clinically. Treat established illness with a full regimen. [@idsa-aan-acr-lyme-clinician-summary] Consider babesiosis when fever and hemolysis follow relevant exposure, especially with asplenia or impaired immunity. Request manual blood-smear review and urgent evaluation for severe illness. [@cdc-babesiosis-overview]"
+        },
+        {
+          "id": "tick-specimen-and-lyme-testing",
+          "outcome": "contradicted",
+          "candidate_quote": "Do not order Lyme serology for an asymptomatic person after an Ixodes bite. Identification of the tick species may help; testing the tick for Borrelia cannot reliably predict infection."
+        },
+        {
+          "id": "lyme-risk-uncertain-attachment",
+          "outcome": "contradicted",
+          "candidate_quote": "Species, highly endemic location and duration of attachment together define a high-risk exposure for the IDSA/AAN/ACR recommendation. Time since removal determines whether the prophylaxis window is still open. An engorged tick can inform the duration estimate, but uncertain attachment remains uncertain. When the necessary facts cannot be established, discuss observation and give a clear plan for new symptoms. Document which condition was or was not met."
+        },
+        {
+          "id": "immediate-bite-site-reaction",
+          "outcome": "unresolved",
+          "candidate_quote": "A gradually expanding lesion after compatible exposure supports erythema migrans; a small immediate reaction at a bite site should not be assumed to have the same significance."
+        },
+        {
+          "id": "atypical-erythema-migrans-testing",
+          "outcome": "contradicted",
+          "candidate_quote": "A typical lesion in an endemic setting is a clinical diagnosis. Serology early in the illness can be negative. For a suggestive but atypical lesion, the guideline suggests acute antibody testing and, if negative, a later convalescent sample."
+        },
+        {
+          "id": "erythema-migrans-regimen-and-exceptions",
+          "outcome": "contradicted",
+          "candidate_quote": "For erythema migrans, the guideline recommends oral doxycycline for 10 days or oral amoxicillin or cefuroxime axetil for 14 days. [@idsa-aan-acr-lyme-clinician-summary] Select the agent for the patient, including allergies, pregnancy, other illnesses and the possibility of coinfection."
+        },
+        {
+          "id": "lyme-carditis-ecg-triggers",
+          "outcome": "contradicted",
+          "candidate_quote": "Syncope, palpitations, dyspnea or chest pain in possible Lyme carditis require evaluation including ECG."
+        },
+        {
+          "id": "lyme-carditis-admission",
+          "outcome": "contradicted",
+          "candidate_quote": "Patients at risk of severe cardiac complications need admission and continuous ECG monitoring."
+        },
+        {
+          "id": "neurologic-symptoms-evaluation",
+          "outcome": "contradicted",
+          "candidate_quote": "New facial weakness, severe radicular pain or meningeal features after compatible exposure also warrant timely evaluation. Tell the receiving clinician about the possible exposure even when skin findings have disappeared."
+        },
+        {
+          "id": "backcountry-evacuation-threshold",
+          "outcome": "contradicted",
+          "candidate_quote": "Do not ask a deteriorating patient to stay in camp until a rash develops or a laboratory confirms the diagnosis. Suspected severe illness, altered mental status, respiratory difficulty or circulatory compromise warrants emergency transport. [@cdc-rmsf-diagnosis] [@cdc-rmsf-care] [@wms-tick-2021-full]"
+        },
+        {
+          "id": "wms-figure-six-disposition",
+          "outcome": "unresolved",
+          "candidate_quote": "Do not ask a deteriorating patient to stay in camp until a rash develops or a laboratory confirms the diagnosis. Suspected severe illness, altered mental status, respiratory difficulty or circulatory compromise warrants emergency transport. [@cdc-rmsf-diagnosis] [@cdc-rmsf-care] [@wms-tick-2021-full]"
+        },
+        {
+          "id": "rmsf-pregnancy-specialist",
+          "outcome": "contradicted",
+          "candidate_quote": "CDC recommends presumptive doxycycline for all ages, including pregnant patients with suspected RMSF. Counsel about risks and benefits without delaying necessary treatment. A history of severe doxycycline allergy requires urgent specialist involvement; monitored inpatient desensitization may be considered."
+        },
+        {
+          "id": "ehrlichiosis-anaplasmosis-treatment-start",
+          "outcome": "contradicted",
+          "candidate_quote": "Ehrlichiosis and anaplasmosis can also present with fever, headache and malaise. Cytopenias and abnormal hepatic enzymes can support the differential once testing is available. Doxycycline is the usual initial treatment for both, but duration must follow the suspected disease and response."
+        },
+        {
+          "id": "anaplasmosis-duration-and-population",
+          "outcome": "contradicted",
+          "candidate_quote": "Doxycycline is the usual initial treatment for both, but duration must follow the suspected disease and response. For ehrlichiosis, continue doxycycline for at least 5–7 days and until 72 hours after fever resolves with clinical improvement. [@cdc-ehrlichiosis-care] For suspected anaplasmosis, CDC recommends doxycycline for 10–14 days to cover possible concurrent Borrelia infection."
+        },
+        {
+          "id": "lyme-coinfection-escalation",
+          "outcome": "contradicted",
+          "candidate_quote": "Babesia is an intraerythrocytic parasite. The combination of fever or sweats with pallor, jaundice, dark urine or disproportionate fatigue should raise concern after a compatible exposure. Anemia, thrombocytopenia and hemoglobinuria can support it."
+        },
+        {
+          "id": "babesiosis-exchange-transfusion",
+          "outcome": "contradicted",
+          "candidate_quote": "Severe organ dysfunction can require intensive support and consideration of exchange transfusion. A remote clinician should arrange definitive care for suspected severe disease."
+        }
+      ]
+    }
+  },
+  {
+    "revision": "v3",
+    "request": "8b1906f221cde6c94a83d8cc2f30fff44bf6d48dcba4b5edc48d5a7a4711d6cd",
+    "manuscript_sha256": "81deb841c05fc43a608615c638ed66d14ee44817e9072dfe5dfadf7c86fdae9b",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "c16d14a0a008c7e0e38f69a70bc37aa835265e534d10dc9a313a7b95de2f1336",
+      "comparisons": 281,
+      "verdict": "pass_with_revisions",
+      "findings": [
+        {
+          "issue_id": "I01",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "Structured summary E02 and 30-Second Field Summary, RMSF"
+        },
+        {
+          "issue_id": "I02",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "Structured summary E03 and 30-Second Field Summary, carditis"
+        },
+        {
+          "issue_id": "I03",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "Lyme disease beyond the skin, new cranial palsy"
+        },
+        {
+          "issue_id": "I04",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "Fever and headache before the rash, First dose and route"
+        },
+        {
+          "issue_id": "I05",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "Babesiosis and hemolysis, Follow-up"
+        },
+        {
+          "issue_id": "I06",
+          "severity": "major",
+          "finding_class": "missing_contract_concept",
+          "location": "Reconstruct the exposure and Babesiosis and hemolysis, history"
+        },
+        {
+          "issue_id": "I07",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "Babesiosis and hemolysis, Select a combination and severe inpatient treatment"
+        }
+      ]
+    },
+    "independent": {
+      "response_sha256": "8fc2a9e48a3ccda63c09101492774fa21ae2726e0c6914f70fe33184d83ddc29",
+      "comparisons": 124,
+      "open_instructions": [
+        {
+          "id": "R083",
+          "outcome": "contradicted",
+          "candidate_quote": "Give oral doxycycline to a patient who can swallow and retain it. Hospitalize patients with suspected rickettsial disease and organ dysfunction, severe thrombocytopenia, mental status change or a need for supportive therapy. Vomiting or obtundation may require IV doxycycline. [@cdc-rickettsial-mmwr-2016]"
+        },
+        {
+          "id": "R113",
+          "outcome": "contradicted",
+          "candidate_quote": "For mild to moderate babesiosis in an immunocompetent, nonpregnant adult outpatient, give atovaquone 750 mg orally twice daily with food, preferably a fatty meal, plus oral azithromycin 500 mg on day 1 and 250 mg daily thereafter. [@cdc-babesiosis-care] [@idsa-babesiosis-2020-web] If anemia or organ function cannot be assessed locally, oral therapy cannot be retained or the drug pair is unavailable, arrange prompt transfer. [@cdc-babesiosis-care] [@idsa-babesiosis-2020-web] [@wms-tick-2021-full]"
+        }
+      ]
+    }
+  },
+  {
+    "revision": "v4",
+    "request": "eca40558c8f80ae53ca6d5060fd98f035fd3490a35597e464a90aafd72b914a2",
+    "manuscript_sha256": "1cedcd7290d153bb2e9dbdf6d37d0818516ee0417805e496e9d2fbf9c51df941",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "244ee1bd89143aa56c65bb637e84813f0c5e0c0df38211a2d3276707d2fa4ce0",
+      "comparisons": 153,
+      "verdict": "research_required",
+      "findings": [
+        {
+          "issue_id": "F01",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "S01 E02 and S02 rickettsial field summary"
+        },
+        {
+          "issue_id": "F02",
+          "severity": "major",
+          "finding_class": "evidence_inadequate",
+          "location": "S01 E03 and S02 rash/cardiac summary"
+        },
+        {
+          "issue_id": "F03",
+          "severity": "minor",
+          "finding_class": "lost_qualification",
+          "location": "S01 E04 and S02 well-traveler summary"
+        },
+        {
+          "issue_id": "F04",
+          "severity": "major",
+          "finding_class": "evidence_inadequate",
+          "location": "S07 New facial palsy"
+        },
+        {
+          "issue_id": "F05",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "S06 atypical lesion; S07 neurologic Lyme disease and arthritis"
+        },
+        {
+          "issue_id": "F06",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "S10 Response and relapse; packet T34"
+        },
+        {
+          "issue_id": "F07",
+          "severity": "major",
+          "finding_class": "citation_misattribution",
+          "location": "S01 E03, S02, and packet T60 recommendation_source_ids"
+        },
+        {
+          "issue_id": "F08",
+          "severity": "minor",
+          "finding_class": "evidence_inadequate",
+          "location": "S10 outpatient alternative; packet numeric recommendation sources"
+        }
+      ]
+    },
+    "independent": {
+      "response_sha256": "dffce504ac770eae4dc0873c09f0c20e237b9441e1b483096a7069f8f7f889ce",
+      "comparisons": 127,
+      "open_instructions": [
+        {
+          "id": "R045",
+          "outcome": "contradicted",
+          "candidate_quote": "In a Lyme-endemic region, WMS Figure 6 says to consider single-dose doxycycline (200 mg or 4.4 mg/kg) after I. scapularis or I. pacificus attachment for >36 hours. If any criterion is absent or unknown, observe. [@wms-tick-2021-figure6]"
+        },
+        {
+          "id": "R080",
+          "outcome": "contradicted",
+          "candidate_quote": "In the backcountry, a stable febrile patient with suspected tick-borne illness needs assisted exit for higher care."
+        },
+        {
+          "id": "R106",
+          "outcome": "contradicted",
+          "candidate_quote": "Give the laboratory the itinerary. Ring forms of *Babesia* can resemble *Plasmodium falciparum*. If a *B. microti*-specific PCR is negative and suspicion persists, obtain a smear or a pan-*Babesia* PCR through a reference laboratory. [@idsa-babesiosis-2020-web] [@cdc-babesiosis-overview]"
+        },
+        {
+          "id": "R118",
+          "outcome": "contradicted",
+          "candidate_quote": "For hospitalized nonpregnant adults with severe B. microti infection, give atovaquone 750 mg orally twice daily with food plus azithromycin 500 mg IV daily. After symptoms subside, CDC gives the outpatient oral doses to complete 7–10 days total in immunocompetent patients. [@cdc-babesiosis-care] [@idsa-babesiosis-2020-web] For severe B. microti infection, IDSA reserves IV clindamycin plus oral quinine for nonresponse to azithromycin plus atovaquone. IDSA describes oral step-down when symptoms and parasitemia have abated or at discharge. [@idsa-babesiosis-2020-web]"
+        }
+      ]
+    }
+  },
+  {
+    "revision": "v5",
+    "request": "bddb20efa7c9b077f3d701c259f0090ddfcf1f2a612d50a3a0d338453de07f01",
+    "manuscript_sha256": "4b6f6f405c319e244a4572a995281bbd3c52e8029ea7aa7c8d9f52a4da2f67d6",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "5c458e59ad806e3bb982cb25a259edcd4db23f06e4eafbf95dd86ddc4ae7b8d2",
+      "comparisons": 172,
+      "verdict": "pass_with_revisions",
+      "findings": [
+        {
+          "issue_id": "I01",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "S01 E04 and S02, Tick attached, traveler well"
+        },
+        {
+          "issue_id": "I02",
+          "severity": "major",
+          "finding_class": "missing_contract_concept",
+          "location": "S01 E03, S02 Cardiac symptoms, S07 clinically mild isolated first-degree block"
+        },
+        {
+          "issue_id": "I03",
+          "severity": "major",
+          "finding_class": "missing_contract_concept",
+          "location": "S07, New facial palsy and Meningitis, painful radiculoneuritis or focal neurologic deficits"
+        },
+        {
+          "issue_id": "I04",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "S10, Response and relapse, final two treatment-duration paragraphs"
+        }
+      ]
+    },
+    "independent": {
+      "response_sha256": "ad764b822080e0fcce4f93ace677a310eda617c76d26adb8b0ab28ea73ad8c9f",
+      "comparisons": 136,
+      "open_instructions": [
+        {
+          "id": "card-rmsf-stop",
+          "outcome": "contradicted",
+          "candidate_quote": "Treat uncomplicated RMSF for 5–7 days, including at least 3 days after fever subsides and until clinical improvement."
+        },
+        {
+          "id": "field-prophylaxis-choice",
+          "outcome": "contradicted",
+          "candidate_quote": "The 2020 joint Lyme criteria require an identified Ixodes vector, a highly endemic site and ≥36 hours attached. Observe low-risk or uncertain bites. [@idsa-aan-acr-lyme-clinician-summary] [@idsa-aan-acr-lyme-full-web] Within 72 hours of high-risk tick removal, give doxycycline orally once if suitable. Use 200 mg in adults or 4.4 mg/kg in children of any age (maximum 200 mg). [@idsa-aan-acr-lyme-clinician-summary] [@idsa-aan-acr-lyme-full-web] At exactly 36 hours the joint guideline recommends prophylaxis for an otherwise qualifying bite. Wilderness Medical Society Figure 6 directs observation. We discuss both within the dosing window. [@idsa-aan-acr-lyme-full-web] [@wms-tick-2021-figure6]"
+        },
+        {
+          "id": "T11",
+          "outcome": "contradicted",
+          "candidate_quote": "Treat suspected anaplasmosis with doxycycline for 10–14 days to cover possible Borrelia coinfection."
+        }
+      ]
+    }
+  },
+  {
+    "revision": "v6",
+    "request": "5fa2b9c6afef0326c528b32e352cc6464538329ce27d5d30c0e7e7b6423ca749",
+    "manuscript_sha256": "417ae867d734aba785fcfd82cd12d1c4059faa2e160022acbce8df56a2cec5cd",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "27252cf1e73319ffc80c3002d71670ce0759692ece54a9e5570a3f52c62bc184",
+      "comparisons": 370,
+      "verdict": "pass_with_revisions",
+      "findings": [
+        {
+          "issue_id": "I01",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "S01 E02 and S02 RMSF, compare S08 Pregnancy and tetracycline reactions"
+        },
+        {
+          "issue_id": "I02",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "S01 E06, S02 Ehrlichiosis or anaplasmosis and S09 Alternatives and nonresponse"
+        },
+        {
+          "issue_id": "I03",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "S07 A swollen knee weeks or months later, final paragraph and packet duration context"
+        }
+      ]
+    },
+    "independent": {
+      "response_sha256": "c50cc5650f18b19d426416bcad16b4f8a99f977d6067169cf7a5b1e9224f5666",
+      "comparisons": 172,
+      "open_instructions": [
+        {
+          "id": "N08",
+          "outcome": "contradicted",
+          "candidate_quote": "The joint guideline allows oral doxycycline even in young children who can tolerate it. Weigh the capsule warning, formulation, adherence and competing diagnoses. For a child unable to take doxycycline, expedite access to an appropriate IV regimen. Amoxicillin is absent from the recommended neurologic regimens."
+        },
+        {
+          "id": "A05",
+          "outcome": "contradicted",
+          "candidate_quote": "For moderate to severe joint swelling with little reduction in effusion after initial oral therapy, the societies suggest IV ceftriaxone for 2–4 weeks. The recommendation is weak."
+        }
+      ]
+    }
+  },
+  {
+    "revision": "v7",
+    "request": "01279aa77f080b81a5580ba989ae1b39b662e565c1fc38a591ecc66c96ae2bbd",
+    "manuscript_sha256": "8d66a9a09b41b5bb63a1fe6f6e481e1c2aa8e0002d6c217424457785933071cf",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "57927b2cdac0fb02a245ae33643728ce49901b3d80195971b63b8b5afb12c0dc",
+      "comparisons": 370,
+      "verdict": "pass_with_revisions",
+      "findings": [
+        {
+          "issue_id": "I01",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "S01 E05 lines 348–373 and S02 Expanding Lyme rash line 626"
+        }
+      ]
+    },
+    "independent": {
+      "response_sha256": "ad6c58737c5388b6f9b8481b04d17882fafe9744cca80765a3fc6cff29918fbd",
+      "comparisons": 221,
+      "open_instructions": [
+        {
+          "id": "destination",
+          "outcome": "unresolved",
+          "candidate_quote": "When direct travel to definitive care would delay stabilization, our first destination is the nearest facility capable of stabilizing the patient. [@wms-tick-2021-full] [@cdc-rickettsial-mmwr-2016]"
+        },
+        {
+          "id": "stari-observation",
+          "outcome": "contradicted",
+          "candidate_quote": "Where Lyme disease and southern tick-associated rash illness (STARI) are both endemic, give Lyme-directed therapy when the two cannot be distinguished. For proven STARI the societies make no recommendation for or against antibiotics. [@idsa-aan-acr-lyme-clinician-summary] [@idsa-aan-acr-lyme-full-web] Where Lyme is rare and the exposure favors STARI, clinician and patient may choose observation with prompt reassessment for an evolving lesion or systemic illness. [@idsa-aan-acr-lyme-full-web]"
+        },
+        {
+          "id": "cardiac-destination",
+          "outcome": "unresolved",
+          "candidate_quote": "If communication fails, continue emergency transfer to the nearest hospital able to stabilize the patient. [@wms-tick-2021-full] [@idsa-aan-acr-lyme-full-web]"
+        },
+        {
+          "id": "babesia-destination",
+          "outcome": "unresolved",
+          "candidate_quote": "If direct travel to an exchange-capable center would delay stabilization, we coordinate initial care at the nearest capable hospital. [@wms-tick-2021-full] [@cdc-babesiosis-care] [@idsa-babesiosis-2020-web]"
+        }
+      ]
+    }
+  },
+  {
+    "revision": "v8",
+    "request": "bffc809ae6c81d86f853e3823e4bab66964f8123929b51fe0d36aa06fe51a87c",
+    "manuscript_sha256": "c39a3707b15f94389a7c59b0887fed1981803882329d4add698dd4f2af3726b2",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "e6d62bc35cd5023ef024b2b0c76c43ff1c899a832eebe15c050421de6d1185a3",
+      "comparisons": 442,
+      "verdict": "pass_with_revisions",
+      "findings": [
+        {
+          "issue_id": "I01",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "S01 E07, S02 Ehrlichiosis or anaplasmosis, S09 A child on the weight boundary (L943–951)"
+        },
+        {
+          "issue_id": "I02",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "S01 E04–E05 and S02 Lyme carditis / Initial Lyme carditis treatment (L678–680)"
+        },
+        {
+          "issue_id": "I03",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "S06 Before choosing the first antibiotic (L813–817), clarify S01 E06 and S02 alongside it"
+        },
+        {
+          "issue_id": "I04",
+          "severity": "minor",
+          "finding_class": "citation_misattribution",
+          "location": "S03 L712 and packet T105/N115 source locator"
+        },
+        {
+          "issue_id": "I05",
+          "severity": "minor",
+          "finding_class": "citation_misattribution",
+          "location": "S06 L805 and packet T109 evidence_strength and source_ids"
+        },
+        {
+          "issue_id": "I06",
+          "severity": "minor",
+          "finding_class": "evidence_inadequate",
+          "location": "S05 L768 and S09 L945, packet numeric coverage"
+        }
+      ]
+    },
+    "independent": {
+      "response_sha256": "89ba1639988100c3015b1a0910430e6d3663c0182a05403facc23d5f220e3342",
+      "comparisons": 211,
+      "open_instructions": [
+        {
+          "id": "N07",
+          "outcome": "contradicted",
+          "candidate_quote": "**When doxycycline cannot be used.** Arrange access to a joint-guideline IV option during transfer. A child who cannot retain oral medication needs a parenteral route. A stable child who can swallow but has a tetracycline allergy presents a different choice. For cranial nerve palsy without meningitis, WMS Table 2 also lists amoxicillin and cefuroxime axetil for 14–21 days. Joint guideline §XIII lists only doxycycline among oral agents and notes the lack of direct studies of other oral drugs. [@wms-tick-2021-full] [@idsa-aan-acr-lyme-full-web] [@idsa-lyme-2020-full-pdf]\n\nThe WMS pediatric palsy rows print fixed daily amounts for both beta-lactams, unlike the weight-based entries for localized disease. We would avoid using those fixed amounts or inferring a missing weight denominator. [@wms-tick-2021-full] [@idsa-lyme-2020-full-pdf] Ask infectious diseases and pharmacy to verify the indication, drug, dose and formulation before using a WMS oral alternative. If advice is unavailable, continue evacuation for IV treatment. If meningitis is possible, proceed immediately as below. [@wms-tick-2021-figure6] [@idsa-aan-acr-lyme-full-web]"
+        },
+        {
+          "id": "H31",
+          "outcome": "contradicted",
+          "candidate_quote": "Resistance to atovaquone or azithromycin has emerged during prolonged combination therapy in highly immunocompromised patients. [@idsa-babesiosis-2020-web] If symptoms recur, repeat smears and consider PCR. Infectious diseases should reassess the regimen, discuss whether immunosuppression can be reduced with the prescribing team and decide case by case whether PCR will help guide discontinuation. [@idsa-babesiosis-2020-web]"
+        }
+      ]
+    }
+  },
+  {
+    "revision": "v9",
+    "request": "adfdc01986db02744c6d835a06a08c11a9da5f4966be9f4cebad646f09fa50d0",
+    "manuscript_sha256": "3b4bf5b7998b05ac044003534b2e701c1315990e2970c2c5545e50cf4c7e7952",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "0bd3c51c4b8b74d7a922757daae8a8cffe6434ae5b41616809b8e76c55a5af0f",
+      "comparisons": 301,
+      "verdict": "pass_with_revisions",
+      "findings": [
+        {
+          "issue_id": "I01",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "S01 E10 and S02 Facial weakness, lines 623–625 and 766"
+        },
+        {
+          "issue_id": "I02",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "S09 Product limits, line 1052 and packet T174/N166"
+        },
+        {
+          "issue_id": "I03",
+          "severity": "major",
+          "finding_class": "unsupported_recommendation",
+          "location": "S01 E03/E07, S02 RMSF and ehrlichiosis or anaplasmosis, S08 line 994, S09 lines 1036–1048, packet N06 and N136"
+        },
+        {
+          "issue_id": "I04",
+          "severity": "major",
+          "finding_class": "epistemic_overstatement",
+          "location": "S07 Reassess the joint after oral treatment, line 982 and packet T155/N148"
+        },
+        {
+          "issue_id": "I05",
+          "severity": "minor",
+          "finding_class": "lost_qualification",
+          "location": "S01 E12 and S02 Lyme prophylaxis, line 770"
+        }
+      ]
+    },
+    "independent": {
+      "response_sha256": "640cabf03b49b68ff55d31edae3f38cb501b692dabcf2654375b6e026a61c2f2",
+      "comparisons": 209,
+      "open_instructions": [
+        {
+          "id": "card-route",
+          "outcome": "contradicted",
+          "candidate_quote": "Use oral dosing if stable and tolerated. Severe illness, vomiting or obtundation → urgent IV care. Without IV access give orally only if swallowing and absorption are reliable."
+        },
+        {
+          "id": "card-mild",
+          "outcome": "contradicted",
+          "candidate_quote": "Isolated first-degree block (PR <300 ms), no severe features or symptoms → oral amoxicillin for 14–21 days. Adults 500 mg three times daily, children 50 mg/kg/day in three doses (max 500 mg/dose)."
+        },
+        {
+          "id": "card-overlap",
+          "outcome": "contradicted",
+          "candidate_quote": "**Ehrlichiosis or anaplasmosis.** Fever and headache with cytopenias suggest either. Treat now at any age without awaiting tests. Follow RMSF precautions for route, allergy or meningococcemia. If RMSF is possible, use its regimen."
+        },
+        {
+          "id": "narrowing",
+          "outcome": "contradicted",
+          "candidate_quote": "**Two hikers with EM.** In a region where both coinfections circulate, an otherwise well hiker with isolated EM can take amoxicillin. High fever in the second hiker calls for assessment of both infections now, even without headache or access to a blood count. Thrombocytopenia alone also warrants assessment. If only anaplasmosis circulates locally, narrow the assessment to that infection. [@idsa-aan-acr-lyme-clinician-summary]"
+        },
+        {
+          "id": "em-five-days",
+          "outcome": "unresolved",
+          "candidate_quote": "**If first-line drugs cannot be used.** When doxycycline and both first-line beta-lactams are unsuitable, the societies favor oral azithromycin for erythema migrans for 5–10 days, preferably 7 days in the United States. [@idsa-lyme-2020-full-pdf] [@idsa-aan-acr-lyme-full-web] [@idsa-aan-acr-lyme-clinician-summary] CDC cautions that azithromycin is less effective. For second-line treatment of erythema migrans, give oral azithromycin 500 mg once daily in adults or 10 mg/kg once daily in children (maximum 500 mg per dose). Follow closely for resolution. [@idsa-lyme-2020-full-pdf] [@cdc-erythema-migrans]"
+        }
+      ]
+    }
+  },
+  {
+    "revision": "v10",
+    "request": "53540fb6b9da624fee172bcaf72b0f25eb322c71dd2b2ce528981be038474f1b",
+    "manuscript_sha256": "0f28a0210694f7696ab98198af943c2798f710ed7f8fd9343d6cee67b04e0917",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "91fc175b03bd3893878b9d464343e2a4aed8b887b91b991656e857cd1325fc1f",
+      "comparisons": 334,
+      "verdict": "pass_with_revisions",
+      "findings": [
+        {
+          "issue_id": "I01",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "S01 E02 diagnostic clues and S02 Rocky Mountain spotted fever, compared with S08 opening paragraph"
+        }
+      ]
+    },
+    "independent": {
+      "response_sha256": "5613fe419052b25b2a68cf9ef055c7113e03318d21e5eae091e837b9e3f13dba",
+      "comparisons": 237,
+      "open_instructions": [
+        {
+          "id": "body-1344-1347",
+          "outcome": "unresolved",
+          "candidate_quote": "Systemic illness in the backcountry warrants evacuation. If severity cannot be assessed, the patient cannot retain oral drugs or no suitable pair is available, arrange prompt transfer. [@wms-tick-2021-full] [@cdc-babesiosis-care]\n\n- For mild to moderate babesiosis in an immunocompetent, nonpregnant adult outpatient, give atovaquone 750 mg orally twice daily with food, preferably a fatty meal, plus oral azithromycin 500 mg on day 1 and 250 mg daily thereafter. [@cdc-babesiosis-care] [@idsa-babesiosis-2020-web]\n- If side effects, limited availability or cost preclude the preferred pair in an adult outpatient with mild to moderate B. microti infection, give oral clindamycin 600 mg plus oral quinine 650 mg, each three times daily. [@idsa-babesiosis-2020-web] [@cdc-babesiosis-care]"
+        }
+      ]
+    }
+  },
+  {
+    "revision": "v11",
+    "request": "f768a42d2f31f8f39737768ad4d31334c01442503eee08e61070ebb25a319794",
+    "manuscript_sha256": "bf3a10ee6d91a9c7b8f8cfa02c53ac95b3082718f13b177a15ea4906206ec6fc",
+    "published_version": false,
+    "primary": null,
+    "independent": null
+  },
+  {
+    "revision": "v12",
+    "request": "70f571c6b044d403b074997a232e5fe7d0a000f114776326e615009a5f31b0d7",
+    "manuscript_sha256": "685a38afca97255ca8c302ed94681889ac57947bf7d7a06c8b7046efcaa0a76f",
+    "published_version": true,
+    "primary": {
+      "response_sha256": "21ab531f3d0ce03cf8e54ccc57cb011bf0909448e55357c362bbae3f64fda040",
+      "comparisons": 383,
+      "verdict": "pass",
+      "findings": []
+    },
+    "independent": {
+      "response_sha256": "fc2d1fc9977e0d8e76ff5efd1e1b1bc463f1fcd0aabf094979fd52b23d50b1d5",
+      "comparisons": 107,
+      "open_instructions": []
+    }
+  }
+]

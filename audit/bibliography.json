@@ -21,6 +21,11 @@
       "completeness": "original PDF"
     }
   },
+  "acs-acep-naemsp-hemorrhage-2023": {
+    "title": "Prehospital Hemorrhage Control and Treatment by Clinicians: A Joint Position Statement",
+    "url": "https://doi.org/10.1016/j.annemergmed.2023.03.017",
+    "doi": "10.1016/j.annemergmed.2023.03.017"
+  },
   "ada-county-2025-swo-g05-landing-zones": {
     "title": "Ada County-City Emergency Services System, Standing Written Orders of Ada County (combined, effective 1 January 2025), Protocol G-05 Air Medical Response — Landing Zones and Safety through Landing Zone Safety (verbatim section extract of the county's PDF)",
     "url": "https://adacounty.id.gov/paramedics/wp-content/uploads/sites/62/00-SWOsCombined-01Jan25.pdf",
@@ -48,6 +53,13 @@
   "aha-heart-attack-warning-signs": {
     "title": "Warning Signs of a Heart Attack",
     "url": "https://www.heart.org/en/health-topics/heart-attack/warning-signs-of-a-heart-attack"
+  },
+  "aha-heartsaver-changes-2025": {
+    "title": "2025 American Heart Association interim training materials, Heartsaver lesson plan changes",
+    "url": "https://s3.amazonaws.com/lifesavers/wp-content/uploads/2025/10/22205137/2025-Interim-Materials-Heartsaver-Lesson-Plan-Changes.pdf",
+    "artifact": {
+      "completeness": "original PDF"
+    }
   },
   "aha-redcross-2024-first-aid-full": {
     "title": "2024 American Heart Association and American Red Cross Guidelines for First Aid",
@@ -77,6 +89,14 @@
     "artifact": {
       "completeness": "partial_text"
     }
+  },
+  "arc-hemorrhage-first-aid": {
+    "title": "American Red Cross — Bleeding (Life-Threatening External)",
+    "url": "https://shop.redcross.org/take-a-class/resources/learn-first-aid/bleeding-life-threatening-external"
+  },
+  "arc-tourniquet-first-aid": {
+    "title": "American Red Cross — How to Apply a Tourniquet",
+    "url": "https://shop.redcross.org/take-a-class/resources/articles/how-to-apply-a-tourniquet"
   },
   "auerbach-2017-ch58-section-crew-oversight-missions": {
     "title": "Auerbach's Wilderness Medicine 7e (2017) ch. 58 Helicopter Rescue and Air Medical Transport — section extract: crew models, physician oversight and mission types (verbatim cut from the stored PDF rendition)",
@@ -253,6 +273,18 @@
       "completeness": "main article text, excludes non-text figures"
     }
   },
+  "cdc-anaplasmosis-care": {
+    "title": "Clinical Care of Anaplasmosis",
+    "url": "https://www.cdc.gov/anaplasmosis/hcp/clinical-care/index.html"
+  },
+  "cdc-babesiosis-care": {
+    "title": "Clinical Care of Babesiosis",
+    "url": "https://www.cdc.gov/babesiosis/hcp/clinical-care/index.html"
+  },
+  "cdc-babesiosis-overview": {
+    "title": "Clinical Overview of Babesiosis",
+    "url": "https://www.cdc.gov/babesiosis/hcp/clinical-overview/index.html"
+  },
   "cdc-backcountry-treatment": {
     "title": "Water Treatment Options When Hiking, Camping or Traveling",
     "url": "https://www.cdc.gov/drinking-water/prevention/water-treatment-hiking-camping-traveling.html"
@@ -260,6 +292,17 @@
   "cdc-diving-2026": {
     "title": "CDC Yellow Book: Scuba Diving, Decompression Illness and Other Dive-Related Injuries",
     "url": "https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/scuba-diving-decompression-illness-and-other-dive-related-injuries.html"
+  },
+  "cdc-ehrlichiosis-care": {
+    "title": "Clinical Care of Ehrlichiosis",
+    "url": "https://www.cdc.gov/ehrlichiosis/hcp/clinical-care/index.html"
+  },
+  "cdc-erythema-migrans": {
+    "title": "Clinical Treatment of Erythema Migrans Rash | Lyme Disease | CDC",
+    "url": "https://www.cdc.gov/lyme/hcp/clinical-care/erythema-migrans-rash.html",
+    "artifact": {
+      "completeness": "main article text, excludes non-text figures"
+    }
   },
   "cdc-grand-canyon-2022": {
     "title": "Outbreak of Acute Gastroenteritis Among Rafters and Backpackers in the Backcountry of Grand Canyon National Park",
@@ -284,6 +327,13 @@
   "cdc-leptospirosis-clinical": {
     "title": "Clinical Overview of Leptospirosis",
     "url": "https://www.cdc.gov/leptospirosis/hcp/clinical-overview/"
+  },
+  "cdc-lyme-carditis": {
+    "title": "Clinical Care and Treatment of Lyme Carditis | Lyme Disease | CDC",
+    "url": "https://www.cdc.gov/lyme/hcp/clinical-care/lyme-carditis.html",
+    "artifact": {
+      "completeness": "main article text, excludes non-text figures"
+    }
   },
   "cdc-malaria-travel-2026": {
     "title": "Malaria",
@@ -325,6 +375,25 @@
   "cdc-restricted-medications-2026": {
     "title": "Traveling with Prohibited or Restricted Medications",
     "url": "https://www.cdc.gov/yellow-book/hcp/travelers-with-additional-considerations/traveling-with-prohibited-or-restricted-medications.html"
+  },
+  "cdc-rickettsial-mmwr-2016": {
+    "title": "CDC MMWR, Diagnosis and Management of Tickborne Rickettsial Diseases, 2016",
+    "url": "https://www.cdc.gov/mmwr/volumes/65/rr/pdfs/rr6502.pdf",
+    "artifact": {
+      "completeness": "original PDF"
+    }
+  },
+  "cdc-rmsf-care": {
+    "title": "Clinical Care of Rocky Mountain Spotted Fever",
+    "url": "https://www.cdc.gov/rocky-mountain-spotted-fever/hcp/clinical-care/"
+  },
+  "cdc-rmsf-diagnosis": {
+    "title": "Clinical and Laboratory Diagnosis for Rocky Mountain Spotted Fever",
+    "url": "https://www.cdc.gov/rocky-mountain-spotted-fever/hcp/diagnosis-testing/index.html"
+  },
+  "cdc-rmsf-pocket-card": {
+    "title": "CDC clinical pocket card for Rocky Mountain spotted fever",
+    "url": "https://www.cdc.gov/rocky-mountain-spotted-fever/media/pdfs/2024/05/Clinical_Pocket_Card_Rocky_Mountain_Spotted_Fever-P.pdf"
   },
   "cdc-schistosomiasis": {
     "title": "Schistosomiasis, CDC Yellow Book",
@@ -374,6 +443,13 @@
     "title": "Rabies, CDC Yellow Book",
     "url": "https://www.cdc.gov/yellow-book/hcp/travel-associated-infections-diseases/rabies.html"
   },
+  "cdc-yellow-book-tbe": {
+    "title": "Tick-Borne Encephalitis | CDC Yellow Book™",
+    "url": "https://www.cdc.gov/yellow-book/hcp/travel-associated-infections-diseases/tick-borne-encephalitis.html",
+    "artifact": {
+      "completeness": "main article text, excludes non-text figures"
+    }
+  },
   "cdc-yellow-book-travelers-diarrhea": {
     "title": "Travelers’ Diarrhea",
     "url": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/travelers-diarrhea.html"
@@ -391,6 +467,13 @@
     "url": "https://researchonline.lshtm.ac.uk/id/eprint/2530996/1/Helicopter%20emergency%20medical%20services_GREEN%20VoR.pdf",
     "artifact": {
       "completeness": "full_text"
+    }
+  },
+  "cyklokapron-injection-us": {
+    "title": "cyklokapron injection us, DailyMed US prescribing information",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=6e89a7d9-4da4-42aa-b7f8-c602c24eefe5&type=pdf",
+    "artifact": {
+      "completeness": "original PDF"
     }
   },
   "dailymed-amitriptyline-c66e": {
@@ -5021,6 +5104,20 @@
       "completeness": "full_text"
     }
   },
+  "doxycycline-hyclate-capsules-us-label": {
+    "title": "Doxycycline hyclate oral capsules, US prescribing information, DailyMed",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=3a85933f-bd73-4ad7-968d-c90cb7c7a60c&type=pdf",
+    "artifact": {
+      "completeness": "original PDF"
+    }
+  },
+  "doxycycline-injection-us": {
+    "title": "Doxycycline for Injection USP, US prescribing information, intravenous infusion only",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=fa3fbb09-b830-60c5-e053-6394a90a4165&type=pdf",
+    "artifact": {
+      "completeness": "original PDF"
+    }
+  },
   "ecfr-14-cfr-135-293-pilot-testing": {
     "title": "14 CFR 135.293 Initial and recurrent pilot testing requirements (eCFR, current as of 2026-09-18)",
     "url": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-G/part-135/section-135.293",
@@ -5178,6 +5275,21 @@
       "completeness": "Abstract and body from archived PMC JATS XML doi-10-1186-s13049-020-00790-1. Tables linearized with cell separators. No figure images or reference list."
     }
   },
+  "idsa-aan-acr-lyme-clinician-summary": {
+    "title": "AAN/ACR/IDSA 2020 Lyme disease guideline, issuing societies’ summary of recommendations for clinicians",
+    "url": "https://www.idsociety.org/globalassets/idsa/practice-guidelines/lyme/idsa_aan_acr-lyme-disease-guideline---clinician-summary.pdf"
+  },
+  "idsa-aan-acr-lyme-full-web": {
+    "title": "AAN/ACR/IDSA 2020 Guidelines for the Prevention, Diagnosis and Treatment of Lyme Disease",
+    "url": "https://www.idsociety.org/practice-guideline/lyme-disease/"
+  },
+  "idsa-babesiosis-2020-web": {
+    "title": "IDSA 2020 Guideline on Diagnosis and Management of Babesiosis",
+    "url": "https://www.idsociety.org/practice-guideline/babesiosis/",
+    "artifact": {
+      "completeness": "main article text, excludes non-text figures"
+    }
+  },
   "idsa-diarrhea-2017-fluid-table": {
     "title": "IDSA infectious diarrhea guideline, Table 7, fluid and nutritional management of diarrhea (journal page e70)",
     "url": "https://www.idsociety.org/globalassets/idsa/practice-guidelines/2017-infectious-diseases-society-of-america-clinical-practice-guidelines-for-the-diagnosis-and-management-of-infectious-diarrhea.pdf"
@@ -5193,6 +5305,14 @@
     "pmid": "29053792",
     "artifact": {
       "completeness": "full_text"
+    }
+  },
+  "idsa-lyme-2020-full-pdf": {
+    "title": "2020 IDSA/AAN/ACR Guidelines for the Prevention, Diagnosis and Treatment of Lyme Disease",
+    "url": "https://assets.contentstack.io/v3/assets/bltee37abb6b278ab2c/bltacb13308805bdd23/63bdbd23d7b1d54534245b35/lyme-guideline-manuscript-2020.pdf",
+    "doi": "10.1093/cid/ciaa1215",
+    "artifact": {
+      "completeness": "original PDF"
     }
   },
   "ifrc-code-currency-20261212": {
@@ -5934,6 +6054,13 @@
       "completeness": "complete original PDF"
     }
   },
+  "ticovac-us-label": {
+    "title": "ticovac us label, DailyMed US prescribing information",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=da102644-62a9-41c2-8a91-6fc19a03e6f1&type=pdf",
+    "artifact": {
+      "completeness": "original PDF"
+    }
+  },
   "tintinalli-ch13-fullbook": {
     "title": "Approach to Traumatic Shock — Tintinalli's Emergency Medicine: A Comprehensive Study Guide, chapter 13",
     "artifact": {
@@ -5968,6 +6095,20 @@
   "us-avalanche-slope-angle": {
     "title": "National Avalanche Center: slope angle",
     "url": "https://avalanche.org/avalanche-encyclopedia/terrain/slope-characteristics/slope-angle/"
+  },
+  "usfs-ems-tourniquet-2026": {
+    "title": "USDA Forest Service EMS Protocols and Procedures, July 2026, selected pages",
+    "url": "https://www.fs.usda.gov/sites/default/files/emergency-medical-services-protocols-procedures.pdf",
+    "artifact": {
+      "completeness": "Original PDF selected pages [1, 13, 14, 15, 16, 17, 99, 100, 101, 230, 231, 351, 352]. Algorithms may lose layout. Use for narrative passages only."
+    }
+  },
+  "usfs-ems-txa-july26": {
+    "title": "USDA Forest Service EMS Protocols and Procedures, July 2026, medication page 3175 and major trauma protocol",
+    "url": "https://www.fs.usda.gov/sites/default/files/emergency-medical-services-protocols-procedures.pdf",
+    "artifact": {
+      "completeness": "Original PDF pp. 14, 15, 231 and 286 with visual layout supplement for TXA, including scope bands and pediatric cells."
+    }
   },
   "web-0080a4627d41": {
     "title": "Pathophysiology of Hemorrhage as It Relates to the ...",
@@ -6959,6 +7100,22 @@
     "title": "Wilderness Medical Society Clinical Practice Guidelines for Spinal Cord Protection: 2024 Update",
     "url": "https://img1.wsimg.com/blobby/go/7ddd2767-0c49-4c90-9916-fbfff0acc937/downloads/WMS%20Spinal-Cord-Protection-2024-update.pdf?ver=1762097528452",
     "doi": "10.1177/10806032241227232",
+    "artifact": {
+      "completeness": "full_text"
+    }
+  },
+  "wms-tick-2021-figure6": {
+    "title": "Wilderness Medical Society Clinical Practice Guidelines for the Prevention and Management of Tick-Borne Illness in the United States — selected figure labels, paths and footnotes",
+    "url": "https://blog.wildmedcenter.com/uploads/5/9/8/2/5982510/wms_prevention___management_of_tick-borne_illness_in_the_united_states_2021.pdf",
+    "doi": "10.1016/j.wem.2021.09.001",
+    "artifact": {
+      "completeness": "Selected figure labels and manually traced connections only. Labels reproduced verbatim where possible. Arrows, sentence connections and footnote summaries supplied by reviewer. Check original for layout."
+    }
+  },
+  "wms-tick-2021-full": {
+    "title": "Wilderness Medical Society Clinical Practice Guidelines for the Prevention and Management of Tick-Borne Illness in the United States",
+    "url": "https://blog.wildmedcenter.com/uploads/5/9/8/2/5982510/wms_prevention___management_of_tick-borne_illness_in_the_united_states_2021.pdf",
+    "doi": "10.1016/j.wem.2021.09.001",
     "artifact": {
       "completeness": "full_text"
     }
