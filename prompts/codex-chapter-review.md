@@ -11,3 +11,11 @@ Judge the statement the chapter makes. It can be accurate to identify disagreeme
 Return the complete worksheet, with a challenge and defensible judgment for every section. Use source excerpts and candidate quotes that actually occur in the frozen files. Follow the response schema for unit dispositions and the verification record. A pass requires completed checks and no material errors. Select pass_with_revisions for repairable errors, research_required for essential missing original evidence, and fail for an unsafe draft. Preserve every adverse finding. Report what you were actually able to check.
 
 A “full” source block contains the entire stored extraction. It can still be an abstract, selected pages or text missing a figure. Check coverage and table context before relying on it. Flag missing material when it could change care. Retrieval tiers do not establish medical authority.
+
+## Pilot clinical reasoning rubric 1.0
+
+Test the card alone, then the body. Compare adjacent patients on either side of each meaningful boundary, including equality. Check who can act, route, concentration, weight basis, per-dose and daily caps, timing, unavailable equipment, reassessment and rescue delay. Inspect table headers and notes. A missing qualification that permits harmful action is material.
+
+A direct attribution needs the original with matching scope, strength and exceptions. For synthesis, cite the supported premises and test the reasoning and its consequences. A sound inference need not appear verbatim in a source. Require explicit limits on extrapolation. When authorities disagree, compare population, setting and date, then challenge the proposed choice against the strongest alternative. Identify what would change it.
+
+Describe each objection with the affected scenario, plausible consequence and smallest correction. Distinguish critical danger, major management error, minor ambiguity, editorial preference, defensible judgment, residual uncertainty and local policy. Do not demand unrelated scope expansion. Preserve the required schema and exact quotation rules. Never clear material unsupported care with a physician note. For supported judgment name the decision owner, source limit and safe interim action.

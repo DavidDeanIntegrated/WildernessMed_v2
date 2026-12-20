@@ -38,7 +38,7 @@ def read(handoff):
         fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
         if response.exists():
             raise ValueError(f"A reading already exists at {response}")
-        session = uuid.uuid4().hex
+        session = uuid.UUID(os.environ["WMED_ATTEMPT"]).hex if "WMED_ATTEMPT" in os.environ else uuid.uuid4().hex
         attempt = handoff.parent / "reader-attempts" / f"{role}-{session}"
         attempt.mkdir(parents=True, mode=0o700)
         checker = "check-primary" if role == "primary" else "check-instruction"
