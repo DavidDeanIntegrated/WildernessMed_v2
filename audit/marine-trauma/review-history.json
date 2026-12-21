@@ -1,0 +1,438 @@
+[
+  {
+    "revision": "v1",
+    "request": "99bf295de827dae2b63d07725ff44114a9373513533e6abae03098e68be81e9d",
+    "manuscript_sha256": "8fe732a17e5d4231bbd37548937d07cfbcf5da9275335fe91a8139aa4b205700",
+    "published_version": false,
+    "primary": null,
+    "independent": null
+  },
+  {
+    "revision": "v2",
+    "request": "b21041f94ff7693e0f4acafab2b253a168b5fb32f048fbfa58a17a67227bb9ec",
+    "manuscript_sha256": "d0613e31e5c2e6f5418fd4db722e190c744e271f26fc7f9a91ad337c6b48677e",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "709f6fcf0fdbb844aa8dc134ab591cd5ec50912885ba090220711842773621ea",
+      "comparisons": 229,
+      "verdict": "fail",
+      "findings": [
+        {
+          "issue_id": "I01",
+          "severity": "critical",
+          "finding_class": "omitted_contraindication",
+          "location": "clinical_summary/E01/immediate_actions"
+        },
+        {
+          "issue_id": "I02",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "clinical_summary/E02/immediate_actions"
+        },
+        {
+          "issue_id": "I03",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "clinical_summary/E02/immediate_actions"
+        },
+        {
+          "issue_id": "I04",
+          "severity": "major",
+          "finding_class": "omitted_contraindication",
+          "location": "clinical_summary/E03/immediate_actions"
+        },
+        {
+          "issue_id": "I05",
+          "severity": "major",
+          "finding_class": "missing_contract_concept",
+          "location": "Hemorrhage on a boat or beach"
+        },
+        {
+          "issue_id": "I06",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "Hemorrhage on a boat or beach"
+        },
+        {
+          "issue_id": "I07",
+          "severity": "critical",
+          "finding_class": "omitted_contraindication",
+          "location": "Hemorrhage on a boat or beach"
+        },
+        {
+          "issue_id": "I08",
+          "severity": "major",
+          "finding_class": "citation_misattribution",
+          "location": "Hemorrhage on a boat or beach"
+        },
+        {
+          "issue_id": "I09",
+          "severity": "major",
+          "finding_class": "omitted_contraindication",
+          "location": "Examine function after achieving hemostasis"
+        },
+        {
+          "issue_id": "I10",
+          "severity": "critical",
+          "finding_class": "unsupported_recommendation",
+          "location": "Examine function after achieving hemostasis"
+        },
+        {
+          "issue_id": "I11",
+          "severity": "major",
+          "finding_class": "missing_contract_concept",
+          "location": "Examine function after achieving hemostasis"
+        },
+        {
+          "issue_id": "I12",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "Fish spines, embedded objects and coral"
+        },
+        {
+          "issue_id": "I13",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "Fish spines, embedded objects and coral"
+        },
+        {
+          "issue_id": "I14",
+          "severity": "major",
+          "finding_class": "omitted_contraindication",
+          "location": "Aquatic infection and handover"
+        },
+        {
+          "issue_id": "I15",
+          "severity": "major",
+          "finding_class": "missing_contract_concept",
+          "location": "Aquatic infection and handover"
+        },
+        {
+          "issue_id": "I16",
+          "severity": "major",
+          "finding_class": "evidence_inadequate",
+          "location": "Aquatic infection and handover"
+        },
+        {
+          "issue_id": "I17",
+          "severity": "major",
+          "finding_class": "citation_misattribution",
+          "location": "clinical_summary/E01/immediate_actions"
+        },
+        {
+          "issue_id": "I18",
+          "severity": "major",
+          "finding_class": "citation_misattribution",
+          "location": "clinical_summary/E02/immediate_actions"
+        },
+        {
+          "issue_id": "I19",
+          "severity": "major",
+          "finding_class": "citation_misattribution",
+          "location": "clinical_summary/E03/immediate_actions"
+        },
+        {
+          "issue_id": "I20",
+          "severity": "major",
+          "finding_class": "citation_misattribution",
+          "location": "Evidence packet/T05, T07, T15 and T18/directness"
+        },
+        {
+          "issue_id": "I21",
+          "severity": "major",
+          "finding_class": "missing_contract_concept",
+          "location": "Chapter scope/prevention"
+        },
+        {
+          "issue_id": "I22",
+          "severity": "major",
+          "finding_class": "omitted_contraindication",
+          "location": "Hemorrhage on a boat or beach/transport"
+        },
+        {
+          "issue_id": "I23",
+          "severity": "major",
+          "finding_class": "missing_contract_concept",
+          "location": "Hemorrhage on a boat or beach/equipment fallback"
+        },
+        {
+          "issue_id": "I24",
+          "severity": "minor",
+          "finding_class": "lost_qualification",
+          "location": "A wet patient with external blood loss"
+        },
+        {
+          "issue_id": "I25",
+          "severity": "major",
+          "finding_class": "missing_contract_concept",
+          "location": "A wet patient with external blood loss"
+        },
+        {
+          "issue_id": "I26",
+          "severity": "major",
+          "finding_class": "missing_contract_concept",
+          "location": "Fish spines, embedded objects and coral"
+        },
+        {
+          "issue_id": "I27",
+          "severity": "major",
+          "finding_class": "missing_contract_concept",
+          "location": "Examine function after achieving hemostasis"
+        }
+      ]
+    },
+    "independent": {
+      "response_sha256": "1197a0f58dea65663da6f2f3dabd91f9b2bb2cc54cd3e2b0e86c96d9c2b55d8e",
+      "comparisons": 38,
+      "open_instructions": [
+        {
+          "id": "field-summary-resuscitation-sequence",
+          "outcome": "contradicted",
+          "candidate_quote": "**Major hemorrhage.** Treat shark bites, propeller cuts and similar major trauma as severe bleeding. Apply pressure and call EMS now. Control life-threatening bleeding first and arrange rapid transport. [@anzcor-bleeding] With catastrophic bleeding, ANZCOR prioritizes hemorrhage control. Without that threat, use the usual basic life support sequence. If unresponsive and not breathing normally, begin resuscitation. [@anzcor-bleeding]"
+        },
+        {
+          "id": "second-tourniquet",
+          "outcome": "contradicted",
+          "candidate_quote": "If a first tourniquet fails to stop bleeding, check its application and tightness. Apply a second tourniquet if available, preferably above the first. Keep both visible and report application times. [@anzcor-bleeding]"
+        },
+        {
+          "id": "trunk-sting-assessment",
+          "outcome": "contradicted",
+          "candidate_quote": "**Trunk penetration.** A stingray spine penetrating the trunk can cause internal bleeding. Stabilize an embedded barb, use pressure over surrounding pads and arrange ambulance transport. [@anzcor-marine-envenomation]"
+        },
+        {
+          "id": "chapter-pressure-first-sequence",
+          "outcome": "contradicted",
+          "candidate_quote": "Treat shark bites, propeller cuts and similar major trauma as severe bleeding. Apply pressure and call EMS now. Control life-threatening bleeding first and arrange rapid transport. [@anzcor-bleeding] If pressure fails to stop life-threatening limb bleeding, ANZCOR suggests an arterial tourniquet above the site if trained and equipped. For an impaled object, press around it and leave it in place. [@anzcor-bleeding]"
+        },
+        {
+          "id": "chapter-hemostatic-dressing-threshold",
+          "outcome": "contradicted",
+          "candidate_quote": "An arterial tourniquet belongs on a limb with life-threatening blood loss; do not try to encircle the torso or neck to control junctional bleeding. For life-threatening bleeding where a limb tourniquet is unsuitable, unavailable or ineffective, ANZCOR suggests a hemostatic dressing with direct pressure if trained and equipped. [@anzcor-bleeding] A bulky dressing placed over the general area may not apply pressure to the bleeding point."
+        },
+        {
+          "id": "tourniquet-placement-and-endpoint",
+          "outcome": "contradicted",
+          "candidate_quote": "Apply an arterial tourniquet according to its instructions, keep it visible, record the application time and pass it to the receiving team. Continue to assess whether bleeding is controlled. [@anzcor-bleeding]"
+        },
+        {
+          "id": "chapter-resuscitation-sequence",
+          "outcome": "contradicted",
+          "candidate_quote": "With catastrophic bleeding, ANZCOR prioritizes hemorrhage control. Without that threat, use the usual basic life support sequence. If unresponsive and not breathing normally, begin resuscitation. [@anzcor-bleeding]"
+        },
+        {
+          "id": "simultaneous-life-threatening-bleeding-and-drowning",
+          "outcome": "unresolved",
+          "candidate_quote": "With catastrophic bleeding, ANZCOR prioritizes hemorrhage control. Without that threat, use the usual basic life support sequence. If unresponsive and not breathing normally, begin resuscitation. [@anzcor-bleeding] With enough people on scene, assign a second rescuer to support breathing while the first controls life-threatening blood loss. [@anzcor-bleeding]"
+        },
+        {
+          "id": "fish-sting-call-and-heat-sequence",
+          "outcome": "contradicted",
+          "candidate_quote": "For a fish sting to a hand or foot, use water no hotter than the rescuer can comfortably tolerate for pain. Avoid pressure immobilization. Arrange ambulance transport to medical care. [@anzcor-marine-envenomation]"
+        },
+        {
+          "id": "transfer-priority-unidentified-patient",
+          "outcome": "unresolved",
+          "candidate_quote": "For a fish sting to a hand or foot, use water no hotter than the rescuer can comfortably tolerate for pain. Avoid pressure immobilization. Arrange ambulance transport to medical care. [@anzcor-marine-envenomation] ANZCOR’s overview lists 45°C hot water for 20 minutes for pain from stonefish and stingray stings. In the fish-sting section the water must be comfortable for the rescuer to tolerate. [@anzcor-marine-envenomation] Check the water before immersing the hand or foot. [@anzcor-marine-envenomation] Do not delay that second patient’s transfer to arrange heat for local pain. [@anzcor-marine-envenomation] [@anzcor-bleeding]"
+        },
+        {
+          "id": "coral-cleaning-and-covering",
+          "outcome": "contradicted",
+          "candidate_quote": "A superficial coral scrape may retain fine abrasive material. Clean the accessible surface, cover it, and arrange review when debris remains, the abrasion is extensive or function is impaired."
+        },
+        {
+          "id": "tetanus-and-immune-status",
+          "outcome": "contradicted",
+          "candidate_quote": "Review tetanus vaccine and immune globulin indications using wound category and vaccination history. Antibiotics are not a substitute for tetanus prophylaxis. [@cdc-tetanus-wound-guidance]"
+        }
+      ]
+    }
+  },
+  {
+    "revision": "v3",
+    "request": "af197a6a9f2abfbee58f8c94ee9f11e9bffd242bedc9fed9aed73c1e1a7ae887",
+    "manuscript_sha256": "973b01ff332b107e14dcb6270087178b9c397f8910e178677afe965473c8e295",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "7ebc444df01537ff6718d653f6a54e0d8638d86dff45f2affe71c23a94dbb927",
+      "comparisons": 183,
+      "verdict": "pass_with_revisions",
+      "findings": [
+        {
+          "issue_id": "I01",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "S01 E05 and S02, open fracture"
+        },
+        {
+          "issue_id": "I02",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "S01 E02 and S02, wilderness stopgap"
+        },
+        {
+          "issue_id": "I03",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "S01 E05 and S02, evacuation criteria"
+        },
+        {
+          "issue_id": "I04",
+          "severity": "major",
+          "finding_class": "omitted_contraindication",
+          "location": "S04, deep packing and neck hemorrhage"
+        },
+        {
+          "issue_id": "I05",
+          "severity": "major",
+          "finding_class": "missing_contract_concept",
+          "location": "S02 and S06, chest penetration"
+        },
+        {
+          "issue_id": "I06",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "S07, irrigation matrix and closure"
+        },
+        {
+          "issue_id": "I07",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "S08, localized pediatric water wounds"
+        },
+        {
+          "issue_id": "I08",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "S07, acetaminophen"
+        },
+        {
+          "issue_id": "I09",
+          "severity": "minor",
+          "finding_class": "lost_qualification",
+          "location": "S07, OTC analgesic directions and follow-up"
+        },
+        {
+          "issue_id": "I10",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "S03, breathing after submersion"
+        },
+        {
+          "issue_id": "I11",
+          "severity": "major",
+          "finding_class": "evidence_inadequate",
+          "location": "S04, shock with a dry dressing"
+        },
+        {
+          "issue_id": "I12",
+          "severity": "major",
+          "finding_class": "lost_qualification",
+          "location": "S01 E04 and S02, drowning respiratory distress"
+        }
+      ]
+    },
+    "independent": {
+      "response_sha256": "ca0a2b17eac76a8ad66f4eaa01237f4b278e9b280c5f8a8f3c1f82913962a7d9",
+      "comparisons": 117,
+      "open_instructions": [
+        {
+          "id": "R058",
+          "outcome": "contradicted",
+          "candidate_quote": "Even a sand-filled bite with viable margins should stay open. Cover the wound and arrange surgical exploration."
+        },
+        {
+          "id": "R063",
+          "outcome": "contradicted",
+          "candidate_quote": "US Tylenol Extra Strength contains 500 mg of acetaminophen per caplet. From age 12 the label directs two caplets by mouth every 6 hours while symptoms last. The limit is six caplets (3,000 mg) in 24 hours unless a doctor directs otherwise. [@tylenol-extra-strength-us-2026] In a low-weight adolescent or adult the weight-based ceiling may be lower than the caplet limit. Check both before giving a dose."
+        },
+        {
+          "id": "R069",
+          "outcome": "contradicted",
+          "candidate_quote": "Check for gastrointestinal risk, particularly in older adults or with anticoagulants, steroids or other anti-inflammatory drugs."
+        },
+        {
+          "id": "R072",
+          "outcome": "contradicted",
+          "candidate_quote": "Stop the drug and seek urgent help for a severe allergic reaction, bloody vomit or black stools."
+        },
+        {
+          "id": "R080",
+          "outcome": "contradicted",
+          "candidate_quote": "**Adult open extremity fracture.** For open extremity fractures in this population, start antibiotics within 1 hour of injury. Cover gram-positive organisms for Gustilo I and II and add gram-negative coverage for type III. The fracture course is 24 hours. [@aast-trauma-antibiotic-prophylaxis-2024]"
+        },
+        {
+          "id": "R085",
+          "outcome": "contradicted",
+          "candidate_quote": "For localized seawater wounds needing antibiotics, Queensland lists oral doxycycline plus cefalexin. Deep-tissue injury (such as bone, joint or tendon involvement) or systemic features call for intravenous therapy. Consider it for immunocompromise or diabetes. [@chq-water-wounds-2026] For localized fresh, brackish or aquarium exposure the same service lists oral trimethoprim-sulfamethoxazole. Oral therapy is preferred when feasible, with a switch from IV as the clinical and surgical findings permit. [@chq-water-wounds-2026]"
+        },
+        {
+          "id": "R099",
+          "outcome": "contradicted",
+          "candidate_quote": "WMS 2014 Table 1 gives different interval and immune-status criteria and describes antibiotics as a temporizing measure for delayed evacuation of an unimmunized patient. The decisions above follow CDC wound guidance, including its advice against antibiotics to prevent tetanus. Open-fracture prophylaxis or antibiotics for infection have separate indications. [@wms-wound-2014-full] [@cdc-tetanus-wound-guidance]"
+        },
+        {
+          "id": "R117",
+          "outcome": "contradicted",
+          "candidate_quote": "**Life-threatening limb or junctional bleeding.** If pressure fails in life-threatening limb bleeding, trained first aiders can apply an arterial tourniquet above the wound. Tighten until bleeding stops. [@anzcor-bleeding] In the wilderness, trained rescuers can use a tourniquet first for life-threatening arterial limb bleeding or as a stopgap for immediate movement. [@wms-wound-2014-full] Check and correct a failing tourniquet. If bleeding persists, add a second if available, preferably above it. Keep all devices visible. First aiders leave them on until specialist care. Report times. [@anzcor-bleeding]"
+        }
+      ]
+    }
+  },
+  {
+    "revision": "v4",
+    "request": "71b9ab6b8f2f339bd93cfa9709a971bc8d3c3fa7957ce488fb942f0d46261eb3",
+    "manuscript_sha256": "253b4dd50eae0364b878ad4f4e799173d63db24959dcf5d8d26981a7609c6314",
+    "published_version": false,
+    "primary": null,
+    "independent": null
+  },
+  {
+    "revision": "v5",
+    "request": "32a1f703b0b505e5e362740c131bef7f71d323299deb8e01017ecae3c922258f",
+    "manuscript_sha256": "cd5173d39c4f721aef949085e0a0176be962c9caa8515902afded73da241233d",
+    "published_version": false,
+    "primary": null,
+    "independent": null
+  },
+  {
+    "revision": "v6",
+    "request": "8b5b50b878f03de435e12d6d6189e1a3e8e78c65d9bf0542617ce5cb19fb53f4",
+    "manuscript_sha256": "ecf4c391407de8c62e1e900ee53053a9adb902347c13a9c806df8541e2badd53",
+    "published_version": false,
+    "primary": {
+      "response_sha256": "8c483d96326d8dd7d30d6d0e305015d6456c9cee494590adc57f4c3c86dbd9cb",
+      "comparisons": 141,
+      "verdict": "pass",
+      "findings": []
+    },
+    "independent": {
+      "response_sha256": "8d50aa39a439125dc44c10320027a386eea700dbfe017db7c9b7d084d9e46ca9",
+      "comparisons": 112,
+      "open_instructions": [
+        {
+          "id": "M46",
+          "outcome": "contradicted",
+          "candidate_quote": "For a normally nourished child, the Resuscitation Council UK (RCUK) pathway guides fluid choice while blood is being obtained. For hypovolemic shock in children, RCUK uses 10 mL/kg boluses of balanced isotonic crystalloid, with normal saline an alternative if unavailable. [@rcuk-paediatric-life-support-2025]"
+        }
+      ]
+    }
+  },
+  {
+    "revision": "v7",
+    "request": "7e76a7f1fd948fd5dd3a05733a6a538b660f47d0316624b24fe1e46b81064036",
+    "manuscript_sha256": "461591b49ae38c6ac58712e7fcd746b0f3dd728c8c29e53d1d4a4593d3ebdce9",
+    "published_version": true,
+    "primary": {
+      "response_sha256": "1863fc409252dd70aa8cd1a880c79a3933e1b29dff1b9e4c1e4f464c82204cb6",
+      "comparisons": 142,
+      "verdict": "pass",
+      "findings": []
+    },
+    "independent": {
+      "response_sha256": "4e238744f7bef013df73ec759d6bca18c5f199892d9363139fb9cf03d8fee2de",
+      "comparisons": 125,
+      "open_instructions": []
+    }
+  }
+]

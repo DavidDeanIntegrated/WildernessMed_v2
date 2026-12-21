@@ -1,0 +1,15 @@
+{
+  "binding_kind": "direct_evaluation",
+  "candidate_bytes_sha256": "461591b49ae38c6ac58712e7fcd746b0f3dd728c8c29e53d1d4a4593d3ebdce9",
+  "candidate_identity_sha256": "458f9aad5b145cd41239c29d626ce1be5b1a3bf63ed9ad06d1be49017ad1c630",
+  "evaluation_input_sha256": "1bdb94fba604e1debfda2ac9cea1de51bbc23bc69fcbda414562b46a907f40a0",
+  "evaluation_run": "codex-local/7e76a7f1fd948fd5dd3a05733a6a538b660f47d0316624b24fe1e46b81064036/1863fc409252dd70aa8cd1a880c79a3933e1b29dff1b9e4c1e4f464c82204cb6/4e238744f7bef013df73ec759d6bca18c5f199892d9363139fb9cf03d8fee2de",
+  "evidence_packet_sha256": "e04729a8981593c0e1e097f123659b3adc02e5476c459f70f0a3d36822dbebae",
+  "record": "verification pair binding",
+  "schema_version": 2,
+  "source_binding_sha256": null,
+  "source_verification_sha256": null,
+  "topic_id": "marine-trauma",
+  "verification_context_id": null,
+  "verification_sha256": "e4ef2e9929d6e09223567bf0de4462b3c3c90a53d0aad4cbbf75e853b80cdb4c"
+}

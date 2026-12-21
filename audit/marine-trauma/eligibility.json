@@ -1,0 +1,29 @@
+{
+  "topic_id": "marine-trauma",
+  "accepted": true,
+  "blockers": [],
+  "advisories": [
+    "[semantic:negation_added] T56",
+    "[coverage_contract:not_applicable] the curriculum declares no mechanism contract for this topic, so no mechanistic coverage was promised",
+    "[numeric:manual_review] 2 hours",
+    "[numeric:manual_review] 2 hours",
+    "[numeric:manual_review] 1 L",
+    "[numeric:manual_review] 500 mg",
+    "[numeric:manual_review] 3,000 mg",
+    "[numeric:manual_review] 24 hours",
+    "[numeric:manual_review] 3,000 mg",
+    "[numeric:manual_review] 500 mg",
+    "[numeric:manual_review] 200 mg",
+    "[numeric:manual_review] 4–6 hours",
+    "[numeric:manual_review] 1,200 mg",
+    "[numeric:manual_review] 24 hours",
+    "[numeric:manual_review] 20 weeks",
+    "[numeric:manual_review] 10 days",
+    "[numeric:manual_review] 6 weeks",
+    "[numeric:manual_review] 8 years",
+    "[numeric:manual_review] 200 mg",
+    "[numeric:manual_review] 500 mg"
+  ],
+  "not_evaluated": [],
+  "derived_dimension_resolutions": []
+}

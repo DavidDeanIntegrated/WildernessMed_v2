@@ -1,0 +1,3045 @@
+{
+  "topic_id": "marine-trauma",
+  "generated_at": "2026-12-12T00:00:00-07:00",
+  "evidence_through": "2026-12-12",
+  "sources": [
+    {
+      "source_id": "anzcor-bleeding",
+      "type": "ANZCOR bleeding control guideline",
+      "evidence_tier": 2,
+      "note": "ANZCOR 9.1.1 First Aid for Management of Bleeding (accessed 2026-12-10)"
+    },
+    {
+      "source_id": "hawaii-shark-trauma",
+      "type": "Original Hawaiian trauma center study",
+      "evidence_tier": 2,
+      "note": "Shark-related injuries in Hawaii treated at a level 1 trauma center, original series (accessed 2026-12-10)"
+    },
+    {
+      "source_id": "anzcor-marine-envenomation",
+      "type": "ANZCOR marine envenomation guideline",
+      "evidence_tier": 2,
+      "note": "ANZCOR Guideline 9.4.5: First Aid Management of Marine Envenomation (accessed 2026-12-10)"
+    },
+    {
+      "source_id": "dan-coral-cuts",
+      "type": "Divers Alert Network clinical guidance",
+      "evidence_tier": 2,
+      "note": "Divers Alert Network: Coral Scrapes and Cuts (accessed 2026-12-10)"
+    },
+    {
+      "source_id": "wms-wound-2014-full",
+      "type": "WMS wound management guideline",
+      "evidence_tier": 2,
+      "note": "Wilderness Medical Society Practice Guidelines for Basic Wound Management in the Austere Environment: 2014 Update"
+    },
+    {
+      "source_id": "cdc-vibrio-clinical",
+      "type": "CDC vibriosis guidance",
+      "evidence_tier": 2,
+      "note": "CDC clinical overview of vibriosis (accessed 2026-12-10)"
+    },
+    {
+      "source_id": "cdc-tetanus-wound-guidance",
+      "type": "CDC tetanus wound guidance",
+      "evidence_tier": 2,
+      "note": "Clinical Guidance for Wound Management to Prevent Tetanus (accessed 2026-12-10)"
+    },
+    {
+      "source_id": "wms-drowning-2024",
+      "type": "WMS drowning guideline",
+      "evidence_tier": 2,
+      "note": "Wilderness Medical Society Clinical Practice Guidelines for the Treatment and Prevention of Drowning: 2024 Update"
+    },
+    {
+      "source_id": "who-bec-trauma",
+      "type": "WHO–ICRC basic emergency care trauma module",
+      "evidence_tier": 2,
+      "note": "WHO–ICRC Basic Emergency Care: Trauma (accessed 2026-12-10)"
+    },
+    {
+      "source_id": "aast-trauma-antibiotic-prophylaxis-2024",
+      "type": "AAST trauma committee clinical consensus",
+      "evidence_tier": 2,
+      "note": "Antibiotic prophylaxis in injury: an American Association for the Surgery of Trauma Critical Care Committee clinical consensus document - PMC (accessed 2026-12-12)"
+    },
+    {
+      "source_id": "chq-water-wounds-2026",
+      "type": "Queensland pediatric service guideline v7.0",
+      "evidence_tier": 2,
+      "note": "Children's Health Queensland CHQ-GDL-63000 Management of water-immersed wound infections in children v7.0 (accessed 2026-12-12)"
+    },
+    {
+      "source_id": "cdc-tetanus-vaccine-recommendations",
+      "type": "CDC vaccine recommendations",
+      "evidence_tier": 2,
+      "note": "Tetanus Vaccine Recommendations | Tetanus | CDC (accessed 2026-12-12)"
+    },
+    {
+      "source_id": "aha-heartsaver-changes-2025",
+      "type": "AHA interim instructor material summarizing the 2024 drowning update",
+      "evidence_tier": 2,
+      "note": "2025 American Heart Association interim training materials, Heartsaver lesson plan changes (accessed 2026-12-12)"
+    },
+    {
+      "source_id": "doi-10-1177-10806032241248422",
+      "type": "WMS acute pain guideline, 2024 update",
+      "evidence_tier": 2,
+      "note": "Wilderness Medical Society Clinical Practice Guidelines for the Treatment of Acute Pain in Austere Environments: 2024 Update"
+    },
+    {
+      "source_id": "doxycycline-hyclate-capsules-us-label",
+      "type": "US prescribing information, oral capsules",
+      "evidence_tier": 2,
+      "note": "Doxycycline hyclate oral capsules, US prescribing information, DailyMed (accessed 2026-12-12)"
+    },
+    {
+      "source_id": "fortaz-ceftazidime-injection-us",
+      "type": "US prescribing information, pharmacy bulk package",
+      "evidence_tier": 2,
+      "note": "fortaz ceftazidime injection us, DailyMed US prescribing information (accessed 2026-12-12)"
+    },
+    {
+      "source_id": "ibuprofen-otc-200-us",
+      "type": "US Drug Facts, HEB tablets",
+      "evidence_tier": 2,
+      "note": "US OTC ibuprofen 200 mg tablet, DailyMed product label (accessed 2026-12-10)"
+    },
+    {
+      "source_id": "tylenol-extra-strength-us-2026",
+      "type": "US Drug Facts, Tylenol Extra Strength caplets",
+      "evidence_tier": 2,
+      "note": "US OTC Tylenol Extra Strength 500 mg caplet label, July 2026 (accessed 2026-12-10)"
+    },
+    {
+      "source_id": "aha-2025-part10-drowning-section",
+      "type": "AHA 2025 resuscitation guideline, Part 10",
+      "evidence_tier": 2,
+      "note": "Part 10: Adult and Pediatric Special Circumstances of Resuscitation: 2025 AHA Guidelines for CPR and ECC — Drowning section (extracted from the official Circulation PDF)"
+    },
+    {
+      "source_id": "aha-redcross-2024-first-aid-full",
+      "type": "AHA and American Red Cross first aid guideline",
+      "evidence_tier": 2,
+      "note": "2024 American Heart Association and American Red Cross Guidelines for First Aid (accessed 2026-12-10)"
+    },
+    {
+      "source_id": "naemsp-traumatic-pneumothorax-full",
+      "type": "NAEMSP prehospital position statement and resource document",
+      "evidence_tier": 2,
+      "note": "Traumatic Pneumothorax Care: NAEMSP position statement and resource document (accessed 2026-12-10)"
+    },
+    {
+      "source_id": "rcuk-paediatric-life-support-2025",
+      "type": "Resuscitation Council UK pediatric life support guideline",
+      "evidence_tier": 2,
+      "note": "Paediatric life support (accessed 2026-12-10)"
+    },
+    {
+      "source_id": "nice-ng39-trauma-recommendations",
+      "type": "NICE NG39 major trauma recommendations",
+      "evidence_tier": 2,
+      "note": "NICE NG39, Major trauma: assessment and initial management. Selected recommendations from the NICE guidance page, accessed 12 December 2026 (accessed 2026-12-12)"
+    },
+    {
+      "source_id": "acs-acep-naemsp-hemorrhage-2023",
+      "type": "ACS, ACEP and NAEMSP joint position statement on prehospital hemorrhage",
+      "evidence_tier": 2,
+      "note": "Prehospital Hemorrhage Control and Treatment by Clinicians: A Joint Position Statement (accessed 2026-12-10)"
+    },
+    {
+      "source_id": "chq-water-wounds-v7-grid",
+      "type": "CHQ guideline table layout",
+      "evidence_tier": 2,
+      "note": "Children's Health Queensland CHQ-GDL-63000 Management of water-immersed wound infections in children v7.0 — visual check of page 3 (accessed 2026-12-20)"
+    }
+  ],
+  "claims": [
+    {
+      "id": "T01",
+      "category": "treatment",
+      "claim": "Call an ambulance now for shark or propeller trauma. Stop catastrophic bleeding first. Press at the source or around impaled objects. Start CPR if unresponsive and not breathing normally.",
+      "source_ids": [
+        "anzcor-bleeding"
+      ],
+      "evidence_strength": "§§1.0–1.2, 1.5 and 4, first-aid good practice",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "anzcor-bleeding"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "T02",
+      "category": "treatment",
+      "claim": "In ANZCOR first aid, a trained rescuer may apply a tourniquet for life-threatening limb bleeding despite pressure. Tighten above the wound until bleeding stops.",
+      "source_ids": [
+        "anzcor-bleeding"
+      ],
+      "evidence_strength": "§§1.1 and 1.4, weak suggestion, very low certainty",
+      "confidence": "low",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "anzcor-bleeding"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "T03",
+      "category": "treatment",
+      "claim": "A trunk sting can cause internal bleeding even without a retained barb. Treat bleeding and shock during urgent surgical transfer. Leave an embedded barb in place and press on surrounding pads.",
+      "source_ids": [
+        "anzcor-marine-envenomation",
+        "anzcor-bleeding",
+        "who-bec-trauma"
+      ],
+      "evidence_strength": "ANZCOR 9.4.5 §3 and 9.1.1 §§1.3 and 2. WHO–ICRC slides 71–72, rapid transfer and surgical destination.",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "anzcor-marine-envenomation",
+        "anzcor-bleeding",
+        "who-bec-trauma"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "T04",
+      "category": "treatment",
+      "claim": "If pressure fails in life-threatening bleeding and a tourniquet cannot fit, is unavailable or fails despite correct use, a trained rescuer may add hemostatic gauze with pressure. Leave it in place.",
+      "source_ids": [
+        "anzcor-bleeding"
+      ],
+      "evidence_strength": "§§1.1, 1.4–1.5, weak suggestion, low to very low certainty",
+      "confidence": "low",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "anzcor-bleeding"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "T05",
+      "category": "treatment",
+      "claim": "Follow the device instructions or, if these are missing, place it 5 cm above the bleeding point. Avoid joints, the wound and clothing if possible. Keep the tourniquet visible.",
+      "source_ids": [
+        "anzcor-bleeding"
+      ],
+      "evidence_strength": "§1.4 Arterial tourniquet, application paragraph",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "anzcor-bleeding"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "T06",
+      "category": "diagnosis",
+      "claim": "Of the 12 patients treated at the Hawai‘i referral center, 5 patients had nerve injuries. The authors advise looking for nerve damage even when arterial flow is preserved.",
+      "source_ids": [
+        "hawaii-shark-trauma"
+      ],
+      "evidence_strength": "Results, Table 2 and its asterisk (nerve and vascular rows exclude traumatic and secondary amputations), Discussion. Selected referral patients.",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "T07",
+      "category": "diagnosis",
+      "claim": "On recovery, expose the limbs and torso and reassess breathing and perfusion. Ask witnesses whether the patient went under and how they were breathing on rescue.",
+      "source_ids": [
+        "who-bec-trauma",
+        "wms-drowning-2024"
+      ],
+      "evidence_strength": "Slides 4, 12–14 and 28 and WMS Initial Resuscitation, clinical application",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "T08",
+      "category": "evacuation",
+      "claim": "After drowning, abnormal lung sounds, severe cough, airway foam, frothy sputum, depressed mentation or hypotension warrant immediate evacuation to advanced care unless risks outweigh benefit.",
+      "source_ids": [
+        "wms-drowning-2024"
+      ],
+      "evidence_strength": "Decision to Evacuate, first bullet and Table 1, strong recommendation, low-quality evidence",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-drowning-2024"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "T09",
+      "category": "evacuation",
+      "claim": "Evacuate for tendon, joint, nerve or vessel damage, a large foreign body, major devitalization or a complex wound left open.",
+      "source_ids": [
+        "wms-wound-2014-full"
+      ],
+      "evidence_strength": "Evacuation, pp. S127–S128, grade 1C",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-wound-2014-full"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "T10",
+      "category": "treatment",
+      "claim": "Remove reactive or contaminated material after hemostasis only if removal is easy and low risk. Leave large objects beside or entering vital structures or body cavities, including the eye, in place.",
+      "source_ids": [
+        "wms-wound-2014-full"
+      ],
+      "evidence_strength": "Wound preparation and cleaning, foreign bodies and debridement, pp. S123–S124",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-wound-2014-full"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "T11",
+      "category": "diagnosis",
+      "claim": "Retained coral material can sustain inflammation and form granulomas. A persistent red, nodular, sometimes painless wound after aquatic exposure also raises the possibility of Mycobacterium marinum.",
+      "source_ids": [
+        "dan-coral-cuts"
+      ],
+      "evidence_strength": "Mechanisms of Injury, Complications and Possible Complications of an Old Problematic Wound",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "T12",
+      "category": "prevention",
+      "claim": "Clean the wound and assess vaccine history, HIV status and severe immunodeficiency. Provide indicated vaccine and tetanus immune globulin (TIG). CDC advises against antibiotics for tetanus prevention.",
+      "source_ids": [
+        "cdc-tetanus-wound-guidance"
+      ],
+      "evidence_strength": "Wound assessment and care, Vaccination status evaluation and TIG assessment",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-tetanus-wound-guidance"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "T13",
+      "category": "treatment",
+      "claim": "Suspect Vibrio in infected coastal wounds, especially with bullae or liver disease. Start protocol-appropriate antibiotics now and transfer urgently for surgical care without awaiting tests or advice.",
+      "source_ids": [
+        "cdc-vibrio-clinical"
+      ],
+      "evidence_strength": "When to suspect vibriosis and Treating wound infection, immediate antibiotics and early surgical intervention",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-vibrio-clinical"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "T14",
+      "category": "diagnosis",
+      "claim": "Culture the wound or hemorrhagic bullae. Obtain blood cultures for fever, hemorrhagic bullae or signs of sepsis. Send V. vulnificus isolates to a public health laboratory.",
+      "source_ids": [
+        "cdc-vibrio-clinical"
+      ],
+      "evidence_strength": "Considerations for Vibrio wound infection, culture indications",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-vibrio-clinical"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "T15",
+      "category": "treatment",
+      "claim": "Call an ambulance now for fish stings. Start CPR if unresponsive and not breathing normally. For a stable stung hand or foot, use hot water no hotter than the rescuer comfortably tolerates.",
+      "source_ids": [
+        "anzcor-marine-envenomation"
+      ],
+      "evidence_strength": "ANZCOR summary items 1–4, 8 and 11 and §3 Fish Stings, good practice. Time in summary for stonefish and stingray.",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "anzcor-marine-envenomation"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "T16",
+      "category": "treatment",
+      "claim": "Correct a failing device. If still bleeding, add a second, preferably proximal. Keep devices visible and report times. ANZCOR first aiders retain them until specialist care.",
+      "source_ids": [
+        "anzcor-bleeding"
+      ],
+      "evidence_strength": "§1.4 Arterial tourniquet, persistent bleeding",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "anzcor-bleeding"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "T17",
+      "category": "treatment",
+      "claim": "In bleeding first aid, ANZCOR puts control of life-threatening hemorrhage before airway and breathing. For most lesser bleeds, establish the airway and begin resuscitation if indicated.",
+      "source_ids": [
+        "anzcor-bleeding"
+      ],
+      "evidence_strength": "ANZCOR 9.1.1 §§1.0–1.1, 4, first-aid good practice. Ordinary BLS applies to most lesser bleeds.",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "anzcor-bleeding"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "T18",
+      "category": "treatment",
+      "claim": "ANZCOR’s summary lists 45°C for 20 minutes for stonefish and stingray pain. Test the water first and use a lower temperature if needed to stay within the rescuer’s comfort limit.",
+      "source_ids": [
+        "anzcor-marine-envenomation"
+      ],
+      "evidence_strength": "Summary item 8 and §3 Fish Stings, good practice",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "anzcor-marine-envenomation"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "T19",
+      "category": "treatment",
+      "claim": "WMS supports primary tourniquet use by trained rescuers for life-threatening arterial limb bleeding, or temporary use for immediate movement or mass casualties.",
+      "source_ids": [
+        "wms-wound-2014-full"
+      ],
+      "evidence_strength": "Tourniquets, pp. S121–S122, primary use 1A and logistical stopgap 1B",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-wound-2014-full"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "T20",
+      "category": "treatment",
+      "claim": "Once alternative control is in place, WMS permits trained rescuers to release a short-term stopgap. Watch the wound and retighten immediately for rebleeding.",
+      "source_ids": [
+        "wms-wound-2014-full"
+      ],
+      "evidence_strength": "Tourniquet basics, p. S122, stopgap and intermittent perfusion recommendations, grade 1B",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-wound-2014-full"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "T21",
+      "category": "treatment",
+      "claim": "Beyond 2 hours WMS advises retaining the tourniquet until definitive evaluation. Never loosen it for intermittent perfusion.",
+      "source_ids": [
+        "wms-wound-2014-full"
+      ],
+      "evidence_strength": "Tourniquet basics, p. S122, prolonged application",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-wound-2014-full"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "T22",
+      "category": "other",
+      "claim": "For a lone rescuer, our practical approach is to summon help, start the lifesaving maneuver immediately within reach and address the other threat as soon as possible.",
+      "source_ids": [
+        "anzcor-bleeding",
+        "wms-drowning-2024"
+      ],
+      "evidence_strength": "ANZCOR §1.1 and WMS Initial Resuscitation, illustrative application where simultaneous care is impossible",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "T23",
+      "category": "evacuation",
+      "claim": "With normal lung sounds and no symptom beyond a mild cough, consider release from drowning care. Ideally a companion watches for 4–6 hours. Advise seeking medical help if symptoms develop.",
+      "source_ids": [
+        "wms-drowning-2024"
+      ],
+      "evidence_strength": "Decision to Evacuate, second bullet",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-drowning-2024"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "T24",
+      "category": "evacuation",
+      "claim": "When evacuation is difficult or would compromise the expedition, consider observing mild symptoms with normal mentation for 4–6 hours. Evacuate promptly for deterioration unless transport risks outweigh benefit.",
+      "source_ids": [
+        "wms-drowning-2024"
+      ],
+      "evidence_strength": "Decision to Evacuate, third bullet",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-drowning-2024"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "T25",
+      "category": "evacuation",
+      "claim": "If evacuation began for mild drowning symptoms and the patient remains asymptomatic for 4–6 hours, WMS suggests considering cancellation and resumption of activity.",
+      "source_ids": [
+        "wms-drowning-2024"
+      ],
+      "evidence_strength": "Decision to Evacuate, fourth bullet",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-drowning-2024"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "T26",
+      "category": "evacuation",
+      "claim": "After 4–6 hours of emergency department observation, discharge may be reasonable if mentation is normal, respiratory function has normalized and there has been no respiratory deterioration.",
+      "source_ids": [
+        "wms-drowning-2024"
+      ],
+      "evidence_strength": "Disposition in the Emergency Department, p. 102S, weak recommendation, low-quality evidence",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-drowning-2024"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "T27",
+      "category": "treatment",
+      "claim": "With severe bleeding, keep the patient warm, check vital signs frequently and give oxygen if trained and equipped. Give nothing by mouth, including medications.",
+      "source_ids": [
+        "anzcor-bleeding"
+      ],
+      "evidence_strength": "§4 Management of all severe bleeding",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "anzcor-bleeding"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "T28",
+      "category": "evacuation",
+      "claim": "Evacuate for early wound infection without appropriate antibiotics, progression despite antibiotics, fever or other systemic toxicity, palpable soft-tissue gas or concurrent hypothermia.",
+      "source_ids": [
+        "wms-wound-2014-full"
+      ],
+      "evidence_strength": "Evacuation, pp. S127–S128, grade 1C",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-wound-2014-full"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "T29",
+      "category": "treatment",
+      "claim": "WMS indicates systemic antibiotics for open fractures and for mammalian bites to the hand.",
+      "source_ids": [
+        "wms-wound-2014-full"
+      ],
+      "evidence_strength": "Infection Prophylaxis and Prevention, p. S127, grades 1A and 1B",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-wound-2014-full"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "T30",
+      "category": "treatment",
+      "claim": "For indicated irrigation, WMS recommends potable water as soon as practical and at least 1 L. Its general recommendation is 6–12 pounds per square inch (psi), especially for open fractures. Very high pressure risks tissue damage.",
+      "source_ids": [
+        "wms-wound-2014-full"
+      ],
+      "evidence_strength": "Irrigation recommendations, pp. S123–S124",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-wound-2014-full"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "T31",
+      "category": "treatment",
+      "claim": "For contaminated wounds the WMS matrix specifies high pressure and high volume (more than 1 L) with delayed primary closure. It classifies animal and human bites away from the face as contaminated.",
+      "source_ids": [
+        "wms-wound-2014-full"
+      ],
+      "evidence_strength": "Irrigation definitions, pp. S123–S124, and Table 2 including bite footnote, p. S126",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-wound-2014-full"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "T32",
+      "category": "prevention",
+      "claim": "If the vaccination history is unknown or the primary series is absent or incomplete, give indicated age-appropriate vaccine for any wound. After a complete series, give a booster at 5 or more years for dirty or major wounds and at 10 or more years for clean minor wounds.",
+      "source_ids": [
+        "cdc-tetanus-wound-guidance"
+      ],
+      "evidence_strength": "Vaccination status evaluation, all wounds and completed primary series",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-tetanus-wound-guidance"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "T33",
+      "category": "prevention",
+      "claim": "Give TIG 250 international units intramuscularly for a dirty or major wound with unknown, absent or incomplete vaccination, HIV or severe immunodeficiency. A clean minor wound never needs TIG.",
+      "source_ids": [
+        "cdc-tetanus-wound-guidance"
+      ],
+      "evidence_strength": "TIG assessment, prophylaxis indications and care",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-tetanus-wound-guidance"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "T34",
+      "category": "treatment",
+      "claim": "For suspected adult Vibrio wound infection, CDC recommends a third-generation cephalosporin such as ceftazidime 1–2 g IV or IM every 8 hours, plus doxycycline 100 mg orally or IV twice daily for 7–14 days.",
+      "source_ids": [
+        "cdc-vibrio-clinical"
+      ],
+      "evidence_strength": "Treating wound infection, recommended combination and dosing adjustment",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-vibrio-clinical"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "T35",
+      "category": "treatment",
+      "claim": "CDC alternatives include a third-generation cephalosporin plus a fluoroquinolone (for example, ciprofloxacin 500 mg orally twice daily in an adult), or a fluoroquinolone alone. Adjust dosing for renal and hepatic function.",
+      "source_ids": [
+        "cdc-vibrio-clinical"
+      ],
+      "evidence_strength": "Treating wound infection, alternate regimens and adjustments",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-vibrio-clinical"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "T36",
+      "category": "treatment",
+      "claim": "For children, CDC lists a third-generation cephalosporin plus either doxycycline or a fluoroquinolone. Adverse-effect concerns sometimes limit those options. Trimethoprim-sulfamethoxazole plus an aminoglycoside is an alternative.",
+      "source_ids": [
+        "cdc-vibrio-clinical"
+      ],
+      "evidence_strength": "Treating wound infection, pediatric options and reference 4",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-vibrio-clinical"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "T37",
+      "category": "prevention",
+      "claim": "Hawaiian shark safety advice reproduced by Scala and colleagues includes swimming with companions near assistance, following lifeguard advice, avoiding murky stream mouths after heavy rain and leaving calmly if a shark appears.",
+      "source_ids": [
+        "hawaii-shark-trauma"
+      ],
+      "evidence_strength": "Box 1, Hawaiian shark safety tips reproduced in a Level V series",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "T38",
+      "category": "prevention",
+      "claim": "Divers Alert Network advises avoiding coral contact, wearing a wetsuit or dive skin when feasible, carrying marine first-aid supplies and letting wounds heal before diving again.",
+      "source_ids": [
+        "dan-coral-cuts"
+      ],
+      "evidence_strength": "Prevention and Fitness to Dive, diver education",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "dan-coral-cuts"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "T39",
+      "category": "treatment",
+      "claim": "Pack grossly contaminated wounds open for delayed closure or healing by secondary intention. Leave significant devitalized tissue open. Preserve tissue of uncertain viability for skilled reassessment.",
+      "source_ids": [
+        "wms-wound-2014-full"
+      ],
+      "evidence_strength": "Primary vs delayed wound closure, p. S125 and Debridement, p. S124",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-wound-2014-full"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "T40",
+      "category": "treatment",
+      "claim": "An absent distal pulse confirms arterial occlusion. WMS places a second tourniquet immediately adjacent and proximal to the first if proper application of the first has failed to stop the bleeding.",
+      "source_ids": [
+        "wms-wound-2014-full"
+      ],
+      "evidence_strength": "Tourniquet basics, p. S122, arterial occlusion and second-device placement",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-wound-2014-full"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "T41",
+      "category": "evacuation",
+      "claim": "Pallor, a weak rapid pulse or declining alertness despite a dry dressing suggests hidden bleeding. Keep warm, give nothing by mouth and transfer urgently for blood and surgery.",
+      "source_ids": [
+        "who-bec-trauma",
+        "anzcor-bleeding"
+      ],
+      "evidence_strength": "Slides 13–14, 28, 101–102",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "who-bec-trauma",
+        "anzcor-bleeding"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "T42",
+      "category": "evacuation",
+      "claim": "Evacuate for early infection without appropriate antibiotics or progression despite them. Fever, confusion, shock or palpable tissue gas warrants urgent transfer.",
+      "source_ids": [
+        "wms-wound-2014-full"
+      ],
+      "evidence_strength": "WMS Evacuation, pp. S127–S128, infectious escalation criteria, grade 1C",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-wound-2014-full"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "T43",
+      "category": "evacuation",
+      "claim": "Evacuate for concurrent hypothermia, mammalian bites, possible rabies inoculation or tetanus-prone wounds needing immunization.",
+      "source_ids": [
+        "wms-wound-2014-full"
+      ],
+      "evidence_strength": "Evacuation, pp. S127–S128, grade 1C",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-wound-2014-full"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "T44",
+      "category": "treatment",
+      "claim": "In drowning with respiratory distress or arrest, give the highest available oxygen. Trained rescuers support ventilation with positive pressure and change methods if breaths fail to raise the chest.",
+      "source_ids": [
+        "wms-drowning-2024"
+      ],
+      "evidence_strength": "Initial Resuscitation and Oxygenation, pp. 96S–97S",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-drowning-2024"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "T45",
+      "category": "treatment",
+      "claim": "Open the airway. For apnea with a definite pulse give breaths. In drowning arrest WMS directs professionals to ventilate first, then give breaths and compressions before defibrillator use.",
+      "source_ids": [
+        "wms-drowning-2024",
+        "aha-2025-part10-drowning-section"
+      ],
+      "evidence_strength": "WMS Initial Resuscitation, pp. 96S–97S, professional ABC sequence and AHA 2025 Part 10, CPR Following Drowning and AED Use Following Drowning.",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-drowning-2024",
+        "aha-2025-part10-drowning-section"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "T46",
+      "category": "treatment",
+      "claim": "Early antibiotics and early surgery improve survival in Vibrio wound infection. The surgical team should debride necrotic tissue. Severe infection may require fasciotomy or amputation.",
+      "source_ids": [
+        "cdc-vibrio-clinical"
+      ],
+      "evidence_strength": "Treating wound infection, surgery and wound care",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-vibrio-clinical"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "T47",
+      "category": "other",
+      "claim": "For example, in drowning arrest with exsanguination, two rescuers can divide CPR and bleeding control. Alone, summon help, begin the maneuver at hand and address the other threat urgently.",
+      "source_ids": [
+        "anzcor-bleeding",
+        "wms-drowning-2024"
+      ],
+      "evidence_strength": "Initial Resuscitation and ANZCOR 9.1.1 §1.1, combined-threat field application",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "T48",
+      "category": "other",
+      "claim": "The mean time from injury to arrival at the first emergency department was 63 minutes in the referral cohort. Rescuers used tourniquets for limb wounds and pressure or hemostatic dressings for proximal or truncal wounds.",
+      "source_ids": [
+        "hawaii-shark-trauma"
+      ],
+      "evidence_strength": "Results, paragraph preceding Table 2, and Discussion",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "T49",
+      "category": "prevention",
+      "claim": "The 2014 WMS wound table excludes toxoid before 6 weeks of age. For an unvaccinated younger infant with a dirty puncture, give indicated TIG and arrange pediatric care for the vaccine schedule.",
+      "source_ids": [
+        "cdc-tetanus-wound-guidance",
+        "wms-wound-2014-full"
+      ],
+      "evidence_strength": "CDC TIG assessment and immunization schedule referral, WMS 2014 Table 1 footnote b, infant application",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "T50",
+      "category": "treatment",
+      "claim": "Avoid pressure immobilization for fish stings.",
+      "source_ids": [
+        "anzcor-marine-envenomation"
+      ],
+      "evidence_strength": "§3 Fish Stings, management, good practice statement",
+      "confidence": "moderate",
+      "recommendation": "against",
+      "recommendation_source_ids": [
+        "anzcor-marine-envenomation"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "T51",
+      "category": "treatment",
+      "claim": "In drowning arrest the 2025 American Heart Association guideline says trained rescuers may reasonably start with breaths if this does not delay compressions. Start CPR with breaths before applying an automated external defibrillator.",
+      "source_ids": [
+        "aha-2025-part10-drowning-section"
+      ],
+      "evidence_strength": "Part 10, CPR Following Drowning, recommendation 4 (2b C-EO) and supportive text, and AED Use Following Drowning, recommendation 1.",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "aha-2025-part10-drowning-section"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "T52",
+      "category": "prevention",
+      "claim": "For trauma patients aged 16 years and older at risk from water contamination, AAST recommends 3–5 days of prophylaxis. For salt water it lists doxycycline plus ceftazidime, or a fluoroquinolone.",
+      "source_ids": [
+        "aast-trauma-antibiotic-prophylaxis-2024"
+      ],
+      "evidence_strength": "Introduction, Methods, Table 1 Water contamination and Special considerations",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "aast-trauma-antibiotic-prophylaxis-2024"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "T53",
+      "category": "prevention",
+      "claim": "For an open extremity fracture at age 16 or older, start antibiotics within 1 hour of injury. Cover gram-positive organisms for Gustilo I and II and add gram-negative coverage for III. AAST describes 24 hours of fracture prophylaxis and allows shorter courses.",
+      "source_ids": [
+        "aast-trauma-antibiotic-prophylaxis-2024"
+      ],
+      "evidence_strength": "AAST Table 2 and Extremity, Recommendations and Discussion. Adult pathway ≥16 years, adjust for contamination.",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "aast-trauma-antibiotic-prophylaxis-2024"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "T54",
+      "category": "treatment",
+      "claim": "Arrange washout and debridement within 24 hours of an open fracture. AAST advises against continuing fracture prophylaxis beyond 24 hours after soft-tissue coverage.",
+      "source_ids": [
+        "aast-trauma-antibiotic-prophylaxis-2024"
+      ],
+      "evidence_strength": "Extremity, Recommendations and Table 2",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "aast-trauma-antibiotic-prophylaxis-2024"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "T55",
+      "category": "prevention",
+      "claim": "Children’s Health Queensland (CHQ) v7.0 advises pre-emptive antibiotics for severe water-contaminated injuries. Its course is 3 days without infection and 5 days for suspected infection when no pathogen has been identified.",
+      "source_ids": [
+        "chq-water-wounds-2026"
+      ],
+      "evidence_strength": "CHQ-GDL-63000 v7.0, p. 2 D–F, p. 4 Organism identified",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "chq-water-wounds-2026"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "T56",
+      "category": "treatment",
+      "claim": "For localized wounds needing antibiotics, CHQ lists oral doxycycline plus cefalexin for seawater, or oral trimethoprim-sulfamethoxazole for fresh, brackish or aquarium water. With soil or sewage contamination, it lists oral trimethoprim-sulfamethoxazole plus oral metronidazole.",
+      "source_ids": [
+        "chq-water-wounds-2026"
+      ],
+      "evidence_strength": "CHQ v7.0, pp. 2 E–F and 3, localized table and deep/systemic table",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "chq-water-wounds-2026"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "T57",
+      "category": "treatment",
+      "claim": "In the deep-injury or systemic-illness table, CHQ groups shark and crocodile bites with soil or sewage exposure even when the bite occurred offshore.",
+      "source_ids": [
+        "chq-water-wounds-2026"
+      ],
+      "evidence_strength": "CHQ v7.0 p. 3, lower table, # footnote and septic shock with anaphylaxis row",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "chq-water-wounds-2026"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "T58",
+      "category": "other",
+      "claim": "Queensland’s dose table covers children older than 1 month through 18 years with normal renal function. Its oral doxycycline bands begin at 10 kg.",
+      "source_ids": [
+        "chq-water-wounds-2026"
+      ],
+      "evidence_strength": "CHQ v7.0 p. 4, dose table heading and oral doxycycline rows",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "T59",
+      "category": "prevention",
+      "claim": "In the US, eligible children under 7 years receive diphtheria and tetanus toxoids and acellular pertussis vaccine (DTaP). From age 7 use Tdap or Td according to vaccination history and the age-appropriate schedule.",
+      "source_ids": [
+        "cdc-tetanus-vaccine-recommendations"
+      ],
+      "evidence_strength": "CDC Tetanus Vaccine Recommendations, Background, Catch-up guidance, Adults and Patients with a contraindication",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-tetanus-vaccine-recommendations"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "T60",
+      "category": "treatment",
+      "claim": "WMS recommends nonsteroidal anti-inflammatory drugs as first-line analgesics in the absence of contraindications, at the lowest effective dose for the shortest time. Avoid them in pregnancy, known renal dysfunction, or a history of bariatric surgery or gastrointestinal bleeding.",
+      "source_ids": [
+        "doi-10-1177-10806032241248422"
+      ],
+      "evidence_strength": "2024 acute pain guideline, Non-Steroidal Anti-Inflammatories, manuscript pp. 16–18, lines 330–388",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "doi-10-1177-10806032241248422"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "T61",
+      "category": "treatment",
+      "claim": "When oral acetaminophen is feasible, WMS prefers it. Across all routes the daily maximum is the lower of 60 mg/kg and 4 g, in four divided doses.",
+      "source_ids": [
+        "doi-10-1177-10806032241248422"
+      ],
+      "evidence_strength": "Acetaminophen, manuscript pp. 14–15, lines 301–326",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "doi-10-1177-10806032241248422"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "T62",
+      "category": "other",
+      "claim": "US Tylenol Extra Strength contains 500 mg of acetaminophen per caplet. From age 12 the label directs two caplets by mouth every 6 hours while symptoms last. The limit is six caplets (3,000 mg) in 24 hours unless a doctor directs otherwise.",
+      "source_ids": [
+        "tylenol-extra-strength-us-2026"
+      ],
+      "evidence_strength": "Drug Facts pp. 1–2, Uses, Warnings and Directions",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false,
+      "label_native": "regimen"
+    },
+    {
+      "id": "T63",
+      "category": "other",
+      "claim": "The US HEB ibuprofen label starts at 200 mg orally every 4–6 hours from age 12. If one tablet does not relieve symptoms, two may be used. The limit without a doctor’s direction is six tablets (1,200 mg) in 24 hours.",
+      "source_ids": [
+        "ibuprofen-otc-200-us"
+      ],
+      "evidence_strength": "Drug Facts pp. 1–3, active ingredient, Uses, Warnings and Directions",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false,
+      "label_native": "regimen"
+    },
+    {
+      "id": "T64",
+      "category": "other",
+      "claim": "The FORTAZ pharmacy bulk package is restricted to pharmacy-prepared intravenous admixtures and requires further dilution. Its label prefers intravenous delivery in severe infection, especially with shock.",
+      "source_ids": [
+        "fortaz-ceftazidime-injection-us"
+      ],
+      "evidence_strength": "Description p. 1, Administration and Directions for Proper Use of Pharmacy Bulk Package, pp. 11–12",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false,
+      "label_native": "safety"
+    },
+    {
+      "id": "T65",
+      "category": "other",
+      "claim": "The US doxycycline hyclate capsule is oral. Tetracycline hypersensitivity is a contraindication. For children aged 8 years or younger the label reserves use for severe or life-threatening illness when expected benefit outweighs risk, particularly without alternatives.",
+      "source_ids": [
+        "doxycycline-hyclate-capsules-us-label"
+      ],
+      "evidence_strength": "Description, Contraindications, Warnings pp. 5–6 and Pediatric Use",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false,
+      "label_native": "safety"
+    },
+    {
+      "id": "T66",
+      "category": "treatment",
+      "claim": "For pediatric hemorrhagic shock, a qualified clinician activates the pediatric hemorrhage protocol, limits crystalloid and gives blood as soon as available.",
+      "source_ids": [
+        "rcuk-paediatric-life-support-2025",
+        "who-bec-trauma"
+      ],
+      "evidence_strength": "RCUK 2025, In children with haemorrhagic shock, and BEC slide 95",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "rcuk-paediatric-life-support-2025",
+        "who-bec-trauma"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "T67",
+      "category": "other",
+      "claim": "For example, if the boat lacks the needed antibiotic or oxygen, request an equipped intercept or earliest access ashore. Continue available care and transport.",
+      "source_ids": [
+        "who-bec-trauma",
+        "cdc-vibrio-clinical"
+      ],
+      "evidence_strength": "Editorial application of BEC slides 14, 95, 101–102 and CDC Treating wound infection. Intercept is an example.",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "T68",
+      "category": "treatment",
+      "claim": "Arrange rapid orthopedic transfer for every open fracture. Control bleeding, irrigate, dress and splint. Give protocol-selected systemic antibiotics promptly or arrange the first dose en route.",
+      "source_ids": [
+        "who-bec-trauma",
+        "wms-wound-2014-full"
+      ],
+      "evidence_strength": "BEC slide 78 and WMS Wound Infection Prophylaxis Recommendation 1A",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "who-bec-trauma",
+        "wms-wound-2014-full"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "T69",
+      "category": "other",
+      "claim": "The ibuprofen label directs pregnant or breastfeeding patients to ask a health professional before use. At 20 weeks of pregnancy or later, use requires specific direction from a doctor.",
+      "source_ids": [
+        "ibuprofen-otc-200-us"
+      ],
+      "evidence_strength": "Warnings, pp. 2–3, pregnancy and breastfeeding",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false,
+      "label_native": "safety"
+    },
+    {
+      "id": "T70",
+      "category": "treatment",
+      "claim": "For adult analgesia, WMS describes ibuprofen 200–400 mg orally every 6 hours as needed.",
+      "source_ids": [
+        "doi-10-1177-10806032241248422"
+      ],
+      "evidence_strength": "Non-Steroidal Anti-Inflammatories, p. 17 lines 359–364, recommended analgesic dosing in discussion. Graded recommendations p. 18 concern the NSAID class.",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "doi-10-1177-10806032241248422"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "T71",
+      "category": "treatment",
+      "claim": "For deep or systemic shark wounds without septic shock, CHQ lists IV cefepime plus metronidazole when there is no risk for methicillin-resistant Staphylococcus aureus (MRSA). With MRSA risk it pairs IV cefepime with IV lincomycin or clindamycin.",
+      "source_ids": [
+        "chq-water-wounds-2026"
+      ],
+      "evidence_strength": "Version 7.0 p. 3 lower table, soil/sewage # footnote and MRSA rows",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "chq-water-wounds-2026"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "T72",
+      "category": "treatment",
+      "claim": "For septic shock after a deep shark bite or soil or sewage exposure, the CHQ table places IV cefepime, vancomycin and either lincomycin or clindamycin with infectious diseases consultation in the MRSA risk row. A separate row for septic shock with penicillin anaphylaxis substitutes meropenem for cefepime and retains consultation. The no-risk cell has no separate shock instruction. If MRSA risk is absent or unclear, use the local pediatric sepsis pathway immediately with urgent infectious diseases advice while arranging transfer.",
+      "source_ids": [
+        "chq-water-wounds-2026",
+        "chq-water-wounds-v7-grid"
+      ],
+      "evidence_strength": "Version 7.0 p. 3 lower table, MRSA risk cell and separate anaphylaxis row. Last sentence is clinical synthesis.",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "T73",
+      "category": "prevention",
+      "claim": "A severe allergic reaction to a prior dose or a vaccine component contraindicates further doses of that vaccine. For a pertussis-specific contraindication at age 7 or older, CDC specifies Td instead of Tdap.",
+      "source_ids": [
+        "cdc-tetanus-vaccine-recommendations"
+      ],
+      "evidence_strength": "Patients with a contraindication, including separate referral for children under 7",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-tetanus-vaccine-recommendations"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "T74",
+      "category": "treatment",
+      "claim": "After submersion, an apneic patient with a definite pulse needs immediate rescue breaths. In hypoxic cardiac arrest, WMS directs professional rescuers to open the airway and give positive-pressure breaths before starting compressions.",
+      "source_ids": [
+        "wms-drowning-2024"
+      ],
+      "evidence_strength": "Initial Resuscitation and Oxygenation, pp. 96S–97S, traditional airway-breathing-circulation model",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-drowning-2024"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "T75",
+      "category": "other",
+      "claim": "CHQ’s discussion of dental safety in children younger than 8 cites short courses of doxycycline (under 21 days).",
+      "source_ids": [
+        "chq-water-wounds-2026"
+      ],
+      "evidence_strength": "Version 7.0 p. 4, note beside oral doxycycline bands, citing AAP. This is not a duration for invasive infection.",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "T76",
+      "category": "other",
+      "claim": "WMS notes that a superficial wound smaller than 1 cm without gross contamination is unlikely to benefit from irrigation.",
+      "source_ids": [
+        "wms-wound-2014-full"
+      ],
+      "evidence_strength": "Irrigation, p. S123, discussion immediately before the pressure and volume recommendations",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": true
+    },
+    {
+      "id": "T77",
+      "category": "treatment",
+      "claim": "Penetrating neck wounds need immediate airway-capable surgical transfer. Stabilize any object, press externally, keep the airway clear and insert nothing.",
+      "source_ids": [
+        "who-bec-trauma"
+      ],
+      "evidence_strength": "BEC slide 70, Neck injury",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "who-bec-trauma"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "T78",
+      "category": "treatment",
+      "claim": "For a sucking chest wound give available oxygen and transfer now for drainage. With spontaneous breathing, leave open, use clean dry nonocclusive gauze or consider a vented seal.",
+      "source_ids": [
+        "aha-redcross-2024-first-aid-full",
+        "who-bec-trauma",
+        "naemsp-traumatic-pneumothorax-full"
+      ],
+      "evidence_strength": "Open Chest Wounds, recommendations 1–3. BEC slides 23–24, 71 for oxygen and destination. NAEMSP Open Pneumothorax for spontaneous breathing.",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "aha-redcross-2024-first-aid-full",
+        "who-bec-trauma",
+        "naemsp-traumatic-pneumothorax-full"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "T79",
+      "category": "treatment",
+      "claim": "Watch breathing continuously. Loosen or remove the dressing if breathing worsens. With positive-pressure breaths avoid seals, watch for blockage by blood or dressings and remove any occluding cover.",
+      "source_ids": [
+        "naemsp-traumatic-pneumothorax-full",
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "evidence_strength": "Open Pneumothorax, pp. 11–12. AHA/Red Cross Open Chest Wounds, recommendation 2.",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "naemsp-traumatic-pneumothorax-full",
+        "aha-redcross-2024-first-aid-full"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "T80",
+      "category": "treatment",
+      "claim": "Unilateral loss of air entry with severe respiratory compromise or shock suggests tension. If it persists after relieving any occlusion, a trained, equipped clinician decompresses now per protocol.",
+      "source_ids": [
+        "nice-ng39-trauma-recommendations",
+        "naemsp-traumatic-pneumothorax-full",
+        "who-bec-trauma"
+      ],
+      "evidence_strength": "NG39 1.3.1, 1.3.4–6. NAEMSP Treatment and Confirming Successful Pleural Decompression. BEC slides 23–24, 71.",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "nice-ng39-trauma-recommendations",
+        "naemsp-traumatic-pneumothorax-full",
+        "who-bec-trauma"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "T81",
+      "category": "treatment",
+      "claim": "Check pulse, refill and sensation. Expect no pulse below a working tourniquet. For fracture ischemia, trained clinicians reduce, splint and recheck now. Persistent ischemia → urgent vascular care.",
+      "source_ids": [
+        "who-bec-trauma",
+        "acs-acep-naemsp-hemorrhage-2023"
+      ],
+      "evidence_strength": "BEC slides 77–78, Extremity Fracture with Poor Perfusion and Open Fracture. Field synthesis with joint tourniquet endpoint, §2",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "who-bec-trauma"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "T82",
+      "category": "treatment",
+      "claim": "Without oxygen, use bag-mask breaths with air if skilled, mouth-to-mask or mouth-to-mouth. Lay rescuers unable to give breaths can give compressions in arrest.",
+      "source_ids": [
+        "wms-drowning-2024",
+        "aha-2025-part10-drowning-section"
+      ],
+      "evidence_strength": "WMS 96S–97S, Initial Resuscitation and Oxygenation. AHA 2025 Part 10, CPR Following Drowning, recommendations 2–3.",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-drowning-2024",
+        "aha-2025-part10-drowning-section"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "T83",
+      "category": "other",
+      "claim": "The 2025 Heartsaver instructor material reproduces the 2024 drowning update, which describes compressions alone as reasonable when a rescuer is untrained, unwilling or unable to give breaths.",
+      "source_ids": [
+        "aha-heartsaver-changes-2025"
+      ],
+      "evidence_strength": "Heartsaver interim training material, p. 26, Resuscitation Following Drowning, “2024 Changes”",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "T84",
+      "category": "treatment",
+      "claim": "WMS Table 2 classifies wounds presenting after 8–12 hours as contaminated, or after 24 hours on the face. Groin and axillary wounds and compression-induced stellate wounds are at least dirty. When categories overlap, use the dirtier one.",
+      "source_ids": [
+        "wms-wound-2014-full"
+      ],
+      "evidence_strength": "Table 2, p. S126, all qualifications below the matrix",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-wound-2014-full"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "T85",
+      "category": "other",
+      "claim": "For example, at 50 kg the WMS limit works out to 3,000 mg daily and 750 mg per divided dose. Two 500 mg caplets would exceed that single dose even if the day’s total stayed within the label limit.",
+      "source_ids": [
+        "doi-10-1177-10806032241248422",
+        "tylenol-extra-strength-us-2026"
+      ],
+      "evidence_strength": "Illustrative calculation from manuscript p. 15, lines 320–326 and Tylenol Drug Facts, Directions",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": true
+    },
+    {
+      "id": "T86",
+      "category": "other",
+      "claim": "Both labels direct users to stop and ask a doctor if pain worsens or lasts more than 10 days, fever worsens or lasts more than 3 days, redness or swelling is present, or new symptoms appear. Tylenol limits use to 10 days unless a doctor directs otherwise.",
+      "source_ids": [
+        "tylenol-extra-strength-us-2026",
+        "ibuprofen-otc-200-us"
+      ],
+      "evidence_strength": "Both Drug Facts panels, Stop use and ask a doctor. Tylenol Directions, doctor-directed exception to 10-day duration.",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false,
+      "label_native": "safety"
+    },
+    {
+      "id": "T87",
+      "category": "other",
+      "claim": "Ask a doctor before ibuprofen if any stomach bleeding warning applies. These include age 60 or older, prior ulcers or bleeding, anticoagulants, steroids, other nonsteroidal anti-inflammatory drugs, three or more alcoholic drinks daily, or use beyond directions.",
+      "source_ids": [
+        "ibuprofen-otc-200-us"
+      ],
+      "evidence_strength": "Drug Facts, Stomach bleeding warning and Ask a doctor before use",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false,
+      "label_native": "safety"
+    },
+    {
+      "id": "T88",
+      "category": "treatment",
+      "claim": "In pediatric hemorrhagic shock, RCUK limits crystalloid to a maximum of 20 mL/kg and calls for blood as soon as available. Reassess perfusion and look for overload after each bolus.",
+      "source_ids": [
+        "rcuk-paediatric-life-support-2025"
+      ],
+      "evidence_strength": "Paediatric life support 2025, Management of circulatory failure and In children with haemorrhagic shock",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "rcuk-paediatric-life-support-2025"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "T89",
+      "category": "treatment",
+      "claim": "The 2023 US prehospital hemorrhage statement recommends blood products for patients in hemorrhagic shock when available through a transfusion protocol.",
+      "source_ids": [
+        "acs-acep-naemsp-hemorrhage-2023"
+      ],
+      "evidence_strength": "Damage control resuscitation, and §8 Pediatric considerations (c–e)",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "acs-acep-naemsp-hemorrhage-2023"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "T90",
+      "category": "other",
+      "claim": "At exactly 2 hours WMS sets no clock-based rule. Maintain hemostasis while the trained rescuer assesses whether monitored stopgap release is feasible.",
+      "source_ids": [
+        "wms-wound-2014-full"
+      ],
+      "evidence_strength": "Application of Tourniquet basics, p. S122. Exact equality has no separate rule.",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": true
+    },
+    {
+      "id": "T91",
+      "category": "evacuation",
+      "claim": "A major trauma center is usually the destination. When urgent treatment is needed sooner, the regional trauma network may route the patient through an intermediate trauma unit.",
+      "source_ids": [
+        "nice-ng39-trauma-recommendations"
+      ],
+      "evidence_strength": "NG39 1.1.1, Immediate destination after injury",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "nice-ng39-trauma-recommendations"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "T92",
+      "category": "treatment",
+      "claim": "If shock persists after chest decompression, check for failed or recurrent tension and other causes, including hemorrhage. Continue support and escalate under the retrieval service’s protocol.",
+      "source_ids": [
+        "naemsp-traumatic-pneumothorax-full"
+      ],
+      "evidence_strength": "Confirming Successful Pleural Decompression, Need for Downstream Intervention and Open Pneumothorax",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "naemsp-traumatic-pneumothorax-full"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "T93",
+      "category": "other",
+      "claim": "A child can maintain normal blood pressure despite blood loss. A weak pulse, cool extremities or declining alertness can precede hypotension.",
+      "source_ids": [
+        "who-bec-trauma",
+        "acs-acep-naemsp-hemorrhage-2023"
+      ],
+      "evidence_strength": "BEC slides 13–14, 92 and 95. ACS/ACEP/NAEMSP §8(a), pediatric hemorrhage and late hypotension.",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": false
+    },
+    {
+      "id": "T94",
+      "category": "treatment",
+      "claim": "Reassess breathing and perfusion en route for chest drainage. Without decompression capability, give available oxygen, assist inadequate breathing and request advanced retrieval now.",
+      "source_ids": [
+        "who-bec-trauma",
+        "naemsp-traumatic-pneumothorax-full"
+      ],
+      "evidence_strength": "BEC slides 23–24, 71, 101–102 and NAEMSP Treatment, Confirming Successful Pleural Decompression and Need for Downstream Intervention",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "who-bec-trauma",
+        "naemsp-traumatic-pneumothorax-full"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "T95",
+      "category": "other",
+      "claim": "WMS 2014 advises temporizing oral antibiotics when evacuation of an unimmunized patient with a tetanus-prone wound will be delayed or logistically difficult.",
+      "source_ids": [
+        "wms-wound-2014-full"
+      ],
+      "evidence_strength": "Immunization, Tetanus (text preceding Table 1), pp. S120–S121 and Evacuation, pp. S127–S128. CDC wound care, vaccine and TIG assessment.",
+      "confidence": "moderate",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "wilderness_specific": true
+    },
+    {
+      "id": "T96",
+      "category": "treatment",
+      "claim": "US EMS conversion requires a trained medical professional, anticipated transport over 2 hours to surgical support, application under 6 hours, no shock, no complete or near-complete amputation, and continuous observation for rebleeding during transport. The joint statement excludes systolic pressure <90 mmHg at ages 10–64 years or <110 mmHg from age 65 years. It gives no cutoff here for younger children. Keep control and seek pediatric direction for them. Place the loose backup 2 to 4 inches proximal to the wound, or proximal to the original if it occupies that site.",
+      "source_ids": [
+        "acs-acep-naemsp-hemorrhage-2023"
+      ],
+      "evidence_strength": "§2 IV Tourniquet conversion, a–c, pp. e2–e3",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "acs-acep-naemsp-hemorrhage-2023"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "T97",
+      "category": "treatment",
+      "claim": "WMS supports primary closure of most clean wounds up to 6 hours after injury, or up to 10 hours on the face or scalp.",
+      "source_ids": [
+        "wms-wound-2014-full"
+      ],
+      "evidence_strength": "Timing of wound closure, p. S125, grade 1C",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-wound-2014-full"
+      ],
+      "wilderness_specific": true
+    },
+    {
+      "id": "T98",
+      "category": "treatment",
+      "claim": "The US EMS statement excepts children under 2 years from its advice on using adult tourniquets. If the device is too large or fails to occlude arterial flow, maintain direct pressure.",
+      "source_ids": [
+        "acs-acep-naemsp-hemorrhage-2023"
+      ],
+      "evidence_strength": "§8 Pediatric considerations, b–e, p. e6",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "acs-acep-naemsp-hemorrhage-2023"
+      ],
+      "wilderness_specific": false
+    },
+    {
+      "id": "T99",
+      "category": "treatment",
+      "claim": "For pediatric hypovolemic shock, RCUK uses 10 mL/kg crystalloid boluses. Balanced isotonic crystalloid is first line. Use normal saline if balanced fluid is unavailable. In severe traumatic brain injury or diabetic ketoacidosis, RCUK notes that normal saline may be preferred.",
+      "source_ids": [
+        "rcuk-paediatric-life-support-2025"
+      ],
+      "evidence_strength": "Circulation and In children with haemorrhagic shock, 2025 pediatric life support",
+      "confidence": "moderate",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "rcuk-paediatric-life-support-2025"
+      ],
+      "wilderness_specific": false
+    }
+  ],
+  "numeric_claims": [
+    {
+      "claim_id": "N01",
+      "type": "temperature",
+      "statement": "ANZCOR’s summary lists 45°C for 20 minutes for stonefish and stingray pain. Test the water first and use a lower temperature if needed to stay within the rescuer’s comfort limit.",
+      "source_ids": [
+        "anzcor-marine-envenomation"
+      ],
+      "source_location": "Summary item 8 and §3 Fish Stings, good practice",
+      "value": "45",
+      "unit": "°C",
+      "indication": "Summary temperature for stonefish and stingray pain, limited by rescuer comfort",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "anzcor-marine-envenomation"
+      ],
+      "verified": false
+    },
+    {
+      "claim_id": "N02",
+      "type": "duration",
+      "statement": "ANZCOR’s summary lists 45°C for 20 minutes for stonefish and stingray pain. Test the water first and use a lower temperature if needed to stay within the rescuer’s comfort limit.",
+      "source_ids": [
+        "anzcor-marine-envenomation"
+      ],
+      "source_location": "Summary item 8 and §3 Fish Stings, good practice",
+      "value": "20",
+      "unit": "minutes",
+      "indication": "Summary immersion duration for stonefish and stingray pain",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "anzcor-marine-envenomation"
+      ],
+      "verified": false
+    },
+    {
+      "claim_id": "N03",
+      "type": "other",
+      "statement": "Follow the device instructions or, if these are missing, place it 5 cm above the bleeding point. Avoid joints, the wound and clothing if possible. Keep the tourniquet visible.",
+      "source_ids": [
+        "anzcor-bleeding"
+      ],
+      "source_location": "§1.4 Arterial tourniquet, application paragraph",
+      "value": "5",
+      "unit": "cm",
+      "indication": "Above bleeding point only if device instructions unavailable",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "anzcor-bleeding"
+      ],
+      "verified": false
+    },
+    {
+      "claim_id": "N04",
+      "type": "timing_criterion",
+      "statement": "Beyond 2 hours WMS advises retaining the tourniquet until definitive evaluation. Never loosen it for intermittent perfusion.",
+      "source_ids": [
+        "wms-wound-2014-full"
+      ],
+      "source_location": "Tourniquet basics, p. S122, prolonged application",
+      "value": "2",
+      "unit": "hours",
+      "indication": "Retention until definitive evaluation when duration exceeds this value",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-wound-2014-full"
+      ],
+      "verified": false
+    },
+    {
+      "claim_id": "N05",
+      "type": "duration",
+      "statement": "With normal lung sounds and no symptom beyond a mild cough, consider release from drowning care. Ideally a companion watches for 4–6 hours. Advise seeking medical help if symptoms develop.",
+      "source_ids": [
+        "wms-drowning-2024"
+      ],
+      "source_location": "Decision to Evacuate, second bullet",
+      "value": "4–6",
+      "unit": "hours",
+      "indication": "Companion monitoring after release",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-drowning-2024"
+      ],
+      "verified": false
+    },
+    {
+      "claim_id": "N06",
+      "type": "duration",
+      "statement": "When evacuation is difficult or would compromise the expedition, consider observing mild symptoms with normal mentation for 4–6 hours. Evacuate promptly for deterioration unless transport risks outweigh benefit.",
+      "source_ids": [
+        "wms-drowning-2024"
+      ],
+      "source_location": "Decision to Evacuate, third bullet",
+      "value": "4–6",
+      "unit": "hours",
+      "indication": "Remote observation of mild symptoms with normal mentation",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-drowning-2024"
+      ],
+      "verified": false
+    },
+    {
+      "claim_id": "N07",
+      "type": "duration",
+      "statement": "If evacuation began for mild drowning symptoms and the patient remains asymptomatic for 4–6 hours, WMS suggests considering cancellation and resumption of activity.",
+      "source_ids": [
+        "wms-drowning-2024"
+      ],
+      "source_location": "Decision to Evacuate, fourth bullet",
+      "value": "4–6",
+      "unit": "hours",
+      "indication": "Asymptomatic interval during evacuation for mild symptoms",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-drowning-2024"
+      ],
+      "verified": false
+    },
+    {
+      "claim_id": "N08",
+      "type": "duration",
+      "statement": "After 4–6 hours of emergency department observation, discharge may be reasonable if mentation is normal, respiratory function has normalized and there has been no respiratory deterioration.",
+      "source_ids": [
+        "wms-drowning-2024"
+      ],
+      "source_location": "Disposition in the Emergency Department, p. 102S, weak recommendation, low-quality evidence",
+      "value": "4–6",
+      "unit": "hours",
+      "indication": "ED observation before considering discharge",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-drowning-2024"
+      ],
+      "verified": false
+    },
+    {
+      "claim_id": "N09",
+      "type": "fluid_volume",
+      "statement": "For indicated irrigation, WMS recommends potable water as soon as practical and at least 1 L. Its general recommendation is 6–12 pounds per square inch (psi), especially for open fractures. Very high pressure risks tissue damage.",
+      "source_ids": [
+        "wms-wound-2014-full"
+      ],
+      "source_location": "Irrigation recommendations, pp. S123–S124",
+      "value": "1",
+      "unit": "L",
+      "indication": "General minimum for indicated irrigation",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-wound-2014-full"
+      ],
+      "verified": false
+    },
+    {
+      "claim_id": "N10",
+      "type": "pressure",
+      "statement": "For indicated irrigation, WMS recommends potable water as soon as practical and at least 1 L. Its general recommendation is 6–12 pounds per square inch (psi), especially for open fractures. Very high pressure risks tissue damage.",
+      "source_ids": [
+        "wms-wound-2014-full"
+      ],
+      "source_location": "Irrigation recommendations, pp. S123–S124",
+      "value": "6–12",
+      "unit": "psi",
+      "indication": "Recommended irrigation pressure, especially for open fracture",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-wound-2014-full"
+      ],
+      "verified": false
+    },
+    {
+      "claim_id": "N11",
+      "type": "fluid_volume",
+      "statement": "For contaminated wounds the WMS matrix specifies high pressure and high volume (more than 1 L) with delayed primary closure. It classifies animal and human bites away from the face as contaminated.",
+      "source_ids": [
+        "wms-wound-2014-full"
+      ],
+      "source_location": "Irrigation definitions, pp. S123–S124, and Table 2 including bite footnote, p. S126",
+      "value": "1",
+      "unit": "L",
+      "indication": "High volume in matrix exceeds this value for contaminated wounds",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-wound-2014-full"
+      ],
+      "verified": false
+    },
+    {
+      "claim_id": "N12",
+      "type": "timing_criterion",
+      "statement": "If the vaccination history is unknown or the primary series is absent or incomplete, give indicated age-appropriate vaccine for any wound. After a complete series, give a booster at 5 or more years for dirty or major wounds and at 10 or more years for clean minor wounds.",
+      "source_ids": [
+        "cdc-tetanus-wound-guidance"
+      ],
+      "source_location": "Vaccination status evaluation, all wounds and completed primary series",
+      "value": "5",
+      "unit": "years",
+      "indication": "Dirty or major wound after complete primary series, inclusive",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-tetanus-wound-guidance"
+      ],
+      "verified": false
+    },
+    {
+      "claim_id": "N13",
+      "type": "timing_criterion",
+      "statement": "If the vaccination history is unknown or the primary series is absent or incomplete, give indicated age-appropriate vaccine for any wound. After a complete series, give a booster at 5 or more years for dirty or major wounds and at 10 or more years for clean minor wounds.",
+      "source_ids": [
+        "cdc-tetanus-wound-guidance"
+      ],
+      "source_location": "Vaccination status evaluation, all wounds and completed primary series",
+      "value": "10",
+      "unit": "years",
+      "indication": "Clean minor wound after complete primary series, inclusive",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-tetanus-wound-guidance"
+      ],
+      "verified": false
+    },
+    {
+      "claim_id": "N14",
+      "type": "medication_dose",
+      "statement": "Give TIG 250 international units intramuscularly for a dirty or major wound with unknown, absent or incomplete vaccination, HIV or severe immunodeficiency. A clean minor wound never needs TIG.",
+      "source_ids": [
+        "cdc-tetanus-wound-guidance"
+      ],
+      "source_location": "TIG assessment, prophylaxis indications and care",
+      "value": "250",
+      "unit": "international units",
+      "indication": "TIG when indicated for dirty or major wounds",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-tetanus-wound-guidance"
+      ],
+      "verified": false,
+      "drug": "tetanus immune globulin",
+      "route": "intramuscular"
+    },
+    {
+      "claim_id": "N15",
+      "type": "medication_dose",
+      "statement": "For suspected adult Vibrio wound infection, CDC recommends a third-generation cephalosporin such as ceftazidime 1–2 g IV or IM every 8 hours, plus doxycycline 100 mg orally or IV twice daily for 7–14 days.",
+      "source_ids": [
+        "cdc-vibrio-clinical"
+      ],
+      "source_location": "Treating wound infection, recommended combination and dosing adjustment",
+      "value": "1–2",
+      "unit": "g",
+      "indication": "Example cephalosporin component with doxycycline",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-vibrio-clinical"
+      ],
+      "verified": false,
+      "drug": "ceftazidime",
+      "route": "IV or IM",
+      "frequency": "every 8 hours",
+      "population": "Adult"
+    },
+    {
+      "claim_id": "N16",
+      "type": "timing_criterion",
+      "statement": "For suspected adult Vibrio wound infection, CDC recommends a third-generation cephalosporin such as ceftazidime 1–2 g IV or IM every 8 hours, plus doxycycline 100 mg orally or IV twice daily for 7–14 days.",
+      "source_ids": [
+        "cdc-vibrio-clinical"
+      ],
+      "source_location": "Treating wound infection, recommended combination and dosing adjustment",
+      "value": "8",
+      "unit": "hours",
+      "indication": "Ceftazidime dosing interval",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-vibrio-clinical"
+      ],
+      "verified": false,
+      "drug": "ceftazidime",
+      "route": "IV or IM",
+      "frequency": "every 8 hours",
+      "population": "Adult"
+    },
+    {
+      "claim_id": "N17",
+      "type": "medication_dose",
+      "statement": "For suspected adult Vibrio wound infection, CDC recommends a third-generation cephalosporin such as ceftazidime 1–2 g IV or IM every 8 hours, plus doxycycline 100 mg orally or IV twice daily for 7–14 days.",
+      "source_ids": [
+        "cdc-vibrio-clinical"
+      ],
+      "source_location": "Treating wound infection, recommended combination and dosing adjustment",
+      "value": "100",
+      "unit": "mg",
+      "indication": "Doxycycline component with a third-generation cephalosporin",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-vibrio-clinical"
+      ],
+      "verified": false,
+      "drug": "doxycycline",
+      "route": "oral or IV",
+      "frequency": "twice daily",
+      "population": "Adult"
+    },
+    {
+      "claim_id": "N18",
+      "type": "duration",
+      "statement": "For suspected adult Vibrio wound infection, CDC recommends a third-generation cephalosporin such as ceftazidime 1–2 g IV or IM every 8 hours, plus doxycycline 100 mg orally or IV twice daily for 7–14 days.",
+      "source_ids": [
+        "cdc-vibrio-clinical"
+      ],
+      "source_location": "Treating wound infection, recommended combination and dosing adjustment",
+      "value": "7–14",
+      "unit": "days",
+      "indication": "Duration given for doxycycline",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-vibrio-clinical"
+      ],
+      "verified": false,
+      "drug": "doxycycline",
+      "route": "oral or IV",
+      "frequency": "twice daily",
+      "population": "Adult"
+    },
+    {
+      "claim_id": "N19",
+      "type": "medication_dose",
+      "statement": "CDC alternatives include a third-generation cephalosporin plus a fluoroquinolone (for example, ciprofloxacin 500 mg orally twice daily in an adult), or a fluoroquinolone alone. Adjust dosing for renal and hepatic function.",
+      "source_ids": [
+        "cdc-vibrio-clinical"
+      ],
+      "source_location": "Treating wound infection, alternate regimens and adjustments",
+      "value": "500",
+      "unit": "mg",
+      "indication": "Example fluoroquinolone in the alternative combination",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-vibrio-clinical"
+      ],
+      "verified": false,
+      "drug": "ciprofloxacin",
+      "route": "oral",
+      "frequency": "twice daily",
+      "population": "Adult"
+    },
+    {
+      "claim_id": "N20",
+      "type": "timing_criterion",
+      "statement": "For suspected adult Vibrio wound infection, CDC recommends a third-generation cephalosporin such as ceftazidime 1–2 g IV or IM every 8 hours, plus doxycycline 100 mg orally or IV twice daily for 7–14 days.",
+      "source_ids": [
+        "cdc-vibrio-clinical"
+      ],
+      "source_location": "Treating wound infection, recommended combination and dosing adjustment",
+      "value": "twice",
+      "unit": "daily",
+      "indication": "Dosing frequency in the adult combination",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-vibrio-clinical"
+      ],
+      "verified": false,
+      "drug": "doxycycline",
+      "route": "oral or IV",
+      "frequency": "twice daily",
+      "population": "Adult"
+    },
+    {
+      "claim_id": "N21",
+      "type": "timing_criterion",
+      "statement": "CDC alternatives include a third-generation cephalosporin plus a fluoroquinolone (for example, ciprofloxacin 500 mg orally twice daily in an adult), or a fluoroquinolone alone. Adjust dosing for renal and hepatic function.",
+      "source_ids": [
+        "cdc-vibrio-clinical"
+      ],
+      "source_location": "Treating wound infection, alternate regimens and adjustments",
+      "value": "twice",
+      "unit": "daily",
+      "indication": "Dosing frequency in the adult combination",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-vibrio-clinical"
+      ],
+      "verified": false,
+      "drug": "ciprofloxacin",
+      "route": "oral",
+      "frequency": "twice daily",
+      "population": "Adult"
+    },
+    {
+      "claim_id": "N22",
+      "type": "other",
+      "statement": "Of the 12 patients treated at the Hawai‘i referral center, 5 patients had nerve injuries. The authors advise looking for nerve damage even when arterial flow is preserved.",
+      "source_ids": [
+        "hawaii-shark-trauma"
+      ],
+      "source_location": "Results, Table 2 and its asterisk (nerve and vascular rows exclude traumatic and secondary amputations), Discussion. Selected referral patients.",
+      "value": "5",
+      "unit": "patients",
+      "indication": "Nerve injuries among referral patients",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false
+    },
+    {
+      "claim_id": "N23",
+      "type": "other",
+      "statement": "Of the 12 patients treated at the Hawai‘i referral center, 5 patients had nerve injuries. The authors advise looking for nerve damage even when arterial flow is preserved.",
+      "source_ids": [
+        "hawaii-shark-trauma"
+      ],
+      "source_location": "Results, Table 2 and its asterisk (nerve and vascular rows exclude traumatic and secondary amputations), Discussion. Selected referral patients.",
+      "value": "12",
+      "unit": "patients",
+      "indication": "Referral-center denominator",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false
+    },
+    {
+      "claim_id": "N24",
+      "type": "duration",
+      "statement": "The mean time from injury to arrival at the first emergency department was 63 minutes in the referral cohort. Rescuers used tourniquets for limb wounds and pressure or hemostatic dressings for proximal or truncal wounds.",
+      "source_ids": [
+        "hawaii-shark-trauma"
+      ],
+      "source_location": "Results, paragraph preceding Table 2, and Discussion",
+      "value": "63",
+      "unit": "minutes",
+      "indication": "Observed mean time from injury to initial ED arrival, referral group",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false
+    },
+    {
+      "claim_id": "N25",
+      "type": "timing_criterion",
+      "statement": "The 2014 WMS wound table excludes toxoid before 6 weeks of age. For an unvaccinated younger infant with a dirty puncture, give indicated TIG and arrange pediatric care for the vaccine schedule.",
+      "source_ids": [
+        "wms-wound-2014-full"
+      ],
+      "source_location": "Table 1, footnote b",
+      "value": "6",
+      "unit": "weeks",
+      "indication": "Lower age boundary for toxoid in the WMS table footnote",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false,
+      "population": "Infants younger than 6 weeks"
+    },
+    {
+      "claim_id": "N26",
+      "type": "timing_criterion",
+      "statement": "For trauma patients aged 16 years and older at risk from water contamination, AAST recommends 3–5 days of prophylaxis. For salt water it lists doxycycline plus ceftazidime, or a fluoroquinolone.",
+      "source_ids": [
+        "aast-trauma-antibiotic-prophylaxis-2024"
+      ],
+      "source_location": "Introduction, Methods, Table 1 Water contamination and Special considerations",
+      "value": "16",
+      "unit": "years",
+      "indication": "Lower age of AAST adult trauma consensus, inclusive",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "aast-trauma-antibiotic-prophylaxis-2024"
+      ],
+      "verified": false
+    },
+    {
+      "claim_id": "N27",
+      "type": "duration",
+      "statement": "For trauma patients aged 16 years and older at risk from water contamination, AAST recommends 3–5 days of prophylaxis. For salt water it lists doxycycline plus ceftazidime, or a fluoroquinolone.",
+      "source_ids": [
+        "aast-trauma-antibiotic-prophylaxis-2024"
+      ],
+      "source_location": "Introduction, Methods, Table 1 Water contamination and Special considerations",
+      "value": "3–5",
+      "unit": "days",
+      "indication": "AAST at-risk water contamination prophylaxis",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "aast-trauma-antibiotic-prophylaxis-2024"
+      ],
+      "verified": false
+    },
+    {
+      "claim_id": "N28",
+      "type": "timing_criterion",
+      "statement": "For an open extremity fracture at age 16 or older, start antibiotics within 1 hour of injury. Cover gram-positive organisms for Gustilo I and II and add gram-negative coverage for III. AAST describes 24 hours of fracture prophylaxis and allows shorter courses.",
+      "source_ids": [
+        "aast-trauma-antibiotic-prophylaxis-2024"
+      ],
+      "source_location": "AAST Table 2 and Extremity, Recommendations and Discussion. Adult pathway ≥16 years, adjust for contamination.",
+      "value": "1",
+      "unit": "hour",
+      "indication": "AAST adult open-fracture time from injury to antibiotics",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "aast-trauma-antibiotic-prophylaxis-2024"
+      ],
+      "verified": false
+    },
+    {
+      "claim_id": "N29",
+      "type": "duration",
+      "statement": "For an open extremity fracture at age 16 or older, start antibiotics within 1 hour of injury. Cover gram-positive organisms for Gustilo I and II and add gram-negative coverage for III. AAST describes 24 hours of fracture prophylaxis and allows shorter courses.",
+      "source_ids": [
+        "aast-trauma-antibiotic-prophylaxis-2024"
+      ],
+      "source_location": "AAST Table 2 (24 h or less), Extremity Recommendations (24 h) and Discussion (selected shorter courses).",
+      "value": "24",
+      "unit": "hours",
+      "indication": "AAST open-fracture prophylaxis",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "aast-trauma-antibiotic-prophylaxis-2024"
+      ],
+      "verified": false,
+      "population": "Adults aged 16 or older"
+    },
+    {
+      "claim_id": "N30",
+      "type": "timing_criterion",
+      "statement": "Arrange washout and debridement within 24 hours of an open fracture. AAST advises against continuing fracture prophylaxis beyond 24 hours after soft-tissue coverage.",
+      "source_ids": [
+        "aast-trauma-antibiotic-prophylaxis-2024"
+      ],
+      "source_location": "Extremity, Recommendations and Table 2",
+      "value": "24",
+      "unit": "hours",
+      "indication": "Open-fracture washout and debridement after injury",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "aast-trauma-antibiotic-prophylaxis-2024"
+      ],
+      "verified": false
+    },
+    {
+      "claim_id": "N31",
+      "type": "duration",
+      "statement": "Arrange washout and debridement within 24 hours of an open fracture. AAST advises against continuing fracture prophylaxis beyond 24 hours after soft-tissue coverage.",
+      "source_ids": [
+        "aast-trauma-antibiotic-prophylaxis-2024"
+      ],
+      "source_location": "Extremity, Recommendations and Table 2",
+      "value": "24",
+      "unit": "hours",
+      "indication": "Upper limit of open-fracture antibiotics after soft-tissue coverage",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "aast-trauma-antibiotic-prophylaxis-2024"
+      ],
+      "verified": false
+    },
+    {
+      "claim_id": "N32",
+      "type": "duration",
+      "statement": "Children’s Health Queensland (CHQ) v7.0 advises pre-emptive antibiotics for severe water-contaminated injuries. Its course is 3 days without infection and 5 days for suspected infection when no pathogen has been identified.",
+      "source_ids": [
+        "chq-water-wounds-2026"
+      ],
+      "source_location": "CHQ-GDL-63000 v7.0, p. 2 D–F, p. 4 Organism identified",
+      "value": "3",
+      "unit": "days",
+      "indication": "CHQ severe water-contaminated wound without infection",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "chq-water-wounds-2026"
+      ],
+      "verified": false
+    },
+    {
+      "claim_id": "N33",
+      "type": "duration",
+      "statement": "Children’s Health Queensland (CHQ) v7.0 advises pre-emptive antibiotics for severe water-contaminated injuries. Its course is 3 days without infection and 5 days for suspected infection when no pathogen has been identified.",
+      "source_ids": [
+        "chq-water-wounds-2026"
+      ],
+      "source_location": "CHQ-GDL-63000 v7.0, p. 2 D–F, p. 4 Organism identified",
+      "value": "5",
+      "unit": "days",
+      "indication": "CHQ concern for infection without identified pathogen",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "chq-water-wounds-2026"
+      ],
+      "verified": false
+    },
+    {
+      "claim_id": "N34",
+      "type": "timing_criterion",
+      "statement": "Queensland’s dose table covers children older than 1 month through 18 years with normal renal function. Its oral doxycycline bands begin at 10 kg.",
+      "source_ids": [
+        "chq-water-wounds-2026"
+      ],
+      "source_location": "CHQ v7.0 p. 4, dose table heading and oral doxycycline rows",
+      "value": "1",
+      "unit": "month",
+      "indication": "CHQ pediatric table excludes this age and younger",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false
+    },
+    {
+      "claim_id": "N35",
+      "type": "timing_criterion",
+      "statement": "Queensland’s dose table covers children older than 1 month through 18 years with normal renal function. Its oral doxycycline bands begin at 10 kg.",
+      "source_ids": [
+        "chq-water-wounds-2026"
+      ],
+      "source_location": "CHQ v7.0 p. 4, dose table heading and oral doxycycline rows",
+      "value": "18",
+      "unit": "years",
+      "indication": "Upper age of CHQ dose table with normal renal function",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false
+    },
+    {
+      "claim_id": "N36",
+      "type": "other",
+      "statement": "Queensland’s dose table covers children older than 1 month through 18 years with normal renal function. Its oral doxycycline bands begin at 10 kg.",
+      "source_ids": [
+        "chq-water-wounds-2026"
+      ],
+      "source_location": "CHQ v7.0 p. 4, dose table heading and oral doxycycline rows",
+      "value": "10",
+      "unit": "kg",
+      "indication": "First body weight in CHQ oral doxycycline table",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false
+    },
+    {
+      "claim_id": "N37",
+      "type": "timing_criterion",
+      "statement": "In the US, eligible children under 7 years receive diphtheria and tetanus toxoids and acellular pertussis vaccine (DTaP). From age 7 use Tdap or Td according to vaccination history and the age-appropriate schedule.",
+      "source_ids": [
+        "cdc-tetanus-vaccine-recommendations"
+      ],
+      "source_location": "CDC Tetanus Vaccine Recommendations, Background, Catch-up guidance, Adults and Patients with a contraindication",
+      "value": "7",
+      "unit": "years",
+      "indication": "Transition to the older-child CDC vaccine schedule",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "cdc-tetanus-vaccine-recommendations"
+      ],
+      "verified": false
+    },
+    {
+      "claim_id": "N38",
+      "type": "medication_dose",
+      "statement": "When oral acetaminophen is feasible, WMS prefers it. Across all routes the daily maximum is the lower of 60 mg/kg and 4 g, in four divided doses.",
+      "source_ids": [
+        "doi-10-1177-10806032241248422"
+      ],
+      "source_location": "Acetaminophen, manuscript pp. 14–15, lines 301–326",
+      "value": "60",
+      "unit": "mg/kg",
+      "indication": "WMS weight-based daily limit across formulations",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "doi-10-1177-10806032241248422"
+      ],
+      "verified": false,
+      "drug": "acetaminophen"
+    },
+    {
+      "claim_id": "N39",
+      "type": "medication_dose",
+      "statement": "When oral acetaminophen is feasible, WMS prefers it. Across all routes the daily maximum is the lower of 60 mg/kg and 4 g, in four divided doses.",
+      "source_ids": [
+        "doi-10-1177-10806032241248422"
+      ],
+      "source_location": "Acetaminophen, manuscript pp. 14–15, lines 301–326",
+      "value": "4",
+      "unit": "g",
+      "indication": "WMS absolute daily maximum across formulations",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "doi-10-1177-10806032241248422"
+      ],
+      "verified": false,
+      "drug": "acetaminophen"
+    },
+    {
+      "claim_id": "N40",
+      "type": "medication_dose",
+      "statement": "US Tylenol Extra Strength contains 500 mg of acetaminophen per caplet. From age 12 the label directs two caplets by mouth every 6 hours while symptoms last. The limit is six caplets (3,000 mg) in 24 hours unless a doctor directs otherwise.",
+      "source_ids": [
+        "tylenol-extra-strength-us-2026"
+      ],
+      "source_location": "Drug Facts pp. 1–2, Uses, Warnings and Directions",
+      "value": "500",
+      "unit": "mg",
+      "indication": "Acetaminophen per caplet",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false,
+      "label_native": "regimen",
+      "drug": "acetaminophen",
+      "route": "oral",
+      "population": "Adults and children aged 12 and older",
+      "frequency": "every 6 hours while symptoms last, subject to the 24-hour product limit"
+    },
+    {
+      "claim_id": "N41",
+      "type": "medication_dose",
+      "statement": "US Tylenol Extra Strength contains 500 mg of acetaminophen per caplet. From age 12 the label directs two caplets by mouth every 6 hours while symptoms last. The limit is six caplets (3,000 mg) in 24 hours unless a doctor directs otherwise.",
+      "source_ids": [
+        "tylenol-extra-strength-us-2026"
+      ],
+      "source_location": "Drug Facts pp. 1–2, Uses, Warnings and Directions",
+      "value": "two",
+      "unit": "caplets",
+      "indication": "Label oral dose age 12 and over",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false,
+      "label_native": "regimen",
+      "drug": "acetaminophen",
+      "route": "oral",
+      "population": "Adults and children aged 12 and older",
+      "frequency": "every 6 hours while symptoms last, subject to the 24-hour product limit"
+    },
+    {
+      "claim_id": "N42",
+      "type": "timing_criterion",
+      "statement": "US Tylenol Extra Strength contains 500 mg of acetaminophen per caplet. From age 12 the label directs two caplets by mouth every 6 hours while symptoms last. The limit is six caplets (3,000 mg) in 24 hours unless a doctor directs otherwise.",
+      "source_ids": [
+        "tylenol-extra-strength-us-2026"
+      ],
+      "source_location": "Drug Facts pp. 1–2, Uses, Warnings and Directions",
+      "value": "6",
+      "unit": "hours",
+      "indication": "Label interval",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false,
+      "label_native": "regimen",
+      "drug": "acetaminophen",
+      "route": "oral",
+      "population": "Adults and children aged 12 and older",
+      "frequency": "every 6 hours while symptoms last, subject to the 24-hour product limit"
+    },
+    {
+      "claim_id": "N43",
+      "type": "medication_dose",
+      "statement": "US Tylenol Extra Strength contains 500 mg of acetaminophen per caplet. From age 12 the label directs two caplets by mouth every 6 hours while symptoms last. The limit is six caplets (3,000 mg) in 24 hours unless a doctor directs otherwise.",
+      "source_ids": [
+        "tylenol-extra-strength-us-2026"
+      ],
+      "source_location": "Drug Facts pp. 1–2, Uses, Warnings and Directions",
+      "value": "3,000",
+      "unit": "mg",
+      "indication": "Maximum without physician direction per 24 hours",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false,
+      "label_native": "regimen",
+      "drug": "acetaminophen",
+      "route": "oral",
+      "population": "Adults and children aged 12 and older",
+      "frequency": "every 6 hours while symptoms last, subject to the 24-hour product limit"
+    },
+    {
+      "claim_id": "N44",
+      "type": "medication_dose",
+      "statement": "The US HEB ibuprofen label starts at 200 mg orally every 4–6 hours from age 12. If one tablet does not relieve symptoms, two may be used. The limit without a doctor’s direction is six tablets (1,200 mg) in 24 hours.",
+      "source_ids": [
+        "ibuprofen-otc-200-us"
+      ],
+      "source_location": "Drug Facts pp. 1–3, active ingredient, Uses, Warnings and Directions",
+      "value": "200",
+      "unit": "mg",
+      "indication": "Initial labeled dose age 12 and over",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false,
+      "label_native": "regimen",
+      "drug": "ibuprofen",
+      "route": "oral",
+      "population": "Adults and children aged 12 and older",
+      "frequency": "every 4–6 hours while symptoms persist, subject to the 24-hour product limit"
+    },
+    {
+      "claim_id": "N45",
+      "type": "timing_criterion",
+      "statement": "The US HEB ibuprofen label starts at 200 mg orally every 4–6 hours from age 12. If one tablet does not relieve symptoms, two may be used. The limit without a doctor’s direction is six tablets (1,200 mg) in 24 hours.",
+      "source_ids": [
+        "ibuprofen-otc-200-us"
+      ],
+      "source_location": "Drug Facts pp. 1–3, active ingredient, Uses, Warnings and Directions",
+      "value": "4–6",
+      "unit": "hours",
+      "indication": "HEB label interval",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false,
+      "label_native": "regimen",
+      "drug": "ibuprofen",
+      "route": "oral",
+      "population": "Adults and children aged 12 and older",
+      "frequency": "every 4–6 hours while symptoms persist, subject to the 24-hour product limit"
+    },
+    {
+      "claim_id": "N46",
+      "type": "medication_dose",
+      "statement": "The US HEB ibuprofen label starts at 200 mg orally every 4–6 hours from age 12. If one tablet does not relieve symptoms, two may be used. The limit without a doctor’s direction is six tablets (1,200 mg) in 24 hours.",
+      "source_ids": [
+        "ibuprofen-otc-200-us"
+      ],
+      "source_location": "Drug Facts pp. 1–3, active ingredient, Uses, Warnings and Directions",
+      "value": "two",
+      "unit": "tablets",
+      "indication": "HEB dose option if one is ineffective",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false,
+      "label_native": "regimen",
+      "drug": "ibuprofen",
+      "route": "oral",
+      "population": "Adults and children aged 12 and older",
+      "frequency": "every 4–6 hours while symptoms persist, subject to the 24-hour product limit"
+    },
+    {
+      "claim_id": "N47",
+      "type": "medication_dose",
+      "statement": "The US HEB ibuprofen label starts at 200 mg orally every 4–6 hours from age 12. If one tablet does not relieve symptoms, two may be used. The limit without a doctor’s direction is six tablets (1,200 mg) in 24 hours.",
+      "source_ids": [
+        "ibuprofen-otc-200-us"
+      ],
+      "source_location": "Drug Facts pp. 1–3, active ingredient, Uses, Warnings and Directions",
+      "value": "1,200",
+      "unit": "mg",
+      "indication": "Maximum without physician direction per 24 hours",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false,
+      "label_native": "regimen",
+      "drug": "ibuprofen",
+      "route": "oral",
+      "population": "Adults and children aged 12 and older",
+      "frequency": "every 4–6 hours while symptoms persist, subject to the 24-hour product limit"
+    },
+    {
+      "claim_id": "N48",
+      "type": "timing_criterion",
+      "statement": "US Tylenol Extra Strength contains 500 mg of acetaminophen per caplet. From age 12 the label directs two caplets by mouth every 6 hours while symptoms last. The limit is six caplets (3,000 mg) in 24 hours unless a doctor directs otherwise.",
+      "source_ids": [
+        "tylenol-extra-strength-us-2026"
+      ],
+      "source_location": "Drug Facts pp. 1–2, Uses, Warnings and Directions",
+      "value": "12",
+      "unit": "years",
+      "indication": "Lower age for this acetaminophen product directions",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false,
+      "label_native": "regimen",
+      "drug": "acetaminophen",
+      "route": "oral",
+      "population": "Adults and children aged 12 and older",
+      "frequency": "every 6 hours while symptoms last, subject to the 24-hour product limit"
+    },
+    {
+      "claim_id": "N49",
+      "type": "timing_criterion",
+      "statement": "The US HEB ibuprofen label starts at 200 mg orally every 4–6 hours from age 12. If one tablet does not relieve symptoms, two may be used. The limit without a doctor’s direction is six tablets (1,200 mg) in 24 hours.",
+      "source_ids": [
+        "ibuprofen-otc-200-us"
+      ],
+      "source_location": "Drug Facts pp. 1–3, active ingredient, Uses, Warnings and Directions",
+      "value": "12",
+      "unit": "years",
+      "indication": "Lower age for this ibuprofen product directions",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false,
+      "label_native": "regimen",
+      "drug": "ibuprofen",
+      "route": "oral",
+      "population": "Adults and children aged 12 and older",
+      "frequency": "every 4–6 hours while symptoms persist, subject to the 24-hour product limit"
+    },
+    {
+      "claim_id": "N50",
+      "type": "timing_criterion",
+      "statement": "The US doxycycline hyclate capsule is oral. Tetracycline hypersensitivity is a contraindication. For children aged 8 years or younger the label reserves use for severe or life-threatening illness when expected benefit outweighs risk, particularly without alternatives.",
+      "source_ids": [
+        "doxycycline-hyclate-capsules-us-label"
+      ],
+      "source_location": "Description, Contraindications, Warnings pp. 5–6 and Pediatric Use",
+      "value": "8",
+      "unit": "years",
+      "indication": "US doxycycline capsule pediatric warning includes equality",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false,
+      "label_native": "safety"
+    },
+    {
+      "claim_id": "N51",
+      "type": "timing_criterion",
+      "statement": "The ibuprofen label directs pregnant or breastfeeding patients to ask a health professional before use. At 20 weeks of pregnancy or later, use requires specific direction from a doctor.",
+      "source_ids": [
+        "ibuprofen-otc-200-us"
+      ],
+      "source_location": "Warnings, pp. 2–3, pregnancy and breastfeeding",
+      "value": "20",
+      "unit": "weeks",
+      "indication": "Labeled pregnancy precaution at or beyond this gestational age",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false,
+      "label_native": "safety",
+      "drug": "ibuprofen"
+    },
+    {
+      "claim_id": "N52",
+      "type": "medication_dose",
+      "statement": "For adult analgesia, WMS describes ibuprofen 200–400 mg orally every 6 hours as needed.",
+      "source_ids": [
+        "doi-10-1177-10806032241248422"
+      ],
+      "source_location": "Non-Steroidal Anti-Inflammatories, p. 17 lines 359–364, recommended analgesic dosing in discussion. Graded recommendations p. 18 concern the NSAID class.",
+      "value": "200–400",
+      "unit": "mg",
+      "indication": "WMS adult analgesia, as needed",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "doi-10-1177-10806032241248422"
+      ],
+      "verified": false,
+      "drug": "ibuprofen",
+      "population": "Adult",
+      "route": "oral",
+      "frequency": "every 6 hours as needed"
+    },
+    {
+      "claim_id": "N53",
+      "type": "timing_criterion",
+      "statement": "For adult analgesia, WMS describes ibuprofen 200–400 mg orally every 6 hours as needed.",
+      "source_ids": [
+        "doi-10-1177-10806032241248422"
+      ],
+      "source_location": "Non-Steroidal Anti-Inflammatories, p. 17 lines 359–364, recommended analgesic dosing in discussion. Graded recommendations p. 18 concern the NSAID class.",
+      "value": "6",
+      "unit": "hours",
+      "indication": "WMS adult analgesia interval",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "doi-10-1177-10806032241248422"
+      ],
+      "verified": false,
+      "drug": "ibuprofen",
+      "population": "Adult",
+      "route": "oral"
+    },
+    {
+      "claim_id": "N54",
+      "type": "other",
+      "statement": "When oral acetaminophen is feasible, WMS prefers it. Across all routes the daily maximum is the lower of 60 mg/kg and 4 g, in four divided doses.",
+      "source_ids": [
+        "doi-10-1177-10806032241248422"
+      ],
+      "source_location": "Acetaminophen, manuscript pp. 14–15, lines 301–326",
+      "value": "four",
+      "unit": "divided doses",
+      "indication": "Division of the WMS daily acetaminophen ceiling",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "doi-10-1177-10806032241248422"
+      ],
+      "verified": false,
+      "drug": "acetaminophen",
+      "frequency": "four divided doses daily"
+    },
+    {
+      "claim_id": "N55",
+      "type": "duration",
+      "statement": "CHQ’s discussion of dental safety in children younger than 8 cites short courses of doxycycline (under 21 days).",
+      "source_ids": [
+        "chq-water-wounds-2026"
+      ],
+      "source_location": "Version 7.0 p. 4, note beside oral doxycycline bands, citing AAP. This is not a duration for invasive infection.",
+      "value": "21",
+      "unit": "days",
+      "indication": "Strict upper bound in CHQ’s cited discussion of short-course pediatric doxycycline safety",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false
+    },
+    {
+      "claim_id": "N56",
+      "type": "other",
+      "statement": "WMS notes that a superficial wound smaller than 1 cm without gross contamination is unlikely to benefit from irrigation.",
+      "source_ids": [
+        "wms-wound-2014-full"
+      ],
+      "source_location": "Irrigation, p. S123, discussion immediately before the pressure and volume recommendations",
+      "value": "1",
+      "unit": "cm",
+      "indication": "Upper boundary excluded in discussion of small superficial wounds without gross contamination",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false
+    },
+    {
+      "claim_id": "N57",
+      "type": "timing_criterion",
+      "statement": "WMS Table 2 classifies wounds presenting after 8–12 hours as contaminated, or after 24 hours on the face. Groin and axillary wounds and compression-induced stellate wounds are at least dirty. When categories overlap, use the dirtier one.",
+      "source_ids": [
+        "wms-wound-2014-full"
+      ],
+      "source_location": "Table 2, p. S126, all qualifications below the matrix",
+      "value": "8–12",
+      "unit": "hours",
+      "indication": "Presentation after this interval, nonfacial wounds",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-wound-2014-full"
+      ],
+      "verified": false
+    },
+    {
+      "claim_id": "N58",
+      "type": "timing_criterion",
+      "statement": "WMS Table 2 classifies wounds presenting after 8–12 hours as contaminated, or after 24 hours on the face. Groin and axillary wounds and compression-induced stellate wounds are at least dirty. When categories overlap, use the dirtier one.",
+      "source_ids": [
+        "wms-wound-2014-full"
+      ],
+      "source_location": "Table 2, p. S126, all qualifications below the matrix",
+      "value": "24",
+      "unit": "hours",
+      "indication": "Presentation after this interval, facial wounds",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-wound-2014-full"
+      ],
+      "verified": false
+    },
+    {
+      "claim_id": "N59",
+      "type": "other",
+      "statement": "For example, at 50 kg the WMS limit works out to 3,000 mg daily and 750 mg per divided dose. Two 500 mg caplets would exceed that single dose even if the day’s total stayed within the label limit.",
+      "source_ids": [
+        "doi-10-1177-10806032241248422",
+        "tylenol-extra-strength-us-2026"
+      ],
+      "source_location": "Illustrative calculation from manuscript p. 15, lines 320–326 and Tylenol Drug Facts, Directions",
+      "value": "50",
+      "unit": "kg",
+      "indication": "Illustrative patient weight",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false
+    },
+    {
+      "claim_id": "N60",
+      "type": "medication_dose",
+      "statement": "For example, at 50 kg the WMS limit works out to 3,000 mg daily and 750 mg per divided dose. Two 500 mg caplets would exceed that single dose even if the day’s total stayed within the label limit.",
+      "source_ids": [
+        "doi-10-1177-10806032241248422",
+        "tylenol-extra-strength-us-2026"
+      ],
+      "source_location": "Illustrative calculation from manuscript p. 15, lines 320–326 and Tylenol Drug Facts, Directions",
+      "value": "750",
+      "unit": "mg",
+      "indication": "Calculated single-dose maximum in the 50 kg example",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false,
+      "drug": "acetaminophen"
+    },
+    {
+      "claim_id": "N61",
+      "type": "duration",
+      "statement": "Both labels direct users to stop and ask a doctor if pain worsens or lasts more than 10 days, fever worsens or lasts more than 3 days, redness or swelling is present, or new symptoms appear. Tylenol limits use to 10 days unless a doctor directs otherwise.",
+      "source_ids": [
+        "tylenol-extra-strength-us-2026",
+        "ibuprofen-otc-200-us"
+      ],
+      "source_location": "Both Drug Facts panels, Stop use and ask a doctor. Tylenol Directions, doctor-directed exception to 10-day duration.",
+      "value": "10",
+      "unit": "days",
+      "indication": "Pain review and acetaminophen self-treatment limit",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false,
+      "label_native": "safety"
+    },
+    {
+      "claim_id": "N62",
+      "type": "duration",
+      "statement": "Both labels direct users to stop and ask a doctor if pain worsens or lasts more than 10 days, fever worsens or lasts more than 3 days, redness or swelling is present, or new symptoms appear. Tylenol limits use to 10 days unless a doctor directs otherwise.",
+      "source_ids": [
+        "tylenol-extra-strength-us-2026",
+        "ibuprofen-otc-200-us"
+      ],
+      "source_location": "Both Drug Facts panels, Stop use and ask a doctor. Tylenol Directions, doctor-directed exception to 10-day duration.",
+      "value": "3",
+      "unit": "days",
+      "indication": "Fever review limit",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false,
+      "label_native": "safety"
+    },
+    {
+      "claim_id": "N63",
+      "type": "timing_criterion",
+      "statement": "Ask a doctor before ibuprofen if any stomach bleeding warning applies. These include age 60 or older, prior ulcers or bleeding, anticoagulants, steroids, other nonsteroidal anti-inflammatory drugs, three or more alcoholic drinks daily, or use beyond directions.",
+      "source_ids": [
+        "ibuprofen-otc-200-us"
+      ],
+      "source_location": "Drug Facts, Stomach bleeding warning and Ask a doctor before use",
+      "value": "60",
+      "unit": "years",
+      "indication": "Inclusive age in the HEB stomach bleeding warning",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false,
+      "label_native": "safety"
+    },
+    {
+      "claim_id": "N64",
+      "type": "other",
+      "statement": "Ask a doctor before ibuprofen if any stomach bleeding warning applies. These include age 60 or older, prior ulcers or bleeding, anticoagulants, steroids, other nonsteroidal anti-inflammatory drugs, three or more alcoholic drinks daily, or use beyond directions.",
+      "source_ids": [
+        "ibuprofen-otc-200-us"
+      ],
+      "source_location": "Drug Facts, Stomach bleeding warning and Ask a doctor before use",
+      "value": "three",
+      "unit": "alcoholic drinks",
+      "indication": "Daily alcohol exposure in HEB warning",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false,
+      "label_native": "safety"
+    },
+    {
+      "claim_id": "N65",
+      "type": "fluid_volume",
+      "statement": "In pediatric hemorrhagic shock, RCUK limits crystalloid to a maximum of 20 mL/kg and calls for blood as soon as available. Reassess perfusion and look for overload after each bolus.",
+      "source_ids": [
+        "rcuk-paediatric-life-support-2025"
+      ],
+      "source_location": "Paediatric life support 2025, Management of circulatory failure and In children with haemorrhagic shock",
+      "value": "20",
+      "unit": "mL/kg",
+      "indication": "Maximum crystalloid in RCUK pediatric hemorrhagic shock pathway, not a bolus target",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "rcuk-paediatric-life-support-2025"
+      ],
+      "verified": false,
+      "population": "Children with hemorrhagic shock",
+      "route": "intravenous"
+    },
+    {
+      "claim_id": "N66",
+      "type": "timing_criterion",
+      "statement": "US EMS conversion requires a trained medical professional, anticipated transport over 2 hours to surgical support, application under 6 hours, no shock, no complete or near-complete amputation, and continuous observation for rebleeding during transport. The joint statement excludes systolic pressure <90 mmHg at ages 10–64 years or <110 mmHg from age 65 years. It gives no cutoff here for younger children. Keep control and seek pediatric direction for them. Place the loose backup 2 to 4 inches proximal to the wound, or proximal to the original if it occupies that site.",
+      "source_ids": [
+        "acs-acep-naemsp-hemorrhage-2023"
+      ],
+      "source_location": "§2 IV Tourniquet conversion, a–c, pp. e2–e3",
+      "value": "2",
+      "unit": "hours",
+      "indication": "Predicted transport to surgical support must exceed this interval in the US EMS conversion pathway",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "acs-acep-naemsp-hemorrhage-2023"
+      ],
+      "verified": false
+    },
+    {
+      "claim_id": "N67",
+      "type": "timing_criterion",
+      "statement": "US EMS conversion requires a trained medical professional, anticipated transport over 2 hours to surgical support, application under 6 hours, no shock, no complete or near-complete amputation, and continuous observation for rebleeding during transport. The joint statement excludes systolic pressure <90 mmHg at ages 10–64 years or <110 mmHg from age 65 years. It gives no cutoff here for younger children. Keep control and seek pediatric direction for them. Place the loose backup 2 to 4 inches proximal to the wound, or proximal to the original if it occupies that site.",
+      "source_ids": [
+        "acs-acep-naemsp-hemorrhage-2023"
+      ],
+      "source_location": "§2 IV Tourniquet conversion, a–c, pp. e2–e3",
+      "value": "6",
+      "unit": "hours",
+      "indication": "Tourniquet must have been applied for less than this interval for US EMS conversion",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "acs-acep-naemsp-hemorrhage-2023"
+      ],
+      "verified": false
+    },
+    {
+      "claim_id": "N68",
+      "type": "timing_criterion",
+      "statement": "WMS supports primary closure of most clean wounds up to 6 hours after injury, or up to 10 hours on the face or scalp.",
+      "source_ids": [
+        "wms-wound-2014-full"
+      ],
+      "source_location": "Timing of wound closure, p. S125, grade 1C",
+      "value": "6",
+      "unit": "hours",
+      "indication": "Usual safe primary closure window for most clean wounds under WMS guidance",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-wound-2014-full"
+      ],
+      "verified": false
+    },
+    {
+      "claim_id": "N69",
+      "type": "timing_criterion",
+      "statement": "WMS supports primary closure of most clean wounds up to 6 hours after injury, or up to 10 hours on the face or scalp.",
+      "source_ids": [
+        "wms-wound-2014-full"
+      ],
+      "source_location": "Timing of wound closure, p. S125, grade 1C",
+      "value": "10",
+      "unit": "hours",
+      "indication": "Usual safe primary closure window for clean face or scalp wounds",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "wms-wound-2014-full"
+      ],
+      "verified": false
+    },
+    {
+      "claim_id": "N70",
+      "type": "timing_criterion",
+      "statement": "The US EMS statement excepts children under 2 years from its advice on using adult tourniquets. If the device is too large or fails to occlude arterial flow, maintain direct pressure.",
+      "source_ids": [
+        "acs-acep-naemsp-hemorrhage-2023"
+      ],
+      "source_location": "§8 Pediatric considerations, b–e, p. e6",
+      "value": "2",
+      "unit": "years",
+      "indication": "Age boundary for pediatric use of adult tourniquets in US EMS joint statement",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "acs-acep-naemsp-hemorrhage-2023"
+      ],
+      "verified": false
+    },
+    {
+      "claim_id": "N71",
+      "type": "fluid_volume",
+      "statement": "For pediatric hypovolemic shock, RCUK uses 10 mL/kg crystalloid boluses. Balanced isotonic crystalloid is first line. Use normal saline if balanced fluid is unavailable. In severe traumatic brain injury or diabetic ketoacidosis, RCUK notes that normal saline may be preferred.",
+      "source_ids": [
+        "rcuk-paediatric-life-support-2025"
+      ],
+      "source_location": "Circulation and In children with haemorrhagic shock, 2025 pediatric life support",
+      "value": "10",
+      "unit": "mL/kg",
+      "indication": "Protocol aliquot when crystalloid is indicated in a child with hypovolemic shock",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "rcuk-paediatric-life-support-2025"
+      ],
+      "verified": false,
+      "population": "Children",
+      "route": "intravenous"
+    },
+    {
+      "claim_id": "N72",
+      "type": "medication_dose",
+      "statement": "For example, at 50 kg the WMS limit works out to 3,000 mg daily and 750 mg per divided dose. Two 500 mg caplets would exceed that single dose even if the day’s total stayed within the label limit.",
+      "source_ids": [
+        "doi-10-1177-10806032241248422",
+        "tylenol-extra-strength-us-2026"
+      ],
+      "source_location": "Illustrative calculation from manuscript p. 15, lines 320–326 and Tylenol Drug Facts, Directions",
+      "value": "3,000",
+      "unit": "mg",
+      "indication": "Calculated WMS daily maximum in the illustrative 50 kg patient",
+      "recommendation": null,
+      "recommendation_source_ids": [],
+      "verified": false,
+      "drug": "acetaminophen"
+    },
+    {
+      "claim_id": "N73",
+      "type": "pressure",
+      "statement": "US EMS conversion requires a trained medical professional, anticipated transport over 2 hours to surgical support, application under 6 hours, no shock, no complete or near-complete amputation, and continuous observation for rebleeding during transport. The joint statement excludes systolic pressure <90 mmHg at ages 10–64 years or <110 mmHg from age 65 years. It gives no cutoff here for younger children. Keep control and seek pediatric direction for them. Place the loose backup 2 to 4 inches proximal to the wound, or proximal to the original if it occupies that site.",
+      "source_ids": [
+        "acs-acep-naemsp-hemorrhage-2023"
+      ],
+      "source_location": "§2 IV Tourniquet conversion, a–c, pp. e2–e3",
+      "value": "90",
+      "unit": "mmHg",
+      "indication": "Exclude below this systolic pressure for ages 10–64",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "acs-acep-naemsp-hemorrhage-2023"
+      ],
+      "verified": false
+    },
+    {
+      "claim_id": "N74",
+      "type": "pressure",
+      "statement": "US EMS conversion requires a trained medical professional, anticipated transport over 2 hours to surgical support, application under 6 hours, no shock, no complete or near-complete amputation, and continuous observation for rebleeding during transport. The joint statement excludes systolic pressure <90 mmHg at ages 10–64 years or <110 mmHg from age 65 years. It gives no cutoff here for younger children. Keep control and seek pediatric direction for them. Place the loose backup 2 to 4 inches proximal to the wound, or proximal to the original if it occupies that site.",
+      "source_ids": [
+        "acs-acep-naemsp-hemorrhage-2023"
+      ],
+      "source_location": "§2 IV Tourniquet conversion, a–c, pp. e2–e3",
+      "value": "110",
+      "unit": "mmHg",
+      "indication": "Exclude below this systolic pressure at 65 and older",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "acs-acep-naemsp-hemorrhage-2023"
+      ],
+      "verified": false
+    },
+    {
+      "claim_id": "N75",
+      "type": "other",
+      "statement": "US EMS conversion requires a trained medical professional, anticipated transport over 2 hours to surgical support, application under 6 hours, no shock, no complete or near-complete amputation, and continuous observation for rebleeding during transport. The joint statement excludes systolic pressure <90 mmHg at ages 10–64 years or <110 mmHg from age 65 years. It gives no cutoff here for younger children. Keep control and seek pediatric direction for them. Place the loose backup 2 to 4 inches proximal to the wound, or proximal to the original if it occupies that site.",
+      "source_ids": [
+        "acs-acep-naemsp-hemorrhage-2023"
+      ],
+      "source_location": "§2 IV Tourniquet conversion, a–c, pp. e2–e3",
+      "value": "10",
+      "unit": "years",
+      "indication": "Lower inclusive age for first threshold",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "acs-acep-naemsp-hemorrhage-2023"
+      ],
+      "verified": false
+    },
+    {
+      "claim_id": "N76",
+      "type": "other",
+      "statement": "US EMS conversion requires a trained medical professional, anticipated transport over 2 hours to surgical support, application under 6 hours, no shock, no complete or near-complete amputation, and continuous observation for rebleeding during transport. The joint statement excludes systolic pressure <90 mmHg at ages 10–64 years or <110 mmHg from age 65 years. It gives no cutoff here for younger children. Keep control and seek pediatric direction for them. Place the loose backup 2 to 4 inches proximal to the wound, or proximal to the original if it occupies that site.",
+      "source_ids": [
+        "acs-acep-naemsp-hemorrhage-2023"
+      ],
+      "source_location": "§2 IV Tourniquet conversion, a–c, pp. e2–e3",
+      "value": "64",
+      "unit": "years",
+      "indication": "Upper inclusive age for first threshold",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "acs-acep-naemsp-hemorrhage-2023"
+      ],
+      "verified": false
+    },
+    {
+      "claim_id": "N77",
+      "type": "other",
+      "statement": "US EMS conversion requires a trained medical professional, anticipated transport over 2 hours to surgical support, application under 6 hours, no shock, no complete or near-complete amputation, and continuous observation for rebleeding during transport. The joint statement excludes systolic pressure <90 mmHg at ages 10–64 years or <110 mmHg from age 65 years. It gives no cutoff here for younger children. Keep control and seek pediatric direction for them. Place the loose backup 2 to 4 inches proximal to the wound, or proximal to the original if it occupies that site.",
+      "source_ids": [
+        "acs-acep-naemsp-hemorrhage-2023"
+      ],
+      "source_location": "§2 IV Tourniquet conversion, a–c, pp. e2–e3",
+      "value": "65",
+      "unit": "years",
+      "indication": "Lower inclusive age for older threshold",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "acs-acep-naemsp-hemorrhage-2023"
+      ],
+      "verified": false
+    },
+    {
+      "claim_id": "N78",
+      "type": "other",
+      "statement": "US EMS conversion requires a trained medical professional, anticipated transport over 2 hours to surgical support, application under 6 hours, no shock, no complete or near-complete amputation, and continuous observation for rebleeding during transport. The joint statement excludes systolic pressure <90 mmHg at ages 10–64 years or <110 mmHg from age 65 years. It gives no cutoff here for younger children. Keep control and seek pediatric direction for them. Place the loose backup 2 to 4 inches proximal to the wound, or proximal to the original if it occupies that site.",
+      "source_ids": [
+        "acs-acep-naemsp-hemorrhage-2023"
+      ],
+      "source_location": "§2 IV Tourniquet conversion, a–c, pp. e2–e3",
+      "value": "2",
+      "unit": "inches",
+      "indication": "Lower backup placement distance from wound if free",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "acs-acep-naemsp-hemorrhage-2023"
+      ],
+      "verified": false
+    },
+    {
+      "claim_id": "N79",
+      "type": "other",
+      "statement": "US EMS conversion requires a trained medical professional, anticipated transport over 2 hours to surgical support, application under 6 hours, no shock, no complete or near-complete amputation, and continuous observation for rebleeding during transport. The joint statement excludes systolic pressure <90 mmHg at ages 10–64 years or <110 mmHg from age 65 years. It gives no cutoff here for younger children. Keep control and seek pediatric direction for them. Place the loose backup 2 to 4 inches proximal to the wound, or proximal to the original if it occupies that site.",
+      "source_ids": [
+        "acs-acep-naemsp-hemorrhage-2023"
+      ],
+      "source_location": "§2 IV Tourniquet conversion, a–c, pp. e2–e3",
+      "value": "4",
+      "unit": "inches",
+      "indication": "Upper backup placement distance from wound if free",
+      "recommendation": "current",
+      "recommendation_source_ids": [
+        "acs-acep-naemsp-hemorrhage-2023"
+      ],
+      "verified": false
+    }
+  ],
+  "knowledge_gaps": [
+    "No joint algorithm in the cited bleeding and drowning guidelines settles which maneuver comes first for a lone rescuer with simultaneous exsanguination and hypoxic arrest.",
+    "Adult water and fracture pathways require trauma-service reconciliation for a seawater open fracture. Queensland pediatric empiric wound guidance does not establish an individualized regimen for invasive pediatric Vibrio, organ impairment or pregnancy.",
+    "DAN coral and WMS wound irrigation instructions differ on additives. The Hawaiian referral cohort has no comparator for prophylaxis or hemorrhage-control devices.",
+    "The cited doxycycline capsule and ceftazidime bulk package do not label invasive Vibrio wound treatment. A pediatric infectious diseases clinician must choose the invasive pediatric regimen and dose, with pharmacy and trauma input for allergy, organ impairment and pregnancy.",
+    "WMS short-term logistical tourniquet release and the US professional conversion pathway have different eligibility criteria. At exactly two hours elapsed WMS gives no automatic release or retention instruction. Maintain hemostasis during individualized assessment.",
+    "For a remote unimmunized patient with a tetanus-prone wound and difficult evacuation, the treating physician must reconcile WMS 2014 oral bridging advice with the applicable immunization protocol while arranging indicated immunization."
+  ]
+}

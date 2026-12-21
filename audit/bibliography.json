@@ -3,6 +3,13 @@
     "title": "American Academy of Dermatology, managing poison ivy, oak and sumac rash",
     "url": "https://www.aad.org/public/everyday-care/itchy-skin/poison-ivy/treat-rash"
   },
+  "aast-trauma-antibiotic-prophylaxis-2024": {
+    "title": "Antibiotic prophylaxis in injury: an American Association for the Surgery of Trauma Critical Care Committee clinical consensus document - PMC",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11149135/",
+    "artifact": {
+      "completeness": "main article text, excludes non-text figures"
+    }
+  },
   "acep-pocus-2023": {
     "title": "ACEP clinical ultrasound guidelines in medicine, April 2023",
     "url": "https://www.acep.org/siteassets/new-pdfs/policy-statements/ultrasound-guidelines--emergency-point-of-care-and-clinical-ultrasound-guidelines-in-medicine.pdf"
@@ -89,6 +96,14 @@
     "artifact": {
       "completeness": "partial_text"
     }
+  },
+  "anzcor-bleeding": {
+    "title": "ANZCOR 9.1.1 First Aid for Management of Bleeding",
+    "url": "https://www.anzcor.org/home/first-aid/guideline-9-1-1-first-aid-for-management-of-bleeding"
+  },
+  "anzcor-marine-envenomation": {
+    "title": "ANZCOR Guideline 9.4.5: First Aid Management of Marine Envenomation",
+    "url": "https://www.anzcor.org/home/first-aid/guideline-9-4-5-first-aid-management-of-marine-envenomation"
   },
   "arc-hemorrhage-first-aid": {
     "title": "American Red Cross — Bleeding (Life-Threatening External)",
@@ -403,6 +418,17 @@
     "title": "CDC STEADI Algorithm for Fall Risk Screening, Assessment, and Intervention Among Community-Dwelling Adults 65 Years and Older",
     "url": "https://www.cdc.gov/steadi/media/pdfs/steadi-algorithm-508.pdf"
   },
+  "cdc-tetanus-vaccine-recommendations": {
+    "title": "Tetanus Vaccine Recommendations | Tetanus | CDC",
+    "url": "https://www.cdc.gov/tetanus/hcp/vaccine-recommendations/",
+    "artifact": {
+      "completeness": "main article text, excludes non-text figures"
+    }
+  },
+  "cdc-tetanus-wound-guidance": {
+    "title": "Clinical Guidance for Wound Management to Prevent Tetanus",
+    "url": "https://www.cdc.gov/tetanus/hcp/clinical-guidance/"
+  },
   "cdc-travel-chronic-2026": {
     "title": "Travelers with Chronic Illnesses",
     "url": "https://www.cdc.gov/yellow-book/hcp/travelers-with-additional-considerations/travelers-with-chronic-illnesses.html"
@@ -422,6 +448,10 @@
   "cdc-vaccine-general-2026": {
     "title": "Vaccination and Immunoprophylaxis—General Principles",
     "url": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/vaccination-and-immunoprophylaxis-general-principles.html"
+  },
+  "cdc-vibrio-clinical": {
+    "title": "CDC clinical overview of vibriosis",
+    "url": "https://www.cdc.gov/vibrio/hcp/clinical-overview/"
   },
   "cdc-yellow-book-infants-children": {
     "title": "Traveling Safely with Infants and Children",
@@ -462,6 +492,20 @@
     "title": "Children’s Hospital of Philadelphia Poison Control Center, suspected hepatotoxic mushroom ingestion",
     "url": "https://www.chop.edu/sites/default/files/mushroom-poisoning-pcc-treatment-tips.pdf"
   },
+  "chq-water-wounds-2026": {
+    "title": "Children's Health Queensland CHQ-GDL-63000 Management of water-immersed wound infections in children v7.0",
+    "url": "https://www.childrens.health.qld.gov.au/__data/assets/pdf_file/0030/176916/management-of-water-immersed-wound-infections-in-children.pdf",
+    "artifact": {
+      "completeness": "Issuer PDF web text extraction, 7 pages. Bracketed page numbers added. Tables linearized."
+    }
+  },
+  "chq-water-wounds-v7-grid": {
+    "title": "Children's Health Queensland CHQ-GDL-63000 Management of water-immersed wound infections in children v7.0 — visual check of page 3",
+    "url": "https://www.childrens.health.qld.gov.au/__data/assets/pdf_file/0030/176916/management-of-water-immersed-wound-infections-in-children.pdf",
+    "artifact": {
+      "completeness": "Selected passages. Quotation marks identify verbatim text. Layout descriptions are visual observations."
+    }
+  },
   "cochrane-2015-hems-major-trauma-fulltext-abstract-and-discussion": {
     "title": "Helicopter emergency medical services for adults with major trauma (Cochrane Review 2015, CD009228.pub3; open-access repository copy) — abstract, plain-language summary and discussion (section extract)",
     "url": "https://researchonline.lshtm.ac.uk/id/eprint/2530996/1/Helicopter%20emergency%20medical%20services_GREEN%20VoR.pdf",
@@ -491,6 +535,10 @@
   "dan-breathing-gases": {
     "title": "Divers Alert Network: Breathing Gases",
     "url": "https://dan.org/alert-diver/article/breathing-gases/"
+  },
+  "dan-coral-cuts": {
+    "title": "Divers Alert Network: Coral Scrapes and Cuts",
+    "url": "https://dan.org/health-medicine/health-resources/diseases-conditions/coral-scrapes-cuts/"
   },
   "dan-dcs-gas-uptake": {
     "title": "Divers Alert Network: Introduction to Decompression Sickness",
@@ -5241,9 +5289,20 @@
       "completeness": "selected original sections, including methods, results and limitations"
     }
   },
+  "fortaz-ceftazidime-injection-us": {
+    "title": "fortaz ceftazidime injection us, DailyMed US prescribing information",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=8b55504e-38c5-fa0c-7766-ee68d38c041b&type=pdf",
+    "artifact": {
+      "completeness": "original PDF"
+    }
+  },
   "fphc-wilderness-medical-provision-2019": {
     "title": "Updated guidance for medical provision for wilderness medicine",
     "url": "https://fphc.rcsed.ac.uk/media/2780/updated-guidance-for-medical-provision-for-wilderness-medicine.pdf"
+  },
+  "hawaii-shark-trauma": {
+    "title": "Shark-related injuries in Hawaii treated at a level 1 trauma center, original series",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7577066/"
   },
   "hoffman-ultra-remote-2014": {
     "title": "Hoffman et al., Medical Services at Ultra-Endurance Foot Races in Remote Environments",
@@ -5350,6 +5409,10 @@
     "title": "Prehospital Trauma Compendium: Prehospital Management of Spinal Cord Injuries – A NAEMSP Comprehensive Review and Analysis of the Literature",
     "url": "https://doi.org/10.1080/10903127.2025.2541258",
     "doi": "10.1080/10903127.2025.2541258"
+  },
+  "naemsp-traumatic-pneumothorax-full": {
+    "title": "Traumatic Pneumothorax Care: NAEMSP position statement and resource document",
+    "url": "https://www.handtevy.com/wp-content/uploads/2025/02/Prehospital-Trauma-Compendium-Traumatic-Pneumothorax-Care-Position-Statement-and-Resource-Document-of-NAEMSP.pdf"
   },
   "nata-fluid-replacement-2017": {
     "title": "National Athletic Trainers’ Association Position Statement: Fluid Replacement for the Physically Active",
@@ -6955,6 +7018,10 @@
   "who-bec-abcde": {
     "title": "WHO–ICRC Basic Emergency Care: ABCDE and SAMPLE history approach",
     "url": "https://cdn.who.int/media/docs/default-source/integrated-health-services-(ihs)/csy/bec-slides/bec/bec-abcde-approach.pptx?sfvrsn=a37650c3_6"
+  },
+  "who-bec-trauma": {
+    "title": "WHO–ICRC Basic Emergency Care: Trauma",
+    "url": "https://cdn.who.int/media/docs/default-source/integrated-health-services-(ihs)/csy/bec-slides/bec/bec-trauma.pptx?sfvrsn=acfa0728_5"
   },
   "who-emt-2021-field-standards": {
     "title": "WHO EMT Blue Book, selected original pages on ethics, coordination, transfer, reporting and closure",

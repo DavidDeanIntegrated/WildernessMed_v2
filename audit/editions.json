@@ -873,6 +873,115 @@
       }
     ]
   },
+  "marine-trauma": {
+    "status": "needs_physician_review",
+    "manuscript_sha256": "461591b49ae38c6ac58712e7fcd746b0f3dd728c8c29e53d1d4a4593d3ebdce9",
+    "request": "7e76a7f1fd948fd5dd3a05733a6a538b660f47d0316624b24fe1e46b81064036",
+    "reading": "a01d55a701447d49dc19af468c56651eeee675687bd5d51de6c5301915046de2",
+    "packet_sha256": "e04729a8981593c0e1e097f123659b3adc02e5476c459f70f0a3d36822dbebae",
+    "comparisons_sha256": "c1a7babbeca4de33ce51d67d79f647af22ae3a38e68ca3afb9b5e2f6ba436816",
+    "eligibility_sha256": "d871c6e8c3345cb69275bc2b93ce830c78ef157d39849438fb4a5be7bfebfbdb",
+    "whole_chapter_comparisons": 142,
+    "independent_comparisons": 125,
+    "workflow": "codex-clinical-review-v3",
+    "physician_questions": [
+      {
+        "question": "How should simultaneous exsanguination and drowning arrest be sequenced with only one rescuer when neither guideline addresses both?",
+        "decision_owner": "Rescue medical director",
+        "interim_action_quote": "For a lone rescuer, our practical approach is to summon help, start the lifesaving maneuver immediately within reach and address the other threat as soon as possible."
+      },
+      {
+        "question": "How should an uncertain application time affect conversion when WMS and civilian protocols differ?",
+        "decision_owner": "Retrieval medical control",
+        "interim_action_quote": "If the start time or adequacy of the dressing is uncertain, maintain hemostasis during transfer and ask medical control whether conversion is appropriate."
+      },
+      {
+        "question": "Should a nonstinging coral cut receive the DAN rinse despite WMS advice against additives?",
+        "decision_owner": "Treating wound clinician",
+        "interim_action_quote": "Start cleaning and flushing now. The treating clinician can decide whether to add the coral-specific rinse. Cover with a clean nonadherent dressing when available. DAN permits leaving a cleaned superficial scrape open when supplies are lacking."
+      },
+      {
+        "question": "How should grade and contamination determine therapy given different durations and possible fluoroquinolone harm?",
+        "decision_owner": "Receiving trauma service",
+        "interim_action_quote": "Give the indicated first dose even if presentation is late. The water course and fracture course have separate indications and the consensus supplies no universal combined regimen."
+      },
+      {
+        "question": "Which shock regimen applies when CHQ has no separate shock line in the no-risk cell?",
+        "decision_owner": "Pediatric infectious diseases service",
+        "interim_action_quote": "If MRSA risk is absent or unclear, use the local pediatric sepsis pathway immediately with urgent infectious diseases advice while arranging transfer."
+      },
+      {
+        "question": "Does the historical WMS bridging approach apply under this service’s policy given CDC opposition?",
+        "decision_owner": "Treating physician",
+        "interim_action_quote": "Clean the wound and expedite indicated vaccine and TIG while resolving the question, including when a vaccine allergy is reported. Fracture prophylaxis and treatment of infection are separate antibiotic indications."
+      },
+      {
+        "question": "How should a child with suspected invasive infection be dosed when CDC gives options without pediatric doses?",
+        "decision_owner": "Pediatric infectious diseases and trauma team",
+        "interim_action_quote": "Start appropriate available empiric therapy under the pediatric sepsis protocol during retrieval for surgical care. Narrow treatment to culture and susceptibility findings."
+      },
+      {
+        "decision_owner": "Wilderness medical lead",
+        "interim_action_quote": "Maintain hemostasis while the trained rescuer assesses whether monitored stopgap release is feasible.",
+        "question": "At 120 minutes is substitute pressure dependable enough for release?"
+      },
+      {
+        "decision_owner": "Medical control",
+        "interim_action_quote": "If the start time or adequacy of the dressing is uncertain, maintain hemostasis during transfer and ask medical control whether conversion is appropriate.",
+        "question": "Can uncertain-duration occlusion be converted safely?"
+      },
+      {
+        "decision_owner": "EMS medical control",
+        "interim_action_quote": "Maintain control while medical control assesses eligibility.",
+        "question": "How should shock be assessed without a usable threshold?"
+      },
+      {
+        "decision_owner": "Pediatric resuscitation clinician",
+        "interim_action_quote": "Have the pediatric resuscitation clinician select the fluid and amount while pressure, warming and rapid transport continue.",
+        "question": "Which adjusted fluid is appropriate in malnutrition?"
+      },
+      {
+        "decision_owner": "Treating clinician",
+        "interim_action_quote": "Start cleaning and flushing now.",
+        "question": "Does coral-specific DAN guidance justify peroxide despite WMS advice against additives?"
+      },
+      {
+        "decision_owner": "Trauma service",
+        "interim_action_quote": "Give the indicated first dose even if presentation is late.",
+        "question": "Which combined coverage and stop time fit the operative findings?"
+      },
+      {
+        "decision_owner": "Pediatric infectious diseases service",
+        "interim_action_quote": "If MRSA risk is absent or unclear, use the local pediatric sepsis pathway immediately with urgent infectious diseases advice while arranging transfer.",
+        "question": "Which shark-associated shock regimen applies without known MRSA risk?"
+      },
+      {
+        "decision_owner": "Pediatric clinician and pharmacist",
+        "interim_action_quote": "Use available age-appropriate sepsis care for a systemically ill child during that call.",
+        "question": "Which pathway and dose fit the child outside standard bands?"
+      },
+      {
+        "decision_owner": "Pediatric immunization clinician",
+        "interim_action_quote": "Clarify the responsible component while providing indicated wound care and TIG.",
+        "question": "Which product can be given below seven with pertussis contraindication?"
+      },
+      {
+        "decision_owner": "Treating physician",
+        "interim_action_quote": "Clean the wound and expedite indicated vaccine and TIG while resolving the question, including when a vaccine allergy is reported.",
+        "question": "Does the service adopt the older WMS delay exception?"
+      },
+      {
+        "decision_owner": "Treating prescriber",
+        "interim_action_quote": "Initiate appropriate available therapy under clinical protocol while arranging higher care.",
+        "question": "Which stocked formulation and dose suit this allergy or pregnancy?"
+      },
+      {
+        "decision_owner": "Pediatric trauma and infectious diseases clinicians",
+        "interim_action_quote": "Start appropriate available empiric therapy under the pediatric sepsis protocol during retrieval for surgical care.",
+        "question": "Which first dose and interval fit this child with suspected invasive disease?"
+      }
+    ]
+  },
   "medical-kits": {
     "status": "needs_physician_review",
     "manuscript_sha256": "ca413f7bdc6a577e37501c85f7c9cf32392e1cc12559ce52db11dfe641003331",

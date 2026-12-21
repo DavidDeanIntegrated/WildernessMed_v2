@@ -1,0 +1,21 @@
+{
+  "cost_usd": 0,
+  "criteria_evaluation": null,
+  "critical_errors": [],
+  "deterministic_overrides": [],
+  "guideline_currency_verified": true,
+  "issues": [],
+  "major_errors": [],
+  "minor_errors": [],
+  "model": "session reviewer",
+  "numeric_claims_verified": true,
+  "provider": "codex-session",
+  "publication_allowed": true,
+  "references_verified": true,
+  "request": "7e76a7f1fd948fd5dd3a05733a6a538b660f47d0316624b24fe1e46b81064036",
+  "response_sha256": "1863fc409252dd70aa8cd1a880c79a3933e1b29dff1b9e4c1e4f464c82204cb6",
+  "reviewer": "codex-whole-seven-7e76a7f1",
+  "topic_id": "marine-trauma",
+  "verdict": "pass",
+  "verification_matrix": null
+}
