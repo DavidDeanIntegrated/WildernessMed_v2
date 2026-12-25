@@ -19,6 +19,14 @@ const entries = summaryView(block, body);
 
 <section id="clinical-field-card" class="field-summary field-summary--structured" aria-labelledby="30-second-field-summary" data-structured>
   <h2 id="30-second-field-summary">30-Second Field Summary</h2>
+  {entries.length >= 4 && (
+    <details class="fs-index no-print" data-pagefind-ignore>
+      <summary id="field-index">Jump to a field entry ({entries.length})</summary>
+      <nav aria-label="Field summary entries">
+        {entries.map((e) => <a href={`#fs-${e.id}`}>{e.label}</a>)}
+      </nav>
+    </details>
+  )}
   <ol class="fs-entries">
     {
       entries.map((e) => (
@@ -85,6 +93,9 @@ const entries = summaryView(block, body);
               </div>
             )}
           </dl>
+          {entries.length >= 4 && (
+            <a class="fs-return no-print" data-pagefind-ignore href="#field-index">↑ Field index</a>
+          )}
         </li>
       ))
     }
